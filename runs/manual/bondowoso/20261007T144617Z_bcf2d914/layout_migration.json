@@ -1,0 +1,52 @@
+{
+  "layout_version": 2,
+  "original_run_sha256": "6344451f9c9370305f8173f495e9ea13907a7bf975258a187e980153571bfc1f",
+  "files": [
+    {
+      "from": "human_review.md",
+      "to": "review.md",
+      "sha256": "e15484587fa6d67cfa5a5bf2782f424262fa2d0e972a10dd87380728dd001a82"
+    },
+    {
+      "from": "reconstruction.txt",
+      "to": "05_final/reconstruction.txt",
+      "sha256": "2fd2c51b2421e1744870579b6110046860686c30921152283ebb7c3d587ecfa4"
+    },
+    {
+      "from": "representation.json",
+      "to": "01_inputs/representation.json",
+      "sha256": "54e68218fdc339c9d3dee0f5a1cb6ee2eec9b68ec2182398d7807eeb4f087ec9"
+    },
+    {
+      "from": "representation_input_raw.txt",
+      "to": "01_inputs/representation.txt",
+      "sha256": "54e68218fdc339c9d3dee0f5a1cb6ee2eec9b68ec2182398d7807eeb4f087ec9"
+    },
+    {
+      "from": "validation.json",
+      "to": "01_inputs/validation.json",
+      "sha256": "2ff14b3d2036cb36d1bbb384ed21dc120c81deba1fac65a6b448255c43e9b067"
+    },
+    {
+      "from": "verbalizer_input.json",
+      "to": "04_verbalization/input.json",
+      "sha256": "54e68218fdc339c9d3dee0f5a1cb6ee2eec9b68ec2182398d7807eeb4f087ec9"
+    },
+    {
+      "from": "verbalizer_metadata.json",
+      "to": "04_verbalization/metadata.json",
+      "sha256": "1203e47c0d98ece92eda58cb0433d5bc29bc6942ba9b914b8d0609cc24657f9b"
+    },
+    {
+      "from": "verbalizer_prompt.txt",
+      "to": "04_verbalization/prompt.txt",
+      "sha256": "29fd197800235d6a19398f467d541ad4a62dfc7797d1419a4abefc9ded47fcf2"
+    },
+    {
+      "from": "verbalizer_raw.txt",
+      "to": "04_verbalization/response.txt",
+      "sha256": "2fd2c51b2421e1744870579b6110046860686c30921152283ebb7c3d587ecfa4"
+    }
+  ],
+  "status": "completed"
+}

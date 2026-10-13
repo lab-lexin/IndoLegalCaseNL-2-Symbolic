@@ -96,6 +96,7 @@ def main(argv: list[str] | None = None) -> int:
                 "failure_category": result.failure_category,
                 "corrections": run["corrections"],
                 "accepted_representation": run["validation"]["accepted_representation"],
+                "artifacts": run.get("artifacts", {}),
             }
             summary["cases"].append(row)
             write_json(output / "summary.json", summary)

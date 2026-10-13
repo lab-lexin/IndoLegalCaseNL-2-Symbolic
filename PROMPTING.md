@@ -74,6 +74,8 @@ response, the ID inventory, editable record IDs, and fresh validation errors.
 Python checks that existing IDs/labels survive and unaffected statements/groups remain
 unchanged. Each attempt has separate prompt, request, response, validation, and preservation
 artifacts. A second eligible correction sees the latest output; the limit is two.
+Each attempt has a numbered folder under `03_corrections`; its `input.json` records
+the source, prior response, and feedback separately from that attempt's result.
 Malformed output, other structural errors, or a preservation violation stop reconstruction.
 
 This edits references under a restricted contract. It does not establish semantic correctness
@@ -82,7 +84,9 @@ or fill omitted meaning. Report initial validity separately from validity after 
 ## Source-free reconstruction and section alignment
 
 The verbalizer receives only a valid semantic core. It resolves references and preserves
-qualifications, attribution, combinations, and stated grounds. It has no original source,
+qualifications, attribution, combinations, and stated grounds. Its input and request live
+under `04_verbalization`; accepted user-facing outputs live under `05_final`.
+It has no original source,
 translator examples, reviewer notes, or selection metadata.
 
 Version 0.3 asks for separate paragraphs when distinct element discussions are identifiable

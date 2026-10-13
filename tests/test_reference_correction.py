@@ -11,6 +11,7 @@ from pathlib import Path
 from unittest.mock import patch
 from urllib.error import URLError
 
+from spo_legal.artifacts import stage_file
 from spo_legal.gemini import Settings
 from spo_legal.pipeline import execute
 from spo_legal.schema import InputError
@@ -107,18 +108,20 @@ class ReferenceCorrection(unittest.TestCase):
         self.assertEqual(result.translation_outcome, "valid_after_reference_correction")
         self.assertEqual(len(calls), 3)
         self.assertEqual(
-            (result.output_dir / "translator_raw.txt").read_text(encoding="utf-8"),
+            (result.output_dir / "02_translation/response.txt").read_text(
+                encoding="utf-8"
+            ),
             original,
         )
-        self.assertEqual(self.read(result, "representation.json"), missing_object())
-        self.assertFalse(self.read(result, "validation.json")["valid"])
-        self.assertTrue(
-            self.read(result, "reference_correction_validation.json")["valid"]
-        )
         self.assertEqual(
-            self.read(result, "reference_correction_representation.json"), valid_core()
+            self.read(result, "02_translation/representation.json"), missing_object()
         )
-        self.assertEqual(self.read(result, "verbalizer_input.json"), valid_core())
+        self.assertFalse(self.read(result, "02_translation/validation.json")["valid"])
+        self.assertTrue(self.read(result, "03_corrections/01/validation.json")["valid"])
+        self.assertEqual(
+            self.read(result, "03_corrections/01/representation.json"), valid_core()
+        )
+        self.assertEqual(self.read(result, "04_verbalization/input.json"), valid_core())
         run = self.read(result, "run.json")
         self.assertEqual(
             run["validation"],
@@ -126,13 +129,13 @@ class ReferenceCorrection(unittest.TestCase):
                 "initial_valid": False,
                 "correction_attempted": True,
                 "corrected_valid": True,
-                "accepted_representation": "reference_correction_representation.json",
+                "accepted_representation": "03_corrections/01/representation.json",
             },
         )
         for stage, call in zip(
             ("translator", "reference_correction", "verbalizer"), calls
         ):
-            saved = (result.output_dir / f"{stage}_request.json").read_bytes()
+            saved = (result.output_dir / stage_file(stage, "request.json")).read_bytes()
             self.assertEqual(saved, call.args[0].data)
             self.assertEqual(
                 run["prompts"][stage]["request_sha256"],
@@ -144,7 +147,7 @@ class ReferenceCorrection(unittest.TestCase):
             self.assertIn("/models/same-translator:", call.args[0].full_url)
         self.assertIn("/models/same-verbalizer:", calls[2].args[0].full_url)
         correction_payload = (
-            result.output_dir / "reference_correction_user.txt"
+            result.output_dir / "03_corrections/01/user.txt"
         ).read_text(encoding="utf-8")
         self.assertIn("Rina mengambil buku.", correction_payload)
         self.assertIn(original, correction_payload)
@@ -167,15 +170,15 @@ class ReferenceCorrection(unittest.TestCase):
             result.translation_outcome, "invalid_after_reference_correction"
         )
         self.assertEqual(result.failure_category, "invalid_representation")
-        self.assertFalse(self.read(result, "validation.json")["valid"])
+        self.assertFalse(self.read(result, "02_translation/validation.json")["valid"])
         self.assertFalse(
-            self.read(result, "reference_correction_validation.json")["valid"]
+            self.read(result, "03_corrections/01/validation.json")["valid"]
         )
         self.assertIsNone(
             self.read(result, "run.json")["validation"]["accepted_representation"]
         )
-        self.assertFalse((result.output_dir / "verbalizer_input.json").exists())
-        self.assertFalse((result.output_dir / "reconstruction.txt").exists())
+        self.assertFalse((result.output_dir / "04_verbalization/input.json").exists())
+        self.assertFalse((result.output_dir / "05_final/reconstruction.txt").exists())
         self.assertEqual(
             self.read(result, "failure.json")["stage"],
             "reference_correction_validation",
@@ -189,11 +192,13 @@ class ReferenceCorrection(unittest.TestCase):
         self.assertEqual(
             result.translation_outcome, "invalid_after_reference_correction"
         )
-        self.assertEqual(self.read(result, "representation.json"), missing_object())
-        self.assertFalse(
-            self.read(result, "reference_correction_validation.json")["valid"]
+        self.assertEqual(
+            self.read(result, "02_translation/representation.json"), missing_object()
         )
-        self.assertFalse((result.output_dir / "verbalizer_input.json").exists())
+        self.assertFalse(
+            self.read(result, "03_corrections/01/validation.json")["valid"]
+        )
+        self.assertFalse((result.output_dir / "04_verbalization/input.json").exists())
 
         attempt = self.read(result, "run.json")["corrections"][0]
         self.assertFalse(attempt["valid"])
@@ -209,14 +214,14 @@ class ReferenceCorrection(unittest.TestCase):
         self.assertEqual(
             result.translation_outcome, "rejected_empty_reference_correction"
         )
-        self.assertTrue(
-            self.read(result, "reference_correction_validation.json")["valid"]
-        )
+        self.assertTrue(self.read(result, "03_corrections/01/validation.json")["valid"])
         self.assertIsNone(
             self.read(result, "run.json")["validation"]["accepted_representation"]
         )
-        self.assertEqual(self.read(result, "representation.json"), missing_object())
-        self.assertFalse((result.output_dir / "verbalizer_input.json").exists())
+        self.assertEqual(
+            self.read(result, "02_translation/representation.json"), missing_object()
+        )
+        self.assertFalse((result.output_dir / "04_verbalization/input.json").exists())
 
     def test_initial_valid_output_skips_correction(self):
         result, calls = self.run_outputs(
@@ -227,9 +232,7 @@ class ReferenceCorrection(unittest.TestCase):
         self.assertFalse(
             self.read(result, "run.json")["validation"]["correction_attempted"]
         )
-        self.assertFalse(
-            (result.output_dir / "reference_correction_prompt.txt").exists()
-        )
+        self.assertFalse((result.output_dir / "03_corrections/01/prompt.txt").exists())
 
     def test_disabled_correction_stops_on_initial_reference_error(self):
         result, calls = self.run_outputs(
@@ -237,9 +240,7 @@ class ReferenceCorrection(unittest.TestCase):
         )
         self.assertEqual(len(calls), 1)
         self.assertEqual(result.translation_outcome, "invalid_initial_representation")
-        self.assertFalse(
-            (result.output_dir / "reference_correction_prompt.txt").exists()
-        )
+        self.assertFalse((result.output_dir / "03_corrections/01/prompt.txt").exists())
 
     def test_nonreference_failures_do_not_trigger_correction(self):
         wrong_shape = copy.deepcopy(valid_core())
@@ -251,7 +252,7 @@ class ReferenceCorrection(unittest.TestCase):
                 result, calls = self.run_outputs(output)
                 self.assertEqual(len(calls), 1)
                 self.assertFalse(
-                    (result.output_dir / "reference_correction_prompt.txt").exists()
+                    (result.output_dir / "03_corrections/01/prompt.txt").exists()
                 )
 
     def test_invalid_group_object_member_triggers_same_bounded_correction(self):
@@ -266,7 +267,7 @@ class ReferenceCorrection(unittest.TestCase):
         self.assertEqual(result.translation_outcome, "valid_after_reference_correction")
         self.assertIn(
             "expected_statement_or_group_reference",
-            (result.output_dir / "reference_correction_user.txt").read_text(),
+            (result.output_dir / "03_corrections/01/user.txt").read_text(),
         )
 
     def test_string_null_feedback_identifies_every_offending_target(self):
@@ -285,7 +286,7 @@ class ReferenceCorrection(unittest.TestCase):
         )
         self.assertEqual(len(calls), 3)
         self.assertEqual(result.translation_outcome, "valid_after_reference_correction")
-        report = self.read(result, "validation.json")
+        report = self.read(result, "02_translation/validation.json")
         self.assertEqual(
             [error["reference"] for error in report["errors"]], ["null", "null"]
         )
@@ -293,9 +294,11 @@ class ReferenceCorrection(unittest.TestCase):
             [error["record_id"] for error in report["errors"]], ["s1", "s2"]
         )
         self.assertEqual(
-            self.read(result, "reference_correction_representation.json"), corrected
+            self.read(result, "03_corrections/01/representation.json"), corrected
         )
-        self.assertEqual(self.read(result, "representation.json"), initial)
+        self.assertEqual(
+            self.read(result, "02_translation/representation.json"), initial
+        )
 
     def test_provider_failure_during_correction_preserves_initial_failure_and_stops(
         self,
@@ -305,11 +308,11 @@ class ReferenceCorrection(unittest.TestCase):
         self.assertEqual(len(calls), 2)
         self.assertEqual(result.translation_outcome, "reference_correction_incomplete")
         self.assertEqual(result.failure_category, "connection_refused")
-        self.assertFalse(self.read(result, "validation.json")["valid"])
+        self.assertFalse(self.read(result, "02_translation/validation.json")["valid"])
         self.assertTrue(
-            (result.output_dir / "reference_correction_metadata.json").exists()
+            (result.output_dir / "03_corrections/01/metadata.json").exists()
         )
-        self.assertFalse((result.output_dir / "verbalizer_input.json").exists())
+        self.assertFalse((result.output_dir / "04_verbalization/input.json").exists())
         self.assertNotIn(
             "PRIVATE_TEST_KEY", (result.output_dir / "failure.json").read_text()
         )
@@ -340,7 +343,7 @@ class ReferenceCorrection(unittest.TestCase):
             loaded.assert_not_called()
             opened.assert_not_called()
             self.assertFalse(
-                (result.output_dir / "reference_correction_prompt.txt").exists()
+                (result.output_dir / "03_corrections/01/prompt.txt").exists()
             )
 
     def test_second_correction_uses_latest_output_and_new_errors(self):
@@ -359,11 +362,11 @@ class ReferenceCorrection(unittest.TestCase):
         run = self.read(result, "run.json")
         self.assertEqual(
             run["validation"]["accepted_representation"],
-            "reference_correction_2_representation.json",
+            "03_corrections/02/representation.json",
         )
         self.assertEqual([item["error_count"] for item in run["corrections"]], [1, 0])
         self.assertTrue(all(item["preservation_valid"] for item in run["corrections"]))
-        payload = (result.output_dir / "reference_correction_2_user.txt").read_text(
+        payload = (result.output_dir / "03_corrections/02/user.txt").read_text(
             encoding="utf-8"
         )
         self.assertIn(json.dumps(first), payload)
@@ -371,10 +374,26 @@ class ReferenceCorrection(unittest.TestCase):
         feedback = payload.split("# Local validation errors", 1)[1]
         self.assertNotIn('"reference": "o_book"', feedback)
         self.assertIn("# Declared IDs and editable records", payload)
-        self.assertEqual(self.read(result, "verbalizer_input.json"), second)
-        self.assertEqual(self.read(result, "representation.json"), initial)
+        self.assertEqual(self.read(result, "04_verbalization/input.json"), second)
+        first_input = self.read(result, "03_corrections/01/input.json")
+        second_input = self.read(result, "03_corrections/02/input.json")
+        self.assertEqual(first_input["previous_response"], json.dumps(initial))
+        self.assertEqual(second_input["previous_response"], json.dumps(first))
         self.assertEqual(
-            self.read(result, "reference_correction_representation.json"), first
+            first_input["validation"],
+            self.read(result, "02_translation/validation.json"),
+        )
+        self.assertEqual(
+            second_input["validation"],
+            self.read(result, "03_corrections/01/validation.json"),
+        )
+        self.assertEqual(self.read(result, "05_final/representation.json"), second)
+        self.assertTrue(self.read(result, "05_final/validation.json")["valid"])
+        self.assertEqual(
+            self.read(result, "02_translation/representation.json"), initial
+        )
+        self.assertEqual(
+            self.read(result, "03_corrections/01/representation.json"), first
         )
         for stage, call in zip(
             (
@@ -385,7 +404,7 @@ class ReferenceCorrection(unittest.TestCase):
             ),
             calls,
         ):
-            saved = (result.output_dir / f"{stage}_request.json").read_bytes()
+            saved = (result.output_dir / stage_file(stage, "request.json")).read_bytes()
             self.assertEqual(saved, call.args[0].data)
             self.assertEqual(
                 run["prompts"][stage]["request_sha256"],
@@ -400,7 +419,7 @@ class ReferenceCorrection(unittest.TestCase):
             result.translation_outcome, "invalid_after_reference_correction"
         )
         self.assertEqual(len(self.read(result, "run.json")["corrections"]), 2)
-        self.assertFalse((result.output_dir / "verbalizer_input.json").exists())
+        self.assertFalse((result.output_dir / "04_verbalization/input.json").exists())
 
     def test_structurally_valid_correction_cannot_delete_one_of_several_claims(self):
         initial = missing_object()
@@ -410,17 +429,15 @@ class ReferenceCorrection(unittest.TestCase):
         self.assertEqual(
             result.failure_category, "correction_changed_unaffected_content"
         )
-        self.assertTrue(
-            self.read(result, "reference_correction_validation.json")["valid"]
-        )
+        self.assertTrue(self.read(result, "03_corrections/01/validation.json")["valid"])
         self.assertFalse(
-            self.read(result, "reference_correction_preservation.json")["valid"]
+            self.read(result, "03_corrections/01/preservation.json")["valid"]
         )
         self.assertEqual(
             self.read(result, "failure.json")["stage"],
             "reference_correction_preservation",
         )
-        self.assertFalse((result.output_dir / "verbalizer_input.json").exists())
+        self.assertFalse((result.output_dir / "04_verbalization/input.json").exists())
 
     def test_correction_cannot_rewrite_unaffected_claim_or_existing_label(self):
         initial = missing_object()
@@ -440,7 +457,9 @@ class ReferenceCorrection(unittest.TestCase):
                 self.assertEqual(
                     result.failure_category, "correction_changed_unaffected_content"
                 )
-                self.assertFalse((result.output_dir / "verbalizer_input.json").exists())
+                self.assertFalse(
+                    (result.output_dir / "04_verbalization/input.json").exists()
+                )
 
     def test_correction_introducing_nonreference_error_is_not_retried(self):
         malformed_shape = valid_core()
@@ -453,7 +472,7 @@ class ReferenceCorrection(unittest.TestCase):
             result.translation_outcome, "invalid_after_reference_correction"
         )
         self.assertFalse(
-            (result.output_dir / "reference_correction_2_request.json").exists()
+            (result.output_dir / "03_corrections/02/request.json").exists()
         )
 
     def test_correction_limit_rejects_more_than_two_before_creating_run(self):

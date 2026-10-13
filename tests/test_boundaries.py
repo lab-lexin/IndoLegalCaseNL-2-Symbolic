@@ -10,6 +10,7 @@ from pathlib import Path
 from unittest.mock import patch
 from urllib.error import HTTPError, URLError
 
+from spo_legal.artifacts import stage_file
 from spo_legal.gemini import (
     Completion,
     CompletionFailure,
@@ -192,13 +193,15 @@ class InformationBoundaries(unittest.TestCase):
             self.assertFalse(run["model_translation"])
             self.assertFalse(run["semantic_fidelity_assessed"])
             for stage in ("translator", "verbalizer"):
-                saved_prompt = (result.output_dir / f"{stage}_prompt.txt").read_bytes()
+                saved_prompt = (
+                    result.output_dir / stage_file(stage, "prompt.txt")
+                ).read_bytes()
                 self.assertEqual(
                     run["prompts"][stage]["sha256"],
                     hashlib.sha256(saved_prompt).hexdigest(),
                 )
                 self.assertIsNone(run["prompts"][stage]["generation_config"])
-            source_free = (result.output_dir / "verbalizer_prompt.txt").read_text(
+            source_free = (result.output_dir / "04_verbalization/prompt.txt").read_text(
                 encoding="utf-8"
             )
             self.assertNotIn("SOURCE_ONLY", source_free)
@@ -206,11 +209,13 @@ class InformationBoundaries(unittest.TestCase):
             self.assertNotIn("EXAMPLE_ONLY", source_free)
             self.assertIn(
                 "OFFLINE FIXTURE",
-                (result.output_dir / "reconstruction.txt").read_text(encoding="utf-8"),
+                (result.output_dir / "05_final/reconstruction.txt").read_text(
+                    encoding="utf-8"
+                ),
             )
             self.assertEqual(
                 json.loads(
-                    (result.output_dir / "verbalizer_input.json").read_text(
+                    (result.output_dir / "04_verbalization/input.json").read_text(
                         encoding="utf-8"
                     )
                 ),
@@ -249,12 +254,20 @@ class InformationBoundaries(unittest.TestCase):
                 self.assertEqual(provider.return_value.complete.call_count, 1)
             self.assertEqual(result.exit_code, 2)
             self.assertEqual(
-                (result.output_dir / "translator_raw.txt").read_text(encoding="utf-8"),
+                (result.output_dir / "02_translation/response.txt").read_text(
+                    encoding="utf-8"
+                ),
                 raw,
             )
-            self.assertTrue((result.output_dir / "validation.json").exists())
-            self.assertFalse((result.output_dir / "verbalizer_input.json").exists())
-            self.assertFalse((result.output_dir / "reconstruction.txt").exists())
+            self.assertTrue(
+                (result.output_dir / "02_translation/validation.json").exists()
+            )
+            self.assertFalse(
+                (result.output_dir / "04_verbalization/input.json").exists()
+            )
+            self.assertFalse(
+                (result.output_dir / "05_final/reconstruction.txt").exists()
+            )
 
     def test_verbalize_only_runs_no_translator_and_preserves_prompt(self):
         with tempfile.TemporaryDirectory() as temp:
@@ -281,16 +294,20 @@ class InformationBoundaries(unittest.TestCase):
                 provider.return_value.complete.assert_called_once()
                 self.assertEqual(provider.call_args.kwargs["timeout"], 120)
             self.assertEqual(result.status, "completed")
-            self.assertFalse((result.output_dir / "translator_prompt.txt").exists())
+            self.assertFalse((result.output_dir / "02_translation/prompt.txt").exists())
             self.assertEqual(
-                (result.output_dir / "reconstruction.txt").read_text(encoding="utf-8"),
+                (result.output_dir / "05_final/reconstruction.txt").read_text(
+                    encoding="utf-8"
+                ),
                 "Rekonstruksi.",
             )
             run = json.loads(
                 (result.output_dir / "run.json").read_text(encoding="utf-8")
             )
             self.assertEqual(run["provider_settings"]["request_timeout_seconds"], 120)
-            saved_prompt = (result.output_dir / "verbalizer_prompt.txt").read_bytes()
+            saved_prompt = (
+                result.output_dir / "04_verbalization/prompt.txt"
+            ).read_bytes()
             self.assertEqual(
                 run["prompts"]["verbalizer"]["sha256"],
                 hashlib.sha256(saved_prompt).hexdigest(),

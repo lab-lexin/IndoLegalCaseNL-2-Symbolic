@@ -103,7 +103,7 @@ after two. Reviews still found omitted qualifications, missing links, and recons
 supplying meaning absent from the graph. Researcher confirmation remains pending.
 
 The [run index](runs/index.json) also identifies the successful manual-draft verbalization.
-Raw retained artifacts were not rewritten during cleanup. Current translator v0.5 and
+Requests, responses, and cores remain byte-preserved in the staged run layout. Current translator v0.5 and
 verbalizer v0.3 have not been assessed by a new live batch.
 
 The project has no held-out semantic accuracy result or independent legal inference

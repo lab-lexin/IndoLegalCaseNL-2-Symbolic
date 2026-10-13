@@ -35,8 +35,16 @@
           "preservation_valid": true
         }
       ],
-      "accepted_representation": "reference_correction_representation.json",
-      "reconstruction_saved": true
+      "accepted_representation": "03_corrections/01/representation.json",
+      "reconstruction_saved": true,
+      "reconstruction_path": "05_final/reconstruction.txt",
+      "artifacts": {
+        "review": "review.md",
+        "accepted_attempt": "03_corrections/01/representation.json",
+        "final_representation": "05_final/representation.json",
+        "final_validation": "05_final/validation.json",
+        "reconstruction": "05_final/reconstruction.txt"
+      }
     },
     {
       "packet_id": "wonosari_ad2",
@@ -67,8 +75,16 @@
           "preservation_valid": true
         }
       ],
-      "accepted_representation": "reference_correction_2_representation.json",
-      "reconstruction_saved": true
+      "accepted_representation": "03_corrections/02/representation.json",
+      "reconstruction_saved": true,
+      "reconstruction_path": "05_final/reconstruction.txt",
+      "artifacts": {
+        "review": "review.md",
+        "accepted_attempt": "03_corrections/02/representation.json",
+        "final_representation": "05_final/representation.json",
+        "final_validation": "05_final/validation.json",
+        "reconstruction": "05_final/reconstruction.txt"
+      }
     },
     {
       "packet_id": "sukoharjo_ad2",
@@ -92,8 +108,16 @@
           "preservation_valid": true
         }
       ],
-      "accepted_representation": "reference_correction_representation.json",
-      "reconstruction_saved": true
+      "accepted_representation": "03_corrections/01/representation.json",
+      "reconstruction_saved": true,
+      "reconstruction_path": "05_final/reconstruction.txt",
+      "artifacts": {
+        "review": "review.md",
+        "accepted_attempt": "03_corrections/01/representation.json",
+        "final_representation": "05_final/representation.json",
+        "final_validation": "05_final/validation.json",
+        "reconstruction": "05_final/reconstruction.txt"
+      }
     },
     {
       "packet_id": "bale_bandung_ad2",
@@ -109,8 +133,16 @@
         "groups": 1
       },
       "corrections": [],
-      "accepted_representation": "representation.json",
-      "reconstruction_saved": true
+      "accepted_representation": "02_translation/representation.json",
+      "reconstruction_saved": true,
+      "reconstruction_path": "05_final/reconstruction.txt",
+      "artifacts": {
+        "review": "review.md",
+        "accepted_attempt": "02_translation/representation.json",
+        "final_representation": "05_final/representation.json",
+        "final_validation": "05_final/validation.json",
+        "reconstruction": "05_final/reconstruction.txt"
+      }
     },
     {
       "packet_id": "sidoarjo_ad2",
@@ -134,8 +166,16 @@
           "preservation_valid": true
         }
       ],
-      "accepted_representation": "reference_correction_representation.json",
-      "reconstruction_saved": true
+      "accepted_representation": "03_corrections/01/representation.json",
+      "reconstruction_saved": true,
+      "reconstruction_path": "05_final/reconstruction.txt",
+      "artifacts": {
+        "review": "review.md",
+        "accepted_attempt": "03_corrections/01/representation.json",
+        "final_representation": "05_final/representation.json",
+        "final_validation": "05_final/validation.json",
+        "reconstruction": "05_final/reconstruction.txt"
+      }
     }
   ],
   "finished_at": "2026-10-08T03:23:41.193279+00:00",
@@ -166,5 +206,6 @@
     "meaning_assessed_by_checks": false
   },
   "relocated_from": "runs/development-five-correction-v03",
-  "run_path_base": "project_root"
+  "run_path_base": "project_root",
+  "artifact_layout_version": 2
 }

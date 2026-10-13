@@ -150,14 +150,14 @@ class FailureReporting(unittest.TestCase):
             self.assertNotIn(SECRET, output.getvalue())
             opened.assert_called_once()
             run = Path(summary["output_dir"])
-            self.assertTrue((run / "translator_request.json").exists())
+            self.assertTrue((run / "02_translation/request.json").exists())
             failure = json.loads((run / "failure.json").read_text(encoding="utf-8"))
             self.assertEqual(failure["stage"], "translator")
             self.assertEqual(
                 failure["attempts"][0]["transport"]["errno"], errno.ECONNREFUSED
             )
             self.assertNotIn(SECRET, json.dumps(failure))
-            self.assertFalse((run / "verbalizer_input.json").exists())
+            self.assertFalse((run / "04_verbalization/input.json").exists())
 
     def test_invalid_supplied_core_stops_before_credentials_or_network(self):
         with tempfile.TemporaryDirectory() as temp:
@@ -184,7 +184,7 @@ class FailureReporting(unittest.TestCase):
                     verbalize_only=True,
                 )
             self.assertEqual(result.failure_category, "invalid_representation")
-            self.assertIn("validation.json", result.failure_hint)
+            self.assertIn("02_translation/validation.json", result.failure_hint)
             loaded.assert_not_called()
             opened.assert_not_called()
 

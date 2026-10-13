@@ -19,6 +19,7 @@ from unittest.mock import patch
 from urllib.error import HTTPError
 
 from spo_legal.__main__ import main
+from spo_legal.artifacts import stage_file
 from spo_legal.gemini import (
     CompletionFailure,
     Gemini,
@@ -212,7 +213,9 @@ class RequestBodies(unittest.TestCase):
                 (result.output_dir / "run.json").read_text(encoding="utf-8")
             )
             for index, stage in enumerate(("translator", "verbalizer")):
-                saved = (result.output_dir / f"{stage}_request.json").read_bytes()
+                saved = (
+                    result.output_dir / stage_file(stage, "request.json")
+                ).read_bytes()
                 self.assertEqual(saved, opened.call_args_list[index].args[0].data)
                 self.assertNotIn(b"PRIVATE_KEY", saved)
                 request = json.loads(saved)
@@ -230,7 +233,7 @@ class RequestBodies(unittest.TestCase):
                 )
                 for name in ("system", "user"):
                     role_bytes = (
-                        result.output_dir / f"{stage}_{name}.txt"
+                        result.output_dir / stage_file(stage, f"{name}.txt")
                     ).read_bytes()
                     self.assertEqual(
                         prompt[f"{name}_sha256"], hashlib.sha256(role_bytes).hexdigest()

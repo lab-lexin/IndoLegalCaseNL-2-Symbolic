@@ -1,0 +1,192 @@
+{
+  "layout_version": 2,
+  "original_run_sha256": "14c7a3b99c42e84df26ff81d3e7b6ca13ba5dffa07ec592544d3a6358535bde2",
+  "files": [
+    {
+      "from": "human_review.md",
+      "to": "review.md",
+      "sha256": "d7a241c3058d1a7ff1ac6f46b3df0da7f527083c52d87b1b10d4ab38b918898c"
+    },
+    {
+      "from": "packet.json",
+      "to": "01_inputs/packet.json",
+      "sha256": "c91d1ec23e67a102ab77c0a80c694aa465ebb538bea2240c22cb34d9bc185bb4"
+    },
+    {
+      "from": "reconstruction.txt",
+      "to": "05_final/reconstruction.txt",
+      "sha256": "71627c64e7e1d8f359423043bdca909e51e698ea8bd2509266e71c5504ae893f"
+    },
+    {
+      "from": "reference_correction_2_metadata.json",
+      "to": "03_corrections/02/metadata.json",
+      "sha256": "ae62b80cce25c05ede0f856fb16e9bf66f45f880097d76a4adc219991670540e"
+    },
+    {
+      "from": "reference_correction_2_preservation.json",
+      "to": "03_corrections/02/preservation.json",
+      "sha256": "5b1b7bf1e6bad9d4c3c7b0b054462aff05ed77cb8ac4793277fbf457c5883b27"
+    },
+    {
+      "from": "reference_correction_2_prompt.txt",
+      "to": "03_corrections/02/prompt.txt",
+      "sha256": "e1b49825b3dab552953d68ae073f2fe9cb319d2babc479b45f97ebe83cd17cb6"
+    },
+    {
+      "from": "reference_correction_2_raw.txt",
+      "to": "03_corrections/02/response.txt",
+      "sha256": "b55418488511887724514ca0c0f28b51104dee9b13ace874a87314aa02d483c9"
+    },
+    {
+      "from": "reference_correction_2_representation.json",
+      "to": "03_corrections/02/representation.json",
+      "sha256": "1f3cd7fb146784903256ecb20af824f3cce0199135ef180ab669d103907a019e"
+    },
+    {
+      "from": "reference_correction_2_request.json",
+      "to": "03_corrections/02/request.json",
+      "sha256": "3f53394d9415cb58a88b32f43d227c9a988e4597a52e3b8c01e0586b346a221b"
+    },
+    {
+      "from": "reference_correction_2_system.txt",
+      "to": "03_corrections/02/system.txt",
+      "sha256": "f78ce6fd92c3cf8a90babfd4771bd37d250334a50a29efe5c1efad375ed4ef75"
+    },
+    {
+      "from": "reference_correction_2_user.txt",
+      "to": "03_corrections/02/user.txt",
+      "sha256": "6151e3df5b034113158f6ad57eaac6a148d1e8345e879a92556dd0b1123d047b"
+    },
+    {
+      "from": "reference_correction_2_validation.json",
+      "to": "03_corrections/02/validation.json",
+      "sha256": "cfc5f973b1bcd07223aa78c24be33d1b5f0bd7bf23b2637f6dcaa18478d06400"
+    },
+    {
+      "from": "reference_correction_metadata.json",
+      "to": "03_corrections/01/metadata.json",
+      "sha256": "9a99d3684438e683689b9eace4c46cd9eb40064a30432910fa8f77cc9b4d0638"
+    },
+    {
+      "from": "reference_correction_preservation.json",
+      "to": "03_corrections/01/preservation.json",
+      "sha256": "5b1b7bf1e6bad9d4c3c7b0b054462aff05ed77cb8ac4793277fbf457c5883b27"
+    },
+    {
+      "from": "reference_correction_prompt.txt",
+      "to": "03_corrections/01/prompt.txt",
+      "sha256": "a8101311e046c6da9b2aeada6fff0723438a6d53a1622544a1f63f0f4929f895"
+    },
+    {
+      "from": "reference_correction_raw.txt",
+      "to": "03_corrections/01/response.txt",
+      "sha256": "77bde94aeec4b0def94755d36a3bfdb2e71023c146953f58099f173d5f58d665"
+    },
+    {
+      "from": "reference_correction_representation.json",
+      "to": "03_corrections/01/representation.json",
+      "sha256": "fd8f2c227f6ef6219247ad69c39d72518677c9d4454cbf75da8ba4d80ea69c39"
+    },
+    {
+      "from": "reference_correction_request.json",
+      "to": "03_corrections/01/request.json",
+      "sha256": "3fc1a8ef516396fd0bdaaed96118f3ac51b53a1255a30847f0cc20b140dd33b7"
+    },
+    {
+      "from": "reference_correction_system.txt",
+      "to": "03_corrections/01/system.txt",
+      "sha256": "f78ce6fd92c3cf8a90babfd4771bd37d250334a50a29efe5c1efad375ed4ef75"
+    },
+    {
+      "from": "reference_correction_user.txt",
+      "to": "03_corrections/01/user.txt",
+      "sha256": "c210cfc4883127f8f80afd1cb1d86dd7330c400bf0623b87627e78ecb2a01ba8"
+    },
+    {
+      "from": "reference_correction_validation.json",
+      "to": "03_corrections/01/validation.json",
+      "sha256": "df98a1cb73a117ef40c964829f74546d3a74265b8594d87b27e7324c42e93793"
+    },
+    {
+      "from": "representation.json",
+      "to": "02_translation/representation.json",
+      "sha256": "68569732aa9ca32c63e87733b218ab158c98ca61cdc31094d5220e90876c72dd"
+    },
+    {
+      "from": "translator_input.json",
+      "to": "02_translation/input.json",
+      "sha256": "8937ea6b4f0e8f73d80e3e943d2d1be21380e7735b136148a446e82ad88eae22"
+    },
+    {
+      "from": "translator_metadata.json",
+      "to": "02_translation/metadata.json",
+      "sha256": "cf3383235d77d12afb84269652873096178268defd8ffb1325f9c5451b7cd381"
+    },
+    {
+      "from": "translator_prompt.txt",
+      "to": "02_translation/prompt.txt",
+      "sha256": "907f8c10b28012cdeb0dd13b0b81e19814681959e1959048b993fe3f6f12c3c1"
+    },
+    {
+      "from": "translator_raw.txt",
+      "to": "02_translation/response.txt",
+      "sha256": "3b1834324b193569c6dc40beeb2345fdd73ac41bad59a5f6e622a4ca840bd9da"
+    },
+    {
+      "from": "translator_request.json",
+      "to": "02_translation/request.json",
+      "sha256": "60d8dd7596bb3da1d507930c0cfbea39f516733b21aa5cdc89f798e214edd9f9"
+    },
+    {
+      "from": "translator_system.txt",
+      "to": "02_translation/system.txt",
+      "sha256": "9db6b96f484525f6aa5a646ee38944357fdc3132af9201e4d81639561f3f1686"
+    },
+    {
+      "from": "translator_user.txt",
+      "to": "02_translation/user.txt",
+      "sha256": "4d2bf9f510df18b78fb482e9471b435bdef2fddbbfe0d8c78db84bad5d9a2215"
+    },
+    {
+      "from": "validation.json",
+      "to": "02_translation/validation.json",
+      "sha256": "560d2f8d28435066fe1c577fa69d0c1658c563cceb41563295d339b7616a7bfa"
+    },
+    {
+      "from": "verbalizer_input.json",
+      "to": "04_verbalization/input.json",
+      "sha256": "1f3cd7fb146784903256ecb20af824f3cce0199135ef180ab669d103907a019e"
+    },
+    {
+      "from": "verbalizer_metadata.json",
+      "to": "04_verbalization/metadata.json",
+      "sha256": "6aaa52a56c718c5de9fa519503bb6b41883e9307b051c636fc8507638af9a2fe"
+    },
+    {
+      "from": "verbalizer_prompt.txt",
+      "to": "04_verbalization/prompt.txt",
+      "sha256": "5c3fefeb21ff2c81c6e5ecab38707b586ca4775be0913b0f151864f515919990"
+    },
+    {
+      "from": "verbalizer_raw.txt",
+      "to": "04_verbalization/response.txt",
+      "sha256": "71627c64e7e1d8f359423043bdca909e51e698ea8bd2509266e71c5504ae893f"
+    },
+    {
+      "from": "verbalizer_request.json",
+      "to": "04_verbalization/request.json",
+      "sha256": "9cbff1ff3a9d079a8b5dbd29f53d504de7ceeb1e55e0249f2108f3b3c142070f"
+    },
+    {
+      "from": "verbalizer_system.txt",
+      "to": "04_verbalization/system.txt",
+      "sha256": "896d3f08d0ff3624254b6d6a0eab9248b8e103a871327ecc4932a698ccdf319b"
+    },
+    {
+      "from": "verbalizer_user.txt",
+      "to": "04_verbalization/user.txt",
+      "sha256": "1054afe3fbc945146ddf8ac4f9628b17a110e90b1c7970178d276cc80af70429"
+    }
+  ],
+  "status": "completed"
+}

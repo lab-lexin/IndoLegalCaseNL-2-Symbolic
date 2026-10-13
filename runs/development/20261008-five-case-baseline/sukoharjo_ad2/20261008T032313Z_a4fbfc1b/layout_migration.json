@@ -1,0 +1,147 @@
+{
+  "layout_version": 2,
+  "original_run_sha256": "9a00e8091a06b55b96052ee273a5858f3ea251f448d130f9c80b7d724efa2c00",
+  "files": [
+    {
+      "from": "human_review.md",
+      "to": "review.md",
+      "sha256": "086e0ad2332bb807e8316c88ae9f9f8fb5e4c7083250280a7d7817bb262fa482"
+    },
+    {
+      "from": "packet.json",
+      "to": "01_inputs/packet.json",
+      "sha256": "c8aa1509c00eaccfb5798f93800acf1ca72d24b646c7aefbbb2f86fca73fe3f1"
+    },
+    {
+      "from": "reconstruction.txt",
+      "to": "05_final/reconstruction.txt",
+      "sha256": "4e33b1065a342b354b115e6c5691685ad0dbee086b7ba7b6b23ac0929eccb6c7"
+    },
+    {
+      "from": "reference_correction_metadata.json",
+      "to": "03_corrections/01/metadata.json",
+      "sha256": "f39f4c053a91f5034dcd58b0d74fe4ac40cef37e96f855272b573afacb83150d"
+    },
+    {
+      "from": "reference_correction_preservation.json",
+      "to": "03_corrections/01/preservation.json",
+      "sha256": "5b1b7bf1e6bad9d4c3c7b0b054462aff05ed77cb8ac4793277fbf457c5883b27"
+    },
+    {
+      "from": "reference_correction_prompt.txt",
+      "to": "03_corrections/01/prompt.txt",
+      "sha256": "44ab6f4d5396bd3d38650a951071312a69ad33801a61bd5192cefc48821b562a"
+    },
+    {
+      "from": "reference_correction_raw.txt",
+      "to": "03_corrections/01/response.txt",
+      "sha256": "b39cb14ddfb05a4158ef807910df0b70b4b6a6a5703d0acefb1dc7c7a69522ef"
+    },
+    {
+      "from": "reference_correction_representation.json",
+      "to": "03_corrections/01/representation.json",
+      "sha256": "d328038891099d99480adea63ec41282e133dfea63de32a8c7d95062d848aa29"
+    },
+    {
+      "from": "reference_correction_request.json",
+      "to": "03_corrections/01/request.json",
+      "sha256": "2376abf9d4de881babb67a0d6d9074474321bcf7755987aff03acf510c34b0ad"
+    },
+    {
+      "from": "reference_correction_system.txt",
+      "to": "03_corrections/01/system.txt",
+      "sha256": "f78ce6fd92c3cf8a90babfd4771bd37d250334a50a29efe5c1efad375ed4ef75"
+    },
+    {
+      "from": "reference_correction_user.txt",
+      "to": "03_corrections/01/user.txt",
+      "sha256": "14a8e4de5ef1b1566c309ea4c520e2a5bf06bf3957b888f7445f645116c57deb"
+    },
+    {
+      "from": "reference_correction_validation.json",
+      "to": "03_corrections/01/validation.json",
+      "sha256": "62b7b5c37118343f8c922a371f48dc2a3fcbeba3bca80570ce055a470ee5b4fe"
+    },
+    {
+      "from": "representation.json",
+      "to": "02_translation/representation.json",
+      "sha256": "efb54dd69ce43c859a74898cb1e328e084d7942baa1061701b64608fb9e47be2"
+    },
+    {
+      "from": "translator_input.json",
+      "to": "02_translation/input.json",
+      "sha256": "57f217d64a27fb93a4f887a326d823658d58e48428d143ce1ac17611cb37b5e8"
+    },
+    {
+      "from": "translator_metadata.json",
+      "to": "02_translation/metadata.json",
+      "sha256": "d8e229515f78457823ea7dc632690f7676c28ceb0662ebdc7d6844eec1b46680"
+    },
+    {
+      "from": "translator_prompt.txt",
+      "to": "02_translation/prompt.txt",
+      "sha256": "f83765bcf3a664256786645b0a9124b69600acac809adfdca17e860d6db43a8c"
+    },
+    {
+      "from": "translator_raw.txt",
+      "to": "02_translation/response.txt",
+      "sha256": "904087852354cbe674945cff1e0ee5bbd399b3736db894362b1f97efe7568f99"
+    },
+    {
+      "from": "translator_request.json",
+      "to": "02_translation/request.json",
+      "sha256": "75ab9d9eb9d92d26e574d983a6292ca5b17dcac8d0fb90772b5f3efc32ee3135"
+    },
+    {
+      "from": "translator_system.txt",
+      "to": "02_translation/system.txt",
+      "sha256": "9db6b96f484525f6aa5a646ee38944357fdc3132af9201e4d81639561f3f1686"
+    },
+    {
+      "from": "translator_user.txt",
+      "to": "02_translation/user.txt",
+      "sha256": "ee87363e535e856ad19bd3c2d25688b5f817f9767dcf4db32d71477c1bb33c4f"
+    },
+    {
+      "from": "validation.json",
+      "to": "02_translation/validation.json",
+      "sha256": "e21897f633eb26cce44d7e936f25b0647330d1c2f7e449b62034ddde848322d9"
+    },
+    {
+      "from": "verbalizer_input.json",
+      "to": "04_verbalization/input.json",
+      "sha256": "d328038891099d99480adea63ec41282e133dfea63de32a8c7d95062d848aa29"
+    },
+    {
+      "from": "verbalizer_metadata.json",
+      "to": "04_verbalization/metadata.json",
+      "sha256": "7696f854dda3cee21cf38f5992f737db86a8dc8d7b6fcb9eadff2ae1ee9925b7"
+    },
+    {
+      "from": "verbalizer_prompt.txt",
+      "to": "04_verbalization/prompt.txt",
+      "sha256": "af8a719a3d9bf971daff6391fb8d6c15f6bf5ecb5708066bbf13b3b1506728b1"
+    },
+    {
+      "from": "verbalizer_raw.txt",
+      "to": "04_verbalization/response.txt",
+      "sha256": "4e33b1065a342b354b115e6c5691685ad0dbee086b7ba7b6b23ac0929eccb6c7"
+    },
+    {
+      "from": "verbalizer_request.json",
+      "to": "04_verbalization/request.json",
+      "sha256": "d642db98b59bb9a8c549e1c646770567a6f8b09f9aff11a2543ba0cc86e92cc7"
+    },
+    {
+      "from": "verbalizer_system.txt",
+      "to": "04_verbalization/system.txt",
+      "sha256": "896d3f08d0ff3624254b6d6a0eab9248b8e103a871327ecc4932a698ccdf319b"
+    },
+    {
+      "from": "verbalizer_user.txt",
+      "to": "04_verbalization/user.txt",
+      "sha256": "5448c48ebcf8a71af7e246d5f1b2ccf32d34c006a65257cd2822b63501170925"
+    }
+  ],
+  "status": "completed"
+}

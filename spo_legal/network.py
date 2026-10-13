@@ -30,7 +30,7 @@ def failure_hint(category: str) -> str:
         "http_401": "The provider rejected authentication. Check the explicitly configured API credentials.",
         "http_403": "The provider denied this request. Check API/project access and the requested model's availability.",
         "http_429": "The provider rate or quota limit was reached. Check quota and retry later.",
-        "invalid_representation": "Inspect run.json, validation.json, and any reference_correction*_validation.json reports. Each enabled correction is separately recorded; invalid output never enters the verbalizer.",
+        "invalid_representation": "Inspect run.json, 02_translation/validation.json (or 01_inputs/validation.json for a supplied core), and 03_corrections/<attempt>/validation.json. Each enabled correction is separately recorded; invalid output never enters the verbalizer.",
         "invalid_representation_json": "Inspect the retained stage raw output and validation report. The output could not be parsed as the required JSON core.",
     }
     if category in hints:

@@ -29,7 +29,7 @@
     "initial_valid": false,
     "correction_attempted": true,
     "corrected_valid": true,
-    "accepted_representation": "reference_correction_representation.json"
+    "accepted_representation": "03_corrections/01/representation.json"
   },
   "prompts": {
     "translator": {
@@ -147,7 +147,8 @@
           }
         }
       },
-      "request_sha256": "902448e39c4d8f2cf80e7027e5257d2648aa4b15aa72897b76c612390a475841"
+      "request_sha256": "902448e39c4d8f2cf80e7027e5257d2648aa4b15aa72897b76c612390a475841",
+      "directory": "02_translation"
     },
     "reference_correction": {
       "version": "0.3",
@@ -258,7 +259,8 @@
           }
         }
       },
-      "request_sha256": "c11f91b3461a220998b892293dd3732186d277ca3b5061bf457c908cb75fda10"
+      "request_sha256": "c11f91b3461a220998b892293dd3732186d277ca3b5061bf457c908cb75fda10",
+      "directory": "03_corrections/01"
     },
     "verbalizer": {
       "version": "0.2",
@@ -274,7 +276,8 @@
         "temperature": 1.0,
         "maxOutputTokens": 8192
       },
-      "request_sha256": "aab02a49a16e2f7b7067d975049711dfdc1975ae3009e686120c489a31e3126b"
+      "request_sha256": "aab02a49a16e2f7b7067d975049711dfdc1975ae3009e686120c489a31e3126b",
+      "directory": "04_verbalization"
     }
   },
   "stages": {
@@ -595,12 +598,21 @@
       "stage": "reference_correction",
       "valid": true,
       "error_count": 0,
-      "preservation_valid": true
+      "preservation_valid": true,
+      "directory": "03_corrections/01"
     }
   ],
   "requested_models": {
     "translator": "gemini-3.5-flash-lite",
     "verbalizer": "gemini-3.5-flash-lite"
   },
-  "finished_at": "2026-10-08T03:23:41.182992+00:00"
+  "finished_at": "2026-10-08T03:23:41.182992+00:00",
+  "artifact_layout_version": 2,
+  "artifacts": {
+    "review": "review.md",
+    "accepted_attempt": "03_corrections/01/representation.json",
+    "final_representation": "05_final/representation.json",
+    "final_validation": "05_final/validation.json",
+    "reconstruction": "05_final/reconstruction.txt"
+  }
 }

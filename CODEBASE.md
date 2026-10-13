@@ -15,6 +15,7 @@ source-free verbalizer → saved reconstruction → researcher review.
 | [gemini.py](spo_legal/gemini.py) | Resolve configuration, build requests, and perform bounded HTTP attempts |
 | [network.py](spo_legal/network.py) | Classify errors using safe categories and static guidance |
 | [pipeline.py](spo_legal/pipeline.py) | Coordinate stages and retain each input, output, check, and failure |
+| [artifacts.py](spo_legal/artifacts.py) | Map stages to ordered folders and write each run's reader guide |
 | [run_batch.py](scripts/run_batch.py) | Verify a manifest and run it in a new explicit batch directory |
 
 ## Prepare and verify input
@@ -61,7 +62,10 @@ It does not assess source meaning.
 supplies the latest response, declared IDs, editable records, selected source, and fresh
 feedback. `correction_preservation()` rejects deletion or rewriting of unaffected content.
 
-Each attempt is separately saved. A second correction is allowed only if the latest
+Each attempt is saved under `03_corrections/01/`, `02/`, and so on. Its `input.json`
+captures selected source, previous response, and validation feedback; `response.txt`,
+`representation.json`, `validation.json`, and `preservation.json` record its result.
+A second correction is allowed only if the latest
 output still has eligible errors. Malformed output, nonreference failures, or preservation
 violations stop before verbalization. `run.json` identifies the accepted core and records
 first-pass versus corrected success. HTTP retries are separate from correction calls.
@@ -70,7 +74,13 @@ first-pass versus corrected success. HTTP retries are separate from correction c
 
 `semantic_core()` accepts only an exact valid v0.1 core and returns a deep copy.
 `verbalizer_input()` exposes that core alone. `compile_verbalizer()` loads its separate
-instructions; `completion()` then records the model prose in `reconstruction.txt`.
+instructions; `completion()` saves the raw prose in `04_verbalization/response.txt`
+and the completed reconstruction in `05_final/reconstruction.txt`.
+
+The accepted attempt stays in its original stage folder. `05_final/representation.json`
+and `05_final/validation.json` are byte copies of that accepted core and its validation,
+rather than the initial invalid attempt. If verbalization fails, the accepted core stays
+available while no final reconstruction is produced.
 
 `verbalize` skips translation for a supplied core. The fixture provider skips credentials
 and HTTP, using supplied data plus `fixture_rendering()` for deterministic diagnostic notation.
@@ -82,7 +92,10 @@ section-aware extension is described in [SYMBOLIC_REPRESENTATION.md](SYMBOLIC_RE
 
 `RunResult` exposes status, output directory, exit code, failure category/hint, and
 translation outcome. Handled failures retain available artifacts and add `failure.json`.
-New CLI runs default to `runs/development`; batch outputs are organized by packet under
+`artifact_layout_version` is 2. Each run includes `README.md` and `review.md` beside
+`run.json`, with separate `01_inputs`, `02_translation`, `03_corrections`,
+`04_verbalization`, and `05_final` folders as applicable. Paths in metadata are relative
+to the run directory. New CLI runs default to `runs/development`; batch outputs are organized by packet under
 an explicitly named experiment. See [runs/README.md](runs/README.md) for artifact order.
 
 The existing offline suite covers malformed graphs, boundaries, request bytes/hashes,

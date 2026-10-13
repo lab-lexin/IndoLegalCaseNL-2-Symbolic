@@ -1,0 +1,354 @@
+{
+  "run_id": "20261008T032325Z_12d7e4cd",
+  "schema_version": "0.1",
+  "provider": "gemini",
+  "mode": "translate_then_verbalize",
+  "started_at": "2026-10-08T03:23:25.732110+00:00",
+  "status": "completed",
+  "stage": "complete",
+  "model_translation": true,
+  "semantic_fidelity_assessed": false,
+  "reconstruction_kind": "model_reconstruction",
+  "prompt_versions": {
+    "translator": "0.4",
+    "verbalizer": "0.2",
+    "reference_correction": "0.3"
+  },
+  "provider_settings": {
+    "request_timeout_seconds": 90,
+    "max_attempts": 2,
+    "temperature": 1.0
+  },
+  "translator_options": {
+    "prompt_style": "few-shot",
+    "output_mode": "schema",
+    "reference_corrections": 2
+  },
+  "translation_outcome": "first_pass_valid",
+  "validation": {
+    "initial_valid": true,
+    "correction_attempted": false,
+    "corrected_valid": null,
+    "accepted_representation": "representation.json"
+  },
+  "prompts": {
+    "translator": {
+      "version": "0.4",
+      "sha256": "b5c0e74d691f48ad98002407ea0451be89ed5eeb01adc75076d0b465a4fe57c9",
+      "system_sha256": "9db6b96f484525f6aa5a646ee38944357fdc3132af9201e4d81639561f3f1686",
+      "user_sha256": "283c9925385d9292a32a8fcc314598b7631d3f78e6d9cdddf9273984ff013a4a",
+      "template_sha256": "9db6b96f484525f6aa5a646ee38944357fdc3132af9201e4d81639561f3f1686",
+      "prompt_style": "few-shot",
+      "example_ids": [
+        "synthetic_intention_and_negative_timing_v1",
+        "synthetic_attributed_conclusion_and_grounds_v1"
+      ],
+      "examples_sha256": "4e73e32ad6b1be30808e362be704e94d72d6d8def9996ad07ef13b097588fa3e",
+      "example_hashes": {
+        "synthetic_intention_and_negative_timing_v1": "eaeb523de204f6eb9b7788cdfb322317b88e32ff3e955d68cf47bafe41c19f0d",
+        "synthetic_attributed_conclusion_and_grounds_v1": "4bc2a540f7aa9bf08d5f6d46297ed6ff14cef2762dcd4944c86b943d402b3d45"
+      },
+      "generation_config": {
+        "temperature": 1.0,
+        "maxOutputTokens": 8192,
+        "responseFormat": {
+          "text": {
+            "mimeType": "APPLICATION_JSON",
+            "schema": {
+              "type": "object",
+              "required": [
+                "objects",
+                "statements",
+                "groups"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "objects": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "string"
+                  }
+                },
+                "statements": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "id",
+                      "spo"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "spo": {
+                        "type": "array",
+                        "minItems": 3,
+                        "maxItems": 3,
+                        "prefixItems": [
+                          {
+                            "type": "string"
+                          },
+                          {
+                            "type": "string"
+                          },
+                          {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              },
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "null"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  }
+                },
+                "groups": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "id",
+                      "operator",
+                      "members"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "operator": {
+                        "type": "string",
+                        "enum": [
+                          "AND",
+                          "OR"
+                        ]
+                      },
+                      "members": {
+                        "type": "array",
+                        "minItems": 1,
+                        "items": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "request_sha256": "e922d4ff5e53ce07904f3ff51890d17f5611c4bc96204d1d5d12eb52fb3098ba"
+    },
+    "verbalizer": {
+      "version": "0.2",
+      "sha256": "9db7598b681f3493c520a1d2d1b051e089149d20b983eba0fda18449a1b93297",
+      "system_sha256": "896d3f08d0ff3624254b6d6a0eab9248b8e103a871327ecc4932a698ccdf319b",
+      "user_sha256": "7b91edd38a7e1dffd20ab133b01610c10a1b98a5fe7733a09f3e8ff6c5429835",
+      "template_sha256": "896d3f08d0ff3624254b6d6a0eab9248b8e103a871327ecc4932a698ccdf319b",
+      "prompt_style": null,
+      "example_ids": [],
+      "examples_sha256": null,
+      "example_hashes": {},
+      "generation_config": {
+        "temperature": 1.0,
+        "maxOutputTokens": 8192
+      },
+      "request_sha256": "40a4edeee7a39bf7b5e6f78e3d9329c8882a3e6175c001476f84402fae50ed87"
+    }
+  },
+  "stages": {
+    "translator": {
+      "version": "0.4",
+      "sha256": "b5c0e74d691f48ad98002407ea0451be89ed5eeb01adc75076d0b465a4fe57c9",
+      "system_sha256": "9db6b96f484525f6aa5a646ee38944357fdc3132af9201e4d81639561f3f1686",
+      "user_sha256": "283c9925385d9292a32a8fcc314598b7631d3f78e6d9cdddf9273984ff013a4a",
+      "template_sha256": "9db6b96f484525f6aa5a646ee38944357fdc3132af9201e4d81639561f3f1686",
+      "prompt_style": "few-shot",
+      "example_ids": [
+        "synthetic_intention_and_negative_timing_v1",
+        "synthetic_attributed_conclusion_and_grounds_v1"
+      ],
+      "examples_sha256": "4e73e32ad6b1be30808e362be704e94d72d6d8def9996ad07ef13b097588fa3e",
+      "example_hashes": {
+        "synthetic_intention_and_negative_timing_v1": "eaeb523de204f6eb9b7788cdfb322317b88e32ff3e955d68cf47bafe41c19f0d",
+        "synthetic_attributed_conclusion_and_grounds_v1": "4bc2a540f7aa9bf08d5f6d46297ed6ff14cef2762dcd4944c86b943d402b3d45"
+      },
+      "generation_config": {
+        "temperature": 1.0,
+        "maxOutputTokens": 8192,
+        "responseFormat": {
+          "text": {
+            "mimeType": "APPLICATION_JSON",
+            "schema": {
+              "type": "object",
+              "required": [
+                "objects",
+                "statements",
+                "groups"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "objects": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "string"
+                  }
+                },
+                "statements": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "id",
+                      "spo"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "spo": {
+                        "type": "array",
+                        "minItems": 3,
+                        "maxItems": 3,
+                        "prefixItems": [
+                          {
+                            "type": "string"
+                          },
+                          {
+                            "type": "string"
+                          },
+                          {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              },
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "null"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  }
+                },
+                "groups": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "id",
+                      "operator",
+                      "members"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "operator": {
+                        "type": "string",
+                        "enum": [
+                          "AND",
+                          "OR"
+                        ]
+                      },
+                      "members": {
+                        "type": "array",
+                        "minItems": 1,
+                        "items": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "request_sha256": "e922d4ff5e53ce07904f3ff51890d17f5611c4bc96204d1d5d12eb52fb3098ba",
+      "provider": "gemini",
+      "requested_model": "gemini-3.5-flash-lite",
+      "response_mode": "schema",
+      "schema_constrained": true,
+      "request_timeout_seconds": 90,
+      "max_attempts": 2,
+      "returned_model_version": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "promptTokenCount": 2709,
+        "candidatesTokenCount": 1295,
+        "totalTokenCount": 4004
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "status": "received",
+          "http_status": 200,
+          "elapsed_seconds": 4.813
+        }
+      ]
+    },
+    "verbalizer": {
+      "version": "0.2",
+      "sha256": "9db7598b681f3493c520a1d2d1b051e089149d20b983eba0fda18449a1b93297",
+      "system_sha256": "896d3f08d0ff3624254b6d6a0eab9248b8e103a871327ecc4932a698ccdf319b",
+      "user_sha256": "7b91edd38a7e1dffd20ab133b01610c10a1b98a5fe7733a09f3e8ff6c5429835",
+      "template_sha256": "896d3f08d0ff3624254b6d6a0eab9248b8e103a871327ecc4932a698ccdf319b",
+      "prompt_style": null,
+      "example_ids": [],
+      "examples_sha256": null,
+      "example_hashes": {},
+      "generation_config": {
+        "temperature": 1.0,
+        "maxOutputTokens": 8192
+      },
+      "request_sha256": "40a4edeee7a39bf7b5e6f78e3d9329c8882a3e6175c001476f84402fae50ed87",
+      "provider": "gemini",
+      "requested_model": "gemini-3.5-flash-lite",
+      "response_mode": "text",
+      "schema_constrained": false,
+      "request_timeout_seconds": 90,
+      "max_attempts": 2,
+      "returned_model_version": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP",
+      "usage": {
+        "promptTokenCount": 1769,
+        "candidatesTokenCount": 234,
+        "totalTokenCount": 2003
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "status": "received",
+          "http_status": 200,
+          "elapsed_seconds": 1.312
+        }
+      ]
+    }
+  },
+  "corrections": [],
+  "requested_models": {
+    "translator": "gemini-3.5-flash-lite",
+    "verbalizer": "gemini-3.5-flash-lite"
+  },
+  "finished_at": "2026-10-08T03:23:31.899205+00:00"
+}

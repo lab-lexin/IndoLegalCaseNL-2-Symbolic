@@ -29,7 +29,7 @@
     "initial_valid": true,
     "correction_attempted": false,
     "corrected_valid": null,
-    "accepted_representation": "representation.json"
+    "accepted_representation": "02_translation/representation.json"
   },
   "prompts": {
     "translator": {
@@ -147,7 +147,8 @@
           }
         }
       },
-      "request_sha256": "e922d4ff5e53ce07904f3ff51890d17f5611c4bc96204d1d5d12eb52fb3098ba"
+      "request_sha256": "e922d4ff5e53ce07904f3ff51890d17f5611c4bc96204d1d5d12eb52fb3098ba",
+      "directory": "02_translation"
     },
     "verbalizer": {
       "version": "0.2",
@@ -163,7 +164,8 @@
         "temperature": 1.0,
         "maxOutputTokens": 8192
       },
-      "request_sha256": "40a4edeee7a39bf7b5e6f78e3d9329c8882a3e6175c001476f84402fae50ed87"
+      "request_sha256": "40a4edeee7a39bf7b5e6f78e3d9329c8882a3e6175c001476f84402fae50ed87",
+      "directory": "04_verbalization"
     }
   },
   "stages": {
@@ -350,5 +352,13 @@
     "translator": "gemini-3.5-flash-lite",
     "verbalizer": "gemini-3.5-flash-lite"
   },
-  "finished_at": "2026-10-08T03:23:31.899205+00:00"
+  "finished_at": "2026-10-08T03:23:31.899205+00:00",
+  "artifact_layout_version": 2,
+  "artifacts": {
+    "review": "review.md",
+    "accepted_attempt": "02_translation/representation.json",
+    "final_representation": "05_final/representation.json",
+    "final_validation": "05_final/validation.json",
+    "reconstruction": "05_final/reconstruction.txt"
+  }
 }

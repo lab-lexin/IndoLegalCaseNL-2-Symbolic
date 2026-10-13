@@ -107,7 +107,7 @@ class BatchBoundaries(unittest.TestCase):
                         },
                         "corrections": [],
                         "validation": {
-                            "accepted_representation": "representation.json"
+                            "accepted_representation": "02_translation/representation.json"
                         },
                     },
                 )

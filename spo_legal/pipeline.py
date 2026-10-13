@@ -10,6 +10,12 @@ from pathlib import Path
 from typing import Any
 from uuid import uuid4
 
+from .artifacts import (
+    ARTIFACT_LAYOUT_VERSION,
+    stage_directory,
+    stage_file,
+    write_run_guide,
+)
 from .gemini import (
     DEFAULT_REQUEST_TIMEOUT,
     DEFAULT_TEMPERATURE,
@@ -151,6 +157,8 @@ def execute(
     metadata: dict[str, Any] = {
         "run_id": run_id,
         "schema_version": "0.1",
+        "artifact_layout_version": ARTIFACT_LAYOUT_VERSION,
+        "artifacts": {"review": "review.md"},
         "provider": provider,
         "mode": "verbalize" if verbalize_only else "translate_then_verbalize",
         "started_at": datetime.now(timezone.utc).isoformat(),
@@ -190,23 +198,22 @@ def execute(
         "corrections": [],
     }
     write_json(directory / "run.json", metadata)
-    (directory / "human_review.md").write_text(REVIEW, encoding="utf-8")
+    (directory / "review.md").write_text(REVIEW, encoding="utf-8")
     client = None
     settings = None
+
+    def artifact(stage: str, filename: str) -> Path:
+        path = directory / stage_file(stage, filename)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        return path
 
     def save_prompt(
         stage: str, prompt: CompiledPrompt, mode: str
     ) -> dict[str, Any] | None:
         # Keep actual role text separately; the combined file is for human inspection.
-        (directory / f"{stage}_system.txt").write_bytes(
-            prompt.instructions.encode("utf-8")
-        )
-        (directory / f"{stage}_user.txt").write_bytes(
-            prompt.user_payload.encode("utf-8")
-        )
-        (directory / f"{stage}_prompt.txt").write_bytes(
-            prompt.readable().encode("utf-8")
-        )
+        artifact(stage, "system.txt").write_bytes(prompt.instructions.encode("utf-8"))
+        artifact(stage, "user.txt").write_bytes(prompt.user_payload.encode("utf-8"))
+        artifact(stage, "prompt.txt").write_bytes(prompt.readable().encode("utf-8"))
         body = (
             build_request(
                 prompt.instructions,
@@ -219,9 +226,10 @@ def execute(
         )
         request_bytes = encode_request(body) if body is not None else None
         if request_bytes is not None:
-            (directory / f"{stage}_request.json").write_bytes(request_bytes)
+            artifact(stage, "request.json").write_bytes(request_bytes)
         metadata["prompts"][stage] = {
             **prompt.metadata(),
+            "directory": stage_directory(stage),
             "generation_config": body["generationConfig"] if body is not None else None,
             "request_sha256": hashlib.sha256(request_bytes).hexdigest()
             if request_bytes is not None
@@ -260,25 +268,26 @@ def execute(
                 **metadata["prompts"][stage],
                 **exc.diagnostic(),
             }
-            write_json(directory / f"{stage}_metadata.json", metadata["stages"][stage])
+            write_json(artifact(stage, "metadata.json"), metadata["stages"][stage])
             if exc.text is not None:
-                (directory / f"{stage}_raw.txt").write_bytes(exc.text.encode("utf-8"))
+                artifact(stage, "response.txt").write_bytes(exc.text.encode("utf-8"))
             raise
         metadata["stages"][stage] = {**metadata["prompts"][stage], **result.metadata}
-        write_json(directory / f"{stage}_metadata.json", metadata["stages"][stage])
-        (directory / f"{stage}_raw.txt").write_bytes(result.text.encode("utf-8"))
+        write_json(artifact(stage, "metadata.json"), metadata["stages"][stage])
+        artifact(stage, "response.txt").write_bytes(result.text.encode("utf-8"))
         return result.text
 
     def checked_representation(
-        raw: str, *, prefix: str = ""
+        raw: str, *, stage: str = "translator"
     ) -> tuple[Any, dict[str, Any]]:
         """Retain each attempt separately; the caller decides eligibility and acceptance."""
-        metadata["stage"] = prefix + "validation"
+        is_correction = stage.startswith("reference_correction")
+        metadata["stage"] = stage + "_validation" if is_correction else "validation"
         try:
             value = parse_json(raw)
         except InputError as exc:
             write_json(
-                directory / f"{prefix}validation.json",
+                artifact(stage, "validation.json"),
                 {
                     "valid": False,
                     "schema_version": "0.1",
@@ -286,22 +295,22 @@ def execute(
                     "meaning_assessed": False,
                 },
             )
-            metadata["validation"]["corrected_valid" if prefix else "initial_valid"] = (
-                False
-            )
+            metadata["validation"][
+                "corrected_valid" if is_correction else "initial_valid"
+            ] = False
             metadata["translation_outcome"] = (
                 "invalid_after_reference_correction"
-                if prefix
+                if is_correction
                 else "invalid_initial_representation"
             )
             raise InputError("invalid_representation_json") from None
         report = validate(value)
         # Invalid numeric outputs are retained as parsed, never silently repaired.
-        write_json(directory / f"{prefix}representation.json", value, allow_nan=True)
-        write_json(directory / f"{prefix}validation.json", report)
-        metadata["validation"]["corrected_valid" if prefix else "initial_valid"] = (
-            report["valid"]
-        )
+        write_json(artifact(stage, "representation.json"), value, allow_nan=True)
+        write_json(artifact(stage, "validation.json"), report)
+        metadata["validation"][
+            "corrected_valid" if is_correction else "initial_valid"
+        ] = report["valid"]
         write_json(directory / "run.json", metadata)
         return value, report
 
@@ -310,16 +319,16 @@ def execute(
             if representation_file is None:
                 raise InputError("representation_required")
             raw_representation = representation_file.read_text(encoding="utf-8-sig")
-            (directory / "representation_input_raw.txt").write_text(
+            artifact("input", "representation.txt").write_text(
                 raw_representation, encoding="utf-8"
             )
         else:
             if packet_file is None:
                 raise InputError("packet_required")
             packet = read_json(packet_file)
-            write_json(directory / "packet.json", packet)
+            artifact("input", "packet.json").write_bytes(packet_file.read_bytes())
             selected = translator_input(packet)
-            write_json(directory / "translator_input.json", selected)
+            write_json(artifact("translator", "input.json"), selected)
             translation_prompt = compile_translator(selected, style=prompt_style)
             translation_request = save_prompt(
                 "translator", translation_prompt, output_mode
@@ -330,7 +339,7 @@ def execute(
                 if representation_file is None:
                     raise InputError("fixture_representation_required")
                 raw_representation = representation_file.read_text(encoding="utf-8-sig")
-                (directory / "translator_raw.txt").write_text(
+                artifact("translator", "response.txt").write_text(
                     raw_representation, encoding="utf-8"
                 )
                 metadata["stages"]["translator"] = {
@@ -340,14 +349,17 @@ def execute(
                     "origin": "supplied_representation_file",
                 }
                 write_json(
-                    directory / "translator_metadata.json",
+                    artifact("translator", "metadata.json"),
                     metadata["stages"]["translator"],
                 )
             else:
                 raw_representation = completion("translator", translation_request)
 
-        representation, report = checked_representation(raw_representation)
-        accepted_file = "representation.json"
+        initial_stage = "input" if verbalize_only else "translator"
+        representation, report = checked_representation(
+            raw_representation, stage=initial_stage
+        )
+        accepted_file = stage_file(initial_stage, "representation.json")
         if report["valid"]:
             metadata["translation_outcome"] = (
                 "supplied_core_valid"
@@ -375,12 +387,21 @@ def execute(
                 correction_prompt = compile_reference_correction(
                     selected, current_raw, report
                 )
+                write_json(
+                    artifact(stage, "input.json"),
+                    {
+                        "source": selected,
+                        "previous_response": current_raw,
+                        "validation": report,
+                    },
+                )
                 correction_request = save_prompt(stage, correction_prompt, output_mode)
                 metadata["validation"]["correction_attempted"] = True
                 metadata["translation_outcome"] = "reference_correction_incomplete"
                 attempt_metadata = {
                     "attempt": attempt,
                     "stage": stage,
+                    "directory": stage_directory(stage),
                     "valid": None,
                     "error_count": None,
                     "preservation_valid": None,
@@ -389,7 +410,7 @@ def execute(
                 corrected_raw = completion(stage, correction_request)
                 try:
                     corrected, corrected_report = checked_representation(
-                        corrected_raw, prefix=stage + "_"
+                        corrected_raw, stage=stage
                     )
                 except InputError:
                     attempt_metadata.update(valid=False, error_count=1)
@@ -418,7 +439,7 @@ def execute(
                 preservation = correction_preservation(
                     representation, corrected, report
                 )
-                write_json(directory / f"{stage}_preservation.json", preservation)
+                write_json(artifact(stage, "preservation.json"), preservation)
                 attempt_metadata["preservation_valid"] = preservation["valid"]
                 if not preservation["valid"]:
                     metadata["stage"] = stage + "_preservation"
@@ -428,7 +449,7 @@ def execute(
                     raise InputError("correction_changed_unaffected_content")
                 if corrected_report["valid"]:
                     representation = corrected
-                    accepted_file = f"{stage}_representation.json"
+                    accepted_file = stage_file(stage, "representation.json")
                     metadata["translation_outcome"] = "valid_after_reference_correction"
                     break
                 metadata["translation_outcome"] = "invalid_after_reference_correction"
@@ -441,9 +462,22 @@ def execute(
                     corrected_raw,
                 )
         metadata["validation"]["accepted_representation"] = accepted_file
+        artifact("final", "representation.json").write_bytes(
+            (directory / accepted_file).read_bytes()
+        )
+        artifact("final", "validation.json").write_bytes(
+            (directory / accepted_file).with_name("validation.json").read_bytes()
+        )
+        metadata["artifacts"].update(
+            {
+                "accepted_attempt": accepted_file,
+                "final_representation": stage_file("final", "representation.json"),
+                "final_validation": stage_file("final", "validation.json"),
+            }
+        )
         write_json(directory / "run.json", metadata)
         core = verbalizer_input(representation)
-        write_json(directory / "verbalizer_input.json", core)
+        write_json(artifact("verbalizer", "input.json"), core)
         reconstruction_prompt = compile_verbalizer(core)
         reconstruction_request = save_prompt(
             "verbalizer", reconstruction_prompt, "text"
@@ -457,14 +491,20 @@ def execute(
                 "origin": "deterministic_spo_rendering",
             }
             write_json(
-                directory / "verbalizer_metadata.json", metadata["stages"]["verbalizer"]
+                artifact("verbalizer", "metadata.json"),
+                metadata["stages"]["verbalizer"],
             )
-            (directory / "verbalizer_raw.txt").write_text(
+            artifact("verbalizer", "response.txt").write_text(
                 reconstruction, encoding="utf-8"
             )
         else:
             reconstruction = completion("verbalizer", reconstruction_request)
-        (directory / "reconstruction.txt").write_bytes(reconstruction.encode("utf-8"))
+        artifact("final", "reconstruction.txt").write_bytes(
+            reconstruction.encode("utf-8")
+        )
+        metadata["artifacts"]["reconstruction"] = stage_file(
+            "final", "reconstruction.txt"
+        )
         metadata["status"] = (
             "completed_fixture" if provider == "fixture" else "completed"
         )
@@ -497,6 +537,7 @@ def execute(
         exit_code = 2
     metadata["finished_at"] = datetime.now(timezone.utc).isoformat()
     write_json(directory / "run.json", metadata)
+    write_run_guide(directory, metadata)
     failure = metadata.get("failure", {})
     category = failure.get("category")
     return RunResult(

@@ -1,7 +1,75 @@
-# Run organization and retained evidence
+# Read outputs by stage
 
-Read this file from a standalone checkout of the project. `index.json` records the
-current locations of the retained successful runs.
+Runs are organized by experiment and packet. Inside each timestamped run, numbered
+folders follow the pipeline. Start with that run's `README.md` for its status and links.
+
+```text
+<run>/
+  README.md                 start here: status and available results
+  run.json                  versions, settings, stages, accepted-attempt path
+  review.md                 source / SPO / reconstruction inspection
+  failure.json              present when the run fails
+
+  01_inputs/
+    packet.json             original selected source packet
+    representation.txt      supplied core for manual-only verbalization
+
+  02_translation/
+    input.json              passage/context IDs and text actually selected
+    system.txt / user.txt    separate model roles
+    prompt.txt              readable combined prompt
+    request.json            exact credential-free request sent
+    response.txt            raw model response or supplied fixture
+    representation.json     parsed initial output
+    validation.json         initial structural result
+    metadata.json           provider/stage result
+
+  03_corrections/
+    01/
+      input.json            source + previous response + validation feedback
+      system.txt / user.txt / prompt.txt / request.json
+      response.txt          this attempt's raw result
+      representation.json   this attempt's parsed output
+      validation.json       remaining structural errors
+      preservation.json     whether unaffected content survived
+      metadata.json         provider/stage result
+    02/                     same structure for the next eligible attempt
+
+  04_verbalization/
+    input.json              accepted semantic core only
+    system.txt / user.txt / prompt.txt / request.json
+    response.txt            raw reconstructed prose
+    metadata.json           provider/stage result
+
+  05_final/
+    representation.json     accepted core, ready to inspect or reuse
+    validation.json         validation for that accepted attempt
+    reconstruction.txt      completed reconstruction
+```
+
+Folders/files appear only when their stages run. A manual verbalization skips
+`02_translation`; its supplied core and initial checks live under `01_inputs`.
+Fixture stages make no requests, so they omit `request.json`. Failed or incomplete
+stages retain whatever was produced before failure.
+
+## Read a result without searching every attempt
+
+Open `05_final/representation.json` and `reconstruction.txt`, then inspect the source
+packet and `review.md`. The final core and validation are byte copies of the accepted
+attempt. The initial failed output remains under translation; it is never replaced by
+the corrected result.
+
+`run.json` → `validation.accepted_representation` identifies the accepted attempt's
+relative path, such as `03_corrections/02/representation.json`. The `artifacts` mapping
+also points to final outputs. If verbalization fails, the accepted core remains available
+but no final reconstruction is produced. If no core is accepted, there is no `05_final`.
+
+For a correction, read `input.json` before `response.txt` and `validation.json`. This
+shows whether the attempt received the initial error or a new error introduced by a prior
+correction. Role files and `request.json` preserve the exact model input; metadata records
+versions, hashes, provider details, and available usage.
+
+## Experiment directories
 
 ```text
 runs/
@@ -9,9 +77,7 @@ runs/
   index.json
   development/
     20261008-five-case-baseline/
-      review.md
-      summary.json
-      packet_validation.json
+      review.md / summary.json / packet_validation.json
       <packet_id>/<timestamp>_<id>/
     <new experiment>/<packet_id>/<timestamp>_<id>/
   manual/
@@ -20,51 +86,29 @@ runs/
     <timestamp>_<id>/
 ```
 
-The five-case baseline retains all initial attempts, reference corrections, accepted
-cores, model reconstructions, and reviews. The manual category retains the successful
-source-free verbalization of a researcher-authored Bondowoso draft. Superseded failed
-trials and generated fixture outputs were removed during the authorized cleanup.
-
-Both retained experiments use the older single-Ad-2 scope and v0.1 core. They do not
-demonstrate the newly agreed multi-element section organization or a new prompt version.
-Structural success is different from semantic correctness.
-
-## Start and read a new run
-
 The CLI defaults to `runs/development`. Use `--output-dir` to name an experiment or use
-`scripts/run_batch.py` for a manifest-based batch. That script requires a new explicit
-output directory, validates source packets first, and never overwrites a prior batch.
-Put offline fixture output under `runs/fixtures` and manual model verbalization under
-`runs/manual`. Active scripts belong in `scripts/`, not inside retained outputs.
+`scripts/run_batch.py` for a new manifest-based batch. Put fixture outputs under
+`runs/fixtures` and manual model verbalization under `runs/manual`. Active scripts
+belong in `scripts`, not among retained outputs.
 
-Within a run, read these artifacts in order:
+The [index](index.json) identifies the retained successful five-case batch and manual
+Bondowoso reconstruction. Both use the earlier Ad 2 scope and v0.1 core. Their structural
+completion does not establish semantic correctness or multi-element section support.
 
-| Artifact | Purpose |
-| --- | --- |
-| `run.json` | Status, stages, versions, settings, correction history, accepted-core filename |
-| `packet.json`, `translator_input.json` | Stored source packet and the actual permitted translator data |
-| `translator_raw.txt`, `representation.json`, `validation.json` | Initial output and its structural result |
-| `reference_correction*` | Each correction's inputs, raw output, core, validation, and preservation check |
-| `verbalizer_input.json`, `reconstruction.txt` | Accepted semantic core and resulting prose |
-| `human_review.md` | Source/SPO/prose inspection; reviewer status matters |
-| `*_system.txt`, `*_user.txt`, `*_prompt.txt` | Actual role text and a combined readable view |
-| `*_request.json`, `*_metadata.json` | Credential-free sent request and provider/result metadata |
-| `failure.json` | Recorded stage/category if a run failed |
+## Historical layout migration
 
-Original `validation.json` may remain invalid even when a corrected run succeeds.
-`run.json` identifies the accepted core. Do not silently replace initial outputs with
-the corrected answer or claim a successful correction was first-pass success.
+The retained six runs now use the same stage layout as future runs. Requests, responses,
+cores, checks, and reviews were moved without changing their bytes. `run.original.json`
+preserves the original metadata; `run.json` updates navigation to the new paths.
+`layout_migration.json` records old/new locations and original hashes. Correction input
+sidecars reconstructed from saved artifacts are explicitly marked as reconstructed.
 
-## Relocated historical artifacts
+Old source paths inside historical packets are evidence of their original configuration.
+Current byte-identical XML snapshots are in `data/sources`; historical requests are not
+rewritten to resemble a new experiment. Final core copies and navigation guides are
+derived additions, not new model results.
 
-Raw per-run artifacts remain unchanged. Their source paths or request data may reflect
-the layout when they were generated; they are evidence, not executable configuration.
-Current source snapshots live in `data/sources/`, identified by the same source hashes.
-The batch summary's navigation paths were rebased during relocation and record its old
-location. The active runner is now `scripts/run_batch.py`; the obsolete embedded runner
-was removed.
-
-New outputs are ignored by Git. The selected baseline and successful manual run are
-explicitly retained so a checkout includes the evidence linked by the documentation.
-Clean obsolete experiments deliberately; retain the failed attempts within any kept
-experiment because they explain its final result.
+New outputs are ignored by Git; the selected baseline and manual run are explicitly
+retained. Remove obsolete experiments deliberately, while keeping failed attempts within
+each retained experiment. `scripts/reorganize_runs.py` migrates flat runs once and skips
+already migrated runs. It makes no model calls.
