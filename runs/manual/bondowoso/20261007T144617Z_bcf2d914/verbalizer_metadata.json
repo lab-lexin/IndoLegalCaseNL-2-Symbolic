@@ -1,0 +1,36 @@
+{
+  "version": "0.1",
+  "sha256": "29fd197800235d6a19398f467d541ad4a62dfc7797d1419a4abefc9ded47fcf2",
+  "generation_config": {
+    "temperature": 0,
+    "maxOutputTokens": 8192
+  },
+  "provider": "gemini",
+  "requested_model": "gemini-3.5-flash-lite",
+  "response_mode": "text",
+  "request_timeout_seconds": 90.0,
+  "max_attempts": 2,
+  "returned_model_version": "gemini-3.5-flash-lite",
+  "finish_reason": "STOP",
+  "usage": {
+    "promptTokenCount": 5434,
+    "candidatesTokenCount": 518,
+    "totalTokenCount": 5952
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "status": "timeout",
+      "http_status": null,
+      "elapsed_seconds": 90.093
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.5-flash-lite",
+      "status": "received",
+      "http_status": 200,
+      "elapsed_seconds": 42.235
+    }
+  ]
+}

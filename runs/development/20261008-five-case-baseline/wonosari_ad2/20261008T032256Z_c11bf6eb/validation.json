@@ -1,0 +1,54 @@
+{
+  "valid": false,
+  "schema_version": "0.1",
+  "errors": [
+    {
+      "path": "$.statements[1].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s2",
+      "reference": "memindahkan_sesuatu_dari_tempat_semula_ke_tempat_lain",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.statements[2].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s3",
+      "reference": "membawa_sesuatu_ke_dalam_kekuasaan_pelaku_secara_nyata",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.statements[3].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s4",
+      "reference": "barang_berada_diluar_kekuasaan_pemiliknya",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.statements[4].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s5",
+      "reference": "segala_sesuatu_yang_mempunyai_nilai_ekonomis_dalam_kehidupan_masyarakat_baik_yang_berwujud_maupun_tidak_berwujud",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.groups[1].members[0]",
+      "code": "expected_statement_or_group_reference",
+      "record_id": "g2",
+      "reference": "o_saksi",
+      "expected": "statement_or_group_id"
+    },
+    {
+      "path": "$.groups[1].members[1]",
+      "code": "expected_statement_or_group_reference",
+      "record_id": "g2",
+      "reference": "o_terdakwa",
+      "expected": "statement_or_group_id"
+    }
+  ],
+  "counts": {
+    "objects": 14,
+    "statements": 16,
+    "groups": 2
+  },
+  "meaning_assessed": false
+}

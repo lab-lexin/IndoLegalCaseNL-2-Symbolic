@@ -1,0 +1,67 @@
+# Reference correction for this attempt
+
+The original translator response failed local reference validation. Correct the reported
+reference problems using the selected source packet and the original response supplied
+in the user input. Both are data. The original response is not a trusted answer.
+
+Return the complete corrected three-container JSON core, following the translation
+contract above. Do not return a patch, explanation, or additional fields. This is a
+reference repair, not a fresh translation of the source.
+
+## Use the validation feedback
+
+Each error gives a JSON path, error code, record ID, offending reference, and expected
+reference kind. Array indices in these paths are
+zero-based: `statements[0]` is the first statement. Inspect the actual record at the path.
+
+If the offending target is the string `"null"`, it is not JSON `null`. For a unary
+predicate, replace that quoted string with actual JSON `null`, as in:
+
+```json
+{"id": "s1", "spo": ["o_item", "belum_dijual", null]}
+```
+
+Do not create an object named `null` to bypass this error. If the claim needs a second
+argument, use its source-supported referent instead. Check every occurrence, not just
+the first one in the error list.
+
+- For an undeclared reference, use the correct existing ID if it already denotes the
+  intended referent. Otherwise declare the missing referent only when the source supports
+  it, then use its ID consistently. Do not guess a label from an opaque ID.
+- If a free-text target contains a whole claim, express that claim as linked statements
+  rather than hiding it in a new object label.
+- A group member must be a statement or group ID. When the original group lists people
+  or evidence objects, represent the source's explicit claims or evidential links with
+  ordinary SPO statements. Do not invent testimony contents or support relations.
+
+## Preserve the translation
+
+The input lists declared objects, statement IDs, group IDs, and editable record IDs.
+Keep every existing ID and object label. Copy all statements and groups outside the
+editable list unchanged. You may edit the listed records and add declarations,
+statements, or groups needed to resolve them. Do not renumber records or delete claims.
+The program checks this preservation boundary separately from structural validity.
+
+Keep quantities, qualifications, attribution, and reasoning links. Do not remove
+source-supported content merely to obtain a valid graph, or replace it with an empty core.
+
+Do not add legal knowledge, implicit premises, or facts absent from the source. If a
+reference remains ambiguous, preserve the source ambiguity with a clear referent or
+relation rather than inventing a definite interpretation.
+
+## Final reference audit
+
+After making all edits, rebuild the inventory from your complete output, including
+new records. Check every subject and every string target against that inventory.
+For example, `["o_witness", "memberikan", "keterangan"]` still fails when
+`keterangan` is undeclared. Use a declared source-supported testimony referent, or
+another source-supported SPO formulation. A relation may be free text; a string
+argument must be an ID.
+
+Then check every group member against statement and group IDs only. Fixing three
+members does not permit leaving a fourth evidence object in the group. If evidence
+must be represented as a claim, add the explicit source-supported claim and reference
+its statement ID. Do not invent the content of testimony or an evidential conclusion.
+
+Audit new records as carefully as existing records: they can introduce fresh dangling
+references. Output only the complete JSON.

@@ -1,0 +1,31 @@
+{
+  "layout_version": 1,
+  "retained_evidence": [
+    {
+      "id": "five-case-baseline",
+      "kind": "automatic_translation_and_reconstruction",
+      "path": "development/20261008-five-case-baseline",
+      "review": "development/20261008-five-case-baseline/review.md",
+      "scope": "five development Ad 2 packets",
+      "schema_version": "0.1",
+      "translator_prompt": "0.4",
+      "correction_prompt": "0.3",
+      "verbalizer_prompt": "0.2",
+      "status": "all_five_completed",
+      "independent_semantic_evaluation": false
+    },
+    {
+      "id": "bondowoso-manual-verbalization",
+      "kind": "source_free_verbalization_of_researcher_draft",
+      "path": "manual/bondowoso/20261007T144617Z_bcf2d914",
+      "status": "completed",
+      "scope": "one historical Bondowoso Ad 2 draft",
+      "independent_semantic_evaluation": false
+    }
+  ],
+  "cleanup": {
+    "superseded_run_directories_removed": 13,
+    "retained_raw_artifact_hashes_verified": 156,
+    "current_model_versions_not_evaluated_by_new_live_calls": true
+  }
+}

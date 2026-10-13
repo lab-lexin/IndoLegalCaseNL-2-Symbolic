@@ -1,0 +1,55 @@
+{
+  "packet_id": "sukoharjo_ad2",
+  "case_id": "04bda7971ce08c612dcc9c3cf943b95a",
+  "case_label": "PN Sukoharjo 156/Pid.B/2016",
+  "element_heading": "ad 2 mengambil sesuatu barang",
+  "source": {
+    "path": "../../indo-law/dataset/04bda7971ce08c612dcc9c3cf943b95a.xml",
+    "sha256": "72aea411d68ea0a53d1ebc3fbf74149a4663d1122a87fcd750d63b38a5b8a6bc",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "id": "p123",
+      "text": "ad 2 mengambil sesuatu barang",
+      "line": 123,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 29
+    },
+    {
+      "id": "p124",
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi keterangan terdakwa serta dihubungkan dengan barang bukti di persidangan diperoleh fakta fakta hukum yaitu terdakwa pada hari sabtu tanggal 25 juli 2015 terdakwa telah mengambil barang berupa 1 satu unit mobil taksi merek toyota avanza warna putih tahun 2014 nopol ad 1060 ea milik pt solo sentral taxi di pinggir jalan kp cucukan rt 02 rw 04 kel wirogunan kec kartasura kab sukoharjo",
+      "line": 124,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 435
+    },
+    {
+      "id": "p125",
+      "text": "menimbang bahwa terdakwa melakukan perbuatannya dengan cara pada saat saksi andi susilo sebagai pengemudi taksi meninggalkan mobil taksi dalam keadaan mesin mobil menyala untuk makan di sebuah hik di pinggir jalan kp cucukan rt 02 rw 04 kel wirogunan kec kartasura kab sukoharjo terdakwa langsung mengendarai mobil taksi tersebut dan membawanya ke arah kp bonoloyo kota surakarta untuk diserahkan kepada didik dpo dan hengki dpo yang selanjutnya dijual oleh didik dan hengki kepada seorang pembeli dengan harga rp 22 000 000 00 dua puluh dua juta rupiah",
+      "line": 125,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 553
+    },
+    {
+      "id": "p126",
+      "text": "menimbang bahwa berdasarkan uraian tersebut di atas majelis hakim berpendapat bahwa dengan demikian unsur ini telah terpenuhi",
+      "line": 126,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 125
+    }
+  ],
+  "context": [],
+  "selection": {
+    "method": "manual_review",
+    "start_line": 123,
+    "end_line": 126,
+    "notes": [
+      "Taking-only element; driving and selling involve different actors."
+    ]
+  }
+}

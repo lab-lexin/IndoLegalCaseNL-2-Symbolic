@@ -1,0 +1,93 @@
+# Follow one run through the code
+
+The runtime is a small standard-library Python package. Its path is prepared packet →
+translator → structural validation → eligible reference repair → accepted semantic core →
+source-free verbalizer → saved reconstruction → researcher review.
+
+## Responsibilities
+
+| Module | Responsibility |
+| --- | --- |
+| [__main__.py](spo_legal/__main__.py) | Parse CLI options and return a success/failure code |
+| [packets.py](spo_legal/packets.py) | Verify source hashes, exact slices, and manifest consistency |
+| [prompts.py](spo_legal/prompts.py) | Prepare permitted inputs and load/compile packaged instructions |
+| [schema.py](spo_legal/schema.py) | Parse JSON, check the core and dependencies, and provide a generation schema |
+| [gemini.py](spo_legal/gemini.py) | Resolve configuration, build requests, and perform bounded HTTP attempts |
+| [network.py](spo_legal/network.py) | Classify errors using safe categories and static guidance |
+| [pipeline.py](spo_legal/pipeline.py) | Coordinate stages and retain each input, output, check, and failure |
+| [run_batch.py](scripts/run_batch.py) | Verify a manifest and run it in a new explicit batch directory |
+
+## Prepare and verify input
+
+`check_packet()` reads the declared local XML snapshot and compares its byte hash and
+exact 1-based line / 0-based half-open Unicode character slices. `check_manifest()` also
+checks packet identities and selection metadata. It performs no source normalization,
+PDF verification, or automatic judicial-section discovery.
+
+`run` consumes a prepared packet; `check-packets` is a separate operation. The batch
+runner performs packet checks before model calls. The included sources live in
+`data/sources/`, so the checkout needs no sibling corpus folder.
+
+## Compile the translator request
+
+`translator_input()` selects only passage/context IDs and text. `compile_translator()`
+loads the Markdown template and, in few-shot mode, the same two valid synthetic pairs.
+`CompiledPrompt` stores separate instructions and user data with versions and hashes.
+`readable()` is a combined inspection view rather than the API request body.
+
+In `execute()`, `save_prompt()` saves the exact role text and constructs a credential-free
+request. `build_request()` supplies instruction/data roles and output configuration;
+`encode_request()` supplies identical bytes for artifact storage and transport.
+
+## Execute and retain the response
+
+`completion()` lazily loads explicit settings when a model stage is entered. CLI model
+overrides take precedence over stage env values and the shared model setting. Credentials
+enter only the HTTP header and are excluded from artifacts and diagnostics.
+
+`Gemini.complete()` uses the selected model, request, and route for at most two transient
+HTTP attempts. Permanent conditions stop. It collects visible text, finish reason,
+returned model version, numeric usage, and attempt information. Empty, malformed, and
+incomplete responses fail explicitly. `classify_transport()` uses known exception types
+and numeric codes without copying credential-bearing exception strings.
+
+## Validate and optionally repair references
+
+`checked_representation()` saves the raw/parsed attempt and structural report. `validate()`
+checks exact fields, ID uniqueness, target types, references, logical groups, and cycles.
+It does not assess source meaning.
+
+`reference_only()` limits model correction to reference errors. `compile_reference_correction()`
+supplies the latest response, declared IDs, editable records, selected source, and fresh
+feedback. `correction_preservation()` rejects deletion or rewriting of unaffected content.
+
+Each attempt is separately saved. A second correction is allowed only if the latest
+output still has eligible errors. Malformed output, nonreference failures, or preservation
+violations stop before verbalization. `run.json` identifies the accepted core and records
+first-pass versus corrected success. HTTP retries are separate from correction calls.
+
+## Reconstruct the accepted core
+
+`semantic_core()` accepts only an exact valid v0.1 core and returns a deep copy.
+`verbalizer_input()` exposes that core alone. `compile_verbalizer()` loads its separate
+instructions; `completion()` then records the model prose in `reconstruction.txt`.
+
+`verbalize` skips translation for a supplied core. The fixture provider skips credentials
+and HTTP, using supplied data plus `fixture_rendering()` for deterministic diagnostic notation.
+
+Explicit element-section membership is not yet represented in the core. The agreed
+section-aware extension is described in [SYMBOLIC_REPRESENTATION.md](SYMBOLIC_REPRESENTATION.md).
+
+## Read completion and verify changes
+
+`RunResult` exposes status, output directory, exit code, failure category/hint, and
+translation outcome. Handled failures retain available artifacts and add `failure.json`.
+New CLI runs default to `runs/development`; batch outputs are organized by packet under
+an explicitly named experiment. See [runs/README.md](runs/README.md) for artifact order.
+
+The existing offline suite covers malformed graphs, boundaries, request bytes/hashes,
+resource packaging, provider failures, source slices, and bounded corrections. Optional
+wheel building requires local build dependencies; ZIP resource loading is checked independently.
+
+Review source, core, and prose independently after a model run. A valid graph or completed
+pipeline is execution evidence; meaning preservation still needs source-conditioned review.

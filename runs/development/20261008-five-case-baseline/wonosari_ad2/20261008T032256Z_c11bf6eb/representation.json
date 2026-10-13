@@ -1,0 +1,168 @@
+{
+  "objects": {
+    "o_court": "majelis hakim",
+    "o_element_mengambil": "unsur mengambil sesuatu barang",
+    "o_mv": "memorie van toelichting kuhp",
+    "o_mengambil": "mengambil",
+    "o_barang_def": "barang",
+    "o_ekonomis": "nilai ekonomis",
+    "o_terdakwa": "terdakwa",
+    "o_hp": "handphone merk oppo seri 5 warna putih silver",
+    "o_imei": "nomor imei 865804023214058",
+    "o_saksi": "saksi-saksi",
+    "o_waktu": "hari selasa tanggal 11 oktober 2016 sekira pukul 11 00 wib",
+    "o_rumah_medi": "rumah sdr medi widodo",
+    "o_alamat_medi": "dusun ngasem desa tepus kecamatan tepus kabupaten gunungkidul",
+    "o_terbukti": "terbukti secara sah dan meyakinkan menurut hukum telah terpenuhi dan terbukti"
+  },
+  "statements": [
+    {
+      "id": "s1",
+      "spo": [
+        "o_mv",
+        "menjelaskan_arti",
+        "o_mengambil"
+      ]
+    },
+    {
+      "id": "s2",
+      "spo": [
+        "o_mengambil",
+        "berarti",
+        "memindahkan_sesuatu_dari_tempat_semula_ke_tempat_lain"
+      ]
+    },
+    {
+      "id": "s3",
+      "spo": [
+        "o_mengambil",
+        "mengakibatkan",
+        "membawa_sesuatu_ke_dalam_kekuasaan_pelaku_secara_nyata"
+      ]
+    },
+    {
+      "id": "s4",
+      "spo": [
+        "o_mengambil",
+        "mengakibatkan",
+        "barang_berada_diluar_kekuasaan_pemiliknya"
+      ]
+    },
+    {
+      "id": "s5",
+      "spo": [
+        "o_barang_def",
+        "dimaksud_dengan",
+        "segala_sesuatu_yang_mempunyai_nilai_ekonomis_dalam_kehidupan_masyarakat_baik_yang_berwujud_maupun_tidak_berwujud"
+      ]
+    },
+    {
+      "id": "s6",
+      "spo": [
+        "o_hp",
+        "berjumlah",
+        1
+      ]
+    },
+    {
+      "id": "s7",
+      "spo": [
+        "o_hp",
+        "bernomor_imei",
+        "o_imei"
+      ]
+    },
+    {
+      "id": "s8",
+      "spo": [
+        "o_terdakwa",
+        "mengambil",
+        "o_hp"
+      ]
+    },
+    {
+      "id": "s9",
+      "spo": [
+        "s8",
+        "pada_waktu",
+        "o_waktu"
+      ]
+    },
+    {
+      "id": "s10",
+      "spo": [
+        "s8",
+        "dari",
+        "o_rumah_medi"
+      ]
+    },
+    {
+      "id": "s11",
+      "spo": [
+        "o_rumah_medi",
+        "beralamat_di",
+        "o_alamat_medi"
+      ]
+    },
+    {
+      "id": "s12",
+      "spo": [
+        "g1",
+        "terungkap_fakta_berdasarkan",
+        "g2"
+      ]
+    },
+    {
+      "id": "s13",
+      "spo": [
+        "o_court",
+        "berpendapat_bahwa",
+        "s8"
+      ]
+    },
+    {
+      "id": "s14",
+      "spo": [
+        "o_element_mengambil",
+        "berstatus",
+        "o_terbukti"
+      ]
+    },
+    {
+      "id": "s15",
+      "spo": [
+        "s14",
+        "dinyatakan_oleh",
+        "o_court"
+      ]
+    },
+    {
+      "id": "s16",
+      "spo": [
+        "s14",
+        "berdasarkan",
+        "s12"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "operator": "AND",
+      "members": [
+        "s8",
+        "s9",
+        "s10",
+        "s11"
+      ]
+    },
+    {
+      "id": "g2",
+      "operator": "AND",
+      "members": [
+        "o_saksi",
+        "o_terdakwa"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+"""Explicit CLI operations for packet checks, translation, and reconstruction."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+from .gemini import DEFAULT_REQUEST_TIMEOUT, DEFAULT_TEMPERATURE
+from .network import failure_hint
+from .packets import check_manifest, check_packet
+from .pipeline import execute
+from .prompts import PROMPT_STYLES
+from .schema import InputError, read_json, validate
+
+
+def main(argv: list[str] | None = None) -> int:
+    """Parse one explicit operation and return a machine-usable success/failure code."""
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+    parser = argparse.ArgumentParser(
+        description="Explicit judicial reasoning → SPO → source-free reconstruction"
+    )
+    commands = parser.add_subparsers(dest="command", required=True)
+    checker = commands.add_parser("validate", help="Structural checks only")
+    checker.add_argument("file", type=Path)
+
+    packet_checker = commands.add_parser(
+        "check-packets",
+        help="Verify source hashes, exact line/column slices, and manifest consistency",
+    )
+    selection = packet_checker.add_mutually_exclusive_group()
+    selection.add_argument("--manifest", type=Path)
+    selection.add_argument("--packet", type=Path)
+    packet_checker.add_argument("--project-root", type=Path, default=Path("."))
+
+    runner = commands.add_parser(
+        "run", help="Translate one packet, validate, then verbalize"
+    )
+    runner.add_argument("--packet", type=Path, required=True)
+    runner.add_argument(
+        "--representation",
+        type=Path,
+        help="Required supplied representation for fixture runs",
+    )
+    runner.add_argument("--translator-model")
+    runner.add_argument(
+        "--prompt-style",
+        choices=PROMPT_STYLES,
+        default="few-shot",
+        help="Translator demonstrations; default few-shot",
+    )
+    runner.add_argument(
+        "--output-mode",
+        choices=("schema", "json"),
+        default="schema",
+        help="Constrained schema output or explicit legacy JSON mode; default schema",
+    )
+    runner.add_argument(
+        "--reference-corrections",
+        type=int,
+        choices=(0, 1, 2),
+        default=2,
+        help="Maximum logged reference correction calls after invalid model translation; default 2; use 0 for first-pass-only runs",
+    )
+
+    verbalizer = commands.add_parser(
+        "verbalize", help="Verbalize a supplied representation without translation"
+    )
+    verbalizer.add_argument("--representation", type=Path, required=True)
+
+    for command in (runner, verbalizer):
+        command.add_argument("--provider", choices=("fixture", "gemini"), required=True)
+        command.add_argument(
+            "--env-file",
+            type=Path,
+            help="Load this env file explicitly; never auto-discovered",
+        )
+        command.add_argument("--verbalizer-model")
+        command.add_argument(
+            "--request-timeout",
+            type=float,
+            default=DEFAULT_REQUEST_TIMEOUT,
+            help="Timeout per API attempt in seconds; default 90, maximum 120",
+        )
+        command.add_argument(
+            "--temperature",
+            type=float,
+            default=DEFAULT_TEMPERATURE,
+            help="Sampling temperature for all model stages; default 1.0, range 0–2",
+        )
+        command.add_argument(
+            "--output-dir",
+            type=Path,
+            default=Path("runs/development"),
+            help="Experiment directory for a new timestamped run; default runs/development",
+        )
+    args = parser.parse_args(argv)
+    try:
+        if args.command == "check-packets":
+            if args.packet:
+                report = check_packet(read_json(args.packet), args.project_root)
+            else:
+                manifest = (
+                    args.manifest
+                    or args.project_root / "data" / "selection_manifest.json"
+                )
+                report = check_manifest(read_json(manifest), args.project_root)
+            print(json.dumps(report, ensure_ascii=False, indent=2))
+            return 0 if report["valid"] else 2
+        if args.command == "validate":
+            try:
+                report = validate(read_json(args.file))
+            except InputError as exc:
+                report = {
+                    "valid": False,
+                    "schema_version": "0.1",
+                    "errors": [{"path": "$", "code": str(exc)}],
+                    "meaning_assessed": False,
+                }
+            print(json.dumps(report, ensure_ascii=False, indent=2))
+            return 0 if report["valid"] else 2
+        result = execute(
+            provider=args.provider,
+            output_dir=args.output_dir,
+            packet_file=getattr(args, "packet", None),
+            representation_file=args.representation,
+            env_file=args.env_file,
+            translator_model=getattr(args, "translator_model", None),
+            verbalizer_model=args.verbalizer_model,
+            verbalize_only=args.command == "verbalize",
+            request_timeout=args.request_timeout,
+            prompt_style=getattr(args, "prompt_style", "few-shot"),
+            output_mode=getattr(args, "output_mode", "schema"),
+            temperature=args.temperature,
+            reference_corrections=getattr(args, "reference_corrections", 0),
+        )
+        summary = {"status": result.status, "output_dir": str(result.output_dir)}
+        if getattr(result, "translation_outcome", None):
+            summary["translation_outcome"] = result.translation_outcome
+        if getattr(result, "failure_category", None):
+            summary.update(category=result.failure_category, hint=result.failure_hint)
+        print(json.dumps(summary, ensure_ascii=False, indent=2))
+        return result.exit_code
+    except InputError as exc:
+        print(
+            json.dumps(
+                {
+                    "status": "failed",
+                    "category": str(exc),
+                    "hint": failure_hint(str(exc)),
+                }
+            )
+        )
+        return 2
+    except (OSError, UnicodeError, ValueError, TypeError):
+        print(json.dumps({"status": "failed", "category": "io_or_processing_failure"}))
+        return 2
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

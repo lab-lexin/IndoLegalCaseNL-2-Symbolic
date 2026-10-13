@@ -1,0 +1,509 @@
+"""One packet per run, with inspectable boundaries and retained failed outputs."""
+
+from __future__ import annotations
+
+import hashlib
+import json
+from dataclasses import dataclass
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
+from uuid import uuid4
+
+from .gemini import (
+    DEFAULT_REQUEST_TIMEOUT,
+    DEFAULT_TEMPERATURE,
+    MAX_ATTEMPTS,
+    CompletionFailure,
+    Gemini,
+    build_request,
+    encode_request,
+    load_settings,
+    validate_request_timeout,
+    validate_temperature,
+)
+from .network import failure_hint
+from .prompts import (
+    PROMPT_STYLES,
+    REFERENCE_CORRECTION_PROMPT_VERSION,
+    TRANSLATOR_PROMPT_VERSION,
+    VERBALIZER_PROMPT_VERSION,
+    CompiledPrompt,
+    compile_reference_correction,
+    compile_translator,
+    compile_verbalizer,
+    fixture_rendering,
+    translator_input,
+    verbalizer_input,
+)
+from .schema import InputError, parse_json, read_json, validate
+
+
+def write_json(path: Path, value: Any, *, allow_nan: bool = False) -> None:
+    path.write_text(
+        json.dumps(value, ensure_ascii=False, indent=2, allow_nan=allow_nan) + "\n",
+        encoding="utf-8",
+    )
+
+
+def reference_only(report: dict[str, Any]) -> bool:
+    """Only reference errors are eligible for the narrowly scoped correction stage."""
+    return bool(report["errors"]) and all(
+        error["code"]
+        in {"undeclared_reference", "expected_statement_or_group_reference"}
+        for error in report["errors"]
+    )
+
+
+def correction_preservation(
+    previous: dict[str, Any], corrected: dict[str, Any], report: dict[str, Any]
+) -> dict[str, Any]:
+    """Prevent reference repair from deleting records or rewriting unaffected content.
+
+    Called only for well-shaped cores. This is an editing boundary, not a meaning check.
+    """
+    editable = {error["record_id"] for error in report["errors"]}
+    errors = []
+    for identifier, label in previous["objects"].items():
+        if corrected["objects"].get(identifier) != label:
+            errors.append(
+                {"code": "removed_or_changed_object", "record_id": identifier}
+            )
+    for container in ("statements", "groups"):
+        new_records = {record["id"]: record for record in corrected[container]}
+        for record in previous[container]:
+            identifier = record["id"]
+            if identifier not in new_records:
+                errors.append({"code": "removed_record", "record_id": identifier})
+            elif identifier not in editable and record != new_records[identifier]:
+                errors.append(
+                    {"code": "changed_unaffected_record", "record_id": identifier}
+                )
+    return {"valid": not errors, "errors": errors, "meaning_assessed": False}
+
+
+@dataclass(frozen=True)
+class RunResult:
+    status: str
+    output_dir: Path
+    exit_code: int
+    failure_category: str | None = None
+    failure_hint: str | None = None
+    translation_outcome: str | None = None
+
+
+REVIEW = """# Manual comparison (pending)
+
+No semantic score has been assigned. Structural validity is not semantic fidelity.
+For fixture runs, the output is deterministic notation and no model was called.
+
+Compare the packet (if present), representation, and reconstruction independently.
+Record source passage ID, relevant statement/group IDs, observed difference, and correction.
+
+| Check | Finding | Source / SPO IDs |
+| --- | --- | --- |
+| Explicit content omitted | Pending | |
+| Unsupported content added | Pending | |
+| Labels and referents | Pending | |
+| Attribution / negation / modality / quantities | Pending | |
+| AND / OR and scope | Pending | |
+| Conclusions and their stated grounds | Pending | |
+| Information lost by reconstruction | Pending | |
+
+Reviewer:
+Date:
+Changes proposed (do not overwrite the retained original run):
+"""
+
+
+def execute(
+    *,
+    provider: str,
+    output_dir: Path,
+    packet_file: Path | None = None,
+    representation_file: Path | None = None,
+    env_file: Path | None = None,
+    translator_model: str | None = None,
+    verbalizer_model: str | None = None,
+    verbalize_only: bool = False,
+    request_timeout: float = DEFAULT_REQUEST_TIMEOUT,
+    prompt_style: str = "few-shot",
+    output_mode: str = "schema",
+    temperature: float = DEFAULT_TEMPERATURE,
+    reference_corrections: int = 2,
+) -> RunResult:
+    """Process one packet/core, retain each boundary, and stop on invalid translation."""
+    if provider not in ("fixture", "gemini"):
+        raise InputError("unknown_provider")
+    validate_request_timeout(request_timeout)
+    validate_temperature(temperature)
+    if type(reference_corrections) is not int or reference_corrections not in (0, 1, 2):
+        raise InputError("invalid_reference_corrections")
+    if prompt_style not in PROMPT_STYLES:
+        raise InputError("invalid_prompt_style")
+    if output_mode not in ("schema", "json"):
+        raise InputError("invalid_output_mode")
+    run_id = (
+        datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "_" + uuid4().hex[:8]
+    )
+    directory = output_dir.resolve() / run_id
+    directory.mkdir(parents=True, exist_ok=False)
+    metadata: dict[str, Any] = {
+        "run_id": run_id,
+        "schema_version": "0.1",
+        "provider": provider,
+        "mode": "verbalize" if verbalize_only else "translate_then_verbalize",
+        "started_at": datetime.now(timezone.utc).isoformat(),
+        "status": "running",
+        "stage": "input",
+        "model_translation": False,
+        "semantic_fidelity_assessed": False,
+        "reconstruction_kind": "deterministic_spo_rendering"
+        if provider == "fixture"
+        else "model_reconstruction",
+        "prompt_versions": {
+            "translator": TRANSLATOR_PROMPT_VERSION,
+            "verbalizer": VERBALIZER_PROMPT_VERSION,
+            "reference_correction": REFERENCE_CORRECTION_PROMPT_VERSION,
+        },
+        "provider_settings": {
+            "request_timeout_seconds": request_timeout,
+            "max_attempts": MAX_ATTEMPTS,
+            "temperature": temperature,
+        },
+        "translator_options": None
+        if verbalize_only
+        else {
+            "prompt_style": prompt_style,
+            "output_mode": output_mode,
+            "reference_corrections": reference_corrections,
+        },
+        "translation_outcome": None,
+        "validation": {
+            "initial_valid": None,
+            "correction_attempted": False,
+            "corrected_valid": None,
+            "accepted_representation": None,
+        },
+        "prompts": {},
+        "stages": {},
+        "corrections": [],
+    }
+    write_json(directory / "run.json", metadata)
+    (directory / "human_review.md").write_text(REVIEW, encoding="utf-8")
+    client = None
+    settings = None
+
+    def save_prompt(
+        stage: str, prompt: CompiledPrompt, mode: str
+    ) -> dict[str, Any] | None:
+        # Keep actual role text separately; the combined file is for human inspection.
+        (directory / f"{stage}_system.txt").write_bytes(
+            prompt.instructions.encode("utf-8")
+        )
+        (directory / f"{stage}_user.txt").write_bytes(
+            prompt.user_payload.encode("utf-8")
+        )
+        (directory / f"{stage}_prompt.txt").write_bytes(
+            prompt.readable().encode("utf-8")
+        )
+        body = (
+            build_request(
+                prompt.instructions,
+                prompt.user_payload,
+                output_mode=mode,
+                temperature=temperature,
+            )
+            if provider == "gemini"
+            else None
+        )
+        request_bytes = encode_request(body) if body is not None else None
+        if request_bytes is not None:
+            (directory / f"{stage}_request.json").write_bytes(request_bytes)
+        metadata["prompts"][stage] = {
+            **prompt.metadata(),
+            "generation_config": body["generationConfig"] if body is not None else None,
+            "request_sha256": hashlib.sha256(request_bytes).hexdigest()
+            if request_bytes is not None
+            else None,
+        }
+        write_json(directory / "run.json", metadata)
+        return body
+
+    def completion(stage: str, body: dict[str, Any]) -> str:
+        nonlocal client, settings
+        metadata["stage"] = stage
+        if stage == "translator":
+            metadata["model_translation"] = True
+        write_json(directory / "run.json", metadata)
+        try:
+            if client is None:
+                settings = load_settings(env_file, translator_model, verbalizer_model)
+                if settings.verbalizer_model is None or (
+                    not verbalize_only and settings.translator_model is None
+                ):
+                    raise InputError("missing_model")
+                metadata["requested_models"] = {
+                    "translator": None if verbalize_only else settings.translator_model,
+                    "verbalizer": settings.verbalizer_model,
+                }
+                client = Gemini(settings, timeout=request_timeout)
+                write_json(directory / "run.json", metadata)
+            model = (
+                settings.verbalizer_model
+                if stage == "verbalizer"
+                else settings.translator_model
+            )
+            result = client.complete(body, model)
+        except CompletionFailure as exc:
+            metadata["stages"][stage] = {
+                **metadata["prompts"][stage],
+                **exc.diagnostic(),
+            }
+            write_json(directory / f"{stage}_metadata.json", metadata["stages"][stage])
+            if exc.text is not None:
+                (directory / f"{stage}_raw.txt").write_bytes(exc.text.encode("utf-8"))
+            raise
+        metadata["stages"][stage] = {**metadata["prompts"][stage], **result.metadata}
+        write_json(directory / f"{stage}_metadata.json", metadata["stages"][stage])
+        (directory / f"{stage}_raw.txt").write_bytes(result.text.encode("utf-8"))
+        return result.text
+
+    def checked_representation(
+        raw: str, *, prefix: str = ""
+    ) -> tuple[Any, dict[str, Any]]:
+        """Retain each attempt separately; the caller decides eligibility and acceptance."""
+        metadata["stage"] = prefix + "validation"
+        try:
+            value = parse_json(raw)
+        except InputError as exc:
+            write_json(
+                directory / f"{prefix}validation.json",
+                {
+                    "valid": False,
+                    "schema_version": "0.1",
+                    "errors": [{"path": "$", "code": str(exc)}],
+                    "meaning_assessed": False,
+                },
+            )
+            metadata["validation"]["corrected_valid" if prefix else "initial_valid"] = (
+                False
+            )
+            metadata["translation_outcome"] = (
+                "invalid_after_reference_correction"
+                if prefix
+                else "invalid_initial_representation"
+            )
+            raise InputError("invalid_representation_json") from None
+        report = validate(value)
+        # Invalid numeric outputs are retained as parsed, never silently repaired.
+        write_json(directory / f"{prefix}representation.json", value, allow_nan=True)
+        write_json(directory / f"{prefix}validation.json", report)
+        metadata["validation"]["corrected_valid" if prefix else "initial_valid"] = (
+            report["valid"]
+        )
+        write_json(directory / "run.json", metadata)
+        return value, report
+
+    try:
+        if verbalize_only:
+            if representation_file is None:
+                raise InputError("representation_required")
+            raw_representation = representation_file.read_text(encoding="utf-8-sig")
+            (directory / "representation_input_raw.txt").write_text(
+                raw_representation, encoding="utf-8"
+            )
+        else:
+            if packet_file is None:
+                raise InputError("packet_required")
+            packet = read_json(packet_file)
+            write_json(directory / "packet.json", packet)
+            selected = translator_input(packet)
+            write_json(directory / "translator_input.json", selected)
+            translation_prompt = compile_translator(selected, style=prompt_style)
+            translation_request = save_prompt(
+                "translator", translation_prompt, output_mode
+            )
+
+        if not verbalize_only:
+            if provider == "fixture":
+                if representation_file is None:
+                    raise InputError("fixture_representation_required")
+                raw_representation = representation_file.read_text(encoding="utf-8-sig")
+                (directory / "translator_raw.txt").write_text(
+                    raw_representation, encoding="utf-8"
+                )
+                metadata["stages"]["translator"] = {
+                    **metadata["prompts"]["translator"],
+                    "provider": "fixture",
+                    "model_called": False,
+                    "origin": "supplied_representation_file",
+                }
+                write_json(
+                    directory / "translator_metadata.json",
+                    metadata["stages"]["translator"],
+                )
+            else:
+                raw_representation = completion("translator", translation_request)
+
+        representation, report = checked_representation(raw_representation)
+        accepted_file = "representation.json"
+        if report["valid"]:
+            metadata["translation_outcome"] = (
+                "supplied_core_valid"
+                if verbalize_only
+                else "supplied_fixture_valid"
+                if provider == "fixture"
+                else "first_pass_valid"
+            )
+        else:
+            metadata["translation_outcome"] = "invalid_initial_representation"
+            if (
+                provider != "gemini"
+                or verbalize_only
+                or not reference_corrections
+                or not reference_only(report)
+            ):
+                raise InputError("invalid_representation")
+            current_raw = raw_representation
+            for attempt in range(1, reference_corrections + 1):
+                stage = (
+                    "reference_correction"
+                    if attempt == 1
+                    else f"reference_correction_{attempt}"
+                )
+                correction_prompt = compile_reference_correction(
+                    selected, current_raw, report
+                )
+                correction_request = save_prompt(stage, correction_prompt, output_mode)
+                metadata["validation"]["correction_attempted"] = True
+                metadata["translation_outcome"] = "reference_correction_incomplete"
+                attempt_metadata = {
+                    "attempt": attempt,
+                    "stage": stage,
+                    "valid": None,
+                    "error_count": None,
+                    "preservation_valid": None,
+                }
+                metadata["corrections"].append(attempt_metadata)
+                corrected_raw = completion(stage, correction_request)
+                try:
+                    corrected, corrected_report = checked_representation(
+                        corrected_raw, prefix=stage + "_"
+                    )
+                except InputError:
+                    attempt_metadata.update(valid=False, error_count=1)
+                    raise
+                attempt_metadata.update(
+                    valid=corrected_report["valid"],
+                    error_count=len(corrected_report["errors"]),
+                )
+                if (
+                    representation["statements"]
+                    and not corrected.get("statements")
+                    and corrected_report["valid"]
+                ):
+                    metadata["translation_outcome"] = (
+                        "rejected_empty_reference_correction"
+                    )
+                    raise InputError("empty_reference_correction")
+                # Malformed shapes/cycles are outside the reference repair contract.
+                if not corrected_report["valid"] and not reference_only(
+                    corrected_report
+                ):
+                    metadata["translation_outcome"] = (
+                        "invalid_after_reference_correction"
+                    )
+                    raise InputError("invalid_representation")
+                preservation = correction_preservation(
+                    representation, corrected, report
+                )
+                write_json(directory / f"{stage}_preservation.json", preservation)
+                attempt_metadata["preservation_valid"] = preservation["valid"]
+                if not preservation["valid"]:
+                    metadata["stage"] = stage + "_preservation"
+                    metadata["translation_outcome"] = (
+                        "rejected_changed_reference_correction"
+                    )
+                    raise InputError("correction_changed_unaffected_content")
+                if corrected_report["valid"]:
+                    representation = corrected
+                    accepted_file = f"{stage}_representation.json"
+                    metadata["translation_outcome"] = "valid_after_reference_correction"
+                    break
+                metadata["translation_outcome"] = "invalid_after_reference_correction"
+                if attempt == reference_corrections:
+                    raise InputError("invalid_representation")
+                # Next attempt sees the latest output and freshly recomputed errors.
+                representation, report, current_raw = (
+                    corrected,
+                    corrected_report,
+                    corrected_raw,
+                )
+        metadata["validation"]["accepted_representation"] = accepted_file
+        write_json(directory / "run.json", metadata)
+        core = verbalizer_input(representation)
+        write_json(directory / "verbalizer_input.json", core)
+        reconstruction_prompt = compile_verbalizer(core)
+        reconstruction_request = save_prompt(
+            "verbalizer", reconstruction_prompt, "text"
+        )
+        if provider == "fixture":
+            reconstruction = fixture_rendering(core)
+            metadata["stages"]["verbalizer"] = {
+                **metadata["prompts"]["verbalizer"],
+                "provider": "fixture",
+                "model_called": False,
+                "origin": "deterministic_spo_rendering",
+            }
+            write_json(
+                directory / "verbalizer_metadata.json", metadata["stages"]["verbalizer"]
+            )
+            (directory / "verbalizer_raw.txt").write_text(
+                reconstruction, encoding="utf-8"
+            )
+        else:
+            reconstruction = completion("verbalizer", reconstruction_request)
+        (directory / "reconstruction.txt").write_bytes(reconstruction.encode("utf-8"))
+        metadata["status"] = (
+            "completed_fixture" if provider == "fixture" else "completed"
+        )
+        metadata["stage"] = "complete"
+        exit_code = 0
+    except (
+        InputError,
+        CompletionFailure,
+        OSError,
+        UnicodeError,
+        ValueError,
+        TypeError,
+        RecursionError,
+    ) as exc:
+        if isinstance(exc, CompletionFailure):
+            diagnostic = exc.diagnostic()
+        elif isinstance(exc, InputError):
+            diagnostic = {"category": str(exc)}
+        else:
+            # Never include external exception messages, file contents, or credentials.
+            diagnostic = {
+                "category": "io_or_processing_failure",
+                "exception_type": type(exc).__name__,
+            }
+        metadata["status"] = "failed"
+        metadata["failure"] = diagnostic
+        write_json(
+            directory / "failure.json", {"stage": metadata["stage"], **diagnostic}
+        )
+        exit_code = 2
+    metadata["finished_at"] = datetime.now(timezone.utc).isoformat()
+    write_json(directory / "run.json", metadata)
+    failure = metadata.get("failure", {})
+    category = failure.get("category")
+    return RunResult(
+        metadata["status"],
+        directory,
+        exit_code,
+        category,
+        failure_hint(category) if category else None,
+        metadata["translation_outcome"],
+    )

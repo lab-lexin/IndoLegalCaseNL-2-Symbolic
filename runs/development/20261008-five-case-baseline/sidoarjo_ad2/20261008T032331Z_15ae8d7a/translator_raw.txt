@@ -1,0 +1,190 @@
+{
+  "objects": {
+    "o_unsur_2": "unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+    "o_terdakwa": "terdakwa",
+    "o_hari": "Jumat",
+    "o_tanggal": "20 Januari 2017",
+    "o_waktu": "sekitar pukul 12.30 WIB",
+    "o_tempat": "Masjid Baiturrahman Desa Jati RT 03 RW 01 Kec Kab Sidoarjo",
+    "o_teras": "teras masjid",
+    "o_kotak_amal": "kotak amal",
+    "o_kondisi_kotak": "terbuka dan tidak terkunci",
+    "o_suasana": "sepi",
+    "o_niat": "niat mengambil uang di dalam kotak amal",
+    "o_uang": "uang",
+    "o_saku": "saku baju yang dipakainya",
+    "o_perbuatan": "memasukkan uang ke dalam saku bajunya",
+    "o_takmir": "takmir Masjid Baiturrahman",
+    "o_penggeledahan": "penggeledahan baju terdakwa",
+    "o_barang_bukti": "uang tunai",
+    "o_jumlah_uang": "Rp 508.000 (lima ratus delapan ribu rupiah)",
+    "o_status_terpenuhi": "terpenuhi"
+  },
+  "statements": [
+    {
+      "id": "s1",
+      "spo": [
+        "o_hari",
+        "bertepatan_tanggal",
+        "o_tanggal"
+      ]
+    },
+    {
+      "id": "s2",
+      "spo": [
+        "s1",
+        "pada_pukul",
+        "o_waktu"
+      ]
+    },
+    {
+      "id": "s3",
+      "spo": [
+        "o_terdakwa",
+        "berada_di",
+        "o_tempat"
+      ]
+    },
+    {
+      "id": "s4",
+      "spo": [
+        "s3",
+        "terjadi_pada",
+        "s2"
+      ]
+    },
+    {
+      "id": "s5",
+      "spo": [
+        "o_terdakwa",
+        "melihat",
+        "o_kotak_amal"
+      ]
+    },
+    {
+      "id": "s6",
+      "spo": [
+        "o_kotak_amal",
+        "disimpan_di",
+        "o_teras"
+      ]
+    },
+    {
+      "id": "s7",
+      "spo": [
+        "o_kotak_amal",
+        "berkondisi",
+        "o_kondisi_kotak"
+      ]
+    },
+    {
+      "id": "s8",
+      "spo": [
+        "o_suasana",
+        "berstatus",
+        "sepi"
+      ]
+    },
+    {
+      "id": "s9",
+      "spo": [
+        "o_niat",
+        "timbul_pada",
+        "o_terdakwa"
+      ]
+    },
+    {
+      "id": "s10",
+      "spo": [
+        "o_terdakwa",
+        "memasukkan",
+        "o_uang"
+      ]
+    },
+    {
+      "id": "s11",
+      "spo": [
+        "o_uang",
+        "berasal_dari",
+        "o_kotak_amal"
+      ]
+    },
+    {
+      "id": "s12",
+      "spo": [
+        "o_s10",
+        "ke_dalam",
+        "o_saku"
+      ]
+    },
+    {
+      "id": "s13",
+      "spo": [
+        "o_perbuatan",
+        "diketahui_oleh",
+        "o_takmir"
+      ]
+    },
+    {
+      "id": "s14",
+      "spo": [
+        "o_takmir",
+        "melakukan",
+        "o_penggeledahan"
+      ]
+    },
+    {
+      "id": "s15",
+      "spo": [
+        "o_penggeledahan",
+        "menemukan",
+        "o_barang_bukti"
+      ]
+    },
+    {
+      "id": "s16",
+      "spo": [
+        "o_barang_bukti",
+        "berjumlah",
+        "o_jumlah_uang"
+      ]
+    },
+    {
+      "id": "s17",
+      "spo": [
+        "o_unsur_2",
+        "berstatus",
+        "o_status_terpenuhi"
+      ]
+    },
+    {
+      "id": "s18",
+      "spo": [
+        "o_unsur_2",
+        "berdasarkan",
+        "g1"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "operator": "AND",
+      "members": [
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s16"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+# Synthetic demonstrations
+
+## Example 1: synthetic_intention_and_negative_timing_v1
+
+### Input
+
+```json
+{
+  "passages": [
+    {
+      "id": "example_p1",
+      "text": "Rina bermaksud menjual tiga buku. Buku-buku itu belum dijual ketika Rina ditangkap."
+    }
+  ],
+  "context": []
+}
+```
+
+### Output
+
+```json
+{
+  "objects": {
+    "o_rina": "Rina",
+    "o_books": "buku-buku",
+    "o_arrest": "penangkapan"
+  },
+  "statements": [
+    {
+      "id": "s1",
+      "spo": [
+        "o_rina",
+        "bermaksud_menjual",
+        "o_books"
+      ]
+    },
+    {
+      "id": "s2",
+      "spo": [
+        "o_books",
+        "berjumlah",
+        3
+      ]
+    },
+    {
+      "id": "s3",
+      "spo": [
+        "o_arrest",
+        "yang_ditangkap",
+        "o_rina"
+      ]
+    },
+    {
+      "id": "s4",
+      "spo": [
+        "o_books",
+        "belum_dijual_ketika",
+        "o_arrest"
+      ]
+    }
+  ],
+  "groups": []
+}
+```
+
+## Example 2: synthetic_attributed_conclusion_and_grounds_v1
+
+### Input
+
+```json
+{
+  "passages": [
+    {
+      "id": "example_p2",
+      "text": "Kotak telah berpindah dari rak ke meja. Majelis hakim menyatakan unsur A terpenuhi berdasarkan perpindahan itu."
+    }
+  ],
+  "context": []
+}
+```
+
+### Output
+
+```json
+{
+  "objects": {
+    "o_box": "kotak",
+    "o_shelf": "rak",
+    "o_desk": "meja",
+    "o_court": "majelis hakim",
+    "o_element": "unsur A",
+    "o_fulfilled": "terpenuhi"
+  },
+  "statements": [
+    {
+      "id": "s1",
+      "spo": [
+        "o_box",
+        "telah_berpindah",
+        null
+      ]
+    },
+    {
+      "id": "s2",
+      "spo": [
+        "s1",
+        "dari",
+        "o_shelf"
+      ]
+    },
+    {
+      "id": "s3",
+      "spo": [
+        "s1",
+        "ke",
+        "o_desk"
+      ]
+    },
+    {
+      "id": "s4",
+      "spo": [
+        "o_element",
+        "berstatus",
+        "o_fulfilled"
+      ]
+    },
+    {
+      "id": "s5",
+      "spo": [
+        "s4",
+        "dinyatakan_oleh",
+        "o_court"
+      ]
+    },
+    {
+      "id": "s6",
+      "spo": [
+        "s4",
+        "berdasarkan",
+        "g1"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "operator": "AND",
+      "members": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    }
+  ]
+}
+```
+
+# Target packet
+
+```json
+{
+  "passages": [
+    {
+      "id": "p123",
+      "text": "ad 2 mengambil sesuatu barang"
+    },
+    {
+      "id": "p124",
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi keterangan terdakwa serta dihubungkan dengan barang bukti di persidangan diperoleh fakta fakta hukum yaitu terdakwa pada hari sabtu tanggal 25 juli 2015 terdakwa telah mengambil barang berupa 1 satu unit mobil taksi merek toyota avanza warna putih tahun 2014 nopol ad 1060 ea milik pt solo sentral taxi di pinggir jalan kp cucukan rt 02 rw 04 kel wirogunan kec kartasura kab sukoharjo"
+    },
+    {
+      "id": "p125",
+      "text": "menimbang bahwa terdakwa melakukan perbuatannya dengan cara pada saat saksi andi susilo sebagai pengemudi taksi meninggalkan mobil taksi dalam keadaan mesin mobil menyala untuk makan di sebuah hik di pinggir jalan kp cucukan rt 02 rw 04 kel wirogunan kec kartasura kab sukoharjo terdakwa langsung mengendarai mobil taksi tersebut dan membawanya ke arah kp bonoloyo kota surakarta untuk diserahkan kepada didik dpo dan hengki dpo yang selanjutnya dijual oleh didik dan hengki kepada seorang pembeli dengan harga rp 22 000 000 00 dua puluh dua juta rupiah"
+    },
+    {
+      "id": "p126",
+      "text": "menimbang bahwa berdasarkan uraian tersebut di atas majelis hakim berpendapat bahwa dengan demikian unsur ini telah terpenuhi"
+    }
+  ],
+  "context": []
+}
+```

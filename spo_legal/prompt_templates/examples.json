@@ -1,0 +1,60 @@
+[
+  {
+    "id": "synthetic_intention_and_negative_timing_v1",
+    "input": {
+      "passages": [
+        {
+          "id": "example_p1",
+          "text": "Rina bermaksud menjual tiga buku. Buku-buku itu belum dijual ketika Rina ditangkap."
+        }
+      ],
+      "context": []
+    },
+    "output": {
+      "objects": {
+        "o_rina": "Rina",
+        "o_books": "buku-buku",
+        "o_arrest": "penangkapan"
+      },
+      "statements": [
+        {"id": "s1", "spo": ["o_rina", "bermaksud_menjual", "o_books"]},
+        {"id": "s2", "spo": ["o_books", "berjumlah", 3]},
+        {"id": "s3", "spo": ["o_arrest", "yang_ditangkap", "o_rina"]},
+        {"id": "s4", "spo": ["o_books", "belum_dijual_ketika", "o_arrest"]}
+      ],
+      "groups": []
+    }
+  },
+  {
+    "id": "synthetic_attributed_conclusion_and_grounds_v2",
+    "input": {
+      "passages": [
+        {
+          "id": "example_p2",
+          "text": "Kotak telah berpindah dari rak ke meja. Majelis hakim menyatakan unsur A terpenuhi berdasarkan perpindahan itu."
+        }
+      ],
+      "context": []
+    },
+    "output": {
+      "objects": {
+        "o_box": "kotak",
+        "o_shelf": "rak",
+        "o_desk": "meja",
+        "o_court": "majelis hakim",
+        "o_element": "unsur A"
+      },
+      "statements": [
+        {"id": "s1", "spo": ["o_box", "telah_berpindah", null]},
+        {"id": "s2", "spo": ["s1", "dari", "o_shelf"]},
+        {"id": "s3", "spo": ["s1", "ke", "o_desk"]},
+        {"id": "s4", "spo": ["o_element", "terpenuhi", null]},
+        {"id": "s5", "spo": ["s4", "dinyatakan_oleh", "o_court"]},
+        {"id": "s6", "spo": ["s4", "berdasarkan", "g1"]}
+      ],
+      "groups": [
+        {"id": "g1", "operator": "AND", "members": ["s1", "s2", "s3"]}
+      ]
+    }
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "valid": false,
+  "schema_version": "0.1",
+  "errors": [
+    {
+      "path": "$.statements[7].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s8",
+      "reference": "sepi",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.statements[11].spo[0]",
+      "code": "undeclared_reference",
+      "record_id": "s12",
+      "reference": "o_s10",
+      "expected": "declared_id"
+    }
+  ],
+  "counts": {
+    "objects": 19,
+    "statements": 18,
+    "groups": 1
+  },
+  "meaning_assessed": false
+}

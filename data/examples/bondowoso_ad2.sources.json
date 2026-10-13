@@ -1,0 +1,275 @@
+{
+  "packet_id": "bondowoso_ad2",
+  "status": "researcher_development_draft_not_gold",
+  "statement_sources": {
+    "s001": [
+      "p215"
+    ],
+    "s002": [
+      "p215"
+    ],
+    "s003": [
+      "p215"
+    ],
+    "s004": [
+      "p215"
+    ],
+    "s005": [
+      "p215"
+    ],
+    "s006": [
+      "p216"
+    ],
+    "s007": [
+      "p216"
+    ],
+    "s008": [
+      "p216"
+    ],
+    "s009": [
+      "p216"
+    ],
+    "s010": [
+      "p216"
+    ],
+    "s011": [
+      "p216"
+    ],
+    "s012": [
+      "p217"
+    ],
+    "s013": [
+      "p215"
+    ],
+    "s014": [
+      "p215"
+    ],
+    "s015": [
+      "p218"
+    ],
+    "s016": [
+      "p218"
+    ],
+    "s017": [
+      "p218",
+      "p221"
+    ],
+    "s018": [
+      "p218"
+    ],
+    "s019": [
+      "p218"
+    ],
+    "s020": [
+      "p218",
+      "p221"
+    ],
+    "s021": [
+      "p218"
+    ],
+    "s022": [
+      "p218"
+    ],
+    "s023": [
+      "p218"
+    ],
+    "s024": [
+      "p218"
+    ],
+    "s025": [
+      "p219"
+    ],
+    "s026": [
+      "p219"
+    ],
+    "s027": [
+      "p219"
+    ],
+    "s028": [
+      "p219"
+    ],
+    "s029": [
+      "p219"
+    ],
+    "s030": [
+      "p219",
+      "p221"
+    ],
+    "s031": [
+      "p219",
+      "p221"
+    ],
+    "s032": [
+      "p219",
+      "p221"
+    ],
+    "s033": [
+      "p219"
+    ],
+    "s034": [
+      "p219",
+      "p221"
+    ],
+    "s035": [
+      "p219",
+      "p221"
+    ],
+    "s036": [
+      "p219"
+    ],
+    "s037": [
+      "p219"
+    ],
+    "s038": [
+      "p220"
+    ],
+    "s039": [
+      "p220"
+    ],
+    "s040": [
+      "p220"
+    ],
+    "s041": [
+      "p220"
+    ],
+    "s042": [
+      "p220"
+    ],
+    "s043": [
+      "p220"
+    ],
+    "s044": [
+      "p220"
+    ],
+    "s045": [
+      "p220"
+    ],
+    "s046": [
+      "p220"
+    ],
+    "s047": [
+      "p220"
+    ],
+    "s048": [
+      "p220"
+    ],
+    "s049": [
+      "p220"
+    ],
+    "s050": [
+      "p220"
+    ],
+    "s051": [
+      "p220"
+    ],
+    "s052": [
+      "p220"
+    ],
+    "s053": [
+      "p220"
+    ],
+    "s054": [
+      "p220"
+    ],
+    "s055": [
+      "p220"
+    ],
+    "s056": [
+      "p221"
+    ],
+    "s057": [
+      "p221"
+    ],
+    "s058": [
+      "p221"
+    ],
+    "s059": [
+      "p221"
+    ],
+    "s060": [
+      "p221"
+    ],
+    "s061": [
+      "p221"
+    ],
+    "s062": [
+      "p221"
+    ],
+    "s063": [
+      "p221"
+    ],
+    "s064": [
+      "p221"
+    ],
+    "s065": [
+      "p221"
+    ],
+    "s066": [
+      "p221"
+    ],
+    "s067": [
+      "p221"
+    ],
+    "s068": [
+      "p221"
+    ],
+    "s069": [
+      "p218"
+    ],
+    "s070": [
+      "p218"
+    ],
+    "s071": [
+      "p218"
+    ],
+    "s072": [
+      "p218"
+    ],
+    "s073": [
+      "p221",
+      "p222"
+    ],
+    "s074": [
+      "p221",
+      "p222"
+    ],
+    "s075": [
+      "p221"
+    ],
+    "s076": [
+      "p222"
+    ],
+    "s077": [
+      "p215"
+    ]
+  },
+  "group_sources": {
+    "g_definisi": [
+      "p215",
+      "p216",
+      "p217"
+    ],
+    "g_media": [
+      "p216"
+    ],
+    "g_fakta": [
+      "p218",
+      "p219",
+      "p220",
+      "p221"
+    ],
+    "g_alasan": [
+      "p221"
+    ]
+  },
+  "heading_source": "p214",
+  "review_notes": [
+    "No original PDF verification.",
+    "The raw witness-name sequence is retained together rather than guessing a segmentation.",
+    "The barang definition in p216 is awkward in normalized XML; its candidate interpretation needs review.",
+    "AND in g_alasan collects the conduct and explicit movement reason the court discusses, not necessary/sufficient statutory criteria.",
+    "The reported conclusion and its basis are translated, not derived by a legal engine.",
+    "The defendant stays terdakwa because this packet does not include a name context span.",
+    "All event and definition IDs are modeling choices; this is not a uniquely correct logical formalization."
+  ]
+}

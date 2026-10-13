@@ -1,0 +1,139 @@
+{
+  "version": "0.4",
+  "sha256": "907f8c10b28012cdeb0dd13b0b81e19814681959e1959048b993fe3f6f12c3c1",
+  "system_sha256": "9db6b96f484525f6aa5a646ee38944357fdc3132af9201e4d81639561f3f1686",
+  "user_sha256": "4d2bf9f510df18b78fb482e9471b435bdef2fddbbfe0d8c78db84bad5d9a2215",
+  "template_sha256": "9db6b96f484525f6aa5a646ee38944357fdc3132af9201e4d81639561f3f1686",
+  "prompt_style": "few-shot",
+  "example_ids": [
+    "synthetic_intention_and_negative_timing_v1",
+    "synthetic_attributed_conclusion_and_grounds_v1"
+  ],
+  "examples_sha256": "4e73e32ad6b1be30808e362be704e94d72d6d8def9996ad07ef13b097588fa3e",
+  "example_hashes": {
+    "synthetic_intention_and_negative_timing_v1": "eaeb523de204f6eb9b7788cdfb322317b88e32ff3e955d68cf47bafe41c19f0d",
+    "synthetic_attributed_conclusion_and_grounds_v1": "4bc2a540f7aa9bf08d5f6d46297ed6ff14cef2762dcd4944c86b943d402b3d45"
+  },
+  "generation_config": {
+    "temperature": 1.0,
+    "maxOutputTokens": 8192,
+    "responseFormat": {
+      "text": {
+        "mimeType": "APPLICATION_JSON",
+        "schema": {
+          "type": "object",
+          "required": [
+            "objects",
+            "statements",
+            "groups"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "objects": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "string"
+              }
+            },
+            "statements": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "spo"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "spo": {
+                    "type": "array",
+                    "minItems": 3,
+                    "maxItems": 3,
+                    "prefixItems": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "anyOf": [
+                          {
+                            "type": "string"
+                          },
+                          {
+                            "type": "number"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              }
+            },
+            "groups": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "operator",
+                  "members"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "operator": {
+                    "type": "string",
+                    "enum": [
+                      "AND",
+                      "OR"
+                    ]
+                  },
+                  "members": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "request_sha256": "60d8dd7596bb3da1d507930c0cfbea39f516733b21aa5cdc89f798e214edd9f9",
+  "provider": "gemini",
+  "requested_model": "gemini-3.5-flash-lite",
+  "response_mode": "schema",
+  "schema_constrained": true,
+  "request_timeout_seconds": 90,
+  "max_attempts": 2,
+  "returned_model_version": "gemini-3.5-flash-lite",
+  "finish_reason": "STOP",
+  "usage": {
+    "promptTokenCount": 2849,
+    "candidatesTokenCount": 1239,
+    "totalTokenCount": 4088
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "status": "received",
+      "http_status": 200,
+      "elapsed_seconds": 5.094
+    }
+  ]
+}

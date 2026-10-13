@@ -1,0 +1,202 @@
+# Synthetic demonstrations
+
+## Example 1: synthetic_intention_and_negative_timing_v1
+
+### Input
+
+```json
+{
+  "passages": [
+    {
+      "id": "example_p1",
+      "text": "Rina bermaksud menjual tiga buku. Buku-buku itu belum dijual ketika Rina ditangkap."
+    }
+  ],
+  "context": []
+}
+```
+
+### Output
+
+```json
+{
+  "objects": {
+    "o_rina": "Rina",
+    "o_books": "buku-buku",
+    "o_arrest": "penangkapan"
+  },
+  "statements": [
+    {
+      "id": "s1",
+      "spo": [
+        "o_rina",
+        "bermaksud_menjual",
+        "o_books"
+      ]
+    },
+    {
+      "id": "s2",
+      "spo": [
+        "o_books",
+        "berjumlah",
+        3
+      ]
+    },
+    {
+      "id": "s3",
+      "spo": [
+        "o_arrest",
+        "yang_ditangkap",
+        "o_rina"
+      ]
+    },
+    {
+      "id": "s4",
+      "spo": [
+        "o_books",
+        "belum_dijual_ketika",
+        "o_arrest"
+      ]
+    }
+  ],
+  "groups": []
+}
+```
+
+## Example 2: synthetic_attributed_conclusion_and_grounds_v1
+
+### Input
+
+```json
+{
+  "passages": [
+    {
+      "id": "example_p2",
+      "text": "Kotak telah berpindah dari rak ke meja. Majelis hakim menyatakan unsur A terpenuhi berdasarkan perpindahan itu."
+    }
+  ],
+  "context": []
+}
+```
+
+### Output
+
+```json
+{
+  "objects": {
+    "o_box": "kotak",
+    "o_shelf": "rak",
+    "o_desk": "meja",
+    "o_court": "majelis hakim",
+    "o_element": "unsur A",
+    "o_fulfilled": "terpenuhi"
+  },
+  "statements": [
+    {
+      "id": "s1",
+      "spo": [
+        "o_box",
+        "telah_berpindah",
+        null
+      ]
+    },
+    {
+      "id": "s2",
+      "spo": [
+        "s1",
+        "dari",
+        "o_shelf"
+      ]
+    },
+    {
+      "id": "s3",
+      "spo": [
+        "s1",
+        "ke",
+        "o_desk"
+      ]
+    },
+    {
+      "id": "s4",
+      "spo": [
+        "o_element",
+        "berstatus",
+        "o_fulfilled"
+      ]
+    },
+    {
+      "id": "s5",
+      "spo": [
+        "s4",
+        "dinyatakan_oleh",
+        "o_court"
+      ]
+    },
+    {
+      "id": "s6",
+      "spo": [
+        "s4",
+        "berdasarkan",
+        "g1"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "operator": "AND",
+      "members": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    }
+  ]
+}
+```
+
+# Target packet
+
+```json
+{
+  "passages": [
+    {
+      "id": "p214",
+      "text": "unsur 2 mengambil barang sesuatu"
+    },
+    {
+      "id": "p215",
+      "text": "menimbang bahwa yang dimaksud mengambil menurut r soesilo dalam buku kitab undang undang pidana adalah mengambil untuk dikuasainya maksudnya pada saat pencuri mengambil barang barang tersebut belum berada dalam kekuasaannya"
+    },
+    {
+      "id": "p216",
+      "text": "pengambilan pencurian baru dapat dikatakan selesai apabila barang tersebut sudah berpindah tempat sedangkan yang dimaksud dengan barang sesuatu adalah segala sesuatu yang berwujud meskipun tidak berwujud akan tetapi dialirkan di kawat atau pipa"
+    },
+    {
+      "id": "p217",
+      "text": "barang ini juga tidak perlu mempunyai harga ekonomis"
+    },
+    {
+      "id": "p218",
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap di persidangan yaitu berdasarkan keterangan saksi moh samsud ahmad bakir dan keterangan terdakwa dihubungkan dengan barang bukti terungkap bahwa pada hari senin tanggal 26 maret 2012 sekitar jam 08 30 wib terdakwa telah mengambil 8 delapan buah kelapa dari pohon kelapa yang tumbuh di sawah di desa tangsil wetan kecamatan wonosari kabupaten bondowoso"
+    },
+    {
+      "id": "p219",
+      "text": "bahwa cara terdakwa mengambil buah kelapa yaitu dengan memanjat pohon kelapa kemudian mengambil buahnya lalu dijatuhkan ke tanah selanjutnya buah buah kelapa itu dibawa dan diangkut menggunakan sepeda motor untuk dibawa pulang ke rumahnya"
+    },
+    {
+      "id": "p220",
+      "text": "bahwa terdakwa mengambil buah kelapa karena disuruh neneknya yaitu saksi karyati alias b niwati dengan maksud untuk dijual dan uang hasil penjualannya dipergunakan untuk membeli obat neneknya namun belum sempat dijual terdakwa telah ditangkap oleh pihak yang berwajib berdasarkan laporan saksi moh samsud berikut dengan barang bukti buah kelapa"
+    },
+    {
+      "id": "p221",
+      "text": "menimbang bahwa berdasarkan uraian tersebut di atas majelis hakim berpendapat bahwa perbuatan terdakwa mengambil buah kelapa dari pohonnya kemudian menjatuhkan buah dari atas pohon ke bawah tanah dilanjutkan dengan membawa buah buah kelapa itu pulang ke rumahnya telah memenuhi pengertian mengambil barang sesuatu karena letak buah kelapa telah berpindah yang semula tergantung di pohonnya menjadi lepas dari pohonnya dimana berdasarkan barang bukti yang dibenarkan oleh para saksi dan terdakwa ada 8 delapan buah kelapa yang berhasil di ambil oleh terdakwa yaitu terdiri dari 6 enam buah kelapa berwarna hijau dan 2 dua buah kelapa berwarna merah"
+    },
+    {
+      "id": "p222",
+      "text": "menimbang bahwa dengan demikian unsur ke 2 ini telah terpenuhi secara sah dan meyakinkan"
+    }
+  ],
+  "context": []
+}
+```
