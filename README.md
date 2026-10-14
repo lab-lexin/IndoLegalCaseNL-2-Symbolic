@@ -15,7 +15,8 @@ Exact selected reasoning + marked context
                     ↓
               SPO translator
                     ↓
-       objects / statements / AND-OR groups
+     shared objects / ordered reasoning sections
+          (SPO statements / AND-OR groups)
                     ↓
        structural validation and bounded repair
                     ↓
@@ -30,7 +31,7 @@ Exact selected reasoning + marked context
 | --- | --- |
 | [SYMBOLIC_REPRESENTATION.md](SYMBOLIC_REPRESENTATION.md) | Phase 2 baseline, paper adaptation, general conventions, section organization, and open work |
 | [PLAN.md](PLAN.md) | Objectives, research phases, current evidence, and the next development iteration |
-| [PROMPTING.md](PROMPTING.md) | Current translator/correction/verbalizer instructions and planned alignment |
+| [PROMPTING.md](PROMPTING.md) | Current translator/correction/verbalizer instructions and demonstrations |
 | [CODEBASE.md](CODEBASE.md) | How the code moves data through one run |
 | [data/README.md](data/README.md) | Included XML snapshots, exact selected passages, and manual draft |
 | [runs/README.md](runs/README.md) | Retained evidence, artifact reading order, and output layout |
@@ -39,10 +40,11 @@ Exact selected reasoning + marked context
 Technical readers support flat **v0.1** and section-based **v0.2**. The latter shares
 objects while organizing statements/groups inside ordered sections. Validation,
 reference repair, verbalizer input, and fixture rendering preserve that organization.
-The active translator still requests v0.1: its v0.5 instructions and fixed demonstrations
-will be aligned with v0.2 in the next approved work item. Input discovery and cleanup
-are deferred; five substantive inputs have been prepared manually. One joint translation
-call per judgment is the chosen next baseline.
+The active translator now requests v0.2: its v0.6 instructions and two fixed synthetic
+demonstrations use the same section-based contract. They guide shared referent and
+predicate reuse while preserving each source's divisions. Input discovery and cleanup
+are deferred; five substantive inputs have been prepared manually. The baseline uses
+one joint translation call per judgment.
 
 ## Run locally without a model
 
@@ -82,9 +84,9 @@ rtk proxy python -X utf8 scripts/run_batch.py --manifest data/selection_manifest
 ```
 
 The batch runner requires a new directory and verifies packets before calling a model.
-Its default manifest still selects the earlier Ad 2 inputs. The new packets can already
-enter the current pipeline, but automatic translation remains flat until its prompt and
-demonstrations are aligned with v0.2. Supplied v0.2 cores can already be checked and read.
+Its default manifest still selects the earlier Ad 2 inputs. The new packets enter the
+current pipeline for joint v0.2 translation. The five-case development run and inspection
+remain a separately approved step.
 It reads only local project data and explicit configuration. Installing this package
 with `rtk proxy python -m pip install .` is optional; direct module execution works from the checkout.
 
@@ -113,11 +115,13 @@ after two. Reviews still found omitted qualifications, missing links, and recons
 supplying meaning absent from the graph. Researcher confirmation remains pending.
 
 The [run index](runs/index.json) also identifies the successful manual-draft verbalization.
-Requests, responses, and cores remain byte-preserved in the staged run layout. Current translator v0.5 and
-verbalizer v0.4 have not been assessed by a new live batch. Correction v0.4 and verbalizer
-v0.4 add format support; the translator template and its demonstrations are unchanged.
+Requests, responses, and cores remain byte-preserved in the staged run layout. Current
+translator v0.6, correction v0.5, and verbalizer v0.4 have not been assessed by a new live
+batch. Translator v0.6 activates section-based generation; correction v0.5 uses a
+standalone same-format repair contract for both supported formats.
 
 The project has no held-out semantic accuracy result or independent legal inference
-result. The next approved work is translator prompt/demonstration alignment, followed
-by offline verification and a five-case development run. Each item is discussed and
-approved separately before implementation; frozen evaluation on fresh judgments comes later.
+result. Technical format support and translator prompt/demonstration alignment are
+implemented. The next items are aligned-pipeline offline verification and a five-case
+development run. Each item is discussed and approved separately before implementation;
+frozen evaluation on fresh judgments comes later.

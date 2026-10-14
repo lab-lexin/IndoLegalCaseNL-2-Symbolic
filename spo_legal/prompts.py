@@ -19,11 +19,10 @@ from .schema import (
     semantic_core,
 )
 
-TRANSLATOR_PROMPT_VERSION = "0.5"
+TRANSLATOR_PROMPT_VERSION = "0.6"
 VERBALIZER_PROMPT_VERSION = "0.4"
-REFERENCE_CORRECTION_PROMPT_VERSION = "0.4"
-# Activate v0.2 only when the translator instructions and demonstrations are aligned.
-TRANSLATOR_SCHEMA_VERSION = LEGACY_SCHEMA_VERSION
+REFERENCE_CORRECTION_PROMPT_VERSION = "0.5"
+TRANSLATOR_SCHEMA_VERSION = SECTION_SCHEMA_VERSION
 PROMPT_STYLES = ("zero-shot", "few-shot")
 
 
@@ -230,11 +229,8 @@ def compile_reference_correction(
             }
             for section in core_sections(current)
         ]
-    correction, _ = load_template("reference_correction")
-    instructions = correction
-    if version == LEGACY_SCHEMA_VERSION:
-        base, _ = load_template("translator")
-        instructions = base.rstrip() + "\n\n" + correction
+    # Repair follows the current core's format, independent of new translation defaults.
+    instructions, template_hash = load_template("reference_correction")
     payload = (
         "# Selected source packet\n\n"
         + _json_block(selected)
@@ -250,7 +246,7 @@ def compile_reference_correction(
         instructions,
         payload,
         REFERENCE_CORRECTION_PROMPT_VERSION,
-        _digest(instructions),
+        template_hash,
         schema_version=version,
     )
 

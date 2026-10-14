@@ -20,8 +20,14 @@ from spo_legal.schema import InputError
 def valid_core():
     return {
         "objects": {"o_actor": "Rina", "o_book": "buku"},
-        "statements": [{"id": "s1", "spo": ["o_actor", "mengambil", "o_book"]}],
-        "groups": [],
+        "sections": [
+            {
+                "id": "section_a",
+                "heading": "Pengambilan buku",
+                "statements": [{"id": "s1", "spo": ["o_actor", "mengambil", "o_book"]}],
+                "groups": [],
+            }
+        ],
     }
 
 
@@ -151,7 +157,7 @@ class ReferenceCorrection(unittest.TestCase):
         ).read_text(encoding="utf-8")
         self.assertIn("Rina mengambil buku.", correction_payload)
         self.assertIn(original, correction_payload)
-        self.assertIn("$.statements[0].spo[2]", correction_payload)
+        self.assertIn("$.sections[0].statements[0].spo[2]", correction_payload)
         self.assertIn("undeclared_reference", correction_payload)
         self.assertIn('"reference": "o_book"', correction_payload)
         self.assertIn('"record_id": "s1"', correction_payload)
@@ -205,7 +211,9 @@ class ReferenceCorrection(unittest.TestCase):
         self.assertEqual(attempt["error_count"], 1)
 
     def test_empty_correction_cannot_bypass_errors_by_removing_every_claim(self):
-        empty = {"objects": {}, "statements": [], "groups": []}
+        empty = valid_core()
+        empty["objects"] = {}
+        empty["sections"][0]["statements"] = []
         result, calls = self.run_outputs(
             json.dumps(missing_object()), json.dumps(empty)
         )
@@ -244,7 +252,7 @@ class ReferenceCorrection(unittest.TestCase):
 
     def test_nonreference_failures_do_not_trigger_correction(self):
         wrong_shape = copy.deepcopy(valid_core())
-        wrong_shape["statements"][0]["spo"] = ["o_actor", "mengambil"]
+        wrong_shape["sections"][0]["statements"][0]["spo"] = ["o_actor", "mengambil"]
         mixed = missing_object()
         mixed["unexpected_field"] = "value"
         for output in ("not JSON", json.dumps(wrong_shape), json.dumps(mixed)):
@@ -257,9 +265,13 @@ class ReferenceCorrection(unittest.TestCase):
 
     def test_invalid_group_object_member_triggers_same_bounded_correction(self):
         initial = valid_core()
-        initial["groups"] = [{"id": "g1", "operator": "AND", "members": ["o_actor"]}]
+        initial["sections"][0]["groups"] = [
+            {"id": "g1", "operator": "AND", "members": ["o_actor"]}
+        ]
         corrected = valid_core()
-        corrected["groups"] = [{"id": "g1", "operator": "AND", "members": ["s1"]}]
+        corrected["sections"][0]["groups"] = [
+            {"id": "g1", "operator": "AND", "members": ["s1"]}
+        ]
         result, calls = self.run_outputs(
             json.dumps(initial), json.dumps(corrected), "Rina mengambil buku."
         )
@@ -272,12 +284,12 @@ class ReferenceCorrection(unittest.TestCase):
 
     def test_string_null_feedback_identifies_every_offending_target(self):
         initial = valid_core()
-        initial["statements"] = [
+        initial["sections"][0]["statements"] = [
             {"id": "s1", "spo": ["o_book", "belum_dijual", "null"]},
             {"id": "s2", "spo": ["o_book", "berpindah", "null"]},
         ]
         corrected = copy.deepcopy(initial)
-        for statement in corrected["statements"]:
+        for statement in corrected["sections"][0]["statements"]:
             statement["spo"][2] = None
         result, calls = self.run_outputs(
             json.dumps(initial),
@@ -349,7 +361,7 @@ class ReferenceCorrection(unittest.TestCase):
     def test_second_correction_uses_latest_output_and_new_errors(self):
         initial = missing_object()
         first = valid_core()
-        first["statements"].append(
+        first["sections"][0]["statements"].append(
             {"id": "s2", "spo": ["o_actor", "memberikan", "o_testimony"]}
         )
         second = copy.deepcopy(first)
@@ -423,7 +435,9 @@ class ReferenceCorrection(unittest.TestCase):
 
     def test_structurally_valid_correction_cannot_delete_one_of_several_claims(self):
         initial = missing_object()
-        initial["statements"].append({"id": "s2", "spo": ["o_actor", "bernama", None]})
+        initial["sections"][0]["statements"].append(
+            {"id": "s2", "spo": ["o_actor", "bernama", None]}
+        )
         result, calls = self.run_outputs(json.dumps(initial), json.dumps(valid_core()))
         self.assertEqual(len(calls), 2)
         self.assertEqual(
@@ -441,12 +455,14 @@ class ReferenceCorrection(unittest.TestCase):
 
     def test_correction_cannot_rewrite_unaffected_claim_or_existing_label(self):
         initial = missing_object()
-        initial["statements"].append({"id": "s2", "spo": ["o_actor", "bernama", None]})
+        initial["sections"][0]["statements"].append(
+            {"id": "s2", "spo": ["o_actor", "bernama", None]}
+        )
         for change in ("claim", "label"):
             corrected = copy.deepcopy(initial)
             corrected["objects"]["o_book"] = "buku"
             if change == "claim":
-                corrected["statements"][1]["spo"][1] = "bersalah"
+                corrected["sections"][0]["statements"][1]["spo"][1] = "bersalah"
             else:
                 corrected["objects"]["o_actor"] = "Budi"
             with self.subTest(change=change):

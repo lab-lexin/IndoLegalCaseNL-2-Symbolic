@@ -54,7 +54,7 @@ discussions have been manually prepared in
 [data/selection_manifest_substantive.json](data/selection_manifest_substantive.json).
 Automated input discovery and cleanup belong to a later end-to-end system.
 
-The next implementation should:
+The development iteration should:
 
 1. Retain each element section's heading and order, including boundaries inside one line.
 2. Keep shared objects and organize statements by the section they represent. Section
@@ -66,17 +66,19 @@ The next implementation should:
    reconstruction. Identify whether errors originate in selection, translation,
    representation, or verbalization.
 
-The initial baseline uses one joint translation call per judgment. The agreed next core
+The initial baseline uses one joint translation call per judgment. The active core
 has shared `objects` and ordered `sections`; each section has `id`, `heading`, `statements`,
 and `groups`. Technical v0.2 support is now implemented, including validation, restricted
-correction, verbalizer input, fixture rendering, and version metadata. The active translator
-remains v0.1 until its instructions and demonstrations are aligned. Detailed comparison
-conditions remain for evaluation.
+correction, verbalizer input, fixture rendering, and version metadata. Translator v0.6
+and its two synthetic demonstrations now request v0.2, with shared objects and explicit
+section assignment. This instruction change has not been assessed by a new live batch.
+Detailed comparison conditions remain for evaluation.
 
 Proceed item by item: discuss the concrete scope, obtain approval, implement and verify,
-then recap. Item 1 is technical format support. Item 2 is translator prompt/demonstration
-alignment and activation, item 3 is aligned-pipeline offline verification, and item 4 is
-the five-case development run and inspection. Approval of an item does not authorize later items.
+then recap. Items 1 (technical format support) and 2 (translator prompt/demonstration
+alignment and activation) are implemented. Item 3 is aligned-pipeline offline verification;
+item 4 is the five-case development run and inspection. Approval of an item does not
+authorize later items. Checks during an implementation item stay focused on its changes.
 
 Reuse the existing translator → validation → bounded reference correction → verbalizer
 flow. Correction only repairs eligible reference errors under a preservation restriction;

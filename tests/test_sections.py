@@ -16,7 +16,6 @@ from spo_legal.pipeline import (
     write_json,
 )
 from spo_legal.prompts import (
-    CompiledPrompt,
     compile_reference_correction,
     compile_translator,
     compile_verbalizer,
@@ -152,7 +151,7 @@ class SectionStructure(unittest.TestCase):
                     expected, [error["code"] for error in validate(core)["errors"]]
                 )
 
-    def test_new_provider_schema_is_available_without_activating_the_translator(self):
+    def test_active_translator_and_examples_use_the_section_schema(self):
         request = build_request(
             "instructions", "input", output_mode="schema", schema_version="0.2"
         )
@@ -168,11 +167,11 @@ class SectionStructure(unittest.TestCase):
             provider_schema()["required"], ["objects", "statements", "groups"]
         )
         prompt = compile_translator({"passages": [{"id": "p1", "text": "TARGET_ONLY"}]})
-        self.assertEqual(prompt.schema_version, "0.1")
-        self.assertEqual(prompt.version, "0.5")
+        self.assertEqual(prompt.schema_version, "0.2")
+        self.assertEqual(prompt.version, "0.6")
         self.assertTrue(
             all(
-                validate(item["output"])["schema_version"] == "0.1"
+                validate(item["output"])["schema_version"] == "0.2"
                 for item in load_examples()[0]
             )
         )
@@ -182,6 +181,25 @@ class SectionStructure(unittest.TestCase):
 
 
 class SectionRepair(unittest.TestCase):
+    def test_legacy_repair_is_independent_of_the_active_translation_contract(self):
+        original = legacy_core()
+        del original["objects"]["o_shelf"]
+        prompt = compile_reference_correction(
+            {"passages": [{"id": "p1", "text": "SOURCE_ONLY"}]},
+            json.dumps(original),
+            validate(original),
+        )
+        current = compile_translator(
+            {"passages": [{"id": "p1", "text": "SOURCE_ONLY"}]},
+            style="zero-shot",
+        )
+        self.assertEqual(prompt.schema_version, "0.1")
+        self.assertEqual(prompt.version, "0.5")
+        self.assertNotIn(current.instructions, prompt.instructions)
+        self.assertIn("same format as the original response", prompt.instructions)
+        self.assertIn('"schema_version": "0.1"', prompt.user_payload)
+        self.assertIn("$.statements[1].spo[2]", prompt.user_payload)
+
     def test_correction_inventory_preserves_global_and_section_information(self):
         original = missing_shelf()
         report = validate(original)
@@ -318,24 +336,13 @@ class SectionRuns(unittest.TestCase):
             core,
         )
 
-    def run_mocked(self, first, correction, *, new_request=True):
+    def run_mocked(self, first, correction):
         temporary = tempfile.TemporaryDirectory()
         self.addCleanup(temporary.cleanup)
         root = Path(temporary.name)
         packet = root / "packet.json"
         write_json(packet, {"passages": [{"id": "p1", "text": "SOURCE_ONLY"}]})
-        compiled = compile_translator(read_json(packet), style="zero-shot")
-        if new_request:
-            # Simulate the future aligned translator contract; no model or network call.
-            compiled = CompiledPrompt(
-                "Offline technical v0.2 test",
-                compiled.user_payload,
-                "test",
-                "test",
-                schema_version="0.2",
-            )
         with (
-            patch("spo_legal.pipeline.compile_translator", return_value=compiled),
             patch(
                 "spo_legal.pipeline.load_settings",
                 return_value=Settings(("offline-key",), "translator", "verbalizer"),
@@ -389,10 +396,8 @@ class SectionRuns(unittest.TestCase):
                 self.assertFalse((result.output_dir / "04_verbalization").exists())
                 self.assertFalse((result.output_dir / "05_final").exists())
 
-    def test_active_legacy_translator_does_not_silently_switch_formats(self):
-        result, calls = self.run_mocked(
-            section_core(), section_core(), new_request=False
-        )
+    def test_active_translator_rejects_a_flat_model_response(self):
+        result, calls = self.run_mocked(legacy_core(), legacy_core())
         self.assertEqual(result.failure_category, "invalid_representation")
         self.assertEqual(len(calls), 1)
         report = read_json(result.output_dir / "02_translation/validation.json")

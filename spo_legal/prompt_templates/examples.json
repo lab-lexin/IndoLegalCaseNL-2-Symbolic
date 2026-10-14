@@ -1,11 +1,15 @@
 [
   {
-    "id": "synthetic_intention_and_negative_timing_v1",
+    "id": "synthetic_shared_objects_intention_and_timing_v2",
     "input": {
       "passages": [
         {
           "id": "example_p1",
-          "text": "Rina bermaksud menjual tiga buku. Buku-buku itu belum dijual ketika Rina ditangkap."
+          "text": "Bagian A: Pengambilan buku. Rina mengambil tiga buku."
+        },
+        {
+          "id": "example_p2",
+          "text": "Bagian B: Rencana penjualan. Rina bermaksud menjual buku-buku tersebut. Buku-buku itu belum dijual ketika Rina ditangkap."
         }
       ],
       "context": []
@@ -16,22 +20,36 @@
         "o_books": "buku-buku",
         "o_arrest": "penangkapan"
       },
-      "statements": [
-        {"id": "s1", "spo": ["o_rina", "bermaksud_menjual", "o_books"]},
-        {"id": "s2", "spo": ["o_books", "berjumlah", 3]},
-        {"id": "s3", "spo": ["o_arrest", "yang_ditangkap", "o_rina"]},
-        {"id": "s4", "spo": ["o_books", "belum_dijual_ketika", "o_arrest"]}
-      ],
-      "groups": []
+      "sections": [
+        {
+          "id": "section_a",
+          "heading": "Bagian A: Pengambilan buku",
+          "statements": [
+            {"id": "s1", "spo": ["o_rina", "mengambil", "o_books"]},
+            {"id": "s2", "spo": ["o_books", "berjumlah", 3]}
+          ],
+          "groups": []
+        },
+        {
+          "id": "section_b",
+          "heading": "Bagian B: Rencana penjualan",
+          "statements": [
+            {"id": "s3", "spo": ["o_rina", "bermaksud_menjual", "o_books"]},
+            {"id": "s4", "spo": ["o_arrest", "yang_ditangkap", "o_rina"]},
+            {"id": "s5", "spo": ["o_books", "belum_dijual_ketika", "o_arrest"]}
+          ],
+          "groups": []
+        }
+      ]
     }
   },
   {
-    "id": "synthetic_attributed_conclusion_and_grounds_v2",
+    "id": "synthetic_cross_section_conclusion_and_grounds_v3",
     "input": {
       "passages": [
         {
           "id": "example_p2",
-          "text": "Kotak telah berpindah dari rak ke meja. Majelis hakim menyatakan unsur A terpenuhi berdasarkan perpindahan itu."
+          "text": "Bagian A: Perpindahan kotak. Kotak telah berpindah dari rak ke meja. Bagian B: Penilaian unsur A. Majelis hakim menyatakan unsur A terpenuhi berdasarkan perpindahan itu."
         }
       ],
       "context": []
@@ -44,16 +62,29 @@
         "o_court": "majelis hakim",
         "o_element": "unsur A"
       },
-      "statements": [
-        {"id": "s1", "spo": ["o_box", "telah_berpindah", null]},
-        {"id": "s2", "spo": ["s1", "dari", "o_shelf"]},
-        {"id": "s3", "spo": ["s1", "ke", "o_desk"]},
-        {"id": "s4", "spo": ["o_element", "terpenuhi", null]},
-        {"id": "s5", "spo": ["s4", "dinyatakan_oleh", "o_court"]},
-        {"id": "s6", "spo": ["s4", "berdasarkan", "g1"]}
-      ],
-      "groups": [
-        {"id": "g1", "operator": "AND", "members": ["s1", "s2", "s3"]}
+      "sections": [
+        {
+          "id": "section_a",
+          "heading": "Bagian A: Perpindahan kotak",
+          "statements": [
+            {"id": "s1", "spo": ["o_box", "telah_berpindah", null]},
+            {"id": "s2", "spo": ["s1", "dari", "o_shelf"]},
+            {"id": "s3", "spo": ["s1", "ke", "o_desk"]}
+          ],
+          "groups": []
+        },
+        {
+          "id": "section_b",
+          "heading": "Bagian B: Penilaian unsur A",
+          "statements": [
+            {"id": "s4", "spo": ["o_element", "terpenuhi", null]},
+            {"id": "s5", "spo": ["s4", "dinyatakan_oleh", "o_court"]},
+            {"id": "s6", "spo": ["s4", "berdasarkan", "g1"]}
+          ],
+          "groups": [
+            {"id": "g1", "operator": "AND", "members": ["s1", "s2", "s3"]}
+          ]
+        }
       ]
     }
   }

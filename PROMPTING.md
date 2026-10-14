@@ -1,14 +1,15 @@
 # How translation instructions become a run
 
 Read [SYMBOLIC_REPRESENTATION.md](SYMBOLIC_REPRESENTATION.md) for the general target.
-This document explains the implemented prompting mechanism and what remains to align
-with element-section organization.
+This document explains the implemented prompting mechanism, section organization,
+and the boundary between instructions and evaluated model behavior.
 
 ```text
 Prepared passage IDs/text + marked context
      + general instructions + optional fixed demonstrations
                          ↓
-                objects/statements/groups
+           shared objects / ordered sections
+             (SPO statements and groups)
                          ↓
           structural checks and eligible reference repair
                          ↓
@@ -21,9 +22,9 @@ Prepared passage IDs/text + marked context
 
 | Resource | Responsibility | Current version |
 | --- | --- | --- |
-| [Translator](spo_legal/prompt_templates/translator.md) | Task boundary, output contract, general decomposition and preservation conventions | 0.5 |
-| [Synthetic examples](spo_legal/prompt_templates/examples.json) | Two fixed fictional input/output demonstrations | One intention/timing example and one unary-conclusion/grounds example |
-| [Reference correction](spo_legal/prompt_templates/reference_correction.md) | Targeted edits from current output, declared IDs, and fresh errors; preserve v0.1/v0.2 format | 0.4 |
+| [Translator](spo_legal/prompt_templates/translator.md) | Joint v0.2 translation, shared objects/predicates, section assignment, and preservation conventions | 0.6 |
+| [Synthetic examples](spo_legal/prompt_templates/examples.json) | Two fixed fictional section-based input/output demonstrations | Shared objects/intention/timing and cross-section conclusion/grounds |
+| [Reference correction](spo_legal/prompt_templates/reference_correction.md) | Standalone targeted repair from current output, declared IDs, and fresh errors; preserve v0.1/v0.2 format | 0.5 |
 | [Verbalizer](spo_legal/prompt_templates/verbalizer.md) | Read the accepted v0.1/v0.2 core and reconstruct its meaning | 0.4 |
 
 Templates are package resources, not an explanatory copy. `spo_legal/prompts.py` loads
@@ -37,14 +38,29 @@ It represents stated conclusions and connections without supplying missing premi
 The current input projection includes only passage/context IDs and text; source paths,
 selection notes, reviews, and hand-built targets stay outside the model input.
 
-The output is exactly the implemented v0.1 core. Instructions explain identity reuse,
-dynamic predicates, unary statements, statement references, and explicit AND/OR combinations.
-Qualifications may remain in predicates when scope is clear. Fulfilment is shown directly
-as a predicate with `null`, rather than requiring a status object.
-V0.2 is implemented for technical readers, but `TRANSLATOR_SCHEMA_VERSION` remains
-`0.1` until the translator template and demonstrations are aligned in the next approved
-item. Loaded demonstrations must match that active version. The request and local
-model-output check use the same version; there is no implicit format switch.
+The output is exactly the implemented v0.2 core: shared `objects` and ordered `sections`,
+each containing `id`, `heading`, `statements`, and `groups`. `TRANSLATOR_SCHEMA_VERSION`
+is `0.2`; loaded demonstrations must match. The request and local model-output check use
+the same version. Legacy v0.1 cores remain readable, but are rejected as responses to a
+v0.2 translation request.
+
+The template orders the task as section identification → shared objects and reusable
+relations → linked claims/details → qualifications → combinations and stated grounds.
+Its final audit checks structure, global references, reuse, and source coverage.
+Instructions are one model call, not separately executed extraction stages.
+
+Headings and passage boundaries are different: a section can span slices, or a slice
+can contain the end of one discussion and the next heading. Preserve actual headings,
+order, and combined elements. If a continuous discussion has no supplied heading, use
+a neutral descriptive heading without inventing an Ad number. Sections do not imply AND.
+
+Objects share IDs across sections only when identity is supported. Predicates remain
+dynamic Indonesian names; reuse a name for equivalent meaning, direction, and
+qualifications rather than introducing synonyms. Distinct meanings remain distinct.
+These are model instructions, not deterministic entity resolution or predicate matching.
+Unary statements, statement references, and AND/OR combinations retain their existing
+semantics. Qualifications may remain in predicates when scope is clear. Fulfilment can
+be a direct predicate with `null`, without a status object.
 
 The prompt preserves intention versus completion, negative or modal wording, participant
 and item links, quantities, time, attribution, definitions, and stated grounds. It gives
@@ -59,6 +75,13 @@ the model's checking process.
 Few-shot mode supplies two fixed synthetic pairs; zero-shot mode omits the pairs while
 retaining the general instructions. Demonstrations teach format and reusable distinctions.
 The actual target case's manual representation is not supplied as its answer.
+
+The first pair has two explicit source headings: taking three books, then intending
+to sell those same books and their non-sale at arrest. It demonstrates shared Rina/book
+IDs, quantity, section assignment, and intention versus completion. The second pair has
+two headings inside one passage: movement of a box, then the court's attributed element
+conclusion based on that movement. Its grounds group references earlier statements
+without including the conclusion. Neither pair supplies a reusable legal sufficiency rule.
 
 Instructions and data are separate API fields. For the current Gemini adapter, instructions
 enter `systemInstruction` and data enter a user message. Schema mode requests the local
@@ -78,8 +101,9 @@ response, the ID inventory, editable record IDs, and fresh validation errors.
 Python checks that existing IDs/labels survive and unaffected statements/groups remain
 unchanged. For v0.2 it also preserves section IDs, headings, order, and every existing
 record's section membership. The compiler inventories records across all sections and
-requests the same format as the current attempt. V0.2 repair uses its self-contained
-correction contract rather than appending the active v0.1 translator output instructions.
+requests the same format as the current attempt. Both formats use the self-contained
+correction contract, so a legacy repair cannot inherit the active v0.2 translation contract.
+Correction v0.5 changes that compiler composition; its Markdown resource remains unchanged.
 Each attempt has separate prompt, request, response, validation, and preservation
 artifacts. A second eligible correction sees the latest output; the limit is two.
 Each attempt has a numbered folder under `03_corrections`; its `input.json` records
@@ -104,12 +128,11 @@ instructions for distinct discussions identifiable from flat represented content
 
 Five substantive inputs are prepared manually in
 [data/selection_manifest_substantive.json](data/selection_manifest_substantive.json).
-The next baseline will use one joint translation call per judgment and return shared
-`objects` with ordered `sections`, each containing `id`, `heading`, `statements`, and `groups`.
-The v0.2 schema and technical readers are ready. The active translator prompt and
-demonstrations still require the flat core; their alignment and activation are the next
-separately approved item. Preserve original divisions, including combined elements and
-within-line boundaries. Automated input normalization and section discovery are deferred.
+The active baseline uses one joint translation call per judgment and returns the v0.2
+section-based core. Prompt/demonstration alignment is implemented; aligned-pipeline offline
+verification and a five-case model run remain separately approved items. Preserve original
+divisions, including combined elements and within-line boundaries. Automated input
+normalization and corpus-level section discovery are deferred.
 
 ## What changes after a development run
 

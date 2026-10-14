@@ -36,7 +36,8 @@ loads the Markdown template and, in few-shot mode, the same two valid synthetic 
 `CompiledPrompt` stores separate instructions and user data with versions and hashes.
 `readable()` is a combined inspection view rather than the API request body.
 Its `schema_version` selects the request's generation contract. The active translator
-still uses v0.1; v0.2 generation support is available but not activated before prompt alignment.
+uses v0.2 with matching section-based instructions and examples. The prompt version is
+0.6; fixed demonstration IDs and hashes distinguish the new examples from historical runs.
 
 In `execute()`, `save_prompt()` saves the exact role text and constructs a credential-free
 request. `build_request()` supplies instruction/data roles and output configuration;
@@ -69,6 +70,8 @@ feedback. `correction_preservation()` rejects deletion or rewriting of unaffecte
 For v0.2 it also rejects changed format, section IDs/order/headings, and movement of
 existing statements or groups between sections. The correction request uses the current
 representation's schema and includes both global IDs and section membership.
+Repair instructions are standalone for both formats, independent of the active translator
+contract. This keeps supplied legacy-format correction requests on v0.1.
 
 Each attempt is saved under `03_corrections/01/`, `02/`, and so on. Its `input.json`
 captures selected source, previous response, and validation feedback; `response.txt`,

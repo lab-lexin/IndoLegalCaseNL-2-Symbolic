@@ -43,9 +43,9 @@ passage/context IDs and text, including headings occurring in that text.
 
 Use `--manifest data/selection_manifest_substantive.json` with `scripts/run_batch.py`
 to select this batch. Both the checker and runner still default to the earlier manifest.
-These packets are compatible with the existing input mechanism. Section-aware v0.2
-technical readers are implemented; automatic translation still uses v0.1 until its
-prompt and demonstrations are aligned and that contract is activated.
+These packets are compatible with the existing input mechanism. The active translator
+uses v0.2 with shared objects and ordered sections; its instructions and demonstrations
+are aligned. A new five-case model run remains a separately approved step.
 
 ## Earlier Ad 2 inputs
 

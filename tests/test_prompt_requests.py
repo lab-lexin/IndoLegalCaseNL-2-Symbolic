@@ -34,8 +34,14 @@ from spo_legal.schema import InputError, validate
 def minimal_core():
     return {
         "objects": {"o": "unsur X"},
-        "statements": [{"id": "s", "spo": ["o", "terpenuhi", None]}],
-        "groups": [],
+        "sections": [
+            {
+                "id": "section_x",
+                "heading": "Unsur X",
+                "statements": [{"id": "s", "spo": ["o", "terpenuhi", None]}],
+                "groups": [],
+            }
+        ],
     }
 
 
@@ -88,7 +94,7 @@ class PromptBoundaries(unittest.TestCase):
     def test_bad_fixed_examples_fail_instead_of_being_repaired(self):
         examples, _, _ = load_examples()
         malformed = copy.deepcopy(examples)
-        malformed[0]["output"]["statements"][0]["spo"][2] = "missing"
+        malformed[0]["output"]["sections"][0]["statements"][0]["spo"][2] = "missing"
         with patch(
             "spo_legal.prompts._resource_bytes",
             return_value=json.dumps(malformed).encode(),
@@ -352,7 +358,7 @@ class PackageResources(unittest.TestCase):
             timeout=30,
         )
         self.assertEqual(smoke.returncode, 0, smoke.stdout + smoke.stderr)
-        self.assertEqual(smoke.stdout.strip(), "0.5 0.4 2 0.4")
+        self.assertEqual(smoke.stdout.strip(), "0.6 0.4 2 0.5")
 
     @unittest.skipUnless(
         importlib.util.find_spec("setuptools")

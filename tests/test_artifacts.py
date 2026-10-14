@@ -74,6 +74,17 @@ class RunLayout(unittest.TestCase):
             self.assertFalse((run / "05_final").exists())
 
     def test_verbalizer_failure_keeps_accepted_core_without_final_prose(self):
+        core = {
+            "objects": CORE["objects"],
+            "sections": [
+                {
+                    "id": "section_a",
+                    "heading": "Penjualan buku",
+                    "statements": CORE["statements"],
+                    "groups": [],
+                }
+            ],
+        }
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             packet = root / "packet.json"
@@ -86,7 +97,7 @@ class RunLayout(unittest.TestCase):
                 patch("spo_legal.pipeline.Gemini") as client,
             ):
                 client.return_value.complete.side_effect = [
-                    Completion(json.dumps(CORE), {}),
+                    Completion(json.dumps(core), {}),
                     CompletionFailure("http_403", []),
                 ]
                 result = execute(
@@ -95,7 +106,7 @@ class RunLayout(unittest.TestCase):
             run = result.output_dir
             self.assertEqual(result.status, "failed")
             self.assertEqual(
-                json.loads((run / "05_final/representation.json").read_text()), CORE
+                json.loads((run / "05_final/representation.json").read_text()), core
             )
             self.assertFalse((run / "05_final/reconstruction.txt").exists())
 
