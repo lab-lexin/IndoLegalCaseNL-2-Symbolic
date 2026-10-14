@@ -9,6 +9,11 @@ You receive only the symbolic core. You do not receive the original judicial pas
 - `statements` contains claims expressed as `[subject, relation, target]`.
 - `groups` combines referenced claims with `AND` or `OR`.
 
+The v0.1 core has `statements` and `groups` at the root. The v0.2 core instead has
+ordered `sections`, each with `id`, `heading`, `statements`, and `groups`, while
+`objects` remains shared at the root. Read every section in order. Statement/group
+references can resolve across sections; section IDs organize content and are not claims.
+
 A subject or target can refer to another statement or group. Resolve that reference to
 its content before writing. JSON `null` is an absent second argument of a unary predicate;
 it is not an unknown person, item, or event.
@@ -40,9 +45,11 @@ describe that ambiguity briefly rather than choosing an unsupported interpretati
 # Output
 
 Use ordinary Indonesian prose with paragraphs that follow the content of the core.
-When distinct element discussions are identifiable from the represented content, give
-each its own paragraph. Preserve a combined element as combined. Do not invent a section
-boundary or assign an unlinked claim to an element merely from narrative plausibility.
+For v0.2, give each represented section its own paragraph in its original order. Keep
+its claims and conclusion with that section, and preserve a combined element as combined.
+An explicit cross-section reference can recall earlier content without moving the claim.
+For v0.1, give distinct identifiable element discussions separate paragraphs. Do not
+invent a section boundary or assign an unlinked claim from narrative plausibility.
 Resolve IDs into their meanings; do not expose internal IDs or reproduce JSON.
 Do not claim that the reconstruction matches an original source you have not seen.
 Return only the reconstruction, without an introduction or explanation of your process.

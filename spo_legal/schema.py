@@ -1,4 +1,4 @@
-"""Strict, provisional v0.1 structural checks; these do not assess meaning."""
+"""Structural checks for flat v0.1 and section-based v0.2; no meaning assessment."""
 
 from __future__ import annotations
 
@@ -7,6 +7,9 @@ import json
 import math
 from pathlib import Path
 from typing import Any
+
+LEGACY_SCHEMA_VERSION = "0.1"
+SECTION_SCHEMA_VERSION = "0.2"
 
 
 class InputError(ValueError):
@@ -42,30 +45,95 @@ def _nonempty(value: Any) -> bool:
     return isinstance(value, str) and bool(value.strip())
 
 
-def validate(value: Any) -> dict[str, Any]:
-    """Check the v0.1 shape and dependency graph without judging legal meaning."""
+def representation_version(value: Any) -> str | None:
+    """Identify a candidate format without treating it as a valid representation."""
+    if not isinstance(value, dict):
+        return None
+    if "sections" in value:
+        return SECTION_SCHEMA_VERSION
+    if "statements" in value or "groups" in value:
+        return LEGACY_SCHEMA_VERSION
+    return None
+
+
+def core_sections(value: dict[str, Any]) -> list[dict[str, Any]]:
+    """Read a well-shaped core's containers without changing its serialization."""
+    return value["sections"] if "sections" in value else [value]
+
+
+def core_records(value: dict[str, Any], container: str) -> list[dict[str, Any]]:
+    """Collect records for technical checks; the original sections remain intact."""
+    return [record for section in core_sections(value) for record in section[container]]
+
+
+def validate(value: Any, *, expected_version: str | None = None) -> dict[str, Any]:
+    """Check either format and its judgment-wide references, not source meaning."""
     errors: list[dict[str, Any]] = []
+    version = representation_version(value)
 
     def fail(path: str, code: str, **details: Any) -> None:
         errors.append({"path": path, "code": code, **details})
 
     if not isinstance(value, dict):
         fail("$", "expected_object")
-        return {"valid": False, "schema_version": "0.1", "errors": errors}
-    if set(value) != {"objects", "statements", "groups"}:
+        return {"valid": False, "schema_version": version, "errors": errors}
+    section_based = version == SECTION_SCHEMA_VERSION
+    fields = (
+        {"objects", "sections"}
+        if section_based
+        else {"objects", "statements", "groups"}
+    )
+    if set(value) != fields:
         fail("$", "expected_exact_core_fields")
+    if expected_version is not None and version != expected_version:
+        fail(
+            "$", "unexpected_schema_version", expected=expected_version, actual=version
+        )
     objects = value.get("objects")
-    statements = value.get("statements")
-    groups = value.get("groups")
     if not isinstance(objects, dict):
         fail("$.objects", "expected_object")
         objects = {}
-    if not isinstance(statements, list):
-        fail("$.statements", "expected_array")
-        statements = []
-    if not isinstance(groups, list):
-        fail("$.groups", "expected_array")
-        groups = []
+
+    collections = [("$", value)]
+    section_count = 0
+    if section_based:
+        collections = []
+        sections = value.get("sections")
+        if not isinstance(sections, list) or not sections:
+            fail("$.sections", "expected_nonempty_array")
+        if isinstance(sections, list):
+            section_count = len(sections)
+            section_ids: set[str] = set()
+            for index, section in enumerate(sections):
+                path = f"$.sections[{index}]"
+                if not isinstance(section, dict):
+                    fail(path, "expected_object")
+                    continue
+                if set(section) != {"id", "heading", "statements", "groups"}:
+                    fail(path, "expected_exact_section_fields")
+                identifier = section.get("id")
+                if not _nonempty(identifier):
+                    fail(path + ".id", "expected_nonempty_id")
+                elif identifier in section_ids:
+                    fail(path + ".id", "duplicate_section_id")
+                else:
+                    section_ids.add(identifier)
+                if not _nonempty(section.get("heading")):
+                    fail(path + ".heading", "expected_nonempty_heading")
+                collections.append((path, section))
+
+    statements: list[tuple[str, Any]] = []
+    groups: list[tuple[str, Any]] = []
+    for path, collection in collections:
+        for container, records in (("statements", statements), ("groups", groups)):
+            items = collection.get(container)
+            if not isinstance(items, list):
+                fail(path + "." + container, "expected_array")
+                continue
+            records.extend(
+                (f"{path}.{container}[{index}]", record)
+                for index, record in enumerate(items)
+            )
 
     ids: set[str] = set()
     statement_ids: set[str] = set()
@@ -86,8 +154,7 @@ def validate(value: Any) -> dict[str, Any]:
         register(identifier, "$.objects")
         if not _nonempty(label):
             fail("$.objects", "expected_nonempty_label")
-    for index, record in enumerate(statements):
-        path = f"$.statements[{index}]"
+    for path, record in statements:
         if not isinstance(record, dict):
             fail(path, "expected_object")
             continue
@@ -113,8 +180,7 @@ def validate(value: Any) -> dict[str, Any]:
                 fail(path + ".spo[2]", "nonfinite_number")
         elif isinstance(target, str) and not _nonempty(target):
             fail(path + ".spo[2]", "expected_id")
-    for index, record in enumerate(groups):
-        path = f"$.groups[{index}]"
+    for path, record in groups:
         if not isinstance(record, dict):
             fail(path, "expected_object")
             continue
@@ -134,7 +200,7 @@ def validate(value: Any) -> dict[str, Any]:
         elif len(set(members)) != len(members):
             fail(path + ".members", "duplicate_member")
 
-    for index, record in enumerate(statements):
+    for path, record in statements:
         if not isinstance(record, dict):
             continue
         triple = record.get("spo")
@@ -145,7 +211,7 @@ def validate(value: Any) -> dict[str, Any]:
             if isinstance(reference, str) and _nonempty(reference):
                 if reference not in ids:
                     fail(
-                        f"$.statements[{index}].spo[{position}]",
+                        f"{path}.spo[{position}]",
                         "undeclared_reference",
                         record_id=record.get("id"),
                         reference=reference,
@@ -157,7 +223,7 @@ def validate(value: Any) -> dict[str, Any]:
                     and reference in graph
                 ):
                     graph[record["id"]].append(reference)
-    for index, record in enumerate(groups):
+    for path, record in groups:
         if not isinstance(record, dict) or not isinstance(record.get("members"), list):
             continue
         for member_index, member in enumerate(record["members"]):
@@ -165,7 +231,7 @@ def validate(value: Any) -> dict[str, Any]:
                 continue
             if member not in statement_ids | group_ids:
                 fail(
-                    f"$.groups[{index}].members[{member_index}]",
+                    f"{path}.members[{member_index}]",
                     "expected_statement_or_group_reference",
                     record_id=record.get("id"),
                     reference=member,
@@ -197,15 +263,18 @@ def validate(value: Any) -> dict[str, Any]:
         if cycle:
             fail("$", "cyclic_statement_or_group_reference")
             break
+    counts = {
+        "objects": len(objects),
+        "statements": len(statements),
+        "groups": len(groups),
+    }
+    if section_based:
+        counts["sections"] = section_count
     return {
         "valid": not errors,
-        "schema_version": "0.1",
+        "schema_version": version,
         "errors": errors,
-        "counts": {
-            "objects": len(objects),
-            "statements": len(statements),
-            "groups": len(groups),
-        },
+        "counts": counts,
         "meaning_assessed": False,
     }
 
@@ -217,9 +286,11 @@ def semantic_core(value: Any) -> dict[str, Any]:
     return copy.deepcopy(value)
 
 
-def provider_schema() -> dict[str, Any]:
+def provider_schema(version: str = LEGACY_SCHEMA_VERSION) -> dict[str, Any]:
     """JSON Schema for constrained generation; references/cycles stay local checks."""
-    return {
+    if version not in (LEGACY_SCHEMA_VERSION, SECTION_SCHEMA_VERSION):
+        raise InputError("unsupported_schema_version")
+    schema = {
         "type": "object",
         "required": ["objects", "statements", "groups"],
         "additionalProperties": False,
@@ -271,3 +342,23 @@ def provider_schema() -> dict[str, Any]:
             },
         },
     }
+    if version == SECTION_SCHEMA_VERSION:
+        properties = schema["properties"]
+        section_properties = {
+            "id": {"type": "string", "minLength": 1},
+            "heading": {"type": "string", "minLength": 1},
+            "statements": properties.pop("statements"),
+            "groups": properties.pop("groups"),
+        }
+        schema["required"] = ["objects", "sections"]
+        properties["sections"] = {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+                "type": "object",
+                "required": ["id", "heading", "statements", "groups"],
+                "additionalProperties": False,
+                "properties": section_properties,
+            },
+        }
+    return schema

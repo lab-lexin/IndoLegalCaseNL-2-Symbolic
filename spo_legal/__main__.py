@@ -115,7 +115,7 @@ def main(argv: list[str] | None = None) -> int:
             except InputError as exc:
                 report = {
                     "valid": False,
-                    "schema_version": "0.1",
+                    "schema_version": None,
                     "errors": [{"path": "$", "code": str(exc)}],
                     "meaning_assessed": False,
                 }

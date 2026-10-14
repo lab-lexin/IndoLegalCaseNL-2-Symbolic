@@ -8,11 +8,22 @@ from dataclasses import dataclass
 from importlib import resources
 from typing import Any
 
-from .schema import InputError, parse_json, semantic_core
+from .schema import (
+    LEGACY_SCHEMA_VERSION,
+    SECTION_SCHEMA_VERSION,
+    InputError,
+    core_records,
+    core_sections,
+    parse_json,
+    representation_version,
+    semantic_core,
+)
 
 TRANSLATOR_PROMPT_VERSION = "0.5"
-VERBALIZER_PROMPT_VERSION = "0.3"
-REFERENCE_CORRECTION_PROMPT_VERSION = "0.3"
+VERBALIZER_PROMPT_VERSION = "0.4"
+REFERENCE_CORRECTION_PROMPT_VERSION = "0.4"
+# Activate v0.2 only when the translator instructions and demonstrations are aligned.
+TRANSLATOR_SCHEMA_VERSION = LEGACY_SCHEMA_VERSION
 PROMPT_STYLES = ("zero-shot", "few-shot")
 
 
@@ -98,6 +109,8 @@ def load_examples() -> tuple[list[dict[str, Any]], str, dict[str, str]]:
         if translator_input(example["input"]) != example["input"]:
             raise InputError("invalid_example_input")
         semantic_core(example["output"])
+        if representation_version(example["output"]) != TRANSLATOR_SCHEMA_VERSION:
+            raise InputError("example_schema_version_mismatch")
         canonical = json.dumps(
             example,
             ensure_ascii=False,
@@ -129,6 +142,7 @@ class CompiledPrompt:
     example_ids: tuple[str, ...] = ()
     examples_sha256: str | None = None
     example_hashes: tuple[tuple[str, str], ...] = ()
+    schema_version: str | None = None
 
     def readable(self) -> str:
         """Human inspection artifact; the API receives the two fields separately."""
@@ -142,6 +156,7 @@ class CompiledPrompt:
     def metadata(self) -> dict[str, Any]:
         return {
             "version": self.version,
+            "schema_version": self.schema_version,
             "sha256": _digest(self.readable()),
             "system_sha256": _digest(self.instructions),
             "user_sha256": _digest(self.user_payload),
@@ -183,6 +198,7 @@ def compile_translator(packet: Any, *, style: str = "few-shot") -> CompiledPromp
         tuple(example["id"] for example in examples),
         examples_hash,
         tuple(hashes.items()),
+        schema_version=TRANSLATOR_SCHEMA_VERSION,
     )
 
 
@@ -192,17 +208,33 @@ def compile_reference_correction(
     """Supply the current attempt, its ID inventory, and freshly computed errors."""
     selected = translator_input(packet)
     current = parse_json(original_raw)
+    version = representation_version(current)
+    if version not in (LEGACY_SCHEMA_VERSION, SECTION_SCHEMA_VERSION):
+        raise InputError("invalid_representation")
     inventory = {
+        "schema_version": version,
         "objects": current.get("objects", {}),
-        "statement_ids": [item["id"] for item in current.get("statements", [])],
-        "group_ids": [item["id"] for item in current.get("groups", [])],
+        "statement_ids": [item["id"] for item in core_records(current, "statements")],
+        "group_ids": [item["id"] for item in core_records(current, "groups")],
         "editable_statement_or_group_ids": sorted(
             {error["record_id"] for error in report["errors"] if "record_id" in error}
         ),
     }
-    base, _ = load_template("translator")
+    if version == SECTION_SCHEMA_VERSION:
+        inventory["sections"] = [
+            {
+                "id": section["id"],
+                "heading": section["heading"],
+                "statement_ids": [item["id"] for item in section["statements"]],
+                "group_ids": [item["id"] for item in section["groups"]],
+            }
+            for section in core_sections(current)
+        ]
     correction, _ = load_template("reference_correction")
-    instructions = base.rstrip() + "\n\n" + correction
+    instructions = correction
+    if version == LEGACY_SCHEMA_VERSION:
+        base, _ = load_template("translator")
+        instructions = base.rstrip() + "\n\n" + correction
     payload = (
         "# Selected source packet\n\n"
         + _json_block(selected)
@@ -219,6 +251,7 @@ def compile_reference_correction(
         payload,
         REFERENCE_CORRECTION_PROMPT_VERSION,
         _digest(instructions),
+        schema_version=version,
     )
 
 
@@ -236,6 +269,7 @@ def compile_verbalizer(representation: Any) -> CompiledPrompt:
         "# Semantic core\n\n" + _json_block(core) + "\n",
         VERBALIZER_PROMPT_VERSION,
         template_hash,
+        schema_version=representation_version(core),
     )
 
 
@@ -261,11 +295,16 @@ def fixture_rendering(representation: Any) -> str:
         return json.dumps(value, ensure_ascii=False, allow_nan=False)
 
     lines = ["OFFLINE FIXTURE: deterministic SPO rendering; no model was called."]
-    for record in core["statements"]:
-        subject, relation, target = record["spo"]
-        lines.append(f"{record['id']}: {ref(subject)} --{relation}--> {ref(target)}")
-    for record in core["groups"]:
-        lines.append(
-            f"{record['id']}: {record['operator']}({', '.join(record['members'])})"
-        )
+    for section in core_sections(core):
+        if "heading" in section:
+            lines.extend(("", section["heading"]))
+        for record in section["statements"]:
+            subject, relation, target = record["spo"]
+            lines.append(
+                f"{record['id']}: {ref(subject)} --{relation}--> {ref(target)}"
+            )
+        for record in section["groups"]:
+            lines.append(
+                f"{record['id']}: {record['operator']}({', '.join(record['members'])})"
+            )
     return "\n".join(lines) + "\n"

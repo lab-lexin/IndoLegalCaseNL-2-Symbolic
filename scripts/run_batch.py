@@ -91,6 +91,7 @@ def main(argv: list[str] | None = None) -> int:
                 "case_label": entry["case_label"],
                 "run_path": result.output_dir.relative_to(output).as_posix(),
                 "status": result.status,
+                "schema_version": run.get("schema_version"),
                 "translation_outcome": result.translation_outcome,
                 "requested_models": run.get("requested_models"),
                 "failure_category": result.failure_category,

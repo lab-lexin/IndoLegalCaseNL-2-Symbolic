@@ -13,7 +13,7 @@ from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
 from .network import classify_transport, failure_hint
-from .schema import InputError, provider_schema
+from .schema import LEGACY_SCHEMA_VERSION, InputError, provider_schema
 
 DEFAULT_REQUEST_TIMEOUT = 90
 DEFAULT_TEMPERATURE = 1.0
@@ -32,14 +32,20 @@ def validate_temperature(value: float) -> None:
 
 
 def generation_config(
-    *, output_mode: str, temperature: float = DEFAULT_TEMPERATURE
+    *,
+    output_mode: str,
+    temperature: float = DEFAULT_TEMPERATURE,
+    schema_version: str = LEGACY_SCHEMA_VERSION,
 ) -> dict[str, Any]:
     """Select schema/legacy JSON/text explicitly; never downgrade after failure."""
     validate_temperature(temperature)
     config: dict[str, Any] = {"temperature": temperature, "maxOutputTokens": 8192}
     if output_mode == "schema":
         config["responseFormat"] = {
-            "text": {"mimeType": "APPLICATION_JSON", "schema": provider_schema()}
+            "text": {
+                "mimeType": "APPLICATION_JSON",
+                "schema": provider_schema(schema_version),
+            }
         }
     elif output_mode == "json":
         config["responseMimeType"] = "application/json"
@@ -54,13 +60,16 @@ def build_request(
     *,
     output_mode: str,
     temperature: float = DEFAULT_TEMPERATURE,
+    schema_version: str = LEGACY_SCHEMA_VERSION,
 ) -> dict[str, Any]:
     """Build the credential-free body once, for both artifact storage and execution."""
     return {
         "systemInstruction": {"parts": [{"text": instructions}]},
         "contents": [{"role": "user", "parts": [{"text": user_payload}]}],
         "generationConfig": generation_config(
-            output_mode=output_mode, temperature=temperature
+            output_mode=output_mode,
+            temperature=temperature,
+            schema_version=schema_version,
         ),
     }
 

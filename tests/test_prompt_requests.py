@@ -331,7 +331,18 @@ class PackageResources(unittest.TestCase):
             self.assert_resource_import(package, root)
 
     def assert_resource_import(self, package, root):
-        script = "from spo_legal.prompts import compile_translator,compile_verbalizer,compile_reference_correction; packet={'passages':[{'id':'p','text':'test'}]}; p=compile_translator(packet); v=compile_verbalizer({'objects':{},'statements':[],'groups':[]}); c=compile_reference_correction(packet,'{}',{'errors':[]}); print(p.version,v.version,len(p.example_ids),c.version)"
+        script = "\n".join(
+            (
+                "import json",
+                "from spo_legal.prompts import compile_translator, compile_verbalizer, compile_reference_correction",
+                "packet = {'passages': [{'id': 'p', 'text': 'test'}]}",
+                "core = {'objects': {}, 'statements': [], 'groups': []}",
+                "p = compile_translator(packet)",
+                "v = compile_verbalizer(core)",
+                "c = compile_reference_correction(packet, json.dumps(core), {'errors': []})",
+                "print(p.version, v.version, len(p.example_ids), c.version)",
+            )
+        )
         smoke = subprocess.run(
             ["rtk", "proxy", sys.executable, "-X", "utf8", "-c", script],
             cwd=root,
@@ -341,7 +352,7 @@ class PackageResources(unittest.TestCase):
             timeout=30,
         )
         self.assertEqual(smoke.returncode, 0, smoke.stdout + smoke.stderr)
-        self.assertEqual(smoke.stdout.strip(), "0.5 0.3 2 0.3")
+        self.assertEqual(smoke.stdout.strip(), "0.5 0.4 2 0.4")
 
     @unittest.skipUnless(
         importlib.util.find_spec("setuptools")

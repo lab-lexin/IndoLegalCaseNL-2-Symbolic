@@ -1,0 +1,33 @@
+{
+  "objects": {
+    "o_box": "kotak",
+    "o_shelf": "rak",
+    "o_desk": "meja",
+    "o_court": "majelis hakim",
+    "o_element": "unsur A"
+  },
+  "sections": [
+    {
+      "id": "section_a",
+      "heading": "Bagian A: perpindahan kotak",
+      "statements": [
+        {"id": "s1", "spo": ["o_box", "telah_berpindah", null]},
+        {"id": "s2", "spo": ["s1", "dari", "o_shelf"]},
+        {"id": "s3", "spo": ["s1", "ke", "o_desk"]}
+      ],
+      "groups": []
+    },
+    {
+      "id": "section_b",
+      "heading": "Bagian B: penilaian unsur A",
+      "statements": [
+        {"id": "s4", "spo": ["o_element", "terpenuhi", null]},
+        {"id": "s5", "spo": ["s4", "dinyatakan_oleh", "o_court"]},
+        {"id": "s6", "spo": ["s4", "berdasarkan", "g1"]}
+      ],
+      "groups": [
+        {"id": "g1", "operator": "AND", "members": ["s1", "s2", "s3"]}
+      ]
+    }
+  ]
+}

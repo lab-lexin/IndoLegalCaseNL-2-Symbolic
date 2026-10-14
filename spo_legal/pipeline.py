@@ -41,7 +41,17 @@ from .prompts import (
     translator_input,
     verbalizer_input,
 )
-from .schema import InputError, parse_json, read_json, validate
+from .schema import (
+    LEGACY_SCHEMA_VERSION,
+    SECTION_SCHEMA_VERSION,
+    InputError,
+    core_records,
+    core_sections,
+    parse_json,
+    read_json,
+    representation_version,
+    validate,
+)
 
 
 def write_json(path: Path, value: Any, *, allow_nan: bool = False) -> None:
@@ -69,21 +79,55 @@ def correction_preservation(
     """
     editable = {error["record_id"] for error in report["errors"]}
     errors = []
+    version = representation_version(previous)
+    if version != representation_version(corrected):
+        return {
+            "valid": False,
+            "errors": [{"code": "changed_core_format"}],
+            "meaning_assessed": False,
+        }
+    if version == SECTION_SCHEMA_VERSION:
+        before_sections = core_sections(previous)
+        after_sections = core_sections(corrected)
+        if [item["id"] for item in before_sections] != [
+            item["id"] for item in after_sections
+        ]:
+            errors.append({"code": "changed_section_order_or_ids"})
+        headings = {item["id"]: item["heading"] for item in after_sections}
+        for section in before_sections:
+            if headings.get(section["id"]) != section["heading"]:
+                errors.append(
+                    {
+                        "code": "removed_or_changed_section_heading",
+                        "section_id": section["id"],
+                    }
+                )
     for identifier, label in previous["objects"].items():
         if corrected["objects"].get(identifier) != label:
             errors.append(
                 {"code": "removed_or_changed_object", "record_id": identifier}
             )
     for container in ("statements", "groups"):
-        new_records = {record["id"]: record for record in corrected[container]}
-        for record in previous[container]:
-            identifier = record["id"]
-            if identifier not in new_records:
-                errors.append({"code": "removed_record", "record_id": identifier})
-            elif identifier not in editable and record != new_records[identifier]:
-                errors.append(
-                    {"code": "changed_unaffected_record", "record_id": identifier}
-                )
+        new_records = {
+            record["id"]: (record, section.get("id"))
+            for section in core_sections(corrected)
+            for record in section[container]
+        }
+        for section in core_sections(previous):
+            for record in section[container]:
+                identifier = record["id"]
+                if identifier not in new_records:
+                    errors.append({"code": "removed_record", "record_id": identifier})
+                    continue
+                replacement, section_id = new_records[identifier]
+                if section_id != section.get("id"):
+                    errors.append(
+                        {"code": "changed_record_section", "record_id": identifier}
+                    )
+                if identifier not in editable and record != replacement:
+                    errors.append(
+                        {"code": "changed_unaffected_record", "record_id": identifier}
+                    )
     return {"valid": not errors, "errors": errors, "meaning_assessed": False}
 
 
@@ -155,7 +199,7 @@ def execute(
     directory.mkdir(parents=True, exist_ok=False)
     metadata: dict[str, Any] = {
         "run_id": run_id,
-        "schema_version": "0.1",
+        "schema_version": None,
         "artifact_layout_version": ARTIFACT_LAYOUT_VERSION,
         "artifacts": {"review": "review.md"},
         "provider": provider,
@@ -219,6 +263,7 @@ def execute(
                 prompt.user_payload,
                 output_mode=mode,
                 temperature=temperature,
+                schema_version=prompt.schema_version or LEGACY_SCHEMA_VERSION,
             )
             if provider == "gemini"
             else None
@@ -277,7 +322,7 @@ def execute(
         return result.text
 
     def checked_representation(
-        raw: str, *, stage: str = "translator"
+        raw: str, *, stage: str = "translator", expected_version: str | None = None
     ) -> tuple[Any, dict[str, Any]]:
         """Retain each attempt separately; the caller decides eligibility and acceptance."""
         is_correction = stage.startswith("reference_correction")
@@ -289,7 +334,7 @@ def execute(
                 artifact(stage, "validation.json"),
                 {
                     "valid": False,
-                    "schema_version": "0.1",
+                    "schema_version": None,
                     "errors": [{"path": "$", "code": str(exc)}],
                     "meaning_assessed": False,
                 },
@@ -303,7 +348,8 @@ def execute(
                 else "invalid_initial_representation"
             )
             raise InputError("invalid_representation_json") from None
-        report = validate(value)
+        report = validate(value, expected_version=expected_version)
+        metadata["schema_version"] = report["schema_version"]
         # Invalid numeric outputs are retained as parsed, never silently repaired.
         write_json(artifact(stage, "representation.json"), value, allow_nan=True)
         write_json(artifact(stage, "validation.json"), report)
@@ -356,7 +402,11 @@ def execute(
 
         initial_stage = "input" if verbalize_only else "translator"
         representation, report = checked_representation(
-            raw_representation, stage=initial_stage
+            raw_representation,
+            stage=initial_stage,
+            expected_version=translation_prompt.schema_version
+            if provider == "gemini" and not verbalize_only
+            else None,
         )
         accepted_file = stage_file(initial_stage, "representation.json")
         if report["valid"]:
@@ -409,7 +459,9 @@ def execute(
                 corrected_raw = completion(stage, correction_request)
                 try:
                     corrected, corrected_report = checked_representation(
-                        corrected_raw, stage=stage
+                        corrected_raw,
+                        stage=stage,
+                        expected_version=representation_version(representation),
                     )
                 except InputError:
                     attempt_metadata.update(valid=False, error_count=1)
@@ -419,9 +471,9 @@ def execute(
                     error_count=len(corrected_report["errors"]),
                 )
                 if (
-                    representation["statements"]
-                    and not corrected.get("statements")
-                    and corrected_report["valid"]
+                    corrected_report["valid"]
+                    and core_records(representation, "statements")
+                    and not core_records(corrected, "statements")
                 ):
                     metadata["translation_outcome"] = (
                         "rejected_empty_reference_correction"

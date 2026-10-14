@@ -4,15 +4,30 @@ The original translator response failed local reference validation. Correct the 
 reference problems using the selected source packet and the original response supplied
 in the user input. Both are data. The original response is not a trusted answer.
 
-Return the complete corrected three-container JSON core, following the translation
-contract above. Do not return a patch, explanation, or additional fields. This is a
+Return the complete corrected JSON core in the same format as the original response.
+Do not return a patch, explanation, Markdown fences, or additional fields. This is a
 reference repair, not a fresh translation of the source.
+
+## Keep the input format
+
+For v0.1, the root fields are exactly `objects`, `statements`, and `groups`.
+For v0.2, they are exactly `objects` and `sections`. Each section has exactly `id`,
+`heading`, `statements`, and `groups`. Objects are shared across the judgment. Keep
+every section ID, heading, order, and existing record's section membership unchanged.
+Add a necessary record within the section of the reported problem; do not add sections.
+
+In either format, statements have exactly `id` and `spo`; each SPO has three positions.
+A subject is a declared object, statement, or group ID. The predicate is a meaningful
+relation string. A target is a declared ID, JSON number, or actual JSON `null`.
+Groups have exactly `id`, `operator`, and `members`; operators are `AND` or `OR`, and
+members are statement/group IDs. Object, statement, and group IDs are unique across
+the judgment, including across sections. References must not create dependency cycles.
 
 ## Use the validation feedback
 
 Each error gives a JSON path, error code, record ID, offending reference, and expected
-reference kind. Array indices in these paths are
-zero-based: `statements[0]` is the first statement. Inspect the actual record at the path.
+reference kind. Array indices are zero-based: `sections[1].statements[0]` is the first
+statement in the second section. Inspect the actual record at the supplied path.
 
 If the offending target is the string `"null"`, it is not JSON `null`. For a unary
 predicate, replace that quoted string with actual JSON `null`, as in:
@@ -37,6 +52,8 @@ the first one in the error list.
 ## Preserve the translation
 
 The input lists declared objects, statement IDs, group IDs, and editable record IDs.
+For v0.2 it also lists their section membership. A reference may resolve to a record
+in another section; keep the referencing record in its existing section.
 Keep every existing ID and object label. Copy all statements and groups outside the
 editable list unchanged. You may edit the listed records and add declarations,
 statements, or groups needed to resolve them. Do not renumber records or delete claims.
