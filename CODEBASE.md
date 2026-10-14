@@ -15,7 +15,7 @@ source-free verbalizer → saved reconstruction → researcher review.
 | [gemini.py](spo_legal/gemini.py) | Resolve configuration, build requests, and perform bounded HTTP attempts |
 | [network.py](spo_legal/network.py) | Classify errors using safe categories and static guidance |
 | [pipeline.py](spo_legal/pipeline.py) | Coordinate stages and retain each input, output, check, and failure |
-| [artifacts.py](spo_legal/artifacts.py) | Map stages to ordered folders and write each run's reader guide |
+| [artifacts.py](spo_legal/artifacts.py) | Map stages to fixed output paths deterministically |
 | [run_batch.py](scripts/run_batch.py) | Verify a manifest and run it in a new explicit batch directory |
 
 ## Prepare and verify input
@@ -92,11 +92,12 @@ section-aware extension is described in [SYMBOLIC_REPRESENTATION.md](SYMBOLIC_RE
 
 `RunResult` exposes status, output directory, exit code, failure category/hint, and
 translation outcome. Handled failures retain available artifacts and add `failure.json`.
-`artifact_layout_version` is 2. Each run includes `README.md` and `review.md` beside
+`artifact_layout_version` is 2. Each run includes `review.md` beside
 `run.json`, with separate `01_inputs`, `02_translation`, `03_corrections`,
 `04_verbalization`, and `05_final` folders as applicable. Paths in metadata are relative
 to the run directory. New CLI runs default to `runs/development`; batch outputs are organized by packet under
-an explicitly named experiment. See [runs/README.md](runs/README.md) for artifact order.
+an explicitly named experiment. No per-run README is generated; see the single
+[runs/README.md](runs/README.md) for artifact order.
 
 The existing offline suite covers malformed graphs, boundaries, request bytes/hashes,
 resource packaging, provider failures, source slices, and bounded corrections. Optional

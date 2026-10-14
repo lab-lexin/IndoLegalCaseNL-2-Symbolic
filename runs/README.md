@@ -1,11 +1,11 @@
 # Read outputs by stage
 
 Runs are organized by experiment and packet. Inside each timestamped run, numbered
-folders follow the pipeline. Start with that run's `README.md` for its status and links.
+folders follow the pipeline. The folder layout is defined deterministically by the
+pipeline's path helper. Read `run.json` for status and `05_final` for available results.
 
 ```text
 <run>/
-  README.md                 start here: status and available results
   run.json                  versions, settings, stages, accepted-attempt path
   review.md                 source / SPO / reconstruction inspection
   failure.json              present when the run fails
@@ -105,10 +105,11 @@ sidecars reconstructed from saved artifacts are explicitly marked as reconstruct
 
 Old source paths inside historical packets are evidence of their original configuration.
 Current byte-identical XML snapshots are in `data/sources`; historical requests are not
-rewritten to resemble a new experiment. Final core copies and navigation guides are
-derived additions, not new model results.
+rewritten to resemble a new experiment. Final core copies and updated navigation metadata are
+derived additions, not new model results. The completed migration utility has been removed;
+these records are retained only for traceability.
 
 New outputs are ignored by Git; the selected baseline and manual run are explicitly
 retained. Remove obsolete experiments deliberately, while keeping failed attempts within
-each retained experiment. `scripts/reorganize_runs.py` migrates flat runs once and skips
-already migrated runs. It makes no model calls.
+each retained experiment. Future runs write directly to this layout and need no migration
+step or generated README. This file is the single output-layout reference.

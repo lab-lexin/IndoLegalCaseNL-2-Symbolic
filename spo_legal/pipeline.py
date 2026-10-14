@@ -14,7 +14,6 @@ from .artifacts import (
     ARTIFACT_LAYOUT_VERSION,
     stage_directory,
     stage_file,
-    write_run_guide,
 )
 from .gemini import (
     DEFAULT_REQUEST_TIMEOUT,
@@ -537,7 +536,6 @@ def execute(
         exit_code = 2
     metadata["finished_at"] = datetime.now(timezone.utc).isoformat()
     write_json(directory / "run.json", metadata)
-    write_run_guide(directory, metadata)
     failure = metadata.get("failure", {})
     category = failure.get("category")
     return RunResult(

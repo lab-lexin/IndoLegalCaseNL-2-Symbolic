@@ -1,18 +1,15 @@
-"""Run layout preserves stage boundaries, accepted outputs, and historical bytes."""
+"""Run layout preserves stage boundaries and accepted outputs."""
 
 from __future__ import annotations
 
-import hashlib
 import json
 import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from scripts.reorganize_runs import migrate_run
 from spo_legal.gemini import Completion, CompletionFailure, Settings
 from spo_legal.pipeline import execute, write_json
-from spo_legal.schema import validate
 
 CORE = {
     "objects": {"o_book": "buku"},
@@ -52,9 +49,8 @@ class RunLayout(unittest.TestCase):
             self.assertFalse((run / "03_corrections").exists())
             self.assertEqual(
                 {p.name for p in run.iterdir() if p.is_file()},
-                {"README.md", "review.md", "run.json"},
+                {"review.md", "run.json"},
             )
-            self.assertIn("05_final", (run / "README.md").read_text())
 
     def test_invalid_supplied_core_has_no_final_outputs_or_verbalizer(self):
         with tempfile.TemporaryDirectory() as temporary:
@@ -76,49 +72,6 @@ class RunLayout(unittest.TestCase):
             self.assertTrue((run / "01_inputs/validation.json").exists())
             self.assertFalse((run / "04_verbalization").exists())
             self.assertFalse((run / "05_final").exists())
-            self.assertIn(
-                "No representation has been accepted", (run / "README.md").read_text()
-            )
-
-    def test_migration_preserves_bytes_and_updates_navigation_idempotently(self):
-        with tempfile.TemporaryDirectory() as temporary:
-            runs = Path(temporary) / "runs"
-            run = runs / "legacy"
-            run.mkdir(parents=True)
-            write_json(
-                run / "run.json",
-                {
-                    "status": "completed",
-                    "mode": "translate_then_verbalize",
-                    "validation": {"accepted_representation": "representation.json"},
-                    "prompts": {"translator": {}},
-                    "corrections": [],
-                },
-            )
-            write_json(run / "representation.json", CORE)
-            write_json(run / "validation.json", validate(CORE))
-            write_json(run / "translator_request.json", {"contents": ["saved request"]})
-            (run / "translator_raw.txt").write_bytes(b"unchanged model response\n")
-            (run / "reconstruction.txt").write_bytes(b"Buku telah dijual.\n")
-            before = {p.name: p.read_bytes() for p in run.iterdir()}
-            self.assertGreater(migrate_run(run, runs), 0)
-            migration = json.loads((run / "layout_migration.json").read_text())
-            for entry in migration["files"]:
-                current = (run / entry["to"]).read_bytes()
-                self.assertEqual(current, before[entry["from"]])
-                self.assertEqual(hashlib.sha256(current).hexdigest(), entry["sha256"])
-            self.assertEqual(
-                (run / "run.original.json").read_bytes(), before["run.json"]
-            )
-            metadata = json.loads((run / "run.json").read_text())
-            self.assertEqual(
-                metadata["validation"]["accepted_representation"],
-                "02_translation/representation.json",
-            )
-            self.assertEqual(
-                json.loads((run / "05_final/representation.json").read_text()), CORE
-            )
-            self.assertEqual(migrate_run(run, runs), 0)
 
     def test_verbalizer_failure_keeps_accepted_core_without_final_prose(self):
         with tempfile.TemporaryDirectory() as temporary:
@@ -145,9 +98,6 @@ class RunLayout(unittest.TestCase):
                 json.loads((run / "05_final/representation.json").read_text()), CORE
             )
             self.assertFalse((run / "05_final/reconstruction.txt").exists())
-            self.assertIn(
-                "accepted core remains available", (run / "README.md").read_text()
-            )
 
 
 if __name__ == "__main__":
