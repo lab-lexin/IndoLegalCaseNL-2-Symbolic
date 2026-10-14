@@ -16,8 +16,8 @@ graph for every sentence or require one uniquely correct decomposition.
 | Objects, identified SPO statements, AND/OR groups | Implemented as schema v0.1 |
 | Dynamic relations, shared IDs, numeric targets, unary statements, claim references | Supported by the current format |
 | General meaning-preservation conventions | Present in the translator instructions; model fidelity still needs review |
-| Shared objects with statements organized by element section | Agreed direction; section serialization and validation are not implemented |
-| Separate verbalization paragraphs for distinct element sections | Required direction; the current flat core cannot guarantee section membership |
+| Shared objects with statements organized by element section | Implemented as v0.2 technical support; active translator still requests v0.1 |
+| Separate verbalization paragraphs for distinct element sections | v0.4 verbalizer instructions read explicit v0.2 sections; model behavior needs evaluation |
 | Predicate opposition tables, extra negation operators, legal inference | Optional further work, not requirements for starting Phase 3 |
 
 ## Research scope
@@ -63,9 +63,9 @@ Our three-container JSON, statement references, and planned element-section orga
 are adaptations. We do not automatically copy the paper's prerequisite/main-requirement
 structure, omission of modals, treatment of OR as XOR, or compliance fallback.
 
-## The implemented semantic core
+## Supported formats and SPO conventions
 
-The current validator accepts exactly three containers:
+The validator retains the earlier v0.1 format with exactly three containers:
 
 ```json
 {
@@ -159,9 +159,15 @@ the verbalizer as part of the represented organization, without supplying origin
 
 The agreed next serialization has two root fields: shared `objects` and ordered `sections`.
 Each section has `id`, `heading`, `statements`, and `groups`. Statement/group IDs remain
-unique across sections; references can resolve across the whole judgment. This is an
-agreed target, not implemented behavior. Adding `sections` to a v0.1 core currently fails
-validation and requires a coordinated schema, prompt, and consumer update.
+unique across sections; references can resolve across the whole judgment. This is now
+implemented as v0.2 technical support. Section IDs identify containers, not propositions;
+an element appearing in an SPO must still be represented as a referent in `objects`.
+The validator accepts v0.1 and v0.2 as distinct exact formats, rejecting a mixed core.
+
+The [fictional section fixture](data/examples/synthetic_sections.representation.json)
+illustrates the format and a group referencing statements from another section. The
+current translator remains on v0.1 until its instructions and demonstrations are aligned.
+Supporting a format is separate from evaluating how faithfully a model produces it.
 
 ## General preservation conventions
 
@@ -205,7 +211,8 @@ Inspect source → SPO before inspecting SPO → reconstruction. When an output 
 
 ## Remaining work and limits
 
-1. Implement the agreed nested section format and section-aware reconstruction.
+1. Align the translator instructions and demonstrations with the implemented v0.2 format,
+   then activate that generation contract after the user's approval.
 2. Use the five manually prepared substantive-element inputs listed in
    [data/selection_manifest_substantive.json](data/selection_manifest_substantive.json).
 3. Revise the general prompt and demonstrations, inspect outputs, and record failure types.

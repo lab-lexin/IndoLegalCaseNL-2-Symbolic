@@ -35,6 +35,8 @@ runner performs packet checks before model calls. The included sources live in
 loads the Markdown template and, in few-shot mode, the same two valid synthetic pairs.
 `CompiledPrompt` stores separate instructions and user data with versions and hashes.
 `readable()` is a combined inspection view rather than the API request body.
+Its `schema_version` selects the request's generation contract. The active translator
+still uses v0.1; v0.2 generation support is available but not activated before prompt alignment.
 
 In `execute()`, `save_prompt()` saves the exact role text and constructs a credential-free
 request. `build_request()` supplies instruction/data roles and output configuration;
@@ -55,12 +57,18 @@ and numeric codes without copying credential-bearing exception strings.
 ## Validate and optionally repair references
 
 `checked_representation()` saves the raw/parsed attempt and structural report. `validate()`
-checks exact fields, ID uniqueness, target types, references, logical groups, and cycles.
-It does not assess source meaning.
+checks exact fields, ID uniqueness, target types, references, logical groups, and cycles
+for flat v0.1 or section-based v0.2. V0.2 section IDs/headings must be nonempty, and section
+IDs must be distinct. Object/statement/group references resolve across the whole judgment;
+section IDs are not content references. Model outputs must match the request's schema
+version. It does not assess source meaning.
 
 `reference_only()` limits model correction to reference errors. `compile_reference_correction()`
 supplies the latest response, declared IDs, editable records, selected source, and fresh
 feedback. `correction_preservation()` rejects deletion or rewriting of unaffected content.
+For v0.2 it also rejects changed format, section IDs/order/headings, and movement of
+existing statements or groups between sections. The correction request uses the current
+representation's schema and includes both global IDs and section membership.
 
 Each attempt is saved under `03_corrections/01/`, `02/`, and so on. Its `input.json`
 captures selected source, previous response, and validation feedback; `response.txt`,
@@ -72,7 +80,9 @@ first-pass versus corrected success. HTTP retries are separate from correction c
 
 ## Reconstruct the accepted core
 
-`semantic_core()` accepts only an exact valid v0.1 core and returns a deep copy.
+`semantic_core()` accepts an exact valid v0.1 or v0.2 core and returns a deep copy without
+flattening sections. `core_sections()` and `core_records()` provide technical traversal
+without rewriting the serialized core.
 `verbalizer_input()` exposes that core alone. `compile_verbalizer()` loads its separate
 instructions; `completion()` saves the raw prose in `04_verbalization/response.txt`
 and the completed reconstruction in `05_final/reconstruction.txt`.
@@ -85,8 +95,10 @@ available while no final reconstruction is produced.
 `verbalize` skips translation for a supplied core. The fixture provider skips credentials
 and HTTP, using supplied data plus `fixture_rendering()` for deterministic diagnostic notation.
 
-Explicit element-section membership is not yet represented in the core. The agreed
-section-aware extension is described in [SYMBOLIC_REPRESENTATION.md](SYMBOLIC_REPRESENTATION.md).
+V0.2 verbalizer input retains section headings, order, membership, and shared objects.
+The fixture renderer prints each section's heading and records in order. This is a
+deterministic technical rendering, not natural-language reconstruction. See
+[SYMBOLIC_REPRESENTATION.md](SYMBOLIC_REPRESENTATION.md) for the representation contract.
 
 ## Read completion and verify changes
 
@@ -98,6 +110,9 @@ translation outcome. Handled failures retain available artifacts and add `failur
 to the run directory. New CLI runs default to `runs/development`; batch outputs are organized by packet under
 an explicitly named experiment. No per-run README is generated; see the single
 [runs/README.md](runs/README.md) for artifact order.
+`run.json.schema_version` records the detected representation format rather than a
+hard-coded v0.1. Unparsed JSON has no detected version; stage prompt metadata separately
+records the generation contract. Batch case summaries include the detected version.
 
 The existing offline suite covers malformed graphs, boundaries, request bytes/hashes,
 resource packaging, provider failures, source slices, and bounded corrections. Optional

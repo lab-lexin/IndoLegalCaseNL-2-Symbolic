@@ -23,8 +23,8 @@ Prepared passage IDs/text + marked context
 | --- | --- | --- |
 | [Translator](spo_legal/prompt_templates/translator.md) | Task boundary, output contract, general decomposition and preservation conventions | 0.5 |
 | [Synthetic examples](spo_legal/prompt_templates/examples.json) | Two fixed fictional input/output demonstrations | One intention/timing example and one unary-conclusion/grounds example |
-| [Reference correction](spo_legal/prompt_templates/reference_correction.md) | Targeted edits from current output, declared IDs, and fresh errors | 0.3 |
-| [Verbalizer](spo_legal/prompt_templates/verbalizer.md) | Read the accepted core and reconstruct its meaning | 0.3 |
+| [Reference correction](spo_legal/prompt_templates/reference_correction.md) | Targeted edits from current output, declared IDs, and fresh errors; preserve v0.1/v0.2 format | 0.4 |
+| [Verbalizer](spo_legal/prompt_templates/verbalizer.md) | Read the accepted v0.1/v0.2 core and reconstruct its meaning | 0.4 |
 
 Templates are package resources, not an explanatory copy. `spo_legal/prompts.py` loads
 their actual text and records versions and hashes. The retained five-case baseline used
@@ -41,6 +41,10 @@ The output is exactly the implemented v0.1 core. Instructions explain identity r
 dynamic predicates, unary statements, statement references, and explicit AND/OR combinations.
 Qualifications may remain in predicates when scope is clear. Fulfilment is shown directly
 as a predicate with `null`, rather than requiring a status object.
+V0.2 is implemented for technical readers, but `TRANSLATOR_SCHEMA_VERSION` remains
+`0.1` until the translator template and demonstrations are aligned in the next approved
+item. Loaded demonstrations must match that active version. The request and local
+model-output check use the same version; there is no implicit format switch.
 
 The prompt preserves intention versus completion, negative or modal wording, participant
 and item links, quantities, time, attribution, definitions, and stated grounds. It gives
@@ -72,7 +76,11 @@ group-member errors. The same translator receives selected source, the current r
 response, the ID inventory, editable record IDs, and fresh validation errors.
 
 Python checks that existing IDs/labels survive and unaffected statements/groups remain
-unchanged. Each attempt has separate prompt, request, response, validation, and preservation
+unchanged. For v0.2 it also preserves section IDs, headings, order, and every existing
+record's section membership. The compiler inventories records across all sections and
+requests the same format as the current attempt. V0.2 repair uses its self-contained
+correction contract rather than appending the active v0.1 translator output instructions.
+Each attempt has separate prompt, request, response, validation, and preservation
 artifacts. A second eligible correction sees the latest output; the limit is two.
 Each attempt has a numbered folder under `03_corrections`; its `input.json` records
 the source, prior response, and feedback separately from that attempt's result.
@@ -89,17 +97,18 @@ under `04_verbalization`; accepted user-facing outputs live under `05_final`.
 It has no original source,
 translator examples, reviewer notes, or selection metadata.
 
-Version 0.3 asks for separate paragraphs when distinct element discussions are identifiable
-in represented content. The current flat core cannot guarantee membership. Explicit
-statement organization by element section and passing that organization to the verbalizer
-remain the next implementation step; do not describe them as already supported.
+Version 0.4 reads both formats. For v0.2 it follows represented section order and gives
+each section its own paragraph, preserving combined elements and resolving cross-section
+references. The accepted core enters the request unchanged. V0.1 retains the earlier
+instructions for distinct discussions identifiable from flat represented content.
 
 Five substantive inputs are prepared manually in
 [data/selection_manifest_substantive.json](data/selection_manifest_substantive.json).
 The next baseline will use one joint translation call per judgment and return shared
 `objects` with ordered `sections`, each containing `id`, `heading`, `statements`, and `groups`.
-The current prompt and generation schema still require the flat core; updating only the
-prompt is insufficient. Preserve original divisions, including combined elements and
+The v0.2 schema and technical readers are ready. The active translator prompt and
+demonstrations still require the flat core; their alignment and activation are the next
+separately approved item. Preserve original divisions, including combined elements and
 within-line boundaries. Automated input normalization and section discovery are deferred.
 
 ## What changes after a development run

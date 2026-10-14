@@ -68,8 +68,15 @@ The next implementation should:
 
 The initial baseline uses one joint translation call per judgment. The agreed next core
 has shared `objects` and ordered `sections`; each section has `id`, `heading`, `statements`,
-and `groups`. These choices require coordinated prompt/schema/consumer changes; prepared
-inputs alone do not implement them. Detailed comparison conditions remain for evaluation.
+and `groups`. Technical v0.2 support is now implemented, including validation, restricted
+correction, verbalizer input, fixture rendering, and version metadata. The active translator
+remains v0.1 until its instructions and demonstrations are aligned. Detailed comparison
+conditions remain for evaluation.
+
+Proceed item by item: discuss the concrete scope, obtain approval, implement and verify,
+then recap. Item 1 is technical format support. Item 2 is translator prompt/demonstration
+alignment and activation, item 3 is aligned-pipeline offline verification, and item 4 is
+the five-case development run and inspection. Approval of an item does not authorize later items.
 
 Reuse the existing translator → validation → bounded reference correction → verbalizer
 flow. Correction only repairs eligible reference errors under a preservation restriction;

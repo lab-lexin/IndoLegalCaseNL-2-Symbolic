@@ -36,11 +36,13 @@ Exact selected reasoning + marked context
 | [runs/README.md](runs/README.md) | Retained evidence, artifact reading order, and output layout |
 | [AGENTS.md](AGENTS.md) | Local rules for maintaining this project |
 
-The implemented core remains schema **v0.1**. Shared objects with statements organized
-by element section, followed by separate verbalization paragraphs, are agreed requirements
-for the next iteration. Explicit section membership is **not implemented yet**. Input
-discovery and cleanup are deferred; five substantive inputs have been prepared manually.
-One joint translation call per judgment is the chosen initial baseline.
+Technical readers support flat **v0.1** and section-based **v0.2**. The latter shares
+objects while organizing statements/groups inside ordered sections. Validation,
+reference repair, verbalizer input, and fixture rendering preserve that organization.
+The active translator still requests v0.1: its v0.5 instructions and fixed demonstrations
+will be aligned with v0.2 in the next approved work item. Input discovery and cleanup
+are deferred; five substantive inputs have been prepared manually. One joint translation
+call per judgment is the chosen next baseline.
 
 ## Run locally without a model
 
@@ -50,6 +52,7 @@ The five included source XML snapshots make packet verification independent of o
 ```powershell
 rtk proxy python -X utf8 -m spo_legal check-packets
 rtk proxy python -X utf8 -m spo_legal validate data/examples/bondowoso_ad2.representation.json
+rtk proxy python -X utf8 -m spo_legal validate data/examples/synthetic_sections.representation.json
 rtk proxy python -X utf8 -m spo_legal run --packet data/packets/bondowoso_ad2.json --provider fixture --representation data/examples/bondowoso_ad2.representation.json --output-dir runs/fixtures
 rtk proxy python -X utf8 -m unittest discover -s tests
 ```
@@ -57,6 +60,8 @@ rtk proxy python -X utf8 -m unittest discover -s tests
 The fixture path exercises validation and saved artifacts using a supplied representation.
 Its reconstruction is deterministic SPO notation, not model-generated Indonesian.
 The supplied Bondowoso representation is a historical researcher draft, not gold.
+The [section fixture](data/examples/synthetic_sections.representation.json) is fictional
+technical data illustrating a cross-section grounds reference, not a model translation.
 
 ## Run a model experiment
 
@@ -78,7 +83,8 @@ rtk proxy python -X utf8 scripts/run_batch.py --manifest data/selection_manifest
 
 The batch runner requires a new directory and verifies packets before calling a model.
 Its default manifest still selects the earlier Ad 2 inputs. The new packets can already
-enter the current pipeline, but output remains flat until the section-aware update is implemented.
+enter the current pipeline, but automatic translation remains flat until its prompt and
+demonstrations are aligned with v0.2. Supplied v0.2 cores can already be checked and read.
 It reads only local project data and explicit configuration. Installing this package
 with `rtk proxy python -m pip install .` is optional; direct module execution works from the checkout.
 
@@ -108,8 +114,10 @@ supplying meaning absent from the graph. Researcher confirmation remains pending
 
 The [run index](runs/index.json) also identifies the successful manual-draft verbalization.
 Requests, responses, and cores remain byte-preserved in the staged run layout. Current translator v0.5 and
-verbalizer v0.3 have not been assessed by a new live batch.
+verbalizer v0.4 have not been assessed by a new live batch. Correction v0.4 and verbalizer
+v0.4 add format support; the translator template and its demonstrations are unchanged.
 
 The project has no held-out semantic accuracy result or independent legal inference
-result. The next work is section-aware input/output organization and general translator
-development, followed by a frozen comparison on fresh judgments.
+result. The next approved work is translator prompt/demonstration alignment, followed
+by offline verification and a five-case development run. Each item is discussed and
+approved separately before implementation; frozen evaluation on fresh judgments comes later.

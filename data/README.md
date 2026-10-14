@@ -43,8 +43,9 @@ passage/context IDs and text, including headings occurring in that text.
 
 Use `--manifest data/selection_manifest_substantive.json` with `scripts/run_batch.py`
 to select this batch. Both the checker and runner still default to the earlier manifest.
-These packets are compatible with the existing input mechanism; section-aware symbolic
-output still requires the coordinated schema and prompt update.
+These packets are compatible with the existing input mechanism. Section-aware v0.2
+technical readers are implemented; automatic translation still uses v0.1 until its
+prompt and demonstrations are aligned and that contract is activated.
 
 ## Earlier Ad 2 inputs
 
@@ -70,6 +71,12 @@ The agreed next output uses shared `objects` and ordered `sections`, each contai
 `id`, `heading`, `statements`, and `groups`. Section organization is different from an
 AND/OR relationship. The initial baseline will translate the selected sections together
 in one call per judgment. Automated input discovery and cleanup are deferred.
+
+## Technical section fixture
+
+The [synthetic section fixture](examples/synthetic_sections.representation.json) is
+fictional technical data for checking v0.2 traversal and cross-section grounds references.
+It is not a translation result, a legal annotation, or an active few-shot demonstration.
 
 ## Historical researcher draft
 
