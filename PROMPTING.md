@@ -94,9 +94,13 @@ in represented content. The current flat core cannot guarantee membership. Expli
 statement organization by element section and passing that organization to the verbalizer
 remain the next implementation step; do not describe them as already supported.
 
-Input normalization, section detection, and joint versus separate translation calls remain
-open. Preserve original divisions, including combined elements and within-line boundaries.
-The next mechanism should be general across judgments rather than tailored to Wonosari.
+Five substantive inputs are prepared manually in
+[data/selection_manifest_substantive.json](data/selection_manifest_substantive.json).
+The next baseline will use one joint translation call per judgment and return shared
+`objects` with ordered `sections`, each containing `id`, `heading`, `statements`, and `groups`.
+The current prompt and generation schema still require the flat core; updating only the
+prompt is insufficient. Preserve original divisions, including combined elements and
+within-line boundaries. Automated input normalization and section discovery are deferred.
 
 ## What changes after a development run
 

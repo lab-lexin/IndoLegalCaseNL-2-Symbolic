@@ -4,17 +4,51 @@ This folder includes five byte-preserved normalized judgment XML snapshots in `s
 They support standalone packet verification. They are corpus XML, not verified original
 court PDFs; section labels, punctuation, spellings, and offence metadata may be imperfect.
 
-The [manifest](selection_manifest.json) records exact files, hashes, and boundaries.
+The [substantive manifest](selection_manifest_substantive.json) lists five manually
+prepared inputs covering each judgment's complete targeted substantive-element discussion.
 Packets retain original selected text, XML section labels, and line/character slices.
+The earlier [Ad 2 manifest](selection_manifest.json) and packets remain available for
+the historical baseline.
 
 ```powershell
-rtk proxy python -X utf8 -m spo_legal check-packets
+rtk proxy python -X utf8 -m spo_legal check-packets --manifest data/selection_manifest_substantive.json
 ```
 
 Run the command from the project root. It verifies agreement with included source bytes,
 not legal accuracy or original-PDF fidelity.
 
-| Packet | Current exact selection |
+## Prepared substantive inputs
+
+| Packet | Exact selection | Original organization |
+| --- | --- | --- |
+| [Bondowoso](packets/bondowoso_substantive.json) | Lines 214–243 in `riwayat_tuntutan` | Taking, ownership, and the stated decision not to examine the subsequent element |
+| [Wonosari](packets/wonosari_substantive.json) | Lines 216–226 | Separate Ad 2, Ad 3, and Ad 4 |
+| [Sukoharjo](packets/sukoharjo_substantive.json) | Lines 123–135 | Separate Ad 2, Ad 3, and Ad 4 |
+| [Bale Bandung](packets/bale_bandung_substantive.json) | Line 113 from column 64; lines 114–116, with line 115 split at its element boundary | Combined taking/ownership Ad 2, then unlawful-intention Ad 3 |
+| [Sidoarjo](packets/sidoarjo_substantive.json) | Lines 238–241 | One combined Ad 2; the selected text matches the earlier packet |
+
+These five packets contain 63 source slices. They exclude the `barangsiapa` analysis
+and later overall-disposition and sentencing discussion. Context arrays are currently
+empty; all selected substantive headings remain in the passage text. Bondowoso's stop
+statement stays with its ownership discussion rather than becoming an invented fourth
+element analysis. Bale Bandung's line 115 is stored as two exact slices: `p115a` contains
+the Ad 2 conclusion (columns 0–63, end-exclusive), and `p115b` contains the Ad 3 heading
+(columns 64–124). Its Ad 3 reasoning and conclusion remain in line 116. The XML is unchanged.
+
+Packet IDs and case information identify the selection. `source` records the XML file
+and hash; `passages` holds exact slices; `context` holds separately marked supporting
+text when needed; `selection` records manually reviewed bounds and notes. There is no
+single `element_heading` field in the multi-element packets. The model receives only
+passage/context IDs and text, including headings occurring in that text.
+
+Use `--manifest data/selection_manifest_substantive.json` with `scripts/run_batch.py`
+to select this batch. Both the checker and runner still default to the earlier manifest.
+These packets are compatible with the existing input mechanism; section-aware symbolic
+output still requires the coordinated schema and prompt update.
+
+## Earlier Ad 2 inputs
+
+| Packet | Historical exact selection |
 | --- | --- |
 | [Bondowoso](packets/bondowoso_ad2.json) | Lines 214–222 in `riwayat_tuntutan` |
 | [Wonosari](packets/wonosari_ad2.json) | Lines 216–220 |
@@ -23,8 +57,7 @@ not legal accuracy or original-PDF fidelity.
 | [Sidoarjo](packets/sidoarjo_ad2.json) | Lines 238–241 |
 
 These are development selections centered on Ad 2. The latter two combine substantive
-elements. Broader Ad 2–4 selections are not yet prepared; the complete included sources
-support that next step. All sections from a judgment must stay in one experimental split.
+elements. All sections from a judgment must stay in one experimental split.
 
 ## Preserve source and section boundaries
 
@@ -33,9 +66,10 @@ Element boundaries may occur within one XML line. Record precise slices rather t
 rewriting a line to manufacture a boundary. If a later input-cleaning step is adopted,
 keep its versioned derivative and mapping to the original.
 
-The agreed output shares objects while organizing statements by each judgment's actual
-element sections. Section organization is different from an AND/OR relationship. Its
-serialization and the joint/separate input mechanism remain open implementation choices.
+The agreed next output uses shared `objects` and ordered `sections`, each containing
+`id`, `heading`, `statements`, and `groups`. Section organization is different from an
+AND/OR relationship. The initial baseline will translate the selected sections together
+in one call per judgment. Automated input discovery and cleanup are deferred.
 
 ## Historical researcher draft
 

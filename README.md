@@ -39,7 +39,8 @@ Exact selected reasoning + marked context
 The implemented core remains schema **v0.1**. Shared objects with statements organized
 by element section, followed by separate verbalization paragraphs, are agreed requirements
 for the next iteration. Explicit section membership is **not implemented yet**. Input
-cleanup and joint versus separate section translation remain open choices.
+discovery and cleanup are deferred; five substantive inputs have been prepared manually.
+One joint translation call per judgment is the chosen initial baseline.
 
 ## Run locally without a model
 
@@ -67,14 +68,17 @@ rtk proxy python -X utf8 -m spo_legal run --packet data/packets/wonosari_ad2.jso
 rtk proxy python -X utf8 -m spo_legal verbalize --representation data/examples/bondowoso_ad2.representation.json --provider gemini --env-file .env.local --output-dir runs/manual/bondowoso
 ```
 
-The supplied Wonosari packet currently contains Ad 2 only. Ad 2–4 is the planned expanded
-development input. For a new batch over the current manifest:
+The example above uses the earlier Wonosari Ad 2 packet. Five complete substantive inputs
+are now listed in [data/selection_manifest_substantive.json](data/selection_manifest_substantive.json).
+For a new batch over those manually prepared inputs:
 
 ```powershell
-rtk proxy python -X utf8 scripts/run_batch.py --env-file .env.local --output-dir runs/development/new-five-case-iteration
+rtk proxy python -X utf8 scripts/run_batch.py --manifest data/selection_manifest_substantive.json --env-file .env.local --output-dir runs/development/new-five-case-iteration
 ```
 
 The batch runner requires a new directory and verifies packets before calling a model.
+Its default manifest still selects the earlier Ad 2 inputs. The new packets can already
+enter the current pipeline, but output remains flat until the section-aware update is implemented.
 It reads only local project data and explicit configuration. Installing this package
 with `rtk proxy python -m pip install .` is optional; direct module execution works from the checkout.
 

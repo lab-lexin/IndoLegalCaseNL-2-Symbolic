@@ -157,10 +157,11 @@ Verbalization should use distinct paragraphs for distinct element sections while
 preserving combined sections as written. Section organization must eventually reach
 the verbalizer as part of the represented organization, without supplying original prose.
 
-The simplest candidate is a section index referencing existing statement/group IDs.
-Its exact fields, membership rules, and serialization remain a Phase 3 implementation
-choice. Adding `sections` to a v0.1 core currently fails validation; this document is not
-a claim that multi-section output has already been implemented.
+The agreed next serialization has two root fields: shared `objects` and ordered `sections`.
+Each section has `id`, `heading`, `statements`, and `groups`. Statement/group IDs remain
+unique across sections; references can resolve across the whole judgment. This is an
+agreed target, not implemented behavior. Adding `sections` to a v0.1 core currently fails
+validation and requires a coordinated schema, prompt, and consumer update.
 
 ## General preservation conventions
 
@@ -188,9 +189,10 @@ and the element-section organization requirement. Demonstrations should illustra
 reusable patterns, not supply a target case's hand-built answer.
 
 Prepare exact source selections first. Element boundaries may occur within one XML line
-or under misleading document section tags. Input cleanup, section detection, and translating
-sections jointly versus separately remain open. Any text normalization must be versioned
-separately from the preserved source.
+or under misleading document section tags. Five complete substantive selections are now
+prepared manually. The initial baseline translates selected sections jointly, once per
+judgment. Automated section discovery and cleanup are deferred. Any text normalization
+must be versioned separately from the preserved source.
 
 Inspect source → SPO before inspecting SPO → reconstruction. When an output fails:
 
@@ -203,8 +205,9 @@ Inspect source → SPO before inspecting SPO → reconstruction. When an output 
 
 ## Remaining work and limits
 
-1. Choose and implement section membership and section-aware reconstruction.
-2. Prepare substantive-element development inputs, beginning with Wonosari Ad 2–4.
+1. Implement the agreed nested section format and section-aware reconstruction.
+2. Use the five manually prepared substantive-element inputs listed in
+   [data/selection_manifest_substantive.json](data/selection_manifest_substantive.json).
 3. Revise the general prompt and demonstrations, inspect outputs, and record failure types.
 4. Justify any representation extension with an observed limitation rather than a new
    hypothetical sentence; revisit this document when that evidence warrants a change.

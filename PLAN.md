@@ -49,8 +49,10 @@ limitation; do not add a new representation mechanism for every hypothetical sen
 
 ## Phase 3: the next iteration
 
-Begin with Wonosari's substantive Ad 2–4 reasoning. The current packet contains Ad 2
-only; a broader exact selection still needs preparation.
+Use all five existing development judgments. Their complete targeted substantive
+discussions have been manually prepared in
+[data/selection_manifest_substantive.json](data/selection_manifest_substantive.json).
+Automated input discovery and cleanup belong to a later end-to-end system.
 
 The next implementation should:
 
@@ -64,9 +66,10 @@ The next implementation should:
    reconstruction. Identify whether errors originate in selection, translation,
    representation, or verbalization.
 
-Joint translation of the selected sections is a reasonable initial condition to try.
-The final arrangement of model calls, section serialization, source cleanup, and detailed
-prompting remains open. The cleanup does not implement those choices implicitly.
+The initial baseline uses one joint translation call per judgment. The agreed next core
+has shared `objects` and ordered `sections`; each section has `id`, `heading`, `statements`,
+and `groups`. These choices require coordinated prompt/schema/consumer changes; prepared
+inputs alone do not implement them. Detailed comparison conditions remain for evaluation.
 
 Reuse the existing translator → validation → bounded reference correction → verbalizer
 flow. Correction only repairs eligible reference errors under a preservation restriction;
@@ -74,12 +77,12 @@ it does not restore omitted source meaning. Record first-pass and corrected succ
 
 ## Included development material
 
-| Case | Current selection | Useful variation |
+| Case | Prepared substantive selection | Useful variation |
 | --- | --- | --- |
-| Bondowoso | Ad 2, lines 214–222 | Definitions, taking coconuts, intended sale and arrest timing; reasoning appears under `riwayat_tuntutan` |
-| Wonosari | Ad 2, lines 216–220 | Taking a phone; later substantive elements appear separately |
-| Sukoharjo | Ad 2, lines 123–126 | Different actors for driving and selling a taxi |
-| Bale Bandung | Ad 2 slices within lines 113–115 | Taking and ownership combined; boundaries share XML lines |
+| Bondowoso | Lines 214–243 | Taking, ownership, and the decision not to examine the subsequent element; reasoning appears under `riwayat_tuntutan` |
+| Wonosari | Ad 2–4, lines 216–226 | Taking, ownership, and intention appear separately |
+| Sukoharjo | Ad 2–4, lines 123–135 | Different actors for driving, selling, and receiving proceeds |
+| Bale Bandung | Ad 2–3, line 113 from column 64 through line 116 | Taking and ownership combined; boundaries share XML lines |
 | Sidoarjo | Ad 2, lines 238–241 | Taking, ownership and intention combined |
 
 The [data documentation](data/README.md) describes local sources and packet verification.
