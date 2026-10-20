@@ -31,6 +31,22 @@
       "independent_semantic_evaluation": false
     },
     {
+      "id": "five-case-restricted-edits-v07",
+      "kind": "automatic_translation_and_reconstruction",
+      "path": "development/20261020-restricted-edits-v07",
+      "review": "development/20261020-restricted-edits-v07/review.md",
+      "scope": "five substantive-element development packets",
+      "schema_version": "0.2",
+      "translator_prompt": "0.7",
+      "correction_prompt": "0.7",
+      "correction_response_contract": "reference_edits_v1",
+      "verbalizer_prompt": "0.5",
+      "status": "all_five_completed",
+      "completed": 5,
+      "failed": 0,
+      "independent_semantic_evaluation": false
+    },
+    {
       "id": "bondowoso-manual-verbalization",
       "kind": "source_free_verbalization_of_researcher_draft",
       "path": "manual/bondowoso/20261007T144617Z_bcf2d914",

@@ -1,0 +1,203 @@
+{
+  "source": {
+    "passages": [
+      {
+        "id": "p238",
+        "text": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum"
+      },
+      {
+        "id": "p239",
+        "text": "menimbang bahwa yang dimaksud dengan unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum"
+      },
+      {
+        "id": "p240",
+        "text": "bahwa pada hari jumat tanggal 20 januari 2017 sekitar pukul 12 30 wib bertempat di masjid baiturrahman desa jati rt 03 rw 01 kec kab sidoarjo setelah selesai sholat hari jumat terdakwa melihat kotak amal yang disimpan di teras masjid dalam keadaan terbuka dan tidak terkunci pada saat itu suasana sepi sehingga timbul niat terdakwa untukmengambil uang di dalam kotak amal dan kemudian uang itu dimasukkan ke dalam saku baju yang dipakainya namun saat terdakwa memasukkan uang ke dalam saku bajunya perbuatan terdakwa tersebut diketahui takmir masjid baiturrahman dan akhirnya para takmir tersebt menggeledah baju terdakwa dan ditemukan uang tnai sebesar rp 508 000 lima ratus delapan ribu rupiah"
+      },
+      {
+        "id": "p241",
+        "text": "dengan demikian unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi"
+      }
+    ],
+    "context": []
+  },
+  "previous_representation": {
+    "objects": {
+      "o_element_ad_2": "unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "o_date": "hari Jumat tanggal 20 Januari 2017",
+      "o_time": "sekitar pukul 12.30 WIB",
+      "o_place": "masjid Baiturrahman Desa Jati RT 03 RW 01 Kec Kab Sidoarjo",
+      "o_terdakwa": "terdakwa",
+      "o_kotak_amal": "kotak amal",
+      "o_teras": "teras masjid",
+      "o_uang": "uang di dalam kotak amal",
+      "o_saku_baju": "saku baju yang dipakai terdakwa",
+      "o_perbuatan": "perbuatan terdakwa memasukkan uang ke dalam saku baju",
+      "o_takmir": "takmir masjid Baiturrahman",
+      "o_penggeledahan": "penggeledahan baju terdakwa oleh para takmir",
+      "o_jumlah_uang": "Rp508.000"
+    },
+    "sections": [
+      {
+        "id": "section_1",
+        "heading": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+        "statements": [
+          {
+            "id": "s1",
+            "spo": [
+              "o_kotak_amal",
+              "disimpan_di",
+              "o_teras"
+            ]
+          },
+          {
+            "id": "s2",
+            "spo": [
+              "o_kotak_amal",
+              "keadaan",
+              "terbuka"
+            ]
+          },
+          {
+            "id": "s3",
+            "spo": [
+              "o_kotak_amal",
+              "keadaan",
+              "tidak_terkunci"
+            ]
+          },
+          {
+            "id": "s4",
+            "spo": [
+              "o_terdakwa",
+              "melihat",
+              "o_kotak_amal"
+            ]
+          },
+          {
+            "id": "s5",
+            "spo": [
+              "o_terdakwa",
+              "pada_waktu",
+              "o_date"
+            ]
+          },
+          {
+            "id": "s6",
+            "spo": [
+              "o_terdakwa",
+              "pada_waktu",
+              "o_time"
+            ]
+          },
+          {
+            "id": "s7",
+            "spo": [
+              "o_terdakwa",
+              "bertempat_di",
+              "o_place"
+            ]
+          },
+          {
+            "id": "s8",
+            "spo": [
+              "o_place",
+              "suasana",
+              "sepi"
+            ]
+          },
+          {
+            "id": "s9",
+            "spo": [
+              "o_terdakwa",
+              "timbul_niat_untuk",
+              "o_uang"
+            ]
+          },
+          {
+            "id": "s10",
+            "spo": [
+              "o_terdakwa",
+              "memasukkan",
+              "o_uang"
+            ]
+          },
+          {
+            "id": "s11",
+            "spo": [
+              "o_terdakwa",
+              "memasukkan_ke_dalam",
+              "o_saku_baju"
+            ]
+          },
+          {
+            "id": "s12",
+            "spo": [
+              "o_perbuatan",
+              "diketahui_oleh",
+              "o_takmir"
+            ]
+          },
+          {
+            "id": "s13",
+            "spo": [
+              "o_takmir",
+              "melakukan",
+              "o_penggeledahan"
+            ]
+          },
+          {
+            "id": "s14",
+            "spo": [
+              "o_penggeledahan",
+              "ditemukan",
+              "o_jumlah_uang"
+            ]
+          },
+          {
+            "id": "s15",
+            "spo": [
+              "o_element_ad_2",
+              "telah_terpenuhi",
+              null
+            ]
+          }
+        ],
+        "groups": []
+      }
+    ]
+  },
+  "validation": {
+    "valid": false,
+    "schema_version": "0.2",
+    "errors": [
+      {
+        "path": "$.sections[0].statements[1].spo[2]",
+        "code": "undeclared_reference",
+        "record_id": "s2",
+        "reference": "terbuka",
+        "expected": "declared_id"
+      },
+      {
+        "path": "$.sections[0].statements[2].spo[2]",
+        "code": "undeclared_reference",
+        "record_id": "s3",
+        "reference": "tidak_terkunci",
+        "expected": "declared_id"
+      },
+      {
+        "path": "$.sections[0].statements[7].spo[2]",
+        "code": "undeclared_reference",
+        "record_id": "s8",
+        "reference": "sepi",
+        "expected": "declared_id"
+      }
+    ],
+    "counts": {
+      "objects": 13,
+      "statements": 15,
+      "groups": 0,
+      "sections": 1
+    },
+    "meaning_assessed": false
+  }
+}

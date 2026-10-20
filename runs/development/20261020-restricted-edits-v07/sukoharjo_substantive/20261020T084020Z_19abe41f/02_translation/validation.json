@@ -1,0 +1,62 @@
+{
+  "valid": false,
+  "schema_version": "0.2",
+  "errors": [
+    {
+      "path": "$.sections[0].statements[7].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s8",
+      "reference": "pengemudi taksi",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[0].statements[9].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s10",
+      "reference": "menyala",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[0].statements[10].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s11",
+      "reference": "makan",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[2].statements[7].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s43",
+      "reference": "mobil tanpa bpkb merek toyota tipe avanza veloz tahun 2014",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[2].statements[8].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s44",
+      "reference": "cha tolong carikan mobil avanza tahun 2014 yang tipe veloz",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[2].statements[17].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s53",
+      "reference": "memenuhi kebutuhan hidup sehari hari",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[2].statements[18].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s54",
+      "reference": "membeli pakaian",
+      "expected": "declared_id"
+    }
+  ],
+  "counts": {
+    "objects": 25,
+    "statements": 60,
+    "groups": 3,
+    "sections": 3
+  },
+  "meaning_assessed": false
+}

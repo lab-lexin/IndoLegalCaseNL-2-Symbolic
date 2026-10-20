@@ -1,0 +1,72 @@
+{
+  "add_objects": {
+    "o_pengemudi": "pengemudi taksi",
+    "o_menyala": "menyala",
+    "o_makan": "makan",
+    "o_car_request": "mobil tanpa bpkb merek toyota tipe avanza veloz tahun 2014",
+    "o_quote_1": "cha tolong carikan mobil avanza tahun 2014 yang tipe veloz",
+    "o_need_1": "memenuhi kebutuhan hidup sehari hari",
+    "o_clothes": "membeli pakaian"
+  },
+  "replace_statements": [
+    {
+      "id": "s8",
+      "spo": [
+        "o_andi",
+        "berperan_sebagai",
+        "o_pengemudi"
+      ]
+    },
+    {
+      "id": "s10",
+      "spo": [
+        "o_taxicar",
+        "kondisi_mesin",
+        "o_menyala"
+      ]
+    },
+    {
+      "id": "s11",
+      "spo": [
+        "o_andi",
+        "meninggalkan_untuk",
+        "o_makan"
+      ]
+    },
+    {
+      "id": "s43",
+      "spo": [
+        "o_hengly",
+        "permintaan_pencarian_mobil",
+        "o_car_request"
+      ]
+    },
+    {
+      "id": "s44",
+      "spo": [
+        "o_hengly",
+        "mengucapkan",
+        "o_quote_1"
+      ]
+    },
+    {
+      "id": "s53",
+      "spo": [
+        "o_terdakwa",
+        "tujuan_penggunaan",
+        "o_need_1"
+      ]
+    },
+    {
+      "id": "s54",
+      "spo": [
+        "o_terdakwa",
+        "tujuan_penggunaan",
+        "o_clothes"
+      ]
+    }
+  ],
+  "replace_groups": [],
+  "add_statements": [],
+  "add_groups": []
+}

@@ -1,0 +1,34 @@
+{
+  "valid": false,
+  "schema_version": "0.2",
+  "errors": [
+    {
+      "path": "$.sections[0].statements[1].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s2",
+      "reference": "terbuka",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[0].statements[2].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s3",
+      "reference": "tidak_terkunci",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[0].statements[7].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s8",
+      "reference": "sepi",
+      "expected": "declared_id"
+    }
+  ],
+  "counts": {
+    "objects": 13,
+    "statements": 15,
+    "groups": 0,
+    "sections": 1
+  },
+  "meaning_assessed": false
+}

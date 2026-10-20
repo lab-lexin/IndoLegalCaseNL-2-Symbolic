@@ -1,2 +1,3 @@
 # Preserve the recorded hashes of this development batch on every checkout.
 runs/development/20261020-five-case-events-v07/** -text whitespace=cr-at-eol
+runs/development/20261020-restricted-edits-v07/** -text whitespace=cr-at-eol

@@ -26,10 +26,12 @@ pipeline's path helper. Read `run.json` for status and `05_final` for available 
 
   03_corrections/
     01/
-      input.json            source + previous response + validation feedback
+      input.json            source + previous assembled SR + validation feedback
       system.txt / user.txt / prompt.txt / request.json
-      response.txt          this attempt's raw result
-      representation.json   this attempt's parsed output
+      response.txt          raw proposed edits
+      edits.json            parsed proposed edits
+      edits_validation.json edit shape and scope checks
+      representation.json   SR assembled by Python after edits pass
       validation.json       remaining structural errors
       preservation.json     whether unaffected content survived
       metadata.json         provider/stage result
@@ -64,10 +66,20 @@ relative path, such as `03_corrections/02/representation.json`. The `artifacts` 
 also points to final outputs. If verbalization fails, the accepted core remains available
 but no final reconstruction is produced. If no core is accepted, there is no `05_final`.
 
-For a correction, read `input.json` before `response.txt` and `validation.json`. This
-shows whether the attempt received the initial error or a new error introduced by a prior
-correction. Role files and `request.json` preserve the exact model input; metadata records
-versions, hashes, provider details, and available usage.
+For a correction, follow `input.json` → `response.txt` / `edits.json` →
+`edits_validation.json` → `representation.json` → `validation.json` / `preservation.json`.
+If edits fail scope or shape checks, no assembled candidate is written. Invalid JSON
+retains the raw response and edit-validation report but has no parsed `edits.json`.
+The next eligible attempt receives the latest assembled SR and new reference errors.
+Role files and `request.json` preserve exact model input; metadata records versions,
+hashes, provider details, and available usage.
+
+This describes correction v0.7 (`response_contract: reference_edits_v1`). Historical
+corrections through v0.6 returned whole cores: their raw response is the full SR, they
+have no edit files, and their `input.json` records `previous_response`. Historical
+artifacts keep their original bytes and metadata; the overall layout version stays 2.
+In new runs, `corrections[].edits_valid` describes edit checks, while `valid` and
+`error_count` describe the assembled SR and stay `null` if no candidate was assembled.
 
 ## Experiment directories
 
@@ -97,6 +109,11 @@ Bondowoso reconstruction, both using v0.1, alongside the retained
 The latter uses v0.2 and translator/correction/verbalizer prompts 0.7/0.6/0.5. Four cases
 completed and Wonosari failed correction validation. Source review records meaning
 errors separately from execution status. These cases are not a held-out benchmark.
+
+The subsequent [restricted-edit batch](development/20261020-restricted-edits-v07/review.md)
+uses prompts 0.7/0.7/0.5 and the same v0.2 schema. All five cases completed; four used
+one correction. Scope reports passed, but some repairs erased content by replacing
+meaningful arguments with `null`. Its review separates that loss from structural success.
 
 ## Historical layout migration
 
