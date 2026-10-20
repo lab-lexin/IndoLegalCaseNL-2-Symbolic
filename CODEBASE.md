@@ -12,6 +12,7 @@ source-free verbalizer → saved reconstruction → researcher review.
 | [packets.py](spo_legal/packets.py) | Verify source hashes, exact slices, and manifest consistency |
 | [prompts.py](spo_legal/prompts.py) | Prepare permitted inputs and load/compile packaged instructions |
 | [schema.py](spo_legal/schema.py) | Parse JSON, check the core and dependencies, and provide a generation schema |
+| [corrections.py](spo_legal/corrections.py) | Define permitted repair operations, check edit authority, and assemble a copy of the SR |
 | [gemini.py](spo_legal/gemini.py) | Resolve configuration, build requests, and perform bounded HTTP attempts |
 | [network.py](spo_legal/network.py) | Classify errors using safe categories and static guidance |
 | [pipeline.py](spo_legal/pipeline.py) | Coordinate stages and retain each input, output, check, and failure |
@@ -35,7 +36,8 @@ runner performs packet checks before model calls. The included sources live in
 loads the Markdown template and, in few-shot mode, the same two valid synthetic pairs.
 `CompiledPrompt` stores separate instructions and user data with versions and hashes.
 `readable()` is a combined inspection view rather than the API request body.
-Its `schema_version` selects the request's generation contract. The active translator
+Its `schema_version` identifies the SR format; correction additionally supplies its own
+`response_schema` and `response_contract`. The active translator
 uses v0.2 with matching section-based instructions and examples. The prompt version is
 0.7; fixed demonstration IDs and hashes distinguish the new examples from historical runs.
 Only the packaged fictional pairs are loaded. Corrected development drafts and review
@@ -67,22 +69,36 @@ IDs must be distinct. Object/statement/group references resolve across the whole
 section IDs are not content references. Model outputs must match the request's schema
 version. It does not assess source meaning.
 
-`reference_only()` limits model correction to reference errors. `compile_reference_correction()`
-supplies the latest response, declared IDs, editable records, selected source, and fresh
-feedback. `correction_preservation()` rejects deletion or rewriting of unaffected content.
-For v0.2 it also rejects changed format, section IDs/order/headings, and movement of
-existing statements or groups between sections. The correction request uses the current
-representation's schema and includes both global IDs and section membership.
-Repair instructions are standalone for both formats, independent of the active translator
-contract. This keeps supplied legacy-format correction requests on v0.1.
+`reference_only()` limits correction to undeclared references and invalid group members.
+`compile_reference_correction()` supplies the current SR, selected source, declared IDs,
+section membership, editable IDs, allowed addition sections, and fresh validation errors.
+Correction v0.7 requests `reference_edits_v1`, rather than another complete core.
 
-Each attempt is saved under `03_corrections/01/`, `02/`, and so on. Its `input.json`
-captures selected source, previous response, and validation feedback; `response.txt`,
-`representation.json`, `validation.json`, and `preservation.json` record its result.
-A second correction is allowed only if the latest
-output still has eligible errors. Malformed output, nonreference failures, or preservation
-violations stop before verbalization. `run.json` identifies the accepted core and records
-first-pass versus corrected success. HTTP retries are separate from correction calls.
+The model proposes additions and replacements. `apply_reference_edits()` independently
+checks the current errors, then accepts replacements only for flagged records. New objects
+cannot overwrite existing IDs/labels; new statements/groups need globally unused IDs
+and must belong to a section containing a flagged record. For flat v0.1 additions,
+`section_id` is `null`. Unknown operations, deletions, renaming, moving records, and
+duplicate replacements are rejected before assembly.
+
+Only after all edits pass does Python copy the current SR, replace authorized records
+in place, and append additions. Unaffected content stays as it was. `validate()` checks
+references and cycles on the assembled SR. `correction_preservation()` remains a separate
+defensive check for IDs, labels, headings, section order, membership, and unaffected records.
+The edit format is separate from the SR format; both v0.1 and v0.2 are supported.
+
+Each attempt is saved under `03_corrections/01/`, `02/`, and so on. `input.json` captures
+the selected source, previous assembled representation, and feedback. `response.txt`
+retains raw proposed edits; `edits.json` and `edits_validation.json` record parsed edits
+and scope/shape checks. When those checks pass, `representation.json`, `validation.json`,
+and `preservation.json` record the assembled candidate and its checks. Rejected edits
+produce no candidate. A second attempt sees the latest assembled SR and fresh reference
+errors, never the preceding edit response. The limit stays two.
+
+Malformed edits, scope violations, cycles, and other nonreference failures stop before
+verbalization. Source support and semantic necessity of additions remain review questions.
+`run.json` records edit validity separately from candidate validity and identifies the
+accepted core. HTTP retries remain separate from correction calls.
 
 ## Reconstruct the accepted core
 

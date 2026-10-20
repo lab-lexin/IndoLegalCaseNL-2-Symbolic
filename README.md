@@ -50,7 +50,7 @@ one joint translation call per judgment.
 The SR guide now clarifies how event objects connect an action's participants and
 circumstances, while statement references describe claims and their stated grounds.
 The corrected five-case examples illustrate that target. Translator v0.7, correction
-v0.6 and verbalizer v0.5 now apply the conventions; the two active demonstrations use
+v0.7 and verbalizer v0.5 now apply the conventions; the two active demonstrations use
 fictional books and a camera. Corrected case answers remain outside the model input.
 
 ## Run locally without a model
@@ -110,10 +110,11 @@ with `rtk proxy python -m pip install .` is optional; direct module execution wo
 | Reference repair | At most two eligible corrections; `--reference-corrections 0` or `1` changes the bound |
 | New CLI outputs | Timestamped directories under `runs/development`, or the explicit `--output-dir` |
 
-Invalid final output stops before verbalization. Reference correction preserves existing
-IDs/labels and unaffected records, with each attempt retained separately. It checks
-reference integrity and edit boundaries, not source meaning. HTTP retries are separate
-from correction calls; there is no automatic model or schema fallback.
+Invalid final output stops before verbalization. Correction now requests proposed edits;
+Python checks the scope and assembles the SR while preserving existing labels and
+unaffected records. Each attempt retains edits, assembled output, and separate checks.
+These check reference integrity and edit boundaries, not source meaning. HTTP retries
+are separate from correction calls; there is no automatic model or schema fallback.
 
 ## What has been demonstrated
 
@@ -130,13 +131,21 @@ preserve the original outputs and clarify the target for the next prompt revisio
 
 The [run index](runs/index.json) also identifies the earlier successful manual-draft
 verbalization. Requests, responses, and cores remain byte-preserved in the staged layout.
-The active revision uses translator v0.7, correction v0.6 and verbalizer v0.5, with the
-same section-based schema and bounded reference-repair mechanism. Its retained
+The latest retained batch used translator v0.7, correction v0.6 and verbalizer v0.5,
+with the section-based schema and bounded reference repair. Its
 [2026-10-20 five-case review](runs/development/20261020-five-case-events-v07/review.md)
 records two first-pass completions, two completions after one reference correction,
 and Wonosari's failed correction, which introduced a self-reference. Source review found
 omissions, wrong referents, and reconstruction filling gaps despite structural acceptance.
 Initial attempts, corrections, requests, and final outputs remain separate and unchanged.
+
+Correction v0.7 now uses restricted edits and deterministic assembly. Focused offline
+checks cover scope enforcement, fresh feedback, accepted-core routing, and the Wonosari
+regression. The translator, demonstrations, and verbalizer are unchanged. The
+[restricted-edit live batch](runs/development/20261020-restricted-edits-v07/review.md)
+completed all five cases: one initially valid, four after one repair. Scope checks
+passed, but Bondowoso and Sidoarjo repairs erased meaningful targets by replacing them
+with `null`. Structural completion therefore does not establish translation quality.
 
 The project has no held-out semantic accuracy result or independent legal inference
 result. Prompt alignment and the latest development run are complete. The next iteration

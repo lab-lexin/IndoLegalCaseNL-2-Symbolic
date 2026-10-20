@@ -71,25 +71,206 @@ has shared `objects` and ordered `sections`; each section has `id`, `heading`, `
 and `groups`. Technical v0.2 support is now implemented, including validation, restricted
 correction, verbalizer input, fixture rendering, and version metadata. The 2026-10-14
 development batch used translator v0.6 and exposed missing or changed meaning.
-Translator v0.7, correction v0.6 and verbalizer v0.5 now apply the clarified event/claim
+Translator v0.7, correction v0.7 and verbalizer v0.5 now apply the clarified event/claim
 conventions. Two fictional demonstrations teach those patterns without loading the
 corrected case answers. The [2026-10-20 development review](runs/development/20261020-five-case-events-v07/review.md)
-records four completed cases and one failed correction. Meaning errors remain in the
-accepted outputs; detailed comparison conditions remain to be fixed.
+records four completed cases and one failed correction, using correction v0.6.
+Meaning errors remain in the accepted outputs; detailed comparison conditions remain
+to be fixed.
 
 Proceed item by item: discuss the concrete scope, obtain approval, implement and verify,
 then recap. Technical support, initial prompt alignment, offline verification and the
 first substantive development batch are complete. The current follow-up documents the
 event/claim convention and supplies [corrected five-case examples](data/examples/reviewed_five_case_v02/review.md).
 Prompt alignment, focused offline checks, and the 2026-10-20 run and source review are
-complete. The next iteration must address observed omissions, wrong referents, correction
-scope violations, and reconstruction filling gaps. Restricted-edit correction is a
-proposal, not implemented behavior. Approval of an item does not authorize later items
-or additional live model runs. Checks stay focused on the current changes.
+complete. Restricted-edit correction v0.7 is implemented with focused offline verification:
+the model proposes edits, Python enforces scope and assembles the SR, and each attempt
+retains edits and its assembled candidate separately. The authorized
+[restricted-edit live batch](runs/development/20261020-restricted-edits-v07/review.md)
+completed all five cases, but exposed meaningful arguments being erased through `null`
+replacements in Bondowoso and Sidoarjo. Preventing that loss is the next correction
+discussion. Other omissions, wrong referents, and reconstruction filling gaps remain
+follow-up items. Approval of an item does not authorize later items or additional live
+model runs. Do not run automated tests unless the user explicitly asks.
 
 Reuse the existing translator → validation → bounded reference correction → verbalizer
 flow. Correction only repairs eligible reference errors under a preservation restriction;
 it does not restore omitted source meaning. Record first-pass and corrected success separately.
+
+## Proposed pipeline iteration: faithfulness and API usage
+
+Status: proposed implementation sequence. The cost baseline below comes from retained
+outputs; no runtime behavior, prompts, or model settings were changed for this plan.
+Implementation packages and paid runs remain separate approval items. Do not run
+automated tests unless the user explicitly asks.
+
+The target is a faithful NL-to-SR procedure with an affordable total cost per usable
+output. Count all attempts and failures. Fewer calls or a shorter SR are not improvements
+when they discard source content. The representation remains v0.2 for this iteration.
+
+### The complete flow and where each cost belongs
+
+```text
+Prepared judicial text
+    -> initial translation
+    -> local structural validation
+    -> bounded reference repair, only when eligible
+    -> structurally valid SR, or a recorded failure
+
+Saved SR + original judicial text
+    -> selected evaluation procedure
+       - source-free reconstruction -> comparison with original text
+       - direct source/SR inspection during calibration and diagnosis
+    -> quality findings + usage report
+    -> dataset inclusion decision or comparative-experiment result
+```
+
+Generation and evaluation use the same saved SR. Evaluating it again must not require
+another translation call. Translation-only output is not automatically a silver label:
+the dataset inclusion policy still needs a defined quality assessment. Keep technical
+completion, assessed quality, and dataset inclusion separate.
+
+Current code supports full translation/reconstruction and standalone verbalization of a
+supplied SR. It does not yet expose translation-only operation, a model judge, batch
+resume controls, or aggregate cost reporting. Per-stage provider usage is already saved.
+
+The [latest five-case run](runs/development/20261020-restricted-edits-v07/review.md)
+used 107,537 recorded tokens across 14 model-stage calls:
+
+| Stage | Calls | Input tokens | Output tokens | Total tokens | Share of total |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Translation | 5 | 31,497 | 16,381 | 47,878 | 44.5% |
+| Reference repair | 4 | 34,430 | 1,695 | 36,125 | 33.6% |
+| Reconstruction | 5 | 20,917 | 2,617 | 23,534 | 21.9% |
+
+These are token shares, not monetary shares. Prices depend on model, input/output,
+cache hits, and execution mode. Translation input includes 11,152 cached tokens;
+do not add them again to input totals. The future report should separate uncached
+input, cached input, output, and any separately reported reasoning tokens, following
+the provider's usage definitions without double counting.
+
+Four of five initial outputs needed repair. Repair input dominates its output: the
+current call resends the source, full SR, an overlapping ID/section inventory, and
+errors. For Bondowoso alone, its user payload has 42,063 characters: 14,631 source,
+17,505 SR, 6,100 inventory, and 3,827 feedback. Character counts locate duplication;
+they are not tokenizer-based savings estimates.
+
+### Package 1: separate execution stages and expose usage
+
+Make the existing flow controllable before comparing more expensive variants:
+
+- Add an explicit translation-only mode that saves the structurally accepted SR and
+  its existing attempt history, without invoking or requiring a verbalizer model.
+  Preserve the current full-round-trip mode and standalone verbalization behavior.
+- Aggregate already recorded usage by stage and case, including repairs, provider
+  retries, failures, and returned model versions. Incomplete usage stays unknown,
+  rather than becoming a zero. Monetary estimates need explicit versioned prices.
+- Let the batch runner choose the operation and retain enough status to evaluate
+  an existing SR later. Separate translation completion from reconstruction completion.
+
+Initial files: `spo_legal/pipeline.py`, `spo_legal/__main__.py`,
+`scripts/run_batch.py`, and the existing artifact/documentation contracts. Keep the
+stage folders and raw evidence. This package changes execution control and reporting;
+it introduces no new model call, evaluator, or SR field.
+
+Checkpoint: a concrete CLI/configuration contract for translation-only, existing
+round-trip, and later evaluation, with per-stage usage visible from retained artifacts.
+Any live verification requires its own authorization; no automated tests by default.
+
+### Package 2: improve the translator and its repair together
+
+Keep one joint initial translation as the baseline. Revise the prompt and fixed
+fictional demonstrations around the recurring error classes: undeclared string
+arguments, missing content, incorrect event/item/claim roles, identity reuse, and
+intended actions becoming completed actions. Preserve source ordering and actual
+element divisions. Do not shorten the output by summarizing away details.
+
+Use a readable sequence within the prompt: identify sections and shared referents,
+construct meaningful SPOs, retain qualifications and stated connections, then check
+coverage and references. The current prompt already asks for these operations;
+the revision must clarify their application and examples, not merely add more warnings.
+Clear and varied demonstrations are supported by Google's
+[prompt-design guidance](https://ai.google.dev/gemini-api/docs/prompting-strategies).
+Whether fewer or different examples work here remains an empirical question.
+
+Repair must preserve the content of an invalid argument while fixing its encoding.
+For example, replacing `keadaan -> terbuka` with `keadaan -> null` loses the condition;
+`terbuka -> null` can preserve it as a unary predicate. Preserve the edit-scope guard,
+but do not claim it checks meaning inside editable records. A blanket non-null-to-null
+ban would reject legitimate unary reformulations and is not the proposed solution.
+
+Reduce repair input deliberately. First remove redundant inventory information already
+present in the supplied SR. Then consider flagged records plus their reference dependencies
+and the shared referent dictionary, while retaining enough section information for valid
+additions. Keep the selected source text until reliable source-to-record mapping exists;
+do not guess a single supporting passage and lose cross-sentence context. Any smaller
+repair view must retain access to the context needed to resolve identity and scope.
+
+Compare revisions on source-to-SR faithfulness first, then reconstruction and total
+usage. The five current cases are development inputs; success on them is not a benchmark.
+Do not invoke an extra LLM review or rewrite unconditionally just to obtain a valid graph.
+Reference repair still cannot restore omissions in structurally valid content.
+
+A staged translator remains a possible comparison condition: identify source components
+and shared referents, then produce the final SPOs. The methodological precedent is
+R. Nugroho, A. Krisnadhi, and A. Saptawijaya (2025), "Large Language Model-Based
+Extraction of Logic Rules from Technical Standards for Automatic Compliance Checking,"
+Jurnal RESTI 9(2), 343–356, Section 2.6, pp. 350–351. Their pipeline resolves references,
+identifies clause parts/objects, extracts atomic statements, and prepares JSON before
+Python builds logic rules. Our adaptation would target judicial translation, not
+prerequisite/main-requirement extraction or executable compliance rules. Its additional
+calls and possible error propagation must be measured; more stages do not establish
+better faithfulness or lower total cost for our task.
+
+Checkpoint: a versioned translation/repair candidate with documented source-level
+findings, first-pass and corrected validity, and complete usage for any authorized run.
+
+### Package 3: finalize evaluation, then prepare large runs
+
+Build the evaluation branch from saved SRs. The working reconstruction-based approach
+remains source-free SR-to-Indonesian verbalization followed by an LLM comparison with
+the original text. The judge should identify concrete omissions, additions, wrong
+referents, changed qualifications, and connections, with source and output evidence.
+Keep source-to-SR inspection available because verbalization can conceal graph errors.
+Calibrate the judge and verbalizer on reviewed development examples before applying
+a quality filter at scale. Model judgments remain model-assessed evidence.
+
+A direct source/SR judge is a possible cheaper alternative to reconstruction plus
+judging. It changes the assessment procedure and must be compared/calibrated first;
+do not silently substitute it to save a call. Every final comparison condition must
+use the same frozen evaluator. Full-dataset screening versus an audited sample is
+also a protocol/budget decision, not an automatic consequence of translation-only mode.
+
+Before bulk generation, add stage-aware resume, immutable configuration snapshots,
+explicit call/token budgets, and stopping behavior for repeated provider/configuration
+failures. Reuse completed stages only when their source, upstream SR, prompts, model,
+schema, and settings match. A rerun for statistical replication remains a fresh run;
+resume must not silently substitute an older stochastic output for it.
+
+Keep common instructions/examples stable at the start of requests, record actual cache
+hits, and assess whether explicit caching is worthwhile for the selected model. Google's
+[caching guidance](https://ai.google.dev/gemini-api/docs/caching) supports common-prefix
+reuse; cache savings must not be assumed for every request. The existing run already
+records some cache hits.
+
+For large non-urgent workloads, investigate the provider's Batch API after confirming
+selected-model support. Google's [Batch API documentation](https://ai.google.dev/gemini-api/docs/batch-api)
+describes asynchronous processing at 50% of standard interactive prices, with a target
+turnaround of 24 hours. Batch translation, eligible repairs, and evaluation are dependent
+waves, not one undifferentiated job. `scripts/run_batch.py` currently loops over ordinary
+requests; it does not use the provider Batch API. Record job IDs to avoid duplicate
+submissions and billing; do not assume batch and cache discounts simply add together.
+
+For the research experiment, freeze a single-pass or full-pipeline comparison policy:
+applying extra repairs to one model condition but not another changes what is being
+compared. Keep judgment-level splits, reviewed development material, silver-label
+generation, and held-out evaluation distinct. Fine-tuning uses only the designated
+training split after its inclusion policy is established. Larger-model outputs alone
+are not correctness guarantees.
+
+Checkpoint: a frozen generation/evaluation protocol, stage-level usage and review
+report, resumable budgeted execution, and dataset split/inclusion decisions. Quality
+and cost remain separate reported outcomes; neither substitutes for the other.
 
 ## Included development material
 

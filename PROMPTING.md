@@ -24,15 +24,18 @@ Prepared passage IDs/text + marked context
 | --- | --- | --- |
 | [Translator](spo_legal/prompt_templates/translator.md) | Joint v0.2 translation with meaningful SPOs, event participants, claim attribution, shared identity and source scope | 0.7 |
 | [Synthetic examples](spo_legal/prompt_templates/examples.json) | Two fixed fictional input/output demonstrations | Book movement/intention and joint camera sale/evidence/conclusion |
-| [Reference correction](spo_legal/prompt_templates/reference_correction.md) | Same-format targeted repair; event/claim conventions apply only within the permitted edit boundary | 0.6 |
+| [Reference correction](spo_legal/prompt_templates/reference_correction.md) | Proposed edits for flagged records and necessary additions; Python checks scope and assembles the SR | 0.7 |
 | [Verbalizer](spo_legal/prompt_templates/verbalizer.md) | Follow event and claim links in the accepted core; preserve unknown participants and source scope | 0.5 |
 
 Templates are package resources, not an explanatory copy. `spo_legal/prompts.py` loads
 their actual text and records versions and hashes. The 2026-10-14 development batch
 used translator 0.6, correction 0.5 and verbalizer 0.4. The
 [2026-10-20 development run](runs/development/20261020-five-case-events-v07/review.md)
-used the current versions: four cases completed and one failed correction validation.
-Source review still found meaning errors. The JSON schema remains v0.2.
+used translator 0.7, correction 0.6 and verbalizer 0.5: four cases completed and one
+failed correction validation. Source review still found meaning errors. Correction 0.7
+also completed a [five-case live batch](runs/development/20261020-restricted-edits-v07/review.md).
+All five completed structurally; repairs still erased meaningful arguments in two cases.
+The SR schema remains v0.2.
 
 ## A general translation contract
 
@@ -125,22 +128,29 @@ There is no silent output-mode or model fallback. Saved request bytes are the by
 ## Bounded reference correction
 
 Correction runs only when parsed output has exclusively undeclared-reference or invalid
-group-member errors. The same translator receives selected source, the current raw
-response, the ID inventory, editable record IDs, and fresh validation errors.
+group-member errors. The same translator model receives the selected source, current SR,
+ID inventory, editable IDs, allowed addition sections, and fresh validation errors.
 
-Python checks that existing IDs/labels survive and unaffected statements/groups remain
-unchanged. For v0.2 it also preserves section IDs, headings, order, and every existing
-record's section membership. The compiler inventories records across all sections and
-requests the same format as the current attempt. Both formats use the self-contained
-correction contract, so a legacy repair cannot inherit the active v0.2 translation contract.
-Correction v0.6 clarifies the event/claim roles for necessary repairs and additions.
-It does not expand the editable record list or require reformatting valid legacy actions.
-The compiler remains independent of the active translator contract.
-Each attempt has separate prompt, request, response, validation, and preservation
-artifacts. A second eligible correction sees the latest output; the limit is two.
-Each attempt has a numbered folder under `03_corrections`; its `input.json` records
-the source, prior response, and feedback separately from that attempt's result.
-Malformed output, other structural errors, or a preservation violation stop reconstruction.
+Correction v0.7 returns an edit object with five fields: `add_objects`,
+`replace_statements`, `replace_groups`, `add_statements`, and `add_groups`. Unused fields
+are empty. For example, a missing declaration for a source-supported book can be repaired
+with `"add_objects": {"o_book": "buku"}` and four empty arrays. No full SR is requested.
+
+Python derives authority from local validation. Only flagged records may be replaced;
+existing IDs and object labels cannot be overwritten. Additions need unused IDs, and
+new statements/groups must specify an affected section through `section_id` (`null`
+for flat v0.1). All edits are checked before a copy is assembled. Python preserves
+unaffected records, positions, sections, and headings, then validates the assembled
+graph and checks preservation. This edit contract is independent of the translator's
+SR schema and works with both supported formats. Event/claim conventions apply within
+the repair boundary; they do not authorize rewriting valid legacy actions.
+
+Each numbered correction folder retains the input, prompt, request, raw edits, parsed
+edits, and edit-validation report. Authorized edits also produce an assembled SR,
+structural report, and preservation report. A second eligible attempt receives that
+assembled SR and freshly computed errors, not the previous edit object. The limit is
+two. Malformed edits, unauthorized changes, cycles, and other nonreference failures
+stop reconstruction. See [runs/README.md](runs/README.md) for the file sequence.
 
 This edits references under a restricted contract. It does not establish semantic correctness
 or fill omitted meaning. Report initial validity separately from validity after correction.
@@ -184,15 +194,21 @@ not proof of better faithfulness. Version changes and new outputs remain separat
 prior evidence. Freeze prompts, demonstrations, settings, and review rules before evaluating
 fresh judgments.
 
-Focused offline verification on 2026-10-20 passed 60 tests, with one optional wheel-build
+Earlier prompt-alignment verification on 2026-10-20 passed 60 tests, with one optional wheel-build
 check skipped. The checks cover request boundaries, packaged resources, both core formats,
 and bounded repair. Both prompt styles were also compiled for all five actual packets
 with reference annotations attached as metadata; the annotations were excluded. These
 checks do not measure live translation quality. The separately recorded 2026-10-20 run
-and source review provide the latest model evidence: event links improved in some places,
+and source review provided the preceding model evidence: event links improved in some places,
 but omissions, wrong referents, and verbalizer gap filling remain. Wonosari's correction
-also changed an unaffected record into a self-reference and was rejected. The current
-corrector still returns a complete core; a restricted-edit mechanism is only proposed.
+also changed an unaffected record into a self-reference and was rejected. That
+historical corrector returned a complete core. Correction v0.7 now uses restricted edits,
+with focused offline checks including rejection of the observed Wonosari `s22` rewrite.
+The subsequent [restricted-edit batch](runs/development/20261020-restricted-edits-v07/review.md)
+completed all five cases with four accepted repairs. Bondowoso's 17 edited targets and
+Sidoarjo's three edited targets became `null`, losing explicit content while passing
+scope and reference checks. The next repair-quality discussion must address this loss;
+the live batch does not establish an overall semantic-quality improvement.
 
 The design draws on the paper's staged extraction and structured intermediate representation.
 Provider documentation describes the request interface; the judicial-text conventions
