@@ -15,6 +15,7 @@ from .artifacts import (
     stage_directory,
     stage_file,
 )
+from .corrections import REFERENCE_EDIT_FORMAT, REFERENCE_ERRORS, apply_reference_edits
 from .gemini import (
     DEFAULT_REQUEST_TIMEOUT,
     DEFAULT_TEMPERATURE,
@@ -45,7 +46,6 @@ from .schema import (
     LEGACY_SCHEMA_VERSION,
     SECTION_SCHEMA_VERSION,
     InputError,
-    core_records,
     core_sections,
     parse_json,
     read_json,
@@ -64,9 +64,7 @@ def write_json(path: Path, value: Any, *, allow_nan: bool = False) -> None:
 def reference_only(report: dict[str, Any]) -> bool:
     """Only reference errors are eligible for the narrowly scoped correction stage."""
     return bool(report["errors"]) and all(
-        error["code"]
-        in {"undeclared_reference", "expected_statement_or_group_reference"}
-        for error in report["errors"]
+        error["code"] in REFERENCE_ERRORS for error in report["errors"]
     )
 
 
@@ -264,6 +262,7 @@ def execute(
                 output_mode=mode,
                 temperature=temperature,
                 schema_version=prompt.schema_version or LEGACY_SCHEMA_VERSION,
+                response_schema=prompt.response_schema,
             )
             if provider == "gemini"
             else None
@@ -426,7 +425,6 @@ def execute(
                 or not reference_only(report)
             ):
                 raise InputError("invalid_representation")
-            current_raw = raw_representation
             for attempt in range(1, reference_corrections + 1):
                 stage = (
                     "reference_correction"
@@ -434,13 +432,13 @@ def execute(
                     else f"reference_correction_{attempt}"
                 )
                 correction_prompt = compile_reference_correction(
-                    selected, current_raw, report
+                    selected, json.dumps(representation, ensure_ascii=False), report
                 )
                 write_json(
                     artifact(stage, "input.json"),
                     {
                         "source": selected,
-                        "previous_response": current_raw,
+                        "previous_representation": representation,
                         "validation": report,
                     },
                 )
@@ -454,39 +452,43 @@ def execute(
                     "valid": None,
                     "error_count": None,
                     "preservation_valid": None,
+                    "edits_valid": None,
+                    "edit_format": REFERENCE_EDIT_FORMAT,
                 }
                 metadata["corrections"].append(attempt_metadata)
-                corrected_raw = completion(stage, correction_request)
+                edits_raw = completion(stage, correction_request)
+                metadata["stage"] = stage + "_edits"
                 try:
-                    corrected, corrected_report = checked_representation(
-                        corrected_raw,
-                        stage=stage,
-                        expected_version=representation_version(representation),
-                    )
-                except InputError:
-                    attempt_metadata.update(valid=False, error_count=1)
-                    raise
+                    edits = parse_json(edits_raw)
+                except InputError as exc:
+                    edit_report = {
+                        "valid": False,
+                        "edit_format": REFERENCE_EDIT_FORMAT,
+                        "errors": [{"path": "$", "code": str(exc)}],
+                        "meaning_assessed": False,
+                    }
+                    write_json(artifact(stage, "edits_validation.json"), edit_report)
+                    attempt_metadata.update(edits_valid=False)
+                    metadata["translation_outcome"] = "rejected_reference_edits"
+                    raise InputError("invalid_reference_edits_json") from None
+                write_json(artifact(stage, "edits.json"), edits, allow_nan=True)
+                corrected, edit_report = apply_reference_edits(
+                    representation, edits, report
+                )
+                write_json(artifact(stage, "edits_validation.json"), edit_report)
+                attempt_metadata["edits_valid"] = edit_report["valid"]
+                if not edit_report["valid"]:
+                    metadata["translation_outcome"] = "rejected_reference_edits"
+                    raise InputError("invalid_reference_edits")
+                corrected, corrected_report = checked_representation(
+                    json.dumps(corrected, ensure_ascii=False),
+                    stage=stage,
+                    expected_version=representation_version(representation),
+                )
                 attempt_metadata.update(
                     valid=corrected_report["valid"],
                     error_count=len(corrected_report["errors"]),
                 )
-                if (
-                    corrected_report["valid"]
-                    and core_records(representation, "statements")
-                    and not core_records(corrected, "statements")
-                ):
-                    metadata["translation_outcome"] = (
-                        "rejected_empty_reference_correction"
-                    )
-                    raise InputError("empty_reference_correction")
-                # Malformed shapes/cycles are outside the reference repair contract.
-                if not corrected_report["valid"] and not reference_only(
-                    corrected_report
-                ):
-                    metadata["translation_outcome"] = (
-                        "invalid_after_reference_correction"
-                    )
-                    raise InputError("invalid_representation")
                 preservation = correction_preservation(
                     representation, corrected, report
                 )
@@ -498,6 +500,14 @@ def execute(
                         "rejected_changed_reference_correction"
                     )
                     raise InputError("correction_changed_unaffected_content")
+                # Cycles and other structural failures cannot trigger another repair.
+                if not corrected_report["valid"] and not reference_only(
+                    corrected_report
+                ):
+                    metadata["translation_outcome"] = (
+                        "invalid_after_reference_correction"
+                    )
+                    raise InputError("invalid_representation")
                 if corrected_report["valid"]:
                     representation = corrected
                     accepted_file = stage_file(stage, "representation.json")
@@ -506,12 +516,8 @@ def execute(
                 metadata["translation_outcome"] = "invalid_after_reference_correction"
                 if attempt == reference_corrections:
                     raise InputError("invalid_representation")
-                # Next attempt sees the latest output and freshly recomputed errors.
-                representation, report, current_raw = (
-                    corrected,
-                    corrected_report,
-                    corrected_raw,
-                )
+                # Next attempt sees the assembled SR, never the previous edit response.
+                representation, report = corrected, corrected_report
         metadata["validation"]["accepted_representation"] = accepted_file
         artifact("final", "representation.json").write_bytes(
             (directory / accepted_file).read_bytes()

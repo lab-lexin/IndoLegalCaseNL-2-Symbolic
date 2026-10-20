@@ -194,9 +194,11 @@ class SectionRepair(unittest.TestCase):
             style="zero-shot",
         )
         self.assertEqual(prompt.schema_version, "0.1")
-        self.assertEqual(prompt.version, "0.6")
+        self.assertEqual(prompt.version, "0.7")
         self.assertNotIn(current.instructions, prompt.instructions)
-        self.assertIn("same format as the original response", prompt.instructions)
+        self.assertIn("Return one JSON edit object", prompt.instructions)
+        self.assertIn("actual JSON `null` as `section_id`", prompt.instructions)
+        self.assertEqual(prompt.response_contract, "reference_edits_v1")
         self.assertIn('"schema_version": "0.1"', prompt.user_payload)
         self.assertIn("$.statements[1].spo[2]", prompt.user_payload)
 
@@ -223,6 +225,9 @@ class SectionRepair(unittest.TestCase):
         )
         self.assertEqual(inventory["group_ids"], ["g1"])
         self.assertEqual(inventory["editable_statement_or_group_ids"], ["s2"])
+        self.assertEqual(inventory["editable_statement_ids"], ["s2"])
+        self.assertEqual(inventory["editable_group_ids"], [])
+        self.assertEqual(inventory["allowed_addition_section_ids"], ["section_a"])
         self.assertEqual(
             [section["id"] for section in inventory["sections"]],
             ["section_a", "section_b"],
@@ -363,7 +368,14 @@ class SectionRuns(unittest.TestCase):
         return result, client.return_value.complete.call_args_list
 
     def test_nested_reference_repair_routes_the_accepted_core_and_schema(self):
-        result, calls = self.run_mocked(missing_shelf(), section_core())
+        edits = {
+            "add_objects": {"o_shelf": section_core()["objects"]["o_shelf"]},
+            "replace_statements": [],
+            "replace_groups": [],
+            "add_statements": [],
+            "add_groups": [],
+        }
+        result, calls = self.run_mocked(missing_shelf(), edits)
         self.assertEqual(result.status, "completed")
         self.assertEqual(len(calls), 3)
         run = result.output_dir
@@ -374,11 +386,15 @@ class SectionRuns(unittest.TestCase):
             (run / "03_corrections/01/representation.json").read_bytes(),
             (run / "05_final/representation.json").read_bytes(),
         )
-        for call in calls[:2]:
-            schema = call.args[0]["generationConfig"]["responseFormat"]["text"][
-                "schema"
-            ]
-            self.assertEqual(schema["required"], ["objects", "sections"])
+        translator_schema = calls[0].args[0]["generationConfig"]["responseFormat"][
+            "text"
+        ]["schema"]
+        correction_schema = calls[1].args[0]["generationConfig"]["responseFormat"][
+            "text"
+        ]["schema"]
+        self.assertEqual(translator_schema["required"], ["objects", "sections"])
+        self.assertEqual(set(correction_schema["required"]), set(edits))
+        self.assertFalse(correction_schema["additionalProperties"])
 
     def test_invalid_repair_cannot_change_format_or_move_a_claim(self):
         moved = section_core()
@@ -386,8 +402,8 @@ class SectionRuns(unittest.TestCase):
             moved["sections"][0]["statements"].pop(1)
         )
         for correction, category in (
-            (legacy_core(), "invalid_representation"),
-            (moved, "correction_changed_unaffected_content"),
+            (legacy_core(), "invalid_reference_edits"),
+            (moved, "invalid_reference_edits"),
         ):
             with self.subTest(category=category):
                 result, calls = self.run_mocked(missing_shelf(), correction)

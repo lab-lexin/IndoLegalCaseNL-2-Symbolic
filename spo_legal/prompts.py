@@ -8,6 +8,11 @@ from dataclasses import dataclass
 from importlib import resources
 from typing import Any
 
+from .corrections import (
+    REFERENCE_EDIT_FORMAT,
+    reference_edit_schema,
+    reference_edit_scope,
+)
 from .schema import (
     LEGACY_SCHEMA_VERSION,
     SECTION_SCHEMA_VERSION,
@@ -21,7 +26,7 @@ from .schema import (
 
 TRANSLATOR_PROMPT_VERSION = "0.7"
 VERBALIZER_PROMPT_VERSION = "0.5"
-REFERENCE_CORRECTION_PROMPT_VERSION = "0.6"
+REFERENCE_CORRECTION_PROMPT_VERSION = "0.7"
 TRANSLATOR_SCHEMA_VERSION = SECTION_SCHEMA_VERSION
 PROMPT_STYLES = ("zero-shot", "few-shot")
 
@@ -142,6 +147,8 @@ class CompiledPrompt:
     examples_sha256: str | None = None
     example_hashes: tuple[tuple[str, str], ...] = ()
     schema_version: str | None = None
+    response_schema: dict[str, Any] | None = None
+    response_contract: str | None = None
 
     def readable(self) -> str:
         """Human inspection artifact; the API receives the two fields separately."""
@@ -153,7 +160,7 @@ class CompiledPrompt:
         )
 
     def metadata(self) -> dict[str, Any]:
-        return {
+        metadata = {
             "version": self.version,
             "schema_version": self.schema_version,
             "sha256": _digest(self.readable()),
@@ -165,6 +172,9 @@ class CompiledPrompt:
             "examples_sha256": self.examples_sha256,
             "example_hashes": dict(self.example_hashes),
         }
+        if self.response_contract is not None:
+            metadata["response_contract"] = self.response_contract
+        return metadata
 
 
 def compile_translator(packet: Any, *, style: str = "few-shot") -> CompiledPrompt:
@@ -204,7 +214,7 @@ def compile_translator(packet: Any, *, style: str = "few-shot") -> CompiledPromp
 def compile_reference_correction(
     packet: Any, original_raw: str, report: dict[str, Any]
 ) -> CompiledPrompt:
-    """Supply the current attempt, its ID inventory, and freshly computed errors."""
+    """Request restricted edits against the current SR and freshly computed errors."""
     selected = translator_input(packet)
     current = parse_json(original_raw)
     version = representation_version(current)
@@ -218,6 +228,7 @@ def compile_reference_correction(
         "editable_statement_or_group_ids": sorted(
             {error["record_id"] for error in report["errors"] if "record_id" in error}
         ),
+        **reference_edit_scope(current, report),
     }
     if version == SECTION_SCHEMA_VERSION:
         inventory["sections"] = [
@@ -229,14 +240,14 @@ def compile_reference_correction(
             }
             for section in core_sections(current)
         ]
-    # Repair follows the current core's format, independent of new translation defaults.
+    # Edits target the current core's format, independent of translation defaults.
     instructions, template_hash = load_template("reference_correction")
     payload = (
         "# Selected source packet\n\n"
         + _json_block(selected)
-        + "\n\n# Original translator response (data)\n\n```text\n"
-        + original_raw
-        + "\n```\n\n# Declared IDs and editable records\n\n"
+        + "\n\n# Current representation (data)\n\n"
+        + _json_block(current)
+        + "\n\n# Declared IDs and editable records\n\n"
         + _json_block(inventory)
         + "\n\n# Local validation errors\n\n"
         + _json_block(report["errors"])
@@ -248,6 +259,8 @@ def compile_reference_correction(
         REFERENCE_CORRECTION_PROMPT_VERSION,
         template_hash,
         schema_version=version,
+        response_schema=reference_edit_schema(),
+        response_contract=REFERENCE_EDIT_FORMAT,
     )
 
 

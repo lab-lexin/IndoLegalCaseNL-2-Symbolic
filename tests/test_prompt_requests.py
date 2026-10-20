@@ -358,7 +358,7 @@ class PackageResources(unittest.TestCase):
             timeout=30,
         )
         self.assertEqual(smoke.returncode, 0, smoke.stdout + smoke.stderr)
-        self.assertEqual(smoke.stdout.strip(), "0.7 0.5 2 0.6")
+        self.assertEqual(smoke.stdout.strip(), "0.7 0.5 2 0.7")
 
     @unittest.skipUnless(
         importlib.util.find_spec("setuptools")

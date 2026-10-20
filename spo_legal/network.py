@@ -24,6 +24,8 @@ def failure_hint(category: str) -> str:
         "missing_model": "Configure stage model names or pass the documented model options explicitly.",
         "invalid_temperature": "Use a finite --temperature value from 0 to 2; the default is 1.0.",
         "invalid_reference_corrections": "Use --reference-corrections 0 to disable correction, 1 for one attempt, or 2 for at most two attempts (default).",
+        "invalid_reference_edits": "The proposed repair has invalid fields or exceeds the permitted edit scope. Inspect 03_corrections/<attempt>/edits_validation.json and the raw response; no candidate was accepted.",
+        "invalid_reference_edits_json": "The correction response could not be parsed as JSON edits. Inspect its response.txt and edits_validation.json; reconstruction did not run.",
         "empty_reference_correction": "The correction removed every statement and was rejected. Inspect the retained original and corrected cores; reconstruction did not run.",
         "correction_changed_unaffected_content": "Reference correction removed an existing ID/label or rewrote an unaffected record. Inspect its preservation report and retained attempts; reconstruction did not run.",
         "http_400": "The provider rejected the request. Check the saved request format and the model's support for the selected output mode.",

@@ -36,6 +36,7 @@ def generation_config(
     output_mode: str,
     temperature: float = DEFAULT_TEMPERATURE,
     schema_version: str = LEGACY_SCHEMA_VERSION,
+    response_schema: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     """Select schema/legacy JSON/text explicitly; never downgrade after failure."""
     validate_temperature(temperature)
@@ -44,7 +45,9 @@ def generation_config(
         config["responseFormat"] = {
             "text": {
                 "mimeType": "APPLICATION_JSON",
-                "schema": provider_schema(schema_version),
+                "schema": response_schema
+                if response_schema is not None
+                else provider_schema(schema_version),
             }
         }
     elif output_mode == "json":
@@ -61,6 +64,7 @@ def build_request(
     output_mode: str,
     temperature: float = DEFAULT_TEMPERATURE,
     schema_version: str = LEGACY_SCHEMA_VERSION,
+    response_schema: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     """Build the credential-free body once, for both artifact storage and execution."""
     return {
@@ -70,6 +74,7 @@ def build_request(
             output_mode=output_mode,
             temperature=temperature,
             schema_version=schema_version,
+            response_schema=response_schema,
         ),
     }
 
