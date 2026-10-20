@@ -1,0 +1,48 @@
+{
+  "protocol_version": "xml-quality-v1",
+  "expected_root_tag": "putusan",
+  "expected_section_tags": [
+    "kepala_putusan",
+    "identitas",
+    "riwayat_perkara",
+    "riwayat_penahanan",
+    "riwayat_tuntutan",
+    "riwayat_dakwaan",
+    "fakta",
+    "fakta_hukum",
+    "pertimbangan_hukum",
+    "amar_putusan",
+    "penutup"
+  ],
+  "metadata_fields": [
+    "id",
+    "klasifikasi",
+    "sub_klasifikasi",
+    "lembaga_peradilan",
+    "provinsi",
+    "amar",
+    "amar_lainnya",
+    "lama_hukuman",
+    "status",
+    "url"
+  ],
+  "metadata_distribution_fields": [
+    "klasifikasi",
+    "sub_klasifikasi",
+    "lembaga_peradilan",
+    "provinsi",
+    "amar",
+    "amar_lainnya",
+    "status"
+  ],
+  "unknown_metadata_values": [
+    "tidak-diketahui",
+    "tidak diketahui",
+    "unknown",
+    "_unk_",
+    "null",
+    "none",
+    "-"
+  ],
+  "unk_token": "_unk_"
+}
