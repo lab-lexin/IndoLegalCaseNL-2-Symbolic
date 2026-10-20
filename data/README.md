@@ -62,7 +62,9 @@ These packets are compatible with the existing input mechanism. The active trans
 uses v0.2 with shared objects and ordered sections; its instructions and demonstrations
 are aligned to that format. The 2026-10-14 five-case batch completed, and its reviewed
 errors motivated the separate corrected drafts above and the active prompt revision.
-A new model run remains a separate work item.
+The [2026-10-20 development review](../runs/development/20261020-five-case-events-v07/review.md)
+records the revised pipeline's four completed cases and one failed correction, alongside
+remaining source-to-SPO and reconstruction errors. These are development findings.
 
 ## Earlier Ad 2 inputs
 

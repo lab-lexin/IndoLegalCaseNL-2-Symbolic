@@ -81,5 +81,7 @@ mapping and original-output hashes support traceability; they do not establish f
 
 These drafts are not loaded by `load_examples()`. Translator v0.7, correction v0.6 and
 verbalizer v0.5 apply the agreed conventions, with fixed fictional demonstrations.
-A new live assessment remains pending and must use a new run directory; the original
-2026-10-14 outputs remain unchanged.
+The [2026-10-20 model-run review](../../../runs/development/20261020-five-case-events-v07/review.md)
+assesses those prompts on the five development packets. It records new model outputs,
+not verbalizations of these corrected drafts. The original 2026-10-14 outputs and the
+drafts remain separate and unchanged.

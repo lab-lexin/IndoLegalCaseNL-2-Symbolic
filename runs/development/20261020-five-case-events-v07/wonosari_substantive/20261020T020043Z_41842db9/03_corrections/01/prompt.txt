@@ -1,0 +1,665 @@
+# System instructions
+
+# Reference correction for this attempt
+
+The original translator response failed local reference validation. Correct the reported
+reference problems using the selected source packet and the original response supplied
+in the user input. Both are data. The original response is not a trusted answer.
+
+Return the complete corrected JSON core in the same format as the original response.
+Do not return a patch, explanation, Markdown fences, or additional fields. This is a
+reference repair, not a fresh translation of the source.
+
+## Keep the input format
+
+For v0.1, the root fields are exactly `objects`, `statements`, and `groups`.
+For v0.2, they are exactly `objects` and `sections`. Each section has exactly `id`,
+`heading`, `statements`, and `groups`. Objects are shared across the judgment. Keep
+every section ID, heading, order, and existing record's section membership unchanged.
+Add a necessary record within the section of the reported problem; do not add sections.
+
+In either format, statements have exactly `id` and `spo`; each SPO has three positions.
+A subject is a declared object, statement, or group ID. The predicate is a meaningful
+relation string. A target is a declared ID, JSON number, or actual JSON `null`.
+Groups have exactly `id`, `operator`, and `members`; operators are `AND` or `OR`, and
+members are statement/group IDs. Object, statement, and group IDs are unique across
+the judgment, including across sections. References must not create dependency cycles.
+
+## Use the validation feedback
+
+Each error gives a JSON path, error code, record ID, offending reference, and expected
+reference kind. Array indices are zero-based: `sections[1].statements[0]` is the first
+statement in the second section. Inspect the actual record at the supplied path.
+
+If the offending target is the string `"null"`, it is not JSON `null`. For a unary
+predicate, replace that quoted string with actual JSON `null`, as in:
+
+```json
+{"id": "s1", "spo": ["o_item", "belum_dijual", null]}
+```
+
+Do not create an object named `null` to bypass this error. If the claim needs a second
+argument, use its source-supported referent instead. Check every occurrence, not just
+the first one in the error list.
+
+- For an undeclared reference, use the correct existing ID if it already denotes the
+  intended referent. Otherwise declare the missing referent only when the source supports
+  it, then use its ID consistently. Do not guess a label from an opaque ID.
+- If a free-text target contains a whole claim, express that claim as linked statements
+  rather than hiding it in a new object label.
+- A group member must be a statement or group ID. When the original group lists people,
+  events or evidence objects, represent the source's explicit claims or evidential links with
+  ordinary SPO statements. Do not invent testimony contents or support relations.
+
+For necessary additions or edits, keep the referent roles clear. An event is an ordinary
+object identifying one occurrence; its participant, affected item, time, destination or
+price can be connected through SPOs. A statement ID identifies a claim and can receive
+attribution, evidential qualification or stated grounds. A simple state can use a direct
+predicate with `null`. Do not use a statement ID as a continuation of an action sentence.
+
+## Preserve the translation
+
+The input lists declared objects, statement IDs, group IDs, and editable record IDs.
+For v0.2 it also lists their section membership. A reference may resolve to a record
+in another section; keep the referencing record in its existing section.
+Keep every existing ID and object label. Copy all statements and groups outside the
+editable list unchanged. You may edit the listed records and add declarations,
+statements, or groups needed to resolve them. Do not renumber records or delete claims.
+The program checks this preservation boundary separately from structural validity.
+
+These conventions do not expand the editable list. Do not convert unaffected historical
+action statements into event structures, fill unrelated semantic omissions, or rewrite
+a valid legacy encoding. Apply any necessary new links only within the reported repair
+and its permitted additions. Keep intended actions distinct from completed ones.
+
+Keep quantities, qualifications, attribution, and reasoning links. Do not remove
+source-supported content merely to obtain a valid graph, or replace it with an empty core.
+
+Do not add legal knowledge, implicit premises, or facts absent from the source. If a
+reference remains ambiguous, preserve the source ambiguity with a clear referent or
+relation rather than inventing a definite interpretation.
+
+## Final reference audit
+
+After making all edits, rebuild the inventory from your complete output, including
+new records. Check every subject and every string target against that inventory.
+For example, `["o_witness", "memberikan", "keterangan"]` still fails when
+`keterangan` is undeclared. Use a declared source-supported testimony referent, or
+another source-supported SPO formulation. A relation may be free text; a string
+argument must be an ID.
+
+Then check every group member against statement and group IDs only. Fixing three
+members does not permit leaving a fourth evidence object in the group. If evidence
+must be represented as a claim, add the explicit source-supported claim and reference
+its statement ID. Do not invent the content of testimony or an evidential conclusion.
+
+Audit new records as carefully as existing records: they can introduce fresh dangling
+references. Output only the complete JSON.
+
+# User payload
+
+# Selected source packet
+
+```json
+{
+  "passages": [
+    {
+      "id": "p216",
+      "text": "ad 2 unsur mengambil sesuatu barang"
+    },
+    {
+      "id": "p217",
+      "text": "menimbang bahwa memorie van toelichting mv t kuhp dijelaskan mengenai arti mengambil yakni memindahkan sesuatu dari tempat semula ke tempat lain dengan kata lain membawa sesuatu ke dalam kekuasaan pelaku secara nyata yang mengakibatkan barang berada diluar kekuasaan pemiliknya"
+    },
+    {
+      "id": "p218",
+      "text": "menimbang bahwa yang dimaksud dengan barang adalah segala sesuatu yang mempunyai nilai ekonomis dalam kehidupan masyarakat baik yang berwujud maupun tidak berwujud"
+    },
+    {
+      "id": "p219",
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan terdakwa yang saling berhubungan dan bersesuaian satu sama lain terungkap fakta bahwa pada hari selasa tanggal 11 oktober 2016 sekira pukul 11 00 wib terdakwa mengambil 1 satu unit handphone merk oppo seri 5 warna putih silver dengan nomor imei 865804023214058 dari dalam rumah sdr medi widodo yang beralamat di dusun ngasem desa tepus kecamatan tepus kabupaten gunungkidul"
+    },
+    {
+      "id": "p220",
+      "text": "menimbang bahwa berdasarkan fakta tersebut majelis hakim berpendapat bahwa terdakwa telah mengambil barang berupa 1 satu unit handphone merk oppo seri 5 warna putih silver dengan nomor imei 865804023214058 dengan demikian unsur mengambil sesuatu barang ini telah terbukti secara sah dan meyakinkan menurut hukum telah terpenuhi dan terbukti"
+    },
+    {
+      "id": "p221",
+      "text": "ad 3 seluruhnya atau sebagian milik orang lain"
+    },
+    {
+      "id": "p222",
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan keterangan terdakwa dipersidangan serta barang bukti yang saling bersesuaian dan berhubungan satu sama lain terungkap fakta bahwa pemilik 1 satu unit handphone merk oppo seri 5 warna putih silver dengan nomor imei 865804023214058 yang diambil oleh terdakwa dari dalam rumah sdr medi widodo adalah milik saksi medi widodo"
+    },
+    {
+      "id": "p223",
+      "text": "menimbang bahwa berdasarkan fakta tersebut diatas majelis hakim berpendapat bahwa barang bukti berupa 1 satu unit handphone merk oppo seri 5 warna putih silver dengan nomor imei 865804023214058 yang telahdiambil oleh terdakwa seluruhnya adalah milik medi widodo dengan demikian unsur seluruhnya atau sebagian milik orang lain telah terpenuhi dan terbukti"
+    },
+    {
+      "id": "p224",
+      "text": "ad 4 dengan maksud untuk dimiliki secara melawan hukum"
+    },
+    {
+      "id": "p225",
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan keterangan terdakwa dipesidangan yang saling bersesuaian dan berhubungan satu sama lain terungkap fakta hukum bahwa terdakwa tanpa mendapatkan izin dari pemiliknya mengambil 1 satu unit handphone merk oppo seri 5 warna putih silver dengan nomor imei 865804023214058 dan telah menjulanya kepada orang lain seharga rp 1 200 000 00 satu juta dua ratus ribu rupiah"
+    },
+    {
+      "id": "p226",
+      "text": "menimbang bahwa berdasarkan fakta tersebut diatas majelis hakim berpendapat bahwa terdakwa terbukti telah mengambil satu unit handphone merk oppo r secara melawan hukun karena terdakwa mengambil handphone tersebut tanpa mendapatkan izin dari pemiliknya kemudian menjualnya dengan demikian unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi dan terbukti"
+    }
+  ],
+  "context": []
+}
+```
+
+# Original translator response (data)
+
+```text
+{
+  "objects": {
+    "o_element_2": "unsur mengambil sesuatu barang",
+    "o_mvtoelichting": "Memorie van Toelichting (MvT) KUHP",
+    "o_barang_definition": "pengertian barang",
+    "o_witnesses_element2": "keterangan saksi-saksi",
+    "o_defendant": "terdakwa",
+    "o_taking_event": "pengambilan 1 unit handphone merk Oppo",
+    "o_hp": "1 (satu) unit handphone merk Oppo seri 5 warna putih silver dengan nomor IMEI 865804023214058",
+    "o_medi_widodo": "sdr. Medi Widodo",
+    "o_house": "rumah sdr. Medi Widodo",
+    "o_address": "dusun Ngasem, desa Tepus, kecamatan Tepus, kabupaten Gunungkidul",
+    "o_time_taking": "hari Selasa tanggal 11 Oktober 2016 sekira pukul 11.00 WIB",
+    "o_court": "majelis hakim",
+    "o_element_3": "unsur seluruhnya atau sebagian milik orang lain",
+    "o_evidence": "barang bukti",
+    "o_element_4": "unsur dengan maksud untuk dimiliki secara melawan hukum",
+    "o_sale_event": "penjualan handphone kepada orang lain",
+    "o_price": "Rp1.200.000,00"
+  },
+  "sections": [
+    {
+      "id": "section_ad_2",
+      "heading": "ad 2 unsur mengambil sesuatu barang",
+      "statements": [
+        {
+          "id": "s1",
+          "spo": [
+            "o_mvtoelichting",
+            "menjelaskan_arti",
+            "memindahkan sesuatu dari tempat semula ke tempat lain"
+          ]
+        },
+        {
+          "id": "s2",
+          "spo": [
+            "o_mvtoelichting",
+            "menjelaskan_arti",
+            "membawa sesuatu ke dalam kekuasaan pelaku secara nyata"
+          ]
+        },
+        {
+          "id": "s3",
+          "spo": [
+            "s2",
+            "mengakibatkan",
+            "barang berada diluar kekuasaan pemiliknya"
+          ]
+        },
+        {
+          "id": "s4",
+          "spo": [
+            "o_barang_definition",
+            "mencakup",
+            "segala sesuatu yang mempunyai nilai ekonomis dalam kehidupan masyarakat"
+          ]
+        },
+        {
+          "id": "s5",
+          "spo": [
+            "o_barang_definition",
+            "mencakup_bentuk",
+            "baik yang berwujud maupun tidak berwujud"
+          ]
+        },
+        {
+          "id": "s6",
+          "spo": [
+            "o_defendant",
+            "melakukan_pengambilan",
+            "o_taking_event"
+          ]
+        },
+        {
+          "id": "s7",
+          "spo": [
+            "o_taking_event",
+            "barang_yang_diambil",
+            "o_hp"
+          ]
+        },
+        {
+          "id": "s8",
+          "spo": [
+            "o_taking_event",
+            "dari_dalam",
+            "o_house"
+          ]
+        },
+        {
+          "id": "s9",
+          "spo": [
+            "o_house",
+            "beralamat_di",
+            "o_address"
+          ]
+        },
+        {
+          "id": "s10",
+          "spo": [
+            "o_taking_event",
+            "pada_waktu",
+            "o_time_taking"
+          ]
+        },
+        {
+          "id": "s11",
+          "spo": [
+            "g_taking_facts",
+            "berdasarkan",
+            "o_witnesses_element2"
+          ]
+        },
+        {
+          "id": "s12",
+          "spo": [
+            "g_taking_facts",
+            "berdasarkan",
+            "o_defendant"
+          ]
+        },
+        {
+          "id": "s13",
+          "spo": [
+            "o_element_2",
+            "telah_terpenuhi_dan_terbukti_secara_sah_dan_meyakinkan_menurut_hukum",
+            null
+          ]
+        },
+        {
+          "id": "s14",
+          "spo": [
+            "s13",
+            "dinyatakan_oleh",
+            "o_court"
+          ]
+        },
+        {
+          "id": "s15",
+          "spo": [
+            "s13",
+            "berdasarkan",
+            "g_taking_facts"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "g_taking_facts",
+          "operator": "AND",
+          "members": [
+            "s6",
+            "s7",
+            "s8",
+            "s10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section_ad_3",
+      "heading": "ad 3 seluruhnya atau sebagian milik orang lain",
+      "statements": [
+        {
+          "id": "s16",
+          "spo": [
+            "o_hp",
+            "milik",
+            "o_medi_widodo"
+          ]
+        },
+        {
+          "id": "s17",
+          "spo": [
+            "o_taking_event",
+            "mengambil_dari",
+            "o_house"
+          ]
+        },
+        {
+          "id": "s18",
+          "spo": [
+            "g_ownership_facts",
+            "berdasarkan",
+            "o_witnesses_element2"
+          ]
+        },
+        {
+          "id": "s19",
+          "spo": [
+            "g_ownership_facts",
+            "berdasarkan",
+            "o_defendant"
+          ]
+        },
+        {
+          "id": "s20",
+          "spo": [
+            "g_ownership_facts",
+            "berdasarkan",
+            "o_evidence"
+          ]
+        },
+        {
+          "id": "s21",
+          "spo": [
+            "o_element_3",
+            "telah_terpenuhi_dan_terbukti",
+            null
+          ]
+        },
+        {
+          "id": "s22",
+          "spo": [
+            "s21",
+            "dinyatakan_oleh",
+            "o_court"
+          ]
+        },
+        {
+          "id": "s23",
+          "spo": [
+            "s21",
+            "berdasarkan",
+            "g_ownership_facts"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "g_ownership_facts",
+          "operator": "AND",
+          "members": [
+            "s16",
+            "s17"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section_ad_4",
+      "heading": "ad 4 dengan maksud untuk dimiliki secara melawan hukum",
+      "statements": [
+        {
+          "id": "s24",
+          "spo": [
+            "o_defendant",
+            "tanpa_mendapatkan_izin_dari",
+            "o_medi_widodo"
+          ]
+        },
+        {
+          "id": "s25",
+          "spo": [
+            "o_defendant",
+            "melakukan_penjualan",
+            "o_sale_event"
+          ]
+        },
+        {
+          "id": "s26",
+          "spo": [
+            "o_sale_event",
+            "barang_yang_dijual",
+            "o_hp"
+          ]
+        },
+        {
+          "id": "s27",
+          "spo": [
+            "o_sale_event",
+            "seharga",
+            "o_price"
+          ]
+        },
+        {
+          "id": "s28",
+          "spo": [
+            "g_intent_facts",
+            "berdasarkan",
+            "o_witnesses_element2"
+          ]
+        },
+        {
+          "id": "s29",
+          "spo": [
+            "g_intent_facts",
+            "berdasarkan",
+            "o_defendant"
+          ]
+        },
+        {
+          "id": "s30",
+          "spo": [
+            "o_element_4",
+            "telah_terpenuhi_dan_terbukti",
+            null
+          ]
+        },
+        {
+          "id": "s31",
+          "spo": [
+            "s30",
+            "dinyatakan_oleh",
+            "o_court"
+          ]
+        },
+        {
+          "id": "s32",
+          "spo": [
+            "s30",
+            "berdasarkan",
+            "g_intent_facts"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "g_intent_facts",
+          "operator": "AND",
+          "members": [
+            "s24",
+            "s25",
+            "s26",
+            "s27"
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+
+# Declared IDs and editable records
+
+```json
+{
+  "schema_version": "0.2",
+  "objects": {
+    "o_element_2": "unsur mengambil sesuatu barang",
+    "o_mvtoelichting": "Memorie van Toelichting (MvT) KUHP",
+    "o_barang_definition": "pengertian barang",
+    "o_witnesses_element2": "keterangan saksi-saksi",
+    "o_defendant": "terdakwa",
+    "o_taking_event": "pengambilan 1 unit handphone merk Oppo",
+    "o_hp": "1 (satu) unit handphone merk Oppo seri 5 warna putih silver dengan nomor IMEI 865804023214058",
+    "o_medi_widodo": "sdr. Medi Widodo",
+    "o_house": "rumah sdr. Medi Widodo",
+    "o_address": "dusun Ngasem, desa Tepus, kecamatan Tepus, kabupaten Gunungkidul",
+    "o_time_taking": "hari Selasa tanggal 11 Oktober 2016 sekira pukul 11.00 WIB",
+    "o_court": "majelis hakim",
+    "o_element_3": "unsur seluruhnya atau sebagian milik orang lain",
+    "o_evidence": "barang bukti",
+    "o_element_4": "unsur dengan maksud untuk dimiliki secara melawan hukum",
+    "o_sale_event": "penjualan handphone kepada orang lain",
+    "o_price": "Rp1.200.000,00"
+  },
+  "statement_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32"
+  ],
+  "group_ids": [
+    "g_taking_facts",
+    "g_ownership_facts",
+    "g_intent_facts"
+  ],
+  "editable_statement_or_group_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5"
+  ],
+  "sections": [
+    {
+      "id": "section_ad_2",
+      "heading": "ad 2 unsur mengambil sesuatu barang",
+      "statement_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15"
+      ],
+      "group_ids": [
+        "g_taking_facts"
+      ]
+    },
+    {
+      "id": "section_ad_3",
+      "heading": "ad 3 seluruhnya atau sebagian milik orang lain",
+      "statement_ids": [
+        "s16",
+        "s17",
+        "s18",
+        "s19",
+        "s20",
+        "s21",
+        "s22",
+        "s23"
+      ],
+      "group_ids": [
+        "g_ownership_facts"
+      ]
+    },
+    {
+      "id": "section_ad_4",
+      "heading": "ad 4 dengan maksud untuk dimiliki secara melawan hukum",
+      "statement_ids": [
+        "s24",
+        "s25",
+        "s26",
+        "s27",
+        "s28",
+        "s29",
+        "s30",
+        "s31",
+        "s32"
+      ],
+      "group_ids": [
+        "g_intent_facts"
+      ]
+    }
+  ]
+}
+```
+
+# Local validation errors
+
+```json
+[
+  {
+    "path": "$.sections[0].statements[0].spo[2]",
+    "code": "undeclared_reference",
+    "record_id": "s1",
+    "reference": "memindahkan sesuatu dari tempat semula ke tempat lain",
+    "expected": "declared_id"
+  },
+  {
+    "path": "$.sections[0].statements[1].spo[2]",
+    "code": "undeclared_reference",
+    "record_id": "s2",
+    "reference": "membawa sesuatu ke dalam kekuasaan pelaku secara nyata",
+    "expected": "declared_id"
+  },
+  {
+    "path": "$.sections[0].statements[2].spo[2]",
+    "code": "undeclared_reference",
+    "record_id": "s3",
+    "reference": "barang berada diluar kekuasaan pemiliknya",
+    "expected": "declared_id"
+  },
+  {
+    "path": "$.sections[0].statements[3].spo[2]",
+    "code": "undeclared_reference",
+    "record_id": "s4",
+    "reference": "segala sesuatu yang mempunyai nilai ekonomis dalam kehidupan masyarakat",
+    "expected": "declared_id"
+  },
+  {
+    "path": "$.sections[0].statements[4].spo[2]",
+    "code": "undeclared_reference",
+    "record_id": "s5",
+    "reference": "baik yang berwujud maupun tidak berwujud",
+    "expected": "declared_id"
+  }
+]
+```

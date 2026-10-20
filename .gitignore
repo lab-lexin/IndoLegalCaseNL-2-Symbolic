@@ -9,6 +9,7 @@ runs/*
 !runs/development/
 runs/development/*
 !runs/development/20261008-five-case-baseline/
+!runs/development/20261020-five-case-events-v07/
 !runs/manual/
 runs/manual/*
 !runs/manual/bondowoso/

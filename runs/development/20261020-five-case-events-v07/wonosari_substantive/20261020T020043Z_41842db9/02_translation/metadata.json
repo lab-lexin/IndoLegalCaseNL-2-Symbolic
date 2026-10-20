@@ -1,0 +1,165 @@
+{
+  "version": "0.7",
+  "schema_version": "0.2",
+  "sha256": "4b7336623526995aa8c75d9126475d99362439451436d7a7e13d77b74e731241",
+  "system_sha256": "15f5e867ccaa43101c9e93386f4ce66a26ccc8c0bda1bcd842254bbdba1af121",
+  "user_sha256": "6bcc660bac950adf250fca7f01716bf6fa1971a862d9890c1357355929b08da4",
+  "template_sha256": "15f5e867ccaa43101c9e93386f4ce66a26ccc8c0bda1bcd842254bbdba1af121",
+  "prompt_style": "few-shot",
+  "example_ids": [
+    "synthetic_event_identity_intention_and_timing_v3",
+    "synthetic_joint_sale_evidence_and_conclusion_v4"
+  ],
+  "examples_sha256": "74fabb50b6c9c3d8a743658c7d557654c1ce40f019d7f02de4151619c4c67d4f",
+  "example_hashes": {
+    "synthetic_event_identity_intention_and_timing_v3": "db0f13d32e2d19a733e84e117aeef37a1f9bd5cd99d2fbf9f8750f81c5fecaa5",
+    "synthetic_joint_sale_evidence_and_conclusion_v4": "95ef8834872c0c4ed9c14fadde92cec3c5bb9ae89dee3214ed693d2ccc2ccfc8"
+  },
+  "directory": "02_translation",
+  "generation_config": {
+    "temperature": 1.0,
+    "maxOutputTokens": 8192,
+    "responseFormat": {
+      "text": {
+        "mimeType": "APPLICATION_JSON",
+        "schema": {
+          "type": "object",
+          "required": [
+            "objects",
+            "sections"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "objects": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "string"
+              }
+            },
+            "sections": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "heading",
+                  "statements",
+                  "groups"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "heading": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "statements": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "id",
+                        "spo"
+                      ],
+                      "additionalProperties": false,
+                      "properties": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "spo": {
+                          "type": "array",
+                          "minItems": 3,
+                          "maxItems": 3,
+                          "prefixItems": [
+                            {
+                              "type": "string"
+                            },
+                            {
+                              "type": "string"
+                            },
+                            {
+                              "anyOf": [
+                                {
+                                  "type": "string"
+                                },
+                                {
+                                  "type": "number"
+                                },
+                                {
+                                  "type": "null"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  "groups": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "id",
+                        "operator",
+                        "members"
+                      ],
+                      "additionalProperties": false,
+                      "properties": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "operator": {
+                          "type": "string",
+                          "enum": [
+                            "AND",
+                            "OR"
+                          ]
+                        },
+                        "members": {
+                          "type": "array",
+                          "minItems": 1,
+                          "items": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "request_sha256": "ca052f08ed0763a0256104c2dbd58d8fdc64a38f03242dbe90d2ca71bd4e00b6",
+  "provider": "gemini",
+  "requested_model": "gemini-3.5-flash-lite",
+  "response_mode": "schema",
+  "schema_constrained": true,
+  "request_timeout_seconds": 90,
+  "max_attempts": 2,
+  "returned_model_version": "gemini-3.5-flash-lite",
+  "finish_reason": "STOP",
+  "usage": {
+    "promptTokenCount": 5936,
+    "candidatesTokenCount": 2316,
+    "totalTokenCount": 8252,
+    "cachedContentTokenCount": 3724
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "status": "received",
+      "http_status": 200,
+      "elapsed_seconds": 5.578
+    }
+  ]
+}

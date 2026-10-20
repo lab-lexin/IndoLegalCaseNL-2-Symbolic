@@ -91,9 +91,12 @@ The CLI defaults to `runs/development`. Use `--output-dir` to name an experiment
 `runs/fixtures` and manual model verbalization under `runs/manual`. Active scripts
 belong in `scripts`, not among retained outputs.
 
-The [index](index.json) identifies the retained successful five-case batch and manual
-Bondowoso reconstruction. Both use the earlier Ad 2 scope and v0.1 core. Their structural
-completion does not establish semantic correctness or multi-element section support.
+The [index](index.json) identifies the historical successful Ad 2 batch and manual
+Bondowoso reconstruction, both using v0.1, alongside the retained
+[2026-10-20 substantive development batch](development/20261020-five-case-events-v07/review.md).
+The latter uses v0.2 and translator/correction/verbalizer prompts 0.7/0.6/0.5. Four cases
+completed and Wonosari failed correction validation. Source review records meaning
+errors separately from execution status. These cases are not a held-out benchmark.
 
 ## Historical layout migration
 
@@ -109,7 +112,9 @@ rewritten to resemble a new experiment. Final core copies and updated navigation
 derived additions, not new model results. The completed migration utility has been removed;
 these records are retained only for traceability.
 
-New outputs are ignored by Git; the selected baseline and manual run are explicitly
-retained. Remove obsolete experiments deliberately, while keeping failed attempts within
-each retained experiment. Future runs write directly to this layout and need no migration
-step or generated README. This file is the single output-layout reference.
+New outputs are ignored by Git; the selected baseline, manual run, and 2026-10-20
+development batch are explicitly retained. The latest batch includes failed attempts,
+not just accepted outputs. Its files disable Git line-ending conversion so recorded
+artifact hashes survive checkout. Remove obsolete experiments deliberately, keeping
+failed attempts within each retained experiment. Future runs need no migration step or
+generated README. This file is the single output-layout reference.

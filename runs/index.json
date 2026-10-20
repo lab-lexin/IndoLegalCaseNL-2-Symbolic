@@ -15,6 +15,22 @@
       "independent_semantic_evaluation": false
     },
     {
+      "id": "five-case-events-v07",
+      "kind": "automatic_translation_and_reconstruction",
+      "path": "development/20261020-five-case-events-v07",
+      "review": "development/20261020-five-case-events-v07/review.md",
+      "scope": "five substantive-element development packets",
+      "schema_version": "0.2",
+      "translator_prompt": "0.7",
+      "correction_prompt": "0.6",
+      "verbalizer_prompt": "0.5",
+      "status": "four_completed_one_failed",
+      "completed": 4,
+      "failed": 1,
+      "failed_packet_ids": ["wonosari_substantive"],
+      "independent_semantic_evaluation": false
+    },
+    {
       "id": "bondowoso-manual-verbalization",
       "kind": "source_free_verbalization_of_researcher_draft",
       "path": "manual/bondowoso/20261007T144617Z_bcf2d914",
@@ -26,6 +42,6 @@
   "cleanup": {
     "superseded_run_directories_removed": 13,
     "retained_raw_artifact_hashes_verified": 156,
-    "current_model_versions_not_evaluated_by_new_live_calls": true
+    "model_versions_not_evaluated_by_new_live_calls_at_cleanup": true
   }
 }

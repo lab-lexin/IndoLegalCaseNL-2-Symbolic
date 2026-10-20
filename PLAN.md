@@ -73,16 +73,19 @@ correction, verbalizer input, fixture rendering, and version metadata. The 2026-
 development batch used translator v0.6 and exposed missing or changed meaning.
 Translator v0.7, correction v0.6 and verbalizer v0.5 now apply the clarified event/claim
 conventions. Two fictional demonstrations teach those patterns without loading the
-corrected case answers. A new live assessment and detailed comparison conditions remain.
+corrected case answers. The [2026-10-20 development review](runs/development/20261020-five-case-events-v07/review.md)
+records four completed cases and one failed correction. Meaning errors remain in the
+accepted outputs; detailed comparison conditions remain to be fixed.
 
 Proceed item by item: discuss the concrete scope, obtain approval, implement and verify,
 then recap. Technical support, initial prompt alignment, offline verification and the
 first substantive development batch are complete. The current follow-up documents the
 event/claim convention and supplies [corrected five-case examples](data/examples/reviewed_five_case_v02/review.md).
-Prompt and synthetic-demonstration alignment and its focused offline checks are complete.
-Record a fresh development run as a separate work item. Approval of an
-item does not authorize later items.
-Checks during an implementation item stay focused on its changes.
+Prompt alignment, focused offline checks, and the 2026-10-20 run and source review are
+complete. The next iteration must address observed omissions, wrong referents, correction
+scope violations, and reconstruction filling gaps. Restricted-edit correction is a
+proposal, not implemented behavior. Approval of an item does not authorize later items
+or additional live model runs. Checks stay focused on the current changes.
 
 Reuse the existing translator → validation → bounded reference correction → verbalizer
 flow. Correction only repairs eligible reference errors under a preservation restriction;
@@ -104,10 +107,11 @@ is a researcher-authored historical draft, not an independently annotated target
 
 The [earlier five-case review](runs/development/20261008-five-case-baseline/review.md)
 documents execution and meaning issues before multi-element section organization.
-The 2026-10-14 substantive batch and its separate corrected development drafts provide
-the current follow-up evidence. The drafts have source-to-record mappings and unresolved
-interpretations; they are not independent gold or active demonstrations. Original PDFs
-and independent semantic judgments remain unverified.
+The 2026-10-14 substantive batch informed separate corrected development drafts. The
+retained 2026-10-20 batch assesses the revised prompts on the same development cases.
+The drafts have source-to-record mappings and unresolved interpretations; they are not
+independent gold or active demonstrations. Original PDFs and independent semantic
+judgments remain unverified.
 
 ## Phase 4: evaluation preparation
 
@@ -135,9 +139,15 @@ Define reviewer involvement and adjudication before scoring. Model-assisted judg
 remain a separately reported evidence source. Held-out results are not used for tuning;
 a subsequent representation/prompt revision starts a new development cycle.
 
+The working automatic-evaluation direction is source-based LLM judging, with direct
+source-to-SPO review supporting reconstruction-based assessment. Silver-reference
+comparison remains an option. Neither the judge nor a held-out benchmark is implemented.
+Silver training-data production and small-model fine-tuning are planned after pipeline
+development; their generation, filtering, split, and training protocols are not frozen.
+
 ## Deferred work
 
 Formal predicate opposition, executable legal rules, consistency/entailment checking,
-training, and independent verdict prediction are separate possible extensions. The current
+and independent verdict prediction are separate possible extensions. The current
 contribution is the translation procedure and an evidence-based account of what its
 representation preserves and fails to preserve.

@@ -1,0 +1,40 @@
+{
+  "version": "0.5",
+  "schema_version": "0.2",
+  "sha256": "b4d9977857176ca47bf9755808709c4ef36713191c2fb2f1d87e323a01052787",
+  "system_sha256": "1685cc45e5412ab319b50cbebef965c7506c3476d1d95dd61f8d40c7ee6925fe",
+  "user_sha256": "204a55cc48ec750e702b742b65294678b01ac69065fa4c412f51a0324caa040e",
+  "template_sha256": "1685cc45e5412ab319b50cbebef965c7506c3476d1d95dd61f8d40c7ee6925fe",
+  "prompt_style": null,
+  "example_ids": [],
+  "examples_sha256": null,
+  "example_hashes": {},
+  "directory": "04_verbalization",
+  "generation_config": {
+    "temperature": 1.0,
+    "maxOutputTokens": 8192
+  },
+  "request_sha256": "43bc715390c4c3f79fd29009e0b4f03d1ee78c67754f95a4ba0d0b2dfa1cc3b5",
+  "provider": "gemini",
+  "requested_model": "gemini-3.5-flash-lite",
+  "response_mode": "text",
+  "schema_constrained": false,
+  "request_timeout_seconds": 90,
+  "max_attempts": 2,
+  "returned_model_version": "gemini-3.5-flash-lite",
+  "finish_reason": "STOP",
+  "usage": {
+    "promptTokenCount": 3083,
+    "candidatesTokenCount": 459,
+    "totalTokenCount": 3542
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "status": "received",
+      "http_status": 200,
+      "elapsed_seconds": 2.312
+    }
+  ]
+}

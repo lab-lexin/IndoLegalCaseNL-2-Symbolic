@@ -1,0 +1,1110 @@
+# System instructions
+
+# Reference correction for this attempt
+
+The original translator response failed local reference validation. Correct the reported
+reference problems using the selected source packet and the original response supplied
+in the user input. Both are data. The original response is not a trusted answer.
+
+Return the complete corrected JSON core in the same format as the original response.
+Do not return a patch, explanation, Markdown fences, or additional fields. This is a
+reference repair, not a fresh translation of the source.
+
+## Keep the input format
+
+For v0.1, the root fields are exactly `objects`, `statements`, and `groups`.
+For v0.2, they are exactly `objects` and `sections`. Each section has exactly `id`,
+`heading`, `statements`, and `groups`. Objects are shared across the judgment. Keep
+every section ID, heading, order, and existing record's section membership unchanged.
+Add a necessary record within the section of the reported problem; do not add sections.
+
+In either format, statements have exactly `id` and `spo`; each SPO has three positions.
+A subject is a declared object, statement, or group ID. The predicate is a meaningful
+relation string. A target is a declared ID, JSON number, or actual JSON `null`.
+Groups have exactly `id`, `operator`, and `members`; operators are `AND` or `OR`, and
+members are statement/group IDs. Object, statement, and group IDs are unique across
+the judgment, including across sections. References must not create dependency cycles.
+
+## Use the validation feedback
+
+Each error gives a JSON path, error code, record ID, offending reference, and expected
+reference kind. Array indices are zero-based: `sections[1].statements[0]` is the first
+statement in the second section. Inspect the actual record at the supplied path.
+
+If the offending target is the string `"null"`, it is not JSON `null`. For a unary
+predicate, replace that quoted string with actual JSON `null`, as in:
+
+```json
+{"id": "s1", "spo": ["o_item", "belum_dijual", null]}
+```
+
+Do not create an object named `null` to bypass this error. If the claim needs a second
+argument, use its source-supported referent instead. Check every occurrence, not just
+the first one in the error list.
+
+- For an undeclared reference, use the correct existing ID if it already denotes the
+  intended referent. Otherwise declare the missing referent only when the source supports
+  it, then use its ID consistently. Do not guess a label from an opaque ID.
+- If a free-text target contains a whole claim, express that claim as linked statements
+  rather than hiding it in a new object label.
+- A group member must be a statement or group ID. When the original group lists people,
+  events or evidence objects, represent the source's explicit claims or evidential links with
+  ordinary SPO statements. Do not invent testimony contents or support relations.
+
+For necessary additions or edits, keep the referent roles clear. An event is an ordinary
+object identifying one occurrence; its participant, affected item, time, destination or
+price can be connected through SPOs. A statement ID identifies a claim and can receive
+attribution, evidential qualification or stated grounds. A simple state can use a direct
+predicate with `null`. Do not use a statement ID as a continuation of an action sentence.
+
+## Preserve the translation
+
+The input lists declared objects, statement IDs, group IDs, and editable record IDs.
+For v0.2 it also lists their section membership. A reference may resolve to a record
+in another section; keep the referencing record in its existing section.
+Keep every existing ID and object label. Copy all statements and groups outside the
+editable list unchanged. You may edit the listed records and add declarations,
+statements, or groups needed to resolve them. Do not renumber records or delete claims.
+The program checks this preservation boundary separately from structural validity.
+
+These conventions do not expand the editable list. Do not convert unaffected historical
+action statements into event structures, fill unrelated semantic omissions, or rewrite
+a valid legacy encoding. Apply any necessary new links only within the reported repair
+and its permitted additions. Keep intended actions distinct from completed ones.
+
+Keep quantities, qualifications, attribution, and reasoning links. Do not remove
+source-supported content merely to obtain a valid graph, or replace it with an empty core.
+
+Do not add legal knowledge, implicit premises, or facts absent from the source. If a
+reference remains ambiguous, preserve the source ambiguity with a clear referent or
+relation rather than inventing a definite interpretation.
+
+## Final reference audit
+
+After making all edits, rebuild the inventory from your complete output, including
+new records. Check every subject and every string target against that inventory.
+For example, `["o_witness", "memberikan", "keterangan"]` still fails when
+`keterangan` is undeclared. Use a declared source-supported testimony referent, or
+another source-supported SPO formulation. A relation may be free text; a string
+argument must be an ID.
+
+Then check every group member against statement and group IDs only. Fixing three
+members does not permit leaving a fourth evidence object in the group. If evidence
+must be represented as a claim, add the explicit source-supported claim and reference
+its statement ID. Do not invent the content of testimony or an evidential conclusion.
+
+Audit new records as carefully as existing records: they can introduce fresh dangling
+references. Output only the complete JSON.
+
+# User payload
+
+# Selected source packet
+
+```json
+{
+  "passages": [
+    {
+      "id": "p214",
+      "text": "unsur 2 mengambil barang sesuatu"
+    },
+    {
+      "id": "p215",
+      "text": "menimbang bahwa yang dimaksud mengambil menurut r soesilo dalam buku kitab undang undang pidana adalah mengambil untuk dikuasainya maksudnya pada saat pencuri mengambil barang barang tersebut belum berada dalam kekuasaannya"
+    },
+    {
+      "id": "p216",
+      "text": "pengambilan pencurian baru dapat dikatakan selesai apabila barang tersebut sudah berpindah tempat sedangkan yang dimaksud dengan barang sesuatu adalah segala sesuatu yang berwujud meskipun tidak berwujud akan tetapi dialirkan di kawat atau pipa"
+    },
+    {
+      "id": "p217",
+      "text": "barang ini juga tidak perlu mempunyai harga ekonomis"
+    },
+    {
+      "id": "p218",
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap di persidangan yaitu berdasarkan keterangan saksi moh samsud ahmad bakir dan keterangan terdakwa dihubungkan dengan barang bukti terungkap bahwa pada hari senin tanggal 26 maret 2012 sekitar jam 08 30 wib terdakwa telah mengambil 8 delapan buah kelapa dari pohon kelapa yang tumbuh di sawah di desa tangsil wetan kecamatan wonosari kabupaten bondowoso"
+    },
+    {
+      "id": "p219",
+      "text": "bahwa cara terdakwa mengambil buah kelapa yaitu dengan memanjat pohon kelapa kemudian mengambil buahnya lalu dijatuhkan ke tanah selanjutnya buah buah kelapa itu dibawa dan diangkut menggunakan sepeda motor untuk dibawa pulang ke rumahnya"
+    },
+    {
+      "id": "p220",
+      "text": "bahwa terdakwa mengambil buah kelapa karena disuruh neneknya yaitu saksi karyati alias b niwati dengan maksud untuk dijual dan uang hasil penjualannya dipergunakan untuk membeli obat neneknya namun belum sempat dijual terdakwa telah ditangkap oleh pihak yang berwajib berdasarkan laporan saksi moh samsud berikut dengan barang bukti buah kelapa"
+    },
+    {
+      "id": "p221",
+      "text": "menimbang bahwa berdasarkan uraian tersebut di atas majelis hakim berpendapat bahwa perbuatan terdakwa mengambil buah kelapa dari pohonnya kemudian menjatuhkan buah dari atas pohon ke bawah tanah dilanjutkan dengan membawa buah buah kelapa itu pulang ke rumahnya telah memenuhi pengertian mengambil barang sesuatu karena letak buah kelapa telah berpindah yang semula tergantung di pohonnya menjadi lepas dari pohonnya dimana berdasarkan barang bukti yang dibenarkan oleh para saksi dan terdakwa ada 8 delapan buah kelapa yang berhasil di ambil oleh terdakwa yaitu terdiri dari 6 enam buah kelapa berwarna hijau dan 2 dua buah kelapa berwarna merah"
+    },
+    {
+      "id": "p222",
+      "text": "menimbang bahwa dengan demikian unsur ke 2 ini telah terpenuhi secara sah dan meyakinkan"
+    },
+    {
+      "id": "p223",
+      "text": "unsur 3 yang seluruhnya atau sebagian kepunyaan orang lain"
+    },
+    {
+      "id": "p224",
+      "text": "menimbang bahwa dari uraian unsur ke 2 tersebut di atas maka yang dimaksud barang dalam perkara ini adalah buah kelapa selanjutnya akan dibuktikan mengenai kepemilikkan atas buah kelapa tersebut dalam unsur ke 3 ini"
+    },
+    {
+      "id": "p225",
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap di persidangan yaitu berdasarkan keterangan para saksi keterangan terdakwa dihubungkan dengan bukti surat surat yang diajukan oleh jaksa penuntut umum yaitu berupa fotokopi sertifikat hak milik no 213 atas nama jana alias bok sut maupun bukti surat yang diajukan oleh terdakwa melalui penasehat hukum nya yaitu berupa fotokopi kwitansi jual beli terungkap bahwa tanah sawah yang di atasnya tumbuh pohon kelapa yang buahnya diambil oleh terdakwa adalah merupakan hasil jual beli antara saksi ningsiati alias b yuyun sebagai penjual dengan muridan alias p niwati mulyadi sebagai pembeli dengan harga rp 4 500 000 empat juta lima ratus ribu rupiah pada tahun 1995"
+    },
+    {
+      "id": "p226",
+      "text": "bahwa dari pernikahan muridan alias p niwati dengan saksi kariyati alias b niwati mempunyai anak yaitu mulyadi bapaknya terdakwa yang mana setelah bercerai dengan saksi yati alias b mulyana mulyadi menikah lagi dengan saksi jana alias b samsud pada tahun 1990 sampai akhirnya mulyadi meninggal pada tahun 2010 jadi dengan kata lain saksi jana alias b samsud adalah ibu tiri terdakwa"
+    },
+    {
+      "id": "p227",
+      "text": "bahwa akhirnya pada tahun 2004 tanah sawah tersebut bersertifikat atas nama jana alias bok sut saksi jana alias b samsud"
+    },
+    {
+      "id": "p228",
+      "text": "menimbang bahwa muridan alias p niwati mulyadi saksi jana alias b samsud dan saksi moh samsud baik sendiri sendiri maupun bersama sama pernah mengerjakan tanah sawah yang di atasnya tumbuh pohon kelapa yang buahnya diambil oleh terdakwa tersebut dan menurut keterangan saksi ningsiati alias b yuyun dan wahyuniati pada saat tanah sawah tersebut dijual pada tahun 1995 telah ada pohon kelapanya sebagian tapi masih kecil"
+    },
+    {
+      "id": "p229",
+      "text": "menimbang bahwa berdasarkan keterangan saksi moh samsud dan jana alias b samsud buah kelapa yang diambil oleh terdakwa berasal dari pohon kelapa yang umurnya 7 tujuh tahun dan di tanah sawah tersebut terdapat 7 tujuh buah pohon kelapa yang tumbuh di atasnya selain itu terdakwa juga mengaku bahwa ia mengambil 8 delapan buah kelapa dari 3 tiga pohon kelapa yang tumbuh di atas tanah sawah itu"
+    },
+    {
+      "id": "p230",
+      "text": "menimbang bahwa dari delapan orang saksi baik yang diajukan oleh jaksa penuntut umum maupun yang diajukan oleh terdakwa melalui penasehat hukum nya ternyata hanya 2 dua orang saksi saja yaitu saksi jana alias b samsud dan moh samsud yang menerangkan bahwa yang menanam pohon kelapa di atas tanah sawah tersebut adalah mulyadi dan saksi jana alias b samsud sedangkan saksi saksi yang lain kecuali saksi sukarno menerangkan bahwa muridan alias p niwati hanya mengerjakan tanah sawah itu saja tanpa menerangkan bahwa muridan alias p niwati kakek terdakwa yang menanam pohon kelapa tersebut selain itu juga diterangkan bahwa selain muridan alias p niwati mulyadi dan saksi jana alias b samsud juga mengerjakan tanah sawah tersebut meskipun menurut keterangan terdakwa bahwa neneknya saksi kariyati alias b niwati yang menanam pohon kelapa tersebut namun keterangan terdakwa tidak didukung oleh bukti lain apalagi keterangan tersebut didapat dari cerita neneknya sehingga majelis hakim menilai bahwa keterangan terdakwa tersebut tidak mempunyai kekuatan nilai pembuktian"
+    },
+    {
+      "id": "p231",
+      "text": "menimbang bahwa apabila keterangan saksi ningsiati alias b yuyun dan wahyuniati yang menerangkan bahwa pada saat tanah sawah tersebut dijual pada tahun 1995 telah ada pohon kelapanya sebagian tapi masih kecil dihubungkan dengan keterangan saksi moh samsud dan jana alias b samsud yang menerangkan bahwa yang menanam pohon kelapa tersebut adalah saksi jana alias b samsud dan mulyadi dan juga menerangkan bahwa buah kelapa yang diambil oleh terdakwa berasal dari pohon kelapa yang umurnya 7 tujuh tahun maka majelis hakim menilai bahwa di atas tanah sawah tersebut terdapat dua bagian pohon kelapa jika ditilik dari umur pohon yaitu bagian pertama adalah pohon yang ditanam di bawah tahun 1995 dan bagian kedua adalah pohon yang ditanam pada tahun 2005 sedangkan yang terungkap di persidangan buah kelapa yang diambil oleh terdakwa adalah yang berasal dari pohon kelapa yang berumur 7 tujuh tahun sehingga dengan kata lain buah kelapa yang diambil oleh terdakwa berasal dari pohon yang ditanam oleh mulyadi dan saksi jana alias b samsud setelah tanah sawah tersebut dibeli dari saksi ningsiati alias b yuyun"
+    },
+    {
+      "id": "p232",
+      "text": "menimbang bahwa oleh karena terungkap bahwa buah kelapa yang diambil oleh terdakwa berasal dari pohon yang ditanam oleh mulyadi dan saksi jana alias b samsud maka berdasarkan azas pemisahan horisontal rizal sebidang yang dianut oleh hukum tanah indonesia undang undang pokok agraria no 5 tahun 1960 buah kelapa yang diambil oleh terdakwa adalah milik dari mulyadi alm dan saksi jana alias b samsud hal ini sesuai dengan pengertian dari azas pemisahan horizontal dimana menurut d j u h a e n d a h hasan yang dimaksud azas pemisahan horisontal adalah dimana tanah terlepas dari segala sesuatu yang melekat padanya terlebih lagi tanah sawah yang di atasnya tumbuh pohon kelapa yang buahnya diambil oleh terdakwa tersebut sejak tahun 2004 telah bersertifikat atas nama jana alias bok sut saksi jana alias b samsud sesuai dengan bukti surat sertifikat hak milik no 213 tanggal 11 mei 2004"
+    },
+    {
+      "id": "p233",
+      "text": "menimbang bahwa menanggapi pembelaan peidooi terdakwa melalui penasehat hukum nya dimana salah satu poinnya menyatakan bahwa sertifikat hak milik no 213 adalah sertifikat aspal asli tapi palsu yang mana pembuatannya tidak melalui prosedur yang benar padahal di administrasi desa tanah sawah tersebut atas nama p niwati dengan letter c no 383 di krawangan atas nama p niwati pbb atas nama p niwati dan achmad ali terdakwa sebagai satu satunya ahli waris yang selalu membayar pajak tanah sawah tersebut majelis hakim berpendapat bahwa sepanjang tidak dapat dibuktikan sebaliknya mengenai keabsahan sertifikat tersebut maka dinilai sebagai alat bukti yang sempurna dan mempunyai nilai kekuatan pembuktian yang mengikat karena sertifikat adalah termasuk akte otentik akte resmi dan selama di persidangan tidak terungkap mengenai ketidakabsahan atas sertifikat tersebut sehingga dalil pembelaan peidooi terdakwa melalui penasehat hukum nya tersebut haruslah dikesampingkan"
+    },
+    {
+      "id": "p234",
+      "text": "menimbang bahwa selanjutnya permasalahan yang muncul adalah apakah antara terdakwa dengan saksi jana alias b samsud adalah orang lain karena dalam unsur ke 3 ini barang yang diambil adalah seluruhnya atau sebagian adalah milik orang lain"
+    },
+    {
+      "id": "p235",
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap di persidangan ternyata hubungan antara terdakwa dengan saksi jana alias b samsud adalah sebagai anak tiri dengan ibu tiri karena saksi jana alias b samsud kawin dengan bapaknya terdakwa yaitu mulyadi pada tahun 1990 setelah bercerai dengan ibu terdakwa yang bernama yati alias b mulyana saksi"
+    },
+    {
+      "id": "p236",
+      "text": "bahwa mulyadi adalah anak dari muridan alias p niwati dengan kariyati alias b niwati saksi"
+    },
+    {
+      "id": "p237",
+      "text": "menimbang bahwa dalam hukum adat yang dimaksud dengan anak tiri adalah merupakan anak yang dibawa oleh suami atau istri dari perkawinan yang terdahulu terhadap ayah ibu yang bukan ayah ibu biologisnya selain itu berdasar pasal 2 ayat 1 uu no 23 tahun 2004 mengenai penghapusan kekerasan dalam rumah tangga disebutkan bahwa yang termasuk lingkup rumah tangga salah satunya adalah suami istri dan anak termasuk anak angkat dan anak tiri meskipun terdakwa tidak tinggal dalam satu rumah dengan saksi jana alias b samsud namun berdasarkan penjelasan pasal di atas dapat dianalogikan bahwa anak tiri juga termasuk keluarga atas dasar tersebut maka majelis hakim berpendapat bahwa meskipun saksi jana alias b samsud bukan ibu biologis dari terdakwa namun antara terdakwa dengan saksi jana alias b samsud bukanlah orang lain melainkan ada hubungan keluarga yaitu anak tiri dengan ibu tiri terlebih lagi perpisahan antara bapaknya terdakwa mulyadi dengan saksi jana alias b samsud disebabkan karena bapaknya terdakwa meninggal dunia dan bukan karena sebab yang lain sedangkan mengenai hak waris anak tiri berhak memperoleh warisan tetapi terbatas pada bagian harta warisan ayah ibu kandungnya saja"
+    },
+    {
+      "id": "p238",
+      "text": "menimbang bahwa yang dimaksud dengan bagian harta warisan ayah ibu kandungnya saja adalah termasuk di dalamnya adalah harta gono gini yaitu harta yang diperoleh selama masa perkawinan"
+    },
+    {
+      "id": "p239",
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap di persidangan saksi jana alias b samsud dalam memperoleh tanah sawah yang di atasnya ditanami pohon kelapa yang buahnya diambil oleh terdakwa adalah pada saat hidup bersama dengan bapaknya terdakwa yaitu mulyadi dan meskipun sertifikat tersebut atas nama saksi jana alias b samsud namun pohon kelapa yang diambil buahnya oleh terdakwa tersebut yang menanam adalah saksi jana alias b samsud bersama mulyadi sehingga majelis hakim berpendapat bahwa pohon kelapa yang tumbuh diatas tanah sawah tersebut termasuk buahnya adalah merupakan harta gono gini yang mana terdakwa berhak secara hukum untuk menikmati dan tentang bagaimana pembagian porsi warisannya adalah merupakan wewenang dari hakim perdata apabila terjadi sengketa"
+    },
+    {
+      "id": "p240",
+      "text": "menimbang bahwa berdasarkan uraian tersebut di atas majelis hakim tidak sependapat dengan pendapat jaksa penuntut umum baik dalam surat dakwaan maupun surat tuntutannya yang menyatakan bahwa terdakwa telah mengambil mencuri barang sesuatu yaitu buah kelapa sebanyak 8 delapan buah yang seluruhnya atau sebagian milik orang lain yaitu saksi jana alias b samsud sebagaimana dalam kualifikasi pencurian biasa karena yang lebih tepat menurut hemat majelis hakim bahwa pencurian yang dilakukan oleh terdakwa adalah pencurian dalam lingkup keluarga sebagaimana yang diatur dalam pasal 367 ayat 2 kuhp karena terdakwa masih ada hubungan darah yaitu anak kandung dari almarhum mulyadi yang merupakan suami dari saksi jana alias b samsud sedangkan barang yang diambil adalah merupakan harta gono gini antara almarhum mulyadi dan saksi jana alias b samsud"
+    },
+    {
+      "id": "p241",
+      "text": "menimbang bahwa terhadap bukti surat yang diajukan oleh jaksa penuntut umum berupa putusan pidana no 04 pid r 2012 pn bdw tanggal 20 maret 2012 majelis hakim berpendapat bahwa bukti surat tersebut tidak mempengaruhi terhadap putusan perkara ini karena tindak pidana yang didakwakan kepada terdakwa adalah berbeda yaitu masalah pencurian dan penyerobotan tanah yang mana objek pencurian adalah buah kelapa sedangkan objek penyerobotan tanah adalah tanah sebagaimana dalam sertifikat hak milik no 213 atas nama jana alias bok sut"
+    },
+    {
+      "id": "p242",
+      "text": "menimbang bahwa dengan demikian unsur ke 3 ini tidak terpenuhi secara sah dan meyakinkan"
+    },
+    {
+      "id": "p243",
+      "text": "menimbang bahwa oleh karena unsur ke 3 ini tidak terpenuhi secara sah dan menyakinkan maka majelis tidak perlu untuk mempertimbangkan unsur selanjutnya"
+    }
+  ],
+  "context": []
+}
+```
+
+# Original translator response (data)
+
+```text
+{
+  "objects": {
+    "o_element_2": "unsur 2 mengambil barang sesuatu",
+    "o_r_soesilo": "R. Soesilo",
+    "o_book_kuhandpidana": "buku Kitab Undang-Undang Hukum Pidana",
+    "o_taking_concept": "pengambilan",
+    "o_thief": "pencuri",
+    "o_things_concept": "barang sesuatu",
+    "o_economic_value": "harga ekonomis",
+    "o_defendant": "tererdakwa",
+    "o_moh_samsud": "saksi Moh. Samsud",
+    "o_ahmad_bakir": "saksi Ahmad Bakir",
+    "o_coconut_taking_event": "pengambilan 8 buah kelapa oleh terdakwa pada 26 Maret 2012",
+    "o_coconuts": "8 buah kelapa",
+    "o_coconut_tree_location": "pohon kelapa yang tumbuh di sawah di Desa Tangsil Wetan Kecamatan Wonosari Kabupaten Bondowoso",
+    "o_motorcycle": "sepeda motor",
+    "o_kariyati": "saksi Kariyati alias B. Niwati",
+    "o_grandmother_medicine": "obat neneknya",
+    "o_arrest_by_authorities": "penangkapan oleh pihak yang berwajib",
+    "o_report_by_samsud": "laporan saksi Moh. Samsud",
+    "o_court": "majelis hakim",
+    "o_green_coconuts": "6 buah kelapa berwarna hijau",
+    "o_red_coconuts": "2 buah kelapa berwarna merah",
+    "o_element_3": "unsur 3 yang seluruhnya atau sebagian kepunyaan orang lain",
+    "o_sari": "saksi Ningsiati alias B. Yuyun",
+    "o_muridan": "Muridan alias P. Niwati Mulyadi",
+    "o_mulyadi": "Mulyadi",
+    "o_jana": "saksi Jana alias B. Samsud",
+    "o_shm_213": "sertifikat hak milik no 213 atas nama Jana alias Bok Sut",
+    "o_purchase_receipt": "fotokopi kwitansi jual beli",
+    "o_sale_purchase_1995": "hasil jual beli tanah sawah antara saksi Ningsiati alias B. Yuyun sebagai penjual dengan Muridan alias P. Niwati Mulyadi sebagai pembeli pada tahun 1995",
+    "o_purchased_price_1995": "Rp 4.500.000",
+    "o_yati_b_mulyana": "saksi Yati alias B. Mulyana",
+    "o_wahyuniati": "Wahyuniati",
+    "o_sukarno": "saksi Sukarno",
+    "o_legal_basis_uupa": "azas pemisahan horisontal hukum tanah indonesia Undang-Undang Pokok Agraria No 5 Tahun 1960",
+    "o_djuhendah_hasan": "D.J.U. Haendah Hasan",
+    "o_plea_pledoi_defense": "pembelaan pledoi terdakwa melalui penasehat hukumnya",
+    "o_letter_c_383": "letter c no 383",
+    "o_pbb": "PBB",
+    "o_achmad_ali": "Achmad Ali",
+    "o_stepmother_stepchild_relation": "hubungan keluarga antara terdakwa dengan saksi Jana alias B. Samsud sebagai anak tiri dengan ibu tiri",
+    "o_uu_pkDRT": "pasal 2 ayat 1 UU No 23 tahun 2004 mengenai penghapusan kekerasan dalam rumah tangga",
+    "o_gono_gini_property": "harta gono gini antara almarhum Mulyadi dan saksi Jana alias B. Samsud",
+    "o_prosecutor": "jaksa penuntut umum",
+    "o_criminal_decision_04": "putusan pidana no 04 PID R 2012 PN BDW tanggal 20 Maret 2012"
+  },
+  "sections": [
+    {
+      "id": "sec_element_2",
+      "heading": "Unsur 2 Mengambil Barang Sesuatu",
+      "statements": [
+        {
+          "id": "s1",
+          "spo": [
+            "o_taking_concept",
+            "dimaksud_menurut",
+            "o_r_soesilo"
+          ]
+        },
+        {
+          "id": "s2",
+          "spo": [
+            "o_r_soesilo",
+            "menyatakan_dalam",
+            "o_book_kuhandpidana"
+          ]
+        },
+        {
+          "id": "s3",
+          "spo": [
+            "o_taking_concept",
+            "berarti",
+            "mengambil_untuk_dikuasainya"
+          ]
+        },
+        {
+          "id": "s4",
+          "spo": [
+            "o_coconuts",
+            "belum_berada_dalam_kekuasaannya_pada_saat",
+            "o_thief"
+          ]
+        },
+        {
+          "id": "s5",
+          "spo": [
+            "o_taking_concept",
+            "baru_dapat_dikatakan_selesai_apabila",
+            "barang_sudah_berpindah_tempat"
+          ]
+        },
+        {
+          "id": "s6",
+          "spo": [
+            "o_things_concept",
+            "mencakup",
+            "segala_sesuatu_yang_berwujud"
+          ]
+        },
+        {
+          "id": "s7",
+          "spo": [
+            "o_things_concept",
+            "mencakup",
+            "yang_tidak_berwujud_akan_tetapi_dialirkan_di_kawat_atau_pipa"
+          ]
+        },
+        {
+          "id": "s8",
+          "spo": [
+            "o_things_concept",
+            "tidak_perlu_mempunyai",
+            "o_economic_value"
+          ]
+        },
+        {
+          "id": "s9",
+          "spo": [
+            "o_defendant",
+            "melakukan",
+            "o_coconut_taking_event"
+          ]
+        },
+        {
+          "id": "s10",
+          "spo": [
+            "o_coconut_taking_event",
+            "berdasarkan_fakta_persidangan_keterangan",
+            "o_moh_samsud"
+          ]
+        },
+        {
+          "id": "s11",
+          "spo": [
+            "o_coconut_taking_event",
+            "berdasarkan_fakta_persidangan_keterangan",
+            "o_ahmad_bakir"
+          ]
+        },
+        {
+          "id": "s12",
+          "spo": [
+            "o_coconut_taking_event",
+            "berdasarkan_fakta_persidangan_keterangan",
+            "o_defendant"
+          ]
+        },
+        {
+          "id": "s13",
+          "spo": [
+            "o_coconut_taking_event",
+            "dihubungkan_dengan",
+            "o_coconuts"
+          ]
+        },
+        {
+          "id": "s14",
+          "spo": [
+            "o_coconut_taking_event",
+            "pada_waktu",
+            "hari_senin_tanggal_26_maret_2012_sekitar_jam_08_30_wib"
+          ]
+        },
+        {
+          "id": "s15",
+          "spo": [
+            "o_coconut_taking_event",
+            "barang_yang_diambil",
+            "o_coconuts"
+          ]
+        },
+        {
+          "id": "s16",
+          "spo": [
+            "o_coconuts",
+            "berjumlah",
+            8
+          ]
+        },
+        {
+          "id": "s17",
+          "spo": [
+            "o_coconut_taking_event",
+            "dari",
+            "o_coconut_tree_location"
+          ]
+        },
+        {
+          "id": "s18",
+          "spo": [
+            "o_coconut_taking_event",
+            "cara_mengambil",
+            "memanjat_pohon_kelapa_kemudian_mengambil_buahnya_lalu_dijatuhkan_ke_tanah"
+          ]
+        },
+        {
+          "id": "s19",
+          "spo": [
+            "o_coconut_taking_event",
+            "selanjutnya_dibawa_dan_diangkut_menggunakan",
+            "o_motorcycle"
+          ]
+        },
+        {
+          "id": "s20",
+          "spo": [
+            "o_coconut_taking_event",
+            "tujuan_membawa_pulang_ke",
+            "rumah_terdakwa"
+          ]
+        },
+        {
+          "id": "s21",
+          "spo": [
+            "o_defendant",
+            "mengambil_atas_suruhan",
+            "o_kariyati"
+          ]
+        },
+        {
+          "id": "s22",
+          "spo": [
+            "o_defendant",
+            "bermaksud_menjual",
+            "o_coconuts"
+          ]
+        },
+        {
+          "id": "s23",
+          "spo": [
+            "o_coconut_taking_event",
+            "hasil_penjualannya_dipergunakan_untuk",
+            "o_grandmother_medicine"
+          ]
+        },
+        {
+          "id": "s24",
+          "spo": [
+            "o_coconut_taking_event",
+            "mengalami_penghentian_karena",
+            "o_arrest_by_authorities"
+          ]
+        },
+        {
+          "id": "s25",
+          "spo": [
+            "o_arrest_by_authorities",
+            "berdasarkan",
+            "o_report_by_samsud"
+          ]
+        },
+        {
+          "id": "s26",
+          "spo": [
+            "o_arrest_by_authorities",
+            "disertai_barang_bukti",
+            "o_coconuts"
+          ]
+        },
+        {
+          "id": "s27",
+          "spo": [
+            "o_element_2",
+            "telah_terpenuhi_secara_sah_dan_meyakinkan",
+            null
+          ]
+        },
+        {
+          "id": "s28",
+          "spo": [
+            "s27",
+            "dinyatakan_oleh",
+            "o_court"
+          ]
+        },
+        {
+          "id": "s29",
+          "spo": [
+            "s27",
+            "berdasarkan",
+            "o_coconut_taking_event"
+          ]
+        },
+        {
+          "id": "s30",
+          "spo": [
+            "o_coconuts",
+            "terdiri_dari",
+            "o_green_coconuts"
+          ]
+        },
+        {
+          "id": "s31",
+          "spo": [
+            "o_coconuts",
+            "terdiri_dari",
+            "o_red_coconuts"
+          ]
+        },
+        {
+          "id": "s32",
+          "spo": [
+            "o_green_coconuts",
+            "berjumlah",
+            6
+          ]
+        },
+        {
+          "id": "s33",
+          "spo": [
+            "o_red_coconuts",
+            "berjumlah",
+            2
+          ]
+        }
+      ],
+      "groups": []
+    },
+    {
+      "id": "sec_element_3",
+      "heading": "Unsur 3 Yang Seluruhnya atau Sebagian Kepunyaan Orang Lain",
+      "statements": [
+        {
+          "id": "s34",
+          "spo": [
+            "o_coconuts",
+            "ditetapkan_sebagai_objek_dalam_perkara",
+            "o_element_3"
+          ]
+        },
+        {
+          "id": "s35",
+          "spo": [
+            "o_sale_purchase_1995",
+            "penjual",
+            "o_sari"
+          ]
+        },
+        {
+          "id": "s36",
+          "spo": [
+            "o_sale_purchase_1995",
+            "pembeli",
+            "o_muridan"
+          ]
+        },
+        {
+          "id": "s37",
+          "spo": [
+            "o_sale_purchase_1995",
+            "harga",
+            "o_purchased_price_1995"
+          ]
+        },
+        {
+          "id": "s38",
+          "spo": [
+            "o_sale_purchase_1995",
+            "pada_tahun",
+            1995
+          ]
+        },
+        {
+          "id": "s39",
+          "spo": [
+            "o_muridan",
+            "pernikahan_dengan",
+            "o_kariyati"
+          ]
+        },
+        {
+          "id": "s40",
+          "spo": [
+            "o_muridan",
+            "mempunyai_anak",
+            "o_mulyadi"
+          ]
+        },
+        {
+          "id": "s41",
+          "spo": [
+            "o_mulyadi",
+            "pernikahan_dengan",
+            "o_yati_b_mulyana"
+          ]
+        },
+        {
+          "id": "s42",
+          "spo": [
+            "o_mulyadi",
+            "pernikahan_berikutnya_dengan",
+            "o_jana"
+          ]
+        },
+        {
+          "id": "s43",
+          "spo": [
+            "o_mulyadi",
+            "meninggal_pada_tahun",
+            2010
+          ]
+        },
+        {
+          "id": "s44",
+          "spo": [
+            "o_jana",
+            "ibu_tiri_dari",
+            "o_defendant"
+          ]
+        },
+        {
+          "id": "s45",
+          "spo": [
+            "o_shm_213",
+            "atas_nama",
+            "o_jana"
+          ]
+        },
+        {
+          "id": "s46",
+          "spo": [
+            "o_shm_213",
+            "terbit_pada_tahun",
+            2004
+          ]
+        },
+        {
+          "id": "s47",
+          "spo": [
+            "o_muridan",
+            "mengerjakan",
+            "o_coconut_tree_location"
+          ]
+        },
+        {
+          "id": "s48",
+          "spo": [
+            "o_jana",
+            "mengerjakan",
+            "o_coconut_tree_location"
+          ]
+        },
+        {
+          "id": "s49",
+          "spo": [
+            "o_moh_samsud",
+            "mengerjakan",
+            "o_coconut_tree_location"
+          ]
+        },
+        {
+          "id": "s50",
+          "spo": [
+            "o_djuhendah_hasan",
+            "menjelaskan_pengertian",
+            "o_legal_basis_uupa"
+          ]
+        },
+        {
+          "id": "s51",
+          "spo": [
+            "o_plea_pledoi_defense",
+            "menyatakan",
+            "sertifikat_hak_milik_no_213_adalah_aspal_asli_tapi_palsu"
+          ]
+        },
+        {
+          "id": "s52",
+          "spo": [
+            "o_court",
+            "berpendapat_mengenai",
+            "o_plea_pledoi_defense"
+          ]
+        },
+        {
+          "id": "s53",
+          "spo": [
+            "o_court",
+            "menilai_alat_bukti",
+            "o_shm_213"
+          ]
+        },
+        {
+          "id": "s54",
+          "spo": [
+            "o_stepmother_stepchild_relation",
+            "antara",
+            "o_defendant"
+          ]
+        },
+        {
+          "id": "s55",
+          "spo": [
+            "o_stepmother_stepchild_relation",
+            "antara",
+            "o_jana"
+          ]
+        },
+        {
+          "id": "s56",
+          "spo": [
+            "o_uu_pkDRT",
+            "dijadikan_dasar_analogi",
+            "o_stepmother_stepchild_relation"
+          ]
+        },
+        {
+          "id": "s57",
+          "spo": [
+            "o_court",
+            "berpendapat",
+            "terdakwa_bukan_orang_lain_bagi_saksi_jana"
+          ]
+        },
+        {
+          "id": "s58",
+          "spo": [
+            "o_gono_gini_property",
+            "pemilik",
+            "o_mulyadi"
+          ]
+        },
+        {
+          "id": "s59",
+          "spo": [
+            "o_gono_gini_property",
+            "pemilik",
+            "o_jana"
+          ]
+        },
+        {
+          "id": "s60",
+          "spo": [
+            "o_court",
+            "tidak_sependapat_dengan",
+            "o_prosecutor"
+          ]
+        },
+        {
+          "id": "s61",
+          "spo": [
+            "o_court",
+            "menilai",
+            "perbuatan_terdakwa_masuk_pencurian_dalam_lingkup_keluarga_pasal_367_ayat_2_kuhp"
+          ]
+        },
+        {
+          "id": "s62",
+          "spo": [
+            "o_court",
+            "berpendapat_mengenai",
+            "o_criminal_decision_04"
+          ]
+        },
+        {
+          "id": "s63",
+          "spo": [
+            "o_element_3",
+            "tidak_terpenuhi_secara_sah_dan_meyakinkan",
+            null
+          ]
+        },
+        {
+          "id": "s64",
+          "spo": [
+            "s63",
+            "dinyatakan_oleh",
+            "o_court"
+          ]
+        },
+        {
+          "id": "s65",
+          "spo": [
+            "o_element_3",
+            "tidak_perlu_dipertimbangkan_lebih_lanjut_karena",
+            "s63"
+          ]
+        }
+      ],
+      "groups": []
+    }
+  ]
+}
+```
+
+# Declared IDs and editable records
+
+```json
+{
+  "schema_version": "0.2",
+  "objects": {
+    "o_element_2": "unsur 2 mengambil barang sesuatu",
+    "o_r_soesilo": "R. Soesilo",
+    "o_book_kuhandpidana": "buku Kitab Undang-Undang Hukum Pidana",
+    "o_taking_concept": "pengambilan",
+    "o_thief": "pencuri",
+    "o_things_concept": "barang sesuatu",
+    "o_economic_value": "harga ekonomis",
+    "o_defendant": "tererdakwa",
+    "o_moh_samsud": "saksi Moh. Samsud",
+    "o_ahmad_bakir": "saksi Ahmad Bakir",
+    "o_coconut_taking_event": "pengambilan 8 buah kelapa oleh terdakwa pada 26 Maret 2012",
+    "o_coconuts": "8 buah kelapa",
+    "o_coconut_tree_location": "pohon kelapa yang tumbuh di sawah di Desa Tangsil Wetan Kecamatan Wonosari Kabupaten Bondowoso",
+    "o_motorcycle": "sepeda motor",
+    "o_kariyati": "saksi Kariyati alias B. Niwati",
+    "o_grandmother_medicine": "obat neneknya",
+    "o_arrest_by_authorities": "penangkapan oleh pihak yang berwajib",
+    "o_report_by_samsud": "laporan saksi Moh. Samsud",
+    "o_court": "majelis hakim",
+    "o_green_coconuts": "6 buah kelapa berwarna hijau",
+    "o_red_coconuts": "2 buah kelapa berwarna merah",
+    "o_element_3": "unsur 3 yang seluruhnya atau sebagian kepunyaan orang lain",
+    "o_sari": "saksi Ningsiati alias B. Yuyun",
+    "o_muridan": "Muridan alias P. Niwati Mulyadi",
+    "o_mulyadi": "Mulyadi",
+    "o_jana": "saksi Jana alias B. Samsud",
+    "o_shm_213": "sertifikat hak milik no 213 atas nama Jana alias Bok Sut",
+    "o_purchase_receipt": "fotokopi kwitansi jual beli",
+    "o_sale_purchase_1995": "hasil jual beli tanah sawah antara saksi Ningsiati alias B. Yuyun sebagai penjual dengan Muridan alias P. Niwati Mulyadi sebagai pembeli pada tahun 1995",
+    "o_purchased_price_1995": "Rp 4.500.000",
+    "o_yati_b_mulyana": "saksi Yati alias B. Mulyana",
+    "o_wahyuniati": "Wahyuniati",
+    "o_sukarno": "saksi Sukarno",
+    "o_legal_basis_uupa": "azas pemisahan horisontal hukum tanah indonesia Undang-Undang Pokok Agraria No 5 Tahun 1960",
+    "o_djuhendah_hasan": "D.J.U. Haendah Hasan",
+    "o_plea_pledoi_defense": "pembelaan pledoi terdakwa melalui penasehat hukumnya",
+    "o_letter_c_383": "letter c no 383",
+    "o_pbb": "PBB",
+    "o_achmad_ali": "Achmad Ali",
+    "o_stepmother_stepchild_relation": "hubungan keluarga antara terdakwa dengan saksi Jana alias B. Samsud sebagai anak tiri dengan ibu tiri",
+    "o_uu_pkDRT": "pasal 2 ayat 1 UU No 23 tahun 2004 mengenai penghapusan kekerasan dalam rumah tangga",
+    "o_gono_gini_property": "harta gono gini antara almarhum Mulyadi dan saksi Jana alias B. Samsud",
+    "o_prosecutor": "jaksa penuntut umum",
+    "o_criminal_decision_04": "putusan pidana no 04 PID R 2012 PN BDW tanggal 20 Maret 2012"
+  },
+  "statement_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49",
+    "s50",
+    "s51",
+    "s52",
+    "s53",
+    "s54",
+    "s55",
+    "s56",
+    "s57",
+    "s58",
+    "s59",
+    "s60",
+    "s61",
+    "s62",
+    "s63",
+    "s64",
+    "s65"
+  ],
+  "group_ids": [],
+  "editable_statement_or_group_ids": [
+    "s14",
+    "s18",
+    "s20",
+    "s3",
+    "s5",
+    "s51",
+    "s57",
+    "s6",
+    "s61",
+    "s7"
+  ],
+  "sections": [
+    {
+      "id": "sec_element_2",
+      "heading": "Unsur 2 Mengambil Barang Sesuatu",
+      "statement_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s16",
+        "s17",
+        "s18",
+        "s19",
+        "s20",
+        "s21",
+        "s22",
+        "s23",
+        "s24",
+        "s25",
+        "s26",
+        "s27",
+        "s28",
+        "s29",
+        "s30",
+        "s31",
+        "s32",
+        "s33"
+      ],
+      "group_ids": []
+    },
+    {
+      "id": "sec_element_3",
+      "heading": "Unsur 3 Yang Seluruhnya atau Sebagian Kepunyaan Orang Lain",
+      "statement_ids": [
+        "s34",
+        "s35",
+        "s36",
+        "s37",
+        "s38",
+        "s39",
+        "s40",
+        "s41",
+        "s42",
+        "s43",
+        "s44",
+        "s45",
+        "s46",
+        "s47",
+        "s48",
+        "s49",
+        "s50",
+        "s51",
+        "s52",
+        "s53",
+        "s54",
+        "s55",
+        "s56",
+        "s57",
+        "s58",
+        "s59",
+        "s60",
+        "s61",
+        "s62",
+        "s63",
+        "s64",
+        "s65"
+      ],
+      "group_ids": []
+    }
+  ]
+}
+```
+
+# Local validation errors
+
+```json
+[
+  {
+    "path": "$.sections[0].statements[2].spo[2]",
+    "code": "undeclared_reference",
+    "record_id": "s3",
+    "reference": "mengambil_untuk_dikuasainya",
+    "expected": "declared_id"
+  },
+  {
+    "path": "$.sections[0].statements[4].spo[2]",
+    "code": "undeclared_reference",
+    "record_id": "s5",
+    "reference": "barang_sudah_berpindah_tempat",
+    "expected": "declared_id"
+  },
+  {
+    "path": "$.sections[0].statements[5].spo[2]",
+    "code": "undeclared_reference",
+    "record_id": "s6",
+    "reference": "segala_sesuatu_yang_berwujud",
+    "expected": "declared_id"
+  },
+  {
+    "path": "$.sections[0].statements[6].spo[2]",
+    "code": "undeclared_reference",
+    "record_id": "s7",
+    "reference": "yang_tidak_berwujud_akan_tetapi_dialirkan_di_kawat_atau_pipa",
+    "expected": "declared_id"
+  },
+  {
+    "path": "$.sections[0].statements[13].spo[2]",
+    "code": "undeclared_reference",
+    "record_id": "s14",
+    "reference": "hari_senin_tanggal_26_maret_2012_sekitar_jam_08_30_wib",
+    "expected": "declared_id"
+  },
+  {
+    "path": "$.sections[0].statements[17].spo[2]",
+    "code": "undeclared_reference",
+    "record_id": "s18",
+    "reference": "memanjat_pohon_kelapa_kemudian_mengambil_buahnya_lalu_dijatuhkan_ke_tanah",
+    "expected": "declared_id"
+  },
+  {
+    "path": "$.sections[0].statements[19].spo[2]",
+    "code": "undeclared_reference",
+    "record_id": "s20",
+    "reference": "rumah_terdakwa",
+    "expected": "declared_id"
+  },
+  {
+    "path": "$.sections[1].statements[17].spo[2]",
+    "code": "undeclared_reference",
+    "record_id": "s51",
+    "reference": "sertifikat_hak_milik_no_213_adalah_aspal_asli_tapi_palsu",
+    "expected": "declared_id"
+  },
+  {
+    "path": "$.sections[1].statements[23].spo[2]",
+    "code": "undeclared_reference",
+    "record_id": "s57",
+    "reference": "terdakwa_bukan_orang_lain_bagi_saksi_jana",
+    "expected": "declared_id"
+  },
+  {
+    "path": "$.sections[1].statements[27].spo[2]",
+    "code": "undeclared_reference",
+    "record_id": "s61",
+    "reference": "perbuatan_terdakwa_masuk_pencurian_dalam_lingkup_keluarga_pasal_367_ayat_2_kuhp",
+    "expected": "declared_id"
+  }
+]
+```

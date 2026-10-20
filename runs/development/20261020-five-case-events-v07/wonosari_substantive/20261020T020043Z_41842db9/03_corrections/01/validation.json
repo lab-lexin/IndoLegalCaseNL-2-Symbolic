@@ -1,0 +1,17 @@
+{
+  "valid": false,
+  "schema_version": "0.2",
+  "errors": [
+    {
+      "path": "$",
+      "code": "cyclic_statement_or_group_reference"
+    }
+  ],
+  "counts": {
+    "objects": 22,
+    "statements": 32,
+    "groups": 3,
+    "sections": 3
+  },
+  "meaning_assessed": false
+}

@@ -17,8 +17,8 @@ graph for every sentence or require one uniquely correct decomposition.
 | Dynamic relations, shared IDs, numeric targets, unary statements, claim references | Supported by the current format |
 | General meaning-preservation conventions | Present in the translator instructions; model fidelity still needs review |
 | Shared objects with statements organized by element section | Implemented and active as v0.2; translator v0.7 and two synthetic demonstrations are aligned |
-| Event/claim distinction and corrected five-case development examples | Documented below and applied in translator v0.7, correction v0.6 and verbalizer v0.5; live behavior needs review |
-| Separate verbalization paragraphs for distinct element sections | v0.5 verbalizer instructions read explicit v0.2 sections; model behavior needs evaluation |
+| Event/claim distinction and corrected five-case development examples | Applied in translator v0.7, correction v0.6 and verbalizer v0.5; the 2026-10-20 source review records remaining errors |
+| Separate verbalization paragraphs for distinct element sections | v0.5 follows explicit v0.2 sections in completed cases; faithful reconstruction remains a separate concern |
 | Predicate opposition tables, extra negation operators, legal inference | Optional further work, not requirements for starting Phase 3 |
 
 ## Research scope
@@ -300,12 +300,15 @@ The v0.2 pipeline passed its earlier offline checks and completed the five-case
 2026-10-14 development batch. Its accepted outputs still contain meaning errors.
 The corrected examples clarified the target now applied by translator v0.7, correction
 v0.6 and verbalizer v0.5. Their two fictional demonstrations remain separate from the
-five corrected case answers. Focused offline checks passed; a new live assessment is
-pending. The remaining work is:
+five corrected case answers. Focused offline checks passed. The
+[2026-10-20 development review](runs/development/20261020-five-case-events-v07/review.md)
+records four completed cases and one failed correction; accepted outputs still omit or
+change meaning. The remaining work is:
 
 1. Review the corrected drafts and any unresolved source interpretations.
-2. Run a separately recorded five-case development iteration
-   and compare the observed errors. Reference correction alone cannot repair meaning.
+2. Improve the translation, correction, and reconstruction components using the recorded
+   errors, then assess the changes in a separately approved run. Reference correction
+   alone cannot repair meaning.
 3. Revise the representation when a reviewed example demonstrates a limitation; avoid
    adding constructs solely for hypothetical sentences.
 4. Finalize the source selection, comparison conditions, evaluation rubric, and any

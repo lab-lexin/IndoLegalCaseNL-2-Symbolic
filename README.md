@@ -92,9 +92,10 @@ rtk proxy python -X utf8 scripts/run_batch.py --manifest data/selection_manifest
 
 The batch runner requires a new directory and verifies packets before calling a model.
 Its default manifest still selects the earlier Ad 2 inputs. The new packets enter the
-current pipeline for joint v0.2 translation. The 2026-10-14 development batch completed;
-the corrected examples are separate manual derivatives, not a rerun. Use a new output
-directory for each later model iteration.
+current pipeline for joint v0.2 translation. The latest development batch was run on
+2026-10-20; four cases completed and one failed correction validation. Corrected examples
+are separate manual derivatives, not model outputs. Use a new output directory for each
+later model iteration.
 It reads only local project data and explicit configuration. Installing this package
 with `rtk proxy python -m pip install .` is optional; direct module execution works from the checkout.
 
@@ -130,12 +131,14 @@ preserve the original outputs and clarify the target for the next prompt revisio
 The [run index](runs/index.json) also identifies the earlier successful manual-draft
 verbalization. Requests, responses, and cores remain byte-preserved in the staged layout.
 The active revision uses translator v0.7, correction v0.6 and verbalizer v0.5, with the
-same section-based schema and bounded reference-repair mechanism. The 2026-10-14 run
-retains its original versions and artifacts. A new live run is needed to assess the
-revised prompts' translation behavior.
+same section-based schema and bounded reference-repair mechanism. Its retained
+[2026-10-20 five-case review](runs/development/20261020-five-case-events-v07/review.md)
+records two first-pass completions, two completions after one reference correction,
+and Wonosari's failed correction, which introduced a self-reference. Source review found
+omissions, wrong referents, and reconstruction filling gaps despite structural acceptance.
+Initial attempts, corrections, requests, and final outputs remain separate and unchanged.
 
 The project has no held-out semantic accuracy result or independent legal inference
-result. Prompt/demonstration alignment with the clarified conventions is implemented.
-The next live development iteration will compare the five source/SR/prose results.
-Each work item is discussed and approved separately; frozen evaluation on fresh judgments
-comes later.
+result. Prompt alignment and the latest development run are complete. The next iteration
+will address the recorded translation, correction, and reconstruction failures. Each work
+item is discussed and approved separately; frozen evaluation on fresh judgments comes later.

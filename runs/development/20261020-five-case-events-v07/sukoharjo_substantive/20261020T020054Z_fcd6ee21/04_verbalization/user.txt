@@ -1,0 +1,413 @@
+# Semantic core
+
+```json
+{
+  "objects": {
+    "o_terdakwa": "terdakwa",
+    "o_mobil": "1 satu unit mobil taksi merek toyota avanza warna putih tahun 2014 nopol ad 1060 ea",
+    "o_pt_solo": "pt solo sentral taxi",
+    "o_pengambilan": "pengambilan mobil taksi oleh terdakwa",
+    "o_waktu_pengambilan": "hari sabtu tanggal 25 juli 2015",
+    "o_lokasi_pengambilan": "di pinggir jalan kp cucukan rt 02 rw 04 kel wirogunan kec kartasura kab sukoharjo",
+    "o_saksi_andi": "saksi andi susilo",
+    "o_pengemudi": "pengemudi taksi",
+    "o_hik": "sebuah hik",
+    "o_tujuan_bonoloyo": "kp bonoloyo kota surakarta",
+    "o_didik": "didik dpo",
+    "o_hengki": "hengki dpo",
+    "o_penjualan_didik_hengki": "penjualan mobil oleh didik dan hengki",
+    "o_pembeli": "seorang pembeli",
+    "o_harga_jual": "rp 22 000 000 00 dua puluh dua juta rupiah",
+    "o_majelis_hakim": "majelis hakim",
+    "o_unsur_2": "unsur mengambil sesuatu barang",
+    "o_keterangan_saksi": "keterangan saksi saksi",
+    "o_keterangan_terdakwa": "keterangan terdakwa",
+    "o_barang_bukti": "barang bukti di persidangan",
+    "o_unsur_3": "unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+    "o_saksi_arip": "saksi arip murwanto bin priyo sumarto",
+    "o_waktu_telpon": "hari minggu tanggal 19 juli 2015 sekira pukul 01 30 wib",
+    "o_bagian_terdakwa": "rp 6 000 000 00 enam juta rupiah",
+    "o_unsur_4": "unsur dengan maksud untuk dimiliki secara melawan hukum",
+    "o_mesin_menyala": "mesin mobil menyala",
+    "o_kebutuhan_hidup": "kebutuhan hidup sehari hari",
+    "o_pakaian": "pakaian"
+  },
+  "sections": [
+    {
+      "id": "section_ad_2",
+      "heading": "ad 2 mengambil sesuatu barang",
+      "statements": [
+        {
+          "id": "s1",
+          "spo": [
+            "o_terdakwa",
+            "melakukan_pengambilan",
+            "o_pengambilan"
+          ]
+        },
+        {
+          "id": "s2",
+          "spo": [
+            "o_pengambilan",
+            "barang_yang_diambil",
+            "o_mobil"
+          ]
+        },
+        {
+          "id": "s3",
+          "spo": [
+            "o_mobil",
+            "milik",
+            "o_pt_solo"
+          ]
+        },
+        {
+          "id": "s4",
+          "spo": [
+            "o_pengambilan",
+            "pada_waktu",
+            "o_waktu_pengambilan"
+          ]
+        },
+        {
+          "id": "s5",
+          "spo": [
+            "o_pengambilan",
+            "di_lokasi",
+            "o_lokasi_pengambilan"
+          ]
+        },
+        {
+          "id": "s6",
+          "spo": [
+            "o_saksi_andi",
+            "sebagai",
+            "o_pengemudi"
+          ]
+        },
+        {
+          "id": "s7",
+          "spo": [
+            "o_saksi_andi",
+            "meninggalkan",
+            "o_mobil"
+          ]
+        },
+        {
+          "id": "s8",
+          "spo": [
+            "o_mobil",
+            "mesin_dalam_keadaan",
+            "o_mesin_menyala"
+          ]
+        },
+        {
+          "id": "s9",
+          "spo": [
+            "o_saksi_andi",
+            "pergi_untuk_makan_di",
+            "o_hik"
+          ]
+        },
+        {
+          "id": "s10",
+          "spo": [
+            "o_hik",
+            "berlokasi_di",
+            "o_lokasi_pengambilan"
+          ]
+        },
+        {
+          "id": "s11",
+          "spo": [
+            "o_terdakwa",
+            "langsung_mengendarai",
+            "o_mobil"
+          ]
+        },
+        {
+          "id": "s12",
+          "spo": [
+            "o_terdakwa",
+            "membawa_ke_arah",
+            "o_tujuan_bonoloyo"
+          ]
+        },
+        {
+          "id": "s13",
+          "spo": [
+            "o_terdakwa",
+            "menyerahkan_kepada",
+            "o_didik"
+          ]
+        },
+        {
+          "id": "s14",
+          "spo": [
+            "o_terdakwa",
+            "menyerahkan_kepada",
+            "o_hengki"
+          ]
+        },
+        {
+          "id": "s15",
+          "spo": [
+            "o_didik",
+            "melakukan_penjualan",
+            "o_penjualan_didik_hengki"
+          ]
+        },
+        {
+          "id": "s16",
+          "spo": [
+            "o_hengki",
+            "melakukan_penjualan",
+            "o_penjualan_didik_hengki"
+          ]
+        },
+        {
+          "id": "s17",
+          "spo": [
+            "o_penjualan_didik_hengki",
+            "barang_yang_dijual",
+            "o_mobil"
+          ]
+        },
+        {
+          "id": "s18",
+          "spo": [
+            "o_penjualan_didik_hengki",
+            "kepada_pembeli",
+            "o_pembeli"
+          ]
+        },
+        {
+          "id": "s19",
+          "spo": [
+            "o_penjualan_didik_hengki",
+            "dengan_harga",
+            "o_harga_jual"
+          ]
+        },
+        {
+          "id": "s20",
+          "spo": [
+            "o_keterangan_saksi",
+            "diperoleh_di",
+            "o_barang_bukti"
+          ]
+        },
+        {
+          "id": "s21",
+          "spo": [
+            "o_unsur_2",
+            "telah_terpenuhi",
+            null
+          ]
+        },
+        {
+          "id": "s22",
+          "spo": [
+            "s21",
+            "dinyatakan_oleh",
+            "o_majelis_hakim"
+          ]
+        },
+        {
+          "id": "s23",
+          "spo": [
+            "s21",
+            "berdasarkan",
+            "g_fakta_hukum_ad2"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "g_fakta_hukum_ad2",
+          "operator": "AND",
+          "members": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s11",
+            "s12",
+            "s13",
+            "s14",
+            "s17",
+            "s18",
+            "s19"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section_ad_3",
+      "heading": "ad 3 yang seluruhnya atau sebagian kepunyaan orang lain",
+      "statements": [
+        {
+          "id": "s24",
+          "spo": [
+            "o_mobil",
+            "milik",
+            "o_pt_solo"
+          ]
+        },
+        {
+          "id": "s25",
+          "spo": [
+            "o_unsur_3",
+            "telah_dapat_dinyatakan_memenuhi",
+            null
+          ]
+        },
+        {
+          "id": "s26",
+          "spo": [
+            "s25",
+            "dinyatakan_oleh",
+            "o_majelis_hakim"
+          ]
+        },
+        {
+          "id": "s27",
+          "spo": [
+            "s25",
+            "berdasarkan",
+            "s24"
+          ]
+        }
+      ],
+      "groups": []
+    },
+    {
+      "id": "section_ad_4",
+      "heading": "ad 4 dengan maksud untuk dimiliki secara melawan hukum",
+      "statements": [
+        {
+          "id": "s28",
+          "spo": [
+            "o_terdakwa",
+            "melakukan_pengambilan",
+            "o_mobil"
+          ]
+        },
+        {
+          "id": "s29",
+          "spo": [
+            "o_terdakwa",
+            "tanpa_seijin_pemilik",
+            "o_pt_solo"
+          ]
+        },
+        {
+          "id": "s30",
+          "spo": [
+            "o_saksi_arip",
+            "sebagai_pemilik",
+            "o_pt_solo"
+          ]
+        },
+        {
+          "id": "s31",
+          "spo": [
+            "o_terdakwa",
+            "menerima_telepon_dari",
+            "o_hengki"
+          ]
+        },
+        {
+          "id": "s32",
+          "spo": [
+            "o_terdakwa",
+            "pada_waktu_telepon",
+            "o_waktu_telpon"
+          ]
+        },
+        {
+          "id": "s33",
+          "spo": [
+            "o_hengki",
+            "meminta_carikan_mobil",
+            "o_mobil"
+          ]
+        },
+        {
+          "id": "s34",
+          "spo": [
+            "o_terdakwa",
+            "menyanggupi_permintaan",
+            "o_hengki"
+          ]
+        },
+        {
+          "id": "s35",
+          "spo": [
+            "o_terdakwa",
+            "mendapatkan_bagian_dari_penjualan",
+            "o_bagian_terdakwa"
+          ]
+        },
+        {
+          "id": "s36",
+          "spo": [
+            "o_terdakwa",
+            "mempergunakan_bagian_untuk",
+            "o_kebutuhan_hidup"
+          ]
+        },
+        {
+          "id": "s37",
+          "spo": [
+            "o_terdakwa",
+            "mempergunakan_bagian_untuk",
+            "o_pakaian"
+          ]
+        },
+        {
+          "id": "s38",
+          "spo": [
+            "o_unsur_4",
+            "telah_terpenuhi",
+            null
+          ]
+        },
+        {
+          "id": "s39",
+          "spo": [
+            "s38",
+            "dinyatakan_oleh",
+            "o_majelis_hakim"
+          ]
+        },
+        {
+          "id": "s40",
+          "spo": [
+            "s38",
+            "berdasarkan",
+            "g_fakta_hukum_ad4"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "g_fakta_hukum_ad4",
+          "operator": "AND",
+          "members": [
+            "s28",
+            "s29",
+            "s31",
+            "s33",
+            "s34",
+            "s35",
+            "s36",
+            "s37"
+          ]
+        }
+      ]
+    }
+  ]
+}
+```

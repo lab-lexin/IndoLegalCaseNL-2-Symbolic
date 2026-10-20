@@ -1,0 +1,48 @@
+{
+  "valid": false,
+  "schema_version": "0.2",
+  "errors": [
+    {
+      "path": "$.sections[0].statements[0].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s1",
+      "reference": "memindahkan sesuatu dari tempat semula ke tempat lain",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[0].statements[1].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s2",
+      "reference": "membawa sesuatu ke dalam kekuasaan pelaku secara nyata",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[0].statements[2].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s3",
+      "reference": "barang berada diluar kekuasaan pemiliknya",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[0].statements[3].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s4",
+      "reference": "segala sesuatu yang mempunyai nilai ekonomis dalam kehidupan masyarakat",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[0].statements[4].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s5",
+      "reference": "baik yang berwujud maupun tidak berwujud",
+      "expected": "declared_id"
+    }
+  ],
+  "counts": {
+    "objects": 17,
+    "statements": 32,
+    "groups": 3,
+    "sections": 3
+  },
+  "meaning_assessed": false
+}

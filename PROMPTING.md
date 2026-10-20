@@ -29,8 +29,10 @@ Prepared passage IDs/text + marked context
 
 Templates are package resources, not an explanatory copy. `spo_legal/prompts.py` loads
 their actual text and records versions and hashes. The 2026-10-14 development batch
-used translator 0.6, correction 0.5 and verbalizer 0.4. The current alignment has not yet
-been evaluated in a new live model run. The JSON schema remains v0.2.
+used translator 0.6, correction 0.5 and verbalizer 0.4. The
+[2026-10-20 development run](runs/development/20261020-five-case-events-v07/review.md)
+used the current versions: four cases completed and one failed correction validation.
+Source review still found meaning errors. The JSON schema remains v0.2.
 
 ## A general translation contract
 
@@ -165,9 +167,9 @@ statement-based action links remain readable without completing their missing co
 Five substantive inputs are prepared manually in
 [data/selection_manifest_substantive.json](data/selection_manifest_substantive.json).
 The active baseline uses one joint translation call per judgment and returns the v0.2
-section-based core. The current prompt/demonstration alignment is implemented; a new
-five-case live model run remains a separate work item. Preserve original divisions,
-including combined elements and within-line boundaries. Automated input
+section-based core. The current alignment was exercised in the retained 2026-10-20
+five-case run. Preserve original divisions, including combined elements and within-line
+boundaries. Automated input
 normalization and corpus-level section discovery are deferred.
 
 ## What changes after a development run
@@ -186,8 +188,11 @@ Focused offline verification on 2026-10-20 passed 60 tests, with one optional wh
 check skipped. The checks cover request boundaries, packaged resources, both core formats,
 and bounded repair. Both prompt styles were also compiled for all five actual packets
 with reference annotations attached as metadata; the annotations were excluded. These
-checks do not measure live translation quality. The next evidence comes from a separately
-recorded model run.
+checks do not measure live translation quality. The separately recorded 2026-10-20 run
+and source review provide the latest model evidence: event links improved in some places,
+but omissions, wrong referents, and verbalizer gap filling remain. Wonosari's correction
+also changed an unaffected record into a self-reference and was rejected. The current
+corrector still returns a complete core; a restricted-edit mechanism is only proposed.
 
 The design draws on the paper's staged extraction and structured intermediate representation.
 Provider documentation describes the request interface; the judicial-text conventions
