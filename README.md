@@ -82,6 +82,19 @@ rtk proxy python -X utf8 -m spo_legal run --packet data/packets/wonosari_ad2.jso
 rtk proxy python -X utf8 -m spo_legal verbalize --representation data/examples/bondowoso_ad2.representation.json --provider gemini --env-file .env.local --output-dir runs/manual/bondowoso
 ```
 
+Use `translate` to generate and validate/repair an SR without reconstruction. It needs
+only the translator model. The accepted SR can be reconstructed later with `verbalize`:
+
+```powershell
+rtk proxy python -X utf8 -m spo_legal translate --packet data/packets/wonosari_substantive.json --provider gemini --env-file .env.local --output-dir runs/development/sr-generation
+rtk proxy python -X utf8 -m spo_legal verbalize --representation "runs/development/sr-generation/<run-id>/05_final/representation.json" --provider gemini --env-file .env.local --output-dir runs/development/reconstruction
+```
+
+`run` still performs the full round trip. Each operation creates its own run; reconstructing
+a saved SR does not change its original run or repeat translation. `translate` writes the
+accepted SR and structural validation to `05_final` without `04_verbalization` or a
+reconstruction file. Structural acceptance does not assess semantic faithfulness.
+
 The example above uses the earlier Wonosari Ad 2 packet. Five complete substantive inputs
 are now listed in [data/selection_manifest_substantive.json](data/selection_manifest_substantive.json).
 For a new batch over those manually prepared inputs:
@@ -89,6 +102,8 @@ For a new batch over those manually prepared inputs:
 ```powershell
 rtk proxy python -X utf8 scripts/run_batch.py --manifest data/selection_manifest_substantive.json --env-file .env.local --output-dir runs/development/new-five-case-iteration
 ```
+
+Add `--translation-only` to generate SRs for the batch without reconstruction.
 
 The batch runner requires a new directory and verifies packets before calling a model.
 Its default manifest still selects the earlier Ad 2 inputs. The new packets enter the
@@ -102,7 +117,7 @@ with `rtk proxy python -m pip install .` is optional; direct module execution wo
 | Setting | Current behavior |
 | --- | --- |
 | Credentials | Process `GEMINI_API_KEYS` or `GEMINI_API_KEY`, otherwise the explicitly supplied env file |
-| Models | CLI stage override, stage env setting, then shared `NL2LEGAL_MODEL` |
+| Models | CLI stage override, stage env setting, then shared `NL2LEGAL_MODEL`; `translate` does not load or require a verbalizer model |
 | Translator | Few-shot with two fixed synthetic pairs; `--prompt-style zero-shot` omits them |
 | Output mode | Schema by default; `--output-mode json` is an explicit alternative |
 | Temperature | Default 1.0; `--temperature` accepts 0–2 and applies to every model stage |
@@ -115,6 +130,13 @@ Python checks the scope and assembles the SR while preserving existing labels an
 unaffected records. Each attempt retains edits, assembled output, and separate checks.
 These check reference integrity and edit boundaries, not source meaning. HTTP retries
 are separate from correction calls; there is no automatic model or schema fallback.
+
+The CLI output and `run.json.usage` summarize model calls, HTTP attempts, and reported
+input/output/cache/thinking/total tokens, with a breakdown by stage. Batch `summary.json`
+contains the same report per case and in aggregate. These are sums of available provider
+counters, not monetary estimates. `usage_complete: false` flags missing input/output/total
+usage or unreported attempts; missing counters remain `null`. Cached input and thinking
+tokens are not added again to the provider's total. Fixture stages report zero model usage.
 
 ## What has been demonstrated
 

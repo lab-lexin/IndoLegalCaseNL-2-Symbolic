@@ -52,6 +52,7 @@ from .schema import (
     representation_version,
     validate,
 )
+from .usage import summarize_usage
 
 
 def write_json(path: Path, value: Any, *, allow_nan: bool = False) -> None:
@@ -137,12 +138,13 @@ class RunResult:
     failure_category: str | None = None
     failure_hint: str | None = None
     translation_outcome: str | None = None
+    usage: dict[str, Any] | None = None
 
 
 REVIEW = """# Manual comparison (pending)
 
 No semantic score has been assigned. Structural validity is not semantic fidelity.
-For fixture runs, the output is deterministic notation and no model was called.
+Fixture stages use supplied data or deterministic notation; no model was called.
 
 Compare the packet (if present), representation, and reconstruction independently.
 Record source passage ID, relevant statement/group IDs, observed difference, and correction.
@@ -173,15 +175,18 @@ def execute(
     translator_model: str | None = None,
     verbalizer_model: str | None = None,
     verbalize_only: bool = False,
+    translation_only: bool = False,
     request_timeout: float = DEFAULT_REQUEST_TIMEOUT,
     prompt_style: str = "few-shot",
     output_mode: str = "schema",
     temperature: float = DEFAULT_TEMPERATURE,
     reference_corrections: int = 2,
 ) -> RunResult:
-    """Process one packet/core, retain each boundary, and stop on invalid translation."""
+    """Process one packet/core, optionally stopping at SR, and retain each boundary."""
     if provider not in ("fixture", "gemini"):
         raise InputError("unknown_provider")
+    if verbalize_only and translation_only:
+        raise InputError("incompatible_run_modes")
     validate_request_timeout(request_timeout)
     validate_temperature(temperature)
     if type(reference_corrections) is not int or reference_corrections not in (0, 1, 2):
@@ -201,13 +206,19 @@ def execute(
         "artifact_layout_version": ARTIFACT_LAYOUT_VERSION,
         "artifacts": {"review": "review.md"},
         "provider": provider,
-        "mode": "verbalize" if verbalize_only else "translate_then_verbalize",
+        "mode": "verbalize"
+        if verbalize_only
+        else "translate_only"
+        if translation_only
+        else "translate_then_verbalize",
         "started_at": datetime.now(timezone.utc).isoformat(),
         "status": "running",
         "stage": "input",
         "model_translation": False,
         "semantic_fidelity_assessed": False,
-        "reconstruction_kind": "deterministic_spo_rendering"
+        "reconstruction_kind": None
+        if translation_only
+        else "deterministic_spo_rendering"
         if provider == "fixture"
         else "model_reconstruction",
         "prompt_versions": {
@@ -228,6 +239,7 @@ def execute(
             "reference_corrections": reference_corrections,
         },
         "translation_outcome": None,
+        "reconstruction_outcome": "not_requested" if translation_only else "not_started",
         "validation": {
             "initial_valid": None,
             "correction_attempted": False,
@@ -289,14 +301,21 @@ def execute(
         write_json(directory / "run.json", metadata)
         try:
             if client is None:
-                settings = load_settings(env_file, translator_model, verbalizer_model)
-                if settings.verbalizer_model is None or (
-                    not verbalize_only and settings.translator_model is None
-                ):
+                settings = load_settings(
+                    env_file,
+                    translator_model,
+                    verbalizer_model,
+                    verbalizer_enabled=not translation_only,
+                )
+                if (
+                    not translation_only and settings.verbalizer_model is None
+                ) or (not verbalize_only and settings.translator_model is None):
                     raise InputError("missing_model")
                 metadata["requested_models"] = {
                     "translator": None if verbalize_only else settings.translator_model,
-                    "verbalizer": settings.verbalizer_model,
+                    "verbalizer": None
+                    if translation_only
+                    else settings.verbalizer_model,
                 }
                 client = Gemini(settings, timeout=request_timeout)
                 write_json(directory / "run.json", metadata)
@@ -533,35 +552,38 @@ def execute(
             }
         )
         write_json(directory / "run.json", metadata)
-        core = verbalizer_input(representation)
-        write_json(artifact("verbalizer", "input.json"), core)
-        reconstruction_prompt = compile_verbalizer(core)
-        reconstruction_request = save_prompt(
-            "verbalizer", reconstruction_prompt, "text"
-        )
-        if provider == "fixture":
-            reconstruction = fixture_rendering(core)
-            metadata["stages"]["verbalizer"] = {
-                **metadata["prompts"]["verbalizer"],
-                "provider": "fixture",
-                "model_called": False,
-                "origin": "deterministic_spo_rendering",
-            }
-            write_json(
-                artifact("verbalizer", "metadata.json"),
-                metadata["stages"]["verbalizer"],
+        if not translation_only:
+            metadata["reconstruction_outcome"] = "incomplete"
+            core = verbalizer_input(representation)
+            write_json(artifact("verbalizer", "input.json"), core)
+            reconstruction_prompt = compile_verbalizer(core)
+            reconstruction_request = save_prompt(
+                "verbalizer", reconstruction_prompt, "text"
             )
-            artifact("verbalizer", "response.txt").write_text(
-                reconstruction, encoding="utf-8"
+            if provider == "fixture":
+                reconstruction = fixture_rendering(core)
+                metadata["stages"]["verbalizer"] = {
+                    **metadata["prompts"]["verbalizer"],
+                    "provider": "fixture",
+                    "model_called": False,
+                    "origin": "deterministic_spo_rendering",
+                }
+                write_json(
+                    artifact("verbalizer", "metadata.json"),
+                    metadata["stages"]["verbalizer"],
+                )
+                artifact("verbalizer", "response.txt").write_text(
+                    reconstruction, encoding="utf-8"
+                )
+            else:
+                reconstruction = completion("verbalizer", reconstruction_request)
+            artifact("final", "reconstruction.txt").write_bytes(
+                reconstruction.encode("utf-8")
             )
-        else:
-            reconstruction = completion("verbalizer", reconstruction_request)
-        artifact("final", "reconstruction.txt").write_bytes(
-            reconstruction.encode("utf-8")
-        )
-        metadata["artifacts"]["reconstruction"] = stage_file(
-            "final", "reconstruction.txt"
-        )
+            metadata["artifacts"]["reconstruction"] = stage_file(
+                "final", "reconstruction.txt"
+            )
+            metadata["reconstruction_outcome"] = "completed"
         metadata["status"] = (
             "completed_fixture" if provider == "fixture" else "completed"
         )
@@ -593,6 +615,7 @@ def execute(
         )
         exit_code = 2
     metadata["finished_at"] = datetime.now(timezone.utc).isoformat()
+    metadata["usage"] = summarize_usage(metadata["stages"])
     write_json(directory / "run.json", metadata)
     failure = metadata.get("failure", {})
     category = failure.get("category")
@@ -603,4 +626,5 @@ def execute(
         category,
         failure_hint(category) if category else None,
         metadata["translation_outcome"],
+        metadata["usage"],
     )

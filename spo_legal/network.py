@@ -22,6 +22,7 @@ def failure_hint(category: str) -> str:
         "invalid_request": "The request or proxy configuration is invalid. Check the saved request and configuration without exposing credentials.",
         "missing_api_key": "Supply GEMINI_API_KEY or GEMINI_API_KEYS through the process environment or an explicit --env-file.",
         "missing_model": "Configure stage model names or pass the documented model options explicitly.",
+        "incompatible_run_modes": "Choose translation-only or standalone verbalization; these modes cannot be combined. Use run for translation followed by reconstruction.",
         "invalid_temperature": "Use a finite --temperature value from 0 to 2; the default is 1.0.",
         "invalid_reference_corrections": "Use --reference-corrections 0 to disable correction, 1 for one attempt, or 2 for at most two attempts (default).",
         "invalid_reference_edits": "The proposed repair has invalid fields or exceeds the permitted edit scope. Inspect 03_corrections/<attempt>/edits_validation.json and the raw response; no candidate was accepted.",

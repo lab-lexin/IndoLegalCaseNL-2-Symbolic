@@ -108,8 +108,9 @@ def load_settings(
     verbalizer_model: str | None = None,
     *,
     environ: dict[str, str] | None = None,
+    verbalizer_enabled: bool = True,
 ) -> Settings:
-    """Read only an explicit env file plus process values; hide credential values."""
+    """Read explicit settings; skip unused verbalizer names for translation-only runs."""
     values: dict[str, str] = {}
     if env_file is not None:
         try:
@@ -152,7 +153,9 @@ def load_settings(
     return Settings(
         keys,
         model_name(translator_model or values.get("SPO_TRANSLATOR_MODEL") or fallback),
-        model_name(verbalizer_model or values.get("SPO_VERBALIZER_MODEL") or fallback),
+        model_name(verbalizer_model or values.get("SPO_VERBALIZER_MODEL") or fallback)
+        if verbalizer_enabled
+        else None,
     )
 
 

@@ -38,46 +38,49 @@ def main(argv: list[str] | None = None) -> int:
     runner = commands.add_parser(
         "run", help="Translate one packet, validate, then verbalize"
     )
-    runner.add_argument("--packet", type=Path, required=True)
-    runner.add_argument(
-        "--representation",
-        type=Path,
-        help="Required supplied representation for fixture runs",
+    translator = commands.add_parser(
+        "translate", help="Translate one packet, validate/repair, and save SR only"
     )
-    runner.add_argument("--translator-model")
-    runner.add_argument(
-        "--prompt-style",
-        choices=PROMPT_STYLES,
-        default="few-shot",
-        help="Translator demonstrations; default few-shot",
-    )
-    runner.add_argument(
-        "--output-mode",
-        choices=("schema", "json"),
-        default="schema",
-        help="Constrained schema output or explicit legacy JSON mode; default schema",
-    )
-    runner.add_argument(
-        "--reference-corrections",
-        type=int,
-        choices=(0, 1, 2),
-        default=2,
-        help="Maximum logged reference correction calls after invalid model translation; default 2; use 0 for first-pass-only runs",
-    )
+    for command in (runner, translator):
+        command.add_argument("--packet", type=Path, required=True)
+        command.add_argument(
+            "--representation",
+            type=Path,
+            help="Required supplied representation for fixture runs",
+        )
+        command.add_argument("--translator-model")
+        command.add_argument(
+            "--prompt-style",
+            choices=PROMPT_STYLES,
+            default="few-shot",
+            help="Translator demonstrations; default few-shot",
+        )
+        command.add_argument(
+            "--output-mode",
+            choices=("schema", "json"),
+            default="schema",
+            help="Constrained schema output or explicit legacy JSON mode; default schema",
+        )
+        command.add_argument(
+            "--reference-corrections",
+            type=int,
+            choices=(0, 1, 2),
+            default=2,
+            help="Maximum reference repair calls; default 2; use 0 for first-pass only",
+        )
 
     verbalizer = commands.add_parser(
         "verbalize", help="Verbalize a supplied representation without translation"
     )
     verbalizer.add_argument("--representation", type=Path, required=True)
 
-    for command in (runner, verbalizer):
+    for command in (runner, translator, verbalizer):
         command.add_argument("--provider", choices=("fixture", "gemini"), required=True)
         command.add_argument(
             "--env-file",
             type=Path,
             help="Load this env file explicitly; never auto-discovered",
         )
-        command.add_argument("--verbalizer-model")
         command.add_argument(
             "--request-timeout",
             type=float,
@@ -96,6 +99,8 @@ def main(argv: list[str] | None = None) -> int:
             default=Path("runs/development"),
             help="Experiment directory for a new timestamped run; default runs/development",
         )
+    for command in (runner, verbalizer):
+        command.add_argument("--verbalizer-model")
     args = parser.parse_args(argv)
     try:
         if args.command == "check-packets":
@@ -128,8 +133,9 @@ def main(argv: list[str] | None = None) -> int:
             representation_file=args.representation,
             env_file=args.env_file,
             translator_model=getattr(args, "translator_model", None),
-            verbalizer_model=args.verbalizer_model,
+            verbalizer_model=getattr(args, "verbalizer_model", None),
             verbalize_only=args.command == "verbalize",
+            translation_only=args.command == "translate",
             request_timeout=args.request_timeout,
             prompt_style=getattr(args, "prompt_style", "few-shot"),
             output_mode=getattr(args, "output_mode", "schema"),
@@ -137,6 +143,8 @@ def main(argv: list[str] | None = None) -> int:
             reference_corrections=getattr(args, "reference_corrections", 0),
         )
         summary = {"status": result.status, "output_dir": str(result.output_dir)}
+        if result.usage is not None:
+            summary["usage"] = result.usage
         if getattr(result, "translation_outcome", None):
             summary["translation_outcome"] = result.translation_outcome
         if getattr(result, "failure_category", None):

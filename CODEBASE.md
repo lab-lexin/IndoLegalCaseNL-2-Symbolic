@@ -15,6 +15,7 @@ source-free verbalizer → saved reconstruction → researcher review.
 | [corrections.py](spo_legal/corrections.py) | Define permitted repair operations, check edit authority, and assemble a copy of the SR |
 | [gemini.py](spo_legal/gemini.py) | Resolve configuration, build requests, and perform bounded HTTP attempts |
 | [network.py](spo_legal/network.py) | Classify errors using safe categories and static guidance |
+| [usage.py](spo_legal/usage.py) | Aggregate recorded provider counters and identify incomplete usage reporting |
 | [pipeline.py](spo_legal/pipeline.py) | Coordinate stages and retain each input, output, check, and failure |
 | [artifacts.py](spo_legal/artifacts.py) | Map stages to fixed output paths deterministically |
 | [run_batch.py](scripts/run_batch.py) | Verify a manifest and run it in a new explicit batch directory |
@@ -31,6 +32,11 @@ runner performs packet checks before model calls. The included sources live in
 `data/sources/`, so the checkout needs no sibling corpus folder.
 
 ## Compile the translator request
+
+The CLI has three model operations: `translate` saves SR only, `run` translates and
+reconstructs, and `verbalize` reconstructs a supplied SR. `execute(translation_only=True)`
+uses the ordinary translation/validation/repair path and stops after saving accepted
+final SR/validation files. It cannot be combined with `verbalize_only=True`.
 
 `translator_input()` selects only passage/context IDs and text. `compile_translator()`
 loads the Markdown template and, in few-shot mode, the same two valid synthetic pairs.
@@ -53,6 +59,9 @@ request. `build_request()` supplies instruction/data roles and output configurat
 `completion()` lazily loads explicit settings when a model stage is entered. CLI model
 overrides take precedence over stage env values and the shared model setting. Credentials
 enter only the HTTP header and are excluded from artifacts and diagnostics.
+Translation-only configuration disables verbalizer model loading, including validation
+of an unused verbalizer name; the translator remains required. The normal full run
+continues to require both models.
 
 `Gemini.complete()` uses the selected model, request, and route for at most two transient
 HTTP attempts. Permanent conditions stop. It collects visible text, finish reason,
@@ -116,6 +125,12 @@ available while no final reconstruction is produced.
 
 `verbalize` skips translation for a supplied core. The fixture provider skips credentials
 and HTTP, using supplied data plus `fixture_rendering()` for deterministic diagnostic notation.
+Translation-only fixture runs retain and validate the supplied core without rendering it.
+
+`run.json.mode` distinguishes `translate_only`, `translate_then_verbalize`, and `verbalize`.
+`reconstruction_outcome` is `not_requested`, `not_started`, `incomplete`, or `completed`.
+Run status describes completion of the requested operation; a completed translation-only
+run therefore has a saved SR and no reconstruction.
 
 V0.2 verbalizer input retains section headings, order, membership, and shared objects.
 The fixture renderer prints each section's heading and records in order. This is a
@@ -125,7 +140,7 @@ deterministic technical rendering, not natural-language reconstruction. See
 ## Read completion and verify changes
 
 `RunResult` exposes status, output directory, exit code, failure category/hint, and
-translation outcome. Handled failures retain available artifacts and add `failure.json`.
+translation outcome and usage. Handled failures retain available artifacts and add `failure.json`.
 `artifact_layout_version` is 2. Each run includes `review.md` beside
 `run.json`, with separate `01_inputs`, `02_translation`, `03_corrections`,
 `04_verbalization`, and `05_final` folders as applicable. Paths in metadata are relative
@@ -135,6 +150,25 @@ an explicitly named experiment. No per-run README is generated; see the single
 `run.json.schema_version` records the detected representation format rather than a
 hard-coded v0.1. Unparsed JSON has no detected version; stage prompt metadata separately
 records the generation contract. Batch case summaries include the detected version.
+
+At completion or handled failure, `summarize_usage()` reads each recorded stage's provider
+metadata. Failed model stages may keep usage under `completion_metadata`; fixture stages
+have zero model usage. `combine_usage()` aggregates case reports for the batch. Reports
+live inside existing `run.json` and `summary.json` files, and the CLI includes the run report.
+
+`model_calls` counts model-stage invocations; `request_attempts` counts their HTTP attempts,
+including retries. Stage names keep reference corrections separate from translation and
+verbalization. `reported_tokens` sums the available input/output/cache/thinking/total
+counters. Cached input is a subset of input; optional counters are not added to totals.
+Missing counters stay `null` when none are reported. Partial sums are marked through
+`usage_complete: false`; `unreported_attempts` counts attempts lacking returned counters.
+If attempt counts are unavailable, they stay `null`. Completeness requires input, output,
+and provider total for every attempt; optional cache/thinking counts can still be unknown.
+These reports do not infer billed usage for transport failures or estimate currency cost.
+
+The batch runner accepts `--translation-only`, retains each case's mode and reconstruction
+outcome, and updates aggregate usage after every case, including failures. Its default
+still performs full round trips. Existing run artifacts are not rewritten by this change.
 
 The existing offline suite covers malformed graphs, boundaries, request bytes/hashes,
 resource packaging, provider failures, source slices, and bounded corrections. Optional

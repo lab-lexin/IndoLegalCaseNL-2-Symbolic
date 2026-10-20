@@ -21,6 +21,7 @@ from spo_legal.prompts import (  # noqa: E402
     VERBALIZER_PROMPT_VERSION,
 )
 from spo_legal.schema import InputError, read_json  # noqa: E402
+from spo_legal.usage import combine_usage, summarize_usage  # noqa: E402
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -33,6 +34,11 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--env-file", type=Path)
     parser.add_argument("--translator-model")
     parser.add_argument("--verbalizer-model")
+    parser.add_argument(
+        "--translation-only",
+        action="store_true",
+        help="Save validated SRs without reconstruction or a verbalizer model",
+    )
     parser.add_argument("--temperature", type=float, default=DEFAULT_TEMPERATURE)
     parser.add_argument(
         "--prompt-style", choices=("zero-shot", "few-shot"), default="few-shot"
@@ -58,17 +64,25 @@ def main(argv: list[str] | None = None) -> int:
             "split": "development",
             "independent_semantic_evaluation": False,
             "settings": {
+                "mode": "translate_only"
+                if args.translation_only
+                else "translate_then_verbalize",
                 "translator_model_override": args.translator_model,
-                "verbalizer_model_override": args.verbalizer_model,
+                "verbalizer_model_override": None
+                if args.translation_only
+                else args.verbalizer_model,
                 "temperature": args.temperature,
                 "translator_prompt": TRANSLATOR_PROMPT_VERSION,
                 "reference_correction_prompt": REFERENCE_CORRECTION_PROMPT_VERSION,
-                "verbalizer_prompt": VERBALIZER_PROMPT_VERSION,
+                "verbalizer_prompt": None
+                if args.translation_only
+                else VERBALIZER_PROMPT_VERSION,
                 "prompt_style": args.prompt_style,
                 "output_mode": "schema",
                 "reference_corrections": args.reference_corrections,
             },
             "cases": [],
+            "usage": combine_usage([]),
         }
         write_json(output / "summary.json", summary)
 
@@ -84,6 +98,7 @@ def main(argv: list[str] | None = None) -> int:
                 temperature=args.temperature,
                 prompt_style=args.prompt_style,
                 reference_corrections=args.reference_corrections,
+                translation_only=args.translation_only,
             )
             run = read_json(result.output_dir / "run.json")
             row = {
@@ -91,15 +106,21 @@ def main(argv: list[str] | None = None) -> int:
                 "case_label": entry["case_label"],
                 "run_path": result.output_dir.relative_to(output).as_posix(),
                 "status": result.status,
+                "mode": run.get("mode"),
                 "schema_version": run.get("schema_version"),
                 "translation_outcome": result.translation_outcome,
+                "reconstruction_outcome": run.get("reconstruction_outcome"),
                 "requested_models": run.get("requested_models"),
                 "failure_category": result.failure_category,
                 "corrections": run["corrections"],
                 "accepted_representation": run["validation"]["accepted_representation"],
                 "artifacts": run.get("artifacts", {}),
+                "usage": run.get("usage") or summarize_usage(run.get("stages", {})),
             }
             summary["cases"].append(row)
+            summary["usage"] = combine_usage(
+                case["usage"] for case in summary["cases"]
+            )
             write_json(output / "summary.json", summary)
             print(json.dumps(row, ensure_ascii=False), flush=True)
 

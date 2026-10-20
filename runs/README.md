@@ -6,7 +6,7 @@ pipeline's path helper. Read `run.json` for status and `05_final` for available 
 
 ```text
 <run>/
-  run.json                  versions, settings, stages, accepted-attempt path
+  run.json                  mode, status, settings, stages, usage, accepted-attempt path
   review.md                 source / SPO / reconstruction inspection
   failure.json              present when the run fails
 
@@ -53,6 +53,19 @@ Folders/files appear only when their stages run. A manual verbalization skips
 `02_translation`; its supplied core and initial checks live under `01_inputs`.
 Fixture stages make no requests, so they omit `request.json`. Failed or incomplete
 stages retain whatever was produced before failure.
+
+`translate` (or batch `--translation-only`) stops after saving the accepted SR and
+validation under `05_final`. It has no `04_verbalization` folder or final reconstruction.
+Its `run.json.mode` is `translate_only`, and `reconstruction_outcome` is `not_requested`.
+`run` keeps the complete round trip; `verbalize` reconstructs a saved SR in a new run.
+
+New runs include a `usage` object in `run.json`, with per-stage details under
+`usage.stages`. Batch `summary.json` has usage per case and across all cases. Read
+`reported_tokens` together with `usage_complete` and `unreported_attempts`: counters
+can be partial when a provider fails or omits usage. Missing values are `null`; fixture
+stages have zero model usage. HTTP retry counts are separate from correction calls.
+Cached input and thinking counters are not added to provider totals. No extra usage
+file is created, and historical runs keep their original metadata.
 
 ## Read a result without searching every attempt
 
