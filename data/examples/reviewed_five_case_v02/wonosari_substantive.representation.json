@@ -1,0 +1,623 @@
+{
+  "objects": {
+    "o_terdakwa": "terdakwa",
+    "o_handphone": "1 unit handphone oppo seri 5 putih silver, IMEI 865804023214058",
+    "o_medi": "saksi Medi Widodo",
+    "o_majelis": "majelis hakim",
+    "o_mvti": "memorie van toelichting KUHP",
+    "o_mengambil": "pengertian mengambil",
+    "o_barang_umum": "barang dalam definisi umum",
+    "o_perpindahan_umum": "perpindahan barang dalam definisi mengambil",
+    "o_tempat_semula": "tempat semula dalam definisi",
+    "o_tempat_lain": "tempat lain dalam definisi",
+    "o_kekuasaan_pelaku": "kekuasaan pelaku dalam definisi",
+    "o_kekuasaan_pemilik": "kekuasaan pemilik dalam definisi",
+    "o_masyarakat": "kehidupan masyarakat",
+    "o_pengambilan_1": "pengambilan handphone dalam perkara ini",
+    "o_rumah": "rumah Medi Widodo",
+    "o_alamat": "dusun ngasem desa tepus kecamatan tepus kabupaten gunungkidul",
+    "o_waktu": "selasa 11 oktober 2016 sekitar pukul 11.00 WIB",
+    "o_penjualan_1": "penjualan handphone dalam perkara ini",
+    "o_pembeli": "orang lain yang membeli handphone",
+    "o_harga": "Rp1.200.000",
+    "o_unsur2": "unsur mengambil sesuatu barang",
+    "o_unsur3": "unsur seluruhnya atau sebagian milik orang lain",
+    "o_unsur4": "unsur dengan maksud untuk dimiliki secara melawan hukum",
+    "o_model_varian": "oppo r",
+    "o_keterangan_saksi": "keterangan para saksi di persidangan",
+    "o_keterangan_terdakwa": "keterangan terdakwa di persidangan",
+    "o_saksi": "para saksi",
+    "o_barang_bukti": "barang bukti di persidangan"
+  },
+  "sections": [
+    {
+      "id": "section_ad2",
+      "heading": "ad 2 unsur mengambil sesuatu barang",
+      "statements": [
+        {
+          "id": "s_p217_01",
+          "spo": [
+            "o_perpindahan_umum",
+            "barang_yang_dipindahkan",
+            "o_barang_umum"
+          ]
+        },
+        {
+          "id": "s_p217_02",
+          "spo": [
+            "o_perpindahan_umum",
+            "dari",
+            "o_tempat_semula"
+          ]
+        },
+        {
+          "id": "s_p217_03",
+          "spo": [
+            "o_perpindahan_umum",
+            "ke",
+            "o_tempat_lain"
+          ]
+        },
+        {
+          "id": "s_p217_04",
+          "spo": [
+            "o_mengambil",
+            "berarti",
+            "g_p217_01"
+          ]
+        },
+        {
+          "id": "s_p217_05",
+          "spo": [
+            "s_p217_04",
+            "dijelaskan_dalam",
+            "o_mvti"
+          ]
+        },
+        {
+          "id": "s_p217_06",
+          "spo": [
+            "o_barang_umum",
+            "dibawa_secara_nyata_ke_dalam",
+            "o_kekuasaan_pelaku"
+          ]
+        },
+        {
+          "id": "s_p217_07",
+          "spo": [
+            "o_mengambil",
+            "dengan_kata_lain_berarti",
+            "s_p217_06"
+          ]
+        },
+        {
+          "id": "s_p217_08",
+          "spo": [
+            "s_p217_04",
+            "dengan_kata_lain",
+            "s_p217_07"
+          ]
+        },
+        {
+          "id": "s_p217_09",
+          "spo": [
+            "o_barang_umum",
+            "berada_di_luar",
+            "o_kekuasaan_pemilik"
+          ]
+        },
+        {
+          "id": "s_p217_10",
+          "spo": [
+            "s_p217_09",
+            "diakibatkan_oleh",
+            "s_p217_06"
+          ]
+        },
+        {
+          "id": "s_p218_01",
+          "spo": [
+            "o_barang_umum",
+            "mempunyai_nilai_ekonomis_dalam",
+            "o_masyarakat"
+          ]
+        },
+        {
+          "id": "s_p218_02",
+          "spo": [
+            "o_barang_umum",
+            "mencakup_yang_berwujud",
+            null
+          ]
+        },
+        {
+          "id": "s_p218_03",
+          "spo": [
+            "o_barang_umum",
+            "mencakup_yang_tidak_berwujud",
+            null
+          ]
+        },
+        {
+          "id": "s_p218_04",
+          "spo": [
+            "o_barang_umum",
+            "didefinisikan_melalui",
+            "g_p218_02"
+          ]
+        },
+        {
+          "id": "s_p219_01",
+          "spo": [
+            "o_terdakwa",
+            "telah_melakukan_pengambilan",
+            "o_pengambilan_1"
+          ]
+        },
+        {
+          "id": "s_p219_02",
+          "spo": [
+            "o_pengambilan_1",
+            "barang_yang_diambil",
+            "o_handphone"
+          ]
+        },
+        {
+          "id": "s_p219_03",
+          "spo": [
+            "o_pengambilan_1",
+            "dari_dalam",
+            "o_rumah"
+          ]
+        },
+        {
+          "id": "s_p219_04",
+          "spo": [
+            "o_pengambilan_1",
+            "pada_waktu",
+            "o_waktu"
+          ]
+        },
+        {
+          "id": "s_p219_05",
+          "spo": [
+            "o_rumah",
+            "beralamat_di",
+            "o_alamat"
+          ]
+        },
+        {
+          "id": "s_p219_06",
+          "spo": [
+            "o_keterangan_saksi",
+            "diberikan_oleh",
+            "o_saksi"
+          ]
+        },
+        {
+          "id": "s_p219_07",
+          "spo": [
+            "o_keterangan_terdakwa",
+            "diberikan_oleh",
+            "o_terdakwa"
+          ]
+        },
+        {
+          "id": "s_p219_08",
+          "spo": [
+            "g_p219_01",
+            "berdasarkan",
+            "o_keterangan_saksi"
+          ]
+        },
+        {
+          "id": "s_p219_09",
+          "spo": [
+            "g_p219_01",
+            "berdasarkan",
+            "o_keterangan_terdakwa"
+          ]
+        },
+        {
+          "id": "s_p219_10",
+          "spo": [
+            "o_keterangan_saksi",
+            "bersesuaian_dan_berhubungan_dengan",
+            "o_keterangan_terdakwa"
+          ]
+        },
+        {
+          "id": "s_p220_01",
+          "spo": [
+            "g_p219_01",
+            "dinyatakan_oleh",
+            "o_majelis"
+          ]
+        },
+        {
+          "id": "s_p220_02",
+          "spo": [
+            "o_unsur2",
+            "terpenuhi_dan_terbukti_secara_sah_dan_meyakinkan_menurut_hukum",
+            null
+          ]
+        },
+        {
+          "id": "s_p220_03",
+          "spo": [
+            "s_p220_02",
+            "dinyatakan_oleh",
+            "o_majelis"
+          ]
+        },
+        {
+          "id": "s_p220_04",
+          "spo": [
+            "s_p220_02",
+            "berdasarkan",
+            "g_p219_01"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "g_p217_01",
+          "operator": "AND",
+          "members": [
+            "s_p217_01",
+            "s_p217_02",
+            "s_p217_03"
+          ]
+        },
+        {
+          "id": "g_p218_01",
+          "operator": "AND",
+          "members": [
+            "s_p218_02",
+            "s_p218_03"
+          ]
+        },
+        {
+          "id": "g_p218_02",
+          "operator": "AND",
+          "members": [
+            "s_p218_01",
+            "g_p218_01"
+          ]
+        },
+        {
+          "id": "g_p219_01",
+          "operator": "AND",
+          "members": [
+            "s_p219_01",
+            "s_p219_02",
+            "s_p219_03",
+            "s_p219_04",
+            "s_p219_05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section_ad3",
+      "heading": "ad 3 seluruhnya atau sebagian milik orang lain",
+      "statements": [
+        {
+          "id": "s_p222_01",
+          "spo": [
+            "o_handphone",
+            "milik",
+            "o_medi"
+          ]
+        },
+        {
+          "id": "s_p222_02",
+          "spo": [
+            "o_keterangan_saksi",
+            "diberikan_oleh",
+            "o_saksi"
+          ]
+        },
+        {
+          "id": "s_p222_03",
+          "spo": [
+            "o_keterangan_terdakwa",
+            "diberikan_oleh",
+            "o_terdakwa"
+          ]
+        },
+        {
+          "id": "s_p222_04",
+          "spo": [
+            "g_p222_01",
+            "berdasarkan",
+            "o_keterangan_saksi"
+          ]
+        },
+        {
+          "id": "s_p222_05",
+          "spo": [
+            "g_p222_01",
+            "berdasarkan",
+            "o_keterangan_terdakwa"
+          ]
+        },
+        {
+          "id": "s_p222_06",
+          "spo": [
+            "o_keterangan_saksi",
+            "bersesuaian_dan_berhubungan_dengan",
+            "o_keterangan_terdakwa"
+          ]
+        },
+        {
+          "id": "s_p222_07",
+          "spo": [
+            "g_p222_01",
+            "didukung_oleh",
+            "o_barang_bukti"
+          ]
+        },
+        {
+          "id": "s_p222_08",
+          "spo": [
+            "o_barang_bukti",
+            "bersesuaian_dan_berhubungan_dengan",
+            "o_keterangan_saksi"
+          ]
+        },
+        {
+          "id": "s_p222_09",
+          "spo": [
+            "o_barang_bukti",
+            "bersesuaian_dan_berhubungan_dengan",
+            "o_keterangan_terdakwa"
+          ]
+        },
+        {
+          "id": "s_p223_01",
+          "spo": [
+            "o_handphone",
+            "seluruhnya_milik",
+            "o_medi"
+          ]
+        },
+        {
+          "id": "s_p223_02",
+          "spo": [
+            "o_handphone",
+            "merupakan_barang_bukti",
+            null
+          ]
+        },
+        {
+          "id": "s_p223_03",
+          "spo": [
+            "s_p223_01",
+            "dinyatakan_oleh",
+            "o_majelis"
+          ]
+        },
+        {
+          "id": "s_p223_04",
+          "spo": [
+            "s_p223_01",
+            "berdasarkan",
+            "g_p222_01"
+          ]
+        },
+        {
+          "id": "s_p223_05",
+          "spo": [
+            "o_unsur3",
+            "terpenuhi_dan_terbukti",
+            null
+          ]
+        },
+        {
+          "id": "s_p223_06",
+          "spo": [
+            "s_p223_05",
+            "dinyatakan_oleh",
+            "o_majelis"
+          ]
+        },
+        {
+          "id": "s_p223_07",
+          "spo": [
+            "s_p223_05",
+            "berdasarkan",
+            "s_p223_01"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "g_p222_01",
+          "operator": "AND",
+          "members": [
+            "s_p219_01",
+            "s_p219_02",
+            "s_p219_03",
+            "s_p222_01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section_ad4",
+      "heading": "ad 4 dengan maksud untuk dimiliki secara melawan hukum",
+      "statements": [
+        {
+          "id": "s_p225_01",
+          "spo": [
+            "o_pengambilan_1",
+            "tanpa_mendapatkan_izin_dari",
+            "o_medi"
+          ]
+        },
+        {
+          "id": "s_p225_02",
+          "spo": [
+            "o_terdakwa",
+            "telah_melakukan_penjualan",
+            "o_penjualan_1"
+          ]
+        },
+        {
+          "id": "s_p225_03",
+          "spo": [
+            "o_penjualan_1",
+            "barang_yang_dijual",
+            "o_handphone"
+          ]
+        },
+        {
+          "id": "s_p225_04",
+          "spo": [
+            "o_penjualan_1",
+            "pembeli",
+            "o_pembeli"
+          ]
+        },
+        {
+          "id": "s_p225_05",
+          "spo": [
+            "o_penjualan_1",
+            "seharga",
+            "o_harga"
+          ]
+        },
+        {
+          "id": "s_p225_06",
+          "spo": [
+            "o_keterangan_saksi",
+            "diberikan_oleh",
+            "o_saksi"
+          ]
+        },
+        {
+          "id": "s_p225_07",
+          "spo": [
+            "o_keterangan_terdakwa",
+            "diberikan_oleh",
+            "o_terdakwa"
+          ]
+        },
+        {
+          "id": "s_p225_08",
+          "spo": [
+            "g_p225_01",
+            "berdasarkan",
+            "o_keterangan_saksi"
+          ]
+        },
+        {
+          "id": "s_p225_09",
+          "spo": [
+            "g_p225_01",
+            "berdasarkan",
+            "o_keterangan_terdakwa"
+          ]
+        },
+        {
+          "id": "s_p225_10",
+          "spo": [
+            "o_keterangan_saksi",
+            "bersesuaian_dan_berhubungan_dengan",
+            "o_keterangan_terdakwa"
+          ]
+        },
+        {
+          "id": "s_p226_01",
+          "spo": [
+            "o_handphone",
+            "juga_disebut",
+            "o_model_varian"
+          ]
+        },
+        {
+          "id": "s_p226_02",
+          "spo": [
+            "o_penjualan_1",
+            "setelah",
+            "o_pengambilan_1"
+          ]
+        },
+        {
+          "id": "s_p226_03",
+          "spo": [
+            "o_pengambilan_1",
+            "terbukti_dilakukan_secara_melawan_hukum",
+            null
+          ]
+        },
+        {
+          "id": "s_p226_04",
+          "spo": [
+            "s_p226_03",
+            "dinyatakan_oleh",
+            "o_majelis"
+          ]
+        },
+        {
+          "id": "s_p226_05",
+          "spo": [
+            "s_p226_03",
+            "berdasarkan",
+            "g_p226_01"
+          ]
+        },
+        {
+          "id": "s_p226_06",
+          "spo": [
+            "o_unsur4",
+            "terpenuhi_dan_terbukti",
+            null
+          ]
+        },
+        {
+          "id": "s_p226_07",
+          "spo": [
+            "s_p226_06",
+            "dinyatakan_oleh",
+            "o_majelis"
+          ]
+        },
+        {
+          "id": "s_p226_08",
+          "spo": [
+            "s_p226_06",
+            "berdasarkan",
+            "s_p226_03"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "g_p225_01",
+          "operator": "AND",
+          "members": [
+            "s_p219_01",
+            "s_p219_02",
+            "s_p225_01",
+            "s_p225_02",
+            "s_p225_03",
+            "s_p225_04",
+            "s_p225_05"
+          ]
+        },
+        {
+          "id": "g_p226_01",
+          "operator": "AND",
+          "members": [
+            "s_p225_01",
+            "s_p225_02",
+            "s_p225_03",
+            "s_p226_02"
+          ]
+        }
+      ]
+    }
+  ]
+}

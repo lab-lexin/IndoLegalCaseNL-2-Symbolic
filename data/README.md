@@ -17,6 +17,21 @@ rtk proxy python -X utf8 -m spo_legal check-packets --manifest data/selection_ma
 Run the command from the project root. It verifies agreement with included source bytes,
 not legal accuracy or original-PDF fidelity.
 
+## Corrected development examples
+
+Start with the [five-case review](examples/reviewed_five_case_v02/review.md) to compare
+the selected source with separately corrected v0.2 representations. Its
+[manifest](examples/reviewed_five_case_v02/manifest.json) maps source passages to records,
+identifies the accepted 2026-10-14 outputs by path/hash, and records unresolved source
+interpretations. All manifest paths are relative to the project root.
+
+These are Codex-assisted development drafts awaiting researcher confirmation, not
+independent gold, new model outputs, or active few-shot demonstrations. The original
+source packets and model artifacts are preserved. The drafts use the event/claim
+conventions in [SYMBOLIC_REPRESENTATION.md](../SYMBOLIC_REPRESENTATION.md). Active prompts
+now teach those conventions using separate fictional demonstrations; the corrected
+case answers and review metadata remain outside the translator input.
+
 ## Prepared substantive inputs
 
 | Packet | Exact selection | Original organization |
@@ -45,7 +60,9 @@ Use `--manifest data/selection_manifest_substantive.json` with `scripts/run_batc
 to select this batch. Both the checker and runner still default to the earlier manifest.
 These packets are compatible with the existing input mechanism. The active translator
 uses v0.2 with shared objects and ordered sections; its instructions and demonstrations
-are aligned. A new five-case model run remains a separately approved step.
+are aligned to that format. The 2026-10-14 five-case batch completed, and its reviewed
+errors motivated the separate corrected drafts above and the active prompt revision.
+A new model run remains a separate work item.
 
 ## Earlier Ad 2 inputs
 

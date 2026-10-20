@@ -16,8 +16,9 @@ graph for every sentence or require one uniquely correct decomposition.
 | Objects, identified SPO statements, AND/OR groups | Implemented as schema v0.1 |
 | Dynamic relations, shared IDs, numeric targets, unary statements, claim references | Supported by the current format |
 | General meaning-preservation conventions | Present in the translator instructions; model fidelity still needs review |
-| Shared objects with statements organized by element section | Implemented and active as v0.2; translator v0.6 and two synthetic demonstrations are aligned |
-| Separate verbalization paragraphs for distinct element sections | v0.4 verbalizer instructions read explicit v0.2 sections; model behavior needs evaluation |
+| Shared objects with statements organized by element section | Implemented and active as v0.2; translator v0.7 and two synthetic demonstrations are aligned |
+| Event/claim distinction and corrected five-case development examples | Documented below and applied in translator v0.7, correction v0.6 and verbalizer v0.5; live behavior needs review |
+| Separate verbalization paragraphs for distinct element sections | v0.5 verbalizer instructions read explicit v0.2 sections; model behavior needs evaluation |
 | Predicate opposition tables, extra negation operators, legal inference | Optional further work, not requirements for starting Phase 3 |
 
 ## Research scope
@@ -89,13 +90,21 @@ arrest reference. It does not assert a completed sale.
 
 ### Objects: identify what is being discussed
 
-Use concise labels for people, items, events, concepts, places, times, and other
-referents. Reuse an ID when identity is supported; separate different referents.
-Labels should name things rather than conceal a complete narrative.
+`objects` is the shared dictionary of referents: people, items, events, concepts,
+places, times, and other things being discussed. It is not restricted to physical
+objects or the grammatical object position. An entry may be a statement's subject or
+target. Reuse an ID when identity is supported; separate different referents.
 
-An event ID is useful when several details refer to one occurrence. A concept can also
-be an object, but describing a general concept does not assert that a particular event
-occurred in the case. No fixed list of legal object types is required.
+Labels should name referents. Express their relationships through SPO statements,
+rather than storing a complete account inside one label. A long item description or
+an unresolved name sequence is not automatically an error.
+
+An event entry identifies one occurrence, such as a particular taking or sale. It
+belongs in this same dictionary, not a separate event container. Use it when several
+participants or circumstances need a common referent. Declaring an event does not by
+itself assert that it happened: the source may describe an intended, conditional, or
+disputed action. Preserve that status in the connected statements and their attribution.
+No fixed list of legal object types is required.
 
 ### Statements: express claims and their connections
 
@@ -121,19 +130,75 @@ The example assumes `o_element` is declared. Fulfilment need not become a separa
 status object. Historical drafts may use property/value encodings; they remain examples,
 not the required naming convention for future translations.
 
-An identified statement can be referenced by another statement to connect its explicit
-time, place, attribution, qualification, or grounds. Choose this or an event reference
-when it clarifies scope; neither requires extra attributes on every statement.
+The first principle is to construct meaningful, connected S-P-O statements from the
+source. One sentence can require several statements. Each predicate must express the
+relationship between its actual subject and target; a statement ID is not a pointer
+for appending the next words of a sentence.
+
+### Events: connect participants and circumstances of one occurrence
+
+For a source saying that the defendant took a phone from inside a house, declare an
+event such as `o_pengambilan_1` alongside the person, phone, and house. Then use:
+
+```text
+o_terdakwa       --melakukan_pengambilan--> o_pengambilan_1
+o_pengambilan_1  --barang_yang_diambil----> o_handphone
+o_pengambilan_1  --dari_dalam-------------> o_rumah
+```
+
+The event can also receive its stated time or lack of permission. A sale can connect
+its seller, sold item, buyer, and price. Keep these details connected to the same
+occurrence. Do not merge separate occurrences because their actors or items match.
+An ordinary relationship such as `o_handphone --milik--> o_medi` can stay a direct SPO.
+
+This convention replaces the earlier permissive practice of using an action statement
+as an event, for example `["s_taking", "dari", "o_rumah"]`. Such an encoding could be
+given qualifier semantics, but this project now makes the event referent explicit.
+The JSON format remains v0.2; this is a modeling convention, not a new schema field.
+The structural validator still accepts any resolved statement reference in a subject
+or target position; deciding whether that reference describes the right thing requires
+source-conditioned review.
+
+The general pattern of identifying a relation instance and linking its participants
+is described by Noy, N. and Rector, A. (eds., 2006), *Defining N-ary Relations on the
+Semantic Web*, W3C Working Group Note,
+[Pattern 1 and the distinction from statement reification](https://www.w3.org/TR/swbp-n-aryRelations/).
+Our Indonesian predicates and JSON serialization are project choices.
+
+### Statement references: describe the claim itself
+
+Use a statement ID when the source discusses a claim: who states it, its stated
+grounds, its evidential qualification, or an explicit connection to another claim.
+For example:
+
+```text
+s_conclusion: o_element --terpenuhi_dan_terbukti--> null
+s_attribution: s_conclusion --dinyatakan_oleh--> o_majelis
+s_grounds: s_conclusion --berdasarkan--> g_reasons
+```
+
+The court states the fulfilment claim, so attribution targets `s_conclusion`, not the
+element object. Statement IDs stay in `statements`; do not declare a second object
+containing a duplicate sentence. A conjunction of claims may likewise be referenced
+as a group, for example to preserve testimony explicitly supporting those findings.
+
+Attach each qualification to what it qualifies. Event time/location belong to the
+event; an item's ownership belongs to the item; a claim's source and proof assessment
+belong to the claim. For a simple state, prefer a direct predicate, such as
+`o_box --terbuka--> null` and `o_box --tidak_terkunci--> null`. Phrase-based predicates
+remain available for negation, intention, or other scope that is clear from the source.
 
 ### Groups: preserve explicit logical combinations
 
 Groups have `id`, `operator`, and `members`. The implemented operators are AND and OR;
-members reference statements or groups, never bare people or items.
+members reference statements or groups, never bare people, items, or event IDs.
 
 AND records explicitly combined claims. OR records a stated alternative. A group does
 not itself establish causal order, a legal sufficiency rule, or section membership.
 Review the source's alternative scope rather than assuming every occurrence of `atau`
-requires exclusive OR.
+requires exclusive OR. A definition admitting both physical and nonphysical items can
+use two inclusion statements; do not weaken those two inclusions into an OR between
+claims that each form is admissible.
 
 ## Organizing content by element section
 
@@ -165,9 +230,11 @@ an element appearing in an SPO must still be represented as a referent in `objec
 The validator accepts v0.1 and v0.2 as distinct exact formats, rejecting a mixed core.
 
 The [fictional section fixture](data/examples/synthetic_sections.representation.json)
-illustrates the format and a group referencing statements from another section. The
-current translator v0.6 and its demonstrations now request this section-based format.
-Supporting a format is separate from evaluating how faithfully a model produces it.
+illustrates technical traversal and a group referencing statements from another section.
+It predates the event/claim convention and is not its canonical example. Translator
+v0.7 and its fictional book/camera demonstrations now apply the newer convention in
+the same section-based format. Supporting a format is separate from evaluating how
+faithfully a model produces it.
 
 ## General preservation conventions
 
@@ -209,21 +276,41 @@ Inspect source → SPO before inspecting SPO → reconstruction. When an output 
 | Existing constructs cannot express it clearly | Representation convention |
 | The representation retains it but prose changes it | Verbalizer |
 
+## Corrected development examples
+
+The [five-case review](data/examples/reviewed_five_case_v02/review.md) starts from the
+accepted outputs of the 2026-10-14 development batch and supplies separate corrected
+v0.2 examples. Read the selected source, corrected representation, and passage mapping
+together. [manifest.json](data/examples/reviewed_five_case_v02/manifest.json) records
+the original packet/output hashes, statement mappings, and unresolved source issues.
+
+These are Codex-assisted, source-reviewed development drafts awaiting researcher
+confirmation, not independent gold annotations or new model results. No verbalization
+of them has been run. They are not loaded by the translator as demonstrations. Original
+run artifacts and source packets remain unchanged.
+
+The examples apply the same conventions across the cases: connect the actual action
+participants, distinguish action occurrences from statements, preserve explicit evidence
+and grounds, retain qualifications, and keep source variants visible. A passage mapping
+provides traceability, not a guarantee of exhaustive or correct meaning preservation.
+
 ## Remaining work and limits
 
-Translator instructions and two synthetic demonstrations are aligned with v0.2. The
-remaining work is:
+The v0.2 pipeline passed its earlier offline checks and completed the five-case
+2026-10-14 development batch. Its accepted outputs still contain meaning errors.
+The corrected examples clarified the target now applied by translator v0.7, correction
+v0.6 and verbalizer v0.5. Their two fictional demonstrations remain separate from the
+five corrected case answers. Focused offline checks passed; a new live assessment is
+pending. The remaining work is:
 
-1. Verify the aligned pipeline offline as a separately approved work item.
-2. Run and review the five manually prepared substantive-element inputs listed in
-   [data/selection_manifest_substantive.json](data/selection_manifest_substantive.json).
-3. Revise the general prompt and demonstrations, inspect outputs, and record failure types.
-4. Justify any representation extension with an observed limitation rather than a new
-   hypothetical sentence; revisit this document when that evidence warrants a change.
-5. Select a few operations or controlled edits to assess representation adequacy separately
-   from translation quality and reconstruction.
-6. Freeze the representation, prompts, settings, and review procedure before held-out
-   evaluation, splitting data by judgment.
+1. Review the corrected drafts and any unresolved source interpretations.
+2. Run a separately recorded five-case development iteration
+   and compare the observed errors. Reference correction alone cannot repair meaning.
+3. Revise the representation when a reviewed example demonstrates a limitation; avoid
+   adding constructs solely for hypothetical sentences.
+4. Finalize the source selection, comparison conditions, evaluation rubric, and any
+   training-data production procedure before the full experiment.
+5. Freeze the protocol before held-out evaluation, splitting data by judgment.
 
 The current system checks structural usability and provides source-free reconstruction.
 Neither establishes complete semantic faithfulness, logical entailment, legal correctness,

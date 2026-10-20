@@ -1,0 +1,313 @@
+{
+  "objects": {
+    "o_terdakwa": "terdakwa",
+    "o_uang": "uang tunai dari kotak amal",
+    "o_kotak": "kotak amal",
+    "o_masjid": "masjid baiturrahman desa jati rt 03 rw 01 kec kab sidoarjo",
+    "o_teras": "teras masjid baiturrahman",
+    "o_takmir": "para takmir masjid baiturrahman",
+    "o_waktu": "jumat 20 januari 2017 sekitar pukul 12.30 WIB",
+    "o_sholat": "sholat jumat yang baru selesai",
+    "o_pengamatan": "pengamatan terdakwa terhadap kotak amal",
+    "o_rencana_pengambilan": "pengambilan uang yang diniatkan terdakwa",
+    "o_pemasukan": "pemasukan uang ke saku baju",
+    "o_saku": "saku baju yang dipakai terdakwa",
+    "o_baju": "baju yang dipakai terdakwa",
+    "o_penggeledahan": "penggeledahan baju terdakwa",
+    "o_penemuan": "penemuan uang saat penggeledahan",
+    "o_jumlah": "Rp508.000",
+    "o_unsur": "unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum"
+  },
+  "sections": [
+    {
+      "id": "section_ad2",
+      "heading": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "statements": [
+        {
+          "id": "s_p240_01",
+          "spo": [
+            "o_terdakwa",
+            "melakukan_pengamatan",
+            "o_pengamatan"
+          ]
+        },
+        {
+          "id": "s_p240_02",
+          "spo": [
+            "o_pengamatan",
+            "yang_dilihat",
+            "o_kotak"
+          ]
+        },
+        {
+          "id": "s_p240_03",
+          "spo": [
+            "o_pengamatan",
+            "pada_waktu",
+            "o_waktu"
+          ]
+        },
+        {
+          "id": "s_p240_04",
+          "spo": [
+            "o_pengamatan",
+            "di_tempat",
+            "o_masjid"
+          ]
+        },
+        {
+          "id": "s_p240_05",
+          "spo": [
+            "o_pengamatan",
+            "setelah_selesai",
+            "o_sholat"
+          ]
+        },
+        {
+          "id": "s_p240_06",
+          "spo": [
+            "o_kotak",
+            "disimpan_di",
+            "o_teras"
+          ]
+        },
+        {
+          "id": "s_p240_07",
+          "spo": [
+            "o_teras",
+            "bagian_dari",
+            "o_masjid"
+          ]
+        },
+        {
+          "id": "s_p240_08",
+          "spo": [
+            "o_kotak",
+            "terbuka",
+            null
+          ]
+        },
+        {
+          "id": "s_p240_09",
+          "spo": [
+            "o_kotak",
+            "tidak_terkunci",
+            null
+          ]
+        },
+        {
+          "id": "s_p240_10",
+          "spo": [
+            "o_masjid",
+            "bersuasana_sepi_saat_kejadian",
+            null
+          ]
+        },
+        {
+          "id": "s_p240_11",
+          "spo": [
+            "o_terdakwa",
+            "timbul_niat_untuk_melakukan_pengambilan",
+            "o_rencana_pengambilan"
+          ]
+        },
+        {
+          "id": "s_p240_12",
+          "spo": [
+            "o_rencana_pengambilan",
+            "barang_yang_hendak_diambil",
+            "o_uang"
+          ]
+        },
+        {
+          "id": "s_p240_13",
+          "spo": [
+            "o_rencana_pengambilan",
+            "dari_dalam",
+            "o_kotak"
+          ]
+        },
+        {
+          "id": "s_p240_14",
+          "spo": [
+            "o_uang",
+            "di_dalam",
+            "o_kotak"
+          ]
+        },
+        {
+          "id": "s_p240_15",
+          "spo": [
+            "s_p240_11",
+            "timbul_karena",
+            "s_p240_10"
+          ]
+        },
+        {
+          "id": "s_p240_16",
+          "spo": [
+            "o_terdakwa",
+            "melakukan_pemasukan",
+            "o_pemasukan"
+          ]
+        },
+        {
+          "id": "s_p240_17",
+          "spo": [
+            "o_pemasukan",
+            "barang_yang_dimasukkan",
+            "o_uang"
+          ]
+        },
+        {
+          "id": "s_p240_18",
+          "spo": [
+            "o_pemasukan",
+            "ke_dalam",
+            "o_saku"
+          ]
+        },
+        {
+          "id": "s_p240_19",
+          "spo": [
+            "o_pemasukan",
+            "setelah_timbul_niat_untuk",
+            "o_rencana_pengambilan"
+          ]
+        },
+        {
+          "id": "s_p240_20",
+          "spo": [
+            "o_saku",
+            "bagian_dari",
+            "o_baju"
+          ]
+        },
+        {
+          "id": "s_p240_21",
+          "spo": [
+            "o_baju",
+            "dipakai_oleh",
+            "o_terdakwa"
+          ]
+        },
+        {
+          "id": "s_p240_22",
+          "spo": [
+            "o_takmir",
+            "mengetahui_saat_berlangsung",
+            "o_pemasukan"
+          ]
+        },
+        {
+          "id": "s_p240_23",
+          "spo": [
+            "o_takmir",
+            "melakukan_penggeledahan",
+            "o_penggeledahan"
+          ]
+        },
+        {
+          "id": "s_p240_24",
+          "spo": [
+            "o_penggeledahan",
+            "yang_digeledah",
+            "o_baju"
+          ]
+        },
+        {
+          "id": "s_p240_25",
+          "spo": [
+            "o_penggeledahan",
+            "setelah_diketahuinya",
+            "o_pemasukan"
+          ]
+        },
+        {
+          "id": "s_p240_26",
+          "spo": [
+            "o_takmir",
+            "melakukan_penemuan",
+            "o_penemuan"
+          ]
+        },
+        {
+          "id": "s_p240_27",
+          "spo": [
+            "o_penemuan",
+            "yang_ditemukan",
+            "o_uang"
+          ]
+        },
+        {
+          "id": "s_p240_28",
+          "spo": [
+            "o_penemuan",
+            "dalam_penggeledahan",
+            "o_penggeledahan"
+          ]
+        },
+        {
+          "id": "s_p240_29",
+          "spo": [
+            "o_uang",
+            "berjumlah",
+            "o_jumlah"
+          ]
+        },
+        {
+          "id": "s_p241_01",
+          "spo": [
+            "o_unsur",
+            "telah_terpenuhi",
+            null
+          ]
+        },
+        {
+          "id": "s_p241_02",
+          "spo": [
+            "s_p241_01",
+            "berdasarkan",
+            "g_p241_01"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "g_p241_01",
+          "operator": "AND",
+          "members": [
+            "s_p240_01",
+            "s_p240_02",
+            "s_p240_03",
+            "s_p240_04",
+            "s_p240_05",
+            "s_p240_06",
+            "s_p240_07",
+            "s_p240_08",
+            "s_p240_09",
+            "s_p240_10",
+            "s_p240_11",
+            "s_p240_12",
+            "s_p240_13",
+            "s_p240_14",
+            "s_p240_16",
+            "s_p240_17",
+            "s_p240_18",
+            "s_p240_19",
+            "s_p240_20",
+            "s_p240_21",
+            "s_p240_22",
+            "s_p240_23",
+            "s_p240_24",
+            "s_p240_25",
+            "s_p240_26",
+            "s_p240_27",
+            "s_p240_28",
+            "s_p240_29"
+          ]
+        }
+      ]
+    }
+  ]
+}
