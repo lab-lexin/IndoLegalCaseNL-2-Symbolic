@@ -137,12 +137,20 @@ class InformationBoundaries(unittest.TestCase):
             "source": "SECRET_SOURCE_PATH",
             "court_outcome": "SECRET_OUTCOME",
             "manual_example": "SECRET_EXAMPLE",
+            "reviewed_representation": {
+                "objects": {"o_reference": "SECRET_REVIEWED_ANSWER"},
+                "sections": [],
+            },
+            "reference_manifest": {"path": "SECRET_REFERENCE_PATH"},
         }
         selected = translator_input(packet)
-        prompt = compile_translator(selected, style="zero-shot").readable()
-        self.assertIn(conclusion, prompt)
-        self.assertIn('"context"', prompt)
-        self.assertNotIn("SECRET_", prompt)
+        self.assertEqual(set(selected), {"passages", "context"})
+        for style in ("zero-shot", "few-shot"):
+            with self.subTest(style=style):
+                prompt = compile_translator(packet, style=style).readable()
+                self.assertIn(conclusion, prompt)
+                self.assertIn("rujukan yang dinyatakan", prompt)
+                self.assertNotIn("SECRET_", prompt)
 
     def test_extra_source_fields_are_rejected_before_verbalization(self):
         for at_top in (True, False):

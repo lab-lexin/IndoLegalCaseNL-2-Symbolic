@@ -69,16 +69,20 @@ The development iteration should:
 The initial baseline uses one joint translation call per judgment. The active core
 has shared `objects` and ordered `sections`; each section has `id`, `heading`, `statements`,
 and `groups`. Technical v0.2 support is now implemented, including validation, restricted
-correction, verbalizer input, fixture rendering, and version metadata. Translator v0.6
-and its two synthetic demonstrations now request v0.2, with shared objects and explicit
-section assignment. This instruction change has not been assessed by a new live batch.
-Detailed comparison conditions remain for evaluation.
+correction, verbalizer input, fixture rendering, and version metadata. The 2026-10-14
+development batch used translator v0.6 and exposed missing or changed meaning.
+Translator v0.7, correction v0.6 and verbalizer v0.5 now apply the clarified event/claim
+conventions. Two fictional demonstrations teach those patterns without loading the
+corrected case answers. A new live assessment and detailed comparison conditions remain.
 
 Proceed item by item: discuss the concrete scope, obtain approval, implement and verify,
-then recap. Items 1 (technical format support) and 2 (translator prompt/demonstration
-alignment and activation) are implemented. Item 3 is aligned-pipeline offline verification;
-item 4 is the five-case development run and inspection. Approval of an item does not
-authorize later items. Checks during an implementation item stay focused on its changes.
+then recap. Technical support, initial prompt alignment, offline verification and the
+first substantive development batch are complete. The current follow-up documents the
+event/claim convention and supplies [corrected five-case examples](data/examples/reviewed_five_case_v02/review.md).
+Prompt and synthetic-demonstration alignment and its focused offline checks are complete.
+Record a fresh development run as a separate work item. Approval of an
+item does not authorize later items.
+Checks during an implementation item stay focused on its changes.
 
 Reuse the existing translator → validation → bounded reference correction → verbalizer
 flow. Correction only repairs eligible reference errors under a preservation restriction;
@@ -98,9 +102,12 @@ The [data documentation](data/README.md) describes local sources and packet veri
 These five cases are development material, not a benchmark. The manual Bondowoso core
 is a researcher-authored historical draft, not an independently annotated target.
 
-The [retained five-case review](runs/development/20261008-five-case-baseline/review.md)
-documents successful execution and meaning issues. Its scope predates explicit multi-element
-section organization. Original PDFs and independent semantic judgments remain unverified.
+The [earlier five-case review](runs/development/20261008-five-case-baseline/review.md)
+documents execution and meaning issues before multi-element section organization.
+The 2026-10-14 substantive batch and its separate corrected development drafts provide
+the current follow-up evidence. The drafts have source-to-record mappings and unresolved
+interpretations; they are not independent gold or active demonstrations. Original PDFs
+and independent semantic judgments remain unverified.
 
 ## Phase 4: evaluation preparation
 

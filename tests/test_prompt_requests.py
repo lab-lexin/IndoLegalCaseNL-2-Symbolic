@@ -247,7 +247,7 @@ class RequestBodies(unittest.TestCase):
             verbalizer_request = opened.call_args_list[1].args[0].data.decode()
             self.assertNotIn("SOURCE_ONLY", verbalizer_request)
             self.assertNotIn("METADATA_ONLY", verbalizer_request)
-            self.assertNotIn("synthetic_intention", verbalizer_request)
+            self.assertNotIn("# Synthetic demonstrations", verbalizer_request)
             self.assertEqual(metadata["prompts"]["verbalizer"]["example_ids"], [])
 
     def test_cli_defaults_and_explicit_options_reach_the_pipeline(self):
@@ -358,7 +358,7 @@ class PackageResources(unittest.TestCase):
             timeout=30,
         )
         self.assertEqual(smoke.returncode, 0, smoke.stdout + smoke.stderr)
-        self.assertEqual(smoke.stdout.strip(), "0.6 0.4 2 0.5")
+        self.assertEqual(smoke.stdout.strip(), "0.7 0.5 2 0.6")
 
     @unittest.skipUnless(
         importlib.util.find_spec("setuptools")

@@ -163,7 +163,7 @@ class ReferenceCorrection(unittest.TestCase):
         self.assertIn('"record_id": "s1"', correction_payload)
         self.assertNotIn("NOT_MODEL_INPUT", correction_payload)
         self.assertNotIn("NOT_GOLD_INPUT", correction_payload)
-        self.assertNotIn("synthetic_intention", correction_payload)
+        self.assertNotIn("# Synthetic demonstrations", correction_payload)
         verbalizer = json.loads(calls[2].args[0].data)
         self.assertNotIn("Selected source packet", json.dumps(verbalizer))
         self.assertNotIn("Local validation errors", json.dumps(verbalizer))

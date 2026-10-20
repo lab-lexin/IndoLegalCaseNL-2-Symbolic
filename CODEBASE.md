@@ -37,7 +37,10 @@ loads the Markdown template and, in few-shot mode, the same two valid synthetic 
 `readable()` is a combined inspection view rather than the API request body.
 Its `schema_version` selects the request's generation contract. The active translator
 uses v0.2 with matching section-based instructions and examples. The prompt version is
-0.6; fixed demonstration IDs and hashes distinguish the new examples from historical runs.
+0.7; fixed demonstration IDs and hashes distinguish the new examples from historical runs.
+Only the packaged fictional pairs are loaded. Corrected development drafts and review
+metadata are not discovered or injected as answers. The same compiler handles event
+objects and claim references through the existing schema; no extra extraction call is added.
 
 In `execute()`, `save_prompt()` saves the exact role text and constructs a credential-free
 request. `build_request()` supplies instruction/data roles and output configuration;

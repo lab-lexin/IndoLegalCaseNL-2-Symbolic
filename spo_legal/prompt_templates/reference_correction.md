@@ -45,9 +45,15 @@ the first one in the error list.
   it, then use its ID consistently. Do not guess a label from an opaque ID.
 - If a free-text target contains a whole claim, express that claim as linked statements
   rather than hiding it in a new object label.
-- A group member must be a statement or group ID. When the original group lists people
-  or evidence objects, represent the source's explicit claims or evidential links with
+- A group member must be a statement or group ID. When the original group lists people,
+  events or evidence objects, represent the source's explicit claims or evidential links with
   ordinary SPO statements. Do not invent testimony contents or support relations.
+
+For necessary additions or edits, keep the referent roles clear. An event is an ordinary
+object identifying one occurrence; its participant, affected item, time, destination or
+price can be connected through SPOs. A statement ID identifies a claim and can receive
+attribution, evidential qualification or stated grounds. A simple state can use a direct
+predicate with `null`. Do not use a statement ID as a continuation of an action sentence.
 
 ## Preserve the translation
 
@@ -58,6 +64,11 @@ Keep every existing ID and object label. Copy all statements and groups outside 
 editable list unchanged. You may edit the listed records and add declarations,
 statements, or groups needed to resolve them. Do not renumber records or delete claims.
 The program checks this preservation boundary separately from structural validity.
+
+These conventions do not expand the editable list. Do not convert unaffected historical
+action statements into event structures, fill unrelated semantic omissions, or rewrite
+a valid legacy encoding. Apply any necessary new links only within the reported repair
+and its permitted additions. Keep intended actions distinct from completed ones.
 
 Keep quantities, qualifications, attribution, and reasoning links. Do not remove
 source-supported content merely to obtain a valid graph, or replace it with an empty core.

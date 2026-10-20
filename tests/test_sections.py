@@ -168,7 +168,7 @@ class SectionStructure(unittest.TestCase):
         )
         prompt = compile_translator({"passages": [{"id": "p1", "text": "TARGET_ONLY"}]})
         self.assertEqual(prompt.schema_version, "0.2")
-        self.assertEqual(prompt.version, "0.6")
+        self.assertEqual(prompt.version, "0.7")
         self.assertTrue(
             all(
                 validate(item["output"])["schema_version"] == "0.2"
@@ -194,7 +194,7 @@ class SectionRepair(unittest.TestCase):
             style="zero-shot",
         )
         self.assertEqual(prompt.schema_version, "0.1")
-        self.assertEqual(prompt.version, "0.5")
+        self.assertEqual(prompt.version, "0.6")
         self.assertNotIn(current.instructions, prompt.instructions)
         self.assertIn("same format as the original response", prompt.instructions)
         self.assertIn('"schema_version": "0.1"', prompt.user_payload)

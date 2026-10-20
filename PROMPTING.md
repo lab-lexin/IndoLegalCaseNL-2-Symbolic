@@ -22,14 +22,15 @@ Prepared passage IDs/text + marked context
 
 | Resource | Responsibility | Current version |
 | --- | --- | --- |
-| [Translator](spo_legal/prompt_templates/translator.md) | Joint v0.2 translation, shared objects/predicates, section assignment, and preservation conventions | 0.6 |
-| [Synthetic examples](spo_legal/prompt_templates/examples.json) | Two fixed fictional section-based input/output demonstrations | Shared objects/intention/timing and cross-section conclusion/grounds |
-| [Reference correction](spo_legal/prompt_templates/reference_correction.md) | Standalone targeted repair from current output, declared IDs, and fresh errors; preserve v0.1/v0.2 format | 0.5 |
-| [Verbalizer](spo_legal/prompt_templates/verbalizer.md) | Read the accepted v0.1/v0.2 core and reconstruct its meaning | 0.4 |
+| [Translator](spo_legal/prompt_templates/translator.md) | Joint v0.2 translation with meaningful SPOs, event participants, claim attribution, shared identity and source scope | 0.7 |
+| [Synthetic examples](spo_legal/prompt_templates/examples.json) | Two fixed fictional input/output demonstrations | Book movement/intention and joint camera sale/evidence/conclusion |
+| [Reference correction](spo_legal/prompt_templates/reference_correction.md) | Same-format targeted repair; event/claim conventions apply only within the permitted edit boundary | 0.6 |
+| [Verbalizer](spo_legal/prompt_templates/verbalizer.md) | Follow event and claim links in the accepted core; preserve unknown participants and source scope | 0.5 |
 
 Templates are package resources, not an explanatory copy. `spo_legal/prompts.py` loads
-their actual text and records versions and hashes. The retained five-case baseline used
-translator 0.4 and verbalizer 0.2; the current revision has no new live evaluation yet.
+their actual text and records versions and hashes. The 2026-10-14 development batch
+used translator 0.6, correction 0.5 and verbalizer 0.4. The current alignment has not yet
+been evaluated in a new live model run. The JSON schema remains v0.2.
 
 ## A general translation contract
 
@@ -45,7 +46,7 @@ the same version. Legacy v0.1 cores remain readable, but are rejected as respons
 v0.2 translation request.
 
 The template orders the task as section identification → shared objects and reusable
-relations → linked claims/details → qualifications → combinations and stated grounds.
+relations → meaningful SPOs and event/claim links → qualifications → stated grounds.
 Its final audit checks structure, global references, reuse, and source coverage.
 Instructions are one model call, not separately executed extraction stages.
 
@@ -58,9 +59,15 @@ Objects share IDs across sections only when identity is supported. Predicates re
 dynamic Indonesian names; reuse a name for equivalent meaning, direction, and
 qualifications rather than introducing synonyms. Distinct meanings remain distinct.
 These are model instructions, not deterministic entity resolution or predicate matching.
-Unary statements, statement references, and AND/OR combinations retain their existing
-semantics. Qualifications may remain in predicates when scope is clear. Fulfilment can
-be a direct predicate with `null`, without a status object.
+Use a shared event object when an action needs connected participants or circumstances.
+The event can receive actor, affected item, origin, destination, time, permission or
+price relations. Ordinary ownership and simple states can remain direct SPOs; every
+verb does not require an event. Fulfilment can be a unary predicate with `null`.
+
+Statement IDs identify claims. Attribution, proof assessment and stated grounds attach
+to the relevant claim; an action's circumstances attach to its event. Groups combine
+claims, including explicitly stated testimony-supported findings. They contain no bare
+person, item, event or evidence IDs. Qualifiers can remain in predicates when scope is clear.
 
 The prompt preserves intention versus completion, negative or modal wording, participant
 and item links, quantities, time, attribution, definitions, and stated grounds. It gives
@@ -76,12 +83,33 @@ Few-shot mode supplies two fixed synthetic pairs; zero-shot mode omits the pairs
 retaining the general instructions. Demonstrations teach format and reusable distinctions.
 The actual target case's manual representation is not supplied as its answer.
 
-The first pair has two explicit source headings: taking three books, then intending
-to sell those same books and their non-sale at arrest. It demonstrates shared Rina/book
-IDs, quantity, section assignment, and intention versus completion. The second pair has
-two headings inside one passage: movement of a box, then the court's attributed element
-conclusion based on that movement. Its grounds group references earlier statements
-without including the conclusion. Neither pair supplies a reusable legal sufficiency rule.
+The first pair has two headings: Rina moves three books from a cupboard to a desk without
+Damar's permission, then intends to sell the same books but has not sold them at arrest.
+It connects the movement's item, origin, destination, time and permission, preserves
+entire ownership, and reuses the book ID without asserting a completed sale.
+
+The second pair has two headings inside one passage. Bima and Sari jointly sell a camera
+to Nuri for Rp750,000; their compatible accounts support the finding. A later section
+contains the court's expressly stated and qualified element conclusion, referencing
+the earlier sale statements. It demonstrates one sale with both sellers, a sold item,
+buyer and price, plus claim-level attribution and a cross-section grounds reference.
+Neither pair supplies a general legal sufficiency rule.
+
+### How development references stay outside the request
+
+`load_examples()` reads only the packaged `prompt_templates/examples.json` resource.
+It does not discover examples in `data/examples` or read the corrected five-case drafts,
+their manifest, review notes or saved model answers. `translator_input()` independently
+projects the current packet to passage/context IDs and text; reference annotations
+attached to packet metadata are excluded in both prompt styles.
+
+The demonstrations use fictional people, items and amounts. They teach general patterns
+identified during development without supplying the five real cases' answers. Those
+five judgments remain development material, not held-out evaluation. Fresh test judgments
+must remain outside future prompt and demonstration development.
+
+A court conclusion explicitly present in a selected passage is legitimate translation
+input. It is part of the text being represented, rather than a separate reference answer.
 
 Instructions and data are separate API fields. For the current Gemini adapter, instructions
 enter `systemInstruction` and data enter a user message. Schema mode requests the local
@@ -103,7 +131,9 @@ unchanged. For v0.2 it also preserves section IDs, headings, order, and every ex
 record's section membership. The compiler inventories records across all sections and
 requests the same format as the current attempt. Both formats use the self-contained
 correction contract, so a legacy repair cannot inherit the active v0.2 translation contract.
-Correction v0.5 changes that compiler composition; its Markdown resource remains unchanged.
+Correction v0.6 clarifies the event/claim roles for necessary repairs and additions.
+It does not expand the editable record list or require reformatting valid legacy actions.
+The compiler remains independent of the active translator contract.
 Each attempt has separate prompt, request, response, validation, and preservation
 artifacts. A second eligible correction sees the latest output; the limit is two.
 Each attempt has a numbered folder under `03_corrections`; its `input.json` records
@@ -121,29 +151,43 @@ under `04_verbalization`; accepted user-facing outputs live under `05_final`.
 It has no original source,
 translator examples, reviewer notes, or selection metadata.
 
-Version 0.4 reads both formats. For v0.2 it follows represented section order and gives
+Version 0.5 reads both formats. For v0.2 it follows represented section order and gives
 each section its own paragraph, preserving combined elements and resolving cross-section
 references. The accepted core enters the request unchanged. V0.1 retains the earlier
 instructions for distinct discussions identifiable from flat represented content.
 
+The verbalizer follows event participants and reconstructs their combined meaning as
+ordinary prose. It retains intended or reported status and does not treat an event label
+alone as an occurrence. If the sold item is unlinked, it stays unspecified; a nearby
+phone label is not sufficient to supply that missing participant. Previously saved
+statement-based action links remain readable without completing their missing content.
+
 Five substantive inputs are prepared manually in
 [data/selection_manifest_substantive.json](data/selection_manifest_substantive.json).
 The active baseline uses one joint translation call per judgment and returns the v0.2
-section-based core. Prompt/demonstration alignment is implemented; aligned-pipeline offline
-verification and a five-case model run remain separately approved items. Preserve original
-divisions, including combined elements and within-line boundaries. Automated input
+section-based core. The current prompt/demonstration alignment is implemented; a new
+five-case live model run remains a separate work item. Preserve original divisions,
+including combined elements and within-line boundaries. Automated input
 normalization and corpus-level section discovery are deferred.
 
 ## What changes after a development run
 
-Compare source → SPO first, then SPO → prose. Use the [retained review](runs/development/20261008-five-case-baseline/review.md)
-as development evidence: conditional/temporal links, action-item links, attribution,
-definition decomposition, and stated grounds need attention.
+Compare source → SPO first, then SPO → prose. The
+[corrected five-case review](data/examples/reviewed_five_case_v02/review.md) records the
+source-linked observations behind this revision. Those drafts remain review references,
+not runtime answers or independent gold labels.
 
 Revise the component responsible for the error. A longer prompt is a hypothesis to test,
 not proof of better faithfulness. Version changes and new outputs remain separate from
 prior evidence. Freeze prompts, demonstrations, settings, and review rules before evaluating
 fresh judgments.
+
+Focused offline verification on 2026-10-20 passed 60 tests, with one optional wheel-build
+check skipped. The checks cover request boundaries, packaged resources, both core formats,
+and bounded repair. Both prompt styles were also compiled for all five actual packets
+with reference annotations attached as metadata; the annotations were excluded. These
+checks do not measure live translation quality. The next evidence comes from a separately
+recorded model run.
 
 The design draws on the paper's staged extraction and structured intermediate representation.
 Provider documentation describes the request interface; the judicial-text conventions

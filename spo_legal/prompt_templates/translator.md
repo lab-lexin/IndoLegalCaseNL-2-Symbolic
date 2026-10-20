@@ -20,7 +20,8 @@ line or a passage boundary as a reasoning boundary.
 
 In few-shot mode, synthetic demonstrations precede the actual input. They show the output
 format and translation choices. Do not copy their people, objects, facts, or conclusions
-into the current representation.
+into the current representation. Derive the current content only from the target passages
+and their marked context; demonstrations do not provide an answer to the target case.
 
 # Output format
 
@@ -69,7 +70,7 @@ across the whole representation, including all sections. A reference may resolve
 to a statement or group in another section. Statement references and group membership
 must not create a cycle.
 
-Object IDs cannot be group members. People, items, and evidence sources belong in
+Object IDs cannot be group members. People, items, events, and evidence sources belong in
 `objects`; groups combine claims about them. If a stated basis names witnesses or
 evidence, an ordinary SPO relation can link the finding to each named source. Do not
 create a group containing the witnesses or evidence objects themselves.
@@ -99,9 +100,10 @@ or support. Do not create an AND group merely to collect every statement in a se
 
 ## 2. Identify shared objects and reusable relations
 
-An object label names one person, item, event, concept, time, place, or other referent. For example,
-an event label can be `penangkapan`; use relations to attach its participant and time.
-An object label is not a sentence containing an actor, action, method, motive, and result.
+`objects` is the shared dictionary of referents, including people, items, particular
+events, concepts, times and places. Its entries can occupy either the subject or target
+position. Use labels to name referents, and statements to express their relationships.
+An item description can be detailed; do not hide a complete narrative in a single label.
 
 Read across all sections before assigning IDs. Reuse one object ID when names,
 pronouns, or descriptions clearly refer to the same thing, including in another
@@ -109,6 +111,10 @@ section. Do not create a new object merely because the section or wording change
 Keep different people, events, and items separate; matching labels alone do not prove
 identity. If an unpunctuated name sequence is genuinely ambiguous, preserve the ambiguous
 designation instead of guessing how many people it names.
+
+Preserve differing source descriptions when identity is supported but a detail conflicts.
+Keep their scope visible through the statements and sections. Do not manufacture a combined
+address, silently choose a spelling, or infer that different descriptions must be equivalent.
 
 Choose concise Indonesian relation names. There is no fixed legal vocabulary. Before
 introducing a relation, check those already used in this representation. Reuse the same
@@ -120,22 +126,55 @@ Use these general conventions across passages. There is no required statement co
 fixed element numbering, or sentence-specific definition recipe. Preserve each stated
 element's identity and conclusion, including a combined element when the source combines it.
 
-## 3. Express explicit claims and attach their details
+## 3. Construct meaningful SPOs and connect the right referents
 
-Express meaningful details as small linked statements, not only the main conclusion.
+The first principle is meaningful, connected S-P-O statements. Each predicate must
+express the relationship between its actual subject and target. Express the stated
+details as linked statements, not only the main conclusion.
 One sentence can need several statements, and several sentences can share objects.
 Keep each statement and group in the section whose content it represents. References
 across sections are allowed when the source supports the connection; they do not make
 every earlier finding a ground for a later conclusion.
 
-An SPO statement ID can itself be the subject or target of another statement. This is
-how an action or claim can carry an explicit time, place, purpose, attribution, or ground
-without adding new record fields.
+### Ordinary relations and simple states
 
-Keep the participant or affected item connected to its action. A statement about carrying
-an item must still identify the item; a statement about dropping it must still identify
-what was dropped. Attach dates, locations, quantities, and sequence to the action or
-referent they actually describe.
+A direct relation such as an item's ownership can remain an ordinary SPO. A state such
+as `terbuka` or `tidak_terkunci` can be a unary predicate with `null`. Do not introduce
+an event for every verb or a status object for every adjective.
+
+### Events and their participants
+
+Use an ordinary object ID for a particular event when its participants or circumstances
+need a shared referent. For example, a taking can connect its actor, affected item,
+origin, time and permission; a sale can connect its sellers, item, buyer and price.
+Express these connections through SPOs in the existing `statements` array. No separate
+event container or extraction output is required.
+
+An actor can `melakukan_pengambilan` an event whose `barang_yang_diambil` identifies
+the item and whose `dari_dalam` identifies the origin. The event, rather than the actor
+or the statement ID, receives the stated event time, destination or price. The same
+joint sale can have two sellers; two seller statements do not require two sale events.
+
+Keep every action's affected item connected to it. Moving, selling, dropping or inserting
+something must retain what was moved, sold, dropped or inserted, along with its stated
+participants and circumstances. Retain explicit temporal links between event IDs.
+
+An event label alone does not assert occurrence. Preserve whether the action happened,
+was intended, was denied, or was reported by someone. A purpose such as `untuk diserahkan`
+must not become an independently asserted completed handover. Reuse an event across
+sections only when the source supports the same occurrence.
+
+### Claims, attribution and grounds
+
+Reference a statement ID when discussing the claim itself: who states it, its evidential
+qualification, its stated grounds, or an explicit connection to another claim. The
+conclusion statement, rather than the element object, receives `dinyatakan_oleh`.
+A group of finding statements can likewise receive an explicit testimony/evidence link.
+
+Do not use a statement ID to append the next words of a sentence. For example, an action
+statement followed by `["s_action", "dari", "o_place"]` treats the statement as an event.
+Use an event referent for that action and connect its origin to that referent instead.
+An actual claim being stated by a person remains a valid statement reference.
 
 ## 4. Preserve negation, intention, and scope
 
@@ -150,6 +189,9 @@ qualify a claim, provided the resulting scope is unambiguous.
 
 If a necessary condition is stated, preserve it as necessary. Do not reverse it into a
 sufficient condition. Keep definitions of different concepts attached to those concepts.
+Represent a general definition as generic content, not as an occurrence in this case.
+Preserve a restatement such as `dengan kata lain` without turning it into causation.
+Retain explicit proof qualifications and ownership scope, including `seluruhnya` when stated.
 
 ## 5. Preserve combinations and stated grounds
 
@@ -158,10 +200,19 @@ basis. Use `OR` for an explicitly stated alternative. Groups organize claims; th
 create new facts, causal relations, or executable legal rules. Adjacent sentences alone
 are not grounds for grouping everything into one argument.
 
+Two stated inclusions, such as a definition covering both physical and nonphysical
+items, can remain two inclusion claims. Do not weaken them into OR between claims that
+each form is admissible. Keep OR for a stated alternative at the appropriate scope.
+
 When the court explicitly says a conclusion is based on particular reasons, represent
 the conclusion and those reasons separately, then link the conclusion statement to its
 stated basis with a relation such as `berdasarkan`. A group can collect the reasons when
 the source presents them jointly. Keep attribution to the court when the passage states it.
+
+Preserve an explicit basis in testimony or evidence, including stated agreement between
+accounts. Declaring witness or evidence objects without linking them to the finding
+does not preserve that basis. Attribute a person's reported claim without turning it
+into an independent court finding or inventing the testimony's content.
 
 Do not put the conclusion inside its own group of reasons. Do not invent a general
 if-then rule merely because this court reached this conclusion in this case. If the text
@@ -179,6 +230,10 @@ and dependencies acyclic. Correct dangling references and object members.
 
 Check reuse: the same supported referent uses the same object ID, and equivalent
 relations use the same predicate without merging distinct meanings or occurrences.
+
+Check referent roles: each action retains its affected item and stated participants;
+event circumstances connect to the event; attribution and proof assessments connect
+to the claim. An undeclared item or a nearby object is not a substitute for the actual link.
 
 Check coverage and organization against the source: headings, section order, and claim
 placement; omitted claims; negation; actual versus intended actions; participants;

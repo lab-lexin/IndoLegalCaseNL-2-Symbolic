@@ -34,17 +34,24 @@ Exact selected reasoning + marked context
 | [PROMPTING.md](PROMPTING.md) | Current translator/correction/verbalizer instructions and demonstrations |
 | [CODEBASE.md](CODEBASE.md) | How the code moves data through one run |
 | [data/README.md](data/README.md) | Included XML snapshots, exact selected passages, and manual draft |
+| [Corrected five-case examples](data/examples/reviewed_five_case_v02/review.md) | Source-linked development drafts applying the clarified event/claim conventions |
 | [runs/README.md](runs/README.md) | Retained evidence, artifact reading order, and output layout |
 | [AGENTS.md](AGENTS.md) | Local rules for maintaining this project |
 
 Technical readers support flat **v0.1** and section-based **v0.2**. The latter shares
 objects while organizing statements/groups inside ordered sections. Validation,
 reference repair, verbalizer input, and fixture rendering preserve that organization.
-The active translator now requests v0.2: its v0.6 instructions and two fixed synthetic
+The active translator requests v0.2: its v0.7 instructions and two fixed synthetic
 demonstrations use the same section-based contract. They guide shared referent and
 predicate reuse while preserving each source's divisions. Input discovery and cleanup
 are deferred; five substantive inputs have been prepared manually. The baseline uses
 one joint translation call per judgment.
+
+The SR guide now clarifies how event objects connect an action's participants and
+circumstances, while statement references describe claims and their stated grounds.
+The corrected five-case examples illustrate that target. Translator v0.7, correction
+v0.6 and verbalizer v0.5 now apply the conventions; the two active demonstrations use
+fictional books and a camera. Corrected case answers remain outside the model input.
 
 ## Run locally without a model
 
@@ -85,8 +92,9 @@ rtk proxy python -X utf8 scripts/run_batch.py --manifest data/selection_manifest
 
 The batch runner requires a new directory and verifies packets before calling a model.
 Its default manifest still selects the earlier Ad 2 inputs. The new packets enter the
-current pipeline for joint v0.2 translation. The five-case development run and inspection
-remain a separately approved step.
+current pipeline for joint v0.2 translation. The 2026-10-14 development batch completed;
+the corrected examples are separate manual derivatives, not a rerun. Use a new output
+directory for each later model iteration.
 It reads only local project data and explicit configuration. Installing this package
 with `rtk proxy python -m pip install .` is optional; direct module execution works from the checkout.
 
@@ -114,14 +122,20 @@ v0.2, and schema v0.1. One core passed initially, three after one correction, an
 after two. Reviews still found omitted qualifications, missing links, and reconstruction
 supplying meaning absent from the graph. Researcher confirmation remains pending.
 
-The [run index](runs/index.json) also identifies the successful manual-draft verbalization.
-Requests, responses, and cores remain byte-preserved in the staged run layout. Current
-translator v0.6, correction v0.5, and verbalizer v0.4 have not been assessed by a new live
-batch. Translator v0.6 activates section-based generation; correction v0.5 uses a
-standalone same-format repair contract for both supported formats.
+The 2026-10-14 substantive five-case batch completed with translator v0.6, correction
+v0.5, verbalizer v0.4, and schema v0.2. Source review found meaning errors despite
+structural completion. The [corrected development examples](data/examples/reviewed_five_case_v02/review.md)
+preserve the original outputs and clarify the target for the next prompt revision.
+
+The [run index](runs/index.json) also identifies the earlier successful manual-draft
+verbalization. Requests, responses, and cores remain byte-preserved in the staged layout.
+The active revision uses translator v0.7, correction v0.6 and verbalizer v0.5, with the
+same section-based schema and bounded reference-repair mechanism. The 2026-10-14 run
+retains its original versions and artifacts. A new live run is needed to assess the
+revised prompts' translation behavior.
 
 The project has no held-out semantic accuracy result or independent legal inference
-result. Technical format support and translator prompt/demonstration alignment are
-implemented. The next items are aligned-pipeline offline verification and a five-case
-development run. Each item is discussed and approved separately before implementation;
-frozen evaluation on fresh judgments comes later.
+result. Prompt/demonstration alignment with the clarified conventions is implemented.
+The next live development iteration will compare the five source/SR/prose results.
+Each work item is discussed and approved separately; frozen evaluation on fresh judgments
+comes later.
