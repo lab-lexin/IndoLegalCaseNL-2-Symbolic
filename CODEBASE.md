@@ -39,16 +39,26 @@ uses the ordinary translation/validation/repair path and stops after saving acce
 final SR/validation files. It cannot be combined with `verbalize_only=True`.
 
 `translator_input()` selects only passage/context IDs and text. `compile_translator()`
-loads the Markdown template and, in few-shot mode, the same two valid synthetic pairs.
+loads the Markdown template and, in few-shot mode, two fixed synthetic pairs.
 `CompiledPrompt` stores separate instructions and user data with versions and hashes.
 `readable()` is a combined inspection view rather than the API request body.
 Its `schema_version` identifies the SR format; correction additionally supplies its own
 `response_schema` and `response_contract`. The active translator
 uses v0.2 with matching section-based instructions and examples. The prompt version is
-0.7; fixed demonstration IDs and hashes distinguish the new examples from historical runs.
+0.8; fixed demonstration IDs and hashes distinguish revised examples from historical runs.
 Only the packaged fictional pairs are loaded. Corrected development drafts and review
 metadata are not discovered or injected as answers. The same compiler handles event
 objects and claim references through the existing schema; no extra extraction call is added.
+
+V0.8 adds an explicit meaning-decomposition responsibility before referent assignment
+and SPO construction. The model reads each complete element discussion, separates
+relationships with their scope intact, and reviews source -> SR and SR -> source.
+Only the resulting SR is returned. The first fictional pair also includes a movement's
+intended handover; the joint-sale pair remains the second demonstration. This revision
+was initially inspected without execution, then exercised by the authorized
+[seven-case translation-only batch](runs/development/20261022-seven-case-translation-v08/review.md).
+All cases completed structurally and usage was recorded; source review found meaning
+errors. No automated tests were run.
 
 In `execute()`, `save_prompt()` saves the exact role text and constructs a credential-free
 request. `build_request()` supplies instruction/data roles and output configuration;

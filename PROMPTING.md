@@ -22,8 +22,8 @@ Prepared passage IDs/text + marked context
 
 | Resource | Responsibility | Current version |
 | --- | --- | --- |
-| [Translator](spo_legal/prompt_templates/translator.md) | Joint v0.2 translation with meaningful SPOs, event participants, claim attribution, shared identity and source scope | 0.7 |
-| [Synthetic examples](spo_legal/prompt_templates/examples.json) | Two fixed fictional input/output demonstrations | Book movement/intention and joint camera sale/evidence/conclusion |
+| [Translator](spo_legal/prompt_templates/translator.md) | Joint v0.2 translation with chunk-first meaning decomposition, connected SPOs, and source review in both directions | 0.8 |
+| [Synthetic examples](spo_legal/prompt_templates/examples.json) | Two fixed fictional input/output demonstrations | Book movement/intended handover/sale intention and joint camera sale/evidence/conclusion |
 | [Reference correction](spo_legal/prompt_templates/reference_correction.md) | Proposed edits for flagged records and necessary additions; Python checks scope and assembles the SR | 0.7 |
 | [Verbalizer](spo_legal/prompt_templates/verbalizer.md) | Follow event and claim links in the accepted core; preserve unknown participants and source scope | 0.5 |
 
@@ -36,6 +36,15 @@ failed correction validation. Source review still found meaning errors. Correcti
 also completed a [five-case live batch](runs/development/20261020-restricted-edits-v07/review.md).
 All five completed structurally; repairs still erased meaningful arguments in two cases.
 The SR schema remains v0.2.
+
+Translator v0.8 is the first realization of
+[TRANSLATION_PIPELINE_DESIGN.md](TRANSLATION_PIPELINE_DESIGN.md). It adds an explicit
+decomposition step and extends the book example with a purpose-linked handover. The
+camera example remains the second pair. After source inspection, the authorized
+[seven-case translation-only batch](runs/development/20261022-seven-case-translation-v08/review.md)
+exercised this revision. All cases completed structurally; source review found meaning
+errors, destructive corrections, and broad omissions in Sleman. No automated tests or
+independent semantic judging were run.
 
 ## A general translation contract
 
@@ -50,10 +59,33 @@ is `0.2`; loaded demonstrations must match. The request and local model-output c
 the same version. Legacy v0.1 cores remain readable, but are rejected as responses to a
 v0.2 translation request.
 
-The template orders the task as section identification → shared objects and reusable
-relations → meaningful SPOs and event/claim links → qualifications → stated grounds.
-Its final audit checks structure, global references, reuse, and source coverage.
-Instructions are one model call, not separately executed extraction stages.
+The template orders the task as section identification → smaller meanings with their
+connections → shared objects and reusable relations → meaningful SPOs and event/claim
+links → qualifications → stated grounds. Its final audit checks structure, global
+references, reuse, and source coverage in both directions. These responsibilities
+share one initial model call; no intermediate decomposition or process report is emitted.
+
+### The single-call realization
+
+Code projects the packet to selected passage/context IDs and text, prepares the
+instructions and optional demonstrations, and requests one complete SR. The model
+reads complete element discussions as working chunks, separates each expressed
+relationship while retaining what it describes, then applies the direct-relation,
+event-object, and claim-reference conventions. Chunks can share referents and explicit
+grounds; each keeps the source's actual section placement.
+
+Splitting repeats within a smaller part when it contains further relationships. It
+does not occur mechanically at commas, conjunctions, or line breaks. Qualifications
+remain attached to the right action or claim, including actions inside purposes or
+reported accounts. Names, aliases, roles, quantities, and supporting details remain
+translation content even when they are unnecessary to restate the conclusion.
+
+The final source -> SR review asks where each explicit meaning and connection is
+represented. SR -> source asks what wording supports each represented relationship.
+This is an instruction to the translator, not an independently executed semantic judge.
+Python performs structural validation after the response. Eligible reference correction
+can add model calls; reconstruction is also separate. The existing correction contract
+and its known target-erasure problem are not changed by this translation revision.
 
 Headings and passage boundaries are different: a section can span slices, or a slice
 can contain the end of one discussion and the next heading. Preserve actual headings,
@@ -89,9 +121,12 @@ retaining the general instructions. Demonstrations teach format and reusable dis
 The actual target case's manual representation is not supplied as its answer.
 
 The first pair has two headings: Rina moves three books from a cupboard to a desk without
-Damar's permission, then intends to sell the same books but has not sold them at arrest.
-It connects the movement's item, origin, destination, time and permission, preserves
-entire ownership, and reuses the book ID without asserting a completed sale.
+Damar's permission, for an intended handover to a buyer, then intends to sell the same
+books but has not sold them at arrest. It connects the movement's item, origin,
+destination, time and permission, preserves entire ownership, and links its purpose
+to an intended handover of the same books to an unnamed intended recipient. It asserts
+neither a completed handover nor a completed sale, and supplies no handover performer
+that the passive source wording leaves unstated.
 
 The second pair has two headings inside one passage. Bima and Sari jointly sell a camera
 to Nuri for Rp750,000; their compatible accounts support the finding. A later section
@@ -177,9 +212,10 @@ statement-based action links remain readable without completing their missing co
 Five substantive inputs are prepared manually in
 [data/selection_manifest_substantive.json](data/selection_manifest_substantive.json).
 The active baseline uses one joint translation call per judgment and returns the v0.2
-section-based core. The current alignment was exercised in the retained 2026-10-20
-five-case run. Preserve original divisions, including combined elements and within-line
-boundaries. Automated input
+section-based core. Translator v0.7 was exercised in the retained 2026-10-20 five-case
+run; v0.8 was exercised in the linked seven-case translation-only batch, which retained
+substantial meaning errors. Preserve original divisions, including
+combined elements and within-line boundaries. Automated input
 normalization and corpus-level section discovery are deferred.
 
 ## What changes after a development run

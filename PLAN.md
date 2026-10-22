@@ -71,9 +71,13 @@ has shared `objects` and ordered `sections`; each section has `id`, `heading`, `
 and `groups`. Technical v0.2 support is now implemented, including validation, restricted
 correction, verbalizer input, fixture rendering, and version metadata. The 2026-10-14
 development batch used translator v0.6 and exposed missing or changed meaning.
-Translator v0.7, correction v0.7 and verbalizer v0.5 now apply the clarified event/claim
-conventions. Two fictional demonstrations teach those patterns without loading the
-corrected case answers. The [2026-10-20 development review](runs/development/20261020-five-case-events-v07/review.md)
+Translator v0.8, correction v0.7 and verbalizer v0.5 now apply the clarified event/claim
+conventions. V0.8 realizes the chunk-first decomposition procedure in
+[TRANSLATION_PIPELINE_DESIGN.md](TRANSLATION_PIPELINE_DESIGN.md) within one initial call.
+The authorized [seven-case translation-only batch](runs/development/20261022-seven-case-translation-v08/review.md)
+completed structurally but retained meaning errors, with substantial omissions on the
+new non-theft Sleman input. No automated tests were run. Two fictional demonstrations teach the
+patterns without loading corrected case answers. The [2026-10-20 development review](runs/development/20261020-five-case-events-v07/review.md)
 records four completed cases and one failed correction, using correction v0.6.
 Meaning errors remain in the accepted outputs; detailed comparison conditions remain
 to be fixed.

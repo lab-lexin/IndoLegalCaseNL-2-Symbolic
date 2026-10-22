@@ -29,6 +29,7 @@ Exact selected reasoning + marked context
 
 | Document | What it explains |
 | --- | --- |
+| [TRANSLATION_PIPELINE_DESIGN.md](TRANSLATION_PIPELINE_DESIGN.md) | Prepared-packet-to-SR procedure and the first single-call realization |
 | [SYMBOLIC_REPRESENTATION.md](SYMBOLIC_REPRESENTATION.md) | Phase 2 baseline, paper adaptation, general conventions, section organization, and open work |
 | [PLAN.md](PLAN.md) | Objectives, research phases, current evidence, and the next development iteration |
 | [PROMPTING.md](PROMPTING.md) | Current translator/correction/verbalizer instructions and demonstrations |
@@ -41,7 +42,7 @@ Exact selected reasoning + marked context
 Technical readers support flat **v0.1** and section-based **v0.2**. The latter shares
 objects while organizing statements/groups inside ordered sections. Validation,
 reference repair, verbalizer input, and fixture rendering preserve that organization.
-The active translator requests v0.2: its v0.7 instructions and two fixed synthetic
+The active translator requests v0.2: its v0.8 instructions and two fixed synthetic
 demonstrations use the same section-based contract. They guide shared referent and
 predicate reuse while preserving each source's divisions. Input discovery and cleanup
 are deferred; five substantive inputs have been prepared manually. The baseline uses
@@ -49,9 +50,19 @@ one joint translation call per judgment.
 
 The SR guide now clarifies how event objects connect an action's participants and
 circumstances, while statement references describe claims and their stated grounds.
-The corrected five-case examples illustrate that target. Translator v0.7, correction
+The corrected five-case examples illustrate that target. Translator v0.8, correction
 v0.7 and verbalizer v0.5 now apply the conventions; the two active demonstrations use
 fictional books and a camera. Corrected case answers remain outside the model input.
+
+Translator v0.8 implements the first single-call decomposition procedure: read complete
+element discussions, separate smaller meanings while retaining their connections, then
+construct SPOs and review source coverage in both directions. The book demonstration
+also preserves an intended handover. This revision was inspected without tests or new
+model calls before the authorized
+[2026-10-22 translation-only batch](runs/development/20261022-seven-case-translation-v08/review.md).
+That batch completed all seven selected packets structurally, with two first-pass
+results and five reference repairs. Source review found correction damage and omitted
+meaning, particularly in the longer Sleman input; this is not a semantic-quality pass.
 
 ## Run locally without a model
 
@@ -95,7 +106,7 @@ a saved SR does not change its original run or repeat translation. `translate` w
 accepted SR and structural validation to `05_final` without `04_verbalization` or a
 reconstruction file. Structural acceptance does not assess semantic faithfulness.
 
-The example above uses the earlier Wonosari Ad 2 packet. Five complete substantive inputs
+The example above uses the substantive Wonosari packet. Five complete substantive inputs
 are now listed in [data/selection_manifest_substantive.json](data/selection_manifest_substantive.json).
 For a new batch over those manually prepared inputs:
 
@@ -107,7 +118,7 @@ Add `--translation-only` to generate SRs for the batch without reconstruction.
 
 The batch runner requires a new directory and verifies packets before calling a model.
 Its default manifest still selects the earlier Ad 2 inputs. The new packets enter the
-current pipeline for joint v0.2 translation. The latest development batch was run on
+current pipeline for joint v0.2 translation. The earlier event-object batch was run on
 2026-10-20; four cases completed and one failed correction validation. Corrected examples
 are separate manual derivatives, not model outputs. Use a new output directory for each
 later model iteration.
@@ -153,7 +164,7 @@ preserve the original outputs and clarify the target for the next prompt revisio
 
 The [run index](runs/index.json) also identifies the earlier successful manual-draft
 verbalization. Requests, responses, and cores remain byte-preserved in the staged layout.
-The latest retained batch used translator v0.7, correction v0.6 and verbalizer v0.5,
+The event-object batch used translator v0.7, correction v0.6 and verbalizer v0.5,
 with the section-based schema and bounded reference repair. Its
 [2026-10-20 five-case review](runs/development/20261020-five-case-events-v07/review.md)
 records two first-pass completions, two completions after one reference correction,

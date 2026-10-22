@@ -16,10 +16,18 @@ graph for every sentence or require one uniquely correct decomposition.
 | Objects, identified SPO statements, AND/OR groups | Implemented as schema v0.1 |
 | Dynamic relations, shared IDs, numeric targets, unary statements, claim references | Supported by the current format |
 | General meaning-preservation conventions | Present in the translator instructions; model fidelity still needs review |
-| Shared objects with statements organized by element section | Implemented and active as v0.2; translator v0.7 and two synthetic demonstrations are aligned |
-| Event/claim distinction and corrected five-case development examples | Applied in translator v0.7, correction v0.7 and verbalizer v0.5; the 2026-10-20 batch used correction v0.6 and records remaining errors |
+| Shared objects with statements organized by element section | Implemented and active as v0.2; translator v0.8 and two synthetic demonstrations are aligned |
+| Event/claim distinction and corrected five-case development examples | Applied in translator v0.8, correction v0.7 and verbalizer v0.5; retained v0.7 translator runs record remaining errors |
 | Separate verbalization paragraphs for distinct element sections | v0.5 follows explicit v0.2 sections in completed cases; faithful reconstruction remains a separate concern |
 | Predicate opposition tables, extra negation operators, legal inference | Optional further work, not requirements for starting Phase 3 |
+
+[TRANSLATION_PIPELINE_DESIGN.md](TRANSLATION_PIPELINE_DESIGN.md) records the prepared
+packet-to-SR procedure. Translator v0.8 applies its chunk-first decomposition and
+two-direction source review within one initial call. The revised fictional book
+example demonstrates an intended handover connected to an actual movement. The
+[seven-case translation-only run](runs/development/20261022-seven-case-translation-v08/review.md)
+exercised this revision and completed structurally, but source review found meaning
+errors. No automated tests were run; the SR schema remains v0.2.
 
 ## Research scope
 
@@ -232,7 +240,7 @@ The validator accepts v0.1 and v0.2 as distinct exact formats, rejecting a mixed
 The [fictional section fixture](data/examples/synthetic_sections.representation.json)
 illustrates technical traversal and a group referencing statements from another section.
 It predates the event/claim convention and is not its canonical example. Translator
-v0.7 and its fictional book/camera demonstrations now apply the newer convention in
+v0.8 and its fictional book/camera demonstrations apply the newer convention in
 the same section-based format. Supporting a format is separate from evaluating how
 faithfully a model produces it.
 
@@ -298,7 +306,7 @@ provides traceability, not a guarantee of exhaustive or correct meaning preserva
 
 The v0.2 pipeline passed its earlier offline checks and completed the five-case
 2026-10-14 development batch. Its accepted outputs still contain meaning errors.
-The corrected examples clarified the target now applied by translator v0.7, correction
+The corrected examples clarified the target first applied by translator v0.7, correction
 v0.7 and verbalizer v0.5. Their two fictional demonstrations remain separate from the
 five corrected case answers. Focused offline checks passed. The
 [2026-10-20 development review](runs/development/20261020-five-case-events-v07/review.md)
