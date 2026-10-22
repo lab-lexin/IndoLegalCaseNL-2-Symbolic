@@ -1,0 +1,17 @@
+{
+  "protocol_version": "reasoning-candidates-v2",
+  "statute_lookahead_chars": 240,
+  "paragraph_start_pattern": "\\bmenimbang\\b|^[ \\t]*(?:bahwa|dengan\\s+demikian|memperhatikan|mengingat|mengadili)\\b",
+  "introduction_frame_pattern": "^\\s*(?:menimbang|bahwa|dengan\\s+demikian|selanjutnya\\s+majelis)\\b",
+  "introduction_pattern": "\\bunsur(?:[\\s-]+unsur)?(?:nya)?(?:\\s+(?:delik(?:nya)?|tindak\\s+pidana(?:nya)?|hukum))?\\b(?:(?:\\s+(?:dari|dalam|yang|sebagaimana|pasal)\\b.{0,300}?)?\\s+(?:adalah\\s+)?(?:sebagai\\s+berikut|yaitu)\\b|(?:\\s+(?:dari|dalam|yang|sebagaimana|pasal)\\b.{0,300}?)?\\s+adalah(?=\\s*(?:\\r?\\n|$))|(?=\\s*(?:\\r?\\n|$)))",
+  "judicial_cue_pattern": "\\b(?:menimbang|majelis|hakim|dipertimbangkan)\\b",
+  "selection_pattern": "\\bmemilih(?:\\s+langsung)?\\b|\\b(?:akan|langsung)\\s+mempertimbangkan\\b",
+  "continuation_pattern": "\\bterhadap\\s+unsur(?:[\\s-]+unsur)?\\s+(?:tersebut|di\\s*atas)\\b|\\bunsur(?:[\\s-]+unsur)?\\s+(?:tersebut|di\\s*atas)\\b|\\bunsur\\b.{0,300}?\\btersebut\\b.{0,70}?\\b(?:dipertimbangkan|mempertimbangkan)\\b",
+  "element_heading_pattern": "(?<!\\w)(?P<ad>a\\s*d\\s*\\.?\\s*(?:(?P<ad_number>\\d{1,2}|(?<![a-z])[ivx]{1,5})(?!\\w)|(?=unsur\\b))\\s*[.):\\-]?\\s*(?:unsur\\s+)?)|(?P<tentang>\\btentang\\s+unsur\\s+)|(?P<unsur>\\bunsur\\s+(?:ke\\s*)?(?P<unsur_number>\\d{1,2}|pertama|kesatu|kedua|ketiga|keempat|kelima|keenam|ketujuh|kedelapan|kesembilan|kesepuluh|satu|dua|tiga|empat|lima|enam|tujuh|delapan|sembilan|sepuluh)(?!\\w)\\s*[.):\\-]?\\s*)",
+  "heading_reference_pattern": "^(?:ini|tersebut|telah|terpenuhi|terbukti|sudah|tidak\\s+terbukti)\\b",
+  "conclusion_pattern": "\\b(?:semua|seluruh)\\s+unsur(?:[\\s-]+unsur)?\\b.{0,650}?\\b(?:terpenuhi|terbukti)\\b|\\b(?:terpenuhinya|terbuktinya)\\b.{0,100}?\\b(?:semua|seluruh)\\s+unsur\\b",
+  "stop_pattern": "(?:tidak\\s+perlu|tidak\\s+akan).{0,65}(?:mempertimbangkan|dipertimbangkan).{0,45}unsur(?:[\\s-]+unsur)?\\s+(?:selanjutnya|lain(?:nya)?|yang\\s+lain)",
+  "post_analysis_pattern": "^(?:memperhatikan|mengingat|mengadili)\\b|^menimbang.{0,200}(?:alasan\\s+pemaaf|alasan\\s+pembenar|hal\\s+hal\\s+yang\\s+memberatkan|harus\\s+dinyatakan\\s+bersalah\\s+dan\\s+dijatuhi|penjatuhan\\s+pidana|masa\\s+(?:penangkapan|penahanan).{0,80}dikurangkan)",
+  "defence_pattern": "\\b(?:pembelaan|pledoi|bantahan|penasihat\\s+hukum)\\b",
+  "reuse_pattern": "diambil\\s+(?:alih|over)|telah\\s+dipertimbangkan|tidak\\s+perlu.{0,40}dipertimbangkan\\s+kembali"
+}
