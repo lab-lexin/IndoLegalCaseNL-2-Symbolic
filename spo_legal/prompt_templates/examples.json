@@ -1,11 +1,11 @@
 [
   {
-    "id": "synthetic_event_identity_intention_and_timing_v3",
+    "id": "synthetic_event_identity_intention_and_timing_v4",
     "input": {
       "passages": [
         {
           "id": "example_p1",
-          "text": "Bagian A: Pemindahan buku. Rina memindahkan tiga buku dari lemari ke meja pada Selasa pagi tanpa izin Damar. Buku-buku itu seluruhnya milik Damar."
+          "text": "Bagian A: Pemindahan buku. Rina memindahkan tiga buku dari lemari ke meja pada Selasa pagi tanpa izin Damar untuk diserahkan kepada pembeli. Buku-buku itu seluruhnya milik Damar."
         },
         {
           "id": "example_p2",
@@ -23,6 +23,8 @@
         "o_cupboard": "lemari",
         "o_desk": "meja",
         "o_time": "Selasa pagi",
+        "o_handover": "penyerahan buku yang dimaksud",
+        "o_buyer": "pembeli yang dituju",
         "o_arrest": "penangkapan Rina"
       },
       "sections": [
@@ -37,7 +39,10 @@
             {"id": "s5", "spo": ["o_movement", "pada_waktu", "o_time"]},
             {"id": "s6", "spo": ["o_movement", "tanpa_mendapatkan_izin_dari", "o_damar"]},
             {"id": "s7", "spo": ["o_books", "berjumlah", 3]},
-            {"id": "s8", "spo": ["o_books", "seluruhnya_milik", "o_damar"]}
+            {"id": "s8", "spo": ["o_books", "seluruhnya_milik", "o_damar"]},
+            {"id": "s9", "spo": ["o_movement", "bertujuan_untuk", "o_handover"]},
+            {"id": "s10", "spo": ["o_handover", "barang_yang_akan_diserahkan", "o_books"]},
+            {"id": "s11", "spo": ["o_handover", "penerima_yang_dituju", "o_buyer"]}
           ],
           "groups": []
         },
@@ -45,9 +50,9 @@
           "id": "section_b",
           "heading": "Bagian B: Rencana penjualan",
           "statements": [
-            {"id": "s9", "spo": ["o_rina", "bermaksud_menjual", "o_books"]},
-            {"id": "s10", "spo": ["o_rina", "mengalami_penangkapan", "o_arrest"]},
-            {"id": "s11", "spo": ["o_books", "belum_dijual_ketika", "o_arrest"]}
+            {"id": "s12", "spo": ["o_rina", "bermaksud_menjual", "o_books"]},
+            {"id": "s13", "spo": ["o_rina", "mengalami_penangkapan", "o_arrest"]},
+            {"id": "s14", "spo": ["o_books", "belum_dijual_ketika", "o_arrest"]}
           ],
           "groups": []
         }
