@@ -1,0 +1,97 @@
+{
+  "valid": false,
+  "schema_version": "0.2",
+  "errors": [
+    {
+      "path": "$.sections[0].statements[1].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s2",
+      "reference": "memindahkan sesuatu dari tempat semula ke tempat lain",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[0].statements[2].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s3",
+      "reference": "membawa sesuatu ke dalam kekuasaan pelaku secara nyata yang mengakibatkan barang berada diluar kekuasaan pemiliknya",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[0].statements[3].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s4",
+      "reference": "segala sesuatu yang mempunyai nilai ekonomis dalam kehidupan masyarakat baik yang berwujud maupun tidak berwujud",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[0].statements[4].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s5",
+      "reference": "saling_berhubungan_dan_bersesuaian_satu_sama_lain",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[0].statements[5].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s6",
+      "reference": "saling_berhubungan_dan_bersesuaian_satu_sama_lain",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[0].statements[15].spo[0]",
+      "code": "undeclared_reference",
+      "record_id": "s16",
+      "reference": "s_fakta_terungkap",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[0].statements[16].spo[0]",
+      "code": "undeclared_reference",
+      "record_id": "s17",
+      "reference": "s_fakta_terungkap",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[1].statements[0].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s23",
+      "reference": "saling_bersesuaian_dan_berhubungan_satu_sama_lain",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[1].statements[1].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s24",
+      "reference": "saling_bersesuaian_dan_berhubungan_satu_sama_lain",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[2].statements[0].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s34",
+      "reference": "saling_bersesuaian_dan_berhubungan_satu_sama_lain",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[2].statements[1].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s35",
+      "reference": "saling_bersesuaian_dan_berhubungan_satu_sama_lain",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[2].statements[10].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s44",
+      "reference": "melawan_hukum",
+      "expected": "declared_id"
+    }
+  ],
+  "counts": {
+    "objects": 18,
+    "statements": 49,
+    "groups": 5,
+    "sections": 3
+  },
+  "meaning_assessed": false
+}

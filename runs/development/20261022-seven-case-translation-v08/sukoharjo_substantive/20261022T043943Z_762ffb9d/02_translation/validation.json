@@ -1,0 +1,27 @@
+{
+  "valid": false,
+  "schema_version": "0.2",
+  "errors": [
+    {
+      "path": "$.sections[0].statements[5].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s6",
+      "reference": "pengemudi taksi",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[0].statements[20].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s21",
+      "reference": "saksi-saksi",
+      "expected": "declared_id"
+    }
+  ],
+  "counts": {
+    "objects": 31,
+    "statements": 39,
+    "groups": 2,
+    "sections": 3
+  },
+  "meaning_assessed": false
+}

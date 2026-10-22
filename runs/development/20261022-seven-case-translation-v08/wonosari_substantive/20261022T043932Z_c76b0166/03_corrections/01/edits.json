@@ -1,0 +1,104 @@
+{
+  "add_objects": {},
+  "replace_statements": [
+    {
+      "id": "s2",
+      "spo": [
+        "o_pengambilan_def",
+        "arti_mengambil_ialah",
+        null
+      ]
+    },
+    {
+      "id": "s3",
+      "spo": [
+        "o_pengambilan_def",
+        "dengan_kata_lain",
+        null
+      ]
+    },
+    {
+      "id": "s4",
+      "spo": [
+        "o_barang_def",
+        "arti_barang_ialah",
+        null
+      ]
+    },
+    {
+      "id": "s5",
+      "spo": [
+        "o_saksi_saksi",
+        "memberikan_keterangan",
+        null
+      ]
+    },
+    {
+      "id": "s6",
+      "spo": [
+        "o_terdakwa",
+        "memberikan_keterangan",
+        null
+      ]
+    },
+    {
+      "id": "s16",
+      "spo": [
+        "o_fakta_pengambilan",
+        "terungkap_fakta_bahwa",
+        null
+      ]
+    },
+    {
+      "id": "s17",
+      "spo": [
+        "o_fakta_pengambilan",
+        "berdasarkan",
+        "g_fakta_saksi_terdakwa"
+      ]
+    },
+    {
+      "id": "s23",
+      "spo": [
+        "o_saksi_saksi",
+        "memberikan_keterangan_dipersidangan",
+        null
+      ]
+    },
+    {
+      "id": "s24",
+      "spo": [
+        "o_terdakwa",
+        "memberikan_keterangan_dipersidangan",
+        null
+      ]
+    },
+    {
+      "id": "s34",
+      "spo": [
+        "o_saksi_saksi",
+        "memberikan_keterangan_dipesidangan",
+        null
+      ]
+    },
+    {
+      "id": "s35",
+      "spo": [
+        "o_terdakwa",
+        "memberikan_keterangan_dipesidangan",
+        null
+      ]
+    },
+    {
+      "id": "s44",
+      "spo": [
+        "o_terdakwa",
+        "mengambil_secara",
+        null
+      ]
+    }
+  ],
+  "replace_groups": [],
+  "add_statements": [],
+  "add_groups": []
+}

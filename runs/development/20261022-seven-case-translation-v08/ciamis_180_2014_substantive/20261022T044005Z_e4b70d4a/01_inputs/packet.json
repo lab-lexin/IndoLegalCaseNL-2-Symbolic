@@ -1,0 +1,105 @@
+{
+  "packet_id": "ciamis_180_2014_substantive",
+  "case_id": "f9ec6d646a9d1e92c24c7a8025edd28d",
+  "case_label": "PN Ciamis 180/Pid.B/2014",
+  "source": {
+    "path": "data/sources/f9ec6d646a9d1e92c24c7a8025edd28d.xml",
+    "sha256": "8aa80a33cbdbdd6678e164b1c43ed751313791805186318e00129f53e0d026b1",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "id": "p196",
+      "text": "ad 2 unsur mengambil sesuatu barang",
+      "line": 196,
+      "section": "pertimbangan_hukum",
+      "column_start": 89,
+      "column_end": 124
+    },
+    {
+      "id": "p197",
+      "text": "menimbang bahwa berdasarkan fakta hukum yang telah disebutkan diatas bahwa terdakwa telah mengambil 1 satu unit sepeda motor merk yamaha mio warna hijau dengan nomor polisi z 2514 yh nomor rangka _unk_ nomor mesin _unk_",
+      "line": 197,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 219
+    },
+    {
+      "id": "p198",
+      "text": "menimbang bahwa dengan demikian menurut hemat majelis unsur mengambil barang sesuatu telah terpenuhi",
+      "line": 198,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 100
+    },
+    {
+      "id": "p199",
+      "text": "ad 3 unsur yang sama sekali atau sebagian termasuk kepunyaan orang lain",
+      "line": 199,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 71
+    },
+    {
+      "id": "p200",
+      "text": "menimbang bahwa berdasarkan fakta hukum yang telah disebutkan diatas bahwa sepeda motor merk yamaha mio warna hijau dengan nomor polisi z 2514 yh nomor rangka _unk_ nomor mesin _unk_ tersebut adalah milik saksi asep tata bin alm muhtar atau setidak tidaknya milik orang lain dan bukan merupakan kepunyaan terdakwa",
+      "line": 200,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 313
+    },
+    {
+      "id": "p201",
+      "text": "menimbang bahwa dengan demikian menurut hemat majelis unsur yang seluruhnya atau sebagian kepunyaan orang lain telah terpenuhi",
+      "line": 201,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 126
+    },
+    {
+      "id": "p202",
+      "text": "ad 4 unsur dengan maksud akan memiliki barang itu dengan melawan hak",
+      "line": 202,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 68
+    },
+    {
+      "id": "p203",
+      "text": "menimbang bahwa berdasarkan fakta hukum yang telah disebutkan diatas bahwa terdakwa mengambil 1 satu unit merk yamaha mio warna hijau dengan nomor polisi z 2514 yh nomor rangka _unk_ nomor mesin setidak tidaknya milik orang lain dan bukan merupakan kepunyaan terdakwa tanpa seijin dari yang punya dalam hal ini adalah saksi asep tata bin alm muhtar",
+      "line": 203,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 348
+    },
+    {
+      "id": "p204",
+      "text": "menimbang bahwa tidak ada ijin dari saksi asep tata bin alm muhtar bagi terdakwa untuk mengambil ataupun kemudian menjual sepeda motor tersebut kepada saksi dadan bin alm rasidi sehingga dengan demikian dapat dikatakan bahwa perbuatan terdakwa dilakukan secara melawan hukum",
+      "line": 204,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 274
+    },
+    {
+      "id": "p205",
+      "text": "menimbang bahwa dengan demikian menurut hemat majelis unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 125
+    }
+  ],
+  "context": [],
+  "selection": {
+    "method": "manual_review",
+    "start_line": 196,
+    "end_line": 205,
+    "notes": [
+      "Selected basis: Pasal 362 KUHP, single charge; complete Ad 2, Ad 3 and Ad 4 discussions.",
+      "Start at Ad 2 inside line 196, excluding the preceding barangsiapa conclusion.",
+      "Preserve the motorcycle identifiers, sale account, absence of permission and literal _unk_ tokens.",
+      "Exclude the first element discussion and the overall offence conclusion beginning at line 206."
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "valid": false,
+  "schema_version": "0.2",
+  "errors": [
+    {
+      "path": "$.sections[0].statements[5].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s6",
+      "reference": "sepi",
+      "expected": "declared_id"
+    }
+  ],
+  "counts": {
+    "objects": 15,
+    "statements": 18,
+    "groups": 1,
+    "sections": 1
+  },
+  "meaning_assessed": false
+}

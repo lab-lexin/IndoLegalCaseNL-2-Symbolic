@@ -1,0 +1,325 @@
+# Selected source packet
+
+```json
+{
+  "passages": [
+    {
+      "id": "p238",
+      "text": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum"
+    },
+    {
+      "id": "p239",
+      "text": "menimbang bahwa yang dimaksud dengan unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum"
+    },
+    {
+      "id": "p240",
+      "text": "bahwa pada hari jumat tanggal 20 januari 2017 sekitar pukul 12 30 wib bertempat di masjid baiturrahman desa jati rt 03 rw 01 kec kab sidoarjo setelah selesai sholat hari jumat terdakwa melihat kotak amal yang disimpan di teras masjid dalam keadaan terbuka dan tidak terkunci pada saat itu suasana sepi sehingga timbul niat terdakwa untukmengambil uang di dalam kotak amal dan kemudian uang itu dimasukkan ke dalam saku baju yang dipakainya namun saat terdakwa memasukkan uang ke dalam saku bajunya perbuatan terdakwa tersebut diketahui takmir masjid baiturrahman dan akhirnya para takmir tersebt menggeledah baju terdakwa dan ditemukan uang tnai sebesar rp 508 000 lima ratus delapan ribu rupiah"
+    },
+    {
+      "id": "p241",
+      "text": "dengan demikian unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi"
+    }
+  ],
+  "context": []
+}
+```
+
+# Current representation (data)
+
+```json
+{
+  "objects": {
+    "o_element": "unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+    "o_court": "majelis hakim",
+    "o_defendant": "tererdakwa",
+    "o_time": "hari Jumat tanggal 20 Januari 2017 sekitar pukul 12.30 WIB",
+    "o_location": "masjid Baiturrahman Desa Jati RT 03 RW 01 Kec Kab Sidoarjo",
+    "o_event_observation": "peristiwa pengamatan kotak amal oleh terdakwa",
+    "o_donation_box": "kotak amal",
+    "o_money": "uang di dalam kotak amal",
+    "o_shirt_pocket": "saku baju yang dipakai terdakwa",
+    "o_taking": "pengambilan uang oleh terdakwa",
+    "o_discovery_event": "peristiwa diketahui perbuatan terdakwa",
+    "o_search_event": "penggeledahan baju terdakwa",
+    "o_takmir_group": "takmir masjid Baiturrahman",
+    "o_amount": "Rp508.000",
+    "o_cash": "uang tunai sebesar Rp508.000"
+  },
+  "sections": [
+    {
+      "id": "section_ad2",
+      "heading": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "statements": [
+        {
+          "id": "s1",
+          "spo": [
+            "o_defendant",
+            "melihat",
+            "o_donation_box"
+          ]
+        },
+        {
+          "id": "s2",
+          "spo": [
+            "o_donation_box",
+            "disimpan_di",
+            "o_location"
+          ]
+        },
+        {
+          "id": "s3",
+          "spo": [
+            "o_donation_box",
+            "pada_waktu",
+            "o_time"
+          ]
+        },
+        {
+          "id": "s4",
+          "spo": [
+            "o_donation_box",
+            "terbuka",
+            null
+          ]
+        },
+        {
+          "id": "s5",
+          "spo": [
+            "o_donation_box",
+            "tidak_terkunci",
+            null
+          ]
+        },
+        {
+          "id": "s6",
+          "spo": [
+            "o_donation_box",
+            "suasana",
+            "sepi"
+          ]
+        },
+        {
+          "id": "s7",
+          "spo": [
+            "o_defendant",
+            "timbul_niat",
+            "o_taking"
+          ]
+        },
+        {
+          "id": "s8",
+          "spo": [
+            "o_taking",
+            "barang_yang_diambil",
+            "o_money"
+          ]
+        },
+        {
+          "id": "s9",
+          "spo": [
+            "o_defendant",
+            "memasukkan",
+            "o_money"
+          ]
+        },
+        {
+          "id": "s10",
+          "spo": [
+            "o_money",
+            "dimasukkan_ke_dalam",
+            "o_shirt_pocket"
+          ]
+        },
+        {
+          "id": "s11",
+          "spo": [
+            "o_taking",
+            "diketahui_oleh",
+            "o_takmir_group"
+          ]
+        },
+        {
+          "id": "s12",
+          "spo": [
+            "o_takmir_group",
+            "melakukan_penggeledahan",
+            "o_search_event"
+          ]
+        },
+        {
+          "id": "s13",
+          "spo": [
+            "o_search_event",
+            "objek_yang_digeledah",
+            "o_shirt_pocket"
+          ]
+        },
+        {
+          "id": "s14",
+          "spo": [
+            "o_search_event",
+            "ditemukan",
+            "o_cash"
+          ]
+        },
+        {
+          "id": "s15",
+          "spo": [
+            "o_cash",
+            "besaran_jumlah",
+            "o_amount"
+          ]
+        },
+        {
+          "id": "s16",
+          "spo": [
+            "o_element",
+            "telah_terpenuhi",
+            null
+          ]
+        },
+        {
+          "id": "s17",
+          "spo": [
+            "s16",
+            "dinyatakan_oleh",
+            "o_court"
+          ]
+        },
+        {
+          "id": "s18",
+          "spo": [
+            "s16",
+            "berdasarkan",
+            "g_facts"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "g_facts",
+          "operator": "AND",
+          "members": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9",
+            "s10",
+            "s11",
+            "s12",
+            "s13",
+            "s14",
+            "s15"
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+
+# Declared IDs and editable records
+
+```json
+{
+  "schema_version": "0.2",
+  "objects": {
+    "o_element": "unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+    "o_court": "majelis hakim",
+    "o_defendant": "tererdakwa",
+    "o_time": "hari Jumat tanggal 20 Januari 2017 sekitar pukul 12.30 WIB",
+    "o_location": "masjid Baiturrahman Desa Jati RT 03 RW 01 Kec Kab Sidoarjo",
+    "o_event_observation": "peristiwa pengamatan kotak amal oleh terdakwa",
+    "o_donation_box": "kotak amal",
+    "o_money": "uang di dalam kotak amal",
+    "o_shirt_pocket": "saku baju yang dipakai terdakwa",
+    "o_taking": "pengambilan uang oleh terdakwa",
+    "o_discovery_event": "peristiwa diketahui perbuatan terdakwa",
+    "o_search_event": "penggeledahan baju terdakwa",
+    "o_takmir_group": "takmir masjid Baiturrahman",
+    "o_amount": "Rp508.000",
+    "o_cash": "uang tunai sebesar Rp508.000"
+  },
+  "statement_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18"
+  ],
+  "group_ids": [
+    "g_facts"
+  ],
+  "editable_statement_or_group_ids": [
+    "s6"
+  ],
+  "editable_statement_ids": [
+    "s6"
+  ],
+  "editable_group_ids": [],
+  "allowed_addition_section_ids": [
+    "section_ad2"
+  ],
+  "sections": [
+    {
+      "id": "section_ad2",
+      "heading": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "statement_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s16",
+        "s17",
+        "s18"
+      ],
+      "group_ids": [
+        "g_facts"
+      ]
+    }
+  ]
+}
+```
+
+# Local validation errors
+
+```json
+[
+  {
+    "path": "$.sections[0].statements[5].spo[2]",
+    "code": "undeclared_reference",
+    "record_id": "s6",
+    "reference": "sepi",
+    "expected": "declared_id"
+  }
+]
+```

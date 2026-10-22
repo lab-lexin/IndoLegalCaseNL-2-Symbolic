@@ -47,6 +47,24 @@
       "independent_semantic_evaluation": false
     },
     {
+      "id": "seven-case-translation-v08",
+      "kind": "automatic_translation_only",
+      "path": "development/20261022-seven-case-translation-v08",
+      "review": "development/20261022-seven-case-translation-v08/review.md",
+      "scope": "original five substantive packets plus Ciamis 180/2014 and Sleman 399/2019",
+      "schema_version": "0.2",
+      "translator_prompt": "0.8",
+      "correction_prompt": "0.7",
+      "correction_response_contract": "reference_edits_v1",
+      "verbalizer_prompt": null,
+      "status": "all_seven_structurally_completed_with_meaning_errors",
+      "completed": 7,
+      "failed": 0,
+      "first_pass_valid": 2,
+      "valid_after_reference_correction": 5,
+      "independent_semantic_evaluation": false
+    },
+    {
       "id": "bondowoso-manual-verbalization",
       "kind": "source_free_verbalization_of_researcher_draft",
       "path": "manual/bondowoso/20261007T144617Z_bcf2d914",

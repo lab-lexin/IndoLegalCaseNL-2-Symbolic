@@ -1,0 +1,232 @@
+{
+  "add_objects": {},
+  "replace_statements": [
+    {
+      "id": "s5",
+      "spo": [
+        "o_pencurian_completed_condition",
+        "memerlukan",
+        null
+      ]
+    },
+    {
+      "id": "s6",
+      "spo": [
+        "o_goods_definition",
+        "cakupan",
+        null
+      ]
+    },
+    {
+      "id": "s7",
+      "spo": [
+        "o_goods_definition",
+        "mencakup_juga",
+        null
+      ]
+    },
+    {
+      "id": "s13",
+      "spo": [
+        "o_taking_event",
+        "pada_waktu",
+        null
+      ]
+    },
+    {
+      "id": "s18",
+      "spo": [
+        "o_taking_event",
+        "cara_pengambilan",
+        null
+      ]
+    },
+    {
+      "id": "s20",
+      "spo": [
+        "o_taking_event",
+        "tujuan_pengangkutan",
+        null
+      ]
+    },
+    {
+      "id": "s22",
+      "spo": [
+        "o_taking_event",
+        "maksud_pengambilan",
+        null
+      ]
+    },
+    {
+      "id": "s29",
+      "spo": [
+        "o_coconut_fruits",
+        "terdiri_dari",
+        null
+      ]
+    },
+    {
+      "id": "s36",
+      "spo": [
+        "o_sawah_land",
+        "harga_jual_beli",
+        null
+      ]
+    },
+    {
+      "id": "s51",
+      "spo": [
+        "o_saksi_ningsiati",
+        "menyatakan",
+        null
+      ]
+    },
+    {
+      "id": "s52",
+      "spo": [
+        "o_wahyuniati",
+        "menyatakan",
+        null
+      ]
+    },
+    {
+      "id": "s53",
+      "spo": [
+        "o_coconut_tree_group",
+        "umur_pohon_yang_diambil",
+        null
+      ]
+    },
+    {
+      "id": "s55",
+      "spo": [
+        "o_sukarno",
+        "memberikan_keterangan",
+        null
+      ]
+    },
+    {
+      "id": "s56",
+      "spo": [
+        "o_court",
+        "menilai_keterangan_terdakwa",
+        null
+      ]
+    },
+    {
+      "id": "s57",
+      "spo": [
+        "o_court",
+        "menilai_pohon_kelapa_menjadi",
+        null
+      ]
+    },
+    {
+      "id": "s58",
+      "spo": [
+        "o_court",
+        "menyimpulkan_pohon_yang_buahnya_diambil",
+        null
+      ]
+    },
+    {
+      "id": "s61",
+      "spo": [
+        "o_coconut_fruits",
+        "milik_dari",
+        null
+      ]
+    },
+    {
+      "id": "s62",
+      "spo": [
+        "o_pleidooi",
+        "menyatakan",
+        null
+      ]
+    },
+    {
+      "id": "s63",
+      "spo": [
+        "o_desa_administration",
+        "mencatat",
+        null
+      ]
+    },
+    {
+      "id": "s65",
+      "spo": [
+        "o_court",
+        "menilai_bukti_sertifikat",
+        null
+      ]
+    },
+    {
+      "id": "s67",
+      "spo": [
+        "o_element_3_relationship_issue",
+        "hubungan_antara",
+        null
+      ]
+    },
+    {
+      "id": "s68",
+      "spo": [
+        "o_defendant",
+        "berhubungan_dengan_saksi_jana",
+        null
+      ]
+    },
+    {
+      "id": "s69",
+      "spo": [
+        "o_uu_krt",
+        "mengatur_mengenai",
+        null
+      ]
+    },
+    {
+      "id": "s70",
+      "spo": [
+        "o_court",
+        "berpendapat",
+        null
+      ]
+    },
+    {
+      "id": "s71",
+      "spo": [
+        "o_gono_gini",
+        "status_kepemilikan",
+        null
+      ]
+    },
+    {
+      "id": "s73",
+      "spo": [
+        "o_court",
+        "tidak_sependapat_dengan",
+        null
+      ]
+    },
+    {
+      "id": "s74",
+      "spo": [
+        "o_court",
+        "menilai_perbuatan_masuk_dalam",
+        null
+      ]
+    },
+    {
+      "id": "s75",
+      "spo": [
+        "o_criminal_decision_04",
+        "tidak_mempengaruhi",
+        null
+      ]
+    }
+  ],
+  "replace_groups": [],
+  "add_statements": [],
+  "add_groups": []
+}

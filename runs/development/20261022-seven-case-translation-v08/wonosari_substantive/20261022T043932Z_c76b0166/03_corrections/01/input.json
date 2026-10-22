@@ -1,0 +1,631 @@
+{
+  "source": {
+    "passages": [
+      {
+        "id": "p216",
+        "text": "ad 2 unsur mengambil sesuatu barang"
+      },
+      {
+        "id": "p217",
+        "text": "menimbang bahwa memorie van toelichting mv t kuhp dijelaskan mengenai arti mengambil yakni memindahkan sesuatu dari tempat semula ke tempat lain dengan kata lain membawa sesuatu ke dalam kekuasaan pelaku secara nyata yang mengakibatkan barang berada diluar kekuasaan pemiliknya"
+      },
+      {
+        "id": "p218",
+        "text": "menimbang bahwa yang dimaksud dengan barang adalah segala sesuatu yang mempunyai nilai ekonomis dalam kehidupan masyarakat baik yang berwujud maupun tidak berwujud"
+      },
+      {
+        "id": "p219",
+        "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan terdakwa yang saling berhubungan dan bersesuaian satu sama lain terungkap fakta bahwa pada hari selasa tanggal 11 oktober 2016 sekira pukul 11 00 wib terdakwa mengambil 1 satu unit handphone merk oppo seri 5 warna putih silver dengan nomor imei 865804023214058 dari dalam rumah sdr medi widodo yang beralamat di dusun ngasem desa tepus kecamatan tepus kabupaten gunungkidul"
+      },
+      {
+        "id": "p220",
+        "text": "menimbang bahwa berdasarkan fakta tersebut majelis hakim berpendapat bahwa terdakwa telah mengambil barang berupa 1 satu unit handphone merk oppo seri 5 warna putih silver dengan nomor imei 865804023214058 dengan demikian unsur mengambil sesuatu barang ini telah terbukti secara sah dan meyakinkan menurut hukum telah terpenuhi dan terbukti"
+      },
+      {
+        "id": "p221",
+        "text": "ad 3 seluruhnya atau sebagian milik orang lain"
+      },
+      {
+        "id": "p222",
+        "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan keterangan terdakwa dipersidangan serta barang bukti yang saling bersesuaian dan berhubungan satu sama lain terungkap fakta bahwa pemilik 1 satu unit handphone merk oppo seri 5 warna putih silver dengan nomor imei 865804023214058 yang diambil oleh terdakwa dari dalam rumah sdr medi widodo adalah milik saksi medi widodo"
+      },
+      {
+        "id": "p223",
+        "text": "menimbang bahwa berdasarkan fakta tersebut diatas majelis hakim berpendapat bahwa barang bukti berupa 1 satu unit handphone merk oppo seri 5 warna putih silver dengan nomor imei 865804023214058 yang telahdiambil oleh terdakwa seluruhnya adalah milik medi widodo dengan demikian unsur seluruhnya atau sebagian milik orang lain telah terpenuhi dan terbukti"
+      },
+      {
+        "id": "p224",
+        "text": "ad 4 dengan maksud untuk dimiliki secara melawan hukum"
+      },
+      {
+        "id": "p225",
+        "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan keterangan terdakwa dipesidangan yang saling bersesuaian dan berhubungan satu sama lain terungkap fakta hukum bahwa terdakwa tanpa mendapatkan izin dari pemiliknya mengambil 1 satu unit handphone merk oppo seri 5 warna putih silver dengan nomor imei 865804023214058 dan telah menjulanya kepada orang lain seharga rp 1 200 000 00 satu juta dua ratus ribu rupiah"
+      },
+      {
+        "id": "p226",
+        "text": "menimbang bahwa berdasarkan fakta tersebut diatas majelis hakim berpendapat bahwa terdakwa terbukti telah mengambil satu unit handphone merk oppo r secara melawan hukun karena terdakwa mengambil handphone tersebut tanpa mendapatkan izin dari pemiliknya kemudian menjualnya dengan demikian unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi dan terbukti"
+      }
+    ],
+    "context": []
+  },
+  "previous_representation": {
+    "objects": {
+      "o_terdakwa": "terdakwa",
+      "o_handphone": "1 satu unit handphone merk oppo seri 5 warna putih silver dengan nomor imei 865804023214058",
+      "o_mvt": "memorie van toelichting mvt kuhp",
+      "o_pengambilan_def": "arti mengambil menurut mvt",
+      "o_barang_def": "arti barang dalam hukum",
+      "o_saksi_saksi": "saksi saksi",
+      "o_fakta_pengambilan": "fakta hukum pengambilan handphone",
+      "o_waktu_pengambilan": "hari selasa tanggal 11 oktober 2016 sekira pukul 11 00 wib",
+      "o_rumah_medi": "rumah sdr medi widodo",
+      "o_alamat_medi": "dusun ngasem desa tepus kecamatan tepus kabupaten gunungkidul",
+      "o_medi": "sdr medi widodo",
+      "o_unsur_2": "unsur mengambil sesuatu barang",
+      "o_majelis_hakim": "majelis hakim",
+      "o_barang_bukti": "barang bukti handphone",
+      "o_unsur_3": "unsur seluruhnya atau sebagian milik orang lain",
+      "o_penjualan_hp": "penjualan handphone kepada orang lain",
+      "o_harga_jual": "rp 1 200 000 00 satu juta dua ratus ribu rupiah",
+      "o_unsur_4": "unsur dengan maksud untuk dimiliki secara melawan hukum"
+    },
+    "sections": [
+      {
+        "id": "section_ad2",
+        "heading": "ad 2 unsur mengambil sesuatu barang",
+        "statements": [
+          {
+            "id": "s1",
+            "spo": [
+              "o_mvt",
+              "menjelaskan",
+              "o_pengambilan_def"
+            ]
+          },
+          {
+            "id": "s2",
+            "spo": [
+              "o_pengambilan_def",
+              "arti_mengambil_ialah",
+              "memindahkan sesuatu dari tempat semula ke tempat lain"
+            ]
+          },
+          {
+            "id": "s3",
+            "spo": [
+              "o_pengambilan_def",
+              "dengan_kata_lain",
+              "membawa sesuatu ke dalam kekuasaan pelaku secara nyata yang mengakibatkan barang berada diluar kekuasaan pemiliknya"
+            ]
+          },
+          {
+            "id": "s4",
+            "spo": [
+              "o_barang_def",
+              "arti_barang_ialah",
+              "segala sesuatu yang mempunyai nilai ekonomis dalam kehidupan masyarakat baik yang berwujud maupun tidak berwujud"
+            ]
+          },
+          {
+            "id": "s5",
+            "spo": [
+              "o_saksi_saksi",
+              "memberikan_keterangan_yang",
+              "saling_berhubungan_dan_bersesuaian_satu_sama_lain"
+            ]
+          },
+          {
+            "id": "s6",
+            "spo": [
+              "o_terdakwa",
+              "memberikan_keterangan_yang",
+              "saling_berhubungan_dan_bersesuaian_satu_sama_lain"
+            ]
+          },
+          {
+            "id": "s7",
+            "spo": [
+              "o_terdakwa",
+              "melakukan_pengambilan",
+              "o_fakta_pengambilan"
+            ]
+          },
+          {
+            "id": "s8",
+            "spo": [
+              "o_fakta_pengambilan",
+              "barang_yang_diambil",
+              "o_handphone"
+            ]
+          },
+          {
+            "id": "s9",
+            "spo": [
+              "o_handphone",
+              "berjumlah",
+              1
+            ]
+          },
+          {
+            "id": "s10",
+            "spo": [
+              "o_fakta_pengambilan",
+              "pada_waktu",
+              "o_waktu_pengambilan"
+            ]
+          },
+          {
+            "id": "s11",
+            "spo": [
+              "o_fakta_pengambilan",
+              "dari_dalam",
+              "o_rumah_medi"
+            ]
+          },
+          {
+            "id": "s12",
+            "spo": [
+              "o_rumah_medi",
+              "beralamat_di",
+              "o_alamat_medi"
+            ]
+          },
+          {
+            "id": "s13",
+            "spo": [
+              "o_rumah_medi",
+              "milik",
+              "o_medi"
+            ]
+          },
+          {
+            "id": "s14",
+            "spo": [
+              "g_fakta_saksi_terdakwa",
+              "berdasarkan",
+              "o_saksi_saksi"
+            ]
+          },
+          {
+            "id": "s15",
+            "spo": [
+              "g_fakta_saksi_terdakwa",
+              "berdasarkan",
+              "o_terdakwa"
+            ]
+          },
+          {
+            "id": "s16",
+            "spo": [
+              "s_fakta_terungkap",
+              "terungkap_fakta_bahwa",
+              "o_fakta_pengambilan"
+            ]
+          },
+          {
+            "id": "s17",
+            "spo": [
+              "s_fakta_terungkap",
+              "berdasarkan",
+              "g_fakta_saksi_terdakwa"
+            ]
+          },
+          {
+            "id": "s18",
+            "spo": [
+              "o_terdakwa",
+              "telah_mengambil",
+              "o_handphone"
+            ]
+          },
+          {
+            "id": "s19",
+            "spo": [
+              "s18",
+              "berdasarkan",
+              "o_fakta_pengambilan"
+            ]
+          },
+          {
+            "id": "s20",
+            "spo": [
+              "o_unsur_2",
+              "telah_terbukti_secara_sah_dan_meyakinkan_menurut_hukum_telah_terpenuhi_dan_terbukti",
+              null
+            ]
+          },
+          {
+            "id": "s21",
+            "spo": [
+              "o_unsur_2",
+              "dinyatakan_oleh",
+              "o_majelis_hakim"
+            ]
+          },
+          {
+            "id": "s22",
+            "spo": [
+              "o_unsur_2",
+              "berdasarkan",
+              "s18"
+            ]
+          }
+        ],
+        "groups": [
+          {
+            "id": "g_fakta_saksi_terdakwa",
+            "operator": "AND",
+            "members": [
+              "s5",
+              "s6"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "section_ad3",
+        "heading": "ad 3 seluruhnya atau sebagian milik orang lain",
+        "statements": [
+          {
+            "id": "s23",
+            "spo": [
+              "o_saksi_saksi",
+              "memberikan_keterangan_dipersidangan_yang",
+              "saling_bersesuaian_dan_berhubungan_satu_sama_lain"
+            ]
+          },
+          {
+            "id": "s24",
+            "spo": [
+              "o_terdakwa",
+              "memberikan_keterangan_dipersidangan_yang",
+              "saling_bersesuaian_dan_berhubungan_satu_sama_lain"
+            ]
+          },
+          {
+            "id": "s25",
+            "spo": [
+              "o_barang_bukti",
+              "bersesuaian_dan_berhubungan",
+              "o_saksi_saksi"
+            ]
+          },
+          {
+            "id": "s26",
+            "spo": [
+              "o_handphone",
+              "pemiliknya_adalah",
+              "o_medi"
+            ]
+          },
+          {
+            "id": "s27",
+            "spo": [
+              "s26",
+              "berdasarkan",
+              "g_sumber_fakta_ad3"
+            ]
+          },
+          {
+            "id": "s28",
+            "spo": [
+              "o_barang_bukti",
+              "seluruhnya_milik",
+              "o_medi"
+            ]
+          },
+          {
+            "id": "s29",
+            "spo": [
+              "o_barang_bukti",
+              "telah_diambil_oleh",
+              "o_terdakwa"
+            ]
+          },
+          {
+            "id": "s30",
+            "spo": [
+              "g_kepemilikan_fakta",
+              "berdasarkan",
+              "o_fakta_pengambilan"
+            ]
+          },
+          {
+            "id": "s31",
+            "spo": [
+              "o_unsur_3",
+              "telah_terpenuhi_dan_terbukti",
+              null
+            ]
+          },
+          {
+            "id": "s32",
+            "spo": [
+              "o_unsur_3",
+              "dinyatakan_oleh",
+              "o_majelis_hakim"
+            ]
+          },
+          {
+            "id": "s33",
+            "spo": [
+              "o_unsur_3",
+              "berdasarkan",
+              "g_kepemilikan_fakta"
+            ]
+          }
+        ],
+        "groups": [
+          {
+            "id": "g_sumber_fakta_ad3",
+            "operator": "AND",
+            "members": [
+              "s23",
+              "s24",
+              "s25"
+            ]
+          },
+          {
+            "id": "g_kepemilikan_fakta",
+            "operator": "AND",
+            "members": [
+              "s28",
+              "s29"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "section_ad4",
+        "heading": "ad 4 dengan maksud untuk dimiliki secara melawan hukum",
+        "statements": [
+          {
+            "id": "s34",
+            "spo": [
+              "o_saksi_saksi",
+              "memberikan_keterangan_dipesidangan_yang",
+              "saling_bersesuaian_dan_berhubungan_satu_sama_lain"
+            ]
+          },
+          {
+            "id": "s35",
+            "spo": [
+              "o_terdakwa",
+              "memberikan_keterangan_dipesidangan_yang",
+              "saling_bersesuaian_dan_berhubungan_satu_sama_lain"
+            ]
+          },
+          {
+            "id": "s36",
+            "spo": [
+              "o_terdakwa",
+              "tanpa_mendapatkan_izin_dari",
+              "o_medi"
+            ]
+          },
+          {
+            "id": "s37",
+            "spo": [
+              "o_terdakwa",
+              "mengambil",
+              "o_handphone"
+            ]
+          },
+          {
+            "id": "s38",
+            "spo": [
+              "o_terdakwa",
+              "melakukan_penjualan",
+              "o_penjualan_hp"
+            ]
+          },
+          {
+            "id": "s39",
+            "spo": [
+              "o_penjualan_hp",
+              "barang_yang_dijual",
+              "o_handphone"
+            ]
+          },
+          {
+            "id": "s40",
+            "spo": [
+              "o_penjualan_hp",
+              "seharga",
+              "o_harga_jual"
+            ]
+          },
+          {
+            "id": "s41",
+            "spo": [
+              "g_fakta_hukum_ad4",
+              "berdasarkan",
+              "o_saksi_saksi"
+            ]
+          },
+          {
+            "id": "s42",
+            "spo": [
+              "g_fakta_hukum_ad4",
+              "berdasarkan",
+              "o_terdakwa"
+            ]
+          },
+          {
+            "id": "s43",
+            "spo": [
+              "o_terdakwa",
+              "terbukti_telah_mengambil",
+              "o_handphone"
+            ]
+          },
+          {
+            "id": "s44",
+            "spo": [
+              "o_terdakwa",
+              "mengambil_secara",
+              "melawan_hukum"
+            ]
+          },
+          {
+            "id": "s45",
+            "spo": [
+              "o_terdakwa",
+              "mengambil_tanpa_mendapatkan_izin_dari",
+              "o_medi"
+            ]
+          },
+          {
+            "id": "s46",
+            "spo": [
+              "o_terdakwa",
+              "kemudian_menjual",
+              "o_handphone"
+            ]
+          },
+          {
+            "id": "s47",
+            "spo": [
+              "o_unsur_4",
+              "telah_terpenuhi_dan_terbukti",
+              null
+            ]
+          },
+          {
+            "id": "s48",
+            "spo": [
+              "o_unsur_4",
+              "dinyatakan_oleh",
+              "o_majelis_hakim"
+            ]
+          },
+          {
+            "id": "s49",
+            "spo": [
+              "o_unsur_4",
+              "berdasarkan",
+              "g_penilaian_ad4"
+            ]
+          }
+        ],
+        "groups": [
+          {
+            "id": "g_fakta_hukum_ad4",
+            "operator": "AND",
+            "members": [
+              "s34",
+              "s35"
+            ]
+          },
+          {
+            "id": "g_penilaian_ad4",
+            "operator": "AND",
+            "members": [
+              "s43",
+              "s44",
+              "s45",
+              "s46"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "valid": false,
+    "schema_version": "0.2",
+    "errors": [
+      {
+        "path": "$.sections[0].statements[1].spo[2]",
+        "code": "undeclared_reference",
+        "record_id": "s2",
+        "reference": "memindahkan sesuatu dari tempat semula ke tempat lain",
+        "expected": "declared_id"
+      },
+      {
+        "path": "$.sections[0].statements[2].spo[2]",
+        "code": "undeclared_reference",
+        "record_id": "s3",
+        "reference": "membawa sesuatu ke dalam kekuasaan pelaku secara nyata yang mengakibatkan barang berada diluar kekuasaan pemiliknya",
+        "expected": "declared_id"
+      },
+      {
+        "path": "$.sections[0].statements[3].spo[2]",
+        "code": "undeclared_reference",
+        "record_id": "s4",
+        "reference": "segala sesuatu yang mempunyai nilai ekonomis dalam kehidupan masyarakat baik yang berwujud maupun tidak berwujud",
+        "expected": "declared_id"
+      },
+      {
+        "path": "$.sections[0].statements[4].spo[2]",
+        "code": "undeclared_reference",
+        "record_id": "s5",
+        "reference": "saling_berhubungan_dan_bersesuaian_satu_sama_lain",
+        "expected": "declared_id"
+      },
+      {
+        "path": "$.sections[0].statements[5].spo[2]",
+        "code": "undeclared_reference",
+        "record_id": "s6",
+        "reference": "saling_berhubungan_dan_bersesuaian_satu_sama_lain",
+        "expected": "declared_id"
+      },
+      {
+        "path": "$.sections[0].statements[15].spo[0]",
+        "code": "undeclared_reference",
+        "record_id": "s16",
+        "reference": "s_fakta_terungkap",
+        "expected": "declared_id"
+      },
+      {
+        "path": "$.sections[0].statements[16].spo[0]",
+        "code": "undeclared_reference",
+        "record_id": "s17",
+        "reference": "s_fakta_terungkap",
+        "expected": "declared_id"
+      },
+      {
+        "path": "$.sections[1].statements[0].spo[2]",
+        "code": "undeclared_reference",
+        "record_id": "s23",
+        "reference": "saling_bersesuaian_dan_berhubungan_satu_sama_lain",
+        "expected": "declared_id"
+      },
+      {
+        "path": "$.sections[1].statements[1].spo[2]",
+        "code": "undeclared_reference",
+        "record_id": "s24",
+        "reference": "saling_bersesuaian_dan_berhubungan_satu_sama_lain",
+        "expected": "declared_id"
+      },
+      {
+        "path": "$.sections[2].statements[0].spo[2]",
+        "code": "undeclared_reference",
+        "record_id": "s34",
+        "reference": "saling_bersesuaian_dan_berhubungan_satu_sama_lain",
+        "expected": "declared_id"
+      },
+      {
+        "path": "$.sections[2].statements[1].spo[2]",
+        "code": "undeclared_reference",
+        "record_id": "s35",
+        "reference": "saling_bersesuaian_dan_berhubungan_satu_sama_lain",
+        "expected": "declared_id"
+      },
+      {
+        "path": "$.sections[2].statements[10].spo[2]",
+        "code": "undeclared_reference",
+        "record_id": "s44",
+        "reference": "melawan_hukum",
+        "expected": "declared_id"
+      }
+    ],
+    "counts": {
+      "objects": 18,
+      "statements": 49,
+      "groups": 5,
+      "sections": 3
+    },
+    "meaning_assessed": false
+  }
+}

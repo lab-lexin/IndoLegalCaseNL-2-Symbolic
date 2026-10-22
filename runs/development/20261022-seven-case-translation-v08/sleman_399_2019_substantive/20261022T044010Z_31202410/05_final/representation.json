@@ -1,0 +1,473 @@
+{
+  "objects": {
+    "o_court": "majelis hakim",
+    "o_defendants": "para terdakwa",
+    "o_rode": "terdakwa rode arni sinaga",
+    "o_jefri": "terdakwa jefri anggara",
+    "o_nika": "terdakwa nika zuliana",
+    "o_marsudi": "terdakwa marsudi",
+    "o_wiradinata": "terdakwa wiradinata syahputra",
+    "o_power_tech": "perusahaan power tech",
+    "o_sleman_city_hall": "sleman city hall",
+    "o_rianita": "saksi rianita munthe",
+    "o_joko": "saksi joko sugiarto",
+    "o_dian": "saksi dian novita sari",
+    "o_parjiman": "saksi parjiman",
+    "o_muh_januri": "saksi muh januri",
+    "o_rukmini": "saksi rukmini",
+    "o_soniatun": "saksi soniatun",
+    "o_b_juli": "saksi b juli wulandari",
+    "o_exhibition_event": "event perusahaan power tech di sleman city hall",
+    "o_element_2": "unsur dengan maksud untuk menguntungkan diri sendiri atau orang lain secara melawan hukum dengan memakai nama palsu atau martabat palsu dengan tipu muslihat ataupun rangkaian kebohongan menggerakkan orang lain untuk menyerahkan barang sesuatu kepadanya atau supaya memberi hutang rnaupun menghapuskan piutang",
+    "o_element_3": "unsur yang melakukan yang menyuruh melakukan dan yang turut serta melakukan perbuatan",
+    "o_element_4": "unsur perbarengan beberapa perbuatan yang harus dipandang sebagai perbuatan yang berdiri sendiri sehingga merupakan beberapa kejahatan",
+    "o_sudarto": "sudarto",
+    "o_van_bemmelen": "prof van bemmelen",
+    "o_van_hattum": "prof van hattum",
+    "o_r_soesilo": "r soesilo",
+    "o_marketing": "marketing",
+    "o_date_range_1": "2 mei 2019 sampai dengan tanggal 31 mei 2019",
+    "o_date_24_may": "24 mei 2019",
+    "o_sikap_batin": "sikap batin terdakwa",
+    "o_sifat_kesengajaan": "sifat kesengajaan",
+    "o_kesengajaan_maksud": "kesengajaan sebagai maksud",
+    "o_unsur_menguntungkan": "unsur menguntungkan diri sendiri atau orang lain",
+    "o_sifat_melawan_hukum": "sifat melawan hukum",
+    "o_alternatif": "alternatif",
+    "o_kupon_vvip": "kupon vvip",
+    "o_juicer": "juicer",
+    "o_air_fryer_becak": "air fryer merk becak",
+    "o_air_fryer": "air fryer",
+    "o_kebutuhan_sehari_hari": "kebutuhan sehari hari",
+    "o_penyertaan": "dilakukannya perbuatan dengan penyertaan",
+    "o_turut_melakukan": "turut melakukan",
+    "o_gabungan_pidana": "gabungan beberapa tindak pidana",
+    "o_date_17_may": "17 mei 2019",
+    "o_date_20_may": "20 mei 2019",
+    "o_date_22_may": "22 mei 2019",
+    "o_date_26_may": "26 mei 2019"
+  },
+  "sections": [
+    {
+      "id": "sec_ad_2",
+      "heading": "ad 2 unsur dengan maksud menguntungkan diri sendiri secara melawan hukum dan menggerakkan penyerahan barang",
+      "statements": [
+        {
+          "id": "s1",
+          "spo": [
+            "o_defendants",
+            "bekerja_pada",
+            "o_power_tech"
+          ]
+        },
+        {
+          "id": "s2",
+          "spo": [
+            "o_defendants",
+            "peran",
+            "o_marketing"
+          ]
+        },
+        {
+          "id": "s3",
+          "spo": [
+            "o_power_tech",
+            "mengadakan_stand_di",
+            "o_sleman_city_hall"
+          ]
+        },
+        {
+          "id": "s4",
+          "spo": [
+            "o_rode",
+            "bergabung_sebagai_sales_pada",
+            "o_exhibition_event"
+          ]
+        },
+        {
+          "id": "s5",
+          "spo": [
+            "o_rode",
+            "bergabung_mulai_tanggal",
+            "o_date_range_1"
+          ]
+        },
+        {
+          "id": "s6",
+          "spo": [
+            "o_jefri",
+            "bergabung_sebagai_sales_pada",
+            "o_exhibition_event"
+          ]
+        },
+        {
+          "id": "s7",
+          "spo": [
+            "o_jefri",
+            "bergabung_mulai_tanggal",
+            "o_date_range_1"
+          ]
+        },
+        {
+          "id": "s8",
+          "spo": [
+            "o_nika",
+            "bergabung_sebagai_sales_pada",
+            "o_exhibition_event"
+          ]
+        },
+        {
+          "id": "s9",
+          "spo": [
+            "o_nika",
+            "bergabung_mulai_tanggal",
+            "o_date_range_1"
+          ]
+        },
+        {
+          "id": "s10",
+          "spo": [
+            "o_marsudi",
+            "bergabung_sebagai_sales_pada",
+            "o_exhibition_event"
+          ]
+        },
+        {
+          "id": "s11",
+          "spo": [
+            "o_marsudi",
+            "bergabung_mulai_tanggal",
+            "o_date_range_1"
+          ]
+        },
+        {
+          "id": "s12",
+          "spo": [
+            "o_wiradinata",
+            "bergabung_sebagai_sales_pada",
+            "o_exhibition_event"
+          ]
+        },
+        {
+          "id": "s13",
+          "spo": [
+            "o_wiradinata",
+            "mulai_bergabung_pada_tanggal",
+            "o_date_24_may"
+          ]
+        },
+        {
+          "id": "s14",
+          "spo": [
+            "o_element_2",
+            "merupakan_unsur_subjektif_yang_melekat_pada",
+            "o_sikap_batin"
+          ]
+        },
+        {
+          "id": "s15",
+          "spo": [
+            "o_element_2",
+            "mengandung_arti",
+            "o_sifat_kesengajaan"
+          ]
+        },
+        {
+          "id": "s16",
+          "spo": [
+            "o_element_2",
+            "corak_kesengajaan",
+            "o_kesengajaan_maksud"
+          ]
+        },
+        {
+          "id": "s17",
+          "spo": [
+            "o_sudarto",
+            "berpendapat_tentang",
+            "o_unsur_menguntungkan"
+          ]
+        },
+        {
+          "id": "s18",
+          "spo": [
+            "o_van_bemmelen",
+            "berpendapat_tentang",
+            "o_sifat_melawan_hukum"
+          ]
+        },
+        {
+          "id": "s19",
+          "spo": [
+            "o_van_hattum",
+            "berpendapat_tentang",
+            "o_sifat_melawan_hukum"
+          ]
+        },
+        {
+          "id": "s20",
+          "spo": [
+            "o_element_2",
+            "bersifat",
+            "o_alternatif"
+          ]
+        },
+        {
+          "id": "s21",
+          "spo": [
+            "o_dian",
+            "mendapatkan",
+            "o_kupon_vvip"
+          ]
+        },
+        {
+          "id": "s22",
+          "spo": [
+            "o_dian",
+            "membeli_produk",
+            "o_juicer"
+          ]
+        },
+        {
+          "id": "s23",
+          "spo": [
+            "o_parjiman",
+            "membeli_produk",
+            "o_air_fryer_becak"
+          ]
+        },
+        {
+          "id": "s24",
+          "spo": [
+            "o_muh_januri",
+            "membeli_produk",
+            "o_juicer"
+          ]
+        },
+        {
+          "id": "s25",
+          "spo": [
+            "o_soniatun",
+            "membeli_produk",
+            "o_power_tech"
+          ]
+        },
+        {
+          "id": "s26",
+          "spo": [
+            "o_b_juli",
+            "membeli_produk",
+            "o_air_fryer"
+          ]
+        },
+        {
+          "id": "s27",
+          "spo": [
+            "o_defendants",
+            "menerima_bonus_dari_pameran_dan_digunakan_untuk",
+            "o_kebutuhan_sehari_hari"
+          ]
+        },
+        {
+          "id": "s28",
+          "spo": [
+            "o_element_2",
+            "telah_terpenuhi",
+            null
+          ]
+        },
+        {
+          "id": "s29",
+          "spo": [
+            "s28",
+            "dinyatakan_oleh",
+            "o_court"
+          ]
+        }
+      ],
+      "groups": []
+    },
+    {
+      "id": "sec_ad_3",
+      "heading": "ad 3 yang melakukan yang menyuruh melakukan dan yang turut serta melakukan perbuatan",
+      "statements": [
+        {
+          "id": "s30",
+          "spo": [
+            "o_element_3",
+            "menunjuk_kepada",
+            "o_penyertaan"
+          ]
+        },
+        {
+          "id": "s31",
+          "spo": [
+            "o_r_soesilo",
+            "berpendapat_tentang",
+            "o_turut_melakukan"
+          ]
+        },
+        {
+          "id": "s32",
+          "spo": [
+            "o_element_3",
+            "bersifat",
+            "o_alternatif"
+          ]
+        },
+        {
+          "id": "s33",
+          "spo": [
+            "o_rianita",
+            "memberikan_pengarahan_kepada",
+            "o_defendants"
+          ]
+        },
+        {
+          "id": "s34",
+          "spo": [
+            "o_joko",
+            "memberikan_pengarahan_kepada",
+            "o_defendants"
+          ]
+        },
+        {
+          "id": "s35",
+          "spo": [
+            "o_rode",
+            "berhasil_mendapatkan_konsumen_sebanyak",
+            3
+          ]
+        },
+        {
+          "id": "s36",
+          "spo": [
+            "o_nika",
+            "berhasil_mendapatkan_konsumen_sebanyak",
+            2
+          ]
+        },
+        {
+          "id": "s37",
+          "spo": [
+            "o_wiradinata",
+            "berhasil_mendapatkan_konsumen_sebanyak",
+            3
+          ]
+        },
+        {
+          "id": "s38",
+          "spo": [
+            "o_marsudi",
+            "berhasil_mendapatkan_konsumen_sebanyak",
+            3
+          ]
+        },
+        {
+          "id": "s39",
+          "spo": [
+            "o_jefri",
+            "berhasil_mendapatkan_konsumen_sebanyak",
+            3
+          ]
+        },
+        {
+          "id": "s40",
+          "spo": [
+            "o_element_3",
+            "telah_terpenuhi",
+            null
+          ]
+        },
+        {
+          "id": "s41",
+          "spo": [
+            "s40",
+            "dinyatakan_oleh",
+            "o_court"
+          ]
+        }
+      ],
+      "groups": []
+    },
+    {
+      "id": "sec_ad_4",
+      "heading": "ad 4 hal perbarengan beberapa perbuatan yang harus dipandang sebagai perbuatan yang berdiri sendiri",
+      "statements": [
+        {
+          "id": "s42",
+          "spo": [
+            "o_element_4",
+            "mengatur_mengenai",
+            "o_gabungan_pidana"
+          ]
+        },
+        {
+          "id": "s43",
+          "spo": [
+            "o_dian",
+            "datang_berbelanja_pada",
+            "o_date_17_may"
+          ]
+        },
+        {
+          "id": "s44",
+          "spo": [
+            "o_parjiman",
+            "membeli_produk_pada",
+            "o_date_17_may"
+          ]
+        },
+        {
+          "id": "s45",
+          "spo": [
+            "o_muh_januri",
+            "membeli_produk_pada",
+            "o_date_20_may"
+          ]
+        },
+        {
+          "id": "s46",
+          "spo": [
+            "o_rukmini",
+            "membeli_produk_pada",
+            "o_date_22_may"
+          ]
+        },
+        {
+          "id": "s47",
+          "spo": [
+            "o_soniatun",
+            "membeli_produk_pada",
+            "o_date_26_may"
+          ]
+        },
+        {
+          "id": "s48",
+          "spo": [
+            "o_b_juli",
+            "membeli_produk_pada",
+            "o_date_26_may"
+          ]
+        },
+        {
+          "id": "s49",
+          "spo": [
+            "o_element_4",
+            "telah_terpenuhi",
+            null
+          ]
+        },
+        {
+          "id": "s50",
+          "spo": [
+            "s49",
+            "dinyatakan_oleh",
+            "o_court"
+          ]
+        }
+      ],
+      "groups": []
+    }
+  ]
+}

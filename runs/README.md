@@ -128,6 +128,13 @@ uses prompts 0.7/0.7/0.5 and the same v0.2 schema. All five cases completed; fou
 one correction. Scope reports passed, but some repairs erased content by replacing
 meaningful arguments with `null`. Its review separates that loss from structural success.
 
+The [2026-10-22 translation-only batch](development/20261022-seven-case-translation-v08/review.md)
+uses translator/correction 0.8/0.7 and adds Ciamis 180/2014 and Sleman 399/2019 to the
+original five substantive packets. All seven completed structurally: two first-pass,
+five after one repair. There are no reconstruction calls. Reviews record 40 erased
+targets, two damaging self-relations, and substantial omitted reasoning in Sleman.
+The frozen seven-case manifest and per-case reviews are inside that experiment.
+
 ## Historical layout migration
 
 The retained six runs now use the same stage layout as future runs. Requests, responses,

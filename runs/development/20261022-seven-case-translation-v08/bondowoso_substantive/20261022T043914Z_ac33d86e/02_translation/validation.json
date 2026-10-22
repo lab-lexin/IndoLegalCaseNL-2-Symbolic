@@ -1,0 +1,209 @@
+{
+  "valid": false,
+  "schema_version": "0.2",
+  "errors": [
+    {
+      "path": "$.sections[0].statements[4].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s5",
+      "reference": "perpindahan_tempat",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[0].statements[5].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s6",
+      "reference": "segala_sesuatu_yang_berwujud",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[0].statements[6].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s7",
+      "reference": "tidak_berwujud_dialirkan_di_kawat_atau_pipa",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[0].statements[12].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s13",
+      "reference": "senin_tanggal_26_maret_2012_sekitar_jam_08_30_wib",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[0].statements[17].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s18",
+      "reference": "memanjat_pohon_kelapa_lalu_menjatuhkan_ke_tanah",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[0].statements[19].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s20",
+      "reference": "dibawa_pulang_ke_rumah_terdakwa",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[0].statements[21].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s22",
+      "reference": "untuk_dijual_dan_membeli_obat_neneknya",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[0].statements[28].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s29",
+      "reference": "6_buah_kelapa_warna_hijau_dan_2_buah_kelapa_warna_merah",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[1].statements[6].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s36",
+      "reference": "rp_4_500_000",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[1].statements[21].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s51",
+      "reference": "ada_pohon_kelapa_sebagian_tapi_masih_kecil_saat_dijual_1995",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[1].statements[22].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s52",
+      "reference": "ada_pohon_kelapa_sebagian_tapi_masih_kecil_saat_dijual_1995",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[1].statements[23].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s53",
+      "reference": "7_tahun",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[1].statements[25].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s55",
+      "reference": "terkait_penggarapan_sawah",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[1].statements[26].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s56",
+      "reference": "tidak_mempunyai_kekuatan_nilai_pembuktian",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[1].statements[27].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s57",
+      "reference": "dua_bagian_umur_sebelum_1995_dan_tahun_2005",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[1].statements[28].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s58",
+      "reference": "ditanam_oleh_mulyadi_dan_saksi_jana",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[1].statements[31].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s61",
+      "reference": "mulyadi_alm_dan_saksi_jana",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[1].statements[32].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s62",
+      "reference": "shm_213_adalah_sertifikat_aspal",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[1].statements[33].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s63",
+      "reference": "sawah_atas_nama_p_niwati_letter_c_383",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[1].statements[35].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s65",
+      "reference": "sebagai_akte_otentik_alat_bukti_sempurna",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[1].statements[37].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s67",
+      "reference": "o_defendant_dan_saksi_jana",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[1].statements[38].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s68",
+      "reference": "sebagai_anak_tiri_dan_ibu_tiri",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[1].statements[39].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s69",
+      "reference": "lingkup_rumah_tangga_termasuk_anak_tiri",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[1].statements[40].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s70",
+      "reference": "terdakwa_dan_saksi_jana_bukanlah_orang_lain_melainkan_keluarga",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[1].statements[41].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s71",
+      "reference": "harta_yang_diperoleh_selama_perkawinan_mulyadi_dan_saksi_jana",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[1].statements[43].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s73",
+      "reference": "tuntutan_jpu_pencurian_biasa",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[1].statements[44].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s74",
+      "reference": "pencurian_dalam_lingkup_keluarga_pasal_367_ayat_2_kuhp",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[1].statements[45].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s75",
+      "reference": "putusan_perkara_ini",
+      "expected": "declared_id"
+    }
+  ],
+  "counts": {
+    "objects": 49,
+    "statements": 76,
+    "groups": 1,
+    "sections": 2
+  },
+  "meaning_assessed": false
+}
