@@ -1,188 +1,216 @@
-# IndoLaw preparation: start with the XML quality baseline
+# IndoLaw data preparation
 
-This folder holds the reusable dataset-preparation pipeline and its saved outputs.
-The first implemented stage profiles every supplied XML document. It preserves the
-source files and includes all criminal categories; later experiments choose their
-own cases and passages from that foundation.
+Prepare traceable judicial text for the NL → SR experiment. Read the original XML
+directly, preserve its text, and save an output for each preparation stage.
 
 ```text
-01 XML audit                  implemented
-        ↓
-Full-document preparation and cleaning
-        ↓
-Classification review and section identification
-        ↓
-Experiment selection, judgment-level splits, translation packets
+Original XML
+    ↓
+01 Inventory source conditions
+    ↓
+02 Locate article-analysis blocks and their unsur discussions
+    ↓
+Source study and extraction refinement              current development
+    ↓
+Review and select suitable passages
+    ↓
+Prepare translation packets and experimental splits later work
 ```
 
-The later stages are planned. This audit does not correct text, classify cases,
-repair section boundaries, select translation passages, or call a model.
+There is one current finder and one current configuration. Replace development
+outputs in place; do not retain a new folder for every intermediate attempt.
+The source corpus, audit baseline, and useful full-corpus discovery remain separate.
+Neither implemented preparation stage calls a model.
 
-## Run the first stage
+## What we have
 
-Python 3.10+ and its standard library are sufficient. Run from this project's root,
-passing the directory containing your preserved IndoLaw XML files:
+| Part | What it provides | Saved result |
+| --- | --- | --- |
+| XML audit | A per-file inventory of parseability, supplied metadata, section tags, text counts, and visible damage markers. No overall quality score. | [Baseline](outputs/01_xml_audit/20261020-baseline-v1/summary.json): 22,630 XML files parsed. |
+| Reasoning finder | Source locations for candidate article analyses, actual element discussions, and article mentions across all XML sections. | [Development overview](outputs/02_reasoning_index/development/review.md): 29 sources, 32 candidate blocks, 103 element spans. |
+| Earlier full-corpus discovery | A searchable inventory used to discover problems and select development sources. Its original rules have since been replaced. | [Discovery summary](outputs/02_reasoning_index/corpus_discovery/summary.json): 22,630 files, 20,272 with candidates. |
+| Separate fixed-rule review | Source-first comparison on seven additional files, without changing the finder. | [Review](outputs/02_reasoning_index/review/review.md): one whole source usable as-is, four partial, two missed. |
+| Random source study | Thirty original XMLs sampled independently of offence, tag flags and finder predictions; source observations explain the pipeline's design. | [Study](outputs/02_reasoning_index/source_study/review.md) and [single case table](outputs/02_reasoning_index/source_study/source_review.csv). |
+| Source review | Concrete improvements, unresolved cases, and the evidence needed to continue. | [Source findings](outputs/02_reasoning_index/source_review.md). |
+
+The current finder has not been run over the full corpus. The original 29 files
+were used to refine it; they are not a held-out benchmark. Their development tables combine
+the two latest saved batches without rerunning extraction. Their original run records
+and artifact hashes are embedded in `development/run.json`. No accuracy is inferred
+from processing success, candidate counts, or valid source coordinates.
+The separate seven-file review found recurring format failures, so automatic packet
+selection needs further refinement. The random 30-source study now provides broader
+structural evidence and a fixed-rule comparison. There are now 78 inspected development
+sources overall, including 12 additional candidates reviewed during manual packet
+preparation on 2026-10-22; none forms a held-out translation benchmark.
+
+## Follow the code
+
+| File | Responsibility |
+| --- | --- |
+| [scripts/audit_xml.py](scripts/audit_xml.py) | Read/hash XMLs, profile their conditions, and save the audit tables and summary. |
+| [scripts/reasoning_candidates.py](scripts/reasoning_candidates.py) | Read source text with exact coordinates; recognise articles, analysis introductions, headings, and endings. |
+| [scripts/index_reasoning.py](scripts/index_reasoning.py) | Verify inputs against the audit, run the finder, and write candidate tables and provenance. |
+| [scripts/inspect_reasoning.py](scripts/inspect_reasoning.py) | Draw a random sample from audited raw XML, exclude previously inspected sources, and prepare its source-review table. No finder predictions determine selection. |
+| [config/audit_v1.json](config/audit_v1.json) | Audit reference tags, metadata fields, and placeholder definitions. |
+| [config/reasoning.json](config/reasoning.json) | Current introduction, context, heading, and boundary patterns. |
+| [config/reasoning_development.json](config/reasoning_development.json) | All 78 inspected development source paths, with no expected answers or boundaries. |
+
+## How the finder works
+
+The finder searches the text of every XML section, including files that already have
+`pertimbangan_hukum`. Existing tags are recorded as evidence; they do not restrict
+the search. It locates article-analysis blocks directly, rather than reconstructing
+the entire legal-reasoning section first.
+
+1. **Read the source.** XML markup is masked for matching while original characters,
+   line/column positions, and section membership remain available.
+2. **Collect citations.** Recognise `pasal` plus its number, qualifiers such as `ayat`,
+   `ke`, and `huruf`, and an explicit statute such as KUHP or a numbered/year UU.
+   Citation text can wrap across lines. Missing or malformed details remain unresolved
+   or flagged; the code does not repair the law from outside knowledge.
+3. **Locate analysis introductions.** Combine judicial wording (`menimbang`,
+   `majelis`, `hakim`) with an element introduction (`unsur ... sebagai berikut`,
+   `unsur ... yaitu`, and observed abbreviated forms). Associate its stated legal
+   basis. Explicit selection wording narrows the basis to the chosen clause.
+   Marked continuations remain with the earlier analysis when compatible.
+4. **Find the ending.** Use an overall element conclusion, an explicit decision not
+   to examine remaining elements, a post-analysis transition, or a fallback at the
+   next analysis/document end. Fallbacks require review. Later defence reasoning
+   about elements can remain on the parent block.
+5. **Divide the actual element discussions.** Recognise `Ad 1`, `Ad II`, `unsur ke 2`,
+   written ordinals, and `tentang unsur`. Search by character position, so headings
+   may share one physical line. Reject recognised conclusion references as headings.
+   Unnumbered and combined discussions preserve their source form.
+
+For example, Bondowoso's source explicitly introduces Pasal 362, discusses unsur
+1–3, and states that subsequent elements need not be examined. The finder retains
+that structure even though the reasoning is stored under `riwayat_tuntutan`.
+
+One block can have a joint basis, such as `263 jo 55`. A citation occurring inside
+the discussion does not automatically become a separately examined article.
+No candidates means “not detected”; it does not establish absent judicial reasoning.
+
+## Read the finder outputs
+
+Each generated result folder contains:
+
+| File | What one row/record means |
+| --- | --- |
+| `cases.csv` | One source file, including failures and files without candidates. |
+| `reasoning_spans.csv` | One candidate analysis block, its candidate legal basis, boundaries, and review flags. |
+| `element_spans.csv` | One detected element discussion inside a parent analysis. |
+| `article_mentions.csv` | One citation occurrence: candidate basis, mention within analysis, or unclassified mention. |
+| `review.md` | Readable generated overview of the candidate locations. It is not a manual evaluation. |
+| `summary.json` | Totals, flags, candidate-basis counts, and supplied-category coverage. |
+| `run.json` | Processing status, settings, selections, source/code hashes, and provenance. |
+
+Join tables by `source_path` and local analysis/element IDs. CSVs use UTF-8 with BOM
+for Excel; structured cells contain JSON. Saved source inspections live under
+`inspection/`; the generated overview does not replace those source findings.
+
+## Run the current finder
+
+Python 3.10+ and the standard library are sufficient. Run from the project root:
+
+```powershell
+rtk proxy python -B -X utf8 data/indo-law-cleaned/scripts/index_reasoning.py --source-dir "C:\path\to\XML-corpus"
+```
+
+The default selection is all 78 inspected development files. Each file must match its audit
+byte hash. Results replace the generated files in `outputs/02_reasoning_index/development/`.
+An existing destination must identify itself as this reasoning-index stage; its
+directory is not recursively deleted. Source-review notes remain separate.
+
+Use `--manifest`, `--config`, `--audit-dir`, or `--output-dir` for explicit overrides.
+`--all-audited` instead selects every audited file and writes to `outputs/02_reasoning_index/corpus/`.
+That is a full-corpus processing run, not part of the cleanup or a final case selection.
+Its split remains unassigned. The earlier `corpus_discovery/` stays separate because
+it used older rules.
+
+## Source-first random development study
+
+`inspect_reasoning.py --source-dir "C:\path\to\XML-corpus"` draws 30 files without
+replacement from sorted audit paths, excluding the development manifest. It saves
+`selection.json` and a starter `source_review.csv` under `source_study/`. It uses no
+finder predictions, offence filters, or tag-condition filters. `--sample-size`,
+`--seed`, `--exclude-manifest`, and `--output-dir` are explicit overrides.
+
+The saved study was drawn from 22,594 files after excluding the original 36 sources.
+All 30 were kept, including one petikan. Source observations were saved before running
+the unchanged finder. The [study report](outputs/02_reasoning_index/source_study/review.md)
+connects those observations to code choices and records the current limitations.
+The expanded CSV contains the source evidence and subsequent finder comparison.
+
+Keep this selection fixed; the sampler refuses to replace an existing study. To rerun
+the finder on those same sources, use its saved selection with the normal indexer:
+
+```powershell
+rtk proxy python -B -X utf8 data/indo-law-cleaned/scripts/index_reasoning.py --source-dir "C:\path\to\XML-corpus" --manifest data/indo-law-cleaned/outputs/02_reasoning_index/source_study/selection.json --output-dir data/indo-law-cleaned/outputs/02_reasoning_index/source_study/finder
+```
+
+Source observations stay separate from replaceable generated finder files. The next
+random sample would exclude all 78 inspected sources. Changing the sampling pool or
+seed defines a new study, rather than silently changing the existing development set.
+
+## What justifies continuing?
+
+The source inspections show recurring, explicit article introductions and element
+headings that general rules can recover across different document styles. This
+supports developing a deterministic finder with visible review states. Known malformed
+headings, unresolved article links, repeated material, and imperfect endings remain
+documented in the [source findings](outputs/02_reasoning_index/source_review.md).
+
+The [separate source-first review](outputs/02_reasoning_index/review/review.md) now
+applies those criteria to seven additional files, with rules held fixed. It locates
+six of ten reference analyses at least partly, misses four, and emits two extra
+conclusion candidates. One whole source and two individual core analyses are usable
+as-is under the stated criteria. This targeted diagnostic sample does not estimate
+population accuracy; Codex-assisted judgments still need researcher confirmation.
+
+The random 30-file study supports searching across sections: 12 sources have reasoning
+outside the expected tag, three present tags include the disposition header, and 17
+sources have inline/wrapped discussion starts. It also identifies contextual start/end,
+heading attachment, and citation-grammar failures. Its [source-backed design table](outputs/02_reasoning_index/source_study/review.md)
+explains why the current components exist, rather than treating code behavior as its
+own justification. These are development findings, not held-out accuracy.
+
+The next step is focused general-format refinement before automatic packet selection.
+Complete manually reviewed passages can still support translation work. Finder rules
+were unchanged during both reviews. Final cohort selection, near-duplicate/source
+identity review, judgment-level splits, and packet export are not implemented here.
+The 15 manually prepared translation packets remain a separate development input;
+their preparation did not change finder rules or rerun the saved finder studies.
+
+## Audit baseline and interpretation
+
+The audit's `xml_quality.csv` has one row per source and `section_quality.csv` one row
+per direct XML child section. `summary.json` aggregates observations; `run.json`
+records settings and source/code fingerprints. Flags can overlap and are not rejection
+rules. An absent tag does not establish absent reasoning, and supplied classification
+is not independently verified.
+
+The saved baseline parsed 22,630 files. Two contain no document text; 12,008 contain
+an exact `_unk_` marker. `_unk_` is an unknown token introduced in the supplied corpus
+normalisation; the marker does not reveal the missing word. Counts use whitespace
+tokens, not model tokens. No automatic text correction is performed.
+
+To audit a separately supplied corpus:
 
 ```powershell
 rtk proxy python -B -X utf8 data/indo-law-cleaned/scripts/audit_xml.py --source-dir "C:\path\to\XML-corpus"
 ```
 
-The script finds `.xml` files recursively, with a case-insensitive extension check.
-It does not follow directory symlinks. Unreadable directories stop discovery visibly;
-unreadable files and XML parse failures each receive a document row. Eight readers
-process files concurrently by default; `--workers 1` reads sequentially. Progress is
-printed every 1,000 files and at completion.
+The audit keeps source bytes unchanged. Eight readers are used by default, source
+paths are ordered deterministically, and results go to a new audit directory.
+`--workers`, `--config`, and `--output-dir` are explicit overrides. Existing audit
+directories are refused. No audit rerun or automated tests were performed in this cleanup.
 
-Outputs default to `outputs/01_xml_audit/<UTC-run-id>/` inside this folder. An optional
-`--output-dir` selects a new directory explicitly. Existing directories are refused,
-and outputs must be outside the source corpus. `--config` selects a different rules
-file; the default is [config/audit_v1.json](config/audit_v1.json).
+## Source documentation
 
-## Follow the code
-
-[scripts/audit_xml.py](scripts/audit_xml.py) keeps the stage in one standalone script:
-
-| Function | Responsibility |
-| --- | --- |
-| `load_rules()` | Read and validate the versioned reference tags, fields, and placeholders. |
-| `discover_xml()` | Build a stable inventory sorted by relative source path. |
-| `audit_xml()` | Read/hash one source, parse its XML, and measure metadata, sections, and text. |
-| `record_duplicates()` | Annotate all members of identical-file and repeated-case-ID groups. |
-| `build_summary()` | Aggregate measured rows without introducing an overall quality score. |
-| `main()` | Run the stages, save reports, and record execution status and provenance. |
-
-## Read the outputs
-
-| File | Unit and purpose |
-| --- | --- |
-| `xml_quality.csv` | One row per discovered XML file, including read/parse failures. |
-| `section_quality.csv` | One row per direct child element of a parsed root, in source order. |
-| `summary.json` | Corpus totals, flag percentages, metadata distributions, section statistics, and duplicate counts. |
-| `run.json` | Completion status, configuration, source fingerprint, script hash/version, Python/parser versions, and runtime information. |
-
-Both CSVs use UTF-8 with BOM for Excel. `source_path` is a relative path and joins the
-two CSVs; the supplied case ID need not exist or be unique. Arrays and objects inside
-CSV cells are JSON. An empty cell means unavailable; a measured zero remains `0`.
-For list columns, `[]` means assessed with no matching issue.
-
-Only `run.json` with `status: completed` identifies a complete audit. Individual
-unreadable or malformed XML files do not make the audit itself fail: their error rows
-are part of its result. Interrupted/failed runs retain available partial outputs;
-start a fresh run directory to rerun. Automatic resume is not implemented.
-
-## First saved baseline
-
-The [2026-10-20 baseline](outputs/01_xml_audit/20261020-baseline-v1/run.json)
-completed over the supplied corpus using protocol `xml-quality-v1`:
-
-| Observation | Files |
-| --- | ---: |
-| Audited and successfully parsed | 22,630 |
-| At least one reference section tag absent | 16,453 |
-| Contains an exact `_unk_` token | 12,008 |
-| Unknown `sub_klasifikasi` value | 2,067 |
-| Empty document text | 2 |
-| Absent or blank configured metadata attributes | 0 |
-| Identical-file groups / repeated-case-ID groups | 0 / 0 |
-
-Start with [xml_quality.csv](outputs/01_xml_audit/20261020-baseline-v1/xml_quality.csv)
-and [section_quality.csv](outputs/01_xml_audit/20261020-baseline-v1/section_quality.csv).
-The [summary](outputs/01_xml_audit/20261020-baseline-v1/summary.json) contains the full
-distributions and denominators. Flagged conditions overlap and are not rejection rules.
-An absent section tag does not establish absent reasoning; a supplied category may
-still be incorrect.
-
-During development, the five included source snapshots were audited with eight and
-one reader. Their document CSV, section CSV, and summary were byte-identical. Those
-temporary output folders were removed after verification; the retained output is
-the full-corpus baseline above.
-
-`_unk_` means an unknown token in the supplied corpus. The original IndoLaw
-normalization process replaced tokens it could not normalize with this marker
-(Nuranti et al., Section 4.2.2). For example, Wonosari's XML contains
-`ukura n 18 _unk_ cmx 5 cm`. The marker does not reveal which original characters or
-word were lost. The audit counts it as supplied; recovering the missing content
-would require supporting source evidence, such as the original court PDF.
-
-## Measurement definitions: protocol `xml-quality-v1`
-
-The configuration is a reference profile of the supplied IndoLaw format, not a legal
-rule or formal XML schema. No file is excluded for missing a reference tag or field.
-
-| Measurement | Definition |
-| --- | --- |
-| `source_sha256` | SHA-256 of the file's exact bytes, before parsing. Available even after a parse failure. |
-| `audit_status` | `parsed`, `read_error`, or `parse_error`; successful parsing does not establish content accuracy. |
-| `meta_*` | Supplied root-attribute values, without correction. Unexpected attributes remain in `extra_metadata`. |
-| `missing_metadata` | Configured attributes absent from the root. |
-| `blank_metadata` | Present attributes whose values are empty after whitespace trimming. |
-| `unknown_metadata` | Present values matching a configured placeholder after trimming/case folding. Distinct from absent/blank values. Numeric `0` is not an unknown placeholder. |
-| `section_count` | Number of direct child elements, including repeated or unexpected tags. |
-| `distinct_section_count` | Number of distinct direct-child tag names. |
-| `missing_expected_sections` | Configured tag names absent from the direct children. This measures annotation availability, not missing judicial content. |
-| `empty_sections` | Direct children with empty/whitespace-only text; listed as `index:tag`. |
-| `repeated_section_tags` | Names occurring in more than one direct child; all occurrences remain in the section CSV. |
-| `section_index` / `tag_occurrence` | One-based original child position / occurrence number for that tag. |
-| `nested_element_count` | Descendant elements beneath a direct child. XML text nodes are concatenated in order within each section. |
-| `unsectioned_text_char_count` | Non-padding text directly beneath the root, outside its direct-child elements. |
-| `text_char_count` | Unicode character count after trimming outer whitespace. Section text is concatenated XML text; document text joins root text, section text, and child tails with newlines to preserve section separation. No cleaned text is exported. |
-| `token_count` | Count from Python `str.split()`: whitespace-delimited tokens, not model tokens. |
-| `unk_count` | Number of whitespace-delimited tokens exactly equal to the configured `_unk_` marker. Substrings are not counted. |
-| `unk_per_1000_tokens` | `1000 × unk_count / token_count`, rounded to six decimals; unavailable when token count is zero. The corpus rate uses summed counts, not a mean of document rates. |
-| `replacement_char_count` | Occurrences of Unicode U+FFFD in parsed text. XML encoding failures instead appear as parse errors. |
-| `filename_id_match` | Whether the filename stem equals the whitespace-trimmed supplied ID, case-sensitively; unavailable for absent, blank, or placeholder IDs. |
-| `duplicate_file_count` | Number of discovered files with the same byte hash, including this file. `1` means no identical peer; unavailable after a read failure. |
-| `duplicate_case_id_count` | Number of parsed files with the same non-placeholder, trimmed ID, including this file. Byte contents may differ. |
-| `flags` | Names of detected conditions, including text markers, metadata gaps, structural differences, and duplicate membership. They are review indicators, not a severity score. |
-
-Unassessed fields stay unavailable after a read/parse failure. Namespace-qualified
-names are preserved and compared exactly; unusual XML structure is flagged rather
-than silently normalized. Category distributions retain supplied values, including
-blank and placeholder values; correctness is not inferred from their presence.
-
-Summary denominators are explicit. Flag percentages use all discovered files;
-metadata and section measurements use successfully parsed files. Duplicate summaries
-report groups, all files in those groups, and excess files beyond one per group.
-Identical bytes and repeated IDs are separate diagnostics. Near-duplicate judgments
-remain a later concern before experimental splitting.
-
-## Reproduce and interpret a result
-
-The source fingerprint hashes the sorted sequence of relative-path / byte-hash pairs
-as UTF-8 JSON lines, with `null` for an unreadable file. `run.json` and `summary.json`
-mark whether every source byte hash was available. Moving an unchanged corpus to a
-different directory does not alter its fingerprint; renaming a file does.
-
-For the same relative paths, source bytes, script, configuration, and Python/XML
-parser environment, the two CSVs and `summary.json` should reproduce byte for byte,
-including across reader counts. `run.json` intentionally records execution-specific
-paths, timestamps, reader count, and duration. It also embeds the full configuration
-and its exact-byte hash. The script hash identifies local edits even before a commit.
-
-A short methods description is: **We deterministically profiled the preserved IndoLaw
-XML corpus for parseability, metadata completeness, section annotation availability,
-observable text-damage markers, and exact duplication. We retained per-document and
-per-section measurements with source and processing fingerprints.**
-
-These measurements do not establish semantic fidelity, correct section boundaries,
-or correct offence labels. Joined words and unfinished sentences need later text
-review; absence of `_unk_` does not imply correct text. A noisy document may contain
-a useful reasoning passage, so later selection should consult section-level evidence.
-
-The same audit can later be run on a cleaned XML derivative with the same rules.
-Lower marker counts alone do not establish successful cleaning; changes must still
-preserve the original meaning. The five existing manually prepared translation packets
-remain a separate development input until an explicit integration step is designed.
-
-## References
-
-- Nuranti, E. Q., Yulianti, E., and Husin, H. S. (2022). *Predicting the Category
-  and the Length of Punishment in Indonesian Courts Based on Previous Court Decision
-  Documents*. Computers, 11(6), 88. [doi:10.3390/computers11060088](https://doi.org/10.3390/computers11060088).
-  Sections 4.2.2–4.2.3 describe unknown-token normalization and document annotation.
-- The authors' [IndoLaw repository](https://github.com/ir-nlp-csui/indo-law) documents
-  the source XML format and its eleven reference section names.
-- Gebru, T., et al. (2021). *Datasheets for Datasets*. Communications of the ACM,
-  64(12), 86–92. [doi:10.1145/3458723](https://doi.org/10.1145/3458723).
-  Its composition and preprocessing questions motivate transparent documentation;
-  the particular automated measurements here are this project's design.
+Nuranti, E. Q., Yulianti, E., and Husin, H. S. (2022). *Predicting the Category and
+the Length of Punishment in Indonesian Courts Based on Previous Court Decision
+Documents*. Computers, 11(6), 88. [DOI](https://doi.org/10.3390/computers11060088).
+Sections 4.2.2–4.2.3 discuss source normalisation and annotation. The authors'
+[IndoLaw repository](https://github.com/ir-nlp-csui/indo-law) documents the XML format.
+The particular audit measurements and finder rules are this project's design.
