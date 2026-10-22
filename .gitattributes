@@ -1,3 +1,6 @@
 # Preserve the recorded hashes of this development batch on every checkout.
 runs/development/20261020-five-case-events-v07/** -text whitespace=cr-at-eol
 runs/development/20261020-restricted-edits-v07/** -text whitespace=cr-at-eol
+# Preserve saved artifact hashes across Windows and Unix checkouts.
+data/indo-law-cleaned/outputs/02_reasoning_index/** -text whitespace=cr-at-eol
+data/indo-law-cleaned/outputs/02_reasoning_index/corpus_discovery/article_mentions.csv filter=lfs diff=lfs merge=lfs -text

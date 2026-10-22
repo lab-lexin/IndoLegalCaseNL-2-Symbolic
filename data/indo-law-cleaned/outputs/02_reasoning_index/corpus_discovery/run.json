@@ -1,0 +1,42 @@
+{
+  "audit_csv_sha256": "6dc294fb023221d89f0d186377350d67eb0ed9f4563f6600a0312f0211ab9a91",
+  "audit_source_manifest_sha256": "3b125c37620b1ca8b5b768af66016e861357b4ed97eebbea92ada47c996bfaa0",
+  "code_sha256": {
+    "audit_xml.py": "9d6a90a7be82d33fd34a2cd3f9f13d6dc0592d376868033f99e447b2fc175745",
+    "index_reasoning.py": "3286208b8c933ae54e6cb17b1b5c1c567d534f10109c43697e8d6c7cc7259cb9",
+    "reasoning_candidates.py": "67474d575f70ce589e66e54f74a8c1cfd900cdf305ab58a78d44d2bcaf063397"
+  },
+  "configuration": {
+    "conclusion_cue_pattern": "terpenuhi|memenuhi|terbukti|berkesimpulan|bersesuaian",
+    "conclusion_pattern": "(?:semua|seluruh)\\s+unsur(?:[\\s-]+unsur)?",
+    "element_heading_pattern": "(?<!\\w)a\\s*d\\s*\\.?\\s*(?P<ad_number>\\d{1,2})(?!\\w)\\s*[.):\\-]?\\s*(?:unsur\\s+)?|^[ \\t]*unsur\\s+(?P<unsur_number>\\d{1,2})(?!\\w)\\s*[.):\\-]?\\s*",
+    "introduction_pattern": "\\bunsur(?:[\\s-]+unsur)?(?:nya)?\\b.{0,240}(?:sebagai\\s+berikut|adalah\\s*$|yaitu\\s*$)",
+    "judicial_cue_pattern": "\\b(?:menimbang|majelis|hakim|dipertimbangkan)\\b",
+    "nearby_citation_lines": 3,
+    "post_analysis_pattern": "^[ \\t]*(?:memperhatikan|mengingat|mengadili)\\b|menimbang.{0,160}(?:alasan\\s+pemaaf|alasan\\s+pembenar|hal\\s+hal\\s+yang\\s+memberatkan|harus\\s+dinyatakan\\s+bersalah\\s+dan\\s+dijatuhi)",
+    "protocol_version": "reasoning-candidates-v1",
+    "repeated_introduction_max_lines": 8,
+    "reuse_pattern": "diambil\\s+alih|telah\\s+dipertimbangkan|tidak\\s+perlu.{0,40}dipertimbangkan\\s+kembali",
+    "stop_pattern": "(?:tidak\\s+perlu|tidak\\s+akan).{0,65}(?:mempertimbangkan|dipertimbangkan).{0,45}unsur(?:[\\s-]+unsur)?\\s+(?:selanjutnya|lain(?:nya)?|yang\\s+lain)"
+  },
+  "configuration_sha256": "01298e46b4d2b976f609dbfbea9588eba3a04b9ed855a4cd51701102910c7f4c",
+  "elapsed_seconds": 1055.936,
+  "finished_at": "2026-10-20T08:48:29.375148+00:00",
+  "python_version": "3.11.9",
+  "script_version": "1.1.0",
+  "selection": {
+    "file_count": 22630,
+    "mode": "all_audited",
+    "selection_version": "all-audited-v1",
+    "split": "unassigned"
+  },
+  "selection_sha256": null,
+  "semantic_validation": "not_performed",
+  "source_anchor_validation": "passed_for_indexed_files",
+  "source_directory": "C:\\Users\\nano\\Documents\\Kuliah\\SEM 9\\Undergrad Thesis\\indo-law\\dataset",
+  "source_subset_manifest_sha256": "3b125c37620b1ca8b5b768af66016e861357b4ed97eebbea92ada47c996bfaa0",
+  "split": "unassigned",
+  "stage": "02_reasoning_index",
+  "started_at": "2026-10-20T08:30:53.437818+00:00",
+  "status": "completed"
+}
