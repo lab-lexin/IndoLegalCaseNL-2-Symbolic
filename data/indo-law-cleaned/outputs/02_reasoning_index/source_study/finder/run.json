@@ -1,0 +1,2332 @@
+{
+  "audit_csv_sha256": "6dc294fb023221d89f0d186377350d67eb0ed9f4563f6600a0312f0211ab9a91",
+  "audit_source_manifest_sha256": "3b125c37620b1ca8b5b768af66016e861357b4ed97eebbea92ada47c996bfaa0",
+  "code_sha256": {
+    "audit_xml.py": "9d6a90a7be82d33fd34a2cd3f9f13d6dc0592d376868033f99e447b2fc175745",
+    "index_reasoning.py": "96b11526b48e8182bbd6b631a66f7fdafe7ca99094a2e4be5908fd7ecc60bc12",
+    "reasoning_candidates.py": "50a05b3d47f4dd50b973e1d8bf839eafa1166bf50fb08665c01bdcb962e57e44"
+  },
+  "configuration": {
+    "conclusion_pattern": "\\b(?:semua|seluruh)\\s+unsur(?:[\\s-]+unsur)?\\b.{0,650}?\\b(?:terpenuhi|terbukti)\\b|\\b(?:terpenuhinya|terbuktinya)\\b.{0,100}?\\b(?:semua|seluruh)\\s+unsur\\b",
+    "continuation_pattern": "\\bterhadap\\s+unsur(?:[\\s-]+unsur)?\\s+(?:tersebut|di\\s*atas)\\b|\\bunsur(?:[\\s-]+unsur)?\\s+(?:tersebut|di\\s*atas)\\b|\\bunsur\\b.{0,300}?\\btersebut\\b.{0,70}?\\b(?:dipertimbangkan|mempertimbangkan)\\b",
+    "defence_pattern": "\\b(?:pembelaan|pledoi|bantahan|penasihat\\s+hukum)\\b",
+    "element_heading_pattern": "(?<!\\w)(?P<ad>a\\s*d\\s*\\.?\\s*(?:(?P<ad_number>\\d{1,2}|(?<![a-z])[ivx]{1,5})(?!\\w)|(?=unsur\\b))\\s*[.):\\-]?\\s*(?:unsur\\s+)?)|(?P<tentang>\\btentang\\s+unsur\\s+)|(?P<unsur>\\bunsur\\s+(?:ke\\s*)?(?P<unsur_number>\\d{1,2}|pertama|kesatu|kedua|ketiga|keempat|kelima|keenam|ketujuh|kedelapan|kesembilan|kesepuluh|satu|dua|tiga|empat|lima|enam|tujuh|delapan|sembilan|sepuluh)(?!\\w)\\s*[.):\\-]?\\s*)",
+    "heading_reference_pattern": "^(?:ini|tersebut|telah|terpenuhi|terbukti|sudah|tidak\\s+terbukti)\\b",
+    "introduction_frame_pattern": "^\\s*(?:menimbang|bahwa|dengan\\s+demikian|selanjutnya\\s+majelis)\\b",
+    "introduction_pattern": "\\bunsur(?:[\\s-]+unsur)?(?:nya)?(?:\\s+(?:delik(?:nya)?|tindak\\s+pidana(?:nya)?|hukum))?\\b(?:(?:\\s+(?:dari|dalam|yang|sebagaimana|pasal)\\b.{0,300}?)?\\s+(?:adalah\\s+)?(?:sebagai\\s+berikut|yaitu)\\b|(?:\\s+(?:dari|dalam|yang|sebagaimana|pasal)\\b.{0,300}?)?\\s+adalah(?=\\s*(?:\\r?\\n|$))|(?=\\s*(?:\\r?\\n|$)))",
+    "judicial_cue_pattern": "\\b(?:menimbang|majelis|hakim|dipertimbangkan)\\b",
+    "paragraph_start_pattern": "\\bmenimbang\\b|^[ \\t]*(?:bahwa|dengan\\s+demikian|memperhatikan|mengingat|mengadili)\\b",
+    "post_analysis_pattern": "^(?:memperhatikan|mengingat|mengadili)\\b|^menimbang.{0,200}(?:alasan\\s+pemaaf|alasan\\s+pembenar|hal\\s+hal\\s+yang\\s+memberatkan|harus\\s+dinyatakan\\s+bersalah\\s+dan\\s+dijatuhi|penjatuhan\\s+pidana|masa\\s+(?:penangkapan|penahanan).{0,80}dikurangkan)",
+    "protocol_version": "reasoning-candidates-v2",
+    "reuse_pattern": "diambil\\s+(?:alih|over)|telah\\s+dipertimbangkan|tidak\\s+perlu.{0,40}dipertimbangkan\\s+kembali",
+    "selection_pattern": "\\bmemilih(?:\\s+langsung)?\\b|\\b(?:akan|langsung)\\s+mempertimbangkan\\b",
+    "statute_lookahead_chars": 240,
+    "stop_pattern": "(?:tidak\\s+perlu|tidak\\s+akan).{0,65}(?:mempertimbangkan|dipertimbangkan).{0,45}unsur(?:[\\s-]+unsur)?\\s+(?:selanjutnya|lain(?:nya)?|yang\\s+lain)"
+  },
+  "configuration_sha256": "7f4883e13b62339e9312aba304464ba0f6d1bcabf4976c3cf99a69bfd8cbb552",
+  "elapsed_seconds": 0.495,
+  "finished_at": "2026-10-21T07:49:56.975524+00:00",
+  "python_version": "3.11.9",
+  "script_version": "1.3.0",
+  "selection": {
+    "audit_csv_sha256": "6dc294fb023221d89f0d186377350d67eb0ed9f4563f6600a0312f0211ab9a91",
+    "audit_source_manifest_sha256": "3b125c37620b1ca8b5b768af66016e861357b4ed97eebbea92ada47c996bfaa0",
+    "audited_file_count": 22630,
+    "comparison_criteria": [
+      "correct article association",
+      "complete relevant reasoning without wrongly assigned text",
+      "source-faithful discussion divisions"
+    ],
+    "description": "Random raw-XML source study; original annotations preserved; no filtering by offence, tag condition, or finder result.",
+    "eligible_file_count": 22594,
+    "eligible_paths_sha256": "c3db0780fd04dbabd2ace8ea02b2a0aabe273dac2c3153444b122a7100062599",
+    "entries": [
+      {
+        "case_label": "PN Bangkalan 369/Pid.Sus/2018",
+        "source_path": "f114600c3cb2522708d35a2e1a823111.xml",
+        "source_sha256": "8a0953f1dba036dec2d17a1a55d3610362369639981bee46b08ac26de7b82f29"
+      },
+      {
+        "case_label": "PN Sleman 399/Pid.B/2019",
+        "source_path": "f39aec130c9c3bdc75ada0b2a2d55fd1.xml",
+        "source_sha256": "faeedd4e6a2af82c647e5d252c2c7071e2055a9f475c4e4f3dc6aea5bee43dea"
+      },
+      {
+        "case_label": "PN Sidoarjo 522/Pid.Sus/2016",
+        "source_path": "30659d9e8dabc3ec13607d2db7d6512a.xml",
+        "source_sha256": "67c1023dfa0d830aa80e2c7c03e45603e680ee4d9027d10bd2cb2f50cf3ffa4b"
+      },
+      {
+        "case_label": "PN Banjarnegara 146/Pid.B/2016",
+        "source_path": "0c68b918825833234a1b7258ab5bfa40.xml",
+        "source_sha256": "83c61513ce813f5ac9bc2bbb0b0ebd435fae71f50a0daaeee27591681bd4d443"
+      },
+      {
+        "case_label": "PN Blora 113/Pid.Sus/2019",
+        "source_path": "fcc059dc639ec7e954af87df1a6c5b05.xml",
+        "source_sha256": "8fa19bb73843d156fee125d7a7755feb375e899110aac963a7893745af2a7674"
+      },
+      {
+        "case_label": "PN Ungaran 157/Pid.B/2014",
+        "source_path": "b96504023491cda9196b0aa2f5667519.xml",
+        "source_sha256": "e6866ff1ce04c2c3e1bbf95092d4464088c87470fc9a4e4f7baaf89fa69c6c77"
+      },
+      {
+        "case_label": "PN Indramayu 50/Pid.B/2019",
+        "source_path": "c56f1099ee0633663efcace2b4b8e5da.xml",
+        "source_sha256": "af4a8a3e4c36bb5d0bcced1f38dd0e60ab7742f7d4060f9fba971cd10ef819e6"
+      },
+      {
+        "case_label": "PN Salatiga 116/Pid.B/2017",
+        "source_path": "0793c7bef8ae9fb7f3bfaa348f386ec0.xml",
+        "source_sha256": "9d4fc165ec473209f19caca2a40aac1f28a70f9de308226f139e5b134f5194dc"
+      },
+      {
+        "case_label": "PN Purwakarta 65/Pid.Sus/2016",
+        "source_path": "776bfb3c123833de92db864dc40c8fea.xml",
+        "source_sha256": "dc8641addaa4383bcea414f54000735fd6e079e674da7c6f5d59890a8b8f8ed6"
+      },
+      {
+        "case_label": "PN Kediri 177/Pid.B/2014",
+        "source_path": "80bd51a95c29a5b03c0208faddf03b2c.xml",
+        "source_sha256": "20fd28c634d323923ca50acd591bbfe9bf94e754cd6921d13adf7efdbb40e55d"
+      },
+      {
+        "case_label": "PN Madiun 55/Pid.Sus/2018",
+        "source_path": "3ae9ce0b3ba1d75b5720e6a42834bdf7.xml",
+        "source_sha256": "dd5bbc52acd11c86817a4dd750f2569d1dd1994743276bb2536f94e060b3868a"
+      },
+      {
+        "case_label": "PN Semarang 443/Pid.Sus/2018",
+        "source_path": "30d2e7e1f413d1f4774995062e30126f.xml",
+        "source_sha256": "dfbbbd07bb574ef7ef623f01110a04491a959e2a4e3e5cfdc8a450eda192f39e"
+      },
+      {
+        "case_label": "PN Jakarta Pusat 1818/Pid.B/2010",
+        "source_path": "905281f8b09bfa76e1aba30baed9a043.xml",
+        "source_sha256": "1f3e63270cb162342d172e408762f497b9bf9f05971971200f345926a2e599e8"
+      },
+      {
+        "case_label": "PN Depok 411/Pid.Sus/2018",
+        "source_path": "74a82262294a3a94962fd7b30f5ed506.xml",
+        "source_sha256": "171655c258480eac9bd26bc5f29526236530b36ab4b73827dba990dc4b06117c"
+      },
+      {
+        "case_label": "PN Sampang 166/Pid.B/2014",
+        "source_path": "3e26aac09c37072b069a45651862d414.xml",
+        "source_sha256": "7856ca10f95d7a4e3d57cf04e6b69f474b6b5076768a3922dcc29f47b03611ad"
+      },
+      {
+        "case_label": "PN Kebumen 52/Pid.B/2019",
+        "source_path": "40bfab6b7baf17bb1ed5c8d627d50316.xml",
+        "source_sha256": "6853262a3b8e62eba0a674fb2a60892a72565a9685e721b5cda99db1eee7fd0b"
+      },
+      {
+        "case_label": "PN Kepanjen 804/Pid.B/2014",
+        "source_path": "1957a1b971b41a31d366aba3eb6403c3.xml",
+        "source_sha256": "78a90ee62b00d05bac5f0c4fc2033b48f6ba334ac31aa2ca617cfddc1fd5ba53"
+      },
+      {
+        "case_label": "PN Cibinong 93/Pid.Sus/2018",
+        "source_path": "e7cf8782c0258699f2a0fe234b377c6d.xml",
+        "source_sha256": "0a2dbfbf6336ad36099c7adbdf8d78715f5184ad72f5909c97ff5b5827f37039"
+      },
+      {
+        "case_label": "PN Garut 178/Pid.Sus/2014",
+        "source_path": "41bd599c88952d530fb1133e32e8d014.xml",
+        "source_sha256": "c5626287b6fa0661be2b093b7d4d36e5d3ec8ffeec3b90a788029489a378cd22"
+      },
+      {
+        "case_label": "PN Jakarta Pusat 488/Pid.Sus/2018",
+        "source_path": "10cac439c57c14f40c8ce47cbe5ba535.xml",
+        "source_sha256": "1b025d916692eba56b9a6e92b6f67aa896685d795b19e0883becc01168f9698a"
+      },
+      {
+        "case_label": "PN Lamongan 45/Pid.B/2019",
+        "source_path": "91c61c738ead39a1be35d57615738c95.xml",
+        "source_sha256": "17e95834913e389534fe8f3965e4b624ecb62dae385b0baf43b4ae7e829b0aa6"
+      },
+      {
+        "case_label": "PN Sidoarjo 398/Pid.Sus/2015",
+        "source_path": "123e323557f8d729881165e4916d8fe1.xml",
+        "source_sha256": "65ce972908836a9324bd0570fadcd82b2b8c847e3d1b1d8d0f315ba64ef53106"
+      },
+      {
+        "case_label": "PN Slawi 126/Pid.B/2015",
+        "source_path": "71901dcf494e5cc82167b826c7d8cacc.xml",
+        "source_sha256": "99774223eefb49a3c9670e3829dea6e2e88f981314b2d648b1d5554eefb68b11"
+      },
+      {
+        "case_label": "PN Batang 65/Pid.Sus/2019",
+        "source_path": "39ebcd720348c63dcb56a1c77100a003.xml",
+        "source_sha256": "c97c1cb3fb46172e98263737503251bf97a39b5dec564fd84dde7cf944746d66"
+      },
+      {
+        "case_label": "PN Bale Bandung 680/Pid.B/2018",
+        "source_path": "14c13bc6016b50dc3cc25345f46e4ebb.xml",
+        "source_sha256": "2b4e89939455d8a33b99d81a5e81a1f13fac923749d86fdc3e515583187a52da"
+      },
+      {
+        "case_label": "PN Banyuwangi 862/Pid.Sus/2018",
+        "source_path": "3a5e289e2196082b33a4b2823d26406b.xml",
+        "source_sha256": "5a998c0cc47d812e8e7e670eec03aa30e609df521bc62c7dd4d01bec795aa897"
+      },
+      {
+        "case_label": "PN Purwokerto 236/Pid.Sus/2018",
+        "source_path": "b8b2a39cd26fe66bd3b320ee36e9076a.xml",
+        "source_sha256": "0d32188f5c0975b9db1d51fd74fb9afe8fbaf3ef1bfa6ebc49c43ea5e43a8ce3"
+      },
+      {
+        "case_label": "PN Bale Bandung 465/Pid.Sus/2019",
+        "source_path": "2181630b7477c77b2d677449532f2f81.xml",
+        "source_sha256": "506bc370654545a3361a7b0eae39ead5e8024aef81886651fc34232d34f3f76c"
+      },
+      {
+        "case_label": "PN Slawi 03/Pid.Sus-Anak/2016",
+        "source_path": "1e25cc4e650f013ee803e8cd246f0dc8.xml",
+        "source_sha256": "957da1a7f5d6bc9fab01124aaad70db93d86e09b72d227c65f277b0b221d3457"
+      },
+      {
+        "case_label": "PN Purwakarta 73/Pid.B/2015",
+        "source_path": "d2f2642205fac0f0bb6a1e76be0f0588.xml",
+        "source_sha256": "53560d15af9346372ef4d9b92c68cf6e54a6db7db137e3cf8368e50072bc300e"
+      }
+    ],
+    "excluded_file_count": 36,
+    "excluded_manifest_sha256": "b7a015dd70e514c6f656e1490d2611172b303376eb7964dbb2605916ff4b9852",
+    "exclusion_manifest": {
+      "description": "All 36 source-inspected development files: 29 used for refinement, plus seven reviewed with fixed rules. Selection only; no expected labels or boundaries. Exclude all from later held-out evaluation.",
+      "entries": [
+        {
+          "case_label": "PN Bondowoso 170/Pid.B/2012",
+          "source_path": "5fd19e7a0dfbf20538dd6e1bf96c06f3.xml"
+        },
+        {
+          "case_label": "PN Wonosari 1/Pid.B/2017",
+          "source_path": "73cfb187fc23d3634b5ada048c158b8d.xml"
+        },
+        {
+          "case_label": "PN Sukoharjo 156/Pid.B/2016",
+          "source_path": "04bda7971ce08c612dcc9c3cf943b95a.xml"
+        },
+        {
+          "case_label": "PN Bale Bandung 891/Pid.B/2017",
+          "source_path": "0111e5a2c35be09fbd7c7896bbd6e884.xml"
+        },
+        {
+          "case_label": "PN Sidoarjo 13/Pid.S/2017",
+          "source_path": "23eb5fc696ed9513ae6aa8ee13dde789.xml"
+        },
+        {
+          "case_label": "PN Pekalongan 267/Pid.B/2018",
+          "source_path": "00433101e978e7a6c991782933051ac5.xml"
+        },
+        {
+          "case_label": "PN Blora 4/Pid.Sus/2015",
+          "source_path": "0009b7fa2e45129b1755ddbdf35c7eec.xml"
+        },
+        {
+          "case_label": "Bale Bandung joint-citation example",
+          "source_path": "0013e8cdeaab97f04b4601d46a008546.xml"
+        },
+        {
+          "source_path": "8e7268b438eb580855a0fdcb51e33c5a.xml"
+        },
+        {
+          "source_path": "a30e74956143a4b4f5484edc223763e1.xml"
+        },
+        {
+          "source_path": "d05fc73a63fd6287cd56f693d9dbf875.xml"
+        },
+        {
+          "source_path": "90d8bae309428ea5448b2129f4fb7963.xml"
+        },
+        {
+          "source_path": "3983178d5e7b11c9b60acfec7e59046d.xml"
+        },
+        {
+          "source_path": "9a0bbb0c1a958904c3e4643ffa054863.xml"
+        },
+        {
+          "source_path": "49363cdbfac6c2ae265c235ff302413f.xml"
+        },
+        {
+          "source_path": "5a332a7c9451f24925b70b87b3af6537.xml"
+        },
+        {
+          "source_path": "83cb28c53c44da2324bb18f86211be69.xml"
+        },
+        {
+          "source_path": "d3d70fe8f5d65cf19af91bfa8c4ca3f0.xml"
+        },
+        {
+          "source_path": "30f277f0a630905bb4fb1a4a3bc6d965.xml"
+        },
+        {
+          "source_path": "87b9de3cf5476cd739b21232d8e5b873.xml"
+        },
+        {
+          "source_path": "d1fb113ef7ec98042a175c0fe70c9f0d.xml"
+        },
+        {
+          "source_path": "cff233d6b1031bbd6423346b13a4f7fe.xml"
+        },
+        {
+          "source_path": "17eb424fdc5c36bec78c7a1b799c733e.xml"
+        },
+        {
+          "source_path": "49257b69ed627e3525479a56574362b5.xml"
+        },
+        {
+          "source_path": "245e651bb49aa242a6090f044fc1899d.xml"
+        },
+        {
+          "source_path": "6e1d67481b6d0ab7350c2363334915cd.xml"
+        },
+        {
+          "source_path": "455968f0f75465bed43e5280eb9403bd.xml"
+        },
+        {
+          "source_path": "216330ca962355aec4d198c65a75131b.xml"
+        },
+        {
+          "source_path": "9f812b49afcc364e0ddc2bd5d79e0434.xml"
+        },
+        {
+          "case_label": "PN Rembang 43/Pid.Sus/2013",
+          "source_path": "f9d07b3503b18b45d40262b00e599216.xml"
+        },
+        {
+          "case_label": "PN Sidoarjo 178/Pid.B/2017",
+          "source_path": "86454159dc19534ff235663bec15678e.xml"
+        },
+        {
+          "case_label": "PN Purwokerto 145/Pid.B/2011",
+          "source_path": "52e6be6b5d1c3d93ea0c266db87822ac.xml"
+        },
+        {
+          "case_label": "PN Cianjur 83/Pid.B/2017",
+          "source_path": "32b5134a8838edf727f7af2495ea5309.xml"
+        },
+        {
+          "case_label": "PN Bangkalan 261/Pid.Sus/2019",
+          "source_path": "3e9f4b0bbc8f0f7ea8df3fc0eedc7c0b.xml"
+        },
+        {
+          "case_label": "PN Bangil 255/Pid.Sus/2016",
+          "source_path": "9c0b01ff7b03e8e7cd8aedc3cd71bfb5.xml"
+        },
+        {
+          "case_label": "PN Sumedang 123/Pid.B/2013",
+          "source_path": "5c09cad19f75609c95ea56691b799bd4.xml"
+        }
+      ],
+      "selection_version": "reasoning-development",
+      "split": "development"
+    },
+    "frozen_finder_files": {
+      "config\\reasoning.json": "7f4883e13b62339e9312aba304464ba0f6d1bcabf4976c3cf99a69bfd8cbb552",
+      "scripts\\index_reasoning.py": "96b11526b48e8182bbd6b631a66f7fdafe7ca99094a2e4be5908fd7ecc60bc12",
+      "scripts\\reasoning_candidates.py": "50a05b3d47f4dd50b973e1d8bf839eafa1166bf50fb08665c01bdcb962e57e44"
+    },
+    "python_version": "3.11.9",
+    "reference_scope": "Structural review of source reasoning regions, introduced/selected citations, discussion markers and local conclusions. Source-only cue overviews guided reading; ambiguous/noisy regions were expanded. Not exhaustive independent legal annotation.",
+    "review_method": "source-first, Codex-assisted; researcher confirmation pending",
+    "review_status": "source_first_structural_review_completed_before_finder_run",
+    "sample_size": 30,
+    "script_sha256": "d053ffda3b18a8a0f83f3507010eaffe65e1e46e64a8723c1f954a10b6433ea8",
+    "seed": "indo-law-source-study-20261021",
+    "selected_at": "2026-10-21T07:38:11.136498+00:00",
+    "selection_method": "random.Random(seed).sample(sorted(audited_paths - excluded_paths), sample_size)",
+    "selection_version": "random-source-study-v1",
+    "source_first_csv_sha256": "ab52986f8514872a4f8261b2d8f0fd640bad56826b4387e6b662ee0c72194dda",
+    "source_first_references": [
+      {
+        "analyses": [
+          {
+            "basis": "127 ayat 1 huruf a UU 35/2009",
+            "discussions": [
+              {
+                "column": 0,
+                "line": 217,
+                "number": 1,
+                "start_offset": 46667,
+                "text": "a d 1"
+              },
+              {
+                "column": 0,
+                "line": 221,
+                "number": 2,
+                "start_offset": 47721,
+                "text": "ad 2"
+              },
+              {
+                "column": 0,
+                "line": 257,
+                "number": 3,
+                "start_offset": 56239,
+                "text": "ad 3"
+              }
+            ],
+            "end_line": 277,
+            "end_offset": 61710,
+            "reference_id": "r1",
+            "start_line": 212,
+            "start_offset": 46101
+          }
+        ],
+        "case_label": "PN Bangkalan 369/Pid.Sus/2018",
+        "families": [
+          "ad_family"
+        ],
+        "notes": "Third alternative selected. Three source discussions. PH also contains mengadili at293 before its closing tag297.",
+        "sample_number": 1,
+        "source_path": "f114600c3cb2522708d35a2e1a823111.xml",
+        "source_sha256": "8a0953f1dba036dec2d17a1a55d3610362369639981bee46b08ac26de7b82f29",
+        "traits": [
+          "spaced_ad",
+          "explicit_alternative_selection",
+          "disposition_header_inside_reasoning_tag"
+        ]
+      },
+      {
+        "analyses": [
+          {
+            "basis": "378 KUHP jo 55 ayat 1 ke 1 KUHP jo 65 ayat 1 KUHP",
+            "discussions": [
+              {
+                "column": 0,
+                "line": 554,
+                "number": 1,
+                "start_offset": 123779,
+                "text": "ad 1"
+              },
+              {
+                "column": 0,
+                "line": 561,
+                "number": 2,
+                "start_offset": 125757,
+                "text": "ad 2"
+              },
+              {
+                "column": 0,
+                "line": 585,
+                "number": 3,
+                "start_offset": 134836,
+                "text": "ad 3"
+              },
+              {
+                "column": 0,
+                "line": 598,
+                "number": 4,
+                "start_offset": 139256,
+                "text": "ad 4"
+              }
+            ],
+            "end_line": 607,
+            "end_offset": 144553,
+            "reference_id": "r1",
+            "start_line": 549,
+            "start_offset": 122869
+          }
+        ],
+        "case_label": "PN Sleman 399/Pid.B/2019",
+        "families": [
+          "ad_family"
+        ],
+        "notes": "First alternative selected. The second discussion combines intent and several fraud components. Do not split it using statutory expectations.",
+        "sample_number": 2,
+        "source_path": "f39aec130c9c3bdc75ada0b2a2d55fd1.xml",
+        "source_sha256": "faeedd4e6a2af82c647e5d252c2c7071e2055a9f475c4e4f3dc6aea5bee43dea",
+        "traits": [
+          "joint_legal_basis",
+          "combined_discussion",
+          "explicit_alternative_selection"
+        ]
+      },
+      {
+        "analyses": [
+          {
+            "basis": "112 ayat 1 UU 35/2009",
+            "discussions": [
+              {
+                "column": 0,
+                "line": 120,
+                "number": 1,
+                "start_offset": 20223,
+                "text": "ad 1"
+              },
+              {
+                "column": 734,
+                "line": 122,
+                "number": 2,
+                "start_offset": 21152,
+                "text": "ad 2"
+              },
+              {
+                "column": 391,
+                "line": 129,
+                "number": 2,
+                "start_offset": 23496,
+                "text": "ad 2"
+              }
+            ],
+            "end_line": 142,
+            "end_offset": 28079,
+            "reference_id": "r1",
+            "start_line": 117,
+            "start_offset": 19902
+          }
+        ],
+        "case_label": "PN Sidoarjo 522/Pid.Sus/2016",
+        "families": [
+          "ad_family"
+        ],
+        "notes": "Discussion sequence is literally1,2,2. Third discussion is distinct despite repeated Ad2. All core reasoning is in fakta_hukum; no PH tag. Mengadili also appears inside that tag at152.",
+        "sample_number": 3,
+        "source_path": "30659d9e8dabc3ec13607d2db7d6512a.xml",
+        "source_sha256": "67c1023dfa0d830aa80e2c7c03e45603e680ee4d9027d10bd2cb2f50cf3ffa4b",
+        "traits": [
+          "inline_heading",
+          "source_numbering_inconsistent",
+          "reasoning_outside_expected_tag"
+        ]
+      },
+      {
+        "analyses": [
+          {
+            "basis": "378 KUHP jo 55 ayat 1 ke 1 KUHP; source omits the second word pasal",
+            "discussions": [
+              {
+                "column": 0,
+                "line": 199,
+                "number": 1,
+                "start_offset": 50227,
+                "text": "ad 1"
+              },
+              {
+                "column": 0,
+                "line": 203,
+                "number": 2,
+                "start_offset": 51099,
+                "text": "ad 2"
+              },
+              {
+                "column": 0,
+                "line": 207,
+                "number": 3,
+                "start_offset": 53064,
+                "text": "ad 3"
+              },
+              {
+                "column": 0,
+                "line": 211,
+                "number": 4,
+                "start_offset": 54633,
+                "text": "ad 4"
+              },
+              {
+                "column": 0,
+                "line": 215,
+                "number": 5,
+                "start_offset": 57257,
+                "text": "ad 5"
+              },
+              {
+                "column": 0,
+                "line": 218,
+                "number": 6,
+                "start_offset": 58802,
+                "text": "ad 6"
+              }
+            ],
+            "end_line": 229,
+            "end_offset": 62454,
+            "reference_id": "r1",
+            "start_line": 192,
+            "start_offset": 49399
+          }
+        ],
+        "case_label": "PN Banjarnegara 146/Pid.B/2016",
+        "families": [
+          "ad_family"
+        ],
+        "notes": "Source literally states pasal378 kuhp jo55 ayat1 ke1 kuhp. Six separate source discussions; preserve the citation even where pasal is not repeated.",
+        "sample_number": 4,
+        "source_path": "0c68b918825833234a1b7258ab5bfa40.xml",
+        "source_sha256": "83c61513ce813f5ac9bc2bbb0b0ebd435fae71f50a0daaeee27591681bd4d443",
+        "traits": [
+          "joint_legal_basis",
+          "citation_without_repeated_pasal"
+        ]
+      },
+      {
+        "analyses": [
+          {
+            "basis": "114 ayat 1 UU 35/2009",
+            "discussions": [
+              {
+                "column": 93,
+                "line": 137,
+                "number": 1,
+                "start_offset": 39334,
+                "text": "ad 1"
+              },
+              {
+                "column": 0,
+                "line": 141,
+                "number": 2,
+                "start_offset": 40284,
+                "text": "secara tanpa hak"
+              }
+            ],
+            "end_line": 157,
+            "end_offset": 53929,
+            "reference_id": "r1",
+            "start_line": 134,
+            "start_offset": 38679
+          }
+        ],
+        "case_label": "PN Blora 113/Pid.Sus/2019",
+        "families": [
+          "ad_family"
+        ],
+        "notes": "The second title starts at141 with secara tanpa hak ... menawarkan, before the embedded Ad2 marker. Cutting at Ad2 moves that title prefix to the first discussion.",
+        "sample_number": 5,
+        "source_path": "fcc059dc639ec7e954af87df1a6c5b05.xml",
+        "source_sha256": "8fa19bb73843d156fee125d7a7755feb375e899110aac963a7893745af2a7674",
+        "traits": [
+          "inline_heading",
+          "heading_title_before_marker",
+          "explicit_alternative_selection"
+        ]
+      },
+      {
+        "analyses": [
+          {
+            "basis": "363 ayat 1 ke 4 5 KUHP (compact qualifiers as supplied)",
+            "discussions": [
+              {
+                "column": 119,
+                "line": 202,
+                "number": 1,
+                "start_offset": 34209,
+                "text": "tentang unsur ke 1"
+              },
+              {
+                "column": 0,
+                "line": 206,
+                "number": 2,
+                "start_offset": 35478,
+                "text": "tentang unsur ke 2"
+              },
+              {
+                "column": 115,
+                "line": 219,
+                "number": 3,
+                "start_offset": 40636,
+                "text": "tentang unsur ke 3"
+              },
+              {
+                "column": 115,
+                "line": 224,
+                "number": 4,
+                "start_offset": 42009,
+                "text": "tentang unsur ke 4"
+              },
+              {
+                "column": 0,
+                "line": 238,
+                "number": 5,
+                "start_offset": 48103,
+                "text": "tentang unsur ke 5"
+              },
+              {
+                "column": 277,
+                "line": 243,
+                "number": 6,
+                "start_offset": 49465,
+                "text": "tentang unsur ke 6"
+              }
+            ],
+            "end_line": 250,
+            "end_offset": 52428,
+            "reference_id": "r1",
+            "start_line": 195,
+            "start_offset": 33556
+          }
+        ],
+        "case_label": "PN Ungaran 157/Pid.B/2014",
+        "families": [
+          "tentang_unsur"
+        ],
+        "notes": "Six discussions use tentang unsur ke N; several begin inside transition sentences. Intro list has malformed numbering. Entire reasoning lies in fakta.",
+        "sample_number": 6,
+        "source_path": "b96504023491cda9196b0aa2f5667519.xml",
+        "source_sha256": "e6866ff1ce04c2c3e1bbf95092d4464088c87470fc9a4e4f7baaf89fa69c6c77",
+        "traits": [
+          "inline_heading",
+          "compact_article_qualifiers",
+          "reasoning_outside_expected_tag"
+        ]
+      },
+      {
+        "analyses": [
+          {
+            "basis": "365 ayat 2 ke 2 dan ayat 3 KUHP",
+            "discussions": [
+              {
+                "column": 93,
+                "line": 257,
+                "number": 1,
+                "start_offset": 48423,
+                "text": "add 1"
+              },
+              {
+                "column": 89,
+                "line": 260,
+                "number": 2,
+                "start_offset": 49291,
+                "text": "add 2"
+              },
+              {
+                "column": 101,
+                "line": 263,
+                "number": 3,
+                "start_offset": 50175,
+                "text": "add 3"
+              },
+              {
+                "column": 127,
+                "line": 265,
+                "number": 4,
+                "start_offset": 50837,
+                "text": "add 4"
+              },
+              {
+                "column": 126,
+                "line": 270,
+                "number": 5,
+                "start_offset": 52251,
+                "text": "add 5"
+              },
+              {
+                "column": 371,
+                "line": 281,
+                "number": 6,
+                "start_offset": 56841,
+                "text": "add 6"
+              },
+              {
+                "column": 134,
+                "line": 283,
+                "number": 7,
+                "start_offset": 57209,
+                "text": "add 7"
+              }
+            ],
+            "end_line": 286,
+            "end_offset": 58316,
+            "reference_id": "r1",
+            "start_line": 249,
+            "start_offset": 47604
+          }
+        ],
+        "case_label": "PN Indramayu 50/Pid.B/2019",
+        "families": [
+          "ad_family"
+        ],
+        "notes": "All seven headings are spelled add rather than ad, mostly attached to the preceding element conclusion. This is a repeated format within one source, not absent element analysis.",
+        "sample_number": 7,
+        "source_path": "c56f1099ee0633663efcace2b4b8e5da.xml",
+        "source_sha256": "af4a8a3e4c36bb5d0bcced1f38dd0e60ab7742f7d4060f9fba971cd10ef819e6",
+        "traits": [
+          "inline_heading",
+          "add_heading_variant",
+          "joint_article_qualifiers"
+        ]
+      },
+      {
+        "analyses": [
+          {
+            "basis": "363 ayat 1 ke 3 dan ke 5 KUHP",
+            "discussions": [
+              {
+                "column": 0,
+                "line": 162,
+                "number": 1,
+                "start_offset": 28499,
+                "text": "ad 1"
+              },
+              {
+                "column": 499,
+                "line": 164,
+                "number": 2,
+                "start_offset": 29355,
+                "text": "ad 2"
+              },
+              {
+                "column": 0,
+                "line": 171,
+                "number": 3,
+                "start_offset": 34194,
+                "text": "ad 3"
+              },
+              {
+                "column": 146,
+                "line": 174,
+                "number": 4,
+                "start_offset": 36055,
+                "text": "ad 4"
+              },
+              {
+                "column": 583,
+                "line": 177,
+                "number": 5,
+                "start_offset": 37674,
+                "text": "ad 5"
+              }
+            ],
+            "end_line": 182,
+            "end_offset": 39881,
+            "reference_id": "r1",
+            "start_line": 155,
+            "start_offset": 27669
+          }
+        ],
+        "case_label": "PN Salatiga 116/Pid.B/2017",
+        "families": [
+          "ad_family"
+        ],
+        "notes": "Five actual divisions. Taking and ownership are combined in Ad2; several subsequent headings follow an element conclusion on the same line.",
+        "sample_number": 8,
+        "source_path": "0793c7bef8ae9fb7f3bfaa348f386ec0.xml",
+        "source_sha256": "9d4fc165ec473209f19caca2a40aac1f28a70f9de308226f139e5b134f5194dc",
+        "traits": [
+          "inline_heading",
+          "combined_discussion",
+          "joint_article_qualifiers"
+        ]
+      },
+      {
+        "analyses": [
+          {
+            "basis": "114 ayat 1 UU 35/2009 (written uuri at123)",
+            "discussions": [
+              {
+                "column": 171,
+                "line": 126,
+                "number": 1,
+                "start_offset": 31820,
+                "text": "ad 1"
+              },
+              {
+                "column": 0,
+                "line": 130,
+                "number": 2,
+                "start_offset": 32839,
+                "text": "ad 2"
+              }
+            ],
+            "end_line": 140,
+            "end_offset": 36615,
+            "reference_id": "r1",
+            "start_line": 123,
+            "start_offset": 31150
+          }
+        ],
+        "case_label": "PN Purwakarta 65/Pid.Sus/2016",
+        "families": [
+          "ad_family"
+        ],
+        "notes": "Selected first alternative and article appear at123; element introduction124 does not repeat the article. Ad1 shares the last intro-list line126. All reasoning is in fakta_hukum.",
+        "sample_number": 9,
+        "source_path": "776bfb3c123833de92db864dc40c8fea.xml",
+        "source_sha256": "dc8641addaa4383bcea414f54000735fd6e079e674da7c6f5d59890a8b8f8ed6",
+        "traits": [
+          "inline_heading",
+          "article_in_preceding_context",
+          "uuri_statute_variant",
+          "reasoning_outside_expected_tag"
+        ]
+      },
+      {
+        "analyses": [
+          {
+            "basis": "363 ayat 1 ke 5 KUHP",
+            "discussions": [
+              {
+                "column": 0,
+                "line": 183,
+                "number": 1,
+                "start_offset": 28704,
+                "text": "ad 1"
+              },
+              {
+                "column": 0,
+                "line": 187,
+                "number": 2,
+                "start_offset": 29435,
+                "text": "ad 2"
+              },
+              {
+                "column": 0,
+                "line": 191,
+                "number": 3,
+                "start_offset": 30716,
+                "text": "ad 3"
+              },
+              {
+                "column": 0,
+                "line": 195,
+                "number": 4,
+                "start_offset": 31460,
+                "text": "ad 4"
+              },
+              {
+                "column": 0,
+                "line": 199,
+                "number": 5,
+                "start_offset": 32041,
+                "text": "ad 5"
+              }
+            ],
+            "end_line": 206,
+            "end_offset": 35442,
+            "reference_id": "r1",
+            "start_line": 176,
+            "start_offset": 27999
+          }
+        ],
+        "case_label": "PN Kediri 177/Pid.B/2014",
+        "families": [
+          "ad_family"
+        ],
+        "notes": "Five discussions in fakta. Overall closing206 says dakwaan ... telah terbukti, without an all-unsur formulation. Sentence207 moves to excuses/responsibility.",
+        "sample_number": 10,
+        "source_path": "80bd51a95c29a5b03c0208faddf03b2c.xml",
+        "source_sha256": "20fd28c634d323923ca50acd591bbfe9bf94e754cd6921d13adf7efdbb40e55d",
+        "traits": [
+          "nonstandard_overall_conclusion",
+          "reasoning_outside_expected_tag"
+        ]
+      },
+      {
+        "analyses": [
+          {
+            "basis": "310 ayat 4 UU 22/2009; primary charge not proved",
+            "discussions": [
+              {
+                "column": 0,
+                "line": 188,
+                "number": 1,
+                "start_offset": 30744,
+                "text": "ad 1"
+              },
+              {
+                "column": 0,
+                "line": 191,
+                "number": 2,
+                "start_offset": 31465,
+                "text": "ad 2"
+              }
+            ],
+            "end_line": 222,
+            "end_offset": 41300,
+            "reference_id": "r1",
+            "start_line": 184,
+            "start_offset": 30227
+          },
+          {
+            "basis": "310 ayat 3 UU 22/2009; subsidiary charge proved",
+            "discussions": [
+              {
+                "column": 0,
+                "line": 227,
+                "number": 1,
+                "start_offset": 41844,
+                "text": "ad 1"
+              },
+              {
+                "column": 0,
+                "line": 229,
+                "number": 2,
+                "start_offset": 42223,
+                "text": "ad 2"
+              }
+            ],
+            "end_line": 268,
+            "end_offset": 52358,
+            "reference_id": "r2",
+            "start_line": 223,
+            "start_offset": 41302
+          }
+        ],
+        "case_label": "PN Madiun 55/Pid.Sus/2018",
+        "families": [
+          "ad_family"
+        ],
+        "notes": "Primary death-result element fails at220-221;222 transitions to subsidiary. Subsidiary every-person discussion explicitly reuses primary228. Closing268 says seluruh pasal rather than seluruh unsur. Rejection of the primary is not a whole-case acquittal.",
+        "sample_number": 11,
+        "source_path": "3ae9ce0b3ba1d75b5720e6a42834bdf7.xml",
+        "source_sha256": "dd5bbc52acd11c86817a4dd750f2569d1dd1994743276bb2536f94e060b3868a",
+        "traits": [
+          "multiple_charge_analyses",
+          "negative_primary_then_subsidiary",
+          "reuse_of_earlier_reasoning",
+          "nonstandard_overall_conclusion"
+        ]
+      },
+      {
+        "analyses": [
+          {
+            "basis": "112 ayat 1 UU 35/2009",
+            "discussions": [
+              {
+                "column": 0,
+                "line": 142,
+                "number": 1,
+                "start_offset": 29685,
+                "text": "ad 1"
+              },
+              {
+                "column": 384,
+                "line": 146,
+                "number": 2,
+                "start_offset": 31395,
+                "text": "ad 2"
+              },
+              {
+                "column": 791,
+                "line": 150,
+                "number": 3,
+                "start_offset": 33344,
+                "text": "ad 3"
+              }
+            ],
+            "end_line": 158,
+            "end_offset": 36977,
+            "reference_id": "r1",
+            "start_line": 138,
+            "start_offset": 29302
+          }
+        ],
+        "case_label": "PN Semarang 443/Pid.Sus/2018",
+        "families": [
+          "ad_family"
+        ],
+        "notes": "Three actual discussions, with Ad2 and Ad3 at the ends of prior conclusions. Preserve all three, without prescribing the two-part grouping used by other112 cases.",
+        "sample_number": 12,
+        "source_path": "30d2e7e1f413d1f4774995062e30126f.xml",
+        "source_sha256": "dfbbbd07bb574ef7ef623f01110a04491a959e2a4e3e5cfdc8a450eda192f39e",
+        "traits": [
+          "inline_heading",
+          "explicit_alternative_selection"
+        ]
+      },
+      {
+        "analyses": [
+          {
+            "basis": "114 ayat 1 UU 35/2009 as stated in the primary analysis",
+            "discussions": [
+              {
+                "column": 9,
+                "line": 50,
+                "number": 1,
+                "start_offset": 5585,
+                "text": "unsur ke 1"
+              }
+            ],
+            "end_line": 53,
+            "end_offset": 6299,
+            "reference_id": "r1",
+            "source_extent": "partial_reasoning_only",
+            "start_line": 46,
+            "start_offset": 5188,
+            "start_text": "menimbang"
+          }
+        ],
+        "case_label": "PN Jakarta Pusat 1818/Pid.B/2010",
+        "families": [
+          "unsur_ke"
+        ],
+        "notes": "Intro lists3 items, but only barangsiapa is actually discussed before evidence/sentencing54-55. Source calls other items psikotropika and later cites114(2) at66. Do not manufacture missing discussions or resolve the legal inconsistency. Leading2009 on46 belongs to the previous citation.",
+        "sample_number": 13,
+        "source_path": "905281f8b09bfa76e1aba30baed9a043.xml",
+        "source_sha256": "1f3e63270cb162342d172e408762f497b9bf9f05971971200f345926a2e599e8",
+        "traits": [
+          "partial_reasoning_in_source",
+          "source_citation_inconsistent",
+          "reasoning_outside_expected_tag"
+        ]
+      },
+      {
+        "analyses": [],
+        "case_label": "PN Depok 411/Pid.Sus/2018",
+        "families": [],
+        "notes": "Read complete49-line XML. It identifies itself as petikan at4-5, cites112(1) at30 and gives the operative verdict33-41. No element-by-element reasoning is supplied. Keep this sampled file rather than substituting another.",
+        "sample_number": 14,
+        "source_path": "74a82262294a3a94962fd7b30f5ed506.xml",
+        "source_sha256": "171655c258480eac9bd26bc5f29526236530b36ab4b73827dba990dc4b06117c",
+        "traits": [
+          "petikan_without_detailed_reasoning"
+        ]
+      },
+      {
+        "analyses": [
+          {
+            "basis": "363 ayat 1 ke 1 3 4 KUHP (compact qualifiers as supplied)",
+            "discussions": [
+              {
+                "column": 0,
+                "line": 245,
+                "number": 1,
+                "start_offset": 41955,
+                "text": "ad 1"
+              },
+              {
+                "column": 0,
+                "line": 248,
+                "number": 2,
+                "start_offset": 42742,
+                "text": "ad 2"
+              },
+              {
+                "column": 0,
+                "line": 259,
+                "number": 3,
+                "start_offset": 46197,
+                "text": "ad 3"
+              },
+              {
+                "column": 0,
+                "line": 265,
+                "number": 4,
+                "start_offset": 47996,
+                "text": "ad 4"
+              }
+            ],
+            "end_line": 272,
+            "end_offset": 50990,
+            "reference_id": "r1",
+            "start_line": 239,
+            "start_offset": 41250
+          }
+        ],
+        "case_label": "PN Sampang 166/Pid.B/2014",
+        "families": [
+          "ad_family"
+        ],
+        "notes": "Four source discussions; taking, ownership, intention and animal qualifier are combined in Ad2. Whole reasoning appears in fakta_hukum. Intro and closing retain compact ke1 3 4 qualifiers.",
+        "sample_number": 15,
+        "source_path": "3e26aac09c37072b069a45651862d414.xml",
+        "source_sha256": "7856ca10f95d7a4e3d57cf04e6b69f474b6b5076768a3922dcc29f47b03611ad",
+        "traits": [
+          "compact_article_qualifiers",
+          "combined_discussion",
+          "reasoning_outside_expected_tag"
+        ]
+      },
+      {
+        "analyses": [
+          {
+            "basis": "480 ke 2 KUHP",
+            "discussions": [
+              {
+                "column": 0,
+                "line": 248,
+                "number": 1,
+                "start_offset": 50294,
+                "text": "ad 1"
+              },
+              {
+                "column": 206,
+                "line": 254,
+                "number": 2,
+                "start_offset": 52957,
+                "text": "ad 2"
+              },
+              {
+                "column": 137,
+                "line": 262,
+                "number": 3,
+                "start_offset": 56108,
+                "text": "ad 3"
+              }
+            ],
+            "end_line": 273,
+            "end_offset": 59978,
+            "reference_id": "r1",
+            "start_line": 245,
+            "start_offset": 49872
+          }
+        ],
+        "case_label": "PN Kebumen 52/Pid.B/2019",
+        "families": [
+          "ad_family"
+        ],
+        "notes": "Three source discussions, including Ad2 after an introductory transition and Ad3 after the preceding element conclusion.",
+        "sample_number": 16,
+        "source_path": "40bfab6b7baf17bb1ed5c8d627d50316.xml",
+        "source_sha256": "6853262a3b8e62eba0a674fb2a60892a72565a9685e721b5cda99db1eee7fd0b",
+        "traits": [
+          "inline_heading"
+        ]
+      },
+      {
+        "analyses": [
+          {
+            "basis": "340 KUHP jo 55 ayat 1 ke 1 KUHP",
+            "discussions": [
+              {
+                "column": 284,
+                "line": 195,
+                "number": 1,
+                "start_offset": 34698,
+                "text": "a d"
+              },
+              {
+                "column": 0,
+                "line": 200,
+                "number": 2,
+                "start_offset": 35396,
+                "text": "2 unsur merampas"
+              },
+              {
+                "column": 0,
+                "line": 221,
+                "number": 3,
+                "start_offset": 39163,
+                "text": "3 unsur dengan sengaja"
+              },
+              {
+                "column": 0,
+                "line": 263,
+                "number": 4,
+                "start_offset": 49149,
+                "text": "4 unsur penyertaan"
+              }
+            ],
+            "end_line": 297,
+            "end_offset": 56155,
+            "reference_id": "r1",
+            "start_line": 191,
+            "start_offset": 34170
+          }
+        ],
+        "case_label": "PN Kepanjen 804/Pid.B/2014",
+        "families": [
+          "ad_family",
+          "number_before_unsur"
+        ],
+        "notes": "First discussion marker is a d at end195 plus1 at start196; later discussions are2/3/4 unsur.294-297 contain repeated overall conclusions and explicit non-examination of other charges. Plea301 concerns sentencing, not element rebuttal.",
+        "sample_number": 17,
+        "source_path": "1957a1b971b41a31d366aba3eb6403c3.xml",
+        "source_sha256": "78a90ee62b00d05bac5f0c4fc2033b48f6ba334ac31aa2ca617cfddc1fd5ba53",
+        "traits": [
+          "wrapped_heading",
+          "inline_heading",
+          "joint_legal_basis",
+          "explicit_other_charges_not_examined"
+        ]
+      },
+      {
+        "analyses": [
+          {
+            "basis": "112 ayat 1 UU 35/2009 (written uuri)",
+            "discussions": [
+              {
+                "column": 0,
+                "line": 83,
+                "number": 1,
+                "start_offset": 19814,
+                "text": "ad 1"
+              },
+              {
+                "column": 71,
+                "line": 86,
+                "number": 2,
+                "start_offset": 20491,
+                "text": "ad 2"
+              },
+              {
+                "column": 0,
+                "line": 92,
+                "number": 3,
+                "start_offset": 21929,
+                "text": "ad 3"
+              }
+            ],
+            "end_line": 97,
+            "end_offset": 24067,
+            "reference_id": "r1",
+            "start_line": 79,
+            "start_offset": 19320
+          }
+        ],
+        "case_label": "PN Cibinong 93/Pid.Sus/2018",
+        "families": [
+          "ad_family"
+        ],
+        "notes": "Court explicitly adopts prosecution reasoning for the second alternative. Three source discussions. Closing97 states terpenuhinya seluruh unsur. All core text lies in fakta_hukum.",
+        "sample_number": 18,
+        "source_path": "e7cf8782c0258699f2a0fe234b377c6d.xml",
+        "source_sha256": "0a2dbfbf6336ad36099c7adbdf8d78715f5184ad72f5909c97ff5b5827f37039",
+        "traits": [
+          "inline_heading",
+          "uuri_statute_variant",
+          "reasoning_outside_expected_tag",
+          "adopted_prosecution_reasoning"
+        ]
+      },
+      {
+        "analyses": [
+          {
+            "basis": "111 ayat 1 UU 35/2009",
+            "discussions": [
+              {
+                "column": 147,
+                "line": 86,
+                "number": 1,
+                "start_offset": 16482,
+                "text": "ad 1"
+              },
+              {
+                "column": 0,
+                "line": 90,
+                "number": 3,
+                "start_offset": 17023,
+                "text": "ad 3"
+              }
+            ],
+            "end_line": 95,
+            "end_offset": 18598,
+            "reference_id": "r1",
+            "start_line": 83,
+            "start_offset": 16057
+          }
+        ],
+        "case_label": "PN Garut 178/Pid.Sus/2014",
+        "families": [
+          "ad_family"
+        ],
+        "notes": "Two listed elements and two discussions, but the second heading literally says Ad3. Preserve ordinal sequence1,3 and the source's second discussion rather than inventing a missing group.",
+        "sample_number": 19,
+        "source_path": "41bd599c88952d530fb1133e32e8d014.xml",
+        "source_sha256": "c5626287b6fa0661be2b093b7d4d36e5d3ec8ffeec3b90a788029489a378cd22",
+        "traits": [
+          "inline_heading",
+          "source_numbering_inconsistent"
+        ]
+      },
+      {
+        "analyses": [
+          {
+            "basis": "114 ayat 1 UU 35/2009 (written uuri in introduction)",
+            "discussions": [
+              {
+                "column": 0,
+                "line": 82,
+                "number": 1,
+                "start_offset": 31658,
+                "text": "ad 1"
+              },
+              {
+                "column": 0,
+                "line": 84,
+                "number": 2,
+                "start_offset": 32218,
+                "text": "ad 2"
+              }
+            ],
+            "end_line": 94,
+            "end_offset": 38733,
+            "reference_id": "r1",
+            "start_line": 79,
+            "start_offset": 31218
+          }
+        ],
+        "case_label": "PN Jakarta Pusat 488/Pid.Sus/2018",
+        "families": [
+          "ad_family"
+        ],
+        "notes": "Two actual discussions in fakta. Closing94 follows the same factual-legal reasoning block. Preserve their placement without creating PH tags in the original.",
+        "sample_number": 20,
+        "source_path": "10cac439c57c14f40c8ce47cbe5ba535.xml",
+        "source_sha256": "1b025d916692eba56b9a6e92b6f67aa896685d795b19e0883becc01168f9698a",
+        "traits": [
+          "uuri_statute_variant",
+          "reasoning_outside_expected_tag"
+        ]
+      },
+      {
+        "analyses": [
+          {
+            "basis": "374 KUHP jo 55 ayat 1 KUHP",
+            "discussions": [
+              {
+                "column": 0,
+                "line": 129,
+                "number": 1,
+                "start_offset": 45657,
+                "text": "ad 1"
+              },
+              {
+                "column": 0,
+                "line": 135,
+                "number": 2,
+                "start_offset": 46614,
+                "text": "ad 2"
+              },
+              {
+                "column": 109,
+                "line": 138,
+                "number": 3,
+                "start_offset": 48171,
+                "text": "ad 3"
+              },
+              {
+                "column": 0,
+                "line": 141,
+                "number": 4,
+                "start_offset": 49672,
+                "text": "ad 4"
+              },
+              {
+                "column": 808,
+                "line": 143,
+                "number": 5,
+                "start_offset": 50862,
+                "text": "ad 5"
+              }
+            ],
+            "end_line": 146,
+            "end_offset": 52061,
+            "reference_id": "r1",
+            "start_line": 122,
+            "start_offset": 44817
+          }
+        ],
+        "case_label": "PN Lamongan 45/Pid.B/2019",
+        "families": [
+          "ad_family"
+        ],
+        "notes": "Selected first alternative. Five source divisions, including inline Ad3 and Ad5. No unstated ke qualifier is added to Pasal55.",
+        "sample_number": 21,
+        "source_path": "91c61c738ead39a1be35d57615738c95.xml",
+        "source_sha256": "17e95834913e389534fe8f3965e4b624ecb62dae385b0baf43b4ae7e829b0aa6",
+        "traits": [
+          "inline_heading",
+          "joint_legal_basis",
+          "explicit_alternative_selection"
+        ]
+      },
+      {
+        "analyses": [
+          {
+            "basis": "112 ayat 1 UU 35/2009; court explicitly excludes barangsiapa as a separate element",
+            "discussions": [
+              {
+                "column": 0,
+                "line": 91,
+                "number": 1,
+                "start_offset": 14323,
+                "text": "ad 1"
+              },
+              {
+                "column": 0,
+                "line": 99,
+                "number": 2,
+                "start_offset": 16997,
+                "text": "ad 2"
+              }
+            ],
+            "end_line": 111,
+            "end_offset": 21535,
+            "reference_id": "r1",
+            "related_continuation": "110-111: leniency request and court's reaffirmation of its element findings",
+            "start_line": 87,
+            "start_offset": 13498
+          }
+        ],
+        "case_label": "PN Sidoarjo 398/Pid.Sus/2015",
+        "families": [
+          "ad_family"
+        ],
+        "notes": "Intro87 explains the court's two-element approach. First overall conclusion109 is followed by request110 and court response111 reaffirming fulfilment. Preserve this continuation at parent level; do not attach the entire exchange to Ad2.",
+        "sample_number": 22,
+        "source_path": "123e323557f8d729881165e4916d8fe1.xml",
+        "source_sha256": "65ce972908836a9324bd0570fadcd82b2b8c847e3d1b1d8d0f315ba64ef53106",
+        "traits": [
+          "court_omits_barangsiapa",
+          "related_reasoning_after_overall_conclusion",
+          "nonstandard_overall_conclusion"
+        ]
+      },
+      {
+        "analyses": [
+          {
+            "basis": "363 ayat 1 ke 4 KUHP",
+            "discussions": [
+              {
+                "column": 113,
+                "line": 266,
+                "number": 1,
+                "start_offset": 45027,
+                "text": "ad 1"
+              },
+              {
+                "column": 0,
+                "line": 272,
+                "number": 2,
+                "start_offset": 46395,
+                "text": "ad 2"
+              },
+              {
+                "column": 0,
+                "line": 283,
+                "number": 3,
+                "start_offset": 52915,
+                "text": "ad 3"
+              },
+              {
+                "column": 0,
+                "line": 290,
+                "number": 4,
+                "start_offset": 54831,
+                "text": "ad 4"
+              }
+            ],
+            "end_line": 293,
+            "end_offset": 56840,
+            "reference_id": "r1",
+            "start_line": 261,
+            "start_offset": 44484
+          }
+        ],
+        "case_label": "PN Slawi 126/Pid.B/2015",
+        "families": [
+          "ad_family"
+        ],
+        "notes": "Court examines theft363 although supplied category is penghinaan. Taking and ownership combined. Entire analysis in fakta; category is a sampling description, not a selection truth.",
+        "sample_number": 23,
+        "source_path": "71901dcf494e5cc82167b826c7d8cacc.xml",
+        "source_sha256": "99774223eefb49a3c9670e3829dea6e2e88f981314b2d648b1d5554eefb68b11",
+        "traits": [
+          "inline_heading",
+          "combined_discussion",
+          "reasoning_outside_expected_tag",
+          "supplied_category_disagrees_with_examined_offence"
+        ]
+      },
+      {
+        "analyses": [
+          {
+            "basis": "197 UU 36/2009",
+            "discussions": [
+              {
+                "column": 93,
+                "line": 152,
+                "number": 1,
+                "start_offset": 29238,
+                "text": "barangsiapa ad 1"
+              },
+              {
+                "column": 0,
+                "line": 156,
+                "number": 2,
+                "start_offset": 30283,
+                "text": "dengan sengaja"
+              },
+              {
+                "column": 0,
+                "line": 160,
+                "number": 3,
+                "start_offset": 31435,
+                "text": "memproduksi atau mengedarkan"
+              }
+            ],
+            "end_line": 167,
+            "end_offset": 35437,
+            "reference_id": "r1",
+            "start_line": 148,
+            "start_offset": 28623
+          }
+        ],
+        "case_label": "PN Batang 65/Pid.Sus/2019",
+        "families": [
+          "ad_family"
+        ],
+        "notes": "Titles precede or surround Ad markers: barangsiapa ad1 unsur; dengan sengaja ad2 unsur; third title interrupted by ad3. Preserve the full title prefix with its discussion. Mengadili183 remains inside PH until185.",
+        "sample_number": 24,
+        "source_path": "39ebcd720348c63dcb56a1c77100a003.xml",
+        "source_sha256": "c97c1cb3fb46172e98263737503251bf97a39b5dec564fd84dde7cf944746d66",
+        "traits": [
+          "inline_heading",
+          "heading_title_before_marker",
+          "explicit_alternative_selection",
+          "disposition_header_inside_reasoning_tag"
+        ]
+      },
+      {
+        "analyses": [
+          {
+            "basis": "363 KUHP: introductory ayat 1 ke 3 conflicts with closing ayat 1 ke 4 dan ke 5",
+            "basis_status": "source_qualifier_conflict",
+            "discussions": [
+              {
+                "column": 93,
+                "line": 144,
+                "number": 1,
+                "start_offset": 29647,
+                "text": "ad 1"
+              },
+              {
+                "column": 91,
+                "line": 147,
+                "number": 2,
+                "start_offset": 30343,
+                "text": "ad 2"
+              },
+              {
+                "column": 0,
+                "line": 155,
+                "number": 3,
+                "start_offset": 34904,
+                "text": "ad 3"
+              },
+              {
+                "column": 0,
+                "line": 159,
+                "number": 4,
+                "start_offset": 35643,
+                "text": "ad 4"
+              },
+              {
+                "column": 0,
+                "line": 163,
+                "number": 5,
+                "start_offset": 36346,
+                "text": "ad 5"
+              },
+              {
+                "column": 0,
+                "line": 170,
+                "number": 6,
+                "start_offset": 40694,
+                "text": "ad 6"
+              },
+              {
+                "column": 0,
+                "line": 176,
+                "number": 7,
+                "start_offset": 44859,
+                "text": "ad 7"
+              }
+            ],
+            "end_line": 182,
+            "end_offset": 49736,
+            "reference_id": "r1",
+            "start_line": 136,
+            "start_offset": 28943
+          }
+        ],
+        "case_label": "PN Bale Bandung 680/Pid.B/2018",
+        "families": [
+          "ad_family"
+        ],
+        "notes": "Seven real discussions. Intro136 states363(1)ke3; closing182 states363(1)ke4 dan ke5. Retain both source citations and mark the conflict for selection review rather than choosing a legally corrected value.",
+        "sample_number": 25,
+        "source_path": "14c13bc6016b50dc3cc25345f46e4ebb.xml",
+        "source_sha256": "2b4e89939455d8a33b99d81a5e81a1f13fac923749d86fdc3e515583187a52da",
+        "traits": [
+          "inline_heading",
+          "source_citation_inconsistent"
+        ]
+      },
+      {
+        "analyses": [
+          {
+            "basis": "112 ayat 1 UU 35/2009",
+            "discussions": [
+              {
+                "column": 0,
+                "line": 157,
+                "number": 1,
+                "start_offset": 20522,
+                "text": "ad 1"
+              },
+              {
+                "column": 0,
+                "line": 161,
+                "number": 2,
+                "start_offset": 21206,
+                "text": "ad 2"
+              }
+            ],
+            "end_line": 173,
+            "end_offset": 24636,
+            "reference_id": "r1",
+            "start_line": 154,
+            "start_offset": 20002
+          }
+        ],
+        "case_label": "PN Banyuwangi 862/Pid.Sus/2018",
+        "families": [
+          "ad_family"
+        ],
+        "notes": "Intro154 explicitly chooses second alternative. Closing173 says dakwaan kedua fulfilled but then calls it dakwaan kesatu. Legal article stays112(1); preserve branch-label discrepancy.",
+        "sample_number": 26,
+        "source_path": "3a5e289e2196082b33a4b2823d26406b.xml",
+        "source_sha256": "5a998c0cc47d812e8e7e670eec03aa30e609df521bc62c7dd4d01bec795aa897",
+        "traits": [
+          "source_branch_label_inconsistent",
+          "explicit_alternative_selection"
+        ]
+      },
+      {
+        "analyses": [
+          {
+            "basis": "81 ayat 1 jo 76 d UU 35/2014; source also states amendment/enactment chain UU23/2002 and UU17/2016",
+            "discussions": [
+              {
+                "column": 0,
+                "line": 446,
+                "number": 1,
+                "start_offset": 67248,
+                "text": "ad 1"
+              },
+              {
+                "column": 124,
+                "line": 449,
+                "number": 2,
+                "start_offset": 68318,
+                "text": "ad 2"
+              }
+            ],
+            "end_line": 470,
+            "end_offset": 78331,
+            "reference_id": "r1",
+            "start_line": 444,
+            "start_offset": 66592
+          }
+        ],
+        "case_label": "PN Purwokerto 236/Pid.Sus/2018",
+        "families": [
+          "ad_family"
+        ],
+        "notes": "Two discussions. Citation writes76 d with a separated letter and a long amendment chain; closing470 has an _unk_ article token. Do not fill that missing token from outside knowledge. Mengadili490 lies inside PH491.",
+        "sample_number": 27,
+        "source_path": "b8b2a39cd26fe66bd3b320ee36e9076a.xml",
+        "source_sha256": "0d32188f5c0975b9db1d51fd74fb9afe8fbaf3ef1bfa6ebc49c43ea5e43a8ce3",
+        "traits": [
+          "inline_heading",
+          "joint_legal_basis",
+          "separated_article_letter",
+          "amending_statute_chain",
+          "disposition_header_inside_reasoning_tag"
+        ]
+      },
+      {
+        "analyses": [
+          {
+            "basis": "127 ayat 1 huruf a UU 35/2009",
+            "discussions": [
+              {
+                "column": 0,
+                "line": 173,
+                "number": 1,
+                "start_offset": 34499,
+                "text": "ad 1"
+              },
+              {
+                "column": 0,
+                "line": 178,
+                "number": 2,
+                "start_offset": 36198,
+                "text": "ad 2"
+              }
+            ],
+            "end_line": 192,
+            "end_offset": 42569,
+            "reference_id": "r1",
+            "start_line": 169,
+            "start_offset": 34127
+          }
+        ],
+        "case_label": "PN Bale Bandung 465/Pid.Sus/2019",
+        "families": [
+          "ad_family"
+        ],
+        "notes": "Two discussions in fakta_hukum.182 explains alternatives within the second element; it is not a stop of the whole charge analysis. Closing192 states terpenuhinya seluruh unsur.",
+        "sample_number": 28,
+        "source_path": "2181630b7477c77b2d677449532f2f81.xml",
+        "source_sha256": "506bc370654545a3361a7b0eae39ead5e8024aef81886651fc34232d34f3f76c",
+        "traits": [
+          "reasoning_outside_expected_tag",
+          "subelement_alternatives"
+        ]
+      },
+      {
+        "analyses": [
+          {
+            "basis": "81 ayat 2 UU 35/2014 (amending UU23/2002) jo 64 ayat 1 KUHP",
+            "discussions": [
+              {
+                "column": 51,
+                "line": 160,
+                "number": 1,
+                "start_offset": 58552,
+                "text": "ad 1"
+              },
+              {
+                "column": 0,
+                "line": 163,
+                "number": 2,
+                "start_offset": 59341,
+                "text": "ad 2"
+              },
+              {
+                "column": 0,
+                "line": 173,
+                "number": 3,
+                "start_offset": 65719,
+                "text": "ad 3"
+              },
+              {
+                "column": 0,
+                "line": 176,
+                "number": 4,
+                "start_offset": 66786,
+                "text": "ad 4"
+              }
+            ],
+            "end_line": 178,
+            "end_offset": 68377,
+            "reference_id": "r1",
+            "start_line": 155,
+            "start_offset": 57729
+          }
+        ],
+        "case_label": "PN Slawi 03/Pid.Sus-Anak/2016",
+        "families": [
+          "ad_family"
+        ],
+        "notes": "Four source discussions, with first heading after an incomplete transition. Supplied penghinaan category disagrees with the child-protection article actually examined. All analysis lies in fakta_hukum.",
+        "sample_number": 29,
+        "source_path": "1e25cc4e650f013ee803e8cd246f0dc8.xml",
+        "source_sha256": "957da1a7f5d6bc9fab01124aaad70db93d86e09b72d227c65f277b0b221d3457",
+        "traits": [
+          "inline_heading",
+          "joint_legal_basis",
+          "amending_statute_chain",
+          "reasoning_outside_expected_tag",
+          "supplied_category_disagrees_with_examined_offence"
+        ]
+      },
+      {
+        "analyses": [
+          {
+            "basis": "378 KUHP jo 55 ayat 1 ke 1 KUHP jo 64 ayat 1 KUHP jo 65 ayat 1 KUHP",
+            "discussions": [
+              {
+                "column": 0,
+                "line": 241,
+                "number": 1,
+                "start_offset": 134882,
+                "text": "unsur ke 1"
+              },
+              {
+                "column": 0,
+                "line": 245,
+                "number": 2,
+                "start_offset": 135801,
+                "text": "unsur ke 2"
+              },
+              {
+                "column": 0,
+                "line": 253,
+                "number": 3,
+                "start_offset": 150660,
+                "text": "unsur ke 3"
+              },
+              {
+                "column": 0,
+                "line": 257,
+                "number": 4,
+                "start_offset": 151755,
+                "text": "unsur ke 4"
+              },
+              {
+                "column": 0,
+                "line": 260,
+                "number": 5,
+                "start_offset": 152465,
+                "text": "unsur ke 5"
+              },
+              {
+                "column": 0,
+                "line": 264,
+                "number": 6,
+                "start_offset": 155219,
+                "text": "unsur ke 6"
+              }
+            ],
+            "end_line": 267,
+            "end_offset": 156138,
+            "reference_id": "r1",
+            "related_context": "268-270: responsibility discussion and repeated final finding, kept separate from the core element block",
+            "start_line": 235,
+            "start_offset": 133578
+          }
+        ],
+        "case_label": "PN Purwakarta 73/Pid.B/2015",
+        "families": [
+          "unsur_ke"
+        ],
+        "notes": "Six source discussions. Intro list merges item4 into3 at238, but the actual numbered discussions at241-264 are distinct.267 is the core overall finding;268-270 discuss responsibility and repeat it. Keep that later context available for packet-scope decisions.",
+        "sample_number": 30,
+        "source_path": "d2f2642205fac0f0bb6a1e76be0f0588.xml",
+        "source_sha256": "53560d15af9346372ef4d9b92c68cf6e54a6db7db137e3cf8368e50072bc300e",
+        "traits": [
+          "joint_legal_basis",
+          "reasoning_outside_expected_tag",
+          "source_intro_list_malformed"
+        ]
+      }
+    ],
+    "source_first_rows": [
+      {
+        "case_label": "PN Bangkalan 369/Pid.Sus/2018",
+        "discussion_structure": "{\"families\": [\"ad_family\"], \"traits\": [\"spaced_ad\", \"explicit_alternative_selection\", \"disposition_header_inside_reasoning_tag\"], \"ordinals\": [[1, 2, 3]]}",
+        "examined_articles": "[\"127 ayat 1 huruf a UU 35/2009\"]",
+        "missing_expected_sections": "[]",
+        "original_xml_tags": "[\"kepala_putusan\", \"identitas\", \"riwayat_penahanan\", \"riwayat_perkara\", \"riwayat_tuntutan\", \"riwayat_dakwaan\", \"fakta\", \"fakta_hukum\", \"pertimbangan_hukum\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "212-277",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "core_in_expected_tag_but_tag_includes_disposition_header",
+        "source_evidence": "r1: lines212-277; discussion starts 217:0,221:0,257:0. Third alternative selected. Three source discussions. PH also contains mengadili at293 before its closing tag297.",
+        "source_path": "f114600c3cb2522708d35a2e1a823111.xml",
+        "source_sha256": "8a0953f1dba036dec2d17a1a55d3610362369639981bee46b08ac26de7b82f29",
+        "supplied_category": "narkotika-dan-psikotropika"
+      },
+      {
+        "case_label": "PN Sleman 399/Pid.B/2019",
+        "discussion_structure": "{\"families\": [\"ad_family\"], \"traits\": [\"joint_legal_basis\", \"combined_discussion\", \"explicit_alternative_selection\"], \"ordinals\": [[1, 2, 3, 4]]}",
+        "examined_articles": "[\"378 KUHP jo 55 ayat 1 ke 1 KUHP jo 65 ayat 1 KUHP\"]",
+        "missing_expected_sections": "[]",
+        "original_xml_tags": "[\"kepala_putusan\", \"identitas\", \"riwayat_penahanan\", \"riwayat_perkara\", \"riwayat_tuntutan\", \"riwayat_dakwaan\", \"fakta\", \"fakta_hukum\", \"pertimbangan_hukum\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "549-607",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "core_in_expected_tag; full section correctness not certified",
+        "source_evidence": "r1: lines549-607; discussion starts 554:0,561:0,585:0,598:0. First alternative selected. The second discussion combines intent and several fraud components. Do not split it using statutory expectations.",
+        "source_path": "f39aec130c9c3bdc75ada0b2a2d55fd1.xml",
+        "source_sha256": "faeedd4e6a2af82c647e5d252c2c7071e2055a9f475c4e4f3dc6aea5bee43dea",
+        "supplied_category": "penipuan"
+      },
+      {
+        "case_label": "PN Sidoarjo 522/Pid.Sus/2016",
+        "discussion_structure": "{\"families\": [\"ad_family\"], \"traits\": [\"inline_heading\", \"source_numbering_inconsistent\", \"reasoning_outside_expected_tag\"], \"ordinals\": [[1, 2, 2]]}",
+        "examined_articles": "[\"112 ayat 1 UU 35/2009\"]",
+        "missing_expected_sections": "[\"pertimbangan_hukum\"]",
+        "original_xml_tags": "[\"kepala_putusan\", \"identitas\", \"riwayat_penahanan\", \"riwayat_perkara\", \"riwayat_tuntutan\", \"riwayat_dakwaan\", \"fakta\", \"fakta_hukum\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "117-142",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "reasoning_outside_expected_tag",
+        "source_evidence": "r1: lines117-142; discussion starts 120:0,122:734,129:391. Discussion sequence is literally1,2,2. Third discussion is distinct despite repeated Ad2. All core reasoning is in fakta_hukum; no PH tag. Mengadili also appears inside that tag at152.",
+        "source_path": "30659d9e8dabc3ec13607d2db7d6512a.xml",
+        "source_sha256": "67c1023dfa0d830aa80e2c7c03e45603e680ee4d9027d10bd2cb2f50cf3ffa4b",
+        "supplied_category": "narkotika-dan-psikotropika"
+      },
+      {
+        "case_label": "PN Banjarnegara 146/Pid.B/2016",
+        "discussion_structure": "{\"families\": [\"ad_family\"], \"traits\": [\"joint_legal_basis\", \"citation_without_repeated_pasal\"], \"ordinals\": [[1, 2, 3, 4, 5, 6]]}",
+        "examined_articles": "[\"378 KUHP jo 55 ayat 1 ke 1 KUHP; source omits the second word pasal\"]",
+        "missing_expected_sections": "[]",
+        "original_xml_tags": "[\"kepala_putusan\", \"identitas\", \"riwayat_penahanan\", \"riwayat_perkara\", \"riwayat_tuntutan\", \"riwayat_dakwaan\", \"fakta\", \"fakta_hukum\", \"pertimbangan_hukum\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "192-229",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "core_in_expected_tag; full section correctness not certified",
+        "source_evidence": "r1: lines192-229; discussion starts 199:0,203:0,207:0,211:0,215:0,218:0. Source literally states pasal378 kuhp jo55 ayat1 ke1 kuhp. Six separate source discussions; preserve the citation even where pasal is not repeated.",
+        "source_path": "0c68b918825833234a1b7258ab5bfa40.xml",
+        "source_sha256": "83c61513ce813f5ac9bc2bbb0b0ebd435fae71f50a0daaeee27591681bd4d443",
+        "supplied_category": "penipuan"
+      },
+      {
+        "case_label": "PN Blora 113/Pid.Sus/2019",
+        "discussion_structure": "{\"families\": [\"ad_family\"], \"traits\": [\"inline_heading\", \"heading_title_before_marker\", \"explicit_alternative_selection\"], \"ordinals\": [[1, 2]]}",
+        "examined_articles": "[\"114 ayat 1 UU 35/2009\"]",
+        "missing_expected_sections": "[\"riwayat_penahanan\"]",
+        "original_xml_tags": "[\"kepala_putusan\", \"identitas\", \"riwayat_perkara\", \"riwayat_tuntutan\", \"riwayat_dakwaan\", \"fakta\", \"fakta_hukum\", \"pertimbangan_hukum\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "134-157",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "core_in_expected_tag; full section correctness not certified",
+        "source_evidence": "r1: lines134-157; discussion starts 137:93,141:0. The second title starts at141 with secara tanpa hak ... menawarkan, before the embedded Ad2 marker. Cutting at Ad2 moves that title prefix to the first discussion.",
+        "source_path": "fcc059dc639ec7e954af87df1a6c5b05.xml",
+        "source_sha256": "8fa19bb73843d156fee125d7a7755feb375e899110aac963a7893745af2a7674",
+        "supplied_category": "narkotika-dan-psikotropika"
+      },
+      {
+        "case_label": "PN Ungaran 157/Pid.B/2014",
+        "discussion_structure": "{\"families\": [\"tentang_unsur\"], \"traits\": [\"inline_heading\", \"compact_article_qualifiers\", \"reasoning_outside_expected_tag\"], \"ordinals\": [[1, 2, 3, 4, 5, 6]]}",
+        "examined_articles": "[\"363 ayat 1 ke 4 5 KUHP (compact qualifiers as supplied)\"]",
+        "missing_expected_sections": "[\"fakta_hukum\",\"pertimbangan_hukum\"]",
+        "original_xml_tags": "[\"kepala_putusan\", \"identitas\", \"riwayat_penahanan\", \"riwayat_perkara\", \"riwayat_tuntutan\", \"riwayat_dakwaan\", \"fakta\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "195-250",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "reasoning_outside_expected_tag",
+        "source_evidence": "r1: lines195-250; discussion starts 202:119,206:0,219:115,224:115,238:0,243:277. Six discussions use tentang unsur ke N; several begin inside transition sentences. Intro list has malformed numbering. Entire reasoning lies in fakta.",
+        "source_path": "b96504023491cda9196b0aa2f5667519.xml",
+        "source_sha256": "e6866ff1ce04c2c3e1bbf95092d4464088c87470fc9a4e4f7baaf89fa69c6c77",
+        "supplied_category": "pencurian"
+      },
+      {
+        "case_label": "PN Indramayu 50/Pid.B/2019",
+        "discussion_structure": "{\"families\": [\"ad_family\"], \"traits\": [\"inline_heading\", \"add_heading_variant\", \"joint_article_qualifiers\"], \"ordinals\": [[1, 2, 3, 4, 5, 6, 7]]}",
+        "examined_articles": "[\"365 ayat 2 ke 2 dan ayat 3 KUHP\"]",
+        "missing_expected_sections": "[]",
+        "original_xml_tags": "[\"kepala_putusan\", \"identitas\", \"riwayat_penahanan\", \"riwayat_perkara\", \"riwayat_tuntutan\", \"riwayat_dakwaan\", \"fakta\", \"fakta_hukum\", \"pertimbangan_hukum\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "249-286",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "core_in_expected_tag; full section correctness not certified",
+        "source_evidence": "r1: lines249-286; discussion starts 257:93,260:89,263:101,265:127,270:126,281:371,283:134. All seven headings are spelled add rather than ad, mostly attached to the preceding element conclusion. This is a repeated format within one source, not absent element analysis.",
+        "source_path": "c56f1099ee0633663efcace2b4b8e5da.xml",
+        "source_sha256": "af4a8a3e4c36bb5d0bcced1f38dd0e60ab7742f7d4060f9fba971cd10ef819e6",
+        "supplied_category": "pencurian"
+      },
+      {
+        "case_label": "PN Salatiga 116/Pid.B/2017",
+        "discussion_structure": "{\"families\": [\"ad_family\"], \"traits\": [\"inline_heading\", \"combined_discussion\", \"joint_article_qualifiers\"], \"ordinals\": [[1, 2, 3, 4, 5]]}",
+        "examined_articles": "[\"363 ayat 1 ke 3 dan ke 5 KUHP\"]",
+        "missing_expected_sections": "[]",
+        "original_xml_tags": "[\"kepala_putusan\", \"identitas\", \"riwayat_penahanan\", \"riwayat_perkara\", \"riwayat_tuntutan\", \"riwayat_dakwaan\", \"fakta\", \"fakta_hukum\", \"pertimbangan_hukum\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "155-182",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "core_in_expected_tag; full section correctness not certified",
+        "source_evidence": "r1: lines155-182; discussion starts 162:0,164:499,171:0,174:146,177:583. Five actual divisions. Taking and ownership are combined in Ad2; several subsequent headings follow an element conclusion on the same line.",
+        "source_path": "0793c7bef8ae9fb7f3bfaa348f386ec0.xml",
+        "source_sha256": "9d4fc165ec473209f19caca2a40aac1f28a70f9de308226f139e5b134f5194dc",
+        "supplied_category": "pencurian"
+      },
+      {
+        "case_label": "PN Purwakarta 65/Pid.Sus/2016",
+        "discussion_structure": "{\"families\": [\"ad_family\"], \"traits\": [\"inline_heading\", \"article_in_preceding_context\", \"uuri_statute_variant\", \"reasoning_outside_expected_tag\"], \"ordinals\": [[1, 2]]}",
+        "examined_articles": "[\"114 ayat 1 UU 35/2009 (written uuri at123)\"]",
+        "missing_expected_sections": "[\"riwayat_penahanan\",\"pertimbangan_hukum\"]",
+        "original_xml_tags": "[\"kepala_putusan\", \"identitas\", \"riwayat_perkara\", \"riwayat_tuntutan\", \"riwayat_dakwaan\", \"fakta\", \"fakta_hukum\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "123-140",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "reasoning_outside_expected_tag",
+        "source_evidence": "r1: lines123-140; discussion starts 126:171,130:0. Selected first alternative and article appear at123; element introduction124 does not repeat the article. Ad1 shares the last intro-list line126. All reasoning is in fakta_hukum.",
+        "source_path": "776bfb3c123833de92db864dc40c8fea.xml",
+        "source_sha256": "dc8641addaa4383bcea414f54000735fd6e079e674da7c6f5d59890a8b8f8ed6",
+        "supplied_category": "narkotika-dan-psikotropika"
+      },
+      {
+        "case_label": "PN Kediri 177/Pid.B/2014",
+        "discussion_structure": "{\"families\": [\"ad_family\"], \"traits\": [\"nonstandard_overall_conclusion\", \"reasoning_outside_expected_tag\"], \"ordinals\": [[1, 2, 3, 4, 5]]}",
+        "examined_articles": "[\"363 ayat 1 ke 5 KUHP\"]",
+        "missing_expected_sections": "[\"fakta_hukum\",\"pertimbangan_hukum\"]",
+        "original_xml_tags": "[\"kepala_putusan\", \"identitas\", \"riwayat_penahanan\", \"riwayat_perkara\", \"riwayat_tuntutan\", \"riwayat_dakwaan\", \"fakta\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "176-206",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "reasoning_outside_expected_tag",
+        "source_evidence": "r1: lines176-206; discussion starts 183:0,187:0,191:0,195:0,199:0. Five discussions in fakta. Overall closing206 says dakwaan ... telah terbukti, without an all-unsur formulation. Sentence207 moves to excuses/responsibility.",
+        "source_path": "80bd51a95c29a5b03c0208faddf03b2c.xml",
+        "source_sha256": "20fd28c634d323923ca50acd591bbfe9bf94e754cd6921d13adf7efdbb40e55d",
+        "supplied_category": "pencurian"
+      },
+      {
+        "case_label": "PN Madiun 55/Pid.Sus/2018",
+        "discussion_structure": "{\"families\": [\"ad_family\"], \"traits\": [\"multiple_charge_analyses\", \"negative_primary_then_subsidiary\", \"reuse_of_earlier_reasoning\", \"nonstandard_overall_conclusion\"], \"ordinals\": [[1, 2], [1, 2]]}",
+        "examined_articles": "[\"310 ayat 4 UU 22/2009; primary charge not proved\", \"310 ayat 3 UU 22/2009; subsidiary charge proved\"]",
+        "missing_expected_sections": "[]",
+        "original_xml_tags": "[\"kepala_putusan\", \"identitas\", \"riwayat_penahanan\", \"riwayat_perkara\", \"riwayat_tuntutan\", \"riwayat_dakwaan\", \"fakta\", \"fakta_hukum\", \"pertimbangan_hukum\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "184-222; 223-268",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "core_in_expected_tag; full section correctness not certified",
+        "source_evidence": "r1: lines184-222; discussion starts 188:0,191:0; r2: lines223-268; discussion starts 227:0,229:0. Primary death-result element fails at220-221;222 transitions to subsidiary. Subsidiary every-person discussion explicitly reuses primary228. Closing268 says seluruh pasal rather than seluruh unsur. Rejection of the primary is not a whole-case acquittal.",
+        "source_path": "3ae9ce0b3ba1d75b5720e6a42834bdf7.xml",
+        "source_sha256": "dd5bbc52acd11c86817a4dd750f2569d1dd1994743276bb2536f94e060b3868a",
+        "supplied_category": "tidak-diketahui"
+      },
+      {
+        "case_label": "PN Semarang 443/Pid.Sus/2018",
+        "discussion_structure": "{\"families\": [\"ad_family\"], \"traits\": [\"inline_heading\", \"explicit_alternative_selection\"], \"ordinals\": [[1, 2, 3]]}",
+        "examined_articles": "[\"112 ayat 1 UU 35/2009\"]",
+        "missing_expected_sections": "[]",
+        "original_xml_tags": "[\"kepala_putusan\", \"identitas\", \"riwayat_penahanan\", \"riwayat_perkara\", \"riwayat_tuntutan\", \"riwayat_dakwaan\", \"fakta\", \"fakta_hukum\", \"pertimbangan_hukum\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "138-158",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "core_in_expected_tag; full section correctness not certified",
+        "source_evidence": "r1: lines138-158; discussion starts 142:0,146:384,150:791. Three actual discussions, with Ad2 and Ad3 at the ends of prior conclusions. Preserve all three, without prescribing the two-part grouping used by other112 cases.",
+        "source_path": "30d2e7e1f413d1f4774995062e30126f.xml",
+        "source_sha256": "dfbbbd07bb574ef7ef623f01110a04491a959e2a4e3e5cfdc8a450eda192f39e",
+        "supplied_category": "narkotika-dan-psikotropika"
+      },
+      {
+        "case_label": "PN Jakarta Pusat 1818/Pid.B/2010",
+        "discussion_structure": "{\"families\": [\"unsur_ke\"], \"traits\": [\"partial_reasoning_in_source\", \"source_citation_inconsistent\", \"reasoning_outside_expected_tag\"], \"ordinals\": [[1]]}",
+        "examined_articles": "[\"114 ayat 1 UU 35/2009 as stated in the primary analysis\"]",
+        "missing_expected_sections": "[\"riwayat_penahanan\",\"fakta_hukum\",\"pertimbangan_hukum\"]",
+        "original_xml_tags": "[\"kepala_putusan\", \"identitas\", \"riwayat_perkara\", \"riwayat_tuntutan\", \"riwayat_dakwaan\", \"fakta\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "46-53",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "reasoning_outside_expected_tag",
+        "source_evidence": "r1: lines46-53; discussion starts 50:9. Intro lists3 items, but only barangsiapa is actually discussed before evidence/sentencing54-55. Source calls other items psikotropika and later cites114(2) at66. Do not manufacture missing discussions or resolve the legal inconsistency. Leading2009 on46 belongs to the previous citation.",
+        "source_path": "905281f8b09bfa76e1aba30baed9a043.xml",
+        "source_sha256": "1f3e63270cb162342d172e408762f497b9bf9f05971971200f345926a2e599e8",
+        "supplied_category": "narkotika-dan-psikotropika"
+      },
+      {
+        "case_label": "PN Depok 411/Pid.Sus/2018",
+        "discussion_structure": "{\"families\": [], \"traits\": [\"petikan_without_detailed_reasoning\"], \"ordinals\": []}",
+        "examined_articles": "[]",
+        "missing_expected_sections": "[\"riwayat_tuntutan\",\"riwayat_dakwaan\",\"fakta\",\"fakta_hukum\",\"pertimbangan_hukum\"]",
+        "original_xml_tags": "[\"kepala_putusan\", \"identitas\", \"riwayat_penahanan\", \"riwayat_perkara\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "not supplied",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "petikan_without_detailed_reasoning",
+        "source_evidence": ". Read complete49-line XML. It identifies itself as petikan at4-5, cites112(1) at30 and gives the operative verdict33-41. No element-by-element reasoning is supplied. Keep this sampled file rather than substituting another.",
+        "source_path": "74a82262294a3a94962fd7b30f5ed506.xml",
+        "source_sha256": "171655c258480eac9bd26bc5f29526236530b36ab4b73827dba990dc4b06117c",
+        "supplied_category": "narkotika-dan-psikotropika"
+      },
+      {
+        "case_label": "PN Sampang 166/Pid.B/2014",
+        "discussion_structure": "{\"families\": [\"ad_family\"], \"traits\": [\"compact_article_qualifiers\", \"combined_discussion\", \"reasoning_outside_expected_tag\"], \"ordinals\": [[1, 2, 3, 4]]}",
+        "examined_articles": "[\"363 ayat 1 ke 1 3 4 KUHP (compact qualifiers as supplied)\"]",
+        "missing_expected_sections": "[\"pertimbangan_hukum\"]",
+        "original_xml_tags": "[\"kepala_putusan\", \"identitas\", \"riwayat_penahanan\", \"riwayat_perkara\", \"riwayat_tuntutan\", \"riwayat_dakwaan\", \"fakta\", \"fakta_hukum\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "239-272",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "reasoning_outside_expected_tag",
+        "source_evidence": "r1: lines239-272; discussion starts 245:0,248:0,259:0,265:0. Four source discussions; taking, ownership, intention and animal qualifier are combined in Ad2. Whole reasoning appears in fakta_hukum. Intro and closing retain compact ke1 3 4 qualifiers.",
+        "source_path": "3e26aac09c37072b069a45651862d414.xml",
+        "source_sha256": "7856ca10f95d7a4e3d57cf04e6b69f474b6b5076768a3922dcc29f47b03611ad",
+        "supplied_category": "pencurian"
+      },
+      {
+        "case_label": "PN Kebumen 52/Pid.B/2019",
+        "discussion_structure": "{\"families\": [\"ad_family\"], \"traits\": [\"inline_heading\"], \"ordinals\": [[1, 2, 3]]}",
+        "examined_articles": "[\"480 ke 2 KUHP\"]",
+        "missing_expected_sections": "[]",
+        "original_xml_tags": "[\"kepala_putusan\", \"identitas\", \"riwayat_penahanan\", \"riwayat_perkara\", \"riwayat_tuntutan\", \"riwayat_dakwaan\", \"fakta\", \"fakta_hukum\", \"pertimbangan_hukum\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "245-273",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "core_in_expected_tag; full section correctness not certified",
+        "source_evidence": "r1: lines245-273; discussion starts 248:0,254:206,262:137. Three source discussions, including Ad2 after an introductory transition and Ad3 after the preceding element conclusion.",
+        "source_path": "40bfab6b7baf17bb1ed5c8d627d50316.xml",
+        "source_sha256": "6853262a3b8e62eba0a674fb2a60892a72565a9685e721b5cda99db1eee7fd0b",
+        "supplied_category": "penadahan"
+      },
+      {
+        "case_label": "PN Kepanjen 804/Pid.B/2014",
+        "discussion_structure": "{\"families\": [\"ad_family\", \"number_before_unsur\"], \"traits\": [\"wrapped_heading\", \"inline_heading\", \"joint_legal_basis\", \"explicit_other_charges_not_examined\"], \"ordinals\": [[1, 2, 3, 4]]}",
+        "examined_articles": "[\"340 KUHP jo 55 ayat 1 ke 1 KUHP\"]",
+        "missing_expected_sections": "[\"riwayat_penahanan\"]",
+        "original_xml_tags": "[\"kepala_putusan\", \"identitas\", \"riwayat_perkara\", \"riwayat_tuntutan\", \"riwayat_dakwaan\", \"fakta\", \"fakta_hukum\", \"pertimbangan_hukum\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "191-297",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "core_in_expected_tag; full section correctness not certified",
+        "source_evidence": "r1: lines191-297; discussion starts 195:284,200:0,221:0,263:0. First discussion marker is a d at end195 plus1 at start196; later discussions are2/3/4 unsur.294-297 contain repeated overall conclusions and explicit non-examination of other charges. Plea301 concerns sentencing, not element rebuttal.",
+        "source_path": "1957a1b971b41a31d366aba3eb6403c3.xml",
+        "source_sha256": "78a90ee62b00d05bac5f0c4fc2033b48f6ba334ac31aa2ca617cfddc1fd5ba53",
+        "supplied_category": "pembunuhan"
+      },
+      {
+        "case_label": "PN Cibinong 93/Pid.Sus/2018",
+        "discussion_structure": "{\"families\": [\"ad_family\"], \"traits\": [\"inline_heading\", \"uuri_statute_variant\", \"reasoning_outside_expected_tag\", \"adopted_prosecution_reasoning\"], \"ordinals\": [[1, 2, 3]]}",
+        "examined_articles": "[\"112 ayat 1 UU 35/2009 (written uuri)\"]",
+        "missing_expected_sections": "[\"identitas\",\"riwayat_penahanan\",\"riwayat_tuntutan\",\"pertimbangan_hukum\"]",
+        "original_xml_tags": "[\"kepala_putusan\", \"riwayat_perkara\", \"riwayat_dakwaan\", \"fakta\", \"fakta_hukum\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "79-97",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "reasoning_outside_expected_tag",
+        "source_evidence": "r1: lines79-97; discussion starts 83:0,86:71,92:0. Court explicitly adopts prosecution reasoning for the second alternative. Three source discussions. Closing97 states terpenuhinya seluruh unsur. All core text lies in fakta_hukum.",
+        "source_path": "e7cf8782c0258699f2a0fe234b377c6d.xml",
+        "source_sha256": "0a2dbfbf6336ad36099c7adbdf8d78715f5184ad72f5909c97ff5b5827f37039",
+        "supplied_category": "narkotika-dan-psikotropika"
+      },
+      {
+        "case_label": "PN Garut 178/Pid.Sus/2014",
+        "discussion_structure": "{\"families\": [\"ad_family\"], \"traits\": [\"inline_heading\", \"source_numbering_inconsistent\"], \"ordinals\": [[1, 3]]}",
+        "examined_articles": "[\"111 ayat 1 UU 35/2009\"]",
+        "missing_expected_sections": "[\"fakta_hukum\"]",
+        "original_xml_tags": "[\"kepala_putusan\", \"identitas\", \"riwayat_penahanan\", \"riwayat_perkara\", \"riwayat_tuntutan\", \"riwayat_dakwaan\", \"fakta\", \"pertimbangan_hukum\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "83-95",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "core_in_expected_tag; full section correctness not certified",
+        "source_evidence": "r1: lines83-95; discussion starts 86:147,90:0. Two listed elements and two discussions, but the second heading literally says Ad3. Preserve ordinal sequence1,3 and the source's second discussion rather than inventing a missing group.",
+        "source_path": "41bd599c88952d530fb1133e32e8d014.xml",
+        "source_sha256": "c5626287b6fa0661be2b093b7d4d36e5d3ec8ffeec3b90a788029489a378cd22",
+        "supplied_category": "narkotika-dan-psikotropika"
+      },
+      {
+        "case_label": "PN Jakarta Pusat 488/Pid.Sus/2018",
+        "discussion_structure": "{\"families\": [\"ad_family\"], \"traits\": [\"uuri_statute_variant\", \"reasoning_outside_expected_tag\"], \"ordinals\": [[1, 2]]}",
+        "examined_articles": "[\"114 ayat 1 UU 35/2009 (written uuri in introduction)\"]",
+        "missing_expected_sections": "[\"riwayat_penahanan\",\"fakta_hukum\",\"pertimbangan_hukum\"]",
+        "original_xml_tags": "[\"kepala_putusan\", \"riwayat_perkara\", \"identitas\", \"riwayat_tuntutan\", \"riwayat_dakwaan\", \"fakta\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "79-94",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "reasoning_outside_expected_tag",
+        "source_evidence": "r1: lines79-94; discussion starts 82:0,84:0. Two actual discussions in fakta. Closing94 follows the same factual-legal reasoning block. Preserve their placement without creating PH tags in the original.",
+        "source_path": "10cac439c57c14f40c8ce47cbe5ba535.xml",
+        "source_sha256": "1b025d916692eba56b9a6e92b6f67aa896685d795b19e0883becc01168f9698a",
+        "supplied_category": "narkotika-dan-psikotropika"
+      },
+      {
+        "case_label": "PN Lamongan 45/Pid.B/2019",
+        "discussion_structure": "{\"families\": [\"ad_family\"], \"traits\": [\"inline_heading\", \"joint_legal_basis\", \"explicit_alternative_selection\"], \"ordinals\": [[1, 2, 3, 4, 5]]}",
+        "examined_articles": "[\"374 KUHP jo 55 ayat 1 KUHP\"]",
+        "missing_expected_sections": "[\"identitas\"]",
+        "original_xml_tags": "[\"kepala_putusan\", \"riwayat_penahanan\", \"riwayat_perkara\", \"riwayat_tuntutan\", \"riwayat_dakwaan\", \"fakta\", \"fakta_hukum\", \"pertimbangan_hukum\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "122-146",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "core_in_expected_tag; full section correctness not certified",
+        "source_evidence": "r1: lines122-146; discussion starts 129:0,135:0,138:109,141:0,143:808. Selected first alternative. Five source divisions, including inline Ad3 and Ad5. No unstated ke qualifier is added to Pasal55.",
+        "source_path": "91c61c738ead39a1be35d57615738c95.xml",
+        "source_sha256": "17e95834913e389534fe8f3965e4b624ecb62dae385b0baf43b4ae7e829b0aa6",
+        "supplied_category": "penggelapan"
+      },
+      {
+        "case_label": "PN Sidoarjo 398/Pid.Sus/2015",
+        "discussion_structure": "{\"families\": [\"ad_family\"], \"traits\": [\"court_omits_barangsiapa\", \"related_reasoning_after_overall_conclusion\", \"nonstandard_overall_conclusion\"], \"ordinals\": [[1, 2]]}",
+        "examined_articles": "[\"112 ayat 1 UU 35/2009; court explicitly excludes barangsiapa as a separate element\"]",
+        "missing_expected_sections": "[\"fakta_hukum\"]",
+        "original_xml_tags": "[\"kepala_putusan\", \"identitas\", \"riwayat_penahanan\", \"riwayat_perkara\", \"riwayat_dakwaan\", \"fakta\", \"riwayat_tuntutan\", \"pertimbangan_hukum\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "87-111",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "core_in_expected_tag; full section correctness not certified",
+        "source_evidence": "r1: lines87-111; discussion starts 91:0,99:0. Intro87 explains the court's two-element approach. First overall conclusion109 is followed by request110 and court response111 reaffirming fulfilment. Preserve this continuation at parent level; do not attach the entire exchange to Ad2.",
+        "source_path": "123e323557f8d729881165e4916d8fe1.xml",
+        "source_sha256": "65ce972908836a9324bd0570fadcd82b2b8c847e3d1b1d8d0f315ba64ef53106",
+        "supplied_category": "narkotika-dan-psikotropika"
+      },
+      {
+        "case_label": "PN Slawi 126/Pid.B/2015",
+        "discussion_structure": "{\"families\": [\"ad_family\"], \"traits\": [\"inline_heading\", \"combined_discussion\", \"reasoning_outside_expected_tag\", \"supplied_category_disagrees_with_examined_offence\"], \"ordinals\": [[1, 2, 3, 4]]}",
+        "examined_articles": "[\"363 ayat 1 ke 4 KUHP\"]",
+        "missing_expected_sections": "[\"fakta_hukum\",\"pertimbangan_hukum\"]",
+        "original_xml_tags": "[\"kepala_putusan\", \"identitas\", \"riwayat_penahanan\", \"riwayat_perkara\", \"riwayat_tuntutan\", \"riwayat_dakwaan\", \"fakta\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "261-293",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "reasoning_outside_expected_tag",
+        "source_evidence": "r1: lines261-293; discussion starts 266:113,272:0,283:0,290:0. Court examines theft363 although supplied category is penghinaan. Taking and ownership combined. Entire analysis in fakta; category is a sampling description, not a selection truth.",
+        "source_path": "71901dcf494e5cc82167b826c7d8cacc.xml",
+        "source_sha256": "99774223eefb49a3c9670e3829dea6e2e88f981314b2d648b1d5554eefb68b11",
+        "supplied_category": "penghinaan"
+      },
+      {
+        "case_label": "PN Batang 65/Pid.Sus/2019",
+        "discussion_structure": "{\"families\": [\"ad_family\"], \"traits\": [\"inline_heading\", \"heading_title_before_marker\", \"explicit_alternative_selection\", \"disposition_header_inside_reasoning_tag\"], \"ordinals\": [[1, 2, 3]]}",
+        "examined_articles": "[\"197 UU 36/2009\"]",
+        "missing_expected_sections": "[]",
+        "original_xml_tags": "[\"kepala_putusan\", \"identitas\", \"riwayat_penahanan\", \"riwayat_perkara\", \"riwayat_tuntutan\", \"riwayat_dakwaan\", \"fakta\", \"fakta_hukum\", \"pertimbangan_hukum\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "148-167",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "core_in_expected_tag_but_tag_includes_disposition_header",
+        "source_evidence": "r1: lines148-167; discussion starts 152:93,156:0,160:0. Titles precede or surround Ad markers: barangsiapa ad1 unsur; dengan sengaja ad2 unsur; third title interrupted by ad3. Preserve the full title prefix with its discussion. Mengadili183 remains inside PH until185.",
+        "source_path": "39ebcd720348c63dcb56a1c77100a003.xml",
+        "source_sha256": "c97c1cb3fb46172e98263737503251bf97a39b5dec564fd84dde7cf944746d66",
+        "supplied_category": "tidak-diketahui"
+      },
+      {
+        "case_label": "PN Bale Bandung 680/Pid.B/2018",
+        "discussion_structure": "{\"families\": [\"ad_family\"], \"traits\": [\"inline_heading\", \"source_citation_inconsistent\"], \"ordinals\": [[1, 2, 3, 4, 5, 6, 7]]}",
+        "examined_articles": "[\"363 KUHP: introductory ayat 1 ke 3 conflicts with closing ayat 1 ke 4 dan ke 5\"]",
+        "missing_expected_sections": "[]",
+        "original_xml_tags": "[\"kepala_putusan\", \"identitas\", \"riwayat_penahanan\", \"riwayat_perkara\", \"riwayat_tuntutan\", \"riwayat_dakwaan\", \"fakta\", \"fakta_hukum\", \"pertimbangan_hukum\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "136-182",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "core_in_expected_tag; full section correctness not certified",
+        "source_evidence": "r1: lines136-182; discussion starts 144:93,147:91,155:0,159:0,163:0,170:0,176:0. Seven real discussions. Intro136 states363(1)ke3; closing182 states363(1)ke4 dan ke5. Retain both source citations and mark the conflict for selection review rather than choosing a legally corrected value.",
+        "source_path": "14c13bc6016b50dc3cc25345f46e4ebb.xml",
+        "source_sha256": "2b4e89939455d8a33b99d81a5e81a1f13fac923749d86fdc3e515583187a52da",
+        "supplied_category": "pencurian"
+      },
+      {
+        "case_label": "PN Banyuwangi 862/Pid.Sus/2018",
+        "discussion_structure": "{\"families\": [\"ad_family\"], \"traits\": [\"source_branch_label_inconsistent\", \"explicit_alternative_selection\"], \"ordinals\": [[1, 2]]}",
+        "examined_articles": "[\"112 ayat 1 UU 35/2009\"]",
+        "missing_expected_sections": "[]",
+        "original_xml_tags": "[\"kepala_putusan\", \"identitas\", \"riwayat_penahanan\", \"riwayat_perkara\", \"riwayat_tuntutan\", \"riwayat_dakwaan\", \"fakta\", \"fakta_hukum\", \"pertimbangan_hukum\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "154-173",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "core_in_expected_tag; full section correctness not certified",
+        "source_evidence": "r1: lines154-173; discussion starts 157:0,161:0. Intro154 explicitly chooses second alternative. Closing173 says dakwaan kedua fulfilled but then calls it dakwaan kesatu. Legal article stays112(1); preserve branch-label discrepancy.",
+        "source_path": "3a5e289e2196082b33a4b2823d26406b.xml",
+        "source_sha256": "5a998c0cc47d812e8e7e670eec03aa30e609df521bc62c7dd4d01bec795aa897",
+        "supplied_category": "narkotika-dan-psikotropika"
+      },
+      {
+        "case_label": "PN Purwokerto 236/Pid.Sus/2018",
+        "discussion_structure": "{\"families\": [\"ad_family\"], \"traits\": [\"inline_heading\", \"joint_legal_basis\", \"separated_article_letter\", \"amending_statute_chain\", \"disposition_header_inside_reasoning_tag\"], \"ordinals\": [[1, 2]]}",
+        "examined_articles": "[\"81 ayat 1 jo 76 d UU 35/2014; source also states amendment/enactment chain UU23/2002 and UU17/2016\"]",
+        "missing_expected_sections": "[\"identitas\"]",
+        "original_xml_tags": "[\"kepala_putusan\", \"riwayat_penahanan\", \"riwayat_perkara\", \"riwayat_tuntutan\", \"riwayat_dakwaan\", \"fakta\", \"fakta_hukum\", \"pertimbangan_hukum\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "444-470",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "core_in_expected_tag_but_tag_includes_disposition_header",
+        "source_evidence": "r1: lines444-470; discussion starts 446:0,449:124. Two discussions. Citation writes76 d with a separated letter and a long amendment chain; closing470 has an _unk_ article token. Do not fill that missing token from outside knowledge. Mengadili490 lies inside PH491.",
+        "source_path": "b8b2a39cd26fe66bd3b320ee36e9076a.xml",
+        "source_sha256": "0d32188f5c0975b9db1d51fd74fb9afe8fbaf3ef1bfa6ebc49c43ea5e43a8ce3",
+        "supplied_category": "tidak-diketahui"
+      },
+      {
+        "case_label": "PN Bale Bandung 465/Pid.Sus/2019",
+        "discussion_structure": "{\"families\": [\"ad_family\"], \"traits\": [\"reasoning_outside_expected_tag\", \"subelement_alternatives\"], \"ordinals\": [[1, 2]]}",
+        "examined_articles": "[\"127 ayat 1 huruf a UU 35/2009\"]",
+        "missing_expected_sections": "[\"identitas\",\"pertimbangan_hukum\"]",
+        "original_xml_tags": "[\"kepala_putusan\", \"riwayat_penahanan\", \"riwayat_perkara\", \"riwayat_tuntutan\", \"riwayat_dakwaan\", \"fakta\", \"fakta_hukum\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "169-192",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "reasoning_outside_expected_tag",
+        "source_evidence": "r1: lines169-192; discussion starts 173:0,178:0. Two discussions in fakta_hukum.182 explains alternatives within the second element; it is not a stop of the whole charge analysis. Closing192 states terpenuhinya seluruh unsur.",
+        "source_path": "2181630b7477c77b2d677449532f2f81.xml",
+        "source_sha256": "506bc370654545a3361a7b0eae39ead5e8024aef81886651fc34232d34f3f76c",
+        "supplied_category": "narkotika-dan-psikotropika"
+      },
+      {
+        "case_label": "PN Slawi 03/Pid.Sus-Anak/2016",
+        "discussion_structure": "{\"families\": [\"ad_family\"], \"traits\": [\"inline_heading\", \"joint_legal_basis\", \"amending_statute_chain\", \"reasoning_outside_expected_tag\", \"supplied_category_disagrees_with_examined_offence\"], \"ordinals\": [[1, 2, 3, 4]]}",
+        "examined_articles": "[\"81 ayat 2 UU 35/2014 (amending UU23/2002) jo 64 ayat 1 KUHP\"]",
+        "missing_expected_sections": "[\"identitas\",\"pertimbangan_hukum\"]",
+        "original_xml_tags": "[\"kepala_putusan\", \"riwayat_penahanan\", \"riwayat_perkara\", \"riwayat_tuntutan\", \"riwayat_dakwaan\", \"fakta\", \"fakta_hukum\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "155-178",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "reasoning_outside_expected_tag",
+        "source_evidence": "r1: lines155-178; discussion starts 160:51,163:0,173:0,176:0. Four source discussions, with first heading after an incomplete transition. Supplied penghinaan category disagrees with the child-protection article actually examined. All analysis lies in fakta_hukum.",
+        "source_path": "1e25cc4e650f013ee803e8cd246f0dc8.xml",
+        "source_sha256": "957da1a7f5d6bc9fab01124aaad70db93d86e09b72d227c65f277b0b221d3457",
+        "supplied_category": "penghinaan"
+      },
+      {
+        "case_label": "PN Purwakarta 73/Pid.B/2015",
+        "discussion_structure": "{\"families\": [\"unsur_ke\"], \"traits\": [\"joint_legal_basis\", \"reasoning_outside_expected_tag\", \"source_intro_list_malformed\"], \"ordinals\": [[1, 2, 3, 4, 5, 6]]}",
+        "examined_articles": "[\"378 KUHP jo 55 ayat 1 ke 1 KUHP jo 64 ayat 1 KUHP jo 65 ayat 1 KUHP\"]",
+        "missing_expected_sections": "[\"pertimbangan_hukum\"]",
+        "original_xml_tags": "[\"kepala_putusan\", \"identitas\", \"riwayat_penahanan\", \"riwayat_perkara\", \"riwayat_tuntutan\", \"riwayat_dakwaan\", \"fakta\", \"fakta_hukum\", \"amar_putusan\", \"penutup\"]",
+        "reasoning_location": "235-267",
+        "review_status": "source_first_structural_review_completed; researcher_confirmation_pending",
+        "section_annotation_finding": "reasoning_outside_expected_tag",
+        "source_evidence": "r1: lines235-267; discussion starts 241:0,245:0,253:0,257:0,260:0,264:0. Six source discussions. Intro list merges item4 into3 at238, but the actual numbered discussions at241-264 are distinct.267 is the core overall finding;268-270 discuss responsibility and repeat it. Keep that later context available for packet-scope decisions.",
+        "source_path": "d2f2642205fac0f0bb6a1e76be0f0588.xml",
+        "source_sha256": "53560d15af9346372ef4d9b92c68cf6e54a6db7db137e3cf8368e50072bc300e",
+        "supplied_category": "penipuan"
+      }
+    ],
+    "source_first_saved_at": "2026-10-21T07:49:46.015441+00:00",
+    "split": "development"
+  },
+  "selection_sha256": "0e2f795f07c8690806843bbd2db583dc6658f2daaa0d21a29b9c28305267f3ee",
+  "semantic_validation": "not_performed",
+  "source_anchor_validation": "passed_for_indexed_files",
+  "source_directory": "C:\\Users\\nano\\Documents\\Kuliah\\SEM 9\\Undergrad Thesis\\indo-law\\dataset",
+  "source_subset_manifest_sha256": "0ea12ffebafedfeac81aa5a3db83b938315f864526f17529451c91ee46e2772a",
+  "split": "development",
+  "stage": "02_reasoning_index",
+  "started_at": "2026-10-21T07:49:56.476393+00:00",
+  "status": "completed"
+}

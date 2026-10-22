@@ -1,0 +1,35 @@
+{
+  "selection_version": "fixed-review-20261021",
+  "split": "development",
+  "description": "Seven fresh diagnostic sources; current rules fixed; not an accuracy benchmark.",
+  "entries": [
+    {
+      "source_path": "f9d07b3503b18b45d40262b00e599216.xml",
+      "case_label": "PN Rembang 43/Pid.Sus/2013"
+    },
+    {
+      "source_path": "86454159dc19534ff235663bec15678e.xml",
+      "case_label": "PN Sidoarjo 178/Pid.B/2017"
+    },
+    {
+      "source_path": "52e6be6b5d1c3d93ea0c266db87822ac.xml",
+      "case_label": "PN Purwokerto 145/Pid.B/2011"
+    },
+    {
+      "source_path": "32b5134a8838edf727f7af2495ea5309.xml",
+      "case_label": "PN Cianjur 83/Pid.B/2017"
+    },
+    {
+      "source_path": "3e9f4b0bbc8f0f7ea8df3fc0eedc7c0b.xml",
+      "case_label": "PN Bangkalan 261/Pid.Sus/2019"
+    },
+    {
+      "source_path": "9c0b01ff7b03e8e7cd8aedc3cd71bfb5.xml",
+      "case_label": "PN Bangil 255/Pid.Sus/2016"
+    },
+    {
+      "source_path": "5c09cad19f75609c95ea56691b799bd4.xml",
+      "case_label": "PN Sumedang 123/Pid.B/2013"
+    }
+  ]
+}
