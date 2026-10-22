@@ -1,0 +1,55 @@
+{
+  "experiment_version": "0.1",
+  "stage": "first-then-five",
+  "first_packet_id": "sidoarjo_substantive",
+  "manifest": "data/selection_manifest_substantive.json",
+  "prompt_style": "few-shot",
+  "schema_version": "0.2",
+  "model": {
+    "name": "Qwen3.5-4B",
+    "original_checkpoint": "Qwen/Qwen3.5-4B",
+    "repository": "unsloth/Qwen3.5-4B-GGUF",
+    "revision": "e87f176479d0855a907a41277aca2f8ee7a09523",
+    "filename": "Qwen3.5-4B-Q8_0.gguf",
+    "sha256": "10cc391b403021dd11c614679d2fd92f611c3681d29e29651b717316965d61e1",
+    "size_bytes": 4482403488,
+    "weight_quantization": "Q8_0",
+    "task_fine_tuned": false
+  },
+  "engine": {
+    "name": "llama.cpp",
+    "release": "v0.7.0",
+    "commit": "620d2225cc436ab0b001e3200e590e3b286ef9ab",
+    "cuda_architectures": "75",
+    "build_jobs": 2,
+    "visible_devices": "0",
+    "required_gpu_name": "T4",
+    "context_size": 32768,
+    "batch_size": 128,
+    "micro_batch_size": 64,
+    "gpu_layers": 999,
+    "flash_attention": "off",
+    "cache_type_k": "f16",
+    "cache_type_v": "f16",
+    "startup_timeout_seconds": 900,
+    "request_timeout_seconds": 1800
+  },
+  "generation": {
+    "n_predict": 8192,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "seed": 42
+  },
+  "policy": {
+    "thinking": false,
+    "reference_corrections": 0,
+    "verbalization": false,
+    "constrained_decoding": false,
+    "cache_prompt": false,
+    "automatic_generation_retries": 0,
+    "silent_prompt_truncation": false
+  }
+}
