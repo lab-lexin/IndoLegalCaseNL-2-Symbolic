@@ -1,0 +1,99 @@
+{
+  "packet_id": "purworejo_21_2015_substantive",
+  "case_id": "ad87da7edee4ff44023646ef4e113a45",
+  "case_label": "PN Purworejo 21/Pid.B/2015",
+  "source": {
+    "path": "data/sources/ad87da7edee4ff44023646ef4e113a45.xml",
+    "sha256": "a3c57b935a2eb19ea0ba6329cb23b143169dfdd630c1c5197eaeb39b106dbf9c",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "id": "p123",
+      "text": "a d",
+      "line": 123,
+      "section": "fakta",
+      "column_start": 368,
+      "column_end": 371
+    },
+    {
+      "id": "p124",
+      "text": "2 tentang unsur mengambil sesuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain",
+      "line": 124,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 101
+    },
+    {
+      "id": "p125",
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah mengambil untuk dikuasainya maksudnya pencuri mengambil barang itu barang tersebut belum ada dalam kekuasaannya dan pengambilan itu sudah dapat dikatakan selesai apabila barang tersebut sudah pindah tempat",
+      "line": 125,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 259
+    },
+    {
+      "id": "p126",
+      "text": "menimbang bahwa yang dimaksud dengan barang adalah benda yang menurut memorie van toelichting mengenai pembentukan pasal 362 yang dimaksud dengan benda atau goed adalah benda berwujud yang menurut sifatnya dapat dipindahkan bergerak",
+      "line": 126,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 232
+    },
+    {
+      "id": "p127",
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum di persidangan bahwa pada hari senin tanggal 08 desember 2014 sekitar kurang lebih pukul 01 45 wib terdakwa telah mengambil 1 satu unit kbm mitsubishi pick up komplek pasar suronegaran dengan cara mencongkel karet kaca pintu kanan bagian bawah menggunakan obeng pipih yang terbuat dari besi sehingga karet pintu dapat terbuka kemudian didiorong bagian pengunci pintu mobil dengan menggunakan bambu tipis sehingga kunci dan pintu mobil terbuka lalu terdakwa dapat masuk ke dalam mobil dan membuka kunci pengaman setir dengan menginjak pedal gas sehingga kunci pengaman setir terbuka lalu terdakwa melepas kabel saklar starter dan disambung dengan kabel saklar starter yang sudah dibawa oleh terdakwa kemudian terdakwa mengendarai mobil tersebut menuju bandung",
+      "line": 127,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 804
+    },
+    {
+      "id": "p128a",
+      "text": "menimbang bahwa 1 satu unit kbm mitsubishi pick up dengan no pol ab 8870 jn tahun 2012 termasuk kedalam suatu barang dimana 1 satu unit kbm mitsubishi pick up tersebut adalah milik ipung dwi haryanto yang digunakan oleh adiknya yaitu saksi teguh riwantomo bin durohim dan bukan milik terdakwa sehingga majelis hakim berpendapat bahwa unsur mengambil sesuatu barang yang seluruhnya termasuk kepunyaan orang lain sudah terpenuhi menurut hukum",
+      "line": 128,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 440
+    },
+    {
+      "id": "p128b",
+      "text": "a d 3 tentang unsur dengan maksud akan memiliki barang itu dengan melawan hak",
+      "line": 128,
+      "section": "fakta",
+      "column_start": 441,
+      "column_end": 518
+    },
+    {
+      "id": "p129",
+      "text": "menimbang bahwa yang dimaksud dengan dengan sengaja atau dengan maksud untuk memiliki barang adalah pengambilan harus dengan sengaja dan bertujuan untuk dikuasai dan dimiliki sedangkan yang dimaksud dengan secara melawan hukum adalah berbuat sesuatu atau tidak berbuat sesuatu yang bertentangan dengan hak orang lain atau bertentangan dengan kewajiban hukum si pelaku atau bertentangan dengan kepatutan atau tata susila",
+      "line": 129,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 419
+    },
+    {
+      "id": "p130",
+      "text": "menimbang bahwa sesuai dengan fakta hukum di persidangan oleh karena unit kbm mitsubishi pick up dengan no pol ab 8870 jn tahun 2012 telah hilang sehingga saksi teguh riwantomo melaporkan kejadian tersebut ke polres dan terdakwa membawa mobil tersebut ke bandung dengan maksud akan menjual mobil tersebut di daerah bandung karena bertentangan dengan hak korban kemudian terdakwa bermaksud menjualnya tanpa sepengetahuan korban dengan demikian majelis hakim berpendapat unsur ini seudah terpenuhi menurut hukum",
+      "line": 130,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 509
+    }
+  ],
+  "context": [],
+  "selection": {
+    "method": "manual_review",
+    "start_line": 123,
+    "end_line": 130,
+    "notes": [
+      "Selected basis: Pasal 362 KUHP; complete combined taking/ownership Ad 2 and unlawful-intention Ad 3.",
+      "The Ad 2 marker is wrapped: retain only the trailing a d from line 123, followed by its number and heading at line 124.",
+      "Split line 128 at a d 3, keeping the Ad 2 conclusion and Ad 3 heading in separate exact slices.",
+      "Preserve intention to sell as intention, alongside the account of opening and driving the pickup.",
+      "Select by the examined article: supplied offence metadata says penghinaan; the selected source examines theft under Pasal 362.",
+      "Exclude the first element discussion and the overall offence conclusion beginning at line 131."
+    ]
+  }
+}

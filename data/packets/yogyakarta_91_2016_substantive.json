@@ -1,0 +1,122 @@
+{
+  "packet_id": "yogyakarta_91_2016_substantive",
+  "case_id": "83b38ca2ce7d9d63dafdee4847f15a82",
+  "case_label": "PN Yogyakarta 91/Pid.B/2016",
+  "source": {
+    "path": "data/sources/83b38ca2ce7d9d63dafdee4847f15a82.xml",
+    "sha256": "eeaa726c39b581d9f3db42072a2651e127806d55b1aac2b62c5f90ef52b6c0c6",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "id": "p197",
+      "text": "ad 2 unsur mengambil sesuatu barang",
+      "line": 197,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 35
+    },
+    {
+      "id": "p198",
+      "text": "menimbang bahwa pengertian mengambil disini adalah memindahkan penguasaan terhadap suatu barang yang sebelumnya tidak berada dalam kekuasaannya dan dibawa masuk ke dalam penguasaannya sedangkan yang dimaksud dengan sesuatu barang adalah setiap benda baik yang bergerak maupun benda tetap yang mempunyai nilai ekonomi",
+      "line": 198,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 316
+    },
+    {
+      "id": "p199",
+      "text": "menimbang bahwa sesuai dengan fakta fakta hukum yang yang diperoleh dalam persidangan diketahui",
+      "line": 199,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 95
+    },
+    {
+      "id": "p200",
+      "text": "bahwa pada hari selasa tanggal 02 februari 2016 sekira jam 13 00 wib bertempat di dalam rumah kos yang berada di jl semangu 110 rt 03 rw 01 rejowinangun kotagede yogyakarta terdakwa telah mengambil satu unit sepeda motor suzuki satria fu warna merah hitam no pol bm 4008 ym noka _unk_ nosin _unk_ id 859041 tahun 2012 atas nama bukhari m milik saksi yudhistira uji dirgantara",
+      "line": 200,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 375
+    },
+    {
+      "id": "p201",
+      "text": "bahwa cara terdakwa mengambil sepeda motor tersebut adalah dengan menggunakan kunci duplikat motor yang ada pada terdakwa karena dahulu ketika terdakwa meminjam motor kepada yudhistira uji dirgantara kunci",
+      "line": 201,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 205
+    },
+    {
+      "id": "p202",
+      "text": "bahwa sepeda motor tersebut telah dijual oleh terdakwa kepada ahmad fatkhanudin dan terdakwa memperoleh uang sejumlah rp 3 000 000 00 tiga juta rupiah",
+      "line": 202,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 150
+    },
+    {
+      "id": "p203",
+      "text": "menimbang bahwa dari uraian pertimbangan diatas ternyata bahwa terdakwa telah mengambil satu unit sepeda motor milik korban yudhistira uji dirgantara dan dari sepeda motor tersebut terdakwa telah memperoleh uang sebesar tiga juta dari hasil penjualan sepeda motor tersebut maka majelis hakim berpendapat bahwa unsur mengambil sesuatu barang telah terpenuhi",
+      "line": 203,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 356
+    },
+    {
+      "id": "p204",
+      "text": "ad 3 unsur yang sebagian atau seluruhnya milik orang lain",
+      "line": 204,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57
+    },
+    {
+      "id": "p205",
+      "text": "menimbang bahwa dari fakta fakta hukum yang diperoleh dalam persidangan diketahui bahwa barang berupa 1 satu unit sepeda motor suzuki satria fu warna merah hitam no pol bm 4008 ym noka _unk_ nosin _unk_ id 859041 tahun 2012 adalah milik korban yudhistira uji dirgantara dan bukan milik ia terdakwa dengan demikian majelis hakim berpendapat unsur ini telah terpenuhi",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 365
+    },
+    {
+      "id": "p206",
+      "text": "ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 206,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60
+    },
+    {
+      "id": "p207",
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang diperoleh dalam dalam persidangan diketahui bahwa maksud terdakwa mengambil barang berupa 1 satu unit sepeda motor suzuki satria fu warna merah hitam no pol bm 4008 ym noka _unk_ nosin _unk_ id 859041 tahun 2012 adalah untuk dijual dan hasilnya digunakan biaya perkawinan",
+      "line": 207,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 322
+    },
+    {
+      "id": "p208",
+      "text": "menimbang bahwa terdakwa sama sekali tidak mendapat ijin dari pemiliknya yudhistira uji dirgantara untuk mengambil barang tersebut apalagi untuk menjual barang tersebut maka majelis hakim benpendapat perbuatan terdakwa tersebut telah melanggar hukum dan bertentangan dengan kehendak dari pemilik barang dengan demikian unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 208,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 390
+    }
+  ],
+  "context": [],
+  "selection": {
+    "method": "manual_review",
+    "start_line": 197,
+    "end_line": 208,
+    "notes": [
+      "Selected basis: Pasal 362 KUHP, single charge; complete separate Ad 2, Ad 3 and Ad 4 discussions as supplied.",
+      "Preserve the distinction between the taking, the later sale and the stated intention to fund a wedding.",
+      "Line 201 ends with an incomplete phrase in the normalized XML; retain it without inventing its continuation.",
+      "Keep _unk_ identifiers and distinguish the registered name from the court's stated owner.",
+      "Exclude the first element discussion and the overall offence conclusion beginning at line 209."
+    ]
+  }
+}
