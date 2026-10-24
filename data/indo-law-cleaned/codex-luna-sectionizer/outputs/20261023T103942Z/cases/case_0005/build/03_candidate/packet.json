@@ -1,0 +1,127 @@
+{
+  "packet_id": "case_0005",
+  "case_id": "23eb5fc696ed9513ae6aa8ee13dde789",
+  "case_label": "23eb5fc696ed9513ae6aa8ee13dde789.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/1f41fcbebc930f8db7a9c376e6559ed093c61505863c3ee9a7fb4bd4072c743c.xml",
+    "sha256": "1f41fcbebc930f8db7a9c376e6559ed093c61505863c3ee9a7fb4bd4072c743c",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 229,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "p229"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya berdasarkan keterangan saksi dan keterangan terdakwa majelis akan mempertimbangkan apakah perbuatan terdakwa memenuhi unsur dakwaan penuntut umum",
+      "line": 230,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 173,
+      "id": "p230"
+    },
+    {
+      "text": "menimbang bahwa terdakwa diajukan ke persidangan dengan dakwaan tunggal yang melanggar pasal 362 kuhp yang unsur unsurnya adalah",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 128,
+      "id": "p231"
+    },
+    {
+      "text": "barang siapa",
+      "line": 232,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 12,
+      "id": "p232"
+    },
+    {
+      "text": "1",
+      "line": 233,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1,
+      "id": "p233"
+    },
+    {
+      "text": "mengambil barang sesuatu seluruhnya atau sebagian kepunyaan orang 2 lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 234,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 122,
+      "id": "p234"
+    },
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 235,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p235"
+    },
+    {
+      "text": "menimbang bahwa unsur barang siapa menunjuk kepada manusia sebagai subyek hukum yang karena keadaan atau perbuatannya menyebabkan ia disidik dan diajukan kepersidangan",
+      "line": 236,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 167,
+      "id": "p236"
+    },
+    {
+      "text": "menimbang bahwa terdakwa eka prasetya noegraha dengan identitas sebagaimana terurai dalam surat dakwaan adalah orang yang disidik dan diajukan kepersidangan sehingga tidak terjadi kekeliruan mengenai orang dan terdakwa dipersidangan terdakwa adalah orang yang sehat jasmani maupun rohani sehingga dapat dipertanggungjawabkan apabila perbuatannya terbukti maka unsur barang siapa telah terpenuhi",
+      "line": 237,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 394,
+      "id": "p237"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 238,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 136,
+      "id": "p238"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 239,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 168,
+      "id": "p239"
+    },
+    {
+      "text": "bahwa pada hari jumat tanggal 20 januari 2017 sekitar pukul 12 30 wib bertempat di masjid baiturrahman desa jati rt 03 rw 01 kec kab sidoarjo setelah selesai sholat hari jumat terdakwa melihat kotak amal yang disimpan di teras masjid dalam keadaan terbuka dan tidak terkunci pada saat itu suasana sepi sehingga timbul niat terdakwa untukmengambil uang di dalam kotak amal dan kemudian uang itu dimasukkan ke dalam saku baju yang dipakainya namun saat terdakwa memasukkan uang ke dalam saku bajunya perbuatan terdakwa tersebut diketahui takmir masjid baiturrahman dan akhirnya para takmir tersebt menggeledah baju terdakwa dan ditemukan uang tnai sebesar rp 508 000 lima ratus delapan ribu rupiah",
+      "line": 240,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 695,
+      "id": "p240"
+    },
+    {
+      "text": "dengan demikian unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 241,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 163,
+      "id": "p241"
+    }
+  ],
+  "context": [],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 229,
+    "end_line": 241,
+    "notes": [
+      "Model-proposed reasoning boundaries; content review pending.",
+      "Declared scope: One continuous legal-reasoning block, including Ad 1 and all examined charges, through the final element conclusion; exclude the final overall conclusion."
+    ]
+  }
+}

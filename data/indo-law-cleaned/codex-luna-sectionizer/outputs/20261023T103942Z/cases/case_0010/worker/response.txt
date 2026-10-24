@@ -1,0 +1,7 @@
+case_0010 completed with status candidate_needs_review.
+
+- Selection: data/indo-law-cleaned/codex-luna-sectionizer/outputs/20261023T103942Z/cases/case_0010/worker/selection.json
+- Report: data/indo-law-cleaned/codex-luna-sectionizer/outputs/20261023T103942Z/cases/case_0010/build/02_checks/report.json
+- Packet: data/indo-law-cleaned/codex-luna-sectionizer/outputs/20261023T103942Z/cases/case_0010/build/03_candidate/packet.json
+
+The builder reported mechanical_valid: true, valid: true, and no errors. Content review was not performed and the dataset was not accepted.

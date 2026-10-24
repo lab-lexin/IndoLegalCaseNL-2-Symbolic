@@ -1,0 +1,7 @@
+- Case: case_0013
+- Report status: candidate_needs_review
+- Selection: data/indo-law-cleaned/codex-luna-sectionizer/outputs/20261023T103942Z/cases/case_0013/worker/selection.json
+- Report: data/indo-law-cleaned/codex-luna-sectionizer/outputs/20261023T103942Z/cases/case_0013/build/02_checks/report.json
+- Packet: data/indo-law-cleaned/codex-luna-sectionizer/outputs/20261023T103942Z/cases/case_0013/build/03_candidate/packet.json
+
+The report shows mechanical_valid: true, no errors, and 29 slices checked. Content review was not performed, so the packet is not dataset-accepted.

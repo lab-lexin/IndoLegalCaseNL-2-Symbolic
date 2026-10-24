@@ -1,0 +1,37 @@
+{
+  "stage": "03_packet_preparation",
+  "builder_version": "0.4.0",
+  "experiment": "codex-luna-sectionizer",
+  "started_at": "2026-10-23T10:42:31.449330+00:00",
+  "python_version": "3.11.9",
+  "packet_id": "case_0008",
+  "case_label": "af768ec58e7afed1dd18bf6cb191dbb7.xml",
+  "scope": "One continuous legal-reasoning block, including Ad 1 and all examined charges, through the final element conclusion; exclude the final overall conclusion.",
+  "selection_method": "agent_proposal",
+  "selection_contract": "packet-selection-v2",
+  "source_name": "af768ec58e7afed1dd18bf6cb191dbb7.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/d410a823cc3c321b5f9c1123b7e4053adef72187bc34b82a4a4e651bb9dbd82b.xml",
+    "sha256": "d410a823cc3c321b5f9c1123b7e4053adef72187bc34b82a4a4e651bb9dbd82b",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "input_hashes": {
+    "instructions": "d0e34e046f8237d04b611246285bd031f433dd4628b03d1f1c10178124202537",
+    "schema": "0c0388285570205e1d895eaf83bf45f89cec5b48570b46d19fbc3764dade9f60",
+    "worker_request": "0ab3251660842a0a94defa73f54f93f28fa5211967fe5cdd9e5a5330d28d47e4",
+    "selection": "319e3e15e66decf3dd483b7ad615abda9ad7722a3fe98ed8c7ae94f2e9691c48"
+  },
+  "code_hashes": {
+    "data/indo-law-cleaned/codex-luna-sectionizer/scripts/build_packet.py": "eb167b4cd94cc7d4955cea9b07c0105d89b09d3486b5ae6c6cf336e5134080ec",
+    "data/indo-law-cleaned/scripts/reasoning_candidates.py": "50a05b3d47f4dd50b973e1d8bf839eafa1166bf50fb08665c01bdcb962e57e44",
+    "spo_legal/packets.py": "2ea3c614f3a9551e730e92ec389ad898cc550b07db8302a5d84d042f89b4ade9",
+    "spo_legal/schema.py": "8aab836bf4db5773f591c60539ca9319fd994d9182c82abf5e01c3b3d145ee5e"
+  },
+  "execution_record": null,
+  "worker_request_recorded": true,
+  "execution_record_supplied": false,
+  "code_archive": "01_inputs/code.zip",
+  "status": "candidate_needs_review",
+  "finished_at": "2026-10-23T10:42:31.536105+00:00"
+}
