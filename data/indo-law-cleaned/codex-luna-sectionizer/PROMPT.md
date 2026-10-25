@@ -1,71 +1,61 @@
 # Sectionize the assigned XML judgments
 
 ```text
-batch_csv: batches/development_15.csv
+batch_csv: batches/development_100.csv
 ```
 
-Prepare one continuous legal-reasoning packet for every XML listed in this CSV,
-including Ad 1 through the final element conclusion, before the final overall conclusion.
+Prepare source-text packets by locating the whole legal-reasoning block, each
+examined article/charge and its complete element discussions, including Ad 1.
+Use line/column positions. An analysis that explicitly reuses earlier element
+findings may contain substantive reasoning without newly written element discussions.
 
-Paths:
+Run commands from the project root: the folder containing `spo_legal/` and
+`data/indo-law-cleaned/`. The CSV path is relative to
+`data/indo-law-cleaned/codex-luna-sectionizer/`; its `source_path` entries are relative
+to `../../indo-law/dataset/`. Prefix shell commands with `rtk`.
 
-- Project root: the directory containing `spo_legal/` and `data/indo-law-cleaned/`.
-- Experiment root: `data/indo-law-cleaned/codex-luna-sectionizer/` inside the project.
-- CSV path: relative to the experiment root.
-- Each `source_path` in the CSV: relative to `../../indo-law/dataset/` from the project root.
+## Initialize the batch
 
-Run shell commands from the project root, prefixed with `rtk`.
-
-## Coordinate the batch
-
-1. Read the CSV with a CSV parser. Require one column, `source_path`, with unique,
-   nonempty XML paths. Resolve each path exactly inside the corpus directory.
-   If an entry is invalid or missing, report its row and stop before starting workers.
-2. Create a new `outputs/<YYYYMMDDTHHMMSSZ>/` under the experiment root, using UTC.
-   Copy the CSV, this prompt, `SECTIONIZING.md` and `config/selection.schema.json` into
-   its `01_inputs/` directory. Use these saved instructions throughout the batch.
-3. Assign rows IDs `case_0001`, `case_0002`, and so on, in CSV order. For each,
-   create `cases/<case-ID>/worker/` and reserve a new `cases/<case-ID>/build/` path.
-4. Start a fresh `gpt-6-luna` subagent for each XML, with `high` reasoning and
-   `fork_turns="none"`. Run up to three workers at a time within available slots.
-   Build each worker's request from its assignment, the **Worker task** below,
-   the full saved `SECTIONIZING.md`, and the full saved schema, verbatim and in that order.
-   Its assignment contains its XML path, source-relative path, case ID, project root,
-   saved instruction/schema paths, worker directory and build directory. Each worker
-   handles exactly one XML.
-5. Save the exact assigned task as `worker/request.txt` before spawning, and the
-   returned message as `worker/response.txt`. Record assignments, agent IDs, requested
-   model/settings, available execution metadata and start/end times in `batch.json`.
-   Use `null` for unavailable metadata. If the requested model or fresh context is
-   unavailable, record the limitation and mark affected rows `not_run`.
-
-## Worker task
-
-Apply the sectionizing instructions and schema included below to your assigned XML:
-understand the court's reasoning first, then locate one continuous start-to-end range.
-Save the selection as `<worker-directory>/selection.json`. The builder will copy the
-source text from those locations into the candidate packet.
-
-Invoke the existing builder once, including for `skip`, substituting assigned paths:
+Run once, substituting the setting above:
 
 ```powershell
-rtk proxy python -B -X utf8 data/indo-law-cleaned/codex-luna-sectionizer/scripts/build_packet.py --source "<XML>" --selection "<worker-directory>/selection.json" --packet-id "<case-ID>" --case-label "<source-relative-path>" --instructions "<saved-SECTIONIZING.md>" --selection-schema "<saved-selection.schema.json>" --request-file "<worker-directory>/request.txt" --output-dir "<build-directory>"
+rtk proxy python -B -X utf8 data/indo-law-cleaned/codex-luna-sectionizer/scripts/batch.py init --batch-csv "<batch_csv>"
 ```
 
-Let the builder create the build directory. Retain its result and report the case ID,
-status, selection/report/packet paths, and any observed failure or skip reason.
+Use the returned `batch_dir`. Initialization validates all CSV entries, saves common
+inputs/code once, creates the row-ordered `cases.csv` and writes each case's complete
+`request.txt`. If initialization fails, report the error and stop.
+
+## Assign one fresh worker per XML
+
+Read the initialized `cases.csv`. For each case, read
+`<batch_dir>/cases/<case-ID>/request.txt` and send that exact text as the worker task.
+It already includes the assignment, builder command, full sectionizing guide and schema.
+
+Use `gpt-6-luna`, `high` reasoning and `fork_turns="none"`, with up to three workers
+at a time within available slots. If that model or fresh context is unavailable,
+record the limitation and leave the affected case unassigned.
+
+Update only the `workers` object in `batch.json`, keyed by case ID. Record the actual
+`agent_id`, available `started_at_utc`/`finished_at_utc`, and any execution `error`.
+Include reported model/settings only if actually available; common requested settings
+are already saved. Preserve all other batch metadata. Use the JSON writer in
+`data/indo-law-cleaned/codex-luna-sectionizer/scripts/build_packet.py` for atomic
+updates, so workers cannot read a partial file.
+
+Workers save their selection and invoke the builder once. Substantive source
+observations belong in `selection.json` notes. A final status message does not need
+a separate response file. If execution prevents a builder report, record its observed
+error in the worker metadata. Continue independent cases when one fails.
 
 ## Finish the batch
 
-Wait for the workers and record one outcome per input row. Continue independent
-cases when one fails. Save `cases.csv` in original input order with columns:
+Wait for every assigned worker, finish its execution metadata, then run:
 
-```text
-source_path,case_id,agent_thread_id,status,selection_path,report_path,packet_path,reason
+```powershell
+rtk proxy python -B -X utf8 data/indo-law-cleaned/codex-luna-sectionizer/scripts/batch.py finalize --batch-dir "<batch_dir>"
 ```
 
-Take statuses from saved builder reports: `candidate_needs_review`, `skipped`, or
-`failed`. Record execution failures with the observed error and unassigned rows as
-`not_run`. Use project-relative artifact paths and leave unavailable paths empty.
-Retain one attempt per row. Complete `batch.json` with outcome counts, then report
-the batch directory and totals. Candidate packets await separate content review.
+Finalization records missing execution outcomes, reads the saved reports and updates
+the row-ordered results CSV and batch totals. Retain one attempt per row. Report the
+batch directory and outcome counts. Candidate packets still require content review.

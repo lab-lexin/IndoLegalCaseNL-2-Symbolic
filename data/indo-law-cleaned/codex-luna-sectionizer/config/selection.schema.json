@@ -1,20 +1,21 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "One continuous judicial-reasoning range selected from a judgment",
-  "description": "Include the introduction and every examined element, including Ad 1; end before the final overall conclusion.",
+  "title": "Judicial reasoning block, examined article analyses and complete element discussions",
+  "description": "Locate one outer block and source-ordered article/element discussions using exact line/column positions; analyses may contain reasoning without new element discussions.",
   "type": "object",
   "additionalProperties": false,
   "required": [
     "version",
     "decision",
     "passage",
+    "analyses",
     "context",
     "notes",
     "reason"
   ],
   "properties": {
     "version": {
-      "const": "packet-selection-v2"
+      "const": "packet-selection-v4"
     },
     "decision": {
       "enum": [
@@ -34,11 +35,17 @@
       ],
       "properties": {
         "start": {
-          "$ref": "#/$defs/anchor"
+          "$ref": "#/$defs/position"
         },
         "end": {
-          "$ref": "#/$defs/anchor"
+          "$ref": "#/$defs/position"
         }
+      }
+    },
+    "analyses": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/analysis"
       }
     },
     "context": {
@@ -50,36 +57,26 @@
     "notes": {
       "type": "array",
       "items": {
-        "type": "string",
-        "minLength": 1
+        "$ref": "#/$defs/label"
       }
     },
     "reason": {
+      "$ref": "#/$defs/nullable_label"
+    }
+  },
+  "$defs": {
+    "label": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "nullable_label": {
       "type": [
         "string",
         "null"
       ],
-      "minLength": 1
-    }
-  },
-  "$defs": {
-    "anchor": {
-      "type": "object",
-      "additionalProperties": false,
-      "required": [
-        "line",
-        "quote"
-      ],
-      "properties": {
-        "line": {
-          "type": "integer",
-          "minimum": 1
-        },
-        "quote": {
-          "type": "string",
-          "minLength": 1
-        }
-      }
+      "minLength": 1,
+      "pattern": "\\S"
     },
     "span": {
       "type": "object",
@@ -90,12 +87,88 @@
       ],
       "properties": {
         "start": {
-          "$ref": "#/$defs/anchor"
+          "$ref": "#/$defs/position"
         },
         "end": {
-          "$ref": "#/$defs/anchor"
+          "$ref": "#/$defs/position"
         }
       }
+    },
+    "analysis": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "articles",
+        "charge",
+        "span",
+        "elements",
+        "reasoning"
+      ],
+      "properties": {
+        "articles": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/label"
+          }
+        },
+        "charge": {
+          "$ref": "#/$defs/nullable_label",
+          "description": "Source-based charge label; a concise description is allowed without verbatim matching."
+        },
+        "span": {
+          "$ref": "#/$defs/span"
+        },
+        "elements": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "$ref": "#/$defs/element"
+          }
+        },
+        "reasoning": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/span"
+          }
+        }
+      },
+      "description": "Provide element discussions, substantive reasoning, or both. An explicit adoption of earlier findings may have an empty elements array."
+    },
+    "element": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "heading",
+        "span"
+      ],
+      "properties": {
+        "heading": {
+          "$ref": "#/$defs/nullable_label"
+        },
+        "span": {
+          "$ref": "#/$defs/span"
+        }
+      }
+    },
+    "position": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "line",
+        "column"
+      ],
+      "properties": {
+        "line": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "column": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "description": "Original XML line (1-based) and Python Unicode character column (0-based). End positions are exclusive and stay on the final included text line."
     }
   }
 }

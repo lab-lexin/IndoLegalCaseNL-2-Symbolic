@@ -1,4 +1,4 @@
-"""Build pending-review packets from saved, source-anchored selection proposals."""
+"""Build pending-review packets from saved line/column selection proposals."""
 
 from __future__ import annotations
 
@@ -7,16 +7,16 @@ import bisect
 import csv
 import hashlib
 import json
-import platform
 import re
 import sys
+import tempfile
 from collections import Counter
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 from xml.parsers.expat import ExpatError
-from zipfile import ZIP_DEFLATED, ZipFile
+from zipfile import BadZipFile, ZipFile
 
 EXPERIMENT_ROOT = Path(__file__).resolve().parents[1]
 PHASE_ROOT = EXPERIMENT_ROOT.parent
@@ -27,15 +27,18 @@ from reasoning_candidates import Source, read_source
 from spo_legal.packets import check_packet
 
 
-VERSION = "0.4.0"
+VERSION = "0.7.0"
+SELECTION_VERSION = "packet-selection-v4"
 SCHEMA_PATH = EXPERIMENT_ROOT / "config/selection.schema.json"
-INSTRUCTIONS_PATH = EXPERIMENT_ROOT / "SECTIONIZING.md"
 DEFAULT_SCOPE = (
-    "One continuous legal-reasoning block, including Ad 1 and all examined charges, "
-    "through the final element conclusion; exclude the final overall conclusion."
+    "Locate the full reasoning block, then each examined article/charge and its "
+    "complete element discussions, including Ad 1. Translate element reasoning and "
+    "substantive inter-element reasoning; retain routine setup as context. "
+    "Exclude the final overall conclusion."
 )
 CODE_PATHS = [
     Path(__file__),
+    EXPERIMENT_ROOT / "scripts/batch.py",
     PHASE_ROOT / "scripts/reasoning_candidates.py",
     PROJECT_ROOT / "spo_legal/packets.py",
     PROJECT_ROOT / "spo_legal/schema.py",
@@ -125,14 +128,16 @@ def check_contract(value: Any, schema: dict[str, Any]) -> None:
             if "pattern" in rule and not re.search(rule["pattern"], item):
                 raise SelectionError("invalid_pattern", location, "Invalid value.")
         elif type(item) is int and item < rule.get("minimum", item):
-            raise SelectionError("invalid_line", location, "Line numbers start at 1.")
+            raise SelectionError(
+                "invalid_minimum", location, f"Value must be at least {rule['minimum']}."
+            )
 
     visit(value, schema, "$")
 
 
 @dataclass
 class Document:
-    """Resolve anchors against raw decoded text, retaining original XML sections."""
+    """Resolve coordinates against raw decoded text, retaining original XML sections."""
 
     source: Source
     lines: list[str]
@@ -148,30 +153,39 @@ class Document:
         return cls(source, source.text.splitlines(), starts)
 
     def resolve(self, span: dict[str, Any], location: str) -> tuple[int, int]:
+        """Use 1-based lines, 0-based character columns and an exclusive end."""
         positions = []
         for name in ("start", "end"):
-            anchor = span[name]
-            number, quote = anchor["line"], anchor["quote"]
-            if number > len(self.lines) or not quote.strip() or len(quote.splitlines()) != 1:
-                raise SelectionError("invalid_anchor", location, "Invalid line or quote.")
+            point = span[name]
+            number, column = point["line"], point["column"]
+            point_location = f"{location}.{name}"
+            if type(number) is not int or not 1 <= number <= len(self.lines):
+                raise SelectionError(
+                    "invalid_line", point_location,
+                    f"Line must be between 1 and {len(self.lines)}.",
+                )
             line = self.lines[number - 1]
-            column = line.find(quote)
-            if column < 0:
-                raise SelectionError("quote_not_found", location, "Quote differs from source.")
-            if line.find(quote, column + 1) >= 0:
-                raise SelectionError("ambiguous_quote", location, "Quote repeats on its line.")
-            position = self.starts[number - 1] + column
-            positions.append(position if name == "start" else position + len(quote))
+            valid_column = (
+                type(column) is int
+                and (0 <= column < len(line) if name == "start" else 0 < column <= len(line))
+            )
+            if not valid_column:
+                raise SelectionError(
+                    "invalid_column", point_location,
+                    f"Invalid {name} column {column!r} on XML line {number} "
+                    f"(length {len(line)}). End after the final included character, "
+                    "not at column 0 of the following line.",
+                )
+            positions.append(self.starts[number - 1] + column)
         start, end = positions
-        if (
-            start >= end
-            or end < start + len(span["start"]["quote"])
-            or start > end - len(span["end"]["quote"])
-        ):
+        if start >= end:
             raise SelectionError("reversed_span", location, "Span has no forward text.")
-        for position in (start, end - 1):
+        for name, position in (("start", start), ("end", end - 1)):
             if not any(a <= position < b for a, b, _ in self.source.sections):
-                raise SelectionError("anchor_outside_text", location, "Anchor is XML markup.")
+                raise SelectionError(
+                    "boundary_outside_text", f"{location}.{name}",
+                    "Boundary must select XML content rather than markup.",
+                )
         return start, end
 
     def coordinates(self, span: tuple[int, int]) -> dict[str, int]:
@@ -183,7 +197,9 @@ class Document:
             "end_line": last + 1, "end_column": end - self.starts[last],
         }
 
-    def pieces(self, span: tuple[int, int]) -> list[dict[str, Any]]:
+    def pieces(
+        self, span: tuple[int, int], *, required: bool = True,
+    ) -> list[dict[str, Any]]:
         """Split at source lines and section boundaries; never rewrite source wording."""
         start, end = span
         first = bisect.bisect_right(self.starts, start) - 1
@@ -209,7 +225,7 @@ class Document:
                     "text": text, "line": index + 1, "section": tag,
                     "column_start": left - origin, "column_end": right - origin,
                 })
-        if not pieces:
+        if required and not pieces:
             raise SelectionError("empty_span", "$", "No textual source slices were selected.")
         return pieces
 
@@ -225,7 +241,8 @@ def overlaps(left: tuple[int, int], right: tuple[int, int]) -> bool:
 
 
 def passage_records(document: Document, spans: list[tuple[int, int]], prefix: str) -> list[dict]:
-    records = [piece for span in spans for piece in document.pieces(span)]
+    """Assign unique IDs to source slices, including fragments sharing a line."""
+    records = [piece for span in spans for piece in document.pieces(span, required=False)]
     counts = Counter(record["line"] for record in records)
     seen: Counter[int] = Counter()
     for record in records:
@@ -236,81 +253,262 @@ def passage_records(document: Document, spans: list[tuple[int, int]], prefix: st
     return records
 
 
+def resolve_inside(
+    document: Document, span: dict, parent: tuple[int, int], location: str,
+) -> tuple[int, int]:
+    """Resolve a nonempty textual span and enforce its parent boundary."""
+    resolved = document.resolve(span, location)
+    if not parent[0] <= resolved[0] < resolved[1] <= parent[1]:
+        raise SelectionError("span_outside_parent", location, "Span exceeds its parent range.")
+    document.pieces(resolved)
+    return resolved
+
+
+def resolve_analyses(proposal: dict, document: Document, target: tuple[int, int]) -> list[dict]:
+    """Check article and element nesting before copying any translation targets."""
+    analyses = []
+    for index, item in enumerate(proposal["analyses"]):
+        location = f"$.analyses[{index}]"
+        if not item["elements"] and not item["reasoning"]:
+            raise SelectionError(
+                "empty_analysis", location,
+                "Analysis needs element discussions, substantive reasoning, or both.",
+            )
+        span = resolve_inside(document, item["span"], target, location + ".span")
+        elements = []
+        for number, element in enumerate(item["elements"]):
+            element_location = f"{location}.elements[{number}]"
+            element_span = resolve_inside(
+                document, element["span"], span, element_location + ".span",
+            )
+            elements.append({"heading": element["heading"], "span": element_span})
+        require_order([element["span"] for element in elements], location + ".elements")
+
+        reasoning = [
+            resolve_inside(document, extra, span, f"{location}.reasoning[{number}]")
+            for number, extra in enumerate(item["reasoning"])
+        ]
+        require_order(reasoning, location + ".reasoning")
+        require_order(sorted([element["span"] for element in elements] + reasoning), location)
+        analyses.append({
+            "articles": item["articles"], "charge": item["charge"], "span": span,
+            "elements": elements, "reasoning": reasoning,
+        })
+    require_order([analysis["span"] for analysis in analyses], "$.analyses")
+    return analyses
+
+
+def remaining_spans(
+    parent: tuple[int, int], selected: list[tuple[int, int]],
+) -> list[tuple[int, int]]:
+    """Retain everything outside the ordered reasoning chunks as context."""
+    remaining, position = [], parent[0]
+    for start, end in selected:
+        if position < start:
+            remaining.append((position, start))
+        position = end
+    if position < parent[1]:
+        remaining.append((position, parent[1]))
+    return remaining
+
+
+def ids_inside(document: Document, records: list[dict], span: tuple[int, int]) -> list[str]:
+    """Select IDs by exact coordinates, not by a shared physical line number."""
+    identifiers = []
+    for record in records:
+        origin = document.starts[record["line"] - 1]
+        if span[0] <= origin + record["column_start"] < origin + record["column_end"] <= span[1]:
+            identifiers.append(record["id"])
+    return identifiers
+
+
+def split_at_boundaries(
+    spans: list[tuple[int, int]], boundaries: list[int],
+) -> list[tuple[int, int]]:
+    """Separate context from adjacent article analyses even on one physical line."""
+    result = []
+    for start, end in spans:
+        points = [start, *[point for point in boundaries if start < point < end], end]
+        result.extend(zip(points, points[1:]))
+    return result
+
+
+def analysis_index(
+    document: Document, analyses: list[dict], passages: list[dict], context: list[dict],
+) -> list[dict]:
+    """Reference existing slices instead of duplicating text inside the hierarchy."""
+    result = []
+    for index, analysis in enumerate(analyses, 1):
+        identifier = f"a{index}"
+        result.append({
+            "id": identifier, "articles": analysis["articles"], "charge": analysis["charge"],
+            "source_span": document.coordinates(analysis["span"]),
+            "passage_ids": ids_inside(document, passages, analysis["span"]),
+            "context_ids": ids_inside(document, context, analysis["span"]),
+            "elements": [
+                {
+                    "id": f"{identifier}_u{number}", "heading": element["heading"],
+                    "source_span": document.coordinates(element["span"]),
+                    "passage_ids": ids_inside(document, passages, element["span"]),
+                }
+                for number, element in enumerate(analysis["elements"], 1)
+            ],
+        })
+    return result
+
+
 def assemble(
     proposal: dict, document: Document, source: dict, packet_id: str,
-    case_label: str, scope: str, method: str = "agent_proposal",
-) -> tuple[dict | None, dict]:
-    """Copy one continuous reasoning range into the existing per-line packet format."""
+    case_label: str, method: str = "agent_proposal",
+) -> dict | None:
+    """Preserve the full block while separating reasoning targets from setup context."""
+    if proposal["version"] != SELECTION_VERSION:
+        raise SelectionError("unsupported_selection_version", "$.version", "Use selection v4.")
     if proposal["decision"] == "skip":
         if (
             proposal["passage"] is not None
+            or proposal["analyses"]
             or proposal["context"]
             or not (proposal["reason"] or "").strip()
         ):
             raise SelectionError(
-                "invalid_skip", "$", "Skip needs a reason, a null passage and no context."
+                "invalid_skip", "$", "Skip needs a reason, a null passage and empty lists."
             )
-        return None, {}
-    if proposal["passage"] is None or proposal["reason"] is not None:
+        return None
+    if proposal["passage"] is None or not proposal["analyses"] or proposal["reason"] is not None:
         raise SelectionError(
-            "invalid_selection", "$", "Select needs one passage and a null reason."
+            "invalid_selection", "$", "Select needs one block, article analyses and a null reason."
         )
 
     target = document.resolve(proposal["passage"], "$.passage")
-    contexts = [
+    analyses = resolve_analyses(proposal, document, target)
+    targets = sorted(
+        span for analysis in analyses
+        for span in [element["span"] for element in analysis["elements"]] + analysis["reasoning"]
+    )
+    external_context = [
         document.resolve(span, f"$.context[{index}]")
         for index, span in enumerate(proposal["context"])
     ]
-    require_order(contexts, "$.context")
-    if any(overlaps(target, context) for context in contexts):
+    require_order(external_context, "$.context")
+    if any(overlaps(target, context) for context in external_context):
         raise SelectionError("target_context_overlap", "$", "Context overlaps the reasoning range.")
 
-    passages = passage_records(document, [target], "p")
+    contexts = sorted(remaining_spans(target, targets) + external_context)
+    boundaries = sorted({point for analysis in analyses for point in analysis["span"]})
+    contexts = split_at_boundaries(contexts, boundaries)
+    # Whitespace or XML-only gaps do not need context records.
+    contexts = [span for span in contexts if document.pieces(span, required=False)]
+    passages = passage_records(document, targets, "p")
     context = passage_records(document, contexts, "c")
+    outer_coordinates = document.coordinates(target)
     case_id = document.source.metadata.get("id") or Path(source["path"]).stem
-    provenance = "Manually supplied" if method == "manual" else "Model-proposed"
     packet = {
         "packet_id": packet_id, "case_id": case_id, "case_label": case_label,
         "source": source, "passages": passages, "context": context,
+        "analyses": analysis_index(document, analyses, passages, context),
         "selection": {
             "method": method,
-            "start_line": passages[0]["line"], "end_line": passages[-1]["line"],
-            "notes": [
-                f"{provenance} reasoning boundaries; content review pending.",
-                f"Declared scope: {scope}",
-                *proposal["notes"],
-            ],
+            "start_line": outer_coordinates["start_line"],
+            "end_line": outer_coordinates["end_line"],
+            "source_span": outer_coordinates,
+            "notes": proposal["notes"],
         },
     }
-    resolved = {
-        "passage": document.coordinates(target),
-        "context": [document.coordinates(span) for span in contexts],
-    }
-    return packet, resolved
+    return packet
 
 
 def write_json(path: Path, value: Any) -> None:
-    path.write_text(
-        json.dumps(value, ensure_ascii=False, allow_nan=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
+    """Replace JSON atomically so workers cannot read a partial metadata update."""
+    text = json.dumps(value, ensure_ascii=False, allow_nan=False, indent=2) + "\n"
+    temporary = None
+    try:
+        with tempfile.NamedTemporaryFile(
+            mode="w", encoding="utf-8", newline="\n", dir=path.parent,
+            prefix=".json-", suffix=".tmp", delete=False,
+        ) as stream:
+            temporary = Path(stream.name)
+            stream.write(text)
+        temporary.replace(path)
+    finally:
+        if temporary is not None:
+            temporary.unlink(missing_ok=True)
 
 
-def execution_record(raw: bytes) -> dict:
-    """Keep execution metadata bounded; credentials and arbitrary config are not inputs."""
-    record = load_json(raw)
-    fields = {
-        "model_requested", "model_reported", "reasoning_effort", "agent_thread_id",
-        "started_at", "finished_at", "codex_version", "context_policy",
-    }
-    if not isinstance(record, dict) or record.keys() - fields:
-        raise SelectionError("invalid_execution_record", "$", "Unsupported execution fields.")
-    requested = record.get("model_requested")
-    if not isinstance(requested, str) or not requested.strip():
-        raise SelectionError("invalid_execution_record", "$", "Requested model is required.")
-    if any(value is not None and not isinstance(value, str) for value in record.values()):
-        raise SelectionError("invalid_execution_record", "$", "Use strings or null values.")
-    return record
+def batch_directory(path: Path) -> Path:
+    """Restrict all batch writes to this experiment's outputs directory."""
+    output = path.resolve()
+    root = (EXPERIMENT_ROOT / "outputs").resolve()
+    if (
+        not root.is_relative_to(EXPERIMENT_ROOT.resolve())
+        or output == root
+        or not output.is_relative_to(root)
+    ):
+        raise ValueError("Batch directory must be a child of this experiment's outputs/.")
+    return output
+
+
+def assignment_rows(raw: bytes) -> list[dict[str, str]]:
+    """Read the frozen one-column CSV and assign stable row-ordered case IDs."""
+    reader = csv.DictReader(raw.decode("utf-8-sig").splitlines())
+    if reader.fieldnames != ["source_path"]:
+        raise ValueError("Batch CSV must contain exactly one column: source_path.")
+    result, seen = [], set()
+    for number, row in enumerate(reader, 1):
+        name = row.get("source_path")
+        if (
+            set(row) != {"source_path"} or not isinstance(name, str)
+            or not name.strip() or name != name.strip() or name in seen
+        ):
+            raise ValueError(f"Invalid or duplicate source_path at data row {number}.")
+        seen.add(name)
+        result.append({"case_id": f"case_{number:04d}", "source_path": name})
+    if not result:
+        raise ValueError("Batch CSV contains no judgments.")
+    return result
+
+
+def source_file(corpus: Path, name: str) -> Path:
+    corpus = corpus.resolve()
+    path = (corpus / name).resolve()
+    if (
+        Path(name).is_absolute() or not path.is_relative_to(corpus)
+        or path.suffix.lower() != ".xml" or not path.is_file()
+    ):
+        raise ValueError(f"Source must resolve to an XML file inside the corpus: {name}")
+    return path
+
+
+def read_batch(output: Path) -> tuple[dict, list[dict[str, str]]]:
+    metadata = load_json((output / "batch.json").read_bytes())
+    required = ("input_csv", "corpus_root", "builder_version", "code_sha256")
+    if not isinstance(metadata, dict) or any(
+        not isinstance(metadata.get(key), str) or not metadata[key].strip()
+        for key in required
+    ):
+        raise ValueError("Invalid batch.json; initialize the batch before building.")
+    if metadata["builder_version"] != VERSION:
+        raise ValueError("Use the builder version recorded for this batch.")
+    csv_path = (output / metadata["input_csv"]).resolve()
+    if not csv_path.is_relative_to(output / "01_inputs"):
+        raise ValueError("Frozen CSV must be inside this batch's 01_inputs/.")
+    return metadata, assignment_rows(csv_path.read_bytes())
+
+
+def verify_code_snapshot(output: Path, metadata: dict) -> None:
+    """Ensure the common archive still matches the code executing this batch."""
+    path = output / "01_inputs/code.zip"
+    if digest(path.read_bytes()) != metadata["code_sha256"]:
+        raise ValueError("The batch code archive differs from its recorded fingerprint.")
+    with ZipFile(path) as archive:
+        expected = {
+            path.relative_to(PROJECT_ROOT).as_posix(): path.read_bytes()
+            for path in CODE_PATHS
+        }
+        if set(archive.namelist()) != set(expected) or any(
+            archive.read(name) != raw for name, raw in expected.items()
+        ):
+            raise ValueError("Code changed after batch initialization; start a new batch.")
 
 
 def preserve_source(raw: bytes) -> Path:
@@ -329,154 +527,94 @@ def preserve_source(raw: bytes) -> Path:
     return path
 
 
-def prepare(args: argparse.Namespace, output: Path) -> dict:
-    inputs, checks, candidate = [output / name for name in (
-        "01_inputs", "02_checks", "03_candidate",
-    )]
-    for directory in (inputs, checks, candidate):
-        directory.mkdir()
-    run = {
-        "stage": "03_packet_preparation", "builder_version": VERSION,
-        "experiment": "codex-luna-sectionizer",
-        "started_at": datetime.now(timezone.utc).isoformat(),
-        "python_version": platform.python_version(), "packet_id": args.packet_id,
-        "case_label": args.case_label, "scope": args.scope,
-        "selection_method": args.selection_method,
-        "selection_contract": "packet-selection-v2", "source_name": args.source.name,
-        "source": None, "input_hashes": {}, "code_hashes": {},
-        "execution_record": None, "worker_request_recorded": False,
-        "execution_record_supplied": False,
+def packet_counts(packet: dict) -> dict[str, int]:
+    return {
+        "article_analyses": len(packet["analyses"]),
+        "element_discussions": sum(len(item["elements"]) for item in packet["analyses"]),
+        "target_slices": len(packet["passages"]),
+        "context_slices": len(packet["context"]),
     }
+
+
+def prepare(
+    output: Path, metadata: dict, row: dict, case: Path, method: str,
+) -> dict:
+    """Read existing case inputs and write only a report and a valid candidate."""
     report = {
-        "status": "failed", "mechanical_valid": False,
-        "content_review": "not_performed", "dataset_accepted": False,
-        "content_checks_not_performed": [
-            "article_association", "reasoning_completeness",
-            "first_element_inclusion", "final_element_boundary",
-        ],
-        "errors": [], "resolved_selection": {}, "packet_check": None,
+        "packet_id": row["case_id"], "status": "failed", "mechanical_valid": False,
+        "content_review": "not_performed", "errors": [],
+        "execution": {"started_at": datetime.now(timezone.utc).isoformat()},
     }
-    packet, proposal, source_hash = None, None, ""
+    source = None
     try:
-        for label, path, name in (
-            ("instructions", args.instructions, INSTRUCTIONS_PATH.name),
-            ("schema", args.selection_schema, SCHEMA_PATH.name),
-        ):
-            raw = path.read_bytes()
-            (inputs / name).write_bytes(raw)
-            run["input_hashes"][label] = digest(raw)
-        # Keep original paths inside the ZIP, avoiding deep Windows directory paths.
-        with ZipFile(inputs / "code.zip", "x", compression=ZIP_DEFLATED) as archive:
-            for path in CODE_PATHS:
-                relative = path.resolve().relative_to(PROJECT_ROOT.resolve()).as_posix()
-                raw = path.read_bytes()
-                archive.writestr(relative, raw)
-                run["code_hashes"][relative] = digest(raw)
-        run["code_archive"] = "01_inputs/code.zip"
-        for label, path in (("worker_request", args.request_file),
-                            ("execution_record", args.execution_record)):
-            if path is None:
-                continue
-            raw = path.read_bytes()
-            name = "request.txt" if label == "worker_request" else "execution.json"
-            if label == "execution_record":
-                run["execution_record"] = execution_record(raw)
-                run["execution_record_supplied"] = True
-            else:
-                run["worker_request_recorded"] = True
-            (inputs / name).write_bytes(raw)
-            run["input_hashes"][label] = digest(raw)
-        selection_raw = args.selection.read_bytes()
-        (inputs / "selection.json").write_bytes(selection_raw)
-        run["input_hashes"]["selection"] = digest(selection_raw)
-        source_raw = args.source.read_bytes()
-        source_hash = digest(source_raw)
+        verify_code_snapshot(output, metadata)
+        path = source_file(Path(metadata["corpus_root"]), row["source_path"])
+        source_raw = path.read_bytes()
         snapshot = preserve_source(source_raw)
         source = {
             "path": snapshot.relative_to(PROJECT_ROOT).as_posix(),
-            "sha256": source_hash, "representation": "normalized_xml",
+            "sha256": digest(source_raw), "representation": "normalized_xml",
             "original_pdf_verified": False,
         }
-        run["source"] = source
-        proposal = load_json(selection_raw)
-        check_contract(proposal, load_json((inputs / SCHEMA_PATH.name).read_bytes()))
-        document = Document.parse(source_raw)
-        packet, resolved = assemble(
-            proposal, document, source, args.packet_id, args.case_label, args.scope,
-            args.selection_method,
+        proposal = load_json((case / "selection.json").read_bytes())
+        schema = load_json((output / "01_inputs/selection.schema.json").read_bytes())
+        check_contract(proposal, schema)
+        packet = assemble(
+            proposal, Document.parse(source_raw), source, row["case_id"],
+            row["source_path"], method,
         )
-        report["resolved_selection"] = resolved
         if packet is None:
             report.update(status="skipped", mechanical_valid=True, reason=proposal["reason"])
         else:
-            packet_check = check_packet(packet, PROJECT_ROOT)
-            report["packet_check"] = packet_check
-            if not packet_check["valid"]:
-                raise SelectionError("packet_check_failed", "$", "Source-copy checks failed.")
-            write_json(candidate / "packet.json", packet)
-            report.update(status="candidate_needs_review", mechanical_valid=True)
+            checked = check_packet(packet, PROJECT_ROOT)
+            if checked["valid"]:
+                write_json(case / "packet.json", packet)
+                report.update(
+                    status="candidate_needs_review", mechanical_valid=True,
+                    slices_checked=checked["slices_checked"], counts=packet_counts(packet),
+                )
+            else:
+                report["errors"].extend(checked["errors"])
     except SelectionError as error:
         report["errors"].append(error.record)
-    except (OSError, UnicodeError, ValueError, ExpatError) as error:
+    except (OSError, UnicodeError, ValueError, ExpatError, BadZipFile) as error:
         report["errors"].append({"code": type(error).__name__, "message": str(error)})
-    run["status"] = report["status"]
-    run["finished_at"] = datetime.now(timezone.utc).isoformat()
-    write_json(checks / "report.json", report)
-    write_json(output / "run.json", run)
-    built = packet is not None and report["status"] == "candidate_needs_review"
-    row = {
-        "packet_id": args.packet_id, "case_label": args.case_label,
-        "source_sha256": source_hash, "status": report["status"],
-        "source_path": (run["source"] or {}).get("path", ""),
-        "packet_path": (candidate / "packet.json").relative_to(PROJECT_ROOT).as_posix()
-        if built else "",
-        "target_slices": len(packet["passages"]) if built else 0,
-        "context_slices": len(packet["context"]) if built else 0,
-        "mechanical_valid": report["mechanical_valid"],
-        "content_review": report["content_review"], "dataset_accepted": False,
-        "worker_request_recorded": run["worker_request_recorded"],
-        "execution_record_supplied": run["execution_record_supplied"],
-        "reason": report.get("reason") or "; ".join(error["code"] for error in report["errors"]),
-    }
-    with (output / "cases.csv").open("w", encoding="utf-8-sig", newline="") as stream:
-        writer = csv.DictWriter(stream, fieldnames=list(row), lineterminator="\n")
-        writer.writeheader()
-        writer.writerow(row)
+    if report["status"] != "candidate_needs_review" and source is not None:
+        # Successful packets already contain this descriptor; failures still need it.
+        report["source"] = source
+    report["execution"]["finished_at"] = datetime.now(timezone.utc).isoformat()
+    write_json(case / "report.json", report)
     return report
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--source", type=Path, required=True)
-    parser.add_argument("--selection", type=Path, required=True)
-    parser.add_argument("--packet-id", required=True)
-    parser.add_argument("--case-label", required=True)
-    parser.add_argument("--scope", default=DEFAULT_SCOPE)
-    parser.add_argument("--instructions", type=Path, default=INSTRUCTIONS_PATH)
-    parser.add_argument("--selection-schema", type=Path, default=SCHEMA_PATH)
-    parser.add_argument("--selection-method", choices=("agent_proposal", "manual"),
-                        default="agent_proposal")
-    parser.add_argument("--request-file", type=Path)
-    parser.add_argument("--execution-record", type=Path)
-    parser.add_argument("--output-dir", type=Path, required=True)
+    parser.add_argument("--batch-dir", type=Path, required=True)
+    parser.add_argument("--case-id", required=True)
+    parser.add_argument(
+        "--selection-method", choices=("agent_proposal", "manual"), default="agent_proposal",
+    )
     args = parser.parse_args()
-    if not re.fullmatch(r"[a-z][a-z0-9_]*", args.packet_id):
-        parser.error("--packet-id must use lowercase letters, digits and underscores.")
-    if not args.case_label.strip() or not args.scope.strip():
-        parser.error("Case label and scope must not be blank.")
-    output = args.output_dir.resolve()
-    root = (EXPERIMENT_ROOT / "outputs").resolve()
-    if not root.is_relative_to(EXPERIMENT_ROOT.resolve()) or not output.is_relative_to(root):
-        parser.error("Output must be inside data/indo-law-cleaned/codex-luna-sectionizer/outputs/.")
-    if output == root or output.exists():
-        parser.error("Choose a new case/run directory; existing outputs are preserved.")
-    output.mkdir(parents=True)
-    report = prepare(args, output)
+    try:
+        output = batch_directory(args.batch_dir)
+        metadata, rows = read_batch(output)
+        row = next((row for row in rows if row["case_id"] == args.case_id), None)
+        if row is None:
+            raise ValueError("Case ID does not occur in the frozen batch CSV.")
+        case = (output / "cases" / args.case_id).resolve()
+        if not case.is_relative_to(output) or not case.is_dir():
+            raise ValueError("Case directory is missing or resolves outside the batch.")
+        if not (case / "request.txt").is_file():
+            raise ValueError("The case's assigned request.txt is missing.")
+        if any((case / name).exists() for name in ("report.json", "packet.json")):
+            raise ValueError("Case was already built; retained outputs cannot be overwritten.")
+        report = prepare(output, metadata, row, case, args.selection_method)
+    except (OSError, UnicodeError, ValueError) as error:
+        parser.exit(1, f"{error}\n")
     print(json.dumps({
-        "status": report["status"], "mechanical_valid": report["mechanical_valid"],
-        "content_review": report["content_review"], "dataset_accepted": False,
-        "report": str(output / "02_checks/report.json"),
-    }, ensure_ascii=False))
+        "status": report["status"],
+        "report": (case / "report.json").relative_to(PROJECT_ROOT).as_posix(),
+    }))
     return 1 if report["status"] == "failed" else 0
 
 

@@ -1,109 +1,186 @@
-# Select one complete legal-reasoning passage
+# Locate the reasoning block, article analyses and element discussions
 
-Read the assigned judgment XML and locate one continuous legal-reasoning block.
-Include the introduction, examined articles, element lists and every actual element
-discussion, including Ad 1. End after the last examined element's reasoning and
-conclusion, before the final overall conclusion about the offence or charge.
+Read the assigned judgment XML. Locate the full legal-reasoning block, then each
+actually examined article/charge analysis, then its complete element discussions.
+Supply source locations; Python copies the text and builds the packet.
 
-## Understand the court's reasoning
+## Recognize the court's analysis
 
-Recognize `pertimbangan hukum` by its function: the court considers whether the
-defendant's conduct satisfies the charged provisions, interprets their elements,
-examines facts or evidence and explains its assessment. Follow the provisions and
-reasoning stated in this judgment, preserving missing or imperfect reasoning as written.
+Find where the court assesses whether the defendant's conduct satisfies the charged
+provisions: definitions, evidence assessment, factual findings, application and element
+conclusions. An indictment alone, witness account alone or article citation alone does
+not establish an examined article. Retain those accounts when used inside the analysis.
 
-An indictment describes an accusation and a witness account reports evidence. Those
-are not automatically the court's legal analysis. When accounts, definitions, evidence
-or quotations occur inside the court's analysis, keep them as part of the whole block.
-Other legal considerations after element examination, such as sentencing and detention,
-are outside this target.
+Read the whole XML before selecting. Use bounded reads with original 1-based physical
+XML line numbers, counting markup and blank lines. Inspect text hidden by truncation.
+Tags, metadata, spacing and headings can be wrong. Follow the text across incorrect
+tags, merged lines and headings split over several lines.
 
-Read the whole XML before choosing boundaries. Tags, metadata, punctuation, paragraph
-breaks and heading spelling may be wrong. Use bounded reads with original 1-based XML
-line numbers, counting markup and blank lines, and inspect portions hidden by truncation.
-Interpret the text's function across incorrect tags and merged or split lines.
+## First: locate one outer block
 
-## Find the beginning
+Start at the court's introduction to its assessment of the charged offence, including
+the examined article and element inventory before Ad 1. If absent, start at the first
+clear analysis, including its complete element heading.
 
-Start where the court begins considering whether the defendant committed the charged
-offence, including the introduction of the examined article and any element list before
-Ad 1. If that introduction is absent, use the first clear beginning of this analysis,
-including the first element's complete heading.
+Follow every actually examined charge, including failed primary and later subsidiary
+analyses. End after the last examined element's reasoning and its conclusion or stopping
+decision, where present. Exclude the final overall offence/charge conclusion and later
+sentencing, detention, evidence disposition and operative decision.
 
-Use surrounding meaning to distinguish this beginning from an earlier indictment,
-standalone factual summary or list of evidence. A heading or XML tag alone does not
-establish the start. Inspect preceding text for heading words or introductions that
-wrap into the next line.
+Keep one continuous outer range. An intermediate primary-charge rejection does not
+end this range when the court proceeds to a subsidiary charge. Read before and after
+both boundaries. Do not invent a missing element conclusion.
+If the final element has no separate conclusion, end at its last reasoning text.
+Do not extend it into a later whole-charge conclusion merely to obtain a finding.
 
-## Find the final element ending
+## Second: divide the examined article/charge analyses
 
-Follow all actually examined charges through the last element the court considers.
-Include unproved elements, repeated reasoning, combined elements, and decisions not
-to examine later elements. Preserve the source's divisions and numbering.
+Record analyses in source order. Each analysis has:
 
-When a primary charge fails and a subsidiary charge is examined, keep the first
-analysis, its rejection and transition, the next charge introduction and its Ad 1
-onward inside the same range. An intermediate charge conclusion is needed to preserve
-this flow; it does not end the case's reasoning block.
+- `articles`: the charged provision citation(s) actually examined together, identified
+  from the analysis. Keep a joint citation together. Supporting provisions
+  used to define a term are not additional charged-article analyses.
+- `charge`: a source-based description such as `dakwaan primair` or `dakwaan tunggal`,
+  or `null` when unclear. It need not repeat the source's exact phrasing.
+- `span`: from that analysis's article/charge introduction through its last relevant
+  reasoning. Include an intermediate rejection and transition before the next analysis.
+- `elements`: its actual element discussions, including Ad 1.
+- `reasoning`: substantive reasoning outside those element spans, normally `[]`.
 
-End after the final examined element's last relevant text, including its conclusion
-or explicit stopping decision where supplied. Exclude the subsequent final overall
-finding that all elements are satisfied or that the defendant is guilty or acquitted,
-and later sentencing, detention, evidence-disposition and operative decision text.
+If a later analysis explicitly adopts earlier element findings rather than writing
+new discussions, keep `elements: []` and select its adoption statement in `reasoning`.
+Do not invent new discussions or duplicate the earlier text under the later analysis.
+Every analysis needs at least one element discussion or substantive reasoning span.
 
-Read beyond a proposed ending to distinguish a final element finding from a hypothetical
-or intermediate statement. A conclusion can be on the next line, or share a line with
-a later heading. Split at the exact character boundary when element reasoning and the
-final overall conclusion share a physical line. Preserve an absent element conclusion
-as absent; do not invent one.
+Separate primary/subsidiary or other separately examined charges, even when their
+article citations repeat. Keep jointly discussed provisions in one analysis. Do not
+create analyses for charges merely listed in an indictment and never examined.
 
-## Keep one continuous range
+Analysis spans must be nonoverlapping, source-ordered and inside the outer block.
+They may leave routine introductory text between them. Their article and charge
+labels must accurately describe their own analysis; do not infer unmentioned charges.
 
-Return one start and one end for the whole block. Keep every textual part between
-them, including Ad 1, definitions, evidence accounts, applications, element conclusions
-and transitions between examined charges. Do not choose separate snippets per element
-or jump over repeated material. Element headings remain inside this passage.
+## Third: divide complete element discussions
 
-The range may cross XML tags or start/end within a line. Preserve original spelling,
-damaged spacing, `_unk_` and numerical discrepancies. XML markup and blank lines can
-be omitted by the builder; textual content inside the range stays in source order.
-The builder produces the existing packet's per-line `passages` automatically.
+For each actual discussion, record `heading` and one continuous `span`:
+
+- Start at the complete original heading, including an `ad` or number wrapping from
+  the preceding line. Use its original heading as a readable `heading` label, allowing
+  formatting differences; use `null` when no heading is stated. The selected source
+  span must still include the complete original heading.
+- Include the full discussion: definitions, accounts, evidence assessment, factual
+  findings, application, expressed references to earlier reasoning and its conclusion.
+- End before the next element heading or substantive discussion outside this element.
+  A conclusion before the next heading belongs to the preceding element.
+- Follow the source's divisions. Keep combined elements together. Do not create absent,
+  unexamined elements merely because they appear in the opening inventory.
+- Without a heading, locate a discussion only when its boundaries are clear from the
+  text. A clearly joint discussion may be one unheaded chunk. Do not manufacture
+  separate element boundaries.
+
+A physical XML line is not a chunk. If one line ends Ad 2 and starts Ad 3, end the Ad 2
+span before the Ad 3 heading and start the Ad 3 span at that heading. Likewise separate
+routine setup from an inline first-element heading. Record the exact character
+columns within that line. Never attach the preceding conclusion to the next element.
+
+Each element span must be inside its own analysis. Element spans are source-ordered
+and nonoverlapping. Do not pick scattered sentences or omit repeated material inside
+a discussion. Ad 1 is included.
+
+## Separate reasoning targets from routine setup
+
+Element spans, including their original headings, become translation `passages`.
+Preserve substantive reasoning outside them in that analysis's `reasoning` spans:
+shared reasoning, an intermediate charge rejection, or an explicit stopping decision
+not already part of an element. These spans must be source-ordered, inside the analysis
+and disjoint from every element span.
+
+Routine openings, article introductions, bare element inventories and announcements
+that the court will examine the elements become `context` automatically. Everything
+inside the outer block outside the selected reasoning spans is retained there. A pure
+announcement is context; a legal definition or assessment is reasoning. Do not move
+substantive text into context merely because it lies between headings.
+
+The top-level `context` field is only for necessary supporting spans outside the outer
+block. Normally use `[]`. Do not repeat internal setup there.
 
 ## Save the source locations
 
-Save exactly one JSON object conforming to the supplied schema:
+Save exactly one JSON object matching the supplied schema:
 
 | Field | Value |
 | --- | --- |
-| `version` | `packet-selection-v2` |
+| `version` | `packet-selection-v4` |
 | `decision` | `select` or `skip` |
-| `passage` | One object containing `start` and `end`; `null` for `skip` |
-| `context` | Only necessary supporting spans outside the main range; normally `[]`, always `[]` for `skip` |
+| `passage` | One outer `start`/`end` span; `null` for skip |
+| `analyses` | Article analyses described above; nonempty for select, `[]` for skip |
+| `context` | Supporting spans outside the outer block; `[]` for skip |
 | `notes` | Brief observable limitations or selection reasons; otherwise `[]` |
-| `reason` | `null` for `select`; a brief nonempty reason for `skip` |
+| `reason` | `null` for select; a nonempty explanation for skip |
 
-Each anchor contains an original `line` number and a `quote` copied exactly from that
-line, including case and punctuation. The quote must occur once on its line; extend it
-until unique. Start includes the quote's first character; end includes its last
-character. Use original line numbers even when displaying part of a long line.
-Displayed line-number prefixes and XML markup are not part of a quote.
+Every span uses this shape:
 
-Context uses the same start/end span format. Keep it source-ordered and nonoverlapping,
-outside the main range. Context does not replace text omitted from inside the range.
+```json
+{
+  "start": {"line": 123, "column": 0},
+  "end": {"line": 126, "column": 57}
+}
+```
 
-## Check coverage and save valid JSON
+The numbers above illustrate the format, not a source selection. Lines are original
+1-based physical XML lines. Columns are 0-based Python Unicode character positions
+in the original decoded line, including any indentation or markup before the text.
+Do not count displayed line-number prefixes, UTF-8 bytes or visual editor columns.
+A tab counts as one character.
 
-Read the selected range back from its proposed start to end. Check that the opening
-introduction and Ad 1 are retained, every intervening discussion and charge transition
-is present, and the final element conclusion is included. Inspect text immediately
-before and after both boundaries to confirm that the final overall conclusion and
-later sections are outside the target.
+Start points to the first included character. End points immediately after the last
+included character on the final included line. To include a whole final line, use
+`len(lines[end_line - 1])`; do not use column 0 on the following line. A start column
+must be inside its line; an end column is positive and may equal its line's length.
 
-Use `skip` if the full source cannot be inspected, the whole reasoning range cannot
-be located reliably, or no such analysis is supplied. Broken tags, unfamiliar headings
-or damaged spacing alone are not reasons to skip when the boundaries remain clear.
-Return uncertainty rather than reconstructing missing text or legal findings.
+Calculate positions with Python from the actual source, not by counting characters
+mentally or rebuilding damaged sentences. For example:
 
-Use a JSON serializer to write `selection.json` and parse the saved file once before
-invoking the builder. It must contain one JSON object followed only by optional
-whitespace. The builder copies the source text; the worker supplies its locations.
+```python
+from pathlib import Path
+
+lines = Path(xml_path).read_bytes().decode("utf-8-sig").splitlines()
+line = lines[line_number - 1]
+positions = [i for i in range(len(line)) if line.startswith(marker, i)]
+print(repr(line), positions)
+```
+
+Inspect all matching positions and choose the occurrence belonging to the intended
+boundary. Repeated wording is allowed: the selected column identifies the occurrence.
+Use source slices to calculate the exclusive ending, rather than assuming the first
+matching conclusion or correcting the source's spelling.
+
+Preserve damaged spelling, spacing, `_unk_` and numerical discrepancies in source
+selections. Python assigns IDs and coordinates and splits lines at the supplied
+boundaries. Descriptive labels may differ in phrasing; extracted source text stays
+unchanged. Do not rewrite the source or supply packet IDs and text yourself.
+
+## Check the selection before building
+
+Read the entire proposed outer range again. Confirm that:
+
+- Every actually examined article and every actual element discussion, including Ad 1,
+  is represented under the correct analysis.
+- Each element is complete, with no conclusion or heading assigned to its neighbour.
+- Reasoning outside elements is in `reasoning`; text left as context is routine setup.
+- The final element ending is retained and the final overall conclusion is excluded.
+
+Use `skip` if the full XML cannot be inspected, the relevant analysis is absent or
+the article/element boundaries cannot be located reliably. Set `passage` to `null`,
+`analyses` and `context` to `[]`, and explain the limitation. Broken tags or damaged
+spacing alone do not require skipping when the boundaries remain clear. Preserve
+source inconsistencies and note them; do not repair the court's reasoning.
+
+Use a JSON serializer to write `selection.json`, then parse the saved file once before
+invoking the builder. It must contain one object followed only by optional whitespace.
+For a select decision, before that single builder call use the existing `Document`
+helpers in `data/indo-law-cleaned/codex-luna-sectionizer/scripts/build_packet.py`:
+parse the original bytes, resolve every saved outer,
+article, element, reasoning and context span, and inspect its `pieces` output. Confirm
+the first/last text and neighbouring context for each boundary. Correct invalid or
+misplaced coordinates before building; keep the final saved attempt afterwards.

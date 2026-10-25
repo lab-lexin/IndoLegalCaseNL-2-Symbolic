@@ -1,181 +1,218 @@
-# Codex Luna sectionizer: XML to source-text packet
+# Codex Luna sectionizer: XML to article/unsur packets
 
-Status: task instructions and coordinator prompt revision 0.5, 23 October 2026.
-Builder 0.4.0 stores code snapshots in `code.zip`. Its continuous-range contract was
-exercised with the Cirebon reference below. The obsolete failed Luna batch was removed
-at the user's request. The current instructions are ready for a fresh 15-case run.
-The existing finder, 15 manual packets and saved studies are unchanged. Experiment
-instructions, schema, builder, future source snapshots and outputs live in this folder.
-The builder reuses the phase's XML coordinate reader and the project's packet checker.
+Status: instructions/coordinator revision 0.8, selection contract v4 and builder 0.7.0,
+25 October 2026. Coordinate-based selection and reasoning-only analysis support are
+implemented but have not been run. Retained batches keep their original results.
 
-## Purpose and responsibilities
+## Objective and flow
 
-Prepare exact judicial passages for an NL-to-SR translation experiment. This stage
-does not generate SR answers, determine legal correctness or assign experiment splits.
+Select exact judicial reasoning for NL-to-SR translation:
 
 ```text
-Assigned XML + SECTIONIZING.md + selection schema
-                  |
-Fresh worker proposes one continuous reasoning range
-                  |
-Python resolves anchors, copies exact text and checks source integrity
-                  |
-Candidate packet + recorded checks
-                  |
-Separate source review -> dataset inclusion or exclusion
+XML -> outer reasoning block -> examined article/charge analyses
+    -> complete element discussions, including Ad 1 -> packet + mechanical report
 ```
 
-The worker decides where the discussion is. The builder decides whether its locations
-resolve unambiguously and produces the existing packet format. Passing mechanical
-checks leaves content review pending; it does not establish correct or complete selection.
+End before the final overall offence/charge conclusion. A missing separate element
+conclusion stays missing. Preserve combined elements and intermediate charge rejection.
+The worker calculates line/column locations; Python resolves them and copies exact text.
+Content review still determines whether the locations are appropriate.
 
-## Start a CSV batch in Codex
+## Files to maintain
 
-Use [PROMPT.md](PROMPT.md) as the single task prompt for the coordinating Codex agent.
-Its `batch_csv` setting points to [batches/development_15.csv](batches/development_15.csv).
-That one-column CSV lists the current 15 development judgments in manifest order;
-`source_path` values are exact paths relative to the external `indo-law/dataset/`
-corpus root, not paths to the manually prepared packets. All 15 source files were
-located and matched the included snapshots' byte hashes when this list was prepared.
+| File | Responsibility |
+| --- | --- |
+| [PROMPT.md](PROMPT.md) | Coordinator task: initialize, assign fresh workers, record execution and finalize |
+| [SECTIONIZING.md](SECTIONIZING.md) | How to recognize and divide the court's actual reasoning |
+| [config/selection.schema.json](config/selection.schema.json) | Worker selection format |
+| [scripts/batch.py](scripts/batch.py) | Validate the CSV, save common inputs, generate worker requests and aggregate reports |
+| [scripts/build_packet.py](scripts/build_packet.py) | Resolve one selection, copy source text and write one report/packet |
+| [batches/development_15.csv](batches/development_15.csv) | Original 15-case list, one `source_path` column |
+| [batches/development_100.csv](batches/development_100.csv) | Original 15, 75 additional theft cases and 10 additional non-theft cases |
+| [examples/cirebon_full_reasoning.selection.json](examples/cirebon_full_reasoning.selection.json) | Manual nested-selection example, not independent gold |
 
-For another batch, supply a CSV with the same header and change only `batch_csv` in
-the prompt. The coordinator assigns a fresh Luna worker to each row. Each worker
-locates its passages, saves a selection and invokes the existing builder. The
-coordinator retains the assignments and combines their outcomes into a batch CSV.
-Each new batch gets its own short timestamped output directory.
-The worker's selection contains locations only. Python records source and artifact fingerprints
-automatically; hashes are not part of the worker's selection JSON.
+The editable guide stays in the codebase. Its full text and the full schema enter
+every worker request; no separate per-case guide/schema copies are needed.
+This README is for readers, not a worker task input.
 
-## Task inputs
+## The 100-case development list
 
-[SECTIONIZING.md](SECTIONIZING.md) is the dedicated method: reading the XML,
-recognizing the complete legal-reasoning block, locating its beginning and final
-element ending, recording source locations and handling uncertainty. It contains no
-project history, research references or batch usage notes.
+`development_100.csv` preserves the original 15 rows and their order. Rows 16-90 add
+75 theft cases, including the existing Cirebon manual reference at row 16. Rows 91-100
+add one case each for penipuan, penggelapan, penganiayaan, pemalsuan, perjudian,
+penadahan, pemerasan/pengancaman, pembunuhan, narkotika and lalu lintas. The original
+15 already include four non-theft cases, so the expanded list has 86 theft and 14
+non-theft cases in total, based on their substantive subjects rather than XML labels.
 
-The coordinator includes that file and the selection schema in full in each worker's
-saved request. The worker receives its own assignment and the task instructions.
-This README remains documentation for a human reader.
+After the fixed original/reference cases, additions were drawn from source-path-sorted
+audit category pools shuffled with Python `random.Random(20261025)`, in the category
+order above with theft first. Source bytes were matched against the audit, and XML
+text was checked for judicial article/element-discussion evidence supporting the
+requested category. Ambiguous candidates were passed over. This is a development
+selection, not a representative sample or reviewed extraction benchmark. It does not
+depend on the old finder's section boundaries. Full span selection still belongs to
+the workers and later content review; keep these judgments outside held-out evaluation.
 
-Revision 0.5 selects one continuous block, including the introduction, element lists,
-Ad 1 and every examined charge through the final element conclusion. Intermediate
-charge findings and transitions stay inside it; the final overall offence conclusion
-and subsequent matters stay outside. The worker supplies one `passage` range under
-`packet-selection-v2`. It cannot choose a list of disconnected element snippets.
+To use this list, set `batch_csv: batches/development_100.csv` in the coordinator task.
+The original 15-case list and the prompt's current default are unchanged.
 
-The output packet keeps the existing `packet_id`, `case_id`, `case_label`, `source`,
-`passages`, `context` and `selection` structure. Python expands the single range into
-exact per-line passages. Blank lines and XML markup may be absent from that list;
-text inside the selected range is not selectively dropped. The 15 older manual
-packets retain their previous scope excluding the first element; they are not
-full-coverage references for this new scope.
+## Run a batch
 
-## Cirebon coverage reference
-
-The user-supplied XML `00136d1554e18c63256deac42aad0c58.xml`, PN Cirebon
-158/Pid.B/2019, illustrates the current target. The
-[manual selection](examples/cirebon_full_reasoning.selection.json) starts at line 217
-and includes line 295. It retains both primary and subsidiary Ad 1 discussions and
-the rejected-primary transition at line 257. Line 295 concludes the final element;
-line 296 is the final overall conclusion and is excluded.
-
-The [built packet](outputs/full_reasoning_example/20261023T102045Z/cases/case_0001/build/03_candidate/packet.json)
-contains 79 consecutive source passages, lines 217-295. Its
-[report](outputs/full_reasoning_example/20261023T102045Z/cases/case_0001/build/02_checks/report.json)
-records valid source-copy checks. The build used a manually supplied selection, with
-no agent or API call and no automated test suite. All four source-code snapshots in
-the ZIP match their recorded hashes. This is a concrete development reference, not
-an independent gold annotation or a new model-quality result.
-
-## Build a candidate from a saved selection
-
-The builder uses Python 3.10+ and the standard library. Run from the project root:
+Use `PROMPT.md` in the coordinating Codex session. Initialization is:
 
 ```powershell
-rtk proxy python -B -X utf8 data/indo-law-cleaned/codex-luna-sectionizer/scripts/build_packet.py --source "path/to/assigned.xml" --selection "path/to/selection.json" --packet-id example_substantive --case-label "Source judgment label" --output-dir data/indo-law-cleaned/codex-luna-sectionizer/outputs/example
+rtk proxy python -B -X utf8 data/indo-law-cleaned/codex-luna-sectionizer/scripts/batch.py init --batch-csv batches/development_15.csv
 ```
 
-An external source directory can be supplied explicitly. Sources are archived by byte
-hash under `data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/`; existing snapshots must match.
-No source normalization is performed. Existing output directories are refused.
+CSV paths are relative to this experiment. Source entries are relative to the corpus
+root, defaulting to `../../indo-law/dataset/` from the project root. `--corpus-root`
+accepts another explicit corpus. Missing, duplicate or escaping XML paths fail before
+a batch is created. `--output-dir` optionally selects a new directory under this
+experiment's `outputs/`; otherwise the script uses a short UTC timestamp.
 
-Optional `--scope` records the declared selection scope. `--request-file` preserves the
-actual worker request, and `--execution-record` preserves a caller-supplied JSON object
-with these fields: `model_requested` (required), `model_reported`, `reasoning_effort`,
-`agent_thread_id`, `started_at`, `finished_at`, `codex_version` and `context_policy`.
-Use strings or `null` for unavailable optional information. The builder does not verify
-that a claimed model/session actually produced the selection. Missing request/execution
-records remain explicitly unrecorded. The coordinator prompt supplies the request and
-records execution metadata separately in the batch's `batch.json`.
+Initialization saves common inputs/code once and creates each complete `request.txt`.
+The coordinator sends that exact request to a fresh Luna worker. The worker saves
+`selection.json` and runs:
 
-`--instructions` and `--selection-schema` select the saved batch copies of the task
-instructions and schema. Their defaults are `SECTIONIZING.md` and
-`config/selection.schema.json` in this experiment. The builder archives those exact
-files as `01_inputs/SECTIONIZING.md` and `01_inputs/selection.schema.json`.
-`--selection-method manual` labels a manually prepared reference; workers use the
-default `agent_proposal`. Source-code files are archived inside `01_inputs/code.zip`
-with their project-relative names, avoiding deep directory trees on Windows. New
-coordinator batches use a short timestamp directly under `outputs/`.
+```powershell
+rtk proxy python -B -X utf8 data/indo-law-cleaned/codex-luna-sectionizer/scripts/build_packet.py --batch-dir "<batch-dir>" --case-id case_0001
+```
 
-The saved layout is:
+The builder reads the frozen CSV assignment and schema. It writes only `report.json`
+and, for a valid select decision, `packet.json`. Existing reports/packets prevent
+overwriting that attempt. `--selection-method manual` labels a supplied manual
+selection; the default is `agent_proposal`.
+
+After workers finish:
+
+```powershell
+rtk proxy python -B -X utf8 data/indo-law-cleaned/codex-luna-sectionizer/scripts/batch.py finalize --batch-dir "<batch-dir>"
+```
+
+Finalization updates the results CSV and totals. Missing builder reports become
+explicit execution failures or `not_run`, based on recorded worker metadata.
+No selection retry or content repair is performed automatically.
+
+## Output layout
 
 ```text
-<output>/
-  01_inputs/       selection, SECTIONIZING.md, schema, code.zip, optional request/record
-  02_checks/      report.json, including resolved source evidence and pending review
-  03_candidate/   packet.json when mechanical checks pass and decision is select
-  cases.csv       one case record, suitable for later batch aggregation
-  run.json        input/code hashes, versions, scope and execution provenance status
+<batch>/
+  01_inputs/
+    development_15.csv       exact assignment list
+    coordinator_prompt.md   frozen coordinator prompt file
+    selection.schema.json   one machine-readable schema
+    code.zip                actual builder and dependencies, saved once
+  batch.json                common settings, code fingerprint, workers and totals
+  cases.csv                 row-ordered results and counts
+  cases/case_0001/
+    request.txt             exact task, including guide and schema
+    selection.json          proposed spans, labels and source observations
+    report.json             checks, errors, counts and builder timing
+    packet.json             candidate, when valid
 ```
 
-Packet objects retain the existing `source`, `passages`, `context` and `selection`
-format. Text is split into exact per-line and XML-section slices with stable IDs.
-Headings sharing a line stay within that line's passage. Only XML markup and whitespace at slice edges are
-omitted; original wording inside every slice is unchanged. Ambiguous anchors, reversed
-or overlapping targets and unsupported inline markup cause failure.
+There are no per-case input copies, code archives, CSVs or separate run records.
+The selection is the substantive worker output. Observations belong in its `notes`;
+execution problems go into worker metadata/report. A final message repeating status
+and paths does not get another response file.
 
-A valid `skip` saves its reason without a packet. Failed builds retain their selection
-and error report without a packet. Neither is a finding that the judgment lacks reasoning.
-Every outcome remains visible in `cases.csv`. No model retry or content correction
-is performed by the builder.
+`batch.json` records common requested settings once. Its `workers` entries hold
+actual agent IDs, available times and execution errors, without copying the results
+CSV. Reported model metadata is included only when available.
 
-## Review and reproducibility boundary
+A report retains mechanical validity and pending content review separately. Successful
+reports include slice/count information. Failures retain errors and source information
+when available. Resolved coordinates already live in the packet. Boilerplate lists,
+duplicate input/code hashes and empty execution flags are omitted.
 
-Review completeness, article association and source-native element divisions separately
-from source-copy integrity. No current code automatically accepts candidates into the
-research dataset. A different model can assist review but does not prove correctness.
+## Packet and validation
 
-The configured batch lists the existing 15 development judgments. Five repeated fresh-worker
-runs to inspect variation remain proposed. Existing manual selections are comparison
-material, not independent gold. The fresh source audit, quality thresholds, production batch,
-split allocation and reviewer workflow remain separate work items.
+The packet keeps the existing `source`, `passages`, `context`, `analyses` and
+`selection` interface. Reasoning targets include complete element headings and
+substantive reasoning outside elements. Routine setup becomes context. The index
+records each article/charge and its elements by source span and passage references.
 
-Saved XML bytes, selection, scope, packet ID/label and builder version determine the
-candidate packet. Dates and execution metadata are recorded separately. Rebuilding
-from those fixed inputs should preserve packet content; repeating a model's selection
-can differ. A seed or fresh session is not a guarantee of identical model output.
+Text is stored once. Each slice retains its original XML tag and exact coordinates.
+Two elements on one line become separate fragments such as `p115_1` and `p115_2`.
+Lines are 1-based; Unicode columns are 0-based and end-exclusive. Sequential IDs record
+discussion order; the heading retains the source's own numbering.
 
-Before production, freeze the task instructions, schema and code; record all attempts and corrections;
-set the audit requirements before seeing audit results; and keep judgments and duplicate
-versions in one split. Inspect samples of both candidates and skipped cases. Report
-review provenance, errors and exclusions rather than treating a mechanical pass as
-semantic accuracy. Keep current development sources outside later held-out evaluation.
+Selection v4 uses `start` and `end` objects with `line` and `column`; no boundary quotes
+are required or accepted. Start is the first included character and end is immediately
+after the last included character on the final included line. Columns count original
+decoded XML characters, including indentation, rather than bytes or visual positions.
+For a full final line use its character length, not column 0 of the following line.
+
+Workers calculate positions with Python and inspect every resolved span before the
+single builder call. Repeated wording is allowed because a column identifies one
+occurrence. In case_0035, `ad` occurs at columns 20 and 93 on line 128; selecting column
+93 addresses the heading without a unique quote.
+
+An analysis may have `elements: []` when its substantive `reasoning` supplies the
+actual analysis, including explicit adoption of earlier element findings. At least
+one of those arrays must be nonempty. Do not invent element discussions or duplicate
+earlier source paragraphs to satisfy a container rule.
+
+`charge` is retained. A label such as `dakwaan tunggal` may describe
+`dakwaan yang disusun secara tunggal`. Article and heading labels are also descriptive:
+their accuracy matters, but verbatim matching is not a build condition. Extracted text
+must still equal the original source slices.
+
+The builder checks JSON structure, coordinate bounds, nonempty forward ranges, nesting,
+order, nonoverlap, nonempty analyses, source fingerprints and copied slices. Article
+association, completeness and correct element boundaries remain content-review questions.
+Old quote-based selections require their original code/schema or explicit conversion;
+the current builder does not silently reinterpret them.
+
+The translation pipeline is unchanged. Its projection reads passage/context IDs and
+text, including original headings; it does not yet consume `analyses` explicitly.
+The SR schema and model-call arrangement remain the existing mechanisms.
+
+## Source and code fingerprints
+
+A SHA-256 fingerprint identifies exact bytes. It detects changed source text that could
+invalidate saved coordinates; it does not establish a correct selection. XML bytes stay
+shared across runs in `source_snapshots/`, one copy per fingerprint.
+
+One code archive and its fingerprint are saved per batch. Before building or finalizing,
+the scripts check that executing code still matches that archive. Keeping the archive
+permits exact recovery even when code was uncommitted; a fingerprint alone cannot
+reconstruct files. Repeated per-case archives are unnecessary.
+
+## Retained evidence and next verification
+
+The [earlier full-block batch](outputs/20261023T103942Z/cases.csv) uses selection v2.
+The [nested batch](outputs/20261024T153955Z/cases.csv) uses v3 and the older output
+layout: 14 candidates and one charge-label rejection. Source review also found that
+case_0015 included the final overall conclusion at line 268. Those saved results are
+unchanged; relaxing label validation does not retroactively make a failed row pass.
+
+The [100-case compact batch](outputs/20261024T191653Z/cases.csv) used v3/builder 0.6.0:
+92 candidates and eight failures. Six failures had quotes differing from the source,
+one had a repeated quote, and one supplied an empty element array because the later
+analysis adopted earlier findings. These motivate v4; they are not rerun results.
+
+The Cirebon example selects lines 217-295: primary analysis 218-257, subsidiary
+258-295, five actual discussions each. It keeps intermediate reasoning at 257 and
+starts subsidiary Ad 1 within 264. Final overall line 296 is excluded. It remains
+a manual development selection. Its 28 boundary coordinates were calculated from
+the original XML; it has not been built with v4 and is not a model-quality result.
+
+No builder/batch execution, automated tests or new model calls accompanied this update.
+A fresh development run and content review remain separate. Candidates are not
+automatically accepted into the research dataset.
 
 ## Research references
 
 Komisi Yudisial Republik Indonesia (2024). *Memotret Pertimbangan Putusan Hakim dari
 Berbagai Perspektif*. ISBN 978-623-89148-1-4.
 [Publication](https://komisiyudisial.go.id/frontend/publication_detail/95/memotret-pertimbangan-putusan-hakim-dari-berbagai-perspektif).
-Its account of factual reasons and legal grounds informs the operational reading
-definition; the extraction scope and procedure are this project's adaptation.
 
-Gebru, T., Morgenstern, J., Vecchione, B., Vaughan, J. W., Wallach, H., Daume III, H.,
-and Crawford, K. (2021). *Datasheets for Datasets*. Communications of the ACM, 64(12),
+Gebru, T., et al. (2021). *Datasheets for Datasets*. Communications of the ACM, 64(12),
 86-92. [DOI](https://doi.org/10.1145/3458723).
 
-Ding, B., Qin, C., Liu, L., Chia, Y. K., Li, B., Joty, S., and Bing, L. (2023).
-*Is GPT-3 a Good Data Annotator?* ACL, 11173-11195.
+Ding, B., et al. (2023). *Is GPT-3 a Good Data Annotator?* ACL, 11173-11195.
 [Paper](https://aclanthology.org/2023.acl-long.626/).
 
-These motivate transparent documentation and separately evaluated model-assisted
-annotation. They do not establish the accuracy of this packet-preparation procedure.
+These inform transparent annotation and separate content review, not an accuracy
+claim for this implementation.

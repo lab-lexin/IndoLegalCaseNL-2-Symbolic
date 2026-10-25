@@ -1,19 +1,202 @@
 {
-  "version": "packet-selection-v2",
+  "version": "packet-selection-v4",
   "decision": "select",
   "passage": {
     "start": {
       "line": 217,
-      "quote": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut di atas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya"
+      "column": 0
     },
     "end": {
       "line": 295,
-      "quote": "menimbang bahwa berdasarkan fakta sebagaimana terurai di atas terdakwa untuk masuk ke dalam rumah saksi indah pertiwi dilakukan dengan cara memanjat dan merusak mencongkel pintu belakang rumah tersebut dan saksi budiarto dan saksi farhan dan saksi ayu menunggu dimobil dengan demikian unsur yang untuk masuk ketempat kejahatan itu atau untuk dapat mencapai barang untuk diambilnya dengan jalan membongkar atau meman jat telah terpenuhi"
+      "column": 435
     }
   },
+  "analyses": [
+    {
+      "articles": [
+        "pasal 363 ayat 2"
+      ],
+      "charge": "dakwaan primair",
+      "span": {
+        "start": {
+          "line": 218,
+          "column": 0
+        },
+        "end": {
+          "line": 257,
+          "column": 253
+        }
+      },
+      "elements": [
+        {
+          "heading": "ad 1 unsur barangsiapa",
+          "span": {
+            "start": {
+              "line": 226,
+              "column": 0
+            },
+            "end": {
+              "line": 230,
+              "column": 425
+            }
+          }
+        },
+        {
+          "heading": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+          "span": {
+            "start": {
+              "line": 231,
+              "column": 0
+            },
+            "end": {
+              "line": 241,
+              "column": 686
+            }
+          }
+        },
+        {
+          "heading": "ad 3 unsur dengan maksud untuk dimilikisecara melawan hukum",
+          "span": {
+            "start": {
+              "line": 242,
+              "column": 0
+            },
+            "end": {
+              "line": 246,
+              "column": 276
+            }
+          }
+        },
+        {
+          "heading": "ad 4 unsur yang pada waktu malam dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya dilakukan oleh orang yang ada disitu tiada dengan setahunya atau bertentangan dengan kemauannya orang yang berhak",
+          "span": {
+            "start": {
+              "line": 247,
+              "column": 0
+            },
+            "end": {
+              "line": 251,
+              "column": 676
+            }
+          }
+        },
+        {
+          "heading": "ad 5 unsur yang dilakukan dua orang atau lebih dengan bersekutu",
+          "span": {
+            "start": {
+              "line": 252,
+              "column": 0
+            },
+            "end": {
+              "line": 256,
+              "column": 401
+            }
+          }
+        }
+      ],
+      "reasoning": [
+        {
+          "start": {
+            "line": 257,
+            "column": 0
+          },
+          "end": {
+            "line": 257,
+            "column": 253
+          }
+        }
+      ]
+    },
+    {
+      "articles": [
+        "pasal 363 ayat 1 ke 3 dan ke 5 kuhp"
+      ],
+      "charge": "dakwaan subsidair",
+      "span": {
+        "start": {
+          "line": 258,
+          "column": 0
+        },
+        "end": {
+          "line": 295,
+          "column": 435
+        }
+      },
+      "elements": [
+        {
+          "heading": "ad 1 unsur barangsiapa",
+          "span": {
+            "start": {
+              "line": 264,
+              "column": 93
+            },
+            "end": {
+              "line": 268,
+              "column": 425
+            }
+          }
+        },
+        {
+          "heading": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+          "span": {
+            "start": {
+              "line": 269,
+              "column": 0
+            },
+            "end": {
+              "line": 279,
+              "column": 686
+            }
+          }
+        },
+        {
+          "heading": "ad 3 unsur dengan maksud untuk dimilikisecara melawan hukum",
+          "span": {
+            "start": {
+              "line": 280,
+              "column": 0
+            },
+            "end": {
+              "line": 284,
+              "column": 277
+            }
+          }
+        },
+        {
+          "heading": "ad 4 unsur yang pada waktu malam dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya dilakukan oleh orang yang ada disitu tiada dengan setahunya atau bertentangan dengan kemauannya orang yang berhak",
+          "span": {
+            "start": {
+              "line": 285,
+              "column": 0
+            },
+            "end": {
+              "line": 289,
+              "column": 677
+            }
+          }
+        },
+        {
+          "heading": "ad 5 yang untuk masuk ke tempat kejahatan itu atau untuk dapat mencapai barang untuk diambilnya dengan jalan membongkar memecah atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "span": {
+            "start": {
+              "line": 290,
+              "column": 0
+            },
+            "end": {
+              "line": 295,
+              "column": 435
+            }
+          }
+        }
+      ],
+      "reasoning": []
+    }
+  ],
   "context": [],
   "notes": [
-    "Manually selected development reference: primary and subsidiary reasoning, including both Ad 1 discussions; final overall conclusion excluded."
+    "Manual development selection: two examined charge analyses, each with five actual element discussions.",
+    "The primary inventory lists six elements, but examination stops after the fifth fails; preserve its rejection at line 257 as reasoning.",
+    "At line 264 the routine introduction precedes the first-element heading; split before ad 1. Final overall conclusion at line 296 is outside the block."
   ],
   "reason": null
 }
