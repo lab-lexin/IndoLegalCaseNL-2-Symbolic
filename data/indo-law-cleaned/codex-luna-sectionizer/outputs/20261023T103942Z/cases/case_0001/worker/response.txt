@@ -1,7 +1,0 @@
-- Case: case_0001
-- Status: candidate_needs_review
-- Selection: [selection.json](C:\Users\nano\Documents\Kuliah\SEM 9\Undergrad Thesis\NL2Symbolic-indo-legal\Reset-ComplyPaperBased-Symbolic\data\indo-law-cleaned\codex-luna-sectionizer\outputs\20261023T103942Z\cases\case_0001\worker\selection.json)
-- Report: [report.json](C:\Users\nano\Documents\Kuliah\SEM 9\Undergrad Thesis\NL2Symbolic-indo-legal\Reset-ComplyPaperBased-Symbolic\data\indo-law-cleaned\codex-luna-sectionizer\outputs\20261023T103942Z\cases\case_0001\build\02_checks\report.json)
-- Packet: [packet.json](C:\Users\nano\Documents\Kuliah\SEM 9\Undergrad Thesis\NL2Symbolic-indo-legal\Reset-ComplyPaperBased-Symbolic\data\indo-law-cleaned\codex-luna-sectionizer\outputs\20261023T103942Z\cases\case_0001\build\03_candidate\packet.json)
-
-The builder reported mechanical_valid: true, no errors, and 43 slices checked. Content review was not performed, so the candidate still needs review. No skip reason.

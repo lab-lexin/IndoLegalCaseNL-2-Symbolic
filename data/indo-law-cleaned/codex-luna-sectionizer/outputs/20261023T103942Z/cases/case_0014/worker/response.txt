@@ -1,8 +1,0 @@
-case_0014
-
-- Status: candidate_needs_review
-- Selection: .../cases/case_0014/worker/selection.json
-- Report: .../cases/case_0014/build/02_checks/report.json
-- Packet: .../cases/case_0014/build/03_candidate/packet.json
-- Result: Mechanically valid; 21 source slices checked. Content review was not performed, and the dataset was not accepted.
-- Errors or skip reason: None. The selection covers lines 137–157.

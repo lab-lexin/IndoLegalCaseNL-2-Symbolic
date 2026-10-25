@@ -1,7 +1,0 @@
-Case case_0002 was selected. The builder report status is candidate_needs_review; mechanical validation passed, with no errors. Content review was not performed, and the packet was not dataset-accepted.
-
-- Selection: data/indo-law-cleaned/codex-luna-sectionizer/outputs/20261023T103942Z/cases/case_0002/worker/selection.json
-- Report: data/indo-law-cleaned/codex-luna-sectionizer/outputs/20261023T103942Z/cases/case_0002/build/02_checks/report.json
-- Packet: data/indo-law-cleaned/codex-luna-sectionizer/outputs/20261023T103942Z/cases/case_0002/build/03_candidate/packet.json
-
-Selected source lines 206–226, ending before the overall finding on line 227. Builder checked 21 source slices.

@@ -1,7 +1,0 @@
-case_0004 — candidate_needs_review (mechanical_valid: true; no builder errors).
-
-- Selection: data/indo-law-cleaned/codex-luna-sectionizer/outputs/20261023T103942Z/cases/case_0004/worker/selection.json
-- Report: data/indo-law-cleaned/codex-luna-sectionizer/outputs/20261023T103942Z/cases/case_0004/build/02_checks/report.json
-- Packet: data/indo-law-cleaned/codex-luna-sectionizer/outputs/20261023T103942Z/cases/case_0004/build/03_candidate/packet.json
-
-Selected lines 106–116. The report says content review was not performed, the dataset was not accepted, and 11 source slices were checked. The selection note records the source’s ciranjang/cihanjuang discrepancy at line 114 versus lines 98–99.

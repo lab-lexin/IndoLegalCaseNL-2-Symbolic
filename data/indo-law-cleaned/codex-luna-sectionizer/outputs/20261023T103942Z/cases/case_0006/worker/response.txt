@@ -1,6 +1,0 @@
-- Case: case_0006
-- Status: candidate_needs_review (mechanical_valid: true; content review not performed)
-- Selection: data/indo-law-cleaned/codex-luna-sectionizer/outputs/20261023T103942Z/cases/case_0006/worker/selection.json
-- Report: data/indo-law-cleaned/codex-luna-sectionizer/outputs/20261023T103942Z/cases/case_0006/build/02_checks/report.json
-- Packet: data/indo-law-cleaned/codex-luna-sectionizer/outputs/20261023T103942Z/cases/case_0006/build/03_candidate/packet.json
-- Builder errors: None. The report has no errors; dataset_accepted is false and meaning was not assessed. A first attempt to parse the saved selection caught an extra newline-escape artifact; I rewrote it, parsed it successfully, then invoked the builder once.
