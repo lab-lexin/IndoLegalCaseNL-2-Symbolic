@@ -9,16 +9,28 @@ source-free verbalizer → saved reconstruction → researcher review.
 | Module | Responsibility |
 | --- | --- |
 | [__main__.py](spo_legal/__main__.py) | Parse CLI options and return a success/failure code |
-| [packets.py](spo_legal/packets.py) | Verify source hashes, exact slices, and manifest consistency |
-| [prompts.py](spo_legal/prompts.py) | Prepare permitted inputs and load/compile packaged instructions |
+| [packets.py](spo_legal/packets.py) | Verify source hashes/slices/manifests and project permitted translation input |
+| [prompts/common.py](spo_legal/prompts/common.py) | Shared prompt records, resource loading, hashing, and readable JSON |
+| [translation/contracts.py](spo_legal/translation/contracts.py) | Define recorded generation services and the unchecked translation result |
+| [translation/registry.py](spo_legal/translation/registry.py) | Select an implemented translation system; currently `direct` only |
+| [translation/direct/system.py](spo_legal/translation/direct/system.py) | Perform the existing input projection and one initial generation |
+| [translation/direct/prompts.py](spo_legal/translation/direct/prompts.py) | Own the direct v0.8 compiler, demonstrations, and their resource loading |
 | [schema.py](spo_legal/schema.py) | Parse JSON, check the core and dependencies, and provide a generation schema |
-| [corrections.py](spo_legal/corrections.py) | Define permitted repair operations, check edit authority, and assemble a copy of the SR |
-| [gemini.py](spo_legal/gemini.py) | Resolve configuration, build requests, and perform bounded HTTP attempts |
-| [network.py](spo_legal/network.py) | Classify errors using safe categories and static guidance |
-| [usage.py](spo_legal/usage.py) | Aggregate recorded provider counters and identify incomplete usage reporting |
+| [correction/edits.py](spo_legal/correction/edits.py) | Define permitted repairs, check edit authority, and assemble an SR copy |
+| [correction/prompts.py](spo_legal/correction/prompts.py) | Compile the v0.7 repair request and load its own template |
+| [reconstruction/prompts.py](spo_legal/reconstruction/prompts.py) | Compile the source-free v0.5 request and provide fixture rendering |
+| [models/contracts.py](spo_legal/models/contracts.py) | Define neutral requests, prepared requests, completions, failures and the runtime interface |
+| [models/runtime.py](spo_legal/models/runtime.py) | Construct the installed model adapter without loading credentials or calling it |
+| [models/adapters/gemini/runtime.py](spo_legal/models/adapters/gemini/runtime.py) | Bind stage requests to the Gemini client and lazy settings |
+| [models/adapters/gemini/settings.py](spo_legal/models/adapters/gemini/settings.py) | Own Gemini credential loading and stage model selection |
+| [models/adapters/gemini/client.py](spo_legal/models/adapters/gemini/client.py) | Own Gemini request formatting, bounded HTTP calls, response parsing and counter conversion |
+| [models/transport.py](spo_legal/models/transport.py) | Classify urllib/DNS/TLS failures without exposing exception text |
+| [errors.py](spo_legal/errors.py) / [diagnostics.py](spo_legal/diagnostics.py) | Shared safe categories and provider-neutral failure guidance |
+| [usage.py](spo_legal/usage.py) | Aggregate normalized counters and identify incomplete usage reporting |
 | [pipeline.py](spo_legal/pipeline.py) | Coordinate stages and retain each input, output, check, and failure |
 | [artifacts.py](spo_legal/artifacts.py) | Map stages to fixed output paths deterministically |
-| [run_batch.py](scripts/run_batch.py) | Verify a manifest and run it in a new explicit batch directory |
+| [batch.py](spo_legal/batch.py) | Verify a manifest and run it in a new explicit batch directory |
+| [run_batch.py](scripts/run_batch.py) | Thin checkout entry point for the shared batch runner |
 
 ## Prepare and verify input
 
@@ -38,9 +50,22 @@ reconstructs, and `verbalize` reconstructs a supplied SR. `execute(translation_o
 uses the ordinary translation/validation/repair path and stops after saving accepted
 final SR/validation files. It cannot be combined with `verbalize_only=True`.
 
+`--translation-system direct` is the default. The registry rejects unknown systems
+before a run directory is created. `DirectTranslationSystem.translate()` calls
+`translator_input()`, records its result through `TranslationServices.save_input`,
+compiles the existing prompt, and requests one generation through
+`TranslationServices.generate`. It returns the raw candidate, original selected source
+and expected schema version. Validation and correction stay in the outer controller.
+Standalone `verbalize` does not select or invoke a translation system.
+
 `translator_input()` selects only passage/context IDs and text. `compile_translator()`
-loads the Markdown template and, in few-shot mode, two fixed synthetic pairs.
-`CompiledPrompt` stores separate instructions and user data with versions and hashes.
+loads the direct system's Markdown template and, in few-shot mode, two fixed synthetic
+pairs from `translation/direct/prompt_templates/`. Those files were moved without byte
+changes. The compiler is `translation/direct/prompts.py`; the shared input projection
+is `packets.translator_input()`. Correction and reconstruction own their separate
+compilers and templates. No root compatibility modules duplicate their implementations.
+`prompts/common.py` supplies `CompiledPrompt`, which stores separate instructions and
+user data with versions and hashes.
 `readable()` is a combined inspection view rather than the API request body.
 Its `schema_version` identifies the SR format; correction additionally supplies its own
 `response_schema` and `response_contract`. The active translator
@@ -60,15 +85,22 @@ was initially inspected without execution, then exercised by the authorized
 All cases completed structurally and usage was recorded; source review found meaning
 errors. No automated tests were run.
 
-In `execute()`, `save_prompt()` saves the exact role text and constructs a credential-free
-request. `build_request()` supplies instruction/data roles and output configuration;
-`encode_request()` supplies identical bytes for artifact storage and transport.
+In `execute()`, `save_prompt()` saves the exact role text and submits a neutral
+`ModelRequest` to `ModelRuntime.prepare()`. Its `PreparedRequest` contains the
+credential-free provider body, encoded bytes, and generation settings used in saved
+metadata. The Gemini adapter delegates to the existing `build_request()` and
+`encode_request()` functions in its own `client.py`, preserving the request encoding
+and output configuration. Model-runtime contracts use the shared `InputError` from
+`errors.py`, without depending on SR validation for that error class.
 
 ## Execute and retain the response
 
-`completion()` lazily loads explicit settings when a model stage is entered. CLI model
-overrides take precedence over stage env values and the shared model setting. Credentials
-enter only the HTTP header and are excluded from artifacts and diagnostics.
+`completion()` invokes `ModelRuntime.configure()` lazily when a model stage is entered,
+then delegates execution to `ModelRuntime.complete()`. Model names, credentials and
+provider request formats belong to the runtime, not the direct system or run controller.
+The installed Gemini adapter keeps the existing precedence: CLI model overrides,
+stage env values, then the shared model setting. Credentials enter only the HTTP header
+and are excluded from artifacts and diagnostics.
 Translation-only configuration disables verbalizer model loading, including validation
 of an unused verbalizer name; the translator remains required. The normal full run
 continues to require both models.
@@ -78,6 +110,18 @@ HTTP attempts. Permanent conditions stop. It collects visible text, finish reaso
 returned model version, numeric usage, and attempt information. Empty, malformed, and
 incomplete responses fail explicitly. `classify_transport()` uses known exception types
 and numeric codes without copying credential-bearing exception strings.
+
+The default runtime is created by `models/runtime.py`. Python callers may instead pass
+`execute(provider=<matching-name>, model_runtime=<ModelRuntime>)`; the injected runtime
+owns preparation, model selection, execution and credential-free metadata. A fixture
+run cannot receive a model runtime. A hosted-model adapter and external model-profile
+file are not implemented by this extraction. The CLI obtains available providers from
+the runtime module, and the batch runner passes its selected `--provider` explicitly.
+
+`run.json.translation_system` and batch settings record `direct`; standalone
+verbalization records no translation system. Artifact paths and the shared acceptance
+flow remain unchanged. Source inspection was performed; tests and model calls were
+not run for this refactor.
 
 ## Validate and optionally repair references
 
@@ -161,10 +205,17 @@ an explicitly named experiment. No per-run README is generated; see the single
 hard-coded v0.1. Unparsed JSON has no detected version; stage prompt metadata separately
 records the generation contract. Batch case summaries include the detected version.
 
-At completion or handled failure, `summarize_usage()` reads each recorded stage's provider
-metadata. Failed model stages may keep usage under `completion_metadata`; fixture stages
+At completion or handled failure, `summarize_usage()` reads each recorded stage's
+`normalized_usage`. Failed model stages may keep it under `completion_metadata`; fixture stages
 have zero model usage. `combine_usage()` aggregates case reports for the batch. Reports
 live inside existing `run.json` and `summary.json` files, and the CLI includes the run report.
+
+Gemini's `client.py` converts native token fields into standard counter names and
+retains the native numeric fields under `usage`. Shared aggregation contains no Gemini
+field-name mapping. Historical runs retain their saved usage reports; reaggregating
+older raw metadata without normalized counters reports those counters as unknown.
+The active Kaggle bundle manifest now includes the relocated compiler/common modules;
+saved bundles, runs and pilot-generation behavior are not rewritten.
 
 `model_calls` counts model-stage invocations; `request_attempts` counts their HTTP attempts,
 including retries. Stage names keep reference corrections separate from translation and

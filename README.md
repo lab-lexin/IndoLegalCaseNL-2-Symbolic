@@ -30,6 +30,7 @@ Exact selected reasoning + marked context
 | Document | What it explains |
 | --- | --- |
 | [TRANSLATION_PIPELINE_DESIGN.md](TRANSLATION_PIPELINE_DESIGN.md) | Prepared-packet-to-SR procedure and the first single-call realization |
+| [TRANSLATION_PIPELINE_REALIZATION.md](TRANSLATION_PIPELINE_REALIZATION.md) | Concrete reference/tree/SPO outputs, implemented direct-system boundary, and proposed staged realization |
 | [SYMBOLIC_REPRESENTATION.md](SYMBOLIC_REPRESENTATION.md) | Phase 2 baseline, paper adaptation, general conventions, section organization, and open work |
 | [PLAN.md](PLAN.md) | Objectives, research phases, current evidence, and the next development iteration |
 | [PROMPTING.md](PROMPTING.md) | Current translator/correction/verbalizer instructions and demonstrations |
@@ -47,6 +48,28 @@ demonstrations use the same section-based contract. They guide shared referent a
 predicate reuse while preserving each source's divisions. Input discovery and cleanup
 are deferred; five substantive inputs have been prepared manually. The baseline uses
 one joint translation call per judgment.
+
+The existing approach is now named `direct` and lives under `spo_legal/translation/direct/`.
+`--translation-system direct` is the default for `translate`, `run`, and the batch runner.
+Its v0.8 prompt and demonstrations are unchanged. Validation, bounded correction and
+reconstruction remain shared. The staged system and optional reference rewriting are
+not implemented yet; selecting an unknown system fails before run creation.
+
+Model execution goes through `spo_legal/models/`, independently of the translation
+procedure. The installed backend remains Gemini, with the same model-name and credential
+settings. Python callers can inject a `ModelRuntime` through `execute(model_runtime=...)`;
+hosted-model adapters and a model-profile configuration file remain future work.
+This extraction was reviewed through source inspection without tests or model calls.
+
+The package root contains shared experiment orchestration, source/SR handling,
+diagnostics, artifact storage and usage aggregation. Provider-specific code lives
+under `models/adapters/gemini/`: settings, REST requests, retries, response parsing
+and conversion of provider token fields. Direct, correction and reconstruction
+components own their compilers/templates. `prompts/common.py` contains reusable
+prompt structures and helpers; `models/transport.py` contains reusable HTTP error
+classification. `scripts/run_batch.py` is a thin entry point to `spo_legal/batch.py`.
+The former root Gemini/network/prompt/correction modules were removed, with active
+imports and bundle dependencies updated.
 
 The SR guide now clarifies how event objects connect an action's participants and
 circumstances, while statement references describe claims and their stated grounds.

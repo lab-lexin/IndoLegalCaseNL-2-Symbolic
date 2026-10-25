@@ -82,6 +82,21 @@ records four completed cases and one failed correction, using correction v0.6.
 Meaning errors remain in the accepted outputs; detailed comparison conditions remain
 to be fixed.
 
+The current approach has been extracted as the selectable `direct` system, preserving
+the v0.8 prompt, demonstrations, and shared validation/correction/reconstruction flow.
+Model execution is supplied through an independent runtime interface, initially backed
+by the existing Gemini transport. This structural refactor was inspected without
+tests or model calls; it is not a new translation-quality result. Optional reference
+rewriting, staged tree-to-graph translation and hosted-model adapters remain later
+work described in [the realization guide](TRANSLATION_PIPELINE_REALIZATION.md).
+
+Provider ownership has also been completed: Gemini-specific settings, REST calls,
+parsing and token conversion live inside its adapter folder. Prompt compilers and
+templates live with direct translation, correction and reconstruction; shared prompt
+utilities, errors and normalized usage remain reusable. The batch script delegates
+to the common package runner. These moves preserve the active translation/correction
+instructions and do not constitute a new model experiment.
+
 Proceed item by item: discuss the concrete scope, obtain approval, implement and verify,
 then recap. Technical support, initial prompt alignment, offline verification and the
 first substantive development batch are complete. The current follow-up documents the

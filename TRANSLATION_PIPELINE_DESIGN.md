@@ -6,6 +6,13 @@ run completed structurally, while source review found meaning errors and damagin
 repairs. No automated tests or independent semantic judging were run. Semantic-review
 and general repair policies below remain design work.
 
+[TRANSLATION_PIPELINE_REALIZATION.md](TRANSLATION_PIPELINE_REALIZATION.md) connects
+this design to the working referent-substitution, decomposition-tree and SPO outputs,
+plus direct/staged system selection and independent model execution. The direct system
+and injected model-runtime boundary are implemented through a source-inspected refactor;
+reference substitution, saved trees and the staged system remain proposed. Tests and
+model calls were not run for this extraction.
+
 ## Objective and boundary
 
 Translate the explicit content and stated connections of selected Indonesian judicial

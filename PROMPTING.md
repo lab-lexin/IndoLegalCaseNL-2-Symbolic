@@ -22,12 +22,12 @@ Prepared passage IDs/text + marked context
 
 | Resource | Responsibility | Current version |
 | --- | --- | --- |
-| [Translator](spo_legal/prompt_templates/translator.md) | Joint v0.2 translation with chunk-first meaning decomposition, connected SPOs, and source review in both directions | 0.8 |
-| [Synthetic examples](spo_legal/prompt_templates/examples.json) | Two fixed fictional input/output demonstrations | Book movement/intended handover/sale intention and joint camera sale/evidence/conclusion |
-| [Reference correction](spo_legal/prompt_templates/reference_correction.md) | Proposed edits for flagged records and necessary additions; Python checks scope and assembles the SR | 0.7 |
-| [Verbalizer](spo_legal/prompt_templates/verbalizer.md) | Follow event and claim links in the accepted core; preserve unknown participants and source scope | 0.5 |
+| [Translator](spo_legal/translation/direct/prompt_templates/translator.md) | Joint v0.2 translation with chunk-first meaning decomposition, connected SPOs, and source review in both directions | 0.8 |
+| [Synthetic examples](spo_legal/translation/direct/prompt_templates/examples.json) | Two fixed fictional input/output demonstrations | Book movement/intended handover/sale intention and joint camera sale/evidence/conclusion |
+| [Reference correction](spo_legal/correction/prompt_templates/reference_correction.md) | Proposed edits for flagged records and necessary additions; Python checks scope and assembles the SR | 0.7 |
+| [Verbalizer](spo_legal/reconstruction/prompt_templates/verbalizer.md) | Follow event and claim links in the accepted core; preserve unknown participants and source scope | 0.5 |
 
-Templates are package resources, not an explanatory copy. `spo_legal/prompts.py` loads
+Templates are package resources, not an explanatory copy. Each component's `prompts.py` loads
 their actual text and records versions and hashes. The 2026-10-14 development batch
 used translator 0.6, correction 0.5 and verbalizer 0.4. The
 [2026-10-20 development run](runs/development/20261020-five-case-events-v07/review.md)
@@ -137,8 +137,13 @@ Neither pair supplies a general legal sufficiency rule.
 
 ### How development references stay outside the request
 
-`load_examples()` reads only the packaged `prompt_templates/examples.json` resource.
-It does not discover examples in `data/examples` or read the corrected five-case drafts,
+`load_examples()` reads only the packaged
+`translation/direct/prompt_templates/examples.json` resource. The direct-system
+extraction relocated this file and `translator.md` without rewriting their bytes;
+prompt versions and demonstration content remain unchanged. Correction and reconstruction
+own their compilers and templates under `correction/` and `reconstruction/`. Shared
+`prompts/common.py` owns only reusable prompt records, loading and formatting helpers.
+The loader does not discover examples in `data/examples` or read the corrected five-case drafts,
 their manifest, review notes or saved model answers. `translator_input()` independently
 projects the current packet to passage/context IDs and text; reference annotations
 attached to packet metadata are excluded in both prompt styles.
