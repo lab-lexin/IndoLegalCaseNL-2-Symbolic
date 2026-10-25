@@ -27,6 +27,7 @@ Content review still determines whether the locations are appropriate.
 | [config/selection.schema.json](config/selection.schema.json) | Worker selection format |
 | [scripts/batch.py](scripts/batch.py) | Validate the CSV, save common inputs, generate worker requests and aggregate reports |
 | [scripts/build_packet.py](scripts/build_packet.py) | Resolve one selection, copy source text and write one report/packet |
+| [scripts/make_batches.py](scripts/make_batches.py) | Make reproducible collection CSVs from the audit, without running workers |
 | [batches/development_15.csv](batches/development_15.csv) | Original 15-case list, one `source_path` column |
 | [batches/development_100.csv](batches/development_100.csv) | Original 15, 75 additional theft cases and 10 additional non-theft cases |
 | [examples/cirebon_full_reasoning.selection.json](examples/cirebon_full_reasoning.selection.json) | Manual nested-selection example, not independent gold |
@@ -55,6 +56,73 @@ the workers and later content review; keep these judgments outside held-out eval
 
 To use this list, set `batch_csv: batches/development_100.csv` in the coordinator task.
 The original 15-case list and the prompt's current default are unchanged.
+
+## Corpus collection batches
+
+The audit summary provides category counts; its `xml_quality.csv` supplies the actual
+source paths. [scripts/make_batches.py](scripts/make_batches.py) reads that row table
+and writes a frozen collection plan under [batches/corpus/](batches/corpus/manifest.json):
+
+| Order | Supplied category pool | Files | CSV batches |
+| --- | --- | --- | --- |
+| 1 | `pencurian` | 2,398 | Random first 1,000, then remaining 1,398 |
+| 2 | Other known `meta_sub_klasifikasi` values | 18,165 | 18 batches of 1,000, then 165 |
+| 3 | `tidak-diketahui` | 2,067 | 1,000, 1,000, then 67 |
+
+The full plan contains 24 one-column CSVs and one `manifest.json`. The manifest records
+the audit fingerprint, generator version/fingerprint, Python version, seed, exclusion
+rules and each batch's category counts. It lists stages and batches in execution order.
+Every eligible source appears exactly once. The current plan includes the development
+100; this is coverage planning, not a claim that those cases need another run.
+
+To generate the default plan from the project root:
+
+```powershell
+rtk proxy python -B -X utf8 data/indo-law-cleaned/codex-luna-sectionizer/scripts/make_batches.py
+```
+
+Defaults are seed `20261025`, batch size `1000`, category column
+`meta_sub_klasifikasi`, and the retained audit CSV. `--audit`, `--seed`, `--batch-size`
+and `--theft-first-size` make those choices explicit. Theft intentionally has a
+first batch and one remainder batch; the remainder can exceed the normal batch size.
+The other stages never exceed `--batch-size`.
+
+For other known categories, source paths are sorted, each category pool is shuffled,
+and cases are drawn without replacement. For a batch of B from N remaining cases,
+category c first receives `floor(B * remaining_c / N)` slots. Largest fractional
+remainders fill the remaining slots, with alphabetical category names breaking ties.
+Batch rows are then shuffled. All stages use one seeded Python random generator.
+Rare categories need not appear in every batch; all their cases are covered by the end.
+
+Unknown, missing and blank category labels are deferred. `lain-lain` remains a known
+category; labels and spelling variants are otherwise kept as supplied. The planner
+uses parsed audit rows without filtering on section quality, articles or model results.
+Metadata categories are scheduling strata, not independently verified offence labels.
+Some actual theft cases can therefore appear in later stages under incorrect metadata.
+
+An optional `--exclude-csv batches/development_100.csv` excludes those listed sources
+from the queue. Exclusions are explicit, recorded and deduplicated across repeated
+`--exclude-csv` arguments; they do not mean the excluded packets passed review. Choose
+a different `--output-dir` under `batches/` when generating a different plan. Existing
+plans are not overwritten or reshuffled as prompts evolve.
+
+For the first theft batch, the coordinator setting is:
+
+```text
+batch_csv: batches/corpus/01_theft/theft_001.csv
+```
+
+Process one CSV at a time using the normal coordinator. Review its mechanical failures
+and candidate boundaries, then retain usable packets with their recorded source and
+generation version. Improvements do not automatically invalidate all earlier packets:
+revisit affected cases when a changed rule or representation requires it. Each run
+keeps its own evidence; the planner does not merge or accept dataset records.
+
+These collection batches are not train/validation/test splits. Final assembly should
+use source judgment identity, not batch-local IDs such as `case_0001`, and keep all
+articles/elements from a judgment in the same split. Reserve held-out judgments before
+using them to refine extraction or translation; development cases stay outside held-out
+evaluation. Split allocation and reviewed-dataset export remain separate work.
 
 ## Run a batch
 
