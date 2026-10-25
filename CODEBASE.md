@@ -6,6 +6,14 @@ source-free verbalizer → saved reconstruction → researcher review.
 
 ## Responsibilities
 
+The independent [small-model inference engine](spo_legal/small_lm/inference/README.md)
+owns private vLLM deployment, its process lifecycle/resource measurements, and optional
+prepared-message inference with saved streams and resume. It exposes an authenticated
+local endpoint for a future model adapter. It does not add a translation provider,
+change this pipeline, or compile alternative translation prompts. The initial Qwen
+BF16 implementation has source inspection only; no installation, tests or live run
+were performed for it.
+
 | Module | Responsibility |
 | --- | --- |
 | [__main__.py](spo_legal/__main__.py) | Parse CLI options and return a success/failure code |

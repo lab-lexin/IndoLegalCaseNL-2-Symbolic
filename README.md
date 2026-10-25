@@ -35,6 +35,7 @@ Exact selected reasoning + marked context
 | [PLAN.md](PLAN.md) | Objectives, research phases, current evidence, and the next development iteration |
 | [PROMPTING.md](PROMPTING.md) | Current translator/correction/verbalizer instructions and demonstrations |
 | [CODEBASE.md](CODEBASE.md) | How the code moves data through one run |
+| [Small-model inference engine](spo_legal/small_lm/inference/README.md) | Independent Qwen BF16/vLLM deployment, monitoring and recorded requests; not yet connected to the translation runtime |
 | [data/README.md](data/README.md) | Included XML snapshots, exact selected passages, and manual draft |
 | [Corrected five-case examples](data/examples/reviewed_five_case_v02/review.md) | Source-linked development drafts applying the clarified event/claim conventions |
 | [runs/README.md](runs/README.md) | Retained evidence, artifact reading order, and output layout |
