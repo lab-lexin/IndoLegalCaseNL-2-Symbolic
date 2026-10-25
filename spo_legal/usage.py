@@ -5,13 +5,13 @@ from __future__ import annotations
 from collections.abc import Iterable
 from typing import Any
 
-TOKEN_COUNTERS = {
-    "input_tokens": "promptTokenCount",
-    "output_tokens": "candidatesTokenCount",
-    "cached_input_tokens": "cachedContentTokenCount",
-    "thinking_tokens": "thoughtsTokenCount",
-    "total_tokens": "totalTokenCount",
-}
+TOKEN_COUNTERS = (
+    "input_tokens",
+    "output_tokens",
+    "cached_input_tokens",
+    "thinking_tokens",
+    "total_tokens",
+)
 
 
 def _counter(value: Any) -> int | None:
@@ -47,7 +47,7 @@ def combine_usage(summaries: Iterable[dict[str, Any]]) -> dict[str, Any]:
 def summarize_usage(stages: dict[str, Any]) -> dict[str, Any]:
     """Read successful and failed stages, including nested completion diagnostics.
 
-    Provider counters describe the response that supplied them. Earlier transport
+    Adapters normalize counters from the response that supplied them. Earlier transport
     attempts may have no token report; count those attempts without inventing usage.
     Cached input and thinking counters are retained, not added to provider totals.
     """
@@ -57,11 +57,10 @@ def summarize_usage(stages: dict[str, Any]) -> dict[str, Any]:
             summaries[stage] = combine_usage([])
             continue
         completion = metadata.get("completion_metadata", metadata)
-        usage = completion.get("usage", {})
-        tokens = {
-            name: _counter(usage.get(provider_name))
-            for name, provider_name in TOKEN_COUNTERS.items()
-        }
+        usage = completion.get("normalized_usage", {})
+        if not isinstance(usage, dict):
+            usage = {}
+        tokens = {name: _counter(usage.get(name)) for name in TOKEN_COUNTERS}
         attempts = metadata.get("attempts", completion.get("attempts"))
         attempt_count = len(attempts) if isinstance(attempts, list) else None
         has_usage = any(value is not None for value in tokens.values())

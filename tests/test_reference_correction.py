@@ -12,7 +12,9 @@ from unittest.mock import patch
 from urllib.error import URLError
 
 from spo_legal.artifacts import stage_file
-from spo_legal.gemini import Settings
+from spo_legal.models.adapters.gemini.settings import (
+    Settings,
+)
 from spo_legal.pipeline import execute
 from spo_legal.schema import InputError
 
@@ -101,8 +103,8 @@ class ReferenceCorrection(unittest.TestCase):
             for item in outputs
         ]
         with (
-            patch("spo_legal.pipeline.load_settings", return_value=self.settings),
-            patch("spo_legal.gemini.urlopen", side_effect=responses) as opened,
+            patch("spo_legal.models.adapters.gemini.runtime.load_settings", return_value=self.settings),
+            patch("spo_legal.models.adapters.gemini.client.urlopen", side_effect=responses) as opened,
         ):
             result = execute(
                 provider="gemini",
@@ -376,8 +378,8 @@ class ReferenceCorrection(unittest.TestCase):
         for options in cases:
             with (
                 self.subTest(options=options),
-                patch("spo_legal.pipeline.load_settings") as loaded,
-                patch("spo_legal.gemini.urlopen") as opened,
+                patch("spo_legal.models.adapters.gemini.runtime.load_settings") as loaded,
+                patch("spo_legal.models.adapters.gemini.client.urlopen") as opened,
             ):
                 result = execute(output_dir=self.root / "runs", **options)
             self.assertEqual(result.failure_category, "invalid_representation")

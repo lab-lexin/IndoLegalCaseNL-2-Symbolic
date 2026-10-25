@@ -1,0 +1,139 @@
+"""Shared manifest-based batch execution and aggregate experiment records."""
+
+from __future__ import annotations
+
+import argparse
+import json
+from datetime import datetime, timezone
+from pathlib import Path
+
+from .correction.prompts import REFERENCE_CORRECTION_PROMPT_VERSION
+from .models.contracts import DEFAULT_TEMPERATURE, validate_temperature
+from .models.runtime import MODEL_PROVIDERS
+from .packets import check_manifest
+from .pipeline import execute, write_json
+from .reconstruction.prompts import VERBALIZER_PROMPT_VERSION
+from .schema import InputError, read_json
+from .translation.registry import TRANSLATION_SYSTEMS, get_translation_system
+from .usage import combine_usage, summarize_usage
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+
+
+def main(argv: list[str] | None = None) -> int:
+    """Verify prepared packets, then retain every run and a batch summary."""
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output-dir", type=Path, required=True)
+    parser.add_argument(
+        "--manifest", type=Path, default=PROJECT_ROOT / "data/selection_manifest.json"
+    )
+    parser.add_argument("--env-file", type=Path)
+    parser.add_argument("--provider", choices=MODEL_PROVIDERS, default="gemini")
+    parser.add_argument(
+        "--translation-system", choices=TRANSLATION_SYSTEMS, default="direct"
+    )
+    parser.add_argument("--translator-model")
+    parser.add_argument("--verbalizer-model")
+    parser.add_argument(
+        "--translation-only",
+        action="store_true",
+        help="Save validated SRs without reconstruction or a verbalizer model",
+    )
+    parser.add_argument("--temperature", type=float, default=DEFAULT_TEMPERATURE)
+    parser.add_argument(
+        "--prompt-style", choices=("zero-shot", "few-shot"), default="few-shot"
+    )
+    parser.add_argument(
+        "--reference-corrections", type=int, choices=(0, 1, 2), default=2
+    )
+    args = parser.parse_args(argv)
+
+    try:
+        system = get_translation_system(args.translation_system)
+        validate_temperature(args.temperature)
+        manifest = read_json(args.manifest)
+        provenance = check_manifest(manifest, PROJECT_ROOT)
+        output = args.output_dir.resolve()
+        output.mkdir(parents=True, exist_ok=False)
+        write_json(output / "packet_validation.json", provenance)
+        if not provenance["valid"]:
+            print("Packet verification failed; inspect packet_validation.json.")
+            return 2
+
+        summary = {
+            "started_at": datetime.now(timezone.utc).isoformat(),
+            "split": "development",
+            "independent_semantic_evaluation": False,
+            "settings": {
+                "provider": args.provider,
+                "translation_system": args.translation_system,
+                "mode": "translate_only"
+                if args.translation_only
+                else "translate_then_verbalize",
+                "translator_model_override": args.translator_model,
+                "verbalizer_model_override": None
+                if args.translation_only
+                else args.verbalizer_model,
+                "temperature": args.temperature,
+                "translator_prompt": system.prompt_versions.get("translator"),
+                "translation_prompt_versions": system.prompt_versions,
+                "reference_correction_prompt": REFERENCE_CORRECTION_PROMPT_VERSION,
+                "verbalizer_prompt": None
+                if args.translation_only
+                else VERBALIZER_PROMPT_VERSION,
+                "prompt_style": args.prompt_style,
+                "output_mode": "schema",
+                "reference_corrections": args.reference_corrections,
+            },
+            "cases": [],
+            "usage": combine_usage([]),
+        }
+        write_json(output / "summary.json", summary)
+
+        for entry in manifest["entries"]:
+            print("START " + entry["packet_id"], flush=True)
+            result = execute(
+                provider=args.provider,
+                translation_system=args.translation_system,
+                packet_file=PROJECT_ROOT / entry["packet_path"],
+                output_dir=output / entry["packet_id"],
+                env_file=args.env_file,
+                translator_model=args.translator_model,
+                verbalizer_model=args.verbalizer_model,
+                temperature=args.temperature,
+                prompt_style=args.prompt_style,
+                reference_corrections=args.reference_corrections,
+                translation_only=args.translation_only,
+            )
+            run = read_json(result.output_dir / "run.json")
+            row = {
+                "packet_id": entry["packet_id"],
+                "case_label": entry["case_label"],
+                "run_path": result.output_dir.relative_to(output).as_posix(),
+                "status": result.status,
+                "mode": run.get("mode"),
+                "translation_system": run.get("translation_system"),
+                "schema_version": run.get("schema_version"),
+                "translation_outcome": result.translation_outcome,
+                "reconstruction_outcome": run.get("reconstruction_outcome"),
+                "requested_models": run.get("requested_models"),
+                "failure_category": result.failure_category,
+                "corrections": run["corrections"],
+                "accepted_representation": run["validation"]["accepted_representation"],
+                "artifacts": run.get("artifacts", {}),
+                "usage": run.get("usage") or summarize_usage(run.get("stages", {})),
+            }
+            summary["cases"].append(row)
+            summary["usage"] = combine_usage(
+                case["usage"] for case in summary["cases"]
+            )
+            write_json(output / "summary.json", summary)
+            print(json.dumps(row, ensure_ascii=False), flush=True)
+
+        summary["finished_at"] = datetime.now(timezone.utc).isoformat()
+        write_json(output / "summary.json", summary)
+        return 0 if all(row["status"] == "completed" for row in summary["cases"]) else 2
+    except (InputError, OSError) as error:
+        category = str(error) if isinstance(error, InputError) else "batch_io_failure"
+        print(json.dumps({"status": "failed", "category": category}))
+        return 2

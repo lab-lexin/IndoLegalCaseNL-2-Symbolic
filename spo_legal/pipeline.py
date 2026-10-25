@@ -15,43 +15,46 @@ from .artifacts import (
     stage_directory,
     stage_file,
 )
-from .corrections import REFERENCE_EDIT_FORMAT, REFERENCE_ERRORS, apply_reference_edits
-from .gemini import (
+from .correction.edits import (
+    REFERENCE_EDIT_FORMAT,
+    REFERENCE_ERRORS,
+    apply_reference_edits,
+)
+from .correction.prompts import (
+    REFERENCE_CORRECTION_PROMPT_VERSION,
+    compile_reference_correction,
+)
+from .diagnostics import failure_hint
+from .errors import InputError
+from .models.contracts import (
     DEFAULT_REQUEST_TIMEOUT,
     DEFAULT_TEMPERATURE,
     MAX_ATTEMPTS,
     CompletionFailure,
-    Gemini,
-    build_request,
-    encode_request,
-    load_settings,
+    ModelRequest,
+    ModelRuntime,
+    PreparedRequest,
     validate_request_timeout,
     validate_temperature,
 )
-from .network import failure_hint
-from .prompts import (
-    PROMPT_STYLES,
-    REFERENCE_CORRECTION_PROMPT_VERSION,
-    TRANSLATOR_PROMPT_VERSION,
+from .models.runtime import create_model_runtime
+from .prompts.common import PROMPT_STYLES, CompiledPrompt
+from .reconstruction.prompts import (
     VERBALIZER_PROMPT_VERSION,
-    CompiledPrompt,
-    compile_reference_correction,
-    compile_translator,
     compile_verbalizer,
     fixture_rendering,
-    translator_input,
     verbalizer_input,
 )
 from .schema import (
-    LEGACY_SCHEMA_VERSION,
     SECTION_SCHEMA_VERSION,
-    InputError,
     core_sections,
     parse_json,
     read_json,
     representation_version,
     validate,
 )
+from .translation.contracts import TranslationServices
+from .translation.registry import get_translation_system
 from .usage import summarize_usage
 
 
@@ -181,10 +184,10 @@ def execute(
     output_mode: str = "schema",
     temperature: float = DEFAULT_TEMPERATURE,
     reference_corrections: int = 2,
+    translation_system: str = "direct",
+    model_runtime: ModelRuntime | None = None,
 ) -> RunResult:
     """Process one packet/core, optionally stopping at SR, and retain each boundary."""
-    if provider not in ("fixture", "gemini"):
-        raise InputError("unknown_provider")
     if verbalize_only and translation_only:
         raise InputError("incompatible_run_modes")
     validate_request_timeout(request_timeout)
@@ -195,6 +198,23 @@ def execute(
         raise InputError("invalid_prompt_style")
     if output_mode not in ("schema", "json"):
         raise InputError("invalid_output_mode")
+    system = None if verbalize_only else get_translation_system(translation_system)
+    if model_runtime is not None:
+        if provider == "fixture" or model_runtime.provider != provider:
+            raise InputError("incompatible_model_runtime")
+        runtime = model_runtime
+    elif provider == "fixture":
+        runtime = None
+    else:
+        runtime = create_model_runtime(
+            provider,
+            env_file=env_file,
+            translator_model=translator_model,
+            verbalizer_model=verbalizer_model,
+            translator_enabled=not verbalize_only,
+            verbalizer_enabled=not translation_only,
+            request_timeout=request_timeout,
+        )
     run_id = (
         datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "_" + uuid4().hex[:8]
     )
@@ -206,6 +226,7 @@ def execute(
         "artifact_layout_version": ARTIFACT_LAYOUT_VERSION,
         "artifacts": {"review": "review.md"},
         "provider": provider,
+        "translation_system": system.name if system is not None else None,
         "mode": "verbalize"
         if verbalize_only
         else "translate_only"
@@ -222,13 +243,19 @@ def execute(
         if provider == "fixture"
         else "model_reconstruction",
         "prompt_versions": {
-            "translator": TRANSLATOR_PROMPT_VERSION,
+            **(system.prompt_versions if system is not None else {}),
             "verbalizer": VERBALIZER_PROMPT_VERSION,
             "reference_correction": REFERENCE_CORRECTION_PROMPT_VERSION,
         },
         "provider_settings": {
-            "request_timeout_seconds": request_timeout,
-            "max_attempts": MAX_ATTEMPTS,
+            **(
+                runtime.request_policy
+                if runtime is not None
+                else {
+                    "request_timeout_seconds": request_timeout,
+                    "max_attempts": MAX_ATTEMPTS,
+                }
+            ),
             "temperature": temperature,
         },
         "translator_options": None
@@ -252,8 +279,6 @@ def execute(
     }
     write_json(directory / "run.json", metadata)
     (directory / "review.md").write_text(REVIEW, encoding="utf-8")
-    client = None
-    settings = None
 
     def artifact(stage: str, filename: str) -> Path:
         path = directory / stage_file(stage, filename)
@@ -262,69 +287,53 @@ def execute(
 
     def save_prompt(
         stage: str, prompt: CompiledPrompt, mode: str
-    ) -> dict[str, Any] | None:
+    ) -> PreparedRequest | None:
         # Keep actual role text separately; the combined file is for human inspection.
         artifact(stage, "system.txt").write_bytes(prompt.instructions.encode("utf-8"))
         artifact(stage, "user.txt").write_bytes(prompt.user_payload.encode("utf-8"))
         artifact(stage, "prompt.txt").write_bytes(prompt.readable().encode("utf-8"))
-        body = (
-            build_request(
-                prompt.instructions,
-                prompt.user_payload,
-                output_mode=mode,
-                temperature=temperature,
-                schema_version=prompt.schema_version or LEGACY_SCHEMA_VERSION,
-                response_schema=prompt.response_schema,
+        request = (
+            runtime.prepare(
+                ModelRequest(
+                    prompt.instructions,
+                    prompt.user_payload,
+                    output_mode=mode,
+                    temperature=temperature,
+                    schema_version=prompt.schema_version,
+                    response_schema=prompt.response_schema,
+                )
             )
-            if provider == "gemini"
+            if runtime is not None
             else None
         )
-        request_bytes = encode_request(body) if body is not None else None
+        request_bytes = request.encoded_body if request is not None else None
         if request_bytes is not None:
             artifact(stage, "request.json").write_bytes(request_bytes)
         metadata["prompts"][stage] = {
             **prompt.metadata(),
             "directory": stage_directory(stage),
-            "generation_config": body["generationConfig"] if body is not None else None,
+            "generation_config": request.generation_config
+            if request is not None
+            else None,
             "request_sha256": hashlib.sha256(request_bytes).hexdigest()
             if request_bytes is not None
             else None,
         }
         write_json(directory / "run.json", metadata)
-        return body
+        return request
 
-    def completion(stage: str, body: dict[str, Any]) -> str:
-        nonlocal client, settings
+    def completion(stage: str, request: PreparedRequest) -> str:
         metadata["stage"] = stage
         if stage == "translator":
             metadata["model_translation"] = True
         write_json(directory / "run.json", metadata)
         try:
-            if client is None:
-                settings = load_settings(
-                    env_file,
-                    translator_model,
-                    verbalizer_model,
-                    verbalizer_enabled=not translation_only,
-                )
-                if (
-                    not translation_only and settings.verbalizer_model is None
-                ) or (not verbalize_only and settings.translator_model is None):
-                    raise InputError("missing_model")
-                metadata["requested_models"] = {
-                    "translator": None if verbalize_only else settings.translator_model,
-                    "verbalizer": None
-                    if translation_only
-                    else settings.verbalizer_model,
-                }
-                client = Gemini(settings, timeout=request_timeout)
-                write_json(directory / "run.json", metadata)
-            model = (
-                settings.verbalizer_model
-                if stage == "verbalizer"
-                else settings.translator_model
-            )
-            result = client.complete(body, model)
+            if runtime is None:
+                raise InputError("missing_model_runtime")
+            runtime.configure()
+            metadata["requested_models"] = runtime.requested_models
+            write_json(directory / "run.json", metadata)
+            result = runtime.complete(request, stage=stage)
         except CompletionFailure as exc:
             metadata["stages"][stage] = {
                 **metadata["prompts"][stage],
@@ -338,6 +347,28 @@ def execute(
         write_json(artifact(stage, "metadata.json"), metadata["stages"][stage])
         artifact(stage, "response.txt").write_bytes(result.text.encode("utf-8"))
         return result.text
+
+    def save_translation_input(stage: str, value: dict[str, Any]) -> None:
+        write_json(artifact(stage, "input.json"), value)
+
+    def generate_translation(stage: str, prompt: CompiledPrompt) -> str:
+        request = save_prompt(stage, prompt, output_mode)
+        if provider != "fixture":
+            if request is None:
+                raise InputError("missing_model_runtime")
+            return completion(stage, request)
+        if representation_file is None:
+            raise InputError("fixture_representation_required")
+        raw = representation_file.read_text(encoding="utf-8-sig")
+        artifact(stage, "response.txt").write_text(raw, encoding="utf-8")
+        metadata["stages"][stage] = {
+            **metadata["prompts"][stage],
+            "provider": "fixture",
+            "model_called": False,
+            "origin": "supplied_representation_file",
+        }
+        write_json(artifact(stage, "metadata.json"), metadata["stages"][stage])
+        return raw
 
     def checked_representation(
         raw: str, *, stage: str = "translator", expected_version: str | None = None
@@ -390,40 +421,23 @@ def execute(
                 raise InputError("packet_required")
             packet = read_json(packet_file)
             artifact("input", "packet.json").write_bytes(packet_file.read_bytes())
-            selected = translator_input(packet)
-            write_json(artifact("translator", "input.json"), selected)
-            translation_prompt = compile_translator(selected, style=prompt_style)
-            translation_request = save_prompt(
-                "translator", translation_prompt, output_mode
+            translation = system.translate(
+                packet,
+                prompt_style=prompt_style,
+                services=TranslationServices(
+                    save_input=save_translation_input,
+                    generate=generate_translation,
+                ),
             )
-
-        if not verbalize_only:
-            if provider == "fixture":
-                if representation_file is None:
-                    raise InputError("fixture_representation_required")
-                raw_representation = representation_file.read_text(encoding="utf-8-sig")
-                artifact("translator", "response.txt").write_text(
-                    raw_representation, encoding="utf-8"
-                )
-                metadata["stages"]["translator"] = {
-                    **metadata["prompts"]["translator"],
-                    "provider": "fixture",
-                    "model_called": False,
-                    "origin": "supplied_representation_file",
-                }
-                write_json(
-                    artifact("translator", "metadata.json"),
-                    metadata["stages"]["translator"],
-                )
-            else:
-                raw_representation = completion("translator", translation_request)
+            raw_representation = translation.raw_representation
+            selected = translation.selected_input
 
         initial_stage = "input" if verbalize_only else "translator"
         representation, report = checked_representation(
             raw_representation,
             stage=initial_stage,
-            expected_version=translation_prompt.schema_version
-            if provider == "gemini" and not verbalize_only
+            expected_version=translation.schema_version
+            if provider != "fixture" and not verbalize_only
             else None,
         )
         accepted_file = stage_file(initial_stage, "representation.json")
@@ -438,7 +452,7 @@ def execute(
         else:
             metadata["translation_outcome"] = "invalid_initial_representation"
             if (
-                provider != "gemini"
+                provider == "fixture"
                 or verbalize_only
                 or not reference_corrections
                 or not reference_only(report)

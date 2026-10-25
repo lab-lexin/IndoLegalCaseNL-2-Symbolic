@@ -7,12 +7,14 @@ import json
 import sys
 from pathlib import Path
 
-from .gemini import DEFAULT_REQUEST_TIMEOUT, DEFAULT_TEMPERATURE
-from .network import failure_hint
+from .models.contracts import DEFAULT_REQUEST_TIMEOUT, DEFAULT_TEMPERATURE
+from .models.runtime import MODEL_PROVIDERS
+from .diagnostics import failure_hint
 from .packets import check_manifest, check_packet
 from .pipeline import execute
-from .prompts import PROMPT_STYLES
+from .prompts.common import PROMPT_STYLES
 from .schema import InputError, read_json, validate
+from .translation.registry import TRANSLATION_SYSTEMS
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -50,6 +52,12 @@ def main(argv: list[str] | None = None) -> int:
         )
         command.add_argument("--translator-model")
         command.add_argument(
+            "--translation-system",
+            choices=TRANSLATION_SYSTEMS,
+            default="direct",
+            help="Translation procedure; direct preserves the existing approach",
+        )
+        command.add_argument(
             "--prompt-style",
             choices=PROMPT_STYLES,
             default="few-shot",
@@ -75,7 +83,9 @@ def main(argv: list[str] | None = None) -> int:
     verbalizer.add_argument("--representation", type=Path, required=True)
 
     for command in (runner, translator, verbalizer):
-        command.add_argument("--provider", choices=("fixture", "gemini"), required=True)
+        command.add_argument(
+            "--provider", choices=("fixture", *MODEL_PROVIDERS), required=True
+        )
         command.add_argument(
             "--env-file",
             type=Path,
@@ -141,6 +151,7 @@ def main(argv: list[str] | None = None) -> int:
             output_mode=getattr(args, "output_mode", "schema"),
             temperature=args.temperature,
             reference_corrections=getattr(args, "reference_corrections", 0),
+            translation_system=getattr(args, "translation_system", "direct"),
         )
         summary = {"status": result.status, "output_dir": str(result.output_dir)}
         if result.usage is not None:

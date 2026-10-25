@@ -26,9 +26,11 @@ if str(PROJECT_ROOT) not in sys.path:
 
 from spo_legal.artifacts import ARTIFACT_LAYOUT_VERSION, stage_file
 from spo_legal.packets import check_manifest
-from spo_legal.prompts import (
+from spo_legal.translation.direct.prompts import (
     TRANSLATOR_SCHEMA_VERSION,
     compile_translator,
+)
+from spo_legal.packets import (
     translator_input,
 )
 from spo_legal.schema import InputError, parse_json, read_json, validate

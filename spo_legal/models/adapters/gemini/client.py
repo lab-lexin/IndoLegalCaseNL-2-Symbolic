@@ -1,34 +1,43 @@
-"""Bounded Gemini REST adapter. Credentials never enter diagnostics or artifacts."""
+"""Gemini REST requests, response parsing and provider usage conversion."""
 
 from __future__ import annotations
 
 import json
-import os
-import re
 import time
-from dataclasses import dataclass, field
-from pathlib import Path
 from typing import Any
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
-from .network import classify_transport, failure_hint
-from .schema import LEGACY_SCHEMA_VERSION, InputError, provider_schema
+from ....errors import InputError
+from ....schema import LEGACY_SCHEMA_VERSION, provider_schema
+from ...contracts import (
+    DEFAULT_REQUEST_TIMEOUT,
+    DEFAULT_TEMPERATURE,
+    MAX_ATTEMPTS,
+    Completion,
+    CompletionFailure,
+    validate_request_timeout,
+    validate_temperature,
+)
+from ...transport import classify_transport
+from .settings import Settings, model_name
 
-DEFAULT_REQUEST_TIMEOUT = 90
-DEFAULT_TEMPERATURE = 1.0
-MAX_REQUEST_TIMEOUT = 120
-MAX_ATTEMPTS = 2
+GEMINI_TOKEN_COUNTERS = {
+    "input_tokens": "promptTokenCount",
+    "output_tokens": "candidatesTokenCount",
+    "cached_input_tokens": "cachedContentTokenCount",
+    "thinking_tokens": "thoughtsTokenCount",
+    "total_tokens": "totalTokenCount",
+}
 
 
-def validate_request_timeout(value: float) -> None:
-    if type(value) not in (float, int) or not 0 < value <= MAX_REQUEST_TIMEOUT:
-        raise InputError("invalid_timeout")
-
-
-def validate_temperature(value: float) -> None:
-    if type(value) not in (float, int) or not 0 <= value <= 2:
-        raise InputError("invalid_temperature")
+def normalize_usage(usage: dict[str, Any]) -> dict[str, int | None]:
+    """Convert Gemini counters; unavailable values remain unknown."""
+    result = {}
+    for name, provider_name in GEMINI_TOKEN_COUNTERS.items():
+        value = usage.get(provider_name)
+        result[name] = value if type(value) is int and value >= 0 else None
+    return result
 
 
 def generation_config(
@@ -84,109 +93,6 @@ def encode_request(body: dict[str, Any]) -> bytes:
     return (
         json.dumps(body, ensure_ascii=False, indent=2, allow_nan=False) + "\n"
     ).encode("utf-8")
-
-
-@dataclass(frozen=True)
-class Settings:
-    api_keys: tuple[str, ...] = field(repr=False)
-    translator_model: str | None = None
-    verbalizer_model: str | None = None
-
-
-def model_name(value: str | None) -> str | None:
-    if not value:
-        return None
-    normalized = value.strip().removeprefix("models/")
-    if not re.fullmatch(r"[A-Za-z0-9._-]+", normalized):
-        raise InputError("invalid_model_name")
-    return normalized
-
-
-def load_settings(
-    env_file: Path | None = None,
-    translator_model: str | None = None,
-    verbalizer_model: str | None = None,
-    *,
-    environ: dict[str, str] | None = None,
-    verbalizer_enabled: bool = True,
-) -> Settings:
-    """Read explicit settings; skip unused verbalizer names for translation-only runs."""
-    values: dict[str, str] = {}
-    if env_file is not None:
-        try:
-            lines = env_file.read_text(encoding="utf-8-sig").splitlines()
-        except (OSError, UnicodeError):
-            raise InputError("env_file_unavailable") from None
-        for line in lines:
-            line = line.strip()
-            if not line or line.startswith("#"):
-                continue
-            line = line.removeprefix("export ")
-            key, separator, value = line.partition("=")
-            if not separator or not re.fullmatch(
-                r"[A-Za-z_][A-Za-z0-9_]*", key.strip()
-            ):
-                raise InputError("unsupported_env_file_syntax")
-            value = value.strip()
-            if value.startswith(("'", '"')):
-                if len(value) < 2 or value[-1] != value[0]:
-                    raise InputError("unsupported_env_file_syntax")
-                value = value[1:-1]
-            else:
-                value = re.split(r"\s+#", value, maxsplit=1)[0].rstrip()
-            values[key.strip()] = value
-    process = os.environ if environ is None else environ
-    values.update(process)
-    # A process-level singular key also overrides an env-file plural key.
-    if "GEMINI_API_KEYS" in process:
-        raw_keys = process.get("GEMINI_API_KEYS") or process.get("GEMINI_API_KEY", "")
-    elif "GEMINI_API_KEY" in process:
-        raw_keys = process["GEMINI_API_KEY"]
-    else:
-        raw_keys = values.get("GEMINI_API_KEYS") or values.get("GEMINI_API_KEY", "")
-    keys = tuple(
-        dict.fromkeys(item.strip() for item in raw_keys.split(",") if item.strip())
-    )
-    if not keys:
-        raise InputError("missing_api_key")
-    fallback = values.get("NL2LEGAL_MODEL")
-    return Settings(
-        keys,
-        model_name(translator_model or values.get("SPO_TRANSLATOR_MODEL") or fallback),
-        model_name(verbalizer_model or values.get("SPO_VERBALIZER_MODEL") or fallback)
-        if verbalizer_enabled
-        else None,
-    )
-
-
-class CompletionFailure(Exception):
-    def __init__(
-        self,
-        category: str,
-        attempts: list[dict[str, Any]],
-        *,
-        text: str | None = None,
-        metadata: dict[str, Any] | None = None,
-    ):
-        self.category = category
-        self.attempts = attempts
-        self.text = text
-        self.metadata = metadata or {}
-        super().__init__(category)
-
-    def diagnostic(self) -> dict[str, Any]:
-        return {
-            "category": self.category,
-            "hint": failure_hint(self.category),
-            "attempts": self.attempts,
-            "completion_metadata": self.metadata,
-        }
-
-
-@dataclass(frozen=True)
-class Completion:
-    text: str
-    metadata: dict[str, Any]
 
 
 class Gemini:
@@ -303,6 +209,7 @@ class Gemini:
                         else None,
                         "finish_reason": finish if isinstance(finish, str) else None,
                         "usage": usage,
+                        "normalized_usage": normalize_usage(usage),
                         "attempts": attempts,
                     }
                 except (ValueError, TypeError, KeyError, IndexError, AttributeError):

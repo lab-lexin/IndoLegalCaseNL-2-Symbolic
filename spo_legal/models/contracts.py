@@ -1,0 +1,104 @@
+"""Credential-free model requests, completion results, and runtime responsibilities."""
+
+from __future__ import annotations
+
+from dataclasses import dataclass
+from typing import Any, Protocol
+
+from ..diagnostics import failure_hint
+from ..errors import InputError
+
+DEFAULT_REQUEST_TIMEOUT = 90
+DEFAULT_TEMPERATURE = 1.0
+MAX_REQUEST_TIMEOUT = 120
+MAX_ATTEMPTS = 2
+
+
+def validate_request_timeout(value: float) -> None:
+    if type(value) not in (float, int) or not 0 < value <= MAX_REQUEST_TIMEOUT:
+        raise InputError("invalid_timeout")
+
+
+def validate_temperature(value: float) -> None:
+    if type(value) not in (float, int) or not 0 <= value <= 2:
+        raise InputError("invalid_temperature")
+
+
+@dataclass(frozen=True)
+class ModelRequest:
+    """Instructions and output requirements before provider-specific serialization."""
+
+    instructions: str
+    user_payload: str
+    output_mode: str
+    temperature: float = DEFAULT_TEMPERATURE
+    schema_version: str | None = None
+    response_schema: dict[str, Any] | None = None
+
+
+@dataclass(frozen=True)
+class PreparedRequest:
+    """The credential-free wire body and exact bytes retained in the run artifacts."""
+
+    body: dict[str, Any]
+    encoded_body: bytes
+    generation_config: dict[str, Any]
+
+
+@dataclass(frozen=True)
+class Completion:
+    """Text and safe metadata, including adapter-normalized token counters.
+
+    normalized_usage uses input_tokens, output_tokens, cached_input_tokens,
+    thinking_tokens and total_tokens; unavailable counters remain null.
+    Provider-native counters can be retained separately in metadata.
+    """
+
+    text: str
+    metadata: dict[str, Any]
+
+
+class CompletionFailure(Exception):
+    def __init__(
+        self,
+        category: str,
+        attempts: list[dict[str, Any]],
+        *,
+        text: str | None = None,
+        metadata: dict[str, Any] | None = None,
+    ):
+        self.category = category
+        self.attempts = attempts
+        self.text = text
+        self.metadata = metadata or {}
+        super().__init__(category)
+
+    def diagnostic(self) -> dict[str, Any]:
+        return {
+            "category": self.category,
+            "hint": failure_hint(self.category),
+            "attempts": self.attempts,
+            "completion_metadata": self.metadata,
+        }
+
+
+class ModelRuntime(Protocol):
+    """Injected model execution; exposed metadata must never contain credentials."""
+
+    provider: str
+
+    @property
+    def request_policy(self) -> dict[str, Any]: ...
+
+    @property
+    def requested_models(self) -> dict[str, str | None]: ...
+
+    def prepare(self, request: ModelRequest) -> PreparedRequest:
+        """Build a request without reading credentials or making a model call."""
+        ...
+
+    def configure(self) -> None:
+        """Resolve model settings lazily when an actual model stage is entered."""
+        ...
+
+    def complete(self, request: PreparedRequest, *, stage: str) -> Completion: ...

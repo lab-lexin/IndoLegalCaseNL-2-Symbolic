@@ -22,7 +22,9 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from spo_legal.packets import check_manifest
-from spo_legal.prompts import compile_translator
+from spo_legal.translation.direct.prompts import (
+    compile_translator,
+)
 from spo_legal.schema import read_json
 from spo_legal.small_lm.kaggle.engine import digest, write_json
 from spo_legal.small_lm.kaggle.run import validate_settings
@@ -30,12 +32,16 @@ from spo_legal.small_lm.kaggle.run import validate_settings
 BASE_FILES = (
     "spo_legal/__init__.py",
     "spo_legal/artifacts.py",
-    "spo_legal/corrections.py",
+    "spo_legal/errors.py",
     "spo_legal/packets.py",
-    "spo_legal/prompts.py",
     "spo_legal/schema.py",
-    "spo_legal/prompt_templates/translator.md",
-    "spo_legal/prompt_templates/examples.json",
+    "spo_legal/prompts/__init__.py",
+    "spo_legal/prompts/common.py",
+    "spo_legal/translation/__init__.py",
+    "spo_legal/translation/direct/__init__.py",
+    "spo_legal/translation/direct/prompts.py",
+    "spo_legal/translation/direct/prompt_templates/translator.md",
+    "spo_legal/translation/direct/prompt_templates/examples.json",
 )
 EXPERIMENT_FILES = (
     "__init__.py",

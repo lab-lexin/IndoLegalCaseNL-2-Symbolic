@@ -6,7 +6,9 @@ import copy
 import unittest
 from pathlib import Path
 
-from spo_legal.corrections import apply_reference_edits
+from spo_legal.correction.edits import (
+    apply_reference_edits,
+)
 from spo_legal.schema import read_json, validate
 
 

@@ -8,7 +8,13 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from spo_legal.gemini import Completion, CompletionFailure, Settings
+from spo_legal.models.contracts import (
+    Completion,
+    CompletionFailure,
+)
+from spo_legal.models.adapters.gemini.settings import (
+    Settings,
+)
 from spo_legal.pipeline import execute, write_json
 
 CORE = {
@@ -93,8 +99,8 @@ class RunLayout(unittest.TestCase):
             )
             settings = Settings(("test-key",), "test-translator", "test-verbalizer")
             with (
-                patch("spo_legal.pipeline.load_settings", return_value=settings),
-                patch("spo_legal.pipeline.Gemini") as client,
+                patch("spo_legal.models.adapters.gemini.runtime.load_settings", return_value=settings),
+                patch("spo_legal.models.adapters.gemini.runtime.Gemini") as client,
             ):
                 client.return_value.complete.side_effect = [
                     Completion(json.dumps(core), {}),

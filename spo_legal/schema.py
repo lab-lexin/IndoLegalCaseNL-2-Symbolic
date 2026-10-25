@@ -8,12 +8,10 @@ import math
 from pathlib import Path
 from typing import Any
 
+from .errors import InputError
+
 LEGACY_SCHEMA_VERSION = "0.1"
 SECTION_SCHEMA_VERSION = "0.2"
-
-
-class InputError(ValueError):
-    """A safe category, without source content or credentials in the message."""
 
 
 def _unique_pairs(pairs: list[tuple[str, Any]]) -> dict[str, Any]:

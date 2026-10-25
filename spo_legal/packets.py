@@ -128,3 +128,35 @@ def check_manifest(manifest: Any, project_root: Path) -> dict[str, Any]:
         "packets": reports,
         "meaning_assessed": False,
     }
+
+
+def translator_input(packet: Any) -> dict[str, Any]:
+    """Select only passage/context IDs and text, retaining explicit conclusions."""
+    if not isinstance(packet, dict):
+        raise InputError("invalid_packet")
+
+    def select(items: Any, required: bool) -> list[dict[str, str]]:
+        if not isinstance(items, list) or (required and not items):
+            raise InputError("invalid_packet_passages")
+        result = []
+        seen: set[str] = set()
+        for item in items:
+            if not isinstance(item, dict):
+                raise InputError("invalid_packet_passages")
+            identifier, text = item.get("id"), item.get("text")
+            if (
+                not isinstance(identifier, str)
+                or not identifier.strip()
+                or identifier in seen
+            ):
+                raise InputError("invalid_packet_passage_id")
+            if not isinstance(text, str) or not text.strip():
+                raise InputError("invalid_packet_passage_text")
+            seen.add(identifier)
+            result.append({"id": identifier, "text": text})
+        return result
+
+    return {
+        "passages": select(packet.get("passages"), True),
+        "context": select(packet.get("context", []), False),
+    }

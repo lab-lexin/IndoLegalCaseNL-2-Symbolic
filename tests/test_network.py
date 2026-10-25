@@ -14,8 +14,19 @@ from unittest.mock import patch
 from urllib.error import HTTPError, URLError
 
 from spo_legal.__main__ import main
-from spo_legal.gemini import CompletionFailure, Gemini, Settings, build_request
-from spo_legal.network import classify_transport
+from spo_legal.models.contracts import (
+    CompletionFailure,
+)
+from spo_legal.models.adapters.gemini.client import (
+    Gemini,
+    build_request,
+)
+from spo_legal.models.adapters.gemini.settings import (
+    Settings,
+)
+from spo_legal.models.transport import (
+    classify_transport,
+)
 from spo_legal.pipeline import execute
 
 SECRET = "NEVER_EXPOSE_SECRET"
@@ -79,9 +90,9 @@ class SafeTransportClassification(unittest.TestCase):
             with (
                 self.subTest(error_type=type(error).__name__),
                 patch(
-                    "spo_legal.gemini.urlopen", side_effect=URLError(error)
+                    "spo_legal.models.adapters.gemini.client.urlopen", side_effect=URLError(error)
                 ) as opened,
-                patch("spo_legal.gemini.time.sleep") as slept,
+                patch("spo_legal.models.adapters.gemini.client.time.sleep") as slept,
             ):
                 with self.assertRaises(CompletionFailure) as raised:
                     Gemini(Settings((SECRET, "SECOND_PRIVATE_KEY"))).complete(
@@ -102,8 +113,8 @@ class SafeTransportClassification(unittest.TestCase):
             )
 
         with (
-            patch("spo_legal.gemini.urlopen", side_effect=unavailable) as opened,
-            patch("spo_legal.gemini.time.sleep") as slept,
+            patch("spo_legal.models.adapters.gemini.client.urlopen", side_effect=unavailable) as opened,
+            patch("spo_legal.models.adapters.gemini.client.time.sleep") as slept,
         ):
             with self.assertRaises(CompletionFailure) as raised:
                 Gemini(Settings((SECRET,))).complete(
@@ -128,8 +139,8 @@ class FailureReporting(unittest.TestCase):
             settings = Settings((SECRET,), "translator-model", "verbalizer-model")
             error = URLError(ConnectionRefusedError(errno.ECONNREFUSED, SECRET))
             with (
-                patch("spo_legal.pipeline.load_settings", return_value=settings),
-                patch("spo_legal.gemini.urlopen", side_effect=error) as opened,
+                patch("spo_legal.models.adapters.gemini.runtime.load_settings", return_value=settings),
+                patch("spo_legal.models.adapters.gemini.client.urlopen", side_effect=error) as opened,
                 patch("sys.stdout", new=io.StringIO()) as output,
             ):
                 code = main(
@@ -174,8 +185,8 @@ class FailureReporting(unittest.TestCase):
                 encoding="utf-8",
             )
             with (
-                patch("spo_legal.pipeline.load_settings") as loaded,
-                patch("spo_legal.gemini.urlopen") as opened,
+                patch("spo_legal.models.adapters.gemini.runtime.load_settings") as loaded,
+                patch("spo_legal.models.adapters.gemini.client.urlopen") as opened,
             ):
                 result = execute(
                     provider="gemini",

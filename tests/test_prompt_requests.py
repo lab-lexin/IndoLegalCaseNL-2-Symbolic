@@ -20,14 +20,24 @@ from urllib.error import HTTPError
 
 from spo_legal.__main__ import main
 from spo_legal.artifacts import stage_file
-from spo_legal.gemini import (
+from spo_legal.models.contracts import (
     CompletionFailure,
+)
+from spo_legal.models.adapters.gemini.client import (
     Gemini,
-    Settings,
     build_request,
 )
+from spo_legal.models.adapters.gemini.settings import (
+    Settings,
+)
 from spo_legal.pipeline import execute
-from spo_legal.prompts import compile_translator, compile_verbalizer, load_examples
+from spo_legal.translation.direct.prompts import (
+    compile_translator,
+    load_examples,
+)
+from spo_legal.reconstruction.prompts import (
+    compile_verbalizer,
+)
 from spo_legal.schema import InputError, validate
 
 
@@ -96,14 +106,14 @@ class PromptBoundaries(unittest.TestCase):
         malformed = copy.deepcopy(examples)
         malformed[0]["output"]["sections"][0]["statements"][0]["spo"][2] = "missing"
         with patch(
-            "spo_legal.prompts._resource_bytes",
+            "spo_legal.translation.direct.prompts.read_resource",
             return_value=json.dumps(malformed).encode(),
         ):
             with self.assertRaisesRegex(InputError, "invalid_representation"):
                 load_examples()
         malformed = [examples[0], examples[0]]
         with patch(
-            "spo_legal.prompts._resource_bytes",
+            "spo_legal.translation.direct.prompts.read_resource",
             return_value=json.dumps(malformed).encode(),
         ):
             with self.assertRaisesRegex(InputError, "invalid_example_id"):
@@ -172,7 +182,7 @@ class RequestBodies(unittest.TestCase):
         error = HTTPError(
             "https://example.invalid", 400, "private", {}, io.BytesIO(b"private")
         )
-        with patch("spo_legal.gemini.urlopen", side_effect=error) as opened:
+        with patch("spo_legal.models.adapters.gemini.client.urlopen", side_effect=error) as opened:
             with self.assertRaises(CompletionFailure):
                 Gemini(Settings(("PRIVATE_KEY",))).complete(
                     build_request("system", "source", output_mode="schema"),
@@ -204,8 +214,8 @@ class RequestBodies(unittest.TestCase):
             ]
             settings = Settings(("PRIVATE_KEY",), "fake-translator", "fake-verbalizer")
             with (
-                patch("spo_legal.pipeline.load_settings", return_value=settings),
-                patch("spo_legal.gemini.urlopen", side_effect=responses) as opened,
+                patch("spo_legal.models.adapters.gemini.runtime.load_settings", return_value=settings),
+                patch("spo_legal.models.adapters.gemini.client.urlopen", side_effect=responses) as opened,
             ):
                 result = execute(
                     provider="gemini",
@@ -340,7 +350,9 @@ class PackageResources(unittest.TestCase):
         script = "\n".join(
             (
                 "import json",
-                "from spo_legal.prompts import compile_translator, compile_verbalizer, compile_reference_correction",
+                "from spo_legal.translation.direct.prompts import compile_translator",
+                "from spo_legal.reconstruction.prompts import compile_verbalizer",
+                "from spo_legal.correction.prompts import compile_reference_correction",
                 "packet = {'passages': [{'id': 'p', 'text': 'test'}]}",
                 "core = {'objects': {}, 'statements': [], 'groups': []}",
                 "p = compile_translator(packet)",
@@ -403,15 +415,13 @@ class PackageResources(unittest.TestCase):
             self.assertEqual(build.returncode, 0, build.stdout + build.stderr)
             (wheel,) = wheels.glob("*.whl")
             with zipfile.ZipFile(wheel) as archive:
-                for name in (
-                    "translator.md",
-                    "verbalizer.md",
-                    "reference_correction.md",
-                    "examples.json",
+                for resource_path in (
+                    "spo_legal/translation/direct/prompt_templates/translator.md",
+                    "spo_legal/reconstruction/prompt_templates/verbalizer.md",
+                    "spo_legal/correction/prompt_templates/reference_correction.md",
+                    "spo_legal/translation/direct/prompt_templates/examples.json",
                 ):
-                    self.assertIn(
-                        "spo_legal/prompt_templates/" + name, archive.namelist()
-                    )
+                    self.assertIn(resource_path, archive.namelist())
             self.assert_resource_import(wheel, root)
 
 

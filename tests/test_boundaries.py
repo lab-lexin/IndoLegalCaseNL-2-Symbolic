@@ -11,17 +11,29 @@ from unittest.mock import patch
 from urllib.error import HTTPError, URLError
 
 from spo_legal.artifacts import stage_file
-from spo_legal.gemini import (
+from spo_legal.models.contracts import (
     Completion,
     CompletionFailure,
+)
+from spo_legal.models.adapters.gemini.client import (
     Gemini,
-    Settings,
     build_request,
+)
+from spo_legal.models.adapters.gemini.settings import (
+    Settings,
     load_settings,
 )
 from spo_legal.packets import check_manifest, check_packet
 from spo_legal.pipeline import execute
-from spo_legal.prompts import compile_translator, translator_input, verbalizer_input
+from spo_legal.translation.direct.prompts import (
+    compile_translator,
+)
+from spo_legal.packets import (
+    translator_input,
+)
+from spo_legal.reconstruction.prompts import (
+    verbalizer_input,
+)
 from spo_legal.schema import InputError, parse_json, validate
 
 
@@ -185,7 +197,7 @@ class InformationBoundaries(unittest.TestCase):
             )
             fixture = root / "fixture.json"
             fixture.write_text(json.dumps(representation()), encoding="utf-8")
-            with patch("spo_legal.pipeline.Gemini") as client:
+            with patch("spo_legal.models.adapters.gemini.runtime.Gemini") as client:
                 result = execute(
                     provider="fixture",
                     output_dir=root / "runs",
@@ -245,10 +257,10 @@ class InformationBoundaries(unittest.TestCase):
             raw = json.dumps(invalid)
             with (
                 patch(
-                    "spo_legal.pipeline.load_settings",
+                    "spo_legal.models.adapters.gemini.runtime.load_settings",
                     return_value=Settings(("PRIVATE_KEY",), "model-t", "model-v"),
                 ),
-                patch("spo_legal.pipeline.Gemini") as provider,
+                patch("spo_legal.models.adapters.gemini.runtime.Gemini") as provider,
             ):
                 provider.return_value.complete.return_value = Completion(
                     raw, {"requested_model": "model-t"}
@@ -284,10 +296,10 @@ class InformationBoundaries(unittest.TestCase):
             fixture.write_text(json.dumps(representation()), encoding="utf-8")
             with (
                 patch(
-                    "spo_legal.pipeline.load_settings",
+                    "spo_legal.models.adapters.gemini.runtime.load_settings",
                     return_value=Settings(("PRIVATE_KEY",), None, "model-v"),
                 ),
-                patch("spo_legal.pipeline.Gemini") as provider,
+                patch("spo_legal.models.adapters.gemini.runtime.Gemini") as provider,
             ):
                 provider.return_value.complete.return_value = Completion(
                     "Rekonstruksi.", {"requested_model": "model-v"}
@@ -338,7 +350,7 @@ class ProviderBoundaries(unittest.TestCase):
             ValueError("Invalid header value: " + secret),
         ]
         for error in errors:
-            with patch("spo_legal.gemini.urlopen", side_effect=error):
+            with patch("spo_legal.models.adapters.gemini.client.urlopen", side_effect=error):
                 with self.assertRaises(CompletionFailure) as raised:
                     client.complete(
                         build_request("instructions", "test", output_mode="text"),
@@ -352,9 +364,9 @@ class ProviderBoundaries(unittest.TestCase):
         client = Gemini(Settings(("KEY_A", "KEY_B"), "model-t", "model-v"), timeout=40)
         with (
             patch(
-                "spo_legal.gemini.urlopen", side_effect=URLError("private")
+                "spo_legal.models.adapters.gemini.client.urlopen", side_effect=URLError("private")
             ) as opened,
-            patch("spo_legal.gemini.time.sleep"),
+            patch("spo_legal.models.adapters.gemini.client.time.sleep"),
         ):
             with self.assertRaises(CompletionFailure):
                 client.complete(
@@ -383,7 +395,7 @@ class ProviderBoundaries(unittest.TestCase):
             with self.subTest(timeout=timeout):
                 client = Gemini(settings, timeout=timeout, max_attempts=1)
                 with patch(
-                    "spo_legal.gemini.urlopen", side_effect=TimeoutError()
+                    "spo_legal.models.adapters.gemini.client.urlopen", side_effect=TimeoutError()
                 ) as opened:
                     with self.assertRaises(CompletionFailure) as raised:
                         client.complete(
@@ -400,7 +412,7 @@ class ProviderBoundaries(unittest.TestCase):
         for invalid in (0, -1, 120.001, float("inf"), float("nan"), True):
             with (
                 self.subTest(invalid_timeout=invalid),
-                patch("spo_legal.gemini.urlopen") as opened,
+                patch("spo_legal.models.adapters.gemini.client.urlopen") as opened,
             ):
                 with self.assertRaisesRegex(InputError, "invalid_timeout"):
                     Gemini(settings, timeout=invalid)
@@ -438,7 +450,7 @@ class ProviderBoundaries(unittest.TestCase):
                     }
                 ).encode()
 
-        with patch("spo_legal.gemini.urlopen", return_value=Response()) as opened:
+        with patch("spo_legal.models.adapters.gemini.client.urlopen", return_value=Response()) as opened:
             completion = Gemini(Settings(("PRIVATE",))).complete(
                 build_request("instructions", "test", output_mode="text"),
                 "requested-model",

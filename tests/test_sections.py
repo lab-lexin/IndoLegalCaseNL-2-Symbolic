@@ -8,18 +8,30 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from spo_legal.gemini import Completion, Settings, build_request
+from spo_legal.models.contracts import (
+    Completion,
+)
+from spo_legal.models.adapters.gemini.settings import (
+    Settings,
+)
+from spo_legal.models.adapters.gemini.client import (
+    build_request,
+)
 from spo_legal.pipeline import (
     correction_preservation,
     execute,
     reference_only,
     write_json,
 )
-from spo_legal.prompts import (
+from spo_legal.correction.prompts import (
     compile_reference_correction,
+)
+from spo_legal.translation.direct.prompts import (
     compile_translator,
-    compile_verbalizer,
     load_examples,
+)
+from spo_legal.reconstruction.prompts import (
+    compile_verbalizer,
     verbalizer_input,
 )
 from spo_legal.schema import (
@@ -310,7 +322,7 @@ class SectionRuns(unittest.TestCase):
             root = Path(temporary)
             supplied = root / "core.json"
             write_json(supplied, core)
-            with patch("spo_legal.pipeline.load_settings") as settings:
+            with patch("spo_legal.models.adapters.gemini.runtime.load_settings") as settings:
                 result = execute(
                     provider="fixture",
                     output_dir=root / "runs",
@@ -349,10 +361,10 @@ class SectionRuns(unittest.TestCase):
         write_json(packet, {"passages": [{"id": "p1", "text": "SOURCE_ONLY"}]})
         with (
             patch(
-                "spo_legal.pipeline.load_settings",
+                "spo_legal.models.adapters.gemini.runtime.load_settings",
                 return_value=Settings(("offline-key",), "translator", "verbalizer"),
             ),
-            patch("spo_legal.pipeline.Gemini") as client,
+            patch("spo_legal.models.adapters.gemini.runtime.Gemini") as client,
         ):
             client.return_value.complete.side_effect = [
                 Completion(json.dumps(first), {}),
