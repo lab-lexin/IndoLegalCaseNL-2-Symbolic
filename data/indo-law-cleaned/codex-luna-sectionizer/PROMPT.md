@@ -1,7 +1,8 @@
 # Sectionize the assigned XML judgments
 
-```text
-batch_csv: batches/development_100.csv
+```yaml
+batch_csvs:
+  - batches/corpus/01_theft/theft_001.csv
 ```
 
 Prepare source-text packets by locating the whole legal-reasoning block, each
@@ -10,13 +11,18 @@ Use line/column positions. An analysis that explicitly reuses earlier element
 findings may contain substantive reasoning without newly written element discussions.
 
 Run commands from the project root: the folder containing `spo_legal/` and
-`data/indo-law-cleaned/`. The CSV path is relative to
+`data/indo-law-cleaned/`. CSV paths are relative to
 `data/indo-law-cleaned/codex-luna-sectionizer/`; its `source_path` entries are relative
 to `../../indo-law/dataset/`. Prefix shell commands with `rtk`.
 
+Process only the listed CSVs, in their listed order. Finish and finalize one batch
+before initializing the next. Check the lists for repeated CSVs or source paths
+before starting; report duplicates and stop. Do not add CSVs or retry failed/skipped
+cases. Keep their attempt records and exclude them from candidate packets.
+
 ## Initialize the batch
 
-Run once, substituting the setting above:
+For the current listed CSV, run once:
 
 ```powershell
 rtk proxy python -B -X utf8 data/indo-law-cleaned/codex-luna-sectionizer/scripts/batch.py init --batch-csv "<batch_csv>"
@@ -24,7 +30,9 @@ rtk proxy python -B -X utf8 data/indo-law-cleaned/codex-luna-sectionizer/scripts
 
 Use the returned `batch_dir`. Initialization validates all CSV entries, saves common
 inputs/code once, creates the row-ordered `cases.csv` and writes each case's complete
-`request.txt`. If initialization fails, report the error and stop.
+`request.txt`. Outputs use `outputs/<CSV-name>/run_001/`, then `run_002/` for a later
+explicit run of that list. Case IDs and case folder names are the original XML
+filename stems, not CSV row numbers. If initialization fails, report the error and stop.
 
 ## Assign one fresh worker per XML
 
@@ -59,3 +67,5 @@ rtk proxy python -B -X utf8 data/indo-law-cleaned/codex-luna-sectionizer/scripts
 Finalization records missing execution outcomes, reads the saved reports and updates
 the row-ordered results CSV and batch totals. Retain one attempt per row. Report the
 batch directory and outcome counts. Candidate packets still require content review.
+Continue with the next listed CSV after finalization. At the end, report the outcome
+counts and output directory for each processed batch.

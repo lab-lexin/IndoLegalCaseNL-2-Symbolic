@@ -62,6 +62,20 @@ def write_results(output: Path, rows: list[dict]) -> None:
         writer.writerows(rows)
 
 
+def next_output_directory(batch_name: str) -> Path:
+    """Group attempts by CSV name without overwriting a previous run."""
+    if not batch_name or any(
+        character not in "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_-"
+        for character in batch_name
+    ):
+        raise ValueError("Batch CSV filename must contain only letters, digits, _ or -.")
+    parent = builder.batch_directory(builder.EXPERIMENT_ROOT / "outputs" / batch_name)
+    number = 1
+    while (parent / f"run_{number:03d}").exists():
+        number += 1
+    return parent / f"run_{number:03d}"
+
+
 def initialize(args: argparse.Namespace) -> Path:
     csv_path = args.batch_csv
     if not csv_path.is_absolute():
@@ -81,8 +95,9 @@ def initialize(args: argparse.Namespace) -> Path:
         path.relative_to(builder.PROJECT_ROOT).as_posix(): path.read_bytes()
         for path in builder.CODE_PATHS
     }
-    default = builder.EXPERIMENT_ROOT / "outputs" / datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-    output = builder.batch_directory(args.output_dir or default)
+    output = builder.batch_directory(
+        args.output_dir if args.output_dir else next_output_directory(csv_path.stem)
+    )
     if output.exists():
         raise ValueError("Choose a new batch directory; existing outputs are preserved.")
     inputs = output / "01_inputs"
@@ -95,7 +110,12 @@ def initialize(args: argparse.Namespace) -> Path:
             archive.writestr(name, raw)
 
     metadata = {
-        "batch_id": output.name, "created_at_utc": utc_now(),
+        "batch_id": csv_path.stem, "run_id": output.name, "created_at_utc": utc_now(),
+        "batch_csv": (
+            csv_path.resolve().relative_to(builder.EXPERIMENT_ROOT).as_posix()
+            if csv_path.resolve().is_relative_to(builder.EXPERIMENT_ROOT)
+            else str(csv_path.resolve())
+        ),
         "input_csv": f"01_inputs/{csv_path.name}",
         "corpus_root": str(args.corpus_root.resolve()),
         "builder_version": builder.VERSION, "selection_contract": builder.SELECTION_VERSION,

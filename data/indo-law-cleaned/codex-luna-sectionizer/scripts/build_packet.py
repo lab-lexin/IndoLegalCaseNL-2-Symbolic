@@ -27,7 +27,7 @@ from reasoning_candidates import Source, read_source
 from spo_legal.packets import check_packet
 
 
-VERSION = "0.7.0"
+VERSION = "0.8.0"
 SELECTION_VERSION = "packet-selection-v4"
 SCHEMA_PATH = EXPERIMENT_ROOT / "config/selection.schema.json"
 DEFAULT_SCOPE = (
@@ -449,11 +449,11 @@ def batch_directory(path: Path) -> Path:
 
 
 def assignment_rows(raw: bytes) -> list[dict[str, str]]:
-    """Read the frozen one-column CSV and assign stable row-ordered case IDs."""
+    """Keep CSV order and use each original XML filename stem as its case ID."""
     reader = csv.DictReader(raw.decode("utf-8-sig").splitlines())
     if reader.fieldnames != ["source_path"]:
         raise ValueError("Batch CSV must contain exactly one column: source_path.")
-    result, seen = [], set()
+    result, seen, case_ids = [], set(), set()
     for number, row in enumerate(reader, 1):
         name = row.get("source_path")
         if (
@@ -461,8 +461,14 @@ def assignment_rows(raw: bytes) -> list[dict[str, str]]:
             or not name.strip() or name != name.strip() or name in seen
         ):
             raise ValueError(f"Invalid or duplicate source_path at data row {number}.")
+        case_id = Path(name).stem
+        if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]*", case_id):
+            raise ValueError(f"XML filename must provide a safe case ID at data row {number}.")
+        if case_id.casefold() in case_ids:
+            raise ValueError(f"Duplicate XML filename stem at data row {number}: {case_id}")
         seen.add(name)
-        result.append({"case_id": f"case_{number:04d}", "source_path": name})
+        case_ids.add(case_id.casefold())
+        result.append({"case_id": case_id, "source_path": name})
     if not result:
         raise ValueError("Batch CSV contains no judgments.")
     return result
@@ -511,13 +517,15 @@ def verify_code_snapshot(output: Path, metadata: dict) -> None:
             raise ValueError("Code changed after batch initialization; start a new batch.")
 
 
-def preserve_source(raw: bytes) -> Path:
-    """Archive source bytes once, by content hash; refuse altered existing snapshots."""
+def preserve_source(raw: bytes, filename: str) -> Path:
+    """Keep the original XML name and bytes; refuse an altered existing snapshot."""
+    if Path(filename).name != filename or Path(filename).suffix.lower() != ".xml":
+        raise ValueError("Source snapshot needs the original XML filename.")
     root = (EXPERIMENT_ROOT / "source_snapshots").resolve()
     if not root.is_relative_to(EXPERIMENT_ROOT.resolve()):
         raise ValueError("Source snapshot directory resolves outside the experiment.")
     root.mkdir(parents=True, exist_ok=True)
-    path = root / f"{digest(raw)}.xml"
+    path = root / filename
     try:
         with path.open("xb") as stream:
             stream.write(raw)
@@ -550,7 +558,7 @@ def prepare(
         verify_code_snapshot(output, metadata)
         path = source_file(Path(metadata["corpus_root"]), row["source_path"])
         source_raw = path.read_bytes()
-        snapshot = preserve_source(source_raw)
+        snapshot = preserve_source(source_raw, path.name)
         source = {
             "path": snapshot.relative_to(PROJECT_ROOT).as_posix(),
             "sha256": digest(source_raw), "representation": "normalized_xml",

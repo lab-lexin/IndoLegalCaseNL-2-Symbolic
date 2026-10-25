@@ -1,8 +1,9 @@
 # Codex Luna sectionizer: XML to article/unsur packets
 
-Status: instructions/coordinator revision 0.8, selection contract v4 and builder 0.7.0,
-25 October 2026. Coordinate-based selection and reasoning-only analysis support are
-implemented but have not been run. Retained batches keep their original results.
+Status: coordinator revision 0.9, sectionizing instructions revision 0.8, selection
+contract v4 and builder 0.8.0, 25 October 2026. The coordinate-based development run
+produced 99 candidates and one skip with builder 0.7.0. Builder 0.8.0 changes naming
+and output organization; those changes have not been used for a worker run.
 
 ## Objective and flow
 
@@ -54,8 +55,8 @@ selection, not a representative sample or reviewed extraction benchmark. It does
 depend on the old finder's section boundaries. Full span selection still belongs to
 the workers and later content review; keep these judgments outside held-out evaluation.
 
-To use this list, set `batch_csv: batches/development_100.csv` in the coordinator task.
-The original 15-case list and the prompt's current default are unchanged.
+To use this list, put `batches/development_100.csv` in the coordinator's `batch_csvs`
+list. The 15-case and 100-case development CSVs remain unchanged.
 
 ## Corpus collection batches
 
@@ -65,11 +66,11 @@ and writes a frozen collection plan under [batches/corpus/](batches/corpus/manif
 
 | Order | Supplied category pool | Files | CSV batches |
 | --- | --- | --- | --- |
-| 1 | `pencurian` | 2,398 | Random first 1,000, then remaining 1,398 |
-| 2 | Other known `meta_sub_klasifikasi` values | 18,165 | 18 batches of 1,000, then 165 |
-| 3 | `tidak-diketahui` | 2,067 | 1,000, 1,000, then 67 |
+| 1 | `pencurian` | 2,398 | 9 batches of 250, then 148 |
+| 2 | Other known `meta_sub_klasifikasi` values | 18,165 | 72 batches of 250, then 165 |
+| 3 | `tidak-diketahui` | 2,067 | 8 batches of 250, then 67 |
 
-The full plan contains 24 one-column CSVs and one `manifest.json`. The manifest records
+The full plan contains 92 one-column CSVs and one `manifest.json`. The manifest records
 the audit fingerprint, generator version/fingerprint, Python version, seed, exclusion
 rules and each batch's category counts. It lists stages and batches in execution order.
 Every eligible source appears exactly once. The current plan includes the development
@@ -81,11 +82,10 @@ To generate the default plan from the project root:
 rtk proxy python -B -X utf8 data/indo-law-cleaned/codex-luna-sectionizer/scripts/make_batches.py
 ```
 
-Defaults are seed `20261025`, batch size `1000`, category column
+Defaults are seed `20261025`, batch size `250`, category column
 `meta_sub_klasifikasi`, and the retained audit CSV. `--audit`, `--seed`, `--batch-size`
-and `--theft-first-size` make those choices explicit. Theft intentionally has a
-first batch and one remainder batch; the remainder can exceed the normal batch size.
-The other stages never exceed `--batch-size`.
+make those choices explicit. Every stage uses batches of at most `--batch-size`.
+The unused initial 1,000-case collection plan was replaced before collection began.
 
 For other known categories, source paths are sorted, each category pool is shuffled,
 and cases are drawn without replacement. For a batch of B from N remaining cases,
@@ -106,20 +106,26 @@ from the queue. Exclusions are explicit, recorded and deduplicated across repeat
 a different `--output-dir` under `batches/` when generating a different plan. Existing
 plans are not overwritten or reshuffled as prompts evolve.
 
-For the first theft batch, the coordinator setting is:
+The coordinator accepts an ordered list of CSVs. For example, this schedules 500 cases:
 
-```text
-batch_csv: batches/corpus/01_theft/theft_001.csv
+```yaml
+batch_csvs:
+  - batches/corpus/01_theft/theft_001.csv
+  - batches/corpus/01_theft/theft_002.csv
 ```
 
-Process one CSV at a time using the normal coordinator. Review its mechanical failures
-and candidate boundaries, then retain usable packets with their recorded source and
-generation version. Improvements do not automatically invalidate all earlier packets:
+One entry schedules 250 cases; four full CSVs schedule 1,000. The coordinator completes
+and finalizes each list before starting the next. Lists in one queue must not repeat
+a source. Each batch keeps its own outputs; no merged CSV or extra queue file is needed.
+Failed and skipped items stay outside candidate packets, with their attempt records
+retained and no automatic retries. Review candidate boundaries, then retain usable
+packets with their recorded source and generation version.
+Improvements do not automatically invalidate all earlier packets:
 revisit affected cases when a changed rule or representation requires it. Each run
 keeps its own evidence; the planner does not merge or accept dataset records.
 
 These collection batches are not train/validation/test splits. Final assembly should
-use source judgment identity, not batch-local IDs such as `case_0001`, and keep all
+use the original XML identity, and keep all
 articles/elements from a judgment in the same split. Reserve held-out judgments before
 using them to refine extraction or translation; development cases stay outside held-out
 evaluation. Split allocation and reviewed-dataset export remain separate work.
@@ -136,14 +142,16 @@ CSV paths are relative to this experiment. Source entries are relative to the co
 root, defaulting to `../../indo-law/dataset/` from the project root. `--corpus-root`
 accepts another explicit corpus. Missing, duplicate or escaping XML paths fail before
 a batch is created. `--output-dir` optionally selects a new directory under this
-experiment's `outputs/`; otherwise the script uses a short UTC timestamp.
+experiment's `outputs/`. The default is `outputs/<CSV-name>/run_001/`, increasing the
+run number when that list is explicitly run again. Timestamps stay in metadata.
+Use distinct CSV filenames for distinct collection lists.
 
 Initialization saves common inputs/code once and creates each complete `request.txt`.
 The coordinator sends that exact request to a fresh Luna worker. The worker saves
 `selection.json` and runs:
 
 ```powershell
-rtk proxy python -B -X utf8 data/indo-law-cleaned/codex-luna-sectionizer/scripts/build_packet.py --batch-dir "<batch-dir>" --case-id case_0001
+rtk proxy python -B -X utf8 data/indo-law-cleaned/codex-luna-sectionizer/scripts/build_packet.py --batch-dir "<batch-dir>" --case-id "<XML-ID>"
 ```
 
 The builder reads the frozen CSV assignment and schema. It writes only `report.json`
@@ -164,15 +172,15 @@ No selection retry or content repair is performed automatically.
 ## Output layout
 
 ```text
-<batch>/
+outputs/theft_001/run_001/
   01_inputs/
-    development_15.csv       exact assignment list
+    theft_001.csv            exact assignment list
     coordinator_prompt.md   frozen coordinator prompt file
     selection.schema.json   one machine-readable schema
     code.zip                actual builder and dependencies, saved once
   batch.json                common settings, code fingerprint, workers and totals
   cases.csv                 row-ordered results and counts
-  cases/case_0001/
+  cases/<XML-ID>/
     request.txt             exact task, including guide and schema
     selection.json          proposed spans, labels and source observations
     report.json             checks, errors, counts and builder timing
@@ -187,6 +195,9 @@ and paths does not get another response file.
 `batch.json` records common requested settings once. Its `workers` entries hold
 actual agent IDs, available times and execution errors, without copying the results
 CSV. Reported model metadata is included only when available.
+Case folders, CSV case IDs and packet IDs now use the original XML filename stem.
+CSV row order remains unchanged. Earlier saved runs retain their original names,
+paths and records; they are not rewritten to match the new layout.
 
 A report retains mechanical validity and pending content review separately. Successful
 reports include slice/count information. Failures retain errors and source information
@@ -239,8 +250,11 @@ The SR schema and model-call arrangement remain the existing mechanisms.
 ## Source and code fingerprints
 
 A SHA-256 fingerprint identifies exact bytes. It detects changed source text that could
-invalidate saved coordinates; it does not establish a correct selection. XML bytes stay
-shared across runs in `source_snapshots/`, one copy per fingerprint.
+invalidate saved coordinates; it does not establish a correct selection. New XML copies
+keep their original names in `source_snapshots/<XML-ID>.xml` and are shared across runs.
+The SHA remains metadata, rather than becoming the filename. An existing named copy
+must have identical bytes; changed content is rejected instead of being overwritten.
+Older hash-named copies remain because historical packets reference those paths.
 
 One code archive and its fingerprint are saved per batch. Before building or finalizing,
 the scripts check that executing code still matches that archive. Keeping the archive
@@ -266,9 +280,21 @@ starts subsidiary Ad 1 within 264. Final overall line 296 is excluded. It remain
 a manual development selection. Its 28 boundary coordinates were calculated from
 the original XML; it has not been built with v4 and is not a model-quality result.
 
-No builder/batch execution, automated tests or new model calls accompanied this update.
-A fresh development run and content review remain separate. Candidates are not
-automatically accepted into the research dataset.
+The [coordinate-based 100-case run](outputs/20261025T054723Z/cases.csv) used v4/builder
+0.7.0: 99 candidates, one skip and no builder failures. All eight previous failed cases
+became candidates. Read-only inspection matched 3,501 saved slices to their XML and
+checked all 99 snapshots against the original files. These candidates contain 108
+article analyses and 429 element discussions; their content review remains pending.
+
+The skipped source, `93c53fdc3b9a432a49fdf9899adb235e.xml` (historical case_0057), opens
+its analysis with Pasal 363 but later concludes under Pasal 365, without a confidently
+identifiable separation. It also jumps from Ad 6 to Ad 8. Skipping retains uncertainty;
+the missing number alone would not require inventing or rejecting an element discussion.
+Its saved selection and report remain intact; it supplies no packet.
+
+The naming/queue update has not been exercised in a new sectionizer run. The collection
+CSV generation was run without workers. No automated tests or new model calls were made.
+Candidates are not automatically accepted into the research dataset.
 
 ## Research references
 
