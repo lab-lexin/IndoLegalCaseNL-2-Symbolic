@@ -14,7 +14,7 @@ from dataclasses import dataclass
 from pathlib import Path, PurePosixPath, PureWindowsPath
 
 
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 EXPERIMENT_ROOT = Path(__file__).resolve().parents[1]
 PROJECT_ROOT = EXPERIMENT_ROOT.parents[2]
 DEFAULT_AUDIT = (
@@ -139,9 +139,8 @@ def write_csv(path: Path, cases: list[Case]) -> None:
 
 
 def generate(args: argparse.Namespace) -> dict:
-    if args.batch_size < 1 or (args.theft_first_size is not None and args.theft_first_size < 1):
-        raise ValueError("Batch sizes must be positive.")
-    first_size = args.theft_first_size or args.batch_size
+    if args.batch_size < 1:
+        raise ValueError("Batch size must be positive.")
     cases, audit, audit_names = read_audit(args.audit, args.category_column)
     excluded, exclusion_inputs = read_exclusions(args.exclude_csv, audit_names)
     eligible = [case for case in cases if case.source_path not in excluded]
@@ -155,7 +154,7 @@ def generate(args: argparse.Namespace) -> dict:
 
     rng = random.Random(args.seed)
     rng.shuffle(theft)
-    theft_batches = [batch for batch in (theft[:first_size], theft[first_size:]) if batch]
+    theft_batches = chunks(theft, args.batch_size)
     other_batches = proportional_batches(other, args.batch_size, rng)
     rng.shuffle(unclassified)
     stages = [
@@ -181,9 +180,9 @@ def generate(args: argparse.Namespace) -> dict:
         "python_version": platform.python_version(), "audit": audit,
         "seed": args.seed, "category_column": args.category_column,
         "category_interpretation": "Supplied audit metadata, not reviewed offence labels.",
-        "batch_size": args.batch_size, "theft_first_size": first_size,
+        "batch_size": args.batch_size,
         "rules": {
-            "theft": f"Shuffle {theft_label}, take the first group, then all remaining theft in a second group.",
+            "theft": f"Shuffle {theft_label}, then divide into batches of at most {args.batch_size}.",
             "other_known": "Shuffle within categories; allocate each batch from remaining counts using largest remainders, alphabetical ties; shuffle batch rows.",
             "unclassified": "Shuffle deferred categories, then chunk after all known categories.",
             "unclassified_labels": sorted(unknown),
@@ -224,8 +223,7 @@ def main() -> int:
     parser.add_argument("--audit", type=Path, default=DEFAULT_AUDIT)
     parser.add_argument("--output-dir", type=Path, default=EXPERIMENT_ROOT / "batches/corpus")
     parser.add_argument("--seed", type=int, default=20261025)
-    parser.add_argument("--batch-size", type=int, default=1000)
-    parser.add_argument("--theft-first-size", type=int)
+    parser.add_argument("--batch-size", type=int, default=250)
     parser.add_argument("--category-column", default="meta_sub_klasifikasi")
     parser.add_argument("--theft-label", default="pencurian")
     parser.add_argument("--unclassified-label", action="append", default=[])
