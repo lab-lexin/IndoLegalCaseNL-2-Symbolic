@@ -8,8 +8,32 @@ The reusable corpus-preparation pipeline starts in
 [indo-law-cleaned/](indo-law-cleaned/README.md). It audits the supplied XML corpus,
 then locates candidate article analyses and their element discussions across section
 tags. Saved source reviews distinguish useful detections from unresolved boundaries.
+The separate [Codex Luna sectionizer](indo-law-cleaned/codex-luna-sectionizer/README.md)
+now contains dedicated [sectionizing instructions](indo-law-cleaned/codex-luna-sectionizer/SECTIONIZING.md),
+a CSV coordinator prompt, source-selection schema and deterministic candidate packet
+builder. Worker requests include the task instructions and schema directly.
+The current sectionizer locates the outer reasoning block, then each examined
+article/charge and its element discussions, including Ad 1. New packets keep the
+existing `passages`/`context` interface and add an `analyses` index. Complete element
+headings and reasoning are targets; routine setup is context. The final overall
+conclusion stays outside the block. The nested pilot retains 14 candidates and one
+label rejection; source review also found an ending error. The compact revision keeps
+`charge`, removes verbatim-label rejection and saves common inputs/code once with
+four case files: request, selection, report and valid packet. The 100-case compact
+pilot retained 92 candidates and eight failures. Selection v4 now replaces boundary
+quotes with explicit line/column positions and allows reasoning-only analyses. Its
+100-case run produced 99 candidates and one skip, with no builder failures. Subsequent
+naming changes preserve original XML names for snapshots and case IDs. The coordinator
+reuses one output folder per batch and continues only `not_run` rows from its live
+`cases.csv`; finished, failed and skipped cases stay closed. Collection CSVs hold at
+most 250 cases. The first theft batch has 40 candidates, one skip and 209 unstarted
+rows; progress preparation left those rows ready for continuation in the same folder.
+A later continuation reached 83 candidates, one skip, one failure and 165 unstarted
+rows. The sectionizer now executes each batch's authenticated archived code, allowing
+workspace translation changes without changing that batch's builder behavior.
+The 15 manual packets below keep their earlier substantive-only scope and remain separate.
 It covers all categories and preserves the source files. Final passage selection,
-text cleaning, and automatic packet export remain later work; the manually
+text cleaning, automatic selection/review and final dataset export remain later work; the manually
 prepared translation packets below remain separate.
 
 The [substantive manifest](selection_manifest_substantive.json) lists 15 manually

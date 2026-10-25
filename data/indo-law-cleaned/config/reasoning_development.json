@@ -1,5 +1,5 @@
 {
-  "description": "All 78 source-inspected development files, including the 66 previously inspected sources and additional sources reviewed during the 2026-10-22 packet expansion. Selection only; no expected labels or boundaries. Exclude all from later held-out evaluation.",
+  "description": "All 79 source-inspected development files: the previous 78 sources plus the Cirebon full-reasoning reference reviewed on 2026-10-23. Selection only; no expected labels or boundaries. Exclude all from later held-out evaluation.",
   "entries": [
     {
       "case_label": "PN Bondowoso 170/Pid.B/2012",
@@ -291,6 +291,10 @@
     {
       "case_label": "PN Bangkalan 9/Pid.Sus.A/2019",
       "source_path": "8ba652219b9c4d083e3f3ea83343f3a3.xml"
+    },
+    {
+      "case_label": "PN Cirebon 158/Pid.B/2019",
+      "source_path": "00136d1554e18c63256deac42aad0c58.xml"
     }
   ],
   "selection_version": "reasoning-development",

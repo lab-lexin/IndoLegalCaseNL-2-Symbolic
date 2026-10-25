@@ -10,17 +10,29 @@ Original XML
     ↓
 02 Locate article-analysis blocks and their unsur discussions
     ↓
-Source study and extraction refinement              current development
+Source study and extraction refinement              retained baseline
     ↓
-Review and select suitable passages
+Codex Luna selection -> candidate packet            article/unsur hierarchy
     ↓
-Prepare translation packets and experimental splits later work
+Content review, dataset inclusion and splits        later work
 ```
 
 There is one current finder and one current configuration. Replace development
 outputs in place; do not retain a new folder for every intermediate attempt.
 The source corpus, audit baseline, and useful full-corpus discovery remain separate.
-Neither implemented preparation stage calls a model.
+The audit and finder do not call a model. The separate
+[codex-luna-sectionizer experiment](codex-luna-sectionizer/README.md) now contains
+the worker guide, source-location schema and deterministic candidate builder.
+Selection v4 uses line/column spans for the outer block, examined article/charge
+analyses and their complete element discussions, including Ad 1. Reasoning becomes `passages`, routine
+setup becomes `context`, and an `analyses` index links the hierarchy to exact slices.
+Common inputs/code are now saved once per batch; compact cases contain request,
+selection, report and valid candidate packet. `charge` stays as descriptive metadata
+without a verbatim check. Analyses may supply substantive reasoning without new
+element discussions. Its coordinate-based run produced 99 candidates, one skip and
+no builder failures. Worker tasks use
+assigned original XML independently of the regex index's coverage; the finder remains
+a separate baseline.
 
 ## What we have
 
@@ -32,6 +44,7 @@ Neither implemented preparation stage calls a model.
 | Separate fixed-rule review | Source-first comparison on seven additional files, without changing the finder. | [Review](outputs/02_reasoning_index/review/review.md): one whole source usable as-is, four partial, two missed. |
 | Random source study | Thirty original XMLs sampled independently of offence, tag flags and finder predictions; source observations explain the pipeline's design. | [Study](outputs/02_reasoning_index/source_study/review.md) and [single case table](outputs/02_reasoning_index/source_study/source_review.csv). |
 | Source review | Concrete improvements, unresolved cases, and the evidence needed to continue. | [Source findings](outputs/02_reasoning_index/source_review.md). |
+| Codex Luna sectionizer | Locate the whole block, articles and complete unsur discussions; retain setup as context and add a source-linked index. Content review remains pending. | [Experiment overview](codex-luna-sectionizer/README.md): coordinate pilot has 99 candidates and one skip; 250-case collection lists prepared. |
 
 The current finder has not been run over the full corpus. The original 29 files
 were used to refine it; they are not a held-out benchmark. Their development tables combine
@@ -40,9 +53,10 @@ and artifact hashes are embedded in `development/run.json`. No accuracy is infer
 from processing success, candidate counts, or valid source coordinates.
 The separate seven-file review found recurring format failures, so automatic packet
 selection needs further refinement. The random 30-source study now provides broader
-structural evidence and a fixed-rule comparison. There are now 78 inspected development
+structural evidence and a fixed-rule comparison. There are now 79 inspected development
 sources overall, including 12 additional candidates reviewed during manual packet
-preparation on 2026-10-22; none forms a held-out translation benchmark.
+preparation on 2026-10-22 and the Cirebon full-reasoning reference from 2026-10-23;
+none forms a held-out translation benchmark.
 
 ## Follow the code
 
@@ -54,7 +68,9 @@ preparation on 2026-10-22; none forms a held-out translation benchmark.
 | [scripts/inspect_reasoning.py](scripts/inspect_reasoning.py) | Draw a random sample from audited raw XML, exclude previously inspected sources, and prepare its source-review table. No finder predictions determine selection. |
 | [config/audit_v1.json](config/audit_v1.json) | Audit reference tags, metadata fields, and placeholder definitions. |
 | [config/reasoning.json](config/reasoning.json) | Current introduction, context, heading, and boundary patterns. |
-| [config/reasoning_development.json](config/reasoning_development.json) | All 78 inspected development source paths, with no expected answers or boundaries. |
+| [config/reasoning_development.json](config/reasoning_development.json) | All 79 inspected development source paths, with no expected answers or boundaries. |
+| [codex-luna-sectionizer/](codex-luna-sectionizer/README.md) | All experiment-specific instructions, schema, builder and future source snapshots/outputs. |
+| [codex-luna-sectionizer/scripts/make_batches.py](codex-luna-sectionizer/scripts/make_batches.py) | Generate frozen source CSVs from audit categories: theft first, proportional known categories next, unclassified last. No workers are started. |
 
 ## How the finder works
 
@@ -117,7 +133,7 @@ Python 3.10+ and the standard library are sufficient. Run from the project root:
 rtk proxy python -B -X utf8 data/indo-law-cleaned/scripts/index_reasoning.py --source-dir "C:\path\to\XML-corpus"
 ```
 
-The default selection is all 78 inspected development files. Each file must match its audit
+The default selection is all 79 inspected development files. Each file must match its audit
 byte hash. Results replace the generated files in `outputs/02_reasoning_index/development/`.
 An existing destination must identify itself as this reasoning-index stage; its
 directory is not recursively deleted. Source-review notes remain separate.
@@ -150,7 +166,7 @@ rtk proxy python -B -X utf8 data/indo-law-cleaned/scripts/index_reasoning.py --s
 ```
 
 Source observations stay separate from replaceable generated finder files. The next
-random sample would exclude all 78 inspected sources. Changing the sampling pool or
+random sample would exclude all 79 inspected sources. Changing the sampling pool or
 seed defines a new study, rather than silently changing the existing development set.
 
 ## What justifies continuing?
@@ -175,12 +191,50 @@ heading attachment, and citation-grammar failures. Its [source-backed design tab
 explains why the current components exist, rather than treating code behavior as its
 own justification. These are development findings, not held-out accuracy.
 
-The next step is focused general-format refinement before automatic packet selection.
+This approach uses fresh bounded workers for source selection and a
+deterministic builder for candidate packets. The source findings inform the worker guide
+and review criteria. The builder does not run a worker or judge completeness.
 Complete manually reviewed passages can still support translation work. Finder rules
-were unchanged during both reviews. Final cohort selection, near-duplicate/source
-identity review, judgment-level splits, and packet export are not implemented here.
+were unchanged during both reviews and this preparation. Final cohort selection,
+near-duplicate/source identity review, judgment-level splits and automatic dataset
+acceptance remain unimplemented.
 The 15 manually prepared translation packets remain a separate development input;
 their preparation did not change finder rules or rerun the saved finder studies.
+
+## Codex Luna sectionizer
+
+All experiment-specific work belongs under
+[`codex-luna-sectionizer/`](codex-luna-sectionizer/README.md). A worker proposes exact
+line/column boundaries for the whole block, article analyses and elements.
+Its builder resolves those coordinates, separates reasoning passages from routine setup
+context and emits an additional `analyses` index. It rejects invalid coordinates,
+invalid nesting or order, overlapping targets, mismatched source fingerprints and
+unsupported inline markup. Descriptive labels need not match verbatim. The current
+translation code is unchanged and still projects only passage/context IDs and text.
+
+[The batch helper](codex-luna-sectionizer/scripts/batch.py) initializes common inputs
+and complete worker requests. The [progress controller](codex-luna-sectionizer/scripts/progress.py)
+reuses one batch folder and maintains its live `cases.csv`, continuing only `not_run`
+rows. Running and finished cases are not dispatched again; unstarted cases need no
+placeholder report. Each attempted case retains its request, selection, report and valid
+packet under `codex-luna-sectionizer/outputs/<CSV-name>/`, with existing single `run_001`
+folders reused in place. Cases use the original
+XML filename stem, and new byte-preserved snapshots keep their original XML names in
+`source_snapshots/`; SHA remains metadata. The coordinator accepts several CSVs and
+processes them sequentially. The collection planner supplies lists of at most 250.
+The builder does not change the 15 manual
+packets or their manifest, launch models, retry selections, allocate splits or accept a
+research dataset. Existing batches keep their recorded layouts and outcomes. The latest
+coordinate run has 99 candidates and one skip; all 3,501 saved slices matched the XML
+in read-only inspection. The first theft collection batch stopped at 40 candidates,
+one skip and 209 unstarted rows. Continuation preparation removed only the artificial
+not_run reports, retaining finished cases and frozen code. No automated tests or new
+model calls accompanied this progress update.
+The next continuation reached 83 candidates, one skip, one failure and 165 unstarted
+rows. A live translation refactor changed shared files and blocked the former whole-file
+comparison. The [frozen runtime](codex-luna-sectionizer/scripts/frozen_runtime.py) now
+authenticates and loads the saved code archive for packet builds and progress refresh.
+This restored the current status table without changing user edits or case artifacts.
 
 ## Audit baseline and interpretation
 
