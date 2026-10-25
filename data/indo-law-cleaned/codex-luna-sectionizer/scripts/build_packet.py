@@ -2,6 +2,12 @@
 
 from __future__ import annotations
 
+# CLI builds use the assigned batch's code; imports still support new initialization.
+if __name__ == "__main__":
+    from frozen_runtime import build_main
+
+    raise SystemExit(build_main())
+
 import argparse
 import bisect
 import csv
@@ -27,7 +33,7 @@ from reasoning_candidates import Source, read_source
 from spo_legal.packets import check_packet
 
 
-VERSION = "0.8.0"
+VERSION = "0.9.0"
 SELECTION_VERSION = "packet-selection-v4"
 SCHEMA_PATH = EXPERIMENT_ROOT / "config/selection.schema.json"
 DEFAULT_SCOPE = (
@@ -39,9 +45,11 @@ DEFAULT_SCOPE = (
 CODE_PATHS = [
     Path(__file__),
     EXPERIMENT_ROOT / "scripts/batch.py",
+    EXPERIMENT_ROOT / "scripts/frozen_runtime.py",
     PHASE_ROOT / "scripts/reasoning_candidates.py",
     PROJECT_ROOT / "spo_legal/packets.py",
     PROJECT_ROOT / "spo_legal/schema.py",
+    PROJECT_ROOT / "spo_legal/errors.py",
 ]
 
 
@@ -626,5 +634,3 @@ def main() -> int:
     return 1 if report["status"] == "failed" else 0
 
 
-if __name__ == "__main__":
-    raise SystemExit(main())

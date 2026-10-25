@@ -1,9 +1,12 @@
 # Codex Luna sectionizer: XML to article/unsur packets
 
-Status: coordinator revision 0.9, sectionizing instructions revision 0.8, selection
-contract v4 and builder 0.8.0, 25 October 2026. The coordinate-based development run
-produced 99 candidates and one skip with builder 0.7.0. Builder 0.8.0 changes naming
-and output organization; those changes have not been used for a worker run.
+Status: coordinator revision 1.1, sectionizing instructions revision 0.9, selection
+contract v4 and new-batch builder 0.9.0, 25 October 2026. The coordinate-based development run
+produced 99 candidates and one skip with builder 0.7.0. The first theft collection
+batch used builder 0.8.0 and stopped with 40 candidates, one skip and 209 unstarted
+cases. A later continuation reached 83 candidates, one skip and one failure, with
+165 cases unstarted. It now resumes with its original archived builder 0.8.0 despite
+unrelated translation-code edits in the workspace.
 
 ## Objective and flow
 
@@ -23,10 +26,12 @@ Content review still determines whether the locations are appropriate.
 
 | File | Responsibility |
 | --- | --- |
-| [PROMPT.md](PROMPT.md) | Coordinator task: initialize, assign fresh workers, record execution and finalize |
+| [PROMPT.md](PROMPT.md) | Coordinator task: open/continue a batch, assign unstarted cases and save progress |
 | [SECTIONIZING.md](SECTIONIZING.md) | How to recognize and divide the court's actual reasoning |
 | [config/selection.schema.json](config/selection.schema.json) | Worker selection format |
-| [scripts/batch.py](scripts/batch.py) | Validate the CSV, save common inputs, generate worker requests and aggregate reports |
+| [scripts/progress.py](scripts/progress.py) | Reuse one output folder, maintain case statuses and leave unstarted work resumable |
+| [scripts/frozen_runtime.py](scripts/frozen_runtime.py) | Authenticate code.zip and load its builder/dependencies without replacing workspace files |
+| [scripts/batch.py](scripts/batch.py) | Frozen initialization helper and earlier finalizer; initialization is called by progress.py |
 | [scripts/build_packet.py](scripts/build_packet.py) | Resolve one selection, copy source text and write one report/packet |
 | [scripts/make_batches.py](scripts/make_batches.py) | Make reproducible collection CSVs from the audit, without running workers |
 | [batches/development_15.csv](batches/development_15.csv) | Original 15-case list, one `source_path` column |
@@ -70,7 +75,9 @@ and writes a frozen collection plan under [batches/corpus/](batches/corpus/manif
 | 2 | Other known `meta_sub_klasifikasi` values | 18,165 | 72 batches of 250, then 165 |
 | 3 | `tidak-diketahui` | 2,067 | 8 batches of 250, then 67 |
 
-The full plan contains 92 one-column CSVs and one `manifest.json`. The manifest records
+The full plan contains 92 one-column membership CSVs and one `manifest.json`. Live
+statuses live in each output batch's `cases.csv`; they are not duplicated in the input
+lists. The manifest records
 the audit fingerprint, generator version/fingerprint, Python version, seed, exclusion
 rules and each batch's category counts. It lists stages and batches in execution order.
 Every eligible source appears exactly once. The current plan includes the development
@@ -115,7 +122,7 @@ batch_csvs:
 ```
 
 One entry schedules 250 cases; four full CSVs schedule 1,000. The coordinator completes
-and finalizes each list before starting the next. Lists in one queue must not repeat
+each list before starting the next. Lists in one queue must not repeat
 a source. Each batch keeps its own outputs; no merged CSV or extra queue file is needed.
 Failed and skipped items stay outside candidate packets, with their attempt records
 retained and no automatic retries. Review candidate boundaries, then retain usable
@@ -132,22 +139,26 @@ evaluation. Split allocation and reviewed-dataset export remain separate work.
 
 ## Run a batch
 
-Use `PROMPT.md` in the coordinating Codex session. Initialization is:
+Use `PROMPT.md` in the coordinating Codex session. Opening a batch is the same command
+for a new session and a continuation:
 
 ```powershell
-rtk proxy python -B -X utf8 data/indo-law-cleaned/codex-luna-sectionizer/scripts/batch.py init --batch-csv batches/development_15.csv
+rtk proxy python -B -X utf8 data/indo-law-cleaned/codex-luna-sectionizer/scripts/progress.py prepare --batch-csv batches/corpus/01_theft/theft_001.csv
 ```
 
 CSV paths are relative to this experiment. Source entries are relative to the corpus
 root, defaulting to `../../indo-law/dataset/` from the project root. `--corpus-root`
 accepts another explicit corpus. Missing, duplicate or escaping XML paths fail before
-a batch is created. `--output-dir` optionally selects a new directory under this
-experiment's `outputs/`. The default is `outputs/<CSV-name>/run_001/`, increasing the
-run number when that list is explicitly run again. Timestamps stay in metadata.
-Use distinct CSV filenames for distinct collection lists.
+a batch is created. The default is one `outputs/<CSV-name>/` directory. If already
+initialized, that same batch is reopened; there is no automatic run-number increment.
+An existing single `run_001` layout is reused in place. `--output-dir` can explicitly
+identify an existing location when necessary. Membership and row order must still
+match the initialized list. Use distinct CSV filenames for distinct collection lists.
 
 Initialization saves common inputs/code once and creates each complete `request.txt`.
-The coordinator sends that exact request to a fresh Luna worker. The worker saves
+Reopening retains these files and refreshes `cases.csv` from saved reports and worker
+records. The coordinator dispatches only `not_run` rows, sending the saved exact
+request to a fresh Luna worker. The worker saves
 `selection.json` and runs:
 
 ```powershell
@@ -158,28 +169,53 @@ The builder reads the frozen CSV assignment and schema. It writes only `report.j
 and, for a valid select decision, `packet.json`. Existing reports/packets prevent
 overwriting that attempt. `--selection-method manual` labels a supplied manual
 selection; the default is `agent_proposal`.
+The command automatically executes the batch's archived builder and dependencies.
+Span previews can obtain that same builder through `frozen_runtime.load_batch()`.
+Changes to the workspace's translation code do not change an existing batch's behavior.
 
-After workers finish:
+The coordinator records worker IDs and actual completion/error metadata in `batch.json`,
+then refreshes the progress table after launches/completions and before ending a session:
 
 ```powershell
-rtk proxy python -B -X utf8 data/indo-law-cleaned/codex-luna-sectionizer/scripts/batch.py finalize --batch-dir "<batch-dir>"
+rtk proxy python -B -X utf8 data/indo-law-cleaned/codex-luna-sectionizer/scripts/progress.py refresh --batch-dir "<batch-dir>"
 ```
 
-Finalization updates the results CSV and totals. Missing builder reports become
-explicit execution failures or `not_run`, based on recorded worker metadata.
-No selection retry or content repair is performed automatically.
+Use `cases.csv` as the single working status table:
+
+| Status | Meaning and next action |
+| --- | --- |
+| `not_run` | No worker/artifact attempt; eligible for assignment |
+| `running` | Assigned worker or partial artifacts without a confirmed ending; do not dispatch again |
+| `succeeded` | Builder produced a mechanically valid candidate; content review remains pending |
+| `failed` | Builder failed, or a confirmed-ended attempt produced no report; retain and exclude |
+| `skipped` | Worker declined an unreliable selection; retain and exclude |
+
+Reports retain their original `candidate_needs_review` wording. Only the working CSV
+uses `succeeded` as the shorter operational label. The coordinator alone updates this
+CSV, through atomic replacement by `progress.py`. Finished cases are never sent again.
+Unknown worker state remains `running` until the coordinator establishes what happened.
+
+An interrupted session leaves `not_run` cases open. Reuse the same prompt in a fresh
+session to continue them. The batch is complete only when neither `not_run` nor
+`running` rows remain. On an agent/quota limit, checkpoint and stop the queue instead
+of closing unstarted work. The older `batch.py finalize` command is not part of this
+workflow: it created placeholder reports for unstarted cases.
+
+For an older `not_run` placeholder, `progress.py` removes it only when no agent ID,
+selection or packet exists and its error is exclusively `worker_not_run`. The count
+is recorded in batch metadata. Actual attempted cases are never reset this way.
 
 ## Output layout
 
 ```text
-outputs/theft_001/run_001/
+outputs/<CSV-name>/
   01_inputs/
     theft_001.csv            exact assignment list
     coordinator_prompt.md   frozen coordinator prompt file
     selection.schema.json   one machine-readable schema
     code.zip                actual builder and dependencies, saved once
   batch.json                common settings, code fingerprint, workers and totals
-  cases.csv                 row-ordered results and counts
+  cases.csv                 live statuses, results and counts in input order
   cases/<XML-ID>/
     request.txt             exact task, including guide and schema
     selection.json          proposed spans, labels and source observations
@@ -195,7 +231,7 @@ and paths does not get another response file.
 `batch.json` records common requested settings once. Its `workers` entries hold
 actual agent IDs, available times and execution errors, without copying the results
 CSV. Reported model metadata is included only when available.
-Case folders, CSV case IDs and packet IDs now use the original XML filename stem.
+Case folders, CSV case IDs and packet IDs use the original XML filename stem.
 CSV row order remains unchanged. Earlier saved runs retain their original names,
 paths and records; they are not rewritten to match the new layout.
 
@@ -256,10 +292,20 @@ The SHA remains metadata, rather than becoming the filename. An existing named c
 must have identical bytes; changed content is rejected instead of being overwritten.
 Older hash-named copies remain because historical packets reference those paths.
 
-One code archive and its fingerprint are saved per batch. Before building or finalizing,
-the scripts check that executing code still matches that archive. Keeping the archive
+One code archive and its fingerprint are saved per batch. Before building or refreshing,
+the runtime checks the archive fingerprint and loads the archived modules in a private
+Python namespace. This includes `packets.py`, `schema.py` and, in new snapshots, its
+shared `errors.py` dependency. The code is read directly from the ZIP; no extracted
+code tree, replacement workspace files or second run folder is created.
+Keeping the archive
 permits exact recovery even when code was uncommitted; a fingerprint alone cannot
 reconstruct files. Repeated per-case archives are unnecessary.
+The earlier guard compared the archive with live files and blocked even unrelated
+changes. `frozen_runtime.py` instead checks the exact archive bytes actually executed.
+It adapts the archived builder's verification to that execution source, retaining the
+archive/version checks. `progress.py` records its own version, the runtime version and
+`builder_execution: frozen_archive` in `batch.json`. Reopening authenticates that archive;
+it does not replace saved requests, selections, packets or code snapshots.
 
 ## Retained evidence and next verification
 
@@ -292,9 +338,20 @@ identifiable separation. It also jumps from Ad 6 to Ad 8. Skipping retains uncer
 the missing number alone would not require inventing or rejecting an element discussion.
 Its saved selection and report remain intact; it supplies no packet.
 
-The naming/queue update has not been exercised in a new sectionizer run. The collection
-CSV generation was run without workers. No automated tests or new model calls were made.
-Candidates are not automatically accepted into the research dataset.
+The [first theft collection batch](outputs/theft_001/run_001/cases.csv) stopped at an
+agent thread limit with 40 candidates, one skip and 209 unstarted cases. Continuation
+preparation reused that folder, converted the working CSV's success label to `succeeded`
+and removed the 209 artificial `not_run` reports. The 41 finished case records and
+original code archive remained unchanged.
+
+A subsequent continuation reached 83 candidates, one skip and one failure. The failed
+case, `03cfbb9f25d61b32824d8253552fc66d`, stopped at the old whole-file comparison after
+`translator_input()` was added to live `packets.py` and `InputError` moved out of live
+`schema.py`. Frozen execution restored progress refresh without changing either live
+file or retrying that case. The same folder now records 83 succeeded, one skipped,
+one failed and 165 not_run, with no running workers. All case artifacts and the original
+code archive were preserved. No workers or automated tests were run during this repair.
+Continuing model work and candidate content review remain separate actions.
 
 ## Research references
 

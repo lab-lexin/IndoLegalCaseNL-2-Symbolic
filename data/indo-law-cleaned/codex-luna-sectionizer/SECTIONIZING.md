@@ -178,9 +178,10 @@ source inconsistencies and note them; do not repair the court's reasoning.
 
 Use a JSON serializer to write `selection.json`, then parse the saved file once before
 invoking the builder. It must contain one object followed only by optional whitespace.
-For a select decision, before that single builder call use the existing `Document`
-helpers in `data/indo-law-cleaned/codex-luna-sectionizer/scripts/build_packet.py`:
-parse the original bytes, resolve every saved outer,
+For a select decision, before that single builder call import `frozen_runtime` from
+this experiment's `scripts/` directory. Obtain the assigned batch's archived builder
+with `frozen_runtime.load_batch(Path(batch_dir))[0]` and use its `Document` helpers.
+Parse the original bytes, resolve every saved outer,
 article, element, reasoning and context span, and inspect its `pieces` output. Confirm
 the first/last text and neighbouring context for each boundary. Correct invalid or
 misplaced coordinates before building; keep the final saved attempt afterwards.

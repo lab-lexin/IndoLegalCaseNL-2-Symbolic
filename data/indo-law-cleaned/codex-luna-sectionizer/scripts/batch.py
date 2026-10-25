@@ -44,7 +44,7 @@ def worker_request(output: Path, row: dict, source: Path, guide: str, schema: st
         "line/column locations in selection.json using a JSON serializer. Calculate\n"
         "positions with Python from the original source; do not count characters\n"
         "mentally. Parse the saved file. For select decisions, inspect every span\n"
-        "with the Document.resolve/pieces helpers in build_packet.py before building. Put\n"
+        "with the archived builder's Document.resolve/pieces helpers before building. Put\n"
         "substantive observations in the selection's notes field.\n\n"
         "Run the following command once from the project root, including for skip:\n\n"
         f"```powershell\n{command}\n```\n\n"
