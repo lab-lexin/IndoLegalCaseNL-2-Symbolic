@@ -123,6 +123,13 @@ verbalization records no translation system. Artifact paths and the shared accep
 flow remain unchanged. Source inspection was performed; tests and model calls were
 not run for this refactor.
 
+The later authorized [five-case direct runtime check](runs/development/20261025-direct-refactor-five-case/verification.md)
+exercised translation, correction, final-SR routing and normalized usage. Four cases
+completed; Bondowoso was correctly rejected for a cycle in the repaired graph. All
+eight calls returned without transport failures, and the five initial request bodies
+matched the preceding v0.8 batch byte for byte. This is execution evidence for those
+paths, not a broad-suite result, semantic evaluation or reconstruction check.
+
 ## Validate and optionally repair references
 
 `checked_representation()` saves the raw/parsed attempt and structural report. `validate()`

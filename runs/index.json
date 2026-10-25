@@ -65,6 +65,26 @@
       "independent_semantic_evaluation": false
     },
     {
+      "id": "direct-refactor-five-case-20261025",
+      "kind": "automatic_translation_only_runtime_verification",
+      "path": "development/20261025-direct-refactor-five-case",
+      "review": "development/20261025-direct-refactor-five-case/verification.md",
+      "scope": "original five substantive-element development packets",
+      "translation_system": "direct",
+      "schema_version": "0.2",
+      "translator_prompt": "0.8",
+      "correction_prompt": "0.7",
+      "correction_response_contract": "reference_edits_v1",
+      "verbalizer_prompt": null,
+      "status": "four_completed_one_rejected_after_reference_correction",
+      "completed": 4,
+      "failed": 1,
+      "first_pass_valid": 2,
+      "valid_after_reference_correction": 2,
+      "failed_packet_ids": ["bondowoso_substantive"],
+      "independent_semantic_evaluation": false
+    },
+    {
       "id": "bondowoso-manual-verbalization",
       "kind": "source_free_verbalization_of_researcher_draft",
       "path": "manual/bondowoso/20261007T144617Z_bcf2d914",

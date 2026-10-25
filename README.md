@@ -71,6 +71,13 @@ classification. `scripts/run_batch.py` is a thin entry point to `spo_legal/batch
 The former root Gemini/network/prompt/correction modules were removed, with active
 imports and bundle dependencies updated.
 
+The subsequently authorized [five-case direct verification](runs/development/20261025-direct-refactor-five-case/verification.md)
+exercised the refactored translation-only path: four valid final SRs and one Bondowoso
+rejection for a cycle after correction. All eight model calls returned without transport
+errors; normalized usage totaled 77,844 reported tokens. Initial request bodies matched
+the prior v0.8 batch byte for byte for all five cases. This verifies the exercised
+execution paths, not semantic fidelity or reconstruction. No broad test suite was run.
+
 The SR guide now clarifies how event objects connect an action's participants and
 circumstances, while statement references describe claims and their stated grounds.
 The corrected five-case examples illustrate that target. Translator v0.8, correction

@@ -4,6 +4,12 @@ Runs are organized by experiment and packet. Inside each timestamped run, number
 folders follow the pipeline. The folder layout is defined deterministically by the
 pipeline's path helper. Read `run.json` for status and `05_final` for available results.
 
+The latest [direct-refactor verification](development/20261025-direct-refactor-five-case/verification.md)
+ran the original five substantive cases in translation-only mode. Four saved valid
+final SRs; Bondowoso was rejected for a cycle detected after reference correction.
+All eight model calls completed without transport errors and normalized usage was
+recorded. This checks execution and structural acceptance, not semantic faithfulness.
+
 ```text
 <run>/
   run.json                  mode, status, settings, stages, usage, accepted-attempt path
