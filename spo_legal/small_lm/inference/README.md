@@ -100,18 +100,21 @@ ssh USER@DGX_HOST
 This opens a shell running on the DGX. All subsequent Bash commands execute there.
 The DGX account's SSH login and access to the GitHub repository are separate; a
 private repository requires GitHub authentication available to that account.
+Run Git as the logged-in SSH user without sudo. With normal per-user credential
+configuration, any saved authentication belongs to that Linux account; it does not
+log other Linux accounts into GitHub.
 
 ### Clone and record the source version
 
 ```bash
 mkdir -p "$HOME/projects"
-git clone --branch main https://github.com/lab-lexin/IndoLegalCaseNL-2-Symbolic.git "$HOME/projects/spo-qwen"
-cd "$HOME/projects/spo-qwen"
+git clone --branch main https://github.com/lab-lexin/IndoLegalCaseNL-2-Symbolic.git "$HOME/projects/IndoLegalCaseNL-2-Symbolic"
+cd "$HOME/projects/IndoLegalCaseNL-2-Symbolic"
 git rev-parse HEAD
 ```
 
 `mkdir -p` creates the parent directory if needed. `git clone` creates a fresh
-checkout in `~/projects/spo-qwen`; choose a new destination if that directory already
+checkout in `~/projects/IndoLegalCaseNL-2-Symbolic`; choose a new destination if that directory already
 contains files. `cd` makes it the working directory so Python can find `spo_legal`.
 `git rev-parse HEAD` prints the exact source commit; retain it with the experiment.
 For a run tied to an earlier commit, use `git checkout --detach YOUR_COMMIT_SHA`
@@ -202,7 +205,7 @@ In another SSH terminal, enter the same checkout and define its paths again; she
 variables from the tmux session are not automatically available in this terminal:
 
 ```bash
-cd "$HOME/projects/spo-qwen"
+cd "$HOME/projects/IndoLegalCaseNL-2-Symbolic"
 ENGINE_WORKSPACE="$PWD/spo_legal/small_lm/inference/work"
 ENGINE_PYTHON="$ENGINE_WORKSPACE/environments/vllm032/bin/python"
 ENGINE_SERVER_RUN="$ENGINE_WORKSPACE/servers/qwen-first"
