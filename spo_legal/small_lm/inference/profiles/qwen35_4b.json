@@ -1,0 +1,59 @@
+{
+  "format_version": 1,
+  "model": {
+    "repository": "Qwen/Qwen3.5-4B",
+    "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "served_name": "spo-qwen35-4b",
+    "dtype": "bfloat16"
+  },
+  "server": {
+    "vllm_version": "0.32.0",
+    "host": "127.0.0.1",
+    "port": 8010,
+    "cuda_visible_devices": "0",
+    "cuda_home": "/usr/local/cuda-13.0",
+    "gpu_memory_utilization": 0.2,
+    "max_model_len": 32768,
+    "kv_cache_memory_bytes": 2147483648,
+    "max_num_seqs": 1,
+    "max_num_batched_tokens": 1024,
+    "cpu_threads": 2,
+    "enforce_eager": true,
+    "startup_timeout_seconds": 1200,
+    "shutdown_grace_seconds": 30
+  },
+  "generation": {
+    "thinking": true,
+    "max_tokens": 8192,
+    "seed": 42
+  },
+  "sampling": {
+    "thinking": {
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0.0,
+      "presence_penalty": 1.5,
+      "repetition_penalty": 1.0
+    },
+    "non_thinking": {
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 20,
+      "min_p": 0.0,
+      "presence_penalty": 1.5,
+      "repetition_penalty": 1.0
+    }
+  },
+  "monitoring": {
+    "sample_interval_seconds": 5,
+    "min_available_gib_before_start": 32,
+    "min_available_gib_while_running": 16,
+    "low_memory_samples_before_stop": 3,
+    "min_disk_free_gib": 30
+  },
+  "request": {
+    "timeout_seconds": 1800,
+    "idle_timeout_seconds": 180
+  }
+}
