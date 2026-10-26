@@ -207,6 +207,83 @@ This step shares a lock with `serve`, preventing this checkout's server and down
 from starting together. There is no whole-download 20-minute timer; HTTP responses
 have a 60-second timeout. Do not start another download while one is running.
 
+### Cache the other comparison models
+
+The separate `small_lm/download_models.py` command downloads original BF16
+checkpoints before their serving integration is ready. Its pinned inventory is
+`small_lm/checkpoints.json`; this is a download manifest, not a vLLM serving profile.
+
+| Queue ID | Repository | Weight files, approximately |
+| --- | --- | --- |
+| `qwen35-9b` | `Qwen/Qwen3.5-9B` | 19.31 GB |
+| `sea-lion45-e2b` | `aisingapore/Gemma-SEA-LION-v4.5-E2B-IT` | 10.25 GB |
+| `gemma4-e4b` | `google/gemma-4-E4B-it` | 15.99 GB |
+
+The manifest records the exact repository commits, filenames, byte sizes and Hub
+blob identifiers. It includes tokenizer/configuration files and skips illustration
+images. The three downloads total about 45.6 GB with their supporting files. These
+are disk sizes, not total runtime memory requirements.
+
+From the project root, create a persistent download terminal:
+
+```bash
+tmux new-session -s spo-model-downloads -c "$PWD"
+```
+
+Inside that terminal, start the queue using the already installed private Python:
+
+```bash
+./spo_legal/small_lm/inference/work/environments/vllm032/bin/python -u -B \
+  -m spo_legal.small_lm.download_models
+```
+
+It waits for any identity-verified, still-active earlier `inference download`
+command owned by this user, including the existing Qwen 4B transfer. It then downloads
+the three models in table order, one model at a time with at most two file workers.
+The queue uses its own lock and the same `work/cache/weights/` cache; it does not
+take `serve.lock`, load CUDA/model weights, or reserve the GPU. Once the earlier
+download exits, serving the completed Qwen 4B and downloading another checkpoint
+can overlap. Network and disk remain shared resources.
+
+Before transfer, free disk must cover all missing inventory files plus a 30 GiB
+reserve. The reserve is checked again between models; it is not a disk quota.
+Existing partials are not subtracted from this conservative space estimate.
+
+Progress prints every five seconds during transfer and is saved under
+`work/downloads/model_queue/<run-id>/`. It counts complete weight files and partial
+weight files currently open by this queue process, excluding remnants from older
+attempts. Percentages describe observed weight bytes; buffered writes can make them
+advance in steps. They do not measure configuration-file progress or checksum validity.
+
+Each run retains `checkpoints.json`, atomic `queue.json` with heartbeat/model states,
+and `download.log` with transfer progress and Hub warning/retry messages. Completion
+requires every inventory file to exist with its recorded size. It does not establish
+GPU compatibility, successful inference, or cryptographic checksum verification.
+
+Ctrl-b then d detaches. Reattach with `tmux attach -t spo-model-downloads`.
+From another terminal in the project root, inspect the latest queue:
+
+```bash
+./spo_legal/small_lm/inference/work/environments/vllm032/bin/python \
+  -m spo_legal.small_lm.download_models --status
+```
+
+If a transfer fails, the queue stops with a recorded failure rather than silently
+skipping a checkpoint. Rerun the same command to create a new record, reuse completed
+cached files, and let the Hub client manage partial-file resumption. Previous records
+are retained. HTTP transfers retain the Hub client's bounded reconnect/resume behavior;
+there is no extra whole-queue retry loop. No packages need to be reinstalled.
+
+The pinned repositories were public and ungated when this manifest was prepared.
+Optional `HF_TOKEN` authentication is honored from the process environment and is
+not copied into queue records. A login saved under the default Hugging Face home
+is not automatically visible because this command uses the workspace's private
+`cache/huggingface/` home.
+
+To fetch only selected checkpoints, specify their queue IDs, for example
+`--models sea-lion45-e2b gemma4-e4b`. The optional Gemma E2B parent is not included.
+Qwen serving settings and Gemma/SEA-LION backend integration remain separate work.
+
 ### Load Qwen and start the endpoint
 
 ```bash
