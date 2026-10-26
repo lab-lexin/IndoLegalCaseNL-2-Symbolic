@@ -216,6 +216,55 @@ def generation_body(profile: dict[str, Any], row: dict[str, Any]) -> dict[str, A
     }
 
 
+def model_snapshot_path(profile: dict[str, Any], workspace: Path) -> Path:
+    model = profile["model"]
+    repository_cache = "models--" + model["repository"].replace("/", "--")
+    return (
+        workspace / "cache/weights" / repository_cache / "snapshots" / model["revision"]
+    )
+
+
+def require_cached_model(profile: dict[str, Any], workspace: Path) -> dict[str, Any]:
+    """Reject missing weight shards before allocating a GPU engine or starting its timer."""
+    directory = model_snapshot_path(profile, workspace)
+    required = ["config.json", "tokenizer.json", "tokenizer_config.json"]
+    if any(not (directory / name).is_file() for name in required):
+        raise EngineError("model_cache_incomplete_run_download_first")
+    index = directory / "model.safetensors.index.json"
+    expected_bytes = None
+    if index.is_file():
+        metadata = read_json(index)
+        if not isinstance(metadata, dict) or not isinstance(
+            metadata.get("weight_map"), dict
+        ):
+            raise EngineError("invalid_model_weight_index")
+        names = list(metadata["weight_map"].values())
+        extra = metadata.get("metadata", {})
+        if not isinstance(extra, dict):
+            raise EngineError("invalid_model_weight_index")
+        expected_bytes = extra.get("total_size")
+    else:
+        names = ["model.safetensors"]
+    if not names or any(
+        not isinstance(name, str) or Path(name).name != name for name in names
+    ):
+        raise EngineError("invalid_model_weight_index")
+    names = set(names)
+    shards = [directory / name for name in sorted(names)]
+    if any(not path.is_file() or path.stat().st_size == 0 for path in shards):
+        raise EngineError("model_cache_incomplete_run_download_first")
+    actual_bytes = sum(path.stat().st_size for path in shards)
+    if type(expected_bytes) is int and actual_bytes < expected_bytes:
+        raise EngineError("model_cache_incomplete_run_download_first")
+    return {
+        "snapshot_path": str(directory),
+        "weight_shards": sorted(names),
+        "weight_file_bytes": actual_bytes,
+        "expected_tensor_bytes": expected_bytes,
+        "verification": "cached_file_presence_and_sizes_not_runtime_or_checksum_verification",
+    }
+
+
 def launch_command(profile: dict[str, Any], workspace: Path) -> list[str]:
     model, server = profile["model"], profile["server"]
     command = [
@@ -223,7 +272,7 @@ def launch_command(profile: dict[str, Any], workspace: Path) -> list[str]:
         "-m",
         "vllm.entrypoints.openai.api_server",
         "--model",
-        model["repository"],
+        str(model_snapshot_path(profile, workspace)),
         "--revision",
         model["revision"],
         "--tokenizer-revision",

@@ -5,9 +5,11 @@ NVIDIA machine. This folder owns deployment and recorded inference requests. The
 existing `translation/direct/`, future staged system, prompts, SR validation,
 correction and reconstruction remain outside this engine.
 
-**Status:** implemented and inspected as source only. No tests, package installation,
-model download, remote deployment or generation was run for this implementation.
-The exact Spark runtime, loading peak and throughput remain unverified.
+**Status:** dependency installation succeeded on Spark. The first server launches
+did not reach readiness while the checkpoint downloads were incomplete. The
+download-first workflow below separates network transfer from GPU startup and
+requires complete local weight files before launch. End-to-end model loading,
+generation, loading peak and throughput remain unverified; no tests were run.
 
 ## How it connects
 
@@ -35,12 +37,13 @@ meaning preservation; those checks belong to the research pipeline.
 | `profiles/qwen35_4b.json` | Pinned checkpoint, BF16 deployment, explicit generation modes and resource reserves |
 | `config.py` | Validate settings, build server arguments and effective chat requests |
 | `environment.py` | Explicit installation into a new private virtual environment |
+| `download.py` | Fetch the pinned checkpoint without loading a GPU model; retain progress and completion state |
 | `server.py` | Preflight, supervise one owned process group, monitor and stop it |
 | `resources.py` | System RAM/swap, disk, device-wide GPU and owned-group RSS measurements |
 | `client.py` | Authenticated tokenization and one-attempt streaming inference |
 | `runner.py` | Ordered prepared requests, per-attempt records, progress, ETA and resume |
 | `records.py` | Atomic status, locks, process identity and safe diagnostic categories |
-| `__main__.py` | `plan`, `install`, `serve`, `infer`, `status`, `stop` |
+| `__main__.py` | `plan`, `install`, `download`, `serve`, `infer`, `status`, `stop` |
 | `work/` | Ignored private environments, caches, credentials and execution records |
 
 The profile pins `Qwen/Qwen3.5-4B` revision
@@ -175,7 +178,34 @@ launch, not during this dependency installation.
 Binary-only installation fails if a compatible wheel is unavailable instead of
 silently compiling packages. A failure preserves the partial environment and
 records; choose a new destination for a subsequent attempt. The initial environment
-recipe still needs an actual Spark installation check.
+recipe succeeded on Spark with vLLM 0.32.0 and PyTorch 2.13.0+cu130. An existing
+successful environment does not need reinstallation; `install` intentionally
+refuses to overwrite its destination.
+
+### Download the checkpoint before GPU startup
+
+Still inside tmux, using the installed environment:
+
+```bash
+"$ENGINE_PYTHON" -m spo_legal.small_lm.inference download
+```
+
+This fetches the profile's exact repository/revision into `work/cache/weights/`.
+It reuses complete cached files, leaves previous partial files intact, and lets the
+Hub client manage further transfers. The command uses HTTP with Xet disabled and
+two file workers for this recovery path. It hides CUDA devices and imports no model
+runtime. No GPU model is allocated while downloading.
+
+Transfer progress is visible in the terminal and retained in
+`work/downloads/<attempt>/download.log`. The printed record directory also contains
+`download.json`; continue when its status is `downloaded_not_runtime_verified`.
+Completion checks the expected local shard files and their sizes, not cryptographic
+integrity or model behavior. The first Qwen3.5-4B checkpoint is about 9.3 GB, so this
+step can take longer than the GPU startup deadline on a slow connection.
+
+This step shares a lock with `serve`, preventing this checkout's server and downloader
+from starting together. There is no whole-download 20-minute timer; HTTP responses
+have a 60-second timeout. Do not start another download while one is running.
 
 ### Load Qwen and start the endpoint
 
@@ -187,11 +217,18 @@ This uses the private environment's Python to start our supervisor, which starts
 vLLM. `--run-dir` selects a fresh directory for this launch's records. Do not reuse
 a previous launch directory; choose another name for the next launch.
 
-`serve` checks resources, downloads the pinned weights on first launch, loads the
-model, and waits for the expected endpoint/model to respond. It remains in the
-foreground and writes `engine.log` during startup. Wait for `ready` before sending
-requests. Startup has its own 1,200-second deadline; there is no invented loading
-percentage or ETA. Detach from tmux with Ctrl-b, then d to leave it running.
+`serve` checks the cached checkpoint and resources, loads the model from the pinned
+local snapshot, and waits for the expected endpoint/model to respond. Missing files
+fail early with `model_cache_incomplete_run_download_first`. Hub offline mode keeps
+checkpoint fetching outside GPU startup. The private environment's bin directory
+and configured CUDA bin directory are added to the child PATH so installed tools
+such as `ninja` are discoverable.
+
+The server remains in the foreground and writes `engine.log` during startup. Wait
+for `ready` before sending requests. GPU startup has a 1,200-second deadline; there
+is no invented loading percentage or ETA. Detach from tmux with Ctrl-b, then d to
+leave it running. A deadline failure does not by itself establish an out-of-memory
+error; inspect the saved engine log and download state before retrying.
 
 The endpoint binds **127.0.0.1:8010**. An occupied port causes an explicit failure.
 Each launch generates an API key stored only in a mode-0600 file under
@@ -373,3 +410,6 @@ Do not add these figures together. Unsupported measurements remain null.
   [reasoning outputs](https://docs.vllm.ai/en/v0.32.0/features/reasoning_outputs/),
   [tokenization protocol](https://github.com/vllm-project/vllm/blob/v0.32.0/vllm/entrypoints/serve/tokenize/protocol.py).
 - NVIDIA. [Serving configuration on DGX Spark](https://build.nvidia.com/spark/vllm/advanced).
+- Hugging Face. [Download files from the Hub](https://huggingface.co/docs/huggingface_hub/guides/download)
+  and [Hub environment variables](https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables),
+  including pinned snapshots, private cache paths and HTTP/Xet transport selection.

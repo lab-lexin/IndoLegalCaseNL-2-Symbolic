@@ -10,12 +10,13 @@ import secrets
 import signal
 import socket
 import subprocess
+import sys
 import threading
 import time
 from pathlib import Path
 
 from .client import Endpoint
-from .config import launch_command
+from .config import launch_command, require_cached_model
 from .records import (
     EngineError,
     RunLock,
@@ -51,6 +52,8 @@ def environment(workspace: Path, profile: dict) -> tuple[dict, dict]:
         "TOKENIZERS_PARALLELISM": "false",
         "HF_ENABLE_PARALLEL_LOADING": "false",
         "HF_HOME": str(workspace / "cache" / "huggingface"),
+        "HF_HUB_CACHE": str(workspace / "cache" / "weights"),
+        "HF_HUB_OFFLINE": "1",
         "VLLM_CACHE_ROOT": str(workspace / "cache" / "vllm"),
         "TRITON_CACHE_DIR": str(workspace / "cache" / "triton"),
         "TORCHINDUCTOR_CACHE_DIR": str(workspace / "cache" / "torchinductor"),
@@ -59,11 +62,12 @@ def environment(workspace: Path, profile: dict) -> tuple[dict, dict]:
         "HF_HUB_DISABLE_TELEMETRY": "1",
         "DO_NOT_TRACK": "1",
         "HF_XET_HIGH_PERFORMANCE": "0",
-        "HF_XET_NUM_CONCURRENT_RANGE_GETS": "2",
         "MAX_JOBS": "2",
         "NVCC_THREADS": "1",
     }
     threads = str(profile["server"]["cpu_threads"])
+    # Explicitly selecting a venv's Python does not activate its bin directory.
+    binary_paths = [str(Path(sys.executable).parent)]
     cuda_home = profile["server"]["cuda_home"]
     if cuda_home is not None:
         cuda_bin = Path(cuda_home) / "bin"
@@ -73,9 +77,10 @@ def environment(workspace: Path, profile: dict) -> tuple[dict, dict]:
             {
                 "CUDA_HOME": cuda_home,
                 "TRITON_PTXAS_PATH": str(cuda_bin / "ptxas"),
-                "PATH": str(cuda_bin) + os.pathsep + os.environ.get("PATH", ""),
             }
         )
+        binary_paths.append(str(cuda_bin))
+    values["PATH"] = os.pathsep.join([*binary_paths, os.environ.get("PATH", "")])
     for name in [
         "OMP_NUM_THREADS",
         "MKL_NUM_THREADS",
@@ -155,6 +160,8 @@ def serve(profile: dict, workspace: Path, run_dir: Path | None = None) -> Path:
             "a", encoding="utf-8"
         ) as supervisor_log:
             supervisor_log.write(utc_now() + " preflight\n")
+            record["model_cache"] = require_cached_model(profile, workspace)
+            write_json(directory / "server.json", record)
             sample = snapshot(workspace, profile["server"]["cuda_visible_devices"])
             versions = installed_versions()
             write_json(

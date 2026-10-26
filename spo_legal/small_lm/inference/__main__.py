@@ -12,6 +12,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from .config import DEFAULT_PROFILE, DEFAULT_WORKSPACE, load_profile
+from .download import download
 from .environment import install
 from .records import EngineError, linux_required, new_id, read_json
 from .runner import display, run_requests
@@ -62,6 +63,10 @@ def main(argv: list[str] | None = None) -> int:
         (
             "serve",
             "Start and supervise one authenticated vLLM server in the foreground",
+        ),
+        (
+            "download",
+            "Download the pinned checkpoint into the private cache without loading a GPU model",
         ),
         (
             "infer",
@@ -117,6 +122,8 @@ def main(argv: list[str] | None = None) -> int:
         profile = load_profile(args.profile)
         if args.command == "install":
             print(install(profile, args.workspace, args.environment))
+        elif args.command == "download":
+            print(download(profile, args.workspace))
         elif args.command == "serve":
             print(serve(profile, args.workspace, args.run_dir))
         else:
