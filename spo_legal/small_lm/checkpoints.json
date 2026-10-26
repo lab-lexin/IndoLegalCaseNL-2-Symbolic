@@ -1,0 +1,194 @@
+{
+  "format_version": 1,
+  "purpose": "Original BF16 comparison checkpoints; download inventory, not a serving profile",
+  "retrieved_at": "2026-10-26T12:01:01.423543+00:00",
+  "models": [
+    {
+      "id": "qwen35-9b",
+      "repository": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "dtype": "bfloat16",
+      "source_metadata_url": "https://huggingface.co/api/models/Qwen/Qwen3.5-9B/revision/c202236235762e1c871ad0ccb60c8ee5ba337b9a?blobs=true",
+      "files": [
+        {
+          "name": "LICENSE",
+          "bytes": 11544,
+          "blob": "f938136e3adacfd92be087f6e113b5d6d97f678f"
+        },
+        {
+          "name": "README.md",
+          "bytes": 77643,
+          "blob": "0f3972cb2c995a86bde9ac92440da530fe2b2c68"
+        },
+        {
+          "name": "chat_template.jinja",
+          "bytes": 7756,
+          "blob": "a585dec894e63da457d9440ec6aa7caa16d20860"
+        },
+        {
+          "name": "config.json",
+          "bytes": 3126,
+          "blob": "273ce437e01baf96a07cd9eb3d5f48bac8d7c657"
+        },
+        {
+          "name": "merges.txt",
+          "bytes": 3353259,
+          "blob": "a494e019ca1502219fd0128658b979e5f05ae8e8"
+        },
+        {
+          "name": "model.safetensors-00001-of-00004.safetensors",
+          "bytes": 5276436216,
+          "blob": "db6f444b43d318c92f360a13a25561a6a65b10c0631b8ed305a426dbaa6c380e"
+        },
+        {
+          "name": "model.safetensors-00002-of-00004.safetensors",
+          "bytes": 5335161512,
+          "blob": "31c7d7e2dd5d207840b31cc59083c8f4c4718959149e0358c0364052bb9a0330"
+        },
+        {
+          "name": "model.safetensors-00003-of-00004.safetensors",
+          "bytes": 5368717440,
+          "blob": "7ec36ba3a4176a44c3c0876ad80c56a2f70c84bf008d82e9501df642f17dadec"
+        },
+        {
+          "name": "model.safetensors-00004-of-00004.safetensors",
+          "bytes": 3325995712,
+          "blob": "b62b0c4cd7e44edee103ee8f4fe225f246d5e768e07bfd5f25b63a8aa1fdd0c6"
+        },
+        {
+          "name": "model.safetensors.index.json",
+          "bytes": 79657,
+          "blob": "e4c1cb7dba5096b43b9d92bc781aba5e3aa8acd8"
+        },
+        {
+          "name": "preprocessor_config.json",
+          "bytes": 390,
+          "blob": "2ea84a437d448ff71b08df68fdd949d5cc4ebb64"
+        },
+        {
+          "name": "tokenizer.json",
+          "bytes": 12807982,
+          "blob": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "bytes": 16710,
+          "blob": "eda48d3e75a8e59a8479ee4ec8b37f76e711d9c1"
+        },
+        {
+          "name": "video_preprocessor_config.json",
+          "bytes": 385,
+          "blob": "3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe"
+        },
+        {
+          "name": "vocab.json",
+          "bytes": 6722759,
+          "blob": "0aa0ce0658d60ac4a5d609f4eadb0e8e43514176"
+        }
+      ]
+    },
+    {
+      "id": "sea-lion45-e2b",
+      "repository": "aisingapore/Gemma-SEA-LION-v4.5-E2B-IT",
+      "revision": "c028f609f6f84dd0e9b669dad9dc1f9fd61b8bed",
+      "dtype": "bfloat16",
+      "source_metadata_url": "https://huggingface.co/api/models/aisingapore/Gemma-SEA-LION-v4.5-E2B-IT/revision/c028f609f6f84dd0e9b669dad9dc1f9fd61b8bed?blobs=true",
+      "files": [
+        {
+          "name": "LICENSE",
+          "bytes": 1064,
+          "blob": "6db723aa7a7188ea2616c262aab6d7b819c85355"
+        },
+        {
+          "name": "README.md",
+          "bytes": 11265,
+          "blob": "9fc430eaeb6cff1cde0444f8c738af9e645d86ac"
+        },
+        {
+          "name": "chat_template.jinja",
+          "bytes": 17336,
+          "blob": "c19999a347da729cf62806a8ddb7eb8e315223b5"
+        },
+        {
+          "name": "config.json",
+          "bytes": 4954,
+          "blob": "923b5e9405e7d319572b0c1b1a89291512262aa3"
+        },
+        {
+          "name": "generation_config.json",
+          "bytes": 208,
+          "blob": "e605bb4523b1462ea9d9a3810b9e3ecf7ab7b1f6"
+        },
+        {
+          "name": "model.safetensors",
+          "bytes": 10246621886,
+          "blob": "abac75ee0e9e4cbf755d8462883e116984ebf44cfa3183c7db10bac131843598"
+        },
+        {
+          "name": "processor_config.json",
+          "bytes": 1689,
+          "blob": "5465974d23e1eca2c46c2809b26c997946ce0d90"
+        },
+        {
+          "name": "tokenizer.json",
+          "bytes": 32169626,
+          "blob": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "bytes": 2095,
+          "blob": "375b25dc8be85705251e41be1c25310d24932051"
+        }
+      ]
+    },
+    {
+      "id": "gemma4-e4b",
+      "repository": "google/gemma-4-E4B-it",
+      "revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+      "dtype": "bfloat16",
+      "source_metadata_url": "https://huggingface.co/api/models/google/gemma-4-E4B-it/revision/ee0ef6023621cff504d758262d4e04895a5af4a2?blobs=true",
+      "files": [
+        {
+          "name": "README.md",
+          "bytes": 27956,
+          "blob": "0a4a3bf163f3a4248d7c46ca32b96dcabd1ab2f4"
+        },
+        {
+          "name": "chat_template.jinja",
+          "bytes": 18569,
+          "blob": "fbe3b59b625cd1b8850ea592d4203df6ec04684b"
+        },
+        {
+          "name": "config.json",
+          "bytes": 5145,
+          "blob": "d68960fdcce766f2bfe41436325a8a483a74d125"
+        },
+        {
+          "name": "generation_config.json",
+          "bytes": 208,
+          "blob": "e605bb4523b1462ea9d9a3810b9e3ecf7ab7b1f6"
+        },
+        {
+          "name": "model.safetensors",
+          "bytes": 15992595884,
+          "blob": "cfbd3d2f1cd71bd471c37fe2bf8546d5028d41e5736f64e1ca6c6b8893125503"
+        },
+        {
+          "name": "processor_config.json",
+          "bytes": 1689,
+          "blob": "5465974d23e1eca2c46c2809b26c997946ce0d90"
+        },
+        {
+          "name": "tokenizer.json",
+          "bytes": 32169626,
+          "blob": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "bytes": 3082,
+          "blob": "6068e357379d36f823c377e30efb101fa2c67fe4"
+        }
+      ]
+    }
+  ]
+}
