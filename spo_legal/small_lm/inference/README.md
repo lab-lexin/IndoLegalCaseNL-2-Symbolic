@@ -229,6 +229,35 @@ engine after the same identity checks. It does not search for replacement proces
 
 ## Supply prepared model requests
 
+For the existing development cases, export the messages from the main direct
+translator rather than writing another prompt:
+
+```bash
+python3 -m spo_legal.small_lm.prepare_requests --limit 5 --prompt-style few-shot --output-dir "$ENGINE_WORKSPACE/inputs/development-five-few-shot"
+```
+
+This bridge uses `translator_input()` and `translation.direct.prompts.compile_translator()`
+from the main codebase. It takes the first five entries of
+`data/selection_manifest_substantive.json`, in order: Bondowoso, Wonosari, Sukoharjo,
+Bale Bandung and Sidoarjo. It verifies their source slices and exports the current
+instructions, the same two synthetic demonstrations, and each selected case input.
+It makes no model calls. Use `--prompt-style zero-shot` with a new output directory
+for a separate condition without demonstrations.
+
+The output contains `prepared_requests.json`, a frozen selection manifest, packet
+verification, per-case readable prompts, and `preparation.json` with prompt/source
+hashes. Generation settings come from the inference profile. Pass the generated
+JSON path to `infer --requests`. This exports initial translation calls only;
+shared pipeline validation, correction and reconstruction are not invoked by the
+standalone inference runner. A completed generation is not a validated SR.
+
+An export from the current compiler is not necessarily identical to a historical
+Gemini run: compare the saved prompt versions/hashes before claiming a matched
+model comparison. In particular, the current direct prompt is v0.9, while the
+retained 2026-10-25 five-case Gemini run used v0.8.
+
+For other already-prepared stages, the accepted request format is below.
+
 Create a UTF-8 JSON file with this shape, using the real stage instructions and
 input produced by the translation system:
 
