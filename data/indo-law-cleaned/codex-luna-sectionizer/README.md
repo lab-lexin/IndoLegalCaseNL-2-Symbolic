@@ -1,7 +1,8 @@
 # Codex Luna sectionizer: XML to article/unsur packets
 
-Status: coordinator revision 1.1, sectionizing instructions revision 0.9, selection
-contract v4 and new-batch builder 0.9.0, 25 October 2026. The coordinate-based development run
+Status: coordinator instructions revision 1.4 (26 October 2026), sectionizing
+instructions revision 0.9, selection contract v4 and new-batch builder 0.9.0.
+The coordinate-based development run
 produced 99 candidates and one skip with builder 0.7.0. The first theft collection
 batch used builder 0.8.0 and stopped with 40 candidates, one skip and 209 unstarted
 cases. A later continuation reached 83 candidates, one skip and one failure, with
@@ -26,6 +27,7 @@ Content review still determines whether the locations are appropriate.
 
 | File | Responsibility |
 | --- | --- |
+| [CODEX_ENVIRONMENT.md](CODEX_ENVIRONMENT.md) | Dated Codex/client settings, software versions and plugin inventory; human-facing, not a worker task input |
 | [PROMPT.md](PROMPT.md) | Coordinator task: open/continue a batch, assign unstarted cases and save progress |
 | [SECTIONIZING.md](SECTIONIZING.md) | How to recognize and divide the court's actual reasoning |
 | [config/selection.schema.json](config/selection.schema.json) | Worker selection format |
@@ -195,11 +197,25 @@ uses `succeeded` as the shorter operational label. The coordinator alone updates
 CSV, through atomic replacement by `progress.py`. Finished cases are never sent again.
 Unknown worker state remains `running` until the coordinator establishes what happened.
 
-An interrupted session leaves `not_run` cases open. Reuse the same prompt in a fresh
-session to continue them. The batch is complete only when neither `not_run` nor
-`running` rows remain. On an agent/quota limit, checkpoint and stop the queue instead
-of closing unstarted work. The older `batch.py finalize` command is not part of this
-workflow: it created placeholder reports for unstarted cases.
+The coordinator processes every eligible row in CSV order, using up to three fresh
+workers concurrently. After each worker finishes, it records the result, refreshes
+progress and assigns the next case. Actual worker completion determines available
+capacity; a builder report may appear earlier. Once all rows are resolved and all
+assigned workers have finished, it continues with the next listed CSV. The final
+report covers every listed batch.
+
+A temporary thread-capacity rejection requires waiting for available capacity.
+A rejected launch that created no worker leaves its case `not_run`. Individual case
+failures preserve the other eligible work. If a user pause or an actual execution
+failure prevents continuation, save progress and report the cause and remaining work.
+Persistent launch failures after workers have finished may require a fresh coordinator
+session. The prompt describes this batch task without a separate recovery workflow.
+
+An interrupted session leaves `not_run` cases open. Use the current `PROMPT.md` in a
+fresh coordinating session to continue the same batch. The original frozen coordinator
+prompt remains a record of initialization. Use the `batch_dir` returned by `prepare`
+for all helpers, resolving it from the project root. The older `batch.py finalize`
+command is not part of this workflow: it created placeholder reports for unstarted cases.
 
 For an older `not_run` placeholder, `progress.py` removes it only when no agent ID,
 selection or packet exists and its error is exclusively `worker_not_run`. The count
