@@ -1,0 +1,359 @@
+# Fictional example: fictional_direct_and_planned_sale_v1
+
+CONTEXT — reference resolution only
+
+[c1]
+Rina juga disebut Ina.
+
+SELECTED PASSAGES — translation target
+
+[p1]
+Lilis membawa tas biru.
+
+[p2]
+Rina membawa buku milik Sari ke kios untuk dijual.
+
+[p3]
+Buku itu belum sempat dijual ketika Rina ditangkap.
+
+## Required response
+
+```json
+{
+  "objects": {
+    "o_lilis": "Lilis",
+    "o_tas": "tas biru",
+    "o_rina": "Rina, juga disebut Ina",
+    "o_buku": "buku yang dibahas",
+    "o_sari": "Sari",
+    "o_kios": "kios yang disebutkan"
+  },
+  "resolutions": [
+    {
+      "passage_id": "p1",
+      "source_text": "Lilis",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_lilis"
+    },
+    {
+      "passage_id": "p1",
+      "source_text": "tas biru",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_tas"
+    },
+    {
+      "passage_id": "p2",
+      "source_text": "Rina",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_rina"
+    },
+    {
+      "passage_id": "p2",
+      "source_text": "buku",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_buku"
+    },
+    {
+      "passage_id": "p2",
+      "source_text": "Sari",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_sari"
+    },
+    {
+      "passage_id": "p2",
+      "source_text": "kios",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_kios"
+    },
+    {
+      "passage_id": "p3",
+      "source_text": "Buku itu",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_buku"
+    },
+    {
+      "passage_id": "p3",
+      "source_text": "Rina",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_rina"
+    }
+  ]
+}
+```
+
+# Fictional example: fictional_definition_claim_and_suffix_v1
+
+CONTEXT — reference resolution only
+
+(No supplied context.)
+
+SELECTED PASSAGES — translation target
+
+[p1]
+Ad 2. Unsur mengambil barang.
+
+[p2]
+Dalam uraian ini, barang mencakup benda berwujud dan benda tidak berwujud.
+
+[p3]
+Dimas mengambil kamera milik Rudi. Pemiliknya adalah Rudi.
+
+[p4]
+Majelis berpendapat bahwa unsur mengambil barang terpenuhi berdasarkan pengambilan kamera tersebut.
+
+## Required response
+
+```json
+{
+  "objects": {
+    "o_unsur": "unsur mengambil barang dalam uraian ini",
+    "o_barang": "konsep barang",
+    "o_berwujud": "benda berwujud",
+    "o_tidak_berwujud": "benda tidak berwujud",
+    "o_dimas": "Dimas",
+    "o_kamera": "kamera yang dibahas",
+    "o_rudi": "Rudi",
+    "o_majelis": "Majelis yang menyampaikan pendapat"
+  },
+  "resolutions": [
+    {
+      "passage_id": "p1",
+      "source_text": "Unsur mengambil barang",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_unsur"
+    },
+    {
+      "passage_id": "p2",
+      "source_text": "barang",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_barang"
+    },
+    {
+      "passage_id": "p2",
+      "source_text": "benda berwujud",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_berwujud"
+    },
+    {
+      "passage_id": "p2",
+      "source_text": "benda tidak berwujud",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_tidak_berwujud"
+    },
+    {
+      "passage_id": "p3",
+      "source_text": "Dimas",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_dimas"
+    },
+    {
+      "passage_id": "p3",
+      "source_text": "kamera",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_kamera"
+    },
+    {
+      "passage_id": "p3",
+      "source_text": "Rudi",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_rudi"
+    },
+    {
+      "passage_id": "p3",
+      "source_text": "Pemiliknya",
+      "occurrence": 1,
+      "operation": "resolve_suffix_nya",
+      "referent_id": "o_kamera"
+    },
+    {
+      "passage_id": "p3",
+      "source_text": "Rudi",
+      "occurrence": 2,
+      "operation": "replace_mention",
+      "referent_id": "o_rudi"
+    },
+    {
+      "passage_id": "p4",
+      "source_text": "Majelis",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_majelis"
+    },
+    {
+      "passage_id": "p4",
+      "source_text": "unsur mengambil barang",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_unsur"
+    },
+    {
+      "passage_id": "p4",
+      "source_text": "kamera tersebut",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_kamera"
+    }
+  ]
+}
+```
+
+# Actual input
+
+CONTEXT — reference resolution only
+
+(No supplied context.)
+
+SELECTED PASSAGES — translation target
+
+[p561]
+ad 2 dengan maksud untuk menguntungkan diri sendiri atau orang lain secara melawan hukum dengan memakai nama palsu atau martabat palsu dengan tipu muslihat ataupun rangkaian kebohongan menggerakkan orang lain untuk menyerahkan barang sesuatu kepadanya atau supaya memberi hutang rnaupun menghapuskan piutang
+
+[p562]
+menimbang bahwa unsur dengan maksud merupakan unsur subjektif yang melekat pada sikap batin terdakwa dalam melakukan perbuatannya yang dimaksud dalam hal ini adalah sifat kesengajaan yaitu terdakwa mengetahui menghendaki dan menyadari akibat perbuatan tersebut dalam hal ini corak kesengajaannya adalah kesengajaan sebagai maksud yaitu bahwa terjadinya suatu tindakan atau akibat tertentu adalah betul betul sebagai perwujudan dari maksud atau tujuan dan pengetahuan dari pelaku
+
+[p563]
+menimbang bahwa pendapat sudarto unsur menguntungkan diri sendiri atau orang lain adalah unsur batin yang menentukan arah dari perbuatan para terdakwa dan adanya unsur ini harus ditentukan secara objektif dengan memperhatikan segala keadaan lahir yang menyertai perbuatannya
+
+[p564]
+menimbang bahwa yang dimaksud dengan bevoordelen atau menguntungkan ialah setiap perbaikan keadaan yang dicapai orang atau yang secara pantas diharapkan akan dicapai orang perbaikan tersebut hampir selalu bersifat harta kekayaan setidak tidaknya mempunyai akibat yang bersifat hukum harta kekayaan namun hal tersebut tidak selalu demikian
+
+[p565]
+menimbang bahwa undang undang mensyaratkan bahwa maksud pelaku menguntungkan diri sendiri atau orang lain dilakukan secara melawan hukum menurut prof van bemmelen dan prof van hattum untuk dapat disebut melawan hukum itu bukan hanya apabila keuntungannya itu sendiri bersifat bertentangan dengan kepatutan di dalam pergaulan bermasyarakat melainkan juga jika cara memperoleh keuntungan tersebut ternyata bertentangan dengan kepatutan dalam pergaulan masyarakat
+
+[p566]
+menimbang bahwa unsur selanjutnya bersifat alternatif sehingga apabila salah satu alternatif telah terpenuhi maka unsur ini telah terbukti
+
+[p567]
+menimbang bahwa dalam rangkaian kebohongan artinya tidak cukup satu kata bohong saja disini harus dipakai kata kata bohong yang tersusun demikian rupa sehingga kebohongan yang satu dapat ditutupi dengan kebohongan yang lain sehingga keseluruhannya merupakan cerita sesuatu yang seakan akan benar untuk dikatakan terdapat sebuah susunan kata kata bohong tidak disyaratkan bahwa seluruh isi pernyataan itu adalah bohong hr 19 januari 1942 tetapi orang akan berkesimpulan dari keterkaitan satu sama lainnya sebagai sesuatu yang benar
+
+[p568]
+menimbang bahwa yang dimaksud dengan menggerakkan bewegen di sini adalah tergeraknya hati si korban dan mau melakukan suatu perbuatan
+
+[p569]
+di sini tiada permintaan dengan tekanan kendati menghadapi suatu sikap ragu ragu atau penolakan dari si korban bahkan dalam prakteknya mungkin lebih cenderung merupakan suatu rayuan yang dengan demikian si korban melakukan suatu perbuatan yang sebenarnya justru merugikan diri sendiri tanpa paksaan s r sianturi tindak pidana di kuhp berikut uraiannya hal
+
+[p570]
+633
+
+[p571]
+menimbang bahwa berdasarkan keterangan saksi sasi keterangan terdakwa serta dihubungan dengan barang bukti dipersidangan diperoleh fakta bahwa para terdakwa bekerja pada perusahaan power tech sebagai marketing yang bertugas untuk menawarkan produk produk perusahaan power tech
+
+[p572]
+power tech mengadakan stand pameran alat kesehatan dan alat rumah tangga di sleman city hall
+
+[p573]
+bahwa terdakwa rode arni sinaga terdakwa jefri anggara terdakwa nika zuliana terdakwa marsudi sudah bergabung sebagai sales pada event perusahaan power tech di sleman city hall sejak tanggal 2 mei 2019 sampai dengan tanggal 31 mei 2019 sedangkan terdakwa wiradinata syahputra mulai bergabung sebagai sales di power tech pada tanggal 24 mei 2019
+
+[p574]
+bahwa pada saat menawarkan produk para terdakwa memberitahukan bonus bonus yang akan diberikan seperti cashback sejumlah _unk_ 000 00 lima ratus ribu rupiah serta bonus barang yaitu beli 1 barang mendapatkan gratis 3 barang sehingga konsumen mendapatkan 4 barang namun syaratnya konsumen harus membeli 1 barang yang dipilih langsung oleh konsumen dengan harga yang ditentukan misalnya konsumen membeli juicer kemudian mendapatkan kompor listrik 1 tungku kompor listrik 2 tungku air fryer home theater dan alat untuk membuat air hidrogen selain itu terdapat pula program bonus golden award yaitu akan dijadikan percontohan bintang iklan duta promosi atas produk yang telah dibelinya dan selanjutnya mendapatkan royalty senilai rph 000 000 00 dua juta rupiah per bulan selama 6 enam bulan sehingga totalnya sejumlah _unk_ 000 000 00 dua belas juta rupiah
+
+[p575]
+menimbang bahwa atas penawaran tersebut pada hari jumat tanggal 17 mei 2019 saksi dian novita sari yang mendapatkan kupon vvip berisi cashback _unk_ 000 00 lima ratus ribu rupiah dan bonus 3 barang serta uang royalty sejumlah total _unk_ 000 000 00 dua belas juta rupiah yang akan diberikan sekaligus pada tanggal 2 juni 2019 selanjutnya saksi dian novita sari membeli produk juicer dengan harga rph 990 000 00 enam juta sembilan ratus sembilan puluh ribu rupiah dan sudah dikurangi cashback sebesar rp 500 000 00 lima ratus ribu rupiah ditambah dengan bonus gelas panci dan home theatre
+
+[p576]
+menimbang bahwa begitu pula pada saksi parjiman yang akhirnya membeli produk berupa air fryer merk becak seharga rph 490 000 00 tujuh juta empat ratus sembilan puluh ribu rupiah dikurangi cash back sebesar _unk_ 000 00 lima ratus ribu rupiah sehingga saksi membayar sebesar rph 990 000 00 enam juta sembilan ratus sembilan puluh ribu rupiah dan mendapatkan bonus barang kompor listrik panci dan sabuk kesehatan saksi muh januri juga akhirnya membeli juicer senilai rph 490 000 00 enam juta empat ratus sembilan puluh ribu rupiah dengan bonus souvenir kompor panci dan alat pijat kesehatan selain para saksi itu saksi soniatun juga membeli produk power tech senilai rph 490 000 00 enam juta empat ratus sembilan puluh ribu rupiah dan sudah termasuk potongan cash back saksi b juli wulandari membeli air fryer dengan harga rph 990 000 00 enam juta sembilan ratus sembilan puluh ribu rupiah
+
+[p577]
+menimbang bahwa pembayaran dilakukan dengan cara cash tunai atau dengan meisn edc bca dan bri yang disediakan atau dengan transfer ke rekening yang diberikan oleh para terdakwa
+
+[p578]
+menimbang bahwa para saksi korban tersebut dijanjikan akan didatangi oleh tim dari power tech untuk pengambilan gambar dan video pada tanggal 2 juni 2019 sehubungan dengan kupon vvip berupa uang royalty sejumlah _unk_ 000 000 00 dua belas juta rupiah namun tim poer tech tidak kunjung datang
+
+[p579]
+menimbang bahwa para saksi korban mencoba menghubungi para terdakwa namun nomor yang diberikan sebelumnya sudah tidak bisa dihubungi dan tidak aktif
+
+[p580]
+bahwa masing masing para saksi korban mencari keberadaan stand power tech tersebut dengan mendatangi ke sleman city hall namun diketahui stand tersebut sudah berakhir pada tanggal 30 mei 2019 dan tidak ada perpanjangan selanjutnya atas saran dari pihak sleman city hall para saksi korban melaporkan kejadian tersebut kepada pihak kepolisian
+
+[p581]
+menimbang bahwa dalam melakukan perbuatannya yaitu menawarkan produk dari power tech para terdakwa mengetahui dan menghendaki adanya keuntungan penjualan meskipun pada akhir pameran target yang ditentukan sebelumnya tidak tercapai namun dalam hal pelaksanaan penawaran produk produk para terdakwa menyampaikan beberapa bonus untuk para saksi korban yang mendapatkan kupon vvip yaitu bonus cashback sejumlah _unk_ 000 00 lima ratus ribu rupiah bonus 3 barang dan bonus royalty sejumlah _unk_ 000 000 00 dua belas juta rupiah apabila para saksi korban menjadi model iklan untuk power tech selama 6 bulan namun bonus bonus tersebut baru didapatkan apabila para saksi korban membeli salah satu produk power tech dengan harga yang ditentukan
+
+[p582]
+menimbang bahwa atas rangkaian kata kata dari terdakwa tersebut saksi korban menjadi percaya dan tertarik sehingga mau membeli barang dengan harga tertentu untuk mendapatkan bonus royalty sejumlah _unk_ 000 000 00 dua belas juta rupiah selain itu para saksi korban juga telah mengumpulkan beberapa persyaratan berupa fotokopi ktp dan fotokopi kk namun pada tanggal 2 juni 2019 yang dijanjikan pihak power tech untuk datang ke rumah para saksi korban mengambil gambar video terkait bonus royalty tersebut pihak power tech tidak datang setelah dicari ke sleman city hall ternyata stand power tech telah ditutup dan sampai saat ini para saksi korban tidak menerima uang royalty apapun sebagaimana dijanjikan sebelumnya
+
+[p583]
+menimbang bahwa dari pameran di sleman city hall para terdakwa telah menerima bonus dan telah para terdakwa gunakan untuk kebutuhan sehari hari
+
+[p584]
+menimbang bahwa berdasarkan pertimbangan sebagaimana yang diuraikan di atas majelis hakim berkesimpulan unsur dengan maksud untuk menguntungkan diri sendiri atau orang lain secara melawan hukum dengan memakai nama palsu atau martabat palsu dengan tipu muslihat ataupun rangkaian kebohongan menggerakkan orang lain untuk menyerahkan barang sesuatu kepadanya atau supaya memberi hutang rnaupun menghapuskan piutang telah terpenuhi
+
+[p585]
+ad 3 yang melakukan yang menyuruh melakukan dan yang turut serta melakukan perbuatan
+
+[p586]
+menimbang bahwa yang dimaksud dengan unsur yang melakukan plagen adalah menunjuk kepada dilakukannya perbuatan dengan penyertaan lain lain orang mungkin ada pembantu pembantunya atau mungkin ada peng anjar penganjurnya uitlokkers penyusun atau mungkin orang orang ikut serta melakukan sehingga secara singkat yang dimaksud pelaku adalah seseorang yang memenuhi kesemua unsur delik
+
+[p587]
+menimbang bahwa yang dimaksud dengan yang menyuruh melakukan doenplagen adalah paling tidak dua orang atau lebih yang terlibat dalam suatu perbuatan pidana dengan kedudukan yang berbeda seseorang mempunyai kehendak melakukan suatu perbuatan pidana akan tetapi dia tidak mau untuk melakukannya sendiri dan menggunakan atau menyuruh orang lain untuk melakukan perbuatan pidana tersebut dengan demikian orang yang menyuruh melakukan tersebut sama halnya dengan melakukan perbuatan pidana itu sendiri
+
+[p588]
+menimbang bahwa yang dimaksud dengan yang turut serta melakukan medeplegen adalah seseorang yang ikut melakukan suatu perbuatan pidana secara langsung akan tetapi bagi dirinya tidak disyaratkan harus melaksanakan semua unsur delik seperti halnya hanya memberi bantuan sedikit untuk melakukan perbuatan pidana tersebut
+
+[p589]
+menimbang bahwa menurut r soesilo frasa kata turut melakukan dalam kualifikasi unsur pasal 55 ayat 1 kuhp mengandung arti pula sebagai bersama sama melakukan perbuatan mana dapat terjadi dengan sedikit dikitnya dilakukan oleh dua orang kedua orang itu kesemuanya melakukan perbuatan pelaksanaan melakukan anasir atau elemen dari peristiwa pidana itu
+
+[p590]
+menimbang bahwa unsur ini bersifat alternatif sehingga apabila salah satu alternatif telah terpenuhi maka unsur ini telah terbukti
+
+[p591]
+menimbang bahwa berdasarkan keterangan saksi dan bukti surat telah diperoleh fakta
+
+[p592]
+bahwa para terdakwa mengetahui adanya program golden award tersebut setelah stand di sleman city hall dibuka yaitu dari tanggal 2 mei 2019 sampai dengan tanggal 31 mei
+
+[p593]
+2019 bahwa sebelum mulai memasarkan produk saksi rianita munthe dan saksi joko sugiarto memberikan pengarahan dan penjelasan terkait target penjualan cara pemasaran cara menari konsumen dan bonus bonus yang terdiri dari cashback sejumlah _unk_ 000 00 lima ratus ribu rupiah bonus barang yaitu beli 1 barang mendapatkan gratis 3 barang dan bonus royalty senilai rph 000 000 00 dua juta rupiah per bulan selama 6 enam bulan sehingga totalnya sejumlah _unk_ 000 000 00 dua belas juta rupiah
+
+[p594]
+menimbang bahwa selanjutnya terdakwa rode arni sinaga terdakwa jefri anggara terdakwa nika zuliana terdakwa marsudi dan terdakwa wiradinata syahputra melaksanakan tugas sebagai marketing untuk menjual produk yang dijual oleh power tech sistem kerjanya yaitu para terdakwa masing masing menawarkan produk kepada satu konsumen dengan cara mendemokan produk meminta konsumen untuk mengambil kupon dan oleh saksi korban didapatkan kupon vvip selanjutnya terdakwa yang menawarkan produk menjelaskan kupon vvip yaitu saksi korban mendapatkan keseluruhan bonus yang ditawarkan terutama royalty senilai rph 000 000 00 dua juta rupiah per bulan selama 6 enam bulan sehingga totalnya sejumlah _unk_ 000 000 00 dua belas juta rupiah yang akan diberikan pada tanggal 2 juni 2019 apabila membeli satu jenis produk dengan harga yang ditentukan selanjutnya karena atas kata kata para terdakwa maka saksi korban pun membeli barang produk power tech tersebut
+
+[p595]
+menimbang bahwa terdakwa rode arni sinaga berhasil mendapatkan 3 konsumen terdakwa nika zuliana binti sadir mendapatkan 2 konsumen terdakwa wiradinata syahputra bin alm iwan nasution mendapatkan 3 konsumen terdakwa marsudi bin sumari mendapatkan 3 konsumen dan terdakwa jefri anggra bin safrudin mendapatkan 3 konsumen
+
+[p596]
+menimbang bahwa berdasarkan uraian tersebut tergambar peran para terdakwa yang melakukan penawaran kepada masing masing saksi korban untuk mendapatkan target pembelian sebagaimana diterangkan pada saat pengarahan sebelumnya oleh saksi rianita munthe dan saksi joko sugiarto meskipun pada akhirnya target tersebut tidak tercapai namun masing masing terdakwa telah mendapatkan bonus penjualan dan telah digunakan untuk kebutuhan sehari hari
+
+[p597]
+menimbang bahwa berdasarkan pertimbangan sebagaimana yang diuraikan di atas majelis hakim berkesimpulan unsur yang melakukan yang menyuruh melakukan dan yang turut serta melakukan perbuatan telah terpenuhi
+
+[p598]
+ad 4 hal perbarengan beberapa perbuatan yang harus dipandang sebagai perbuatan yang berdiri sendiri sehingga merupakan beberapa kejahatan
+
+[p599]
+menimbang bahwa pasal 65 ayat 1 kuhp mengatur mengenai gabungan beberapa tindak pidana dalam beberapa perbuatan yang berdiri sendiri pasal ini tidak mengindikasikan apakah perbuatan tersebut merupakan perbuatan yang sejenis atau perbuatan yang berbeda hanya menyatakan bahwa perbuatan perbuatan yang telah dilakukan diancam dengan pidana pokok yang sejenis pidana yang dijatuhkan nantinya hanya satu jenis pidana dengan maksimum pidana yang dapat dijatuhkan adalah sistem kumulasi dan m a k s i m u m pidana yang dapat dijatuhkan adalah pidana terberat ditambah dengan sepertiga pidana terberat
+
+[p600]
+menimbang bahwa berdasarkan berdasarkan barang bukti keterangan saksi dan keterangan terdakwa yang terungkap di persidangan diperoleh fakta bahwa pada hari jumat tanggal 17 mei 2019 saksi dian novita sari datang ke ke sleman city hall untuk berbelanja selanjutnya para terdakwa menghampiri saksi dian novita sari dan diminta untuk melakukan penilaian untuk barang barang yang dijual di stand yang namanya power tech selanjutnya saksi dian novita sari disuruh untuk memilih kupon yang disodorkan oleh terdakwa rohani sinaga
+
+[p601]
+bahwa kupon tersebut berisi cashback sebesar _unk_ 000 00 lima ratus ribu rupiah dan kartu vvip dengan kartu vvip tersebut saksi dian novita sari disuruh memilih produk yang akan menjadi bonus saksi dian novita sari memilih produk bonus berupa gelas panci dan home theater namun untuk mendapatkan cashback dan bonus barang tersebut saksi dian novita sari harus membeli satu produk power tech terdakwa juga menyampaikan karena saksi dian novita sari mendapatkan kartu vvip maka terpilih juga untuk menjadi model produk yang dijual oleh power tech fotonya akan dipajang di stand power tech dan akan mendapatkan uang sejumlah rph 000 000 00 dua juta rupiah selama 6 bulan sehingga total sejumlah _unk_ 000 000 00 dua belas juta rupiah yang akan diberikan sekaligus pada tanggal 2 juni 2019 karena penyampaian demikian saksi dian novita sari menjadi tertarik dan memilih produk juicer dengan harga rph 990 000 00 enam juta sembilan ratus sembilan puluh ribu rupiah dan sudah dikurangi cashback sebesar rp 500 000 00 lima ratus ribu rupiah ditambah dengan bonus gelas panci dan home theater
+
+[p602]
+menimbang bahwa demikian pula yang terjadi pada saksi parjiman sehingga pada hari jumat tanggal 17 mei 2019 akhirnya membeli produk mereka berupa air fryer merk becak seharga rph 990 000 00 enam juta sembilan ratus sembilan puluh ribu rupiah pada hari senin tanggal 20 mei 2019 saksi muh januri membeli produk berupa kompor listrik dengan harga rph 490 000 00 enam juta empat ratus sembilan puluh ribu pada hari rabu tanggal 22 mei 2019 saksi rukmini membeli juicer senilai rph 490 000 00 enam juta empat ratus sembilan puluh ribu rupiah pada hari minggu tanggal 26 mei 2019 saksi soniatun membeli produk power tech senilai rph 490 000 00 enam juta empat ratus sembilan puluh ribu rupiah pada hari minggu tanggal 26 mei 2019 saksi b juli wulandari membeli air fryer dan segera mentransfer uang sejumlah rph 990 000 00 enam juta sembilan ratus sembilan puluh ribu rupiah
+
+[p603]
+menimbang bahwa terdakwa rode arni sinaga berhasil mendapatkan 3 konsumen terdakwa nika zuliana binti sadir mendapatkan 2 konsumen terdakwa wiradinata syahputra bin alm iwan nasution mendapatkan 3 konsumen terdakwa marsudi bin sumari mendapatkan 3 konsumen dan terdakwa jefri anggra bin safrudin mendapatkan 3 konsumen
+
+[p604]
+menimbang bahwa perbuatan menawarkan produk power tech berupa produk alat kesehatan dan produk alat rumah tangga kepada para saksi korban yaitu saksi dian novita sari saksi parjiman saksi muh januri saksi rukmini saksi soniatun saksi b juli wulandari merupakan perbuatan terpisah dan bukan merupakan kesatuan namun cara melakukan perbuatannya sama yaitu para terdakwa menawarkan produk meminta para saksi korban mengambil undian kemudian apabila para saksi korban mendapatkan kupon vvip para terdakwa akan menjelaskan bahwa para saksi korban mendapatkan cashback sejumlah _unk_ 000 00 lima ratus ribu rupiah bonus 3 tiga barang dan bonus royalty apabila bersedia menjadi model iklan power tech dengan upah rph 000 000 00 dua juta rupiah per bulan selama 6 enam bulan sehingga jumlahnya menjadi _unk_ 000 000 00 dua belas juta rupiah yang akan diberikan sekaligus pada pengambilan gambar video oleh pihak power tech pada tanggal 2 juni 2019 namun dengan syarat para saksi korban harus membeli barang produk power tech dengan harga yang telah ditentukan
+
+[p605]
+bahwa atas penawaran tersebut para saksi korban menjadi percaya dan tertarik membeli produk power tech tersebut sehigga harus dipandang sebagai perbuatan yang berdiri sendiri yang merupakan beberapa kejahatan
+
+[p606]
+menimbang bahwa berdasarkan pertimbangan sebagaimana yang diuraikan di atas majelis hakim berkesimpulan unsur perbarengan beberapa perbuatan yang harus dipandang sebagai perbuatan yang berdiri sendiri sehingga merupakan beberapa kejahatan telah terpenuhi

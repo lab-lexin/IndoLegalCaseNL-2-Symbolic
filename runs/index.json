@@ -2,6 +2,33 @@
   "layout_version": 2,
   "retained_evidence": [
     {
+      "id": "staged-v01-hard-three-20261027",
+      "kind": "automatic_translation_only_with_source_review",
+      "path": "development/20261027-staged-v01-hard-three",
+      "review": "development/20261027-staged-v01-hard-three/review.md",
+      "scope": "Bondowoso and Bale Bandung substantive theft; Sleman 399/2019 substantive fraud/participation/concurrence",
+      "translation_system": "staged",
+      "target_schema_version": "0.2",
+      "translation_prompt_versions": {
+        "translation_references": "0.1",
+        "translation_decomposition": "0.1",
+        "translation_graph": "0.1"
+      },
+      "correction_enabled": false,
+      "stop_on_failure": false,
+      "status": "three_reference_stage_rejections_no_final_sr",
+      "completed": 0,
+      "failed": 3,
+      "model_calls": 3,
+      "reported_total_tokens": 31204,
+      "failed_packet_ids": [
+        "bondowoso_substantive",
+        "bale_bandung_substantive",
+        "sleman_399_2019_substantive"
+      ],
+      "independent_semantic_evaluation": false
+    },
+    {
       "id": "five-case-baseline",
       "kind": "automatic_translation_and_reconstruction",
       "path": "development/20261008-five-case-baseline",
@@ -27,7 +54,9 @@
       "status": "four_completed_one_failed",
       "completed": 4,
       "failed": 1,
-      "failed_packet_ids": ["wonosari_substantive"],
+      "failed_packet_ids": [
+        "wonosari_substantive"
+      ],
       "independent_semantic_evaluation": false
     },
     {
@@ -81,7 +110,53 @@
       "failed": 1,
       "first_pass_valid": 2,
       "valid_after_reference_correction": 2,
-      "failed_packet_ids": ["bondowoso_substantive"],
+      "failed_packet_ids": [
+        "bondowoso_substantive"
+      ],
+      "independent_semantic_evaluation": false
+    },
+    {
+      "id": "direct-v09-five-case-20261026",
+      "kind": "automatic_translation_only_with_source_review",
+      "path": "development/20261026-direct-v09-five-case",
+      "review": "development/20261026-direct-v09-five-case/review.md",
+      "scope": "original five substantive-element development packets",
+      "translation_system": "direct",
+      "schema_version": "0.2",
+      "translator_prompt": "0.9",
+      "correction_prompt": "0.7",
+      "correction_response_contract": "reference_edits_v1",
+      "verbalizer_prompt": null,
+      "status": "four_structurally_completed_with_meaning_errors_one_initial_cycle_rejection",
+      "completed": 4,
+      "failed": 1,
+      "first_pass_valid": 1,
+      "valid_after_reference_correction": 3,
+      "failed_packet_ids": [
+        "bale_bandung_substantive"
+      ],
+      "independent_semantic_evaluation": false
+    },
+    {
+      "id": "direct-v010-five-case-20261026",
+      "kind": "automatic_translation_only_with_source_review",
+      "path": "development/20261026-direct-v010-five-case",
+      "review": "development/20261026-direct-v010-five-case/review.md",
+      "scope": "original five substantive-element development packets",
+      "translation_system": "direct",
+      "schema_version": "0.2",
+      "translator_prompt": "0.10",
+      "correction_prompt": "0.7",
+      "correction_response_contract": "reference_edits_v1",
+      "verbalizer_prompt": null,
+      "status": "four_structurally_completed_with_meaning_errors_one_correction_cycle_rejection",
+      "completed": 4,
+      "failed": 1,
+      "first_pass_valid": 1,
+      "valid_after_reference_correction": 3,
+      "failed_packet_ids": [
+        "bale_bandung_substantive"
+      ],
       "independent_semantic_evaluation": false
     },
     {

@@ -1,0 +1,10 @@
+{
+  "valid": false,
+  "errors": [
+    {
+      "path": "$",
+      "code": "overlapping_substitutions"
+    }
+  ],
+  "meaning_assessed": false
+}

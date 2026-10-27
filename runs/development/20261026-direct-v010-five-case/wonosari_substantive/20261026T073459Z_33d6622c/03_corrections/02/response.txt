@@ -1,0 +1,32 @@
+{
+  "add_objects": {},
+  "replace_statements": [
+    {
+      "id": "s17",
+      "spo": [
+        "o_taking_event",
+        "memenuhi",
+        "o_element_2"
+      ]
+    },
+    {
+      "id": "s28",
+      "spo": [
+        "o_taking_event",
+        "memenuhi",
+        "o_element_3"
+      ]
+    },
+    {
+      "id": "s39",
+      "spo": [
+        "o_taking_event",
+        "memenuhi",
+        "o_element_4"
+      ]
+    }
+  ],
+  "replace_groups": [],
+  "add_statements": [],
+  "add_groups": []
+}

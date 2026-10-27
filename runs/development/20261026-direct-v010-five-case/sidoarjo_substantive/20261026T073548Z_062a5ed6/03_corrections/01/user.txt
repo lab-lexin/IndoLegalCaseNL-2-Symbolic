@@ -1,0 +1,325 @@
+# Selected source packet
+
+```json
+{
+  "passages": [
+    {
+      "id": "p238",
+      "text": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum"
+    },
+    {
+      "id": "p239",
+      "text": "menimbang bahwa yang dimaksud dengan unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum"
+    },
+    {
+      "id": "p240",
+      "text": "bahwa pada hari jumat tanggal 20 januari 2017 sekitar pukul 12 30 wib bertempat di masjid baiturrahman desa jati rt 03 rw 01 kec kab sidoarjo setelah selesai sholat hari jumat terdakwa melihat kotak amal yang disimpan di teras masjid dalam keadaan terbuka dan tidak terkunci pada saat itu suasana sepi sehingga timbul niat terdakwa untukmengambil uang di dalam kotak amal dan kemudian uang itu dimasukkan ke dalam saku baju yang dipakainya namun saat terdakwa memasukkan uang ke dalam saku bajunya perbuatan terdakwa tersebut diketahui takmir masjid baiturrahman dan akhirnya para takmir tersebt menggeledah baju terdakwa dan ditemukan uang tnai sebesar rp 508 000 lima ratus delapan ribu rupiah"
+    },
+    {
+      "id": "p241",
+      "text": "dengan demikian unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi"
+    }
+  ],
+  "context": []
+}
+```
+
+# Current representation (data)
+
+```json
+{
+  "objects": {
+    "o_element_2": "unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+    "o_date": "hari jumat tanggal 20 januari 2017",
+    "o_time": "sekitar pukul 12 30 wib",
+    "o_location": "masjid baiturrahman desa jati rt 03 rw 01 kec kab sidoarjo",
+    "o_event_observation": "peristiwa melihat kotak amal",
+    "o_donation_box": "kotak amal",
+    "o_box_location": "teras masjid",
+    "o_box_state": "dalam keadaan terbuka dan tidak terkunci",
+    "o_atmosphere": "suasana sepi",
+    "o_intent": "niat terdakwa untuk mengambil uang di dalam kotak amal",
+    "o_defendant": "terdakwa",
+    "o_money": "uang di dalam kotak amal",
+    "o_pocket": "saku baju yang dipakainya",
+    "o_action_taking": "perbuatan memasukkan uang ke dalam saku baju",
+    "o_discovery": "perbuatan terdakwa diketahui takmir masjid baiturrahman",
+    "o_mosque_caretakers": "takmir masjid baiturrahman",
+    "o_search": "penggeledahan baju terdakwa oleh para takmir",
+    "o_found_money": "uang tunai sebesar Rp 508.000 (lima ratus delapan ribu rupiah)"
+  },
+  "sections": [
+    {
+      "id": "section_ad_2",
+      "heading": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "statements": [
+        {
+          "id": "s1",
+          "spo": [
+            "o_event_observation",
+            "terjadi_pada_hari",
+            "o_date"
+          ]
+        },
+        {
+          "id": "s2",
+          "spo": [
+            "o_event_observation",
+            "terjadi_pada_waktu",
+            "o_time"
+          ]
+        },
+        {
+          "id": "s3",
+          "spo": [
+            "o_event_observation",
+            "terjadi_di",
+            "o_location"
+          ]
+        },
+        {
+          "id": "s4",
+          "spo": [
+            "o_event_observation",
+            "dilakukan_setelah_selesai",
+            "sholat hari jumat"
+          ]
+        },
+        {
+          "id": "s5",
+          "spo": [
+            "o_event_observation",
+            "dilakukan_oleh",
+            "o_defendant"
+          ]
+        },
+        {
+          "id": "s6",
+          "spo": [
+            "o_event_observation",
+            "objek_yang_dilihat",
+            "o_donation_box"
+          ]
+        },
+        {
+          "id": "s7",
+          "spo": [
+            "o_donation_box",
+            "disimpan_di",
+            "o_box_location"
+          ]
+        },
+        {
+          "id": "s8",
+          "spo": [
+            "o_donation_box",
+            "berada_dalam_keadaan",
+            "o_box_state"
+          ]
+        },
+        {
+          "id": "s9",
+          "spo": [
+            "o_event_observation",
+            "terjadi_ketika",
+            "o_atmosphere"
+          ]
+        },
+        {
+          "id": "s10",
+          "spo": [
+            "o_atmosphere",
+            "menyebabkan_timbulnya",
+            "o_intent"
+          ]
+        },
+        {
+          "id": "s11",
+          "spo": [
+            "o_intent",
+            "dimiliki_oleh",
+            "o_defendant"
+          ]
+        },
+        {
+          "id": "s12",
+          "spo": [
+            "o_action_taking",
+            "dilakukan_oleh",
+            "o_defendant"
+          ]
+        },
+        {
+          "id": "s13",
+          "spo": [
+            "o_action_taking",
+            "barang_yang_dimasukkan",
+            "o_money"
+          ]
+        },
+        {
+          "id": "s14",
+          "spo": [
+            "o_action_taking",
+            "tujuan_tempat_masuk",
+            "o_pocket"
+          ]
+        },
+        {
+          "id": "s15",
+          "spo": [
+            "o_discovery",
+            "terhadap",
+            "o_action_taking"
+          ]
+        },
+        {
+          "id": "s16",
+          "spo": [
+            "o_discovery",
+            "diketahui_oleh",
+            "o_mosque_caretakers"
+          ]
+        },
+        {
+          "id": "s17",
+          "spo": [
+            "o_search",
+            "dilakukan_oleh",
+            "o_mosque_caretakers"
+          ]
+        },
+        {
+          "id": "s18",
+          "spo": [
+            "o_search",
+            "terhadap",
+            "o_defendant"
+          ]
+        },
+        {
+          "id": "s19",
+          "spo": [
+            "o_search",
+            "menemukan",
+            "o_found_money"
+          ]
+        },
+        {
+          "id": "s20",
+          "spo": [
+            "o_element_2",
+            "telah_terpenuhi",
+            null
+          ]
+        }
+      ],
+      "groups": []
+    }
+  ]
+}
+```
+
+# Declared IDs and editable records
+
+```json
+{
+  "schema_version": "0.2",
+  "objects": {
+    "o_element_2": "unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+    "o_date": "hari jumat tanggal 20 januari 2017",
+    "o_time": "sekitar pukul 12 30 wib",
+    "o_location": "masjid baiturrahman desa jati rt 03 rw 01 kec kab sidoarjo",
+    "o_event_observation": "peristiwa melihat kotak amal",
+    "o_donation_box": "kotak amal",
+    "o_box_location": "teras masjid",
+    "o_box_state": "dalam keadaan terbuka dan tidak terkunci",
+    "o_atmosphere": "suasana sepi",
+    "o_intent": "niat terdakwa untuk mengambil uang di dalam kotak amal",
+    "o_defendant": "terdakwa",
+    "o_money": "uang di dalam kotak amal",
+    "o_pocket": "saku baju yang dipakainya",
+    "o_action_taking": "perbuatan memasukkan uang ke dalam saku baju",
+    "o_discovery": "perbuatan terdakwa diketahui takmir masjid baiturrahman",
+    "o_mosque_caretakers": "takmir masjid baiturrahman",
+    "o_search": "penggeledahan baju terdakwa oleh para takmir",
+    "o_found_money": "uang tunai sebesar Rp 508.000 (lima ratus delapan ribu rupiah)"
+  },
+  "statement_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20"
+  ],
+  "group_ids": [],
+  "editable_statement_or_group_ids": [
+    "s4"
+  ],
+  "editable_statement_ids": [
+    "s4"
+  ],
+  "editable_group_ids": [],
+  "allowed_addition_section_ids": [
+    "section_ad_2"
+  ],
+  "sections": [
+    {
+      "id": "section_ad_2",
+      "heading": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "statement_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s16",
+        "s17",
+        "s18",
+        "s19",
+        "s20"
+      ],
+      "group_ids": []
+    }
+  ]
+}
+```
+
+# Local validation errors
+
+```json
+[
+  {
+    "path": "$.sections[0].statements[3].spo[2]",
+    "code": "undeclared_reference",
+    "record_id": "s4",
+    "reference": "sholat hari jumat",
+    "expected": "declared_id"
+  }
+]
+```

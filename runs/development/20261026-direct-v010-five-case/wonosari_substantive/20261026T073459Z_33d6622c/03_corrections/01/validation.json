@@ -1,0 +1,34 @@
+{
+  "valid": false,
+  "schema_version": "0.2",
+  "errors": [
+    {
+      "path": "$.sections[0].statements[16].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s17",
+      "reference": "telah_terpenuhi_secara_sah_dan_meyakinkan_menurut_hukum",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[1].statements[8].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s28",
+      "reference": "telah_terpenuhi_dan_terbukti",
+      "expected": "declared_id"
+    },
+    {
+      "path": "$.sections[2].statements[8].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s39",
+      "reference": "telah_terpenuhi_dan_terbukti",
+      "expected": "declared_id"
+    }
+  ],
+  "counts": {
+    "objects": 19,
+    "statements": 41,
+    "groups": 3,
+    "sections": 3
+  },
+  "meaning_assessed": false
+}

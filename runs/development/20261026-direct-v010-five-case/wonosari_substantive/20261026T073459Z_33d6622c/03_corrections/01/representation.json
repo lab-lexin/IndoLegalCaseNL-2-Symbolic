@@ -1,0 +1,409 @@
+{
+  "objects": {
+    "o_element_2": "unsur mengambil sesuatu barang",
+    "o_mvt": "Memorie van Toelichting (MvT) KUHP",
+    "o_taking_concept": "arti mengambil",
+    "o_goods_concept": "barang (konsep)",
+    "o_witness_accounts": "keterangan saksi-saksi",
+    "o_defendant_account": "keterangan terdakwa",
+    "o_taking_event": "pengambilan 1 satu unit handphone merk oppo seri 5 warna putih silver dengan nomor imei 865804023214058 oleh terdakwa",
+    "o_time": "hari selasa tanggal 11 oktober 2016 sekira pukul 11 00 wib",
+    "o_hp": "1 satu unit handphone merk oppo seri 5 warna putih silver dengan nomor imei 865804023214058",
+    "o_defendant": "terdakwa",
+    "o_house": "rumah sdr medi widodo",
+    "o_medi": "sdr medi widodo",
+    "o_address": "dusun ngasem desa tepus kecamatan tepus kabupaten gunungkidul",
+    "o_court": "majelis hakim",
+    "o_element_3": "unsur seluruhnya atau sebagian milik orang lain",
+    "o_evidence": "barang bukti",
+    "o_element_4": "unsur dengan maksud untuk dimiliki secara melawan hukum",
+    "o_sale": "penjualan handphone kepada orang lain",
+    "o_price": "rp 1 200 000 00 (satu juta dua ratus ribu rupiah)"
+  },
+  "sections": [
+    {
+      "id": "section_ad_2",
+      "heading": "ad 2 unsur mengambil sesuatu barang",
+      "statements": [
+        {
+          "id": "s1",
+          "spo": [
+            "o_taking_concept",
+            "dijelaskan_dalam",
+            "o_mvt"
+          ]
+        },
+        {
+          "id": "s2",
+          "spo": [
+            "o_taking_concept",
+            "berarti",
+            null
+          ]
+        },
+        {
+          "id": "s3",
+          "spo": [
+            "o_taking_concept",
+            "berarti_juga",
+            null
+          ]
+        },
+        {
+          "id": "s4",
+          "spo": [
+            "s3",
+            "mengakibatkan",
+            null
+          ]
+        },
+        {
+          "id": "s5",
+          "spo": [
+            "o_goods_concept",
+            "mencakup",
+            null
+          ]
+        },
+        {
+          "id": "s6",
+          "spo": [
+            "o_goods_concept",
+            "mencakup_yang",
+            null
+          ]
+        },
+        {
+          "id": "s7",
+          "spo": [
+            "o_goods_concept",
+            "mencakup_yang",
+            null
+          ]
+        },
+        {
+          "id": "s8",
+          "spo": [
+            "o_witness_accounts",
+            "berhubungan_dan_bersesuaian_dengan",
+            "o_defendant_account"
+          ]
+        },
+        {
+          "id": "s9",
+          "spo": [
+            "o_taking_event",
+            "dilakukan_pada_waktu",
+            "o_time"
+          ]
+        },
+        {
+          "id": "s10",
+          "spo": [
+            "o_taking_event",
+            "dilakukan_oleh",
+            "o_defendant"
+          ]
+        },
+        {
+          "id": "s11",
+          "spo": [
+            "o_taking_event",
+            "barang_yang_diambil",
+            "o_hp"
+          ]
+        },
+        {
+          "id": "s12",
+          "spo": [
+            "o_taking_event",
+            "dari",
+            "o_house"
+          ]
+        },
+        {
+          "id": "s13",
+          "spo": [
+            "o_house",
+            "milik",
+            "o_medi"
+          ]
+        },
+        {
+          "id": "s14",
+          "spo": [
+            "o_house",
+            "beralamat_di",
+            "o_address"
+          ]
+        },
+        {
+          "id": "s15",
+          "spo": [
+            "g_taking_facts",
+            "berdasarkan",
+            "o_witness_accounts"
+          ]
+        },
+        {
+          "id": "s16",
+          "spo": [
+            "g_taking_facts",
+            "berdasarkan",
+            "o_defendant_account"
+          ]
+        },
+        {
+          "id": "s17",
+          "spo": [
+            "o_taking_event",
+            "o_element_2",
+            "telah_terpenuhi_secara_sah_dan_meyakinkan_menurut_hukum"
+          ]
+        },
+        {
+          "id": "s18",
+          "spo": [
+            "o_taking_event",
+            "dinyatakan_oleh",
+            "o_court"
+          ]
+        },
+        {
+          "id": "s19",
+          "spo": [
+            "o_taking_event",
+            "berdasarkan",
+            "g_taking_facts"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "g_taking_facts",
+          "operator": "AND",
+          "members": [
+            "s9",
+            "s10",
+            "s11",
+            "s12",
+            "s13",
+            "s14"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section_ad_3",
+      "heading": "ad 3 seluruhnya atau sebagian milik orang lain",
+      "statements": [
+        {
+          "id": "s20",
+          "spo": [
+            "o_witness_accounts",
+            "berhubungan_dan_bersesuaian_dengan",
+            "o_defendant_account"
+          ]
+        },
+        {
+          "id": "s21",
+          "spo": [
+            "o_witness_accounts",
+            "berhubungan_dengan",
+            "o_evidence"
+          ]
+        },
+        {
+          "id": "s22",
+          "spo": [
+            "o_hp",
+            "diambil_oleh",
+            "o_defendant"
+          ]
+        },
+        {
+          "id": "s23",
+          "spo": [
+            "o_hp",
+            "dari",
+            "o_house"
+          ]
+        },
+        {
+          "id": "s24",
+          "spo": [
+            "o_hp",
+            "seluruhnya_milik",
+            "o_medi"
+          ]
+        },
+        {
+          "id": "s25",
+          "spo": [
+            "g_ownership_facts",
+            "berdasarkan",
+            "o_witness_accounts"
+          ]
+        },
+        {
+          "id": "s26",
+          "spo": [
+            "g_ownership_facts",
+            "berdasarkan",
+            "o_defendant_account"
+          ]
+        },
+        {
+          "id": "s27",
+          "spo": [
+            "g_ownership_facts",
+            "berdasarkan",
+            "o_evidence"
+          ]
+        },
+        {
+          "id": "s28",
+          "spo": [
+            "o_taking_event",
+            "o_element_3",
+            "telah_terpenuhi_dan_terbukti"
+          ]
+        },
+        {
+          "id": "s29",
+          "spo": [
+            "o_taking_event",
+            "dinyatakan_oleh",
+            "o_court"
+          ]
+        },
+        {
+          "id": "s30",
+          "spo": [
+            "o_taking_event",
+            "berdasarkan",
+            "g_ownership_facts"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "g_ownership_facts",
+          "operator": "AND",
+          "members": [
+            "s22",
+            "s23",
+            "s24"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section_ad_4",
+      "heading": "ad 4 dengan maksud untuk dimiliki secara melawan hukum",
+      "statements": [
+        {
+          "id": "s31",
+          "spo": [
+            "o_witness_accounts",
+            "berhubungan_dan_bersesuaian_dengan",
+            "o_defendant_account"
+          ]
+        },
+        {
+          "id": "s32",
+          "spo": [
+            "o_defendant",
+            "tanpa_mendapatkan_izin_dari",
+            "o_medi"
+          ]
+        },
+        {
+          "id": "s33",
+          "spo": [
+            "o_defendant",
+            "mengambil",
+            "o_hp"
+          ]
+        },
+        {
+          "id": "s34",
+          "spo": [
+            "o_sale",
+            "dilakukan_oleh",
+            "o_defendant"
+          ]
+        },
+        {
+          "id": "s35",
+          "spo": [
+            "o_sale",
+            "barang_yang_dijual",
+            "o_hp"
+          ]
+        },
+        {
+          "id": "s36",
+          "spo": [
+            "o_sale",
+            "seharga",
+            "o_price"
+          ]
+        },
+        {
+          "id": "s37",
+          "spo": [
+            "g_unlawful_facts",
+            "berdasarkan",
+            "o_witness_accounts"
+          ]
+        },
+        {
+          "id": "s38",
+          "spo": [
+            "g_unlawful_facts",
+            "berdasarkan",
+            "o_defendant_account"
+          ]
+        },
+        {
+          "id": "s39",
+          "spo": [
+            "o_taking_event",
+            "o_element_4",
+            "telah_terpenuhi_dan_terbukti"
+          ]
+        },
+        {
+          "id": "s40",
+          "spo": [
+            "o_taking_event",
+            "dinyatakan_oleh",
+            "o_court"
+          ]
+        },
+        {
+          "id": "s41",
+          "spo": [
+            "o_taking_event",
+            "berdasarkan",
+            "g_unlawful_facts"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "g_unlawful_facts",
+          "operator": "AND",
+          "members": [
+            "s32",
+            "s33",
+            "s34",
+            "s35",
+            "s36"
+          ]
+        }
+      ]
+    }
+  ]
+}

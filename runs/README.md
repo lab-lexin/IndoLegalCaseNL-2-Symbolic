@@ -4,7 +4,56 @@ Runs are organized by experiment and packet. Inside each timestamped run, number
 folders follow the pipeline. The folder layout is defined deterministically by the
 pipeline's path helper. Read `run.json` for status and `05_final` for available results.
 
-The latest [direct-refactor verification](development/20261025-direct-refactor-five-case/verification.md)
+Artifact layout v3 adds staged translation subdirectories without moving older outputs:
+
+```text
+02_translation/
+  input.json                original IDs/text projection
+  01_references/
+    input.json / system.txt / user.txt / prompt.txt / request.json
+    response.txt / output.json / validation.json / metadata.json
+    resolved.json           shared objects and complete resolved passages/context
+    replacements.json       exact original-coordinate substitutions
+  02_decomposition/
+    input.json / system.txt / user.txt / prompt.txt / request.json
+    response.txt / output.json / validation.json / metadata.json
+    source_links.json       unit coordinates and section membership
+    tree.json               nested view derived from checked parent links
+  03_graph/
+    input.json / system.txt / user.txt / prompt.txt / request.json
+    response.txt / output.json / validation.json / metadata.json
+    mappings.json           initial unit-to-record and occurrence-to-object mappings
+  representation.json       assembled initial SR
+  validation.json           shared final-SR structural checks
+```
+
+Files appear only when their stage reaches that boundary. `run.json` records failed
+and unrun translation stages; it does not fabricate downstream outputs. Correction
+is disabled initially for staged. If explicitly enabled, the existing final-SR repairs
+use `03_corrections/`; intermediate repair is not implemented. Batch summaries retain
+unstarted packet IDs when `--stop-on-failure` halts the batch.
+
+The first [staged v0.1 attempt](development/20261027-staged-v01-hard-three/review.md)
+ran Bondowoso, Bale Bandung and Sleman. All failed reference validation before any
+resolved handoff, decomposition, graph or final SR. Three normal requests used 31,204
+tokens. The review compares the retained direct baselines and records overlaps,
+nonexistent occurrences, substring anchoring and meaning risks. No fixes, reruns,
+automated tests, correction, reconstruction or independent judge were performed.
+
+The latest [direct v0.10 source review](development/20261026-direct-v010-five-case/review.md)
+records four structural completions and Bale Bandung's correction-created cycle.
+Only Sukoharjo was first-pass valid. Some role/item links improved, but accepted repairs
+introduced false self-relations and erased definition targets. Ten calls/attempts
+reported 103,891 tokens. No reruns, fixes, reconstruction, judge or test suite were run.
+
+The preceding [direct v0.9 source review](development/20261026-direct-v09-five-case/review.md)
+records four structurally accepted SRs and Bale Bandung's rejected initial reference
+cycle. One case was first-pass valid and three required correction. All eight calls
+completed, totaling 77,737 reported tokens. Source inspection found definition loss,
+incorrect roles and missing links in accepted outputs. No reconstruction or test suite
+was run. This is development evidence, not an independent semantic-quality result.
+
+The preceding [direct-refactor verification](development/20261025-direct-refactor-five-case/verification.md)
 ran the original five substantive cases in translation-only mode. Four saved valid
 final SRs; Bondowoso was rejected for a cycle detected after reference correction.
 All eight model calls completed without transport errors and normalized usage was

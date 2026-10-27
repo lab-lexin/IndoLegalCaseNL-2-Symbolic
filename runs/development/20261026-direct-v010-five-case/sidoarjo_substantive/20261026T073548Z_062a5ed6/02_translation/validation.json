@@ -1,0 +1,20 @@
+{
+  "valid": false,
+  "schema_version": "0.2",
+  "errors": [
+    {
+      "path": "$.sections[0].statements[3].spo[2]",
+      "code": "undeclared_reference",
+      "record_id": "s4",
+      "reference": "sholat hari jumat",
+      "expected": "declared_id"
+    }
+  ],
+  "counts": {
+    "objects": 18,
+    "statements": 20,
+    "groups": 0,
+    "sections": 1
+  },
+  "meaning_assessed": false
+}

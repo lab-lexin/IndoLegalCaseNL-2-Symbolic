@@ -1,0 +1,18 @@
+{
+  "add_objects": {
+    "o_melawan_hukum": "secara melawan hukum"
+  },
+  "replace_statements": [
+    {
+      "id": "s39",
+      "spo": [
+        "o_defendant",
+        "mengambil_secara",
+        "o_melawan_hukum"
+      ]
+    }
+  ],
+  "replace_groups": [],
+  "add_statements": [],
+  "add_groups": []
+}

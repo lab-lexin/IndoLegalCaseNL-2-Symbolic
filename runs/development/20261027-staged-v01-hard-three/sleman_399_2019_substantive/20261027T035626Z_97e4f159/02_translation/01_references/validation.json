@@ -1,0 +1,10 @@
+{
+  "valid": false,
+  "errors": [
+    {
+      "path": "$.resolutions[74]",
+      "code": "source_quote_not_found"
+    }
+  ],
+  "meaning_assessed": false
+}

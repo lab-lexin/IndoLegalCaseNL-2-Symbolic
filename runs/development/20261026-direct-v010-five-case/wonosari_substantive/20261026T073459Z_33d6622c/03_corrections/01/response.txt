@@ -1,0 +1,128 @@
+{
+  "add_objects": {},
+  "replace_statements": [
+    {
+      "id": "s2",
+      "spo": [
+        "o_taking_concept",
+        "berarti",
+        null
+      ]
+    },
+    {
+      "id": "s3",
+      "spo": [
+        "o_taking_concept",
+        "berarti_juga",
+        null
+      ]
+    },
+    {
+      "id": "s4",
+      "spo": [
+        "s3",
+        "mengakibatkan",
+        null
+      ]
+    },
+    {
+      "id": "s5",
+      "spo": [
+        "o_goods_concept",
+        "mencakup",
+        null
+      ]
+    },
+    {
+      "id": "s6",
+      "spo": [
+        "o_goods_concept",
+        "mencakup_yang",
+        null
+      ]
+    },
+    {
+      "id": "s7",
+      "spo": [
+        "o_goods_concept",
+        "mencakup_yang",
+        null
+      ]
+    },
+    {
+      "id": "s17",
+      "spo": [
+        "o_taking_event",
+        "o_element_2",
+        "telah_terpenuhi_secara_sah_dan_meyakinkan_menurut_hukum"
+      ]
+    },
+    {
+      "id": "s18",
+      "spo": [
+        "o_taking_event",
+        "dinyatakan_oleh",
+        "o_court"
+      ]
+    },
+    {
+      "id": "s19",
+      "spo": [
+        "o_taking_event",
+        "berdasarkan",
+        "g_taking_facts"
+      ]
+    },
+    {
+      "id": "s28",
+      "spo": [
+        "o_taking_event",
+        "o_element_3",
+        "telah_terpenuhi_dan_terbukti"
+      ]
+    },
+    {
+      "id": "s29",
+      "spo": [
+        "o_taking_event",
+        "dinyatakan_oleh",
+        "o_court"
+      ]
+    },
+    {
+      "id": "s30",
+      "spo": [
+        "o_taking_event",
+        "berdasarkan",
+        "g_ownership_facts"
+      ]
+    },
+    {
+      "id": "s39",
+      "spo": [
+        "o_taking_event",
+        "o_element_4",
+        "telah_terpenuhi_dan_terbukti"
+      ]
+    },
+    {
+      "id": "s40",
+      "spo": [
+        "o_taking_event",
+        "dinyatakan_oleh",
+        "o_court"
+      ]
+    },
+    {
+      "id": "s41",
+      "spo": [
+        "o_taking_event",
+        "berdasarkan",
+        "g_unlawful_facts"
+      ]
+    }
+  ],
+  "replace_groups": [],
+  "add_statements": [],
+  "add_groups": []
+}

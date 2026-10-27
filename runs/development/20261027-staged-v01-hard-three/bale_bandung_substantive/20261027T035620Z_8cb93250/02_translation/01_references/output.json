@@ -1,0 +1,278 @@
+{
+  "objects": {
+    "o_unsur_2": "unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+    "o_fakta_dipersidangan": "fakta dipersidangan",
+    "o_keterangan_saksi": "keterangan para saksi",
+    "o_keterangan_terdakwa": "keterangan terdakwa",
+    "o_barang_bukti": "barang bukti yang ada",
+    "o_hari_kejadian": "hari rabu tanggal 19 juli 2017 sekira jam 07 30 wib",
+    "o_tempat_kejadian": "komplek cibaligo permai nomor 105 rt 04 rw 10 desa ciranjang kecamatan parongpong kabupaten bandung barat",
+    "o_terdakwa": "terdakwa",
+    "o_uang_roni": "uang sebesar rp 6 000 000 00 enam juta rupiah",
+    "o_dompet": "dompet milik saksi roni syahroni",
+    "o_roni": "saksi roni syahroni",
+    "o_uang_dini": "uang sebesar rp 1 000 000 00 satu juta rupiah",
+    "o_tas": "tas milik saksi dini hariyani",
+    "o_dini": "saksi dini hariyani, istri dari saksi roni syahroni",
+    "o_majelis": "majelis hakim",
+    "o_unsur_ini_p115a": "unsur ini dalam pertimbangan majelis hakim",
+    "o_unsur_3": "unsur dengan maksud untuk dimiliki secara melawan hukum",
+    "o_tempat_kejadian_p116": "kompiek cibaligo permai nomor 105 rt 04 rw 10 desa cihanjuang kecamatan parongpong kabupaten bandung barat",
+    "o_unsur_ini_p116": "unsur ini"
+  },
+  "resolutions": [
+    {
+      "passage_id": "p113",
+      "source_text": "unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_unsur_2"
+    },
+    {
+      "passage_id": "p114",
+      "source_text": "fakta dipersidangan",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_fakta_dipersidangan"
+    },
+    {
+      "passage_id": "p114",
+      "source_text": "keterangan para saksi",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_keterangan_saksi"
+    },
+    {
+      "passage_id": "p114",
+      "source_text": "keterangan terdakwa",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_keterangan_terdakwa"
+    },
+    {
+      "passage_id": "p114",
+      "source_text": "barang bukti yang ada",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_barang_bukti"
+    },
+    {
+      "passage_id": "p114",
+      "source_text": "hari rabu tanggal 19 juli 2017 sekira jam 07 30 wib",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_hari_kejadian"
+    },
+    {
+      "passage_id": "p114",
+      "source_text": "komplek cibaligo permai nomor 105 rt 04 rw 10 desa ciranjang kecamatan parongpong kabupaten bandung barat",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_tempat_kejadian"
+    },
+    {
+      "passage_id": "p114",
+      "source_text": "terdakwa",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_terdakwa"
+    },
+    {
+      "passage_id": "p114",
+      "source_text": "uang sebesar rp 6 000 000 00 enam juta rupiah",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_uang_roni"
+    },
+    {
+      "passage_id": "p114",
+      "source_text": "dompet",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_dompet"
+    },
+    {
+      "passage_id": "p114",
+      "source_text": "saksi roni syahroni",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_roni"
+    },
+    {
+      "passage_id": "p114",
+      "source_text": "uang sebesar rp 1 000 000 00 satu juta rupiah",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_uang_dini"
+    },
+    {
+      "passage_id": "p114",
+      "source_text": "tas",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_tas"
+    },
+    {
+      "passage_id": "p114",
+      "source_text": "saksi dini hariyani",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_dini"
+    },
+    {
+      "passage_id": "p114",
+      "source_text": "saksi roni syahroni",
+      "occurrence": 2,
+      "operation": "replace_mention",
+      "referent_id": "o_roni"
+    },
+    {
+      "passage_id": "p115a",
+      "source_text": "majelis hakim",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_majelis"
+    },
+    {
+      "passage_id": "p115a",
+      "source_text": "unsur ini",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_unsur_ini_p115a"
+    },
+    {
+      "passage_id": "p115b",
+      "source_text": "unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_unsur_3"
+    },
+    {
+      "passage_id": "p116",
+      "source_text": "fakta dipersidangan",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_fakta_dipersidangan"
+    },
+    {
+      "passage_id": "p116",
+      "source_text": "keterangan para saksi",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_keterangan_saksi"
+    },
+    {
+      "passage_id": "p116",
+      "source_text": "keterangan terdakwa",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_keterangan_terdakwa"
+    },
+    {
+      "passage_id": "p116",
+      "source_text": "barang bukti yang ada",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_barang_bukti"
+    },
+    {
+      "passage_id": "p116",
+      "source_text": "hari rabu tanggal 19 juli 2017 sekira jam 07 30 wib",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_hari_kejadian"
+    },
+    {
+      "passage_id": "p116",
+      "source_text": "kompiek cibaligo permai nomor 105 rt 04 rw 10 desa cihanjuang kecamatan parongpong kabupaten bandung barat",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_tempat_kejadian_p116"
+    },
+    {
+      "passage_id": "p116",
+      "source_text": "terdakwa",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_terdakwa"
+    },
+    {
+      "passage_id": "p116",
+      "source_text": "uang sebesar rp 6 000 000 00 enam juta rupiah",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_uang_roni"
+    },
+    {
+      "passage_id": "p116",
+      "source_text": "dompet",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_dompet"
+    },
+    {
+      "passage_id": "p116",
+      "source_text": "saksi roni syahroni",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_roni"
+    },
+    {
+      "passage_id": "p116",
+      "source_text": "uang sebesar rp 1 000 000 00 satu juta rupiah",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_uang_dini"
+    },
+    {
+      "passage_id": "p116",
+      "source_text": "tas",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_tas"
+    },
+    {
+      "passage_id": "p116",
+      "source_text": "saksi dini hariyani",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_dini"
+    },
+    {
+      "passage_id": "p116",
+      "source_text": "saksi roni syahroni",
+      "occurrence": 2,
+      "operation": "replace_mention",
+      "referent_id": "o_roni"
+    },
+    {
+      "passage_id": "p116",
+      "source_text": "saksi dini hariyani",
+      "occurrence": 2,
+      "operation": "replace_mention",
+      "referent_id": "o_dini"
+    },
+    {
+      "passage_id": "p116",
+      "source_text": "saksi roni syahroni",
+      "occurrence": 3,
+      "operation": "replace_mention",
+      "referent_id": "o_roni"
+    },
+    {
+      "passage_id": "p116",
+      "source_text": "saksi dini hariyani",
+      "occurrence": 3,
+      "operation": "replace_mention",
+      "referent_id": "o_dini"
+    },
+    {
+      "passage_id": "p116",
+      "source_text": "unsur ini",
+      "occurrence": 1,
+      "operation": "replace_mention",
+      "referent_id": "o_unsur_ini_p116"
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,244 @@
+{
+  "bondowoso_substantive": {
+    "object_count": 11,
+    "resolution_count": 83,
+    "invalid_anchors": [],
+    "overlaps": [
+      {
+        "passage_id": "p221",
+        "left": {
+          "index": 17,
+          "start": 113,
+          "end": 124,
+          "passage_id": "p221",
+          "source_text": "buah kelapa",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_kelapa"
+        },
+        "right": {
+          "index": 19,
+          "start": 113,
+          "end": 117,
+          "passage_id": "p221",
+          "source_text": "buah",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_kelapa"
+        }
+      },
+      {
+        "passage_id": "p221",
+        "left": {
+          "index": 21,
+          "start": 223,
+          "end": 243,
+          "passage_id": "p221",
+          "source_text": "buah buah kelapa itu",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_kelapa"
+        },
+        "right": {
+          "index": 23,
+          "start": 228,
+          "end": 239,
+          "passage_id": "p221",
+          "source_text": "buah kelapa",
+          "occurrence": 2,
+          "operation": "replace_mention",
+          "referent_id": "o_kelapa"
+        }
+      },
+      {
+        "passage_id": "p233",
+        "left": {
+          "index": 64,
+          "start": 401,
+          "end": 420,
+          "passage_id": "p233",
+          "source_text": "achmad ali terdakwa",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_terdakwa"
+        },
+        "right": {
+          "index": 65,
+          "start": 412,
+          "end": 420,
+          "passage_id": "p233",
+          "source_text": "terdakwa",
+          "occurrence": 2,
+          "operation": "replace_mention",
+          "referent_id": "o_terdakwa"
+        }
+      }
+    ],
+    "embedded_word_matches": [
+      {
+        "index": 20,
+        "passage_id": "p221",
+        "source_text": "pohon",
+        "occurrence": 1,
+        "operation": "replace_mention",
+        "referent_id": "o_pohon_kelapa",
+        "context": "erdakwa mengambil buah kelapa dari [pohon]nya kemudian menjatuhkan buah dari "
+      },
+      {
+        "index": 44,
+        "passage_id": "p229",
+        "source_text": "ia",
+        "occurrence": 1,
+        "operation": "replace_mention",
+        "referent_id": "o_terdakwa",
+        "context": "rangan saksi moh samsud dan jana al[ia]s b samsud buah kelapa yang diambil"
+      },
+      {
+        "index": 56,
+        "passage_id": "p231",
+        "source_text": "pohon kelapa",
+        "occurrence": 1,
+        "operation": "replace_mention",
+        "referent_id": "o_pohon_kelapa",
+        "context": "t dijual pada tahun 1995 telah ada [pohon kelapa]nya sebagian tapi masih kecil dihub"
+      }
+    ],
+    "issues": [],
+    "resolved_output_saved": false,
+    "meaning_assessed": false
+  },
+  "bale_bandung_substantive": {
+    "object_count": 19,
+    "resolution_count": 36,
+    "invalid_anchors": [
+      {
+        "index": 34,
+        "passage_id": "p116",
+        "source_text": "saksi dini hariyani",
+        "occurrence": 3,
+        "operation": "replace_mention",
+        "referent_id": "o_dini",
+        "actual_exact_occurrences": 2
+      }
+    ],
+    "overlaps": [
+      {
+        "passage_id": "p114",
+        "left": {
+          "index": 3,
+          "start": 87,
+          "end": 106,
+          "passage_id": "p114",
+          "source_text": "keterangan terdakwa",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_keterangan_terdakwa"
+        },
+        "right": {
+          "index": 7,
+          "start": 98,
+          "end": 106,
+          "passage_id": "p114",
+          "source_text": "terdakwa",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_terdakwa"
+        }
+      },
+      {
+        "passage_id": "p116",
+        "left": {
+          "index": 20,
+          "start": 87,
+          "end": 106,
+          "passage_id": "p116",
+          "source_text": "keterangan terdakwa",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_keterangan_terdakwa"
+        },
+        "right": {
+          "index": 24,
+          "start": 98,
+          "end": 106,
+          "passage_id": "p116",
+          "source_text": "terdakwa",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_terdakwa"
+        }
+      }
+    ],
+    "embedded_word_matches": [],
+    "issues": [],
+    "resolved_output_saved": false,
+    "meaning_assessed": false
+  },
+  "sleman_399_2019_substantive": {
+    "object_count": 16,
+    "resolution_count": 99,
+    "invalid_anchors": [
+      {
+        "index": 74,
+        "passage_id": "p601",
+        "source_text": "saksi dian novita sari",
+        "occurrence": 6,
+        "operation": "replace_mention",
+        "referent_id": "o_saksi_dian_novita_sari",
+        "actual_exact_occurrences": 5
+      }
+    ],
+    "overlaps": [
+      {
+        "passage_id": "p573",
+        "left": {
+          "index": 11,
+          "start": 135,
+          "end": 156,
+          "passage_id": "p573",
+          "source_text": "perusahaan power tech",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_perusahaan_power_tech"
+        },
+        "right": {
+          "index": 13,
+          "start": 146,
+          "end": 156,
+          "passage_id": "p573",
+          "source_text": "power tech",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_perusahaan_power_tech"
+        }
+      },
+      {
+        "passage_id": "p594",
+        "left": {
+          "index": 40,
+          "start": 28,
+          "end": 53,
+          "passage_id": "p594",
+          "source_text": "terdakwa rode arni sinaga",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_terdakwa_rode_arni_sinaga"
+        },
+        "right": {
+          "index": 47,
+          "start": 28,
+          "end": 36,
+          "passage_id": "p594",
+          "source_text": "terdakwa",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_terdakwa"
+        }
+      }
+    ],
+    "embedded_word_matches": [],
+    "issues": [],
+    "resolved_output_saved": false,
+    "meaning_assessed": false
+  }
+}

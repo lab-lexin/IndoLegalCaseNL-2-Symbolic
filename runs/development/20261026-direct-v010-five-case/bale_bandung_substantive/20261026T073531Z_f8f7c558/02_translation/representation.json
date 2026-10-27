@@ -1,0 +1,332 @@
+{
+  "objects": {
+    "o_element_2": "unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+    "o_trial_facts": "fakta dipersidangan",
+    "o_witness_testimony": "keterangan para saksi",
+    "o_defendant_testimony": "keterangan terdakwa",
+    "o_evidence": "barang bukti yang ada",
+    "o_time": "hari rabu tanggal 19 juli 2017 sekira jam 07 30 wib",
+    "o_location": "komplek cibaligo permai nomor 105 rt 04 rw 10 desa ciranjang kecamatan parongpong kabupaten bandung barat",
+    "o_defendant": "terdakwa",
+    "o_taking": "pengambilan uang",
+    "o_money_roni": "uang sebesar rp 6 000 000 00 enam juta rupiah",
+    "o_wallet_roni": "dompet milik saksi roni syahroni",
+    "o_roni": "saksi roni syahroni",
+    "o_money_dini": "uang sebesar rp 1 000 000 00 satu juta rupiah",
+    "o_bag_dini": "tas milik saksi dini hariyani",
+    "o_dini": "saksi dini hariyani",
+    "o_court": "majelis hakim",
+    "o_element_3": "unsur dengan maksud untuk dimiliki secara melawan hukum",
+    "o_taking_2": "pengambilan uang (unsur 3)"
+  },
+  "sections": [
+    {
+      "id": "section_ad_2",
+      "heading": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+      "statements": [
+        {
+          "id": "s1",
+          "spo": [
+            "g_facts",
+            "mengungkapkan",
+            "o_taking"
+          ]
+        },
+        {
+          "id": "s2",
+          "spo": [
+            "o_taking",
+            "pada_waktu",
+            "o_time"
+          ]
+        },
+        {
+          "id": "s3",
+          "spo": [
+            "o_taking",
+            "bertempat_di",
+            "o_location"
+          ]
+        },
+        {
+          "id": "s4",
+          "spo": [
+            "o_taking",
+            "dilakukan_oleh",
+            "o_defendant"
+          ]
+        },
+        {
+          "id": "s5",
+          "spo": [
+            "o_taking",
+            "barang_yang_diambil",
+            "o_money_roni"
+          ]
+        },
+        {
+          "id": "s6",
+          "spo": [
+            "o_money_roni",
+            "disimpan_dalam",
+            "o_wallet_roni"
+          ]
+        },
+        {
+          "id": "s7",
+          "spo": [
+            "o_wallet_roni",
+            "milik",
+            "o_roni"
+          ]
+        },
+        {
+          "id": "s8",
+          "spo": [
+            "o_taking",
+            "barang_yang_diambil",
+            "o_money_dini"
+          ]
+        },
+        {
+          "id": "s9",
+          "spo": [
+            "o_money_dini",
+            "disimpan_dalam",
+            "o_bag_dini"
+          ]
+        },
+        {
+          "id": "s10",
+          "spo": [
+            "o_bag_dini",
+            "milik",
+            "o_dini"
+          ]
+        },
+        {
+          "id": "s11",
+          "spo": [
+            "o_dini",
+            "merupakan_istri_dari",
+            "o_roni"
+          ]
+        },
+        {
+          "id": "s12",
+          "spo": [
+            "o_element_2",
+            "telah_terpenuhi",
+            null
+          ]
+        },
+        {
+          "id": "s13",
+          "spo": [
+            "o_element_2",
+            "dinyatakan_oleh",
+            "o_court"
+          ]
+        },
+        {
+          "id": "s14",
+          "spo": [
+            "o_element_2",
+            "berdasarkan",
+            "g_facts"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "g_facts",
+          "operator": "AND",
+          "members": [
+            "s_witness_source",
+            "s_defendant_source",
+            "s_evidence_source"
+          ]
+        },
+        {
+          "id": "s_witness_source",
+          "operator": "AND",
+          "members": [
+            "o_witness_testimony"
+          ]
+        },
+        {
+          "id": "s_defendant_source",
+          "operator": "AND",
+          "members": [
+            "o_defendant_testimony"
+          ]
+        },
+        {
+          "id": "s_evidence_source",
+          "operator": "AND",
+          "members": [
+            "o_evidence"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section_ad_3",
+      "heading": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "statements": [
+        {
+          "id": "s15",
+          "spo": [
+            "g_facts_2",
+            "mengungkapkan",
+            "o_taking_2"
+          ]
+        },
+        {
+          "id": "s16",
+          "spo": [
+            "o_taking_2",
+            "pada_waktu",
+            "o_time"
+          ]
+        },
+        {
+          "id": "s17",
+          "spo": [
+            "o_taking_2",
+            "bertempat_di",
+            "o_location"
+          ]
+        },
+        {
+          "id": "s18",
+          "spo": [
+            "o_taking_2",
+            "dilakukan_oleh",
+            "o_defendant"
+          ]
+        },
+        {
+          "id": "s19",
+          "spo": [
+            "o_taking_2",
+            "barang_yang_diambil",
+            "o_money_roni"
+          ]
+        },
+        {
+          "id": "s20",
+          "spo": [
+            "o_money_roni",
+            "disimpan_dalam",
+            "o_wallet_roni"
+          ]
+        },
+        {
+          "id": "s21",
+          "spo": [
+            "o_wallet_roni",
+            "milik",
+            "o_roni"
+          ]
+        },
+        {
+          "id": "s22",
+          "spo": [
+            "o_taking_2",
+            "barang_yang_diambil",
+            "o_money_dini"
+          ]
+        },
+        {
+          "id": "s23",
+          "spo": [
+            "o_money_dini",
+            "disimpan_dalam",
+            "o_bag_dini"
+          ]
+        },
+        {
+          "id": "s24",
+          "spo": [
+            "o_bag_dini",
+            "milik",
+            "o_dini"
+          ]
+        },
+        {
+          "id": "s25",
+          "spo": [
+            "o_dini",
+            "merupakan_istri_dari",
+            "o_roni"
+          ]
+        },
+        {
+          "id": "s26",
+          "spo": [
+            "o_taking_2",
+            "tanpa_sepengetahuan_dan_ijin_dari",
+            "o_roni"
+          ]
+        },
+        {
+          "id": "s27",
+          "spo": [
+            "o_taking_2",
+            "tanpa_sepengetahuan_dan_ijin_dari",
+            "o_dini"
+          ]
+        },
+        {
+          "id": "s28",
+          "spo": [
+            "o_element_3",
+            "telah_terpenuhi",
+            null
+          ]
+        },
+        {
+          "id": "s29",
+          "spo": [
+            "o_element_3",
+            "berdasarkan",
+            "g_facts_2"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "g_facts_2",
+          "operator": "AND",
+          "members": [
+            "s_witness_source_2",
+            "s_defendant_source_2",
+            "s_evidence_source_2"
+          ]
+        },
+        {
+          "id": "s_witness_source_2",
+          "operator": "AND",
+          "members": [
+            "o_witness_testimony"
+          ]
+        },
+        {
+          "id": "s_defendant_source_2",
+          "operator": "AND",
+          "members": [
+            "o_defendant_testimony"
+          ]
+        },
+        {
+          "id": "s_evidence_source_2",
+          "operator": "AND",
+          "members": [
+            "o_evidence"
+          ]
+        }
+      ]
+    }
+  ]
+}
