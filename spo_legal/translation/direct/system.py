@@ -1,4 +1,4 @@
-"""Direct translation with the existing input projection, instructions and examples."""
+"""Single-call referent resolution, connected decomposition and SPO construction."""
 
 from __future__ import annotations
 

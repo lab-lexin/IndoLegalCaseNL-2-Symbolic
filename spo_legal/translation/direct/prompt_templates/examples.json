@@ -1,48 +1,63 @@
 [
   {
-    "id": "synthetic_event_identity_intention_and_timing_v4",
+    "id": "synthetic_direct_relation_referents_and_nested_purpose_v6",
     "input": {
       "passages": [
         {
           "id": "example_p1",
-          "text": "Bagian A: Pemindahan buku. Rina memindahkan tiga buku dari lemari ke meja pada Selasa pagi tanpa izin Damar untuk diserahkan kepada pembeli. Buku-buku itu seluruhnya milik Damar."
+          "text": "Bagian A: Pemindahan buku. Lilis membawa tas kanvas biru. Terdakwa memindahkan tiga buku dari lemari ke meja pada Selasa pagi tanpa izin Damar karena disuruh Lilis, untuk diserahkan kepada pembeli. Buku-buku itu seluruhnya milik Damar."
         },
         {
           "id": "example_p2",
-          "text": "Bagian B: Rencana penjualan. Rina bermaksud menjual buku-buku tersebut. Buku-buku itu belum dijual ketika Rina ditangkap."
+          "text": "Bagian B: Rencana penjualan. Ina bermaksud menjual buku-buku tersebut dan menggunakan uang hasil penjualannya untuk membeli obat Lilis. Namun buku-buku itu belum sempat dijual ketika ia ditangkap oleh polisi berdasarkan laporan yang disampaikan Damar."
         }
       ],
-      "context": []
+      "context": [
+        {
+          "id": "example_c1",
+          "text": "Dalam perkara ini, terdakwa bernama Rina alias Ina."
+        }
+      ]
     },
     "output": {
       "objects": {
-        "o_rina": "Rina",
+        "o_rina": "Rina alias Ina (terdakwa)",
         "o_books": "buku-buku",
         "o_damar": "Damar",
-        "o_movement": "pemindahan buku oleh Rina",
+        "o_lilis": "Lilis",
+        "o_bag": "tas kanvas biru",
+        "o_movement": "pemindahan buku",
         "o_cupboard": "lemari",
         "o_desk": "meja",
         "o_time": "Selasa pagi",
         "o_handover": "penyerahan buku yang dimaksud",
         "o_buyer": "pembeli yang dituju",
-        "o_arrest": "penangkapan Rina"
+        "o_sale": "penjualan buku yang dimaksud",
+        "o_proceeds": "uang hasil penjualan buku yang dimaksud",
+        "o_purchase": "pembelian obat yang dimaksud",
+        "o_medicine": "obat Lilis",
+        "o_arrest": "penangkapan Rina",
+        "o_police": "polisi",
+        "o_report": "laporan Damar"
       },
       "sections": [
         {
           "id": "section_a",
           "heading": "Bagian A: Pemindahan buku",
           "statements": [
-            {"id": "s1", "spo": ["o_rina", "melakukan_pemindahan", "o_movement"]},
+            {"id": "s_carry_bag", "spo": ["o_lilis", "membawa", "o_bag"]},
+            {"id": "s1", "spo": ["o_movement", "dilakukan_oleh", "o_rina"]},
             {"id": "s2", "spo": ["o_movement", "barang_yang_dipindahkan", "o_books"]},
             {"id": "s3", "spo": ["o_movement", "dari", "o_cupboard"]},
             {"id": "s4", "spo": ["o_movement", "ke", "o_desk"]},
             {"id": "s5", "spo": ["o_movement", "pada_waktu", "o_time"]},
             {"id": "s6", "spo": ["o_movement", "tanpa_mendapatkan_izin_dari", "o_damar"]},
-            {"id": "s7", "spo": ["o_books", "berjumlah", 3]},
-            {"id": "s8", "spo": ["o_books", "seluruhnya_milik", "o_damar"]},
-            {"id": "s9", "spo": ["o_movement", "bertujuan_untuk", "o_handover"]},
-            {"id": "s10", "spo": ["o_handover", "barang_yang_akan_diserahkan", "o_books"]},
-            {"id": "s11", "spo": ["o_handover", "penerima_yang_dituju", "o_buyer"]}
+            {"id": "s7", "spo": ["o_movement", "karena_disuruh_oleh", "o_lilis"]},
+            {"id": "s8", "spo": ["o_movement", "bertujuan_untuk", "o_handover"]},
+            {"id": "s9", "spo": ["o_handover", "barang_yang_akan_diserahkan", "o_books"]},
+            {"id": "s10", "spo": ["o_handover", "penerima_yang_dituju", "o_buyer"]},
+            {"id": "s11", "spo": ["o_books", "berjumlah", 3]},
+            {"id": "s12", "spo": ["o_books", "seluruhnya_milik", "o_damar"]}
           ],
           "groups": []
         },
@@ -50,9 +65,20 @@
           "id": "section_b",
           "heading": "Bagian B: Rencana penjualan",
           "statements": [
-            {"id": "s12", "spo": ["o_rina", "bermaksud_menjual", "o_books"]},
-            {"id": "s13", "spo": ["o_rina", "mengalami_penangkapan", "o_arrest"]},
-            {"id": "s14", "spo": ["o_books", "belum_dijual_ketika", "o_arrest"]}
+            {"id": "s13", "spo": ["o_rina", "bermaksud", "o_sale"]},
+            {"id": "s14", "spo": ["o_sale", "penjual_yang_dimaksud", "o_rina"]},
+            {"id": "s15", "spo": ["o_sale", "barang_yang_dimaksud_untuk_dijual", "o_books"]},
+            {"id": "s16", "spo": ["o_sale", "hasil_yang_dimaksud", "o_proceeds"]},
+            {"id": "s17", "spo": ["o_rina", "bermaksud_menggunakan", "o_proceeds"]},
+            {"id": "s18", "spo": ["o_proceeds", "dimaksudkan_untuk", "o_purchase"]},
+            {"id": "s19", "spo": ["o_purchase", "pembeli_yang_dimaksud", "o_rina"]},
+            {"id": "s20", "spo": ["o_purchase", "barang_yang_dimaksud_untuk_dibeli", "o_medicine"]},
+            {"id": "s21", "spo": ["o_medicine", "untuk", "o_lilis"]},
+            {"id": "s22", "spo": ["o_sale", "belum_sempat_dilakukan_ketika", "o_arrest"]},
+            {"id": "s23", "spo": ["o_arrest", "dilakukan_oleh", "o_police"]},
+            {"id": "s24", "spo": ["o_arrest", "terhadap", "o_rina"]},
+            {"id": "s25", "spo": ["o_arrest", "berdasarkan", "o_report"]},
+            {"id": "s26", "spo": ["o_report", "disampaikan_oleh", "o_damar"]}
           ],
           "groups": []
         }
@@ -60,12 +86,12 @@
     }
   },
   {
-    "id": "synthetic_joint_sale_evidence_and_conclusion_v4",
+    "id": "synthetic_concept_relations_event_properties_and_claims_v6",
     "input": {
       "passages": [
         {
           "id": "example_p2",
-          "text": "Bagian A: Penjualan kamera. Berdasarkan keterangan Bima dan Sari yang saling bersesuaian, terungkap bahwa Bima dan Sari bersama-sama menjual sebuah kamera kepada Nuri seharga Rp750.000. Bagian B: Penilaian unsur A. Berdasarkan penjualan tersebut, majelis hakim menyatakan unsur A telah terpenuhi secara sah dan meyakinkan."
+          "text": "Bagian A: Penjualan kamera. Dalam uraian ini, barang mencakup benda berwujud dan benda tidak berwujud. Berdasarkan keterangan Bima dan Sari yang saling bersesuaian, terungkap bahwa Bima dan Sari bersama-sama menjual sebuah kamera kepada Nuri seharga Rp750.000. Bagian B: Penilaian unsur A. Berdasarkan penjualan tersebut, majelis hakim menyatakan unsur A telah terpenuhi secara sah dan meyakinkan."
         }
       ],
       "context": []
@@ -76,20 +102,25 @@
         "o_sari": "Sari",
         "o_nuri": "Nuri",
         "o_camera": "sebuah kamera",
-        "o_sale": "penjualan kamera oleh Bima dan Sari",
+        "o_sale": "penjualan kamera",
         "o_price": "Rp750.000",
         "o_bima_account": "keterangan Bima",
         "o_sari_account": "keterangan Sari",
         "o_court": "majelis hakim",
-        "o_element": "unsur A"
+        "o_element": "unsur A",
+        "o_goods_concept": "barang (konsep umum dalam uraian)",
+        "o_tangible": "benda berwujud (kategori umum)",
+        "o_intangible": "benda tidak berwujud (kategori umum)"
       },
       "sections": [
         {
           "id": "section_a",
           "heading": "Bagian A: Penjualan kamera",
           "statements": [
-            {"id": "s1", "spo": ["o_bima", "bersama_melakukan_penjualan", "o_sale"]},
-            {"id": "s2", "spo": ["o_sari", "bersama_melakukan_penjualan", "o_sale"]},
+            {"id": "s_concept_tangible", "spo": ["o_goods_concept", "mencakup", "o_tangible"]},
+            {"id": "s_concept_intangible", "spo": ["o_goods_concept", "mencakup", "o_intangible"]},
+            {"id": "s1", "spo": ["o_sale", "bersama_dilakukan_oleh", "o_bima"]},
+            {"id": "s2", "spo": ["o_sale", "bersama_dilakukan_oleh", "o_sari"]},
             {"id": "s3", "spo": ["o_sale", "barang_yang_dijual", "o_camera"]},
             {"id": "s4", "spo": ["o_sale", "pembeli", "o_nuri"]},
             {"id": "s5", "spo": ["o_sale", "seharga", "o_price"]},

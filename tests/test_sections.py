@@ -180,7 +180,7 @@ class SectionStructure(unittest.TestCase):
         )
         prompt = compile_translator({"passages": [{"id": "p1", "text": "TARGET_ONLY"}]})
         self.assertEqual(prompt.schema_version, "0.2")
-        self.assertEqual(prompt.version, "0.8")
+        self.assertEqual(prompt.version, "0.10")
         self.assertTrue(
             all(
                 validate(item["output"])["schema_version"] == "0.2"
