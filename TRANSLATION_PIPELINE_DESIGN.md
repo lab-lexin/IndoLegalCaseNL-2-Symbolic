@@ -1,17 +1,28 @@
 # Translation pipeline design: prepared packet to final SR
 
-Status: working design recorded on 22 October 2026. Translator v0.8 implements the
-first single-call translation realization. Its authorized seven-case translation-only
-run completed structurally, while source review found meaning errors and damaging
-repairs. No automated tests or independent semantic judging were run. Semantic-review
-and general repair policies below remain design work.
+Status: working design updated on 26 October 2026. Translator v0.10 retains shared
+referent resolution/minimal mention substitution before connected decomposition and
+graph construction inside one direct call. It returns only the existing v0.2 SR.
+V0.10 adds direct-SPO priority, an entity-label/relationship boundary and role/group
+construction guidance. The [v0.10 run](runs/development/20261026-direct-v010-five-case/review.md)
+accepted four SRs structurally and rejected one correction-created cycle; source
+inspection found serious remaining errors and repair damage. No tests or reconstruction.
+The preceding [v0.9 five-case run](runs/development/20261026-direct-v09-five-case/review.md) accepted
+four SRs structurally and rejected one initial cycle; source review found substantial
+meaning errors. No automated tests or independent semantic judge were run. The preceding
+v0.8 seven-case run completed
+structurally, while source review found meaning errors and damaging repairs.
+Semantic-review and general repair policies below remain design work.
 
 [TRANSLATION_PIPELINE_REALIZATION.md](TRANSLATION_PIPELINE_REALIZATION.md) connects
 this design to the working referent-substitution, decomposition-tree and SPO outputs,
 plus direct/staged system selection and independent model execution. The direct system
-and injected model-runtime boundary are implemented through a source-inspected refactor;
-reference substitution, saved trees and the staged system remain proposed. Tests and
-model calls were not run for this extraction.
+and injected model-runtime boundary are implemented. Staged v0.1 now implements three
+initial calls, code-applied referent substitutions, saved decomposition and graph
+mappings, and deterministic v0.2 assembly. The first authorized three-case run rejected
+all reference outputs; downstream stages remain unexercised. No fixes, reruns or tests.
+See [the run review](runs/development/20261027-staged-v01-hard-three/review.md) and the linked realization guide
+for contracts, simplified passage input, correction-off default and batch stopping.
 
 ## Objective and boundary
 
@@ -29,6 +40,9 @@ Prepared packet JSON
         |
         v
 Understand the input and identify its reasoning chunks
+        |
+        v
+Establish shared referents / minimally substitute mentions
         |
         v
 Decompose each chunk into smaller meanings and their connections
@@ -69,7 +83,7 @@ One passage can contain two element sections, and one section can span many pass
 
 | Responsibility | Work | Result |
 | --- | --- | --- |
-| 1. Understand the packet and its chunks | Read the selected reasoning; identify actual element boundaries, headings, order, and relevant context. Resolve references using the supplied text. | Understanding of which text belongs together and what its references mean. |
+| 1. Understand the packet and establish referents | Read actual element boundaries, headings, order and context. Resolve supported mentions into shared objects before decomposition, using minimal substitution without paraphrasing verbs or connectors. | Source divisions and a shared referent dictionary, extended when later decomposition reveals more referents. |
 | 2. Decompose each chunk | Separate expressed relationships while preserving what qualifies what and how the pieces connect. Revisit smaller parts when they contain further relationships. | Smaller meanings with their qualifications and connections intact. |
 | 3. Construct connected SPOs | Choose direct relations, event objects, or claim references. Reuse supported identities and equivalent predicates. Encode explicit combinations or alternatives. | Connected SPO statements and any required AND/OR groups. |
 | 4. Assemble the case representation | Organize statements and groups into the source's element sections, using shared objects across the case. | One candidate representation in the agreed v0.2 format. |
@@ -195,12 +209,14 @@ status separately from the SR core; do not label structural acceptance as semant
 
 ## Realization boundary and remaining decisions
 
-The first realization uses **one joint initial LLM translation call per prepared
-packet**, covering its selected chunks together. Translator v0.8 implements the
-chunk-first decomposition, referent choices, and source review in both directions as
-instructions within that existing call. Its response is only the v0.2 SR JSON. The
-first fictional demonstration includes an intended handover as a movement's purpose;
-the second preserves the existing joint-sale, evidence, and conclusion example. See
+The direct realization uses **one joint initial LLM translation call per prepared
+packet**, covering its selected chunks together. Translator v0.9 establishes shared
+referents before recursive meaning decomposition and connected graph construction,
+then checks coverage and source support. These are instructions inside the same call,
+not separately executed stages. The response is only the v0.2 SR JSON. Both revised
+fictional demonstrations favor event subjects for event properties. The first retains
+alias reuse, intended handover, planned sale/spending and arrest timing; the second
+retains a joint sale, its evidence and a cross-section conclusion. See
 [PROMPTING.md](PROMPTING.md) and [CODEBASE.md](CODEBASE.md).
 
 One initial translation call does not imply that correction, reconstruction, or

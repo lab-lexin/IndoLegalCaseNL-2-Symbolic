@@ -71,8 +71,8 @@ has shared `objects` and ordered `sections`; each section has `id`, `heading`, `
 and `groups`. Technical v0.2 support is now implemented, including validation, restricted
 correction, verbalizer input, fixture rendering, and version metadata. The 2026-10-14
 development batch used translator v0.6 and exposed missing or changed meaning.
-Translator v0.8, correction v0.7 and verbalizer v0.5 now apply the clarified event/claim
-conventions. V0.8 realizes the chunk-first decomposition procedure in
+Translator v0.10, correction v0.7 and verbalizer v0.5 apply the clarified event/claim
+conventions. V0.8 first realized the chunk-first decomposition procedure in
 [TRANSLATION_PIPELINE_DESIGN.md](TRANSLATION_PIPELINE_DESIGN.md) within one initial call.
 The authorized [seven-case translation-only batch](runs/development/20261022-seven-case-translation-v08/review.md)
 completed structurally but retained meaning errors, with substantial omissions on the
@@ -82,20 +82,44 @@ records four completed cases and one failed correction, using correction v0.6.
 Meaning errors remain in the accepted outputs; detailed comparison conditions remain
 to be fixed.
 
-The current approach has been extracted as the selectable `direct` system, preserving
+The quick direct v0.10 prompt revision generalizes the v0.9 findings into direct-SPO
+priority, entity-label/relationship separation, participant-role checks and event/group
+construction order. Its [v0.10 run](runs/development/20261026-direct-v010-five-case/review.md)
+accepted four SRs structurally, rejected one correction-created cycle and retained
+serious meaning errors. Ten calls reported 103,891 tokens. No tests or reconstruction;
+the next development path is the separately implemented staged v0.1 system. It has
+three initial calls and saved intermediate outputs. The first authorized three-case
+attempt rejected all reference outputs; no downstream stages ran. Discuss the retained
+anchor/meaning risks before any further fix or run. No tests or reruns were performed.
+
+The approach was extracted as the selectable `direct` system, initially preserving
 the v0.8 prompt, demonstrations, and shared validation/correction/reconstruction flow.
 Model execution is supplied through an independent runtime interface, initially backed
 by the existing Gemini transport. This structural refactor was inspected without
-tests or model calls; it is not a new translation-quality result. Optional reference
-rewriting, staged tree-to-graph translation and hosted-model adapters remain later
-work described in [the realization guide](TRANSLATION_PIPELINE_REALIZATION.md).
+
+Direct v0.9 subsequently updates that one-call prompt with early shared-referent
+resolution/minimal mention substitution, recursive attachment-preserving decomposition,
+event-property SPOs and a source/reference audit. Both fictional pairs are aligned.
+There is no separately saved rewrite or tree. Its
+[five-case translation-only run](runs/development/20261026-direct-v09-five-case/review.md)
+accepted four SRs structurally and rejected Bale Bandung's initial cycle. Only one was
+first-pass valid; source inspection found substantial meaning errors. No test suite,
+reconstruction or independent judge was run. Staged v0.1 is a separate implemented
+condition whose first runtime attempt rejected all references before decomposition.
+
+tests or model calls, followed by the separately authorized five-case runtime check.
+That check is execution evidence, not a translation-quality result. A separately saved
+reference rewrite and staged tree-to-graph translation now have a first implementation
+described in [the realization guide](TRANSLATION_PIPELINE_REALIZATION.md). Hosted-model
+adapters remain later work. Staged correction defaults off; intermediate repair is not
+implemented. Batch stopping is configurable independently of correction.
 
 Provider ownership has also been completed: Gemini-specific settings, REST calls,
 parsing and token conversion live inside its adapter folder. Prompt compilers and
 templates live with direct translation, correction and reconstruction; shared prompt
 utilities, errors and normalized usage remain reusable. The batch script delegates
-to the common package runner. These moves preserve the active translation/correction
-instructions and do not constitute a new model experiment.
+to the common package runner. Those moves preserved the then-active v0.8 translation
+and v0.7 correction instructions; the later v0.9 prompt update is a separate change.
 
 Proceed item by item: discuss the concrete scope, obtain approval, implement and verify,
 then recap. Technical support, initial prompt alignment, offline verification and the
@@ -230,8 +254,8 @@ usage. The five current cases are development inputs; success on them is not a b
 Do not invoke an extra LLM review or rewrite unconditionally just to obtain a valid graph.
 Reference repair still cannot restore omissions in structurally valid content.
 
-A staged translator remains a possible comparison condition: identify source components
-and shared referents, then produce the final SPOs. The methodological precedent is
+The implemented staged translator is a possible comparison condition: identify
+shared referents, decompose connected meanings, then produce the final SPOs. The methodological precedent is
 R. Nugroho, A. Krisnadhi, and A. Saptawijaya (2025), "Large Language Model-Based
 Extraction of Logic Rules from Technical Standards for Automatic Compliance Checking,"
 Jurnal RESTI 9(2), 343–356, Section 2.6, pp. 350–351. Their pipeline resolves references,

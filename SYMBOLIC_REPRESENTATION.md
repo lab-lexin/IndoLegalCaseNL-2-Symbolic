@@ -16,20 +16,38 @@ graph for every sentence or require one uniquely correct decomposition.
 | Objects, identified SPO statements, AND/OR groups | Implemented as schema v0.1 |
 | Dynamic relations, shared IDs, numeric targets, unary statements, claim references | Supported by the current format |
 | General meaning-preservation conventions | Present in the translator instructions; model fidelity still needs review |
-| Shared objects with statements organized by element section | Implemented and active as v0.2; translator v0.8 and two synthetic demonstrations are aligned |
-| Event/claim distinction and corrected five-case development examples | Applied in translator v0.8, correction v0.7 and verbalizer v0.5; retained v0.7 translator runs record remaining errors |
+| Shared objects with statements organized by element section | Implemented and active as v0.2; translator v0.10 and two synthetic demonstrations are aligned |
+| Event/claim distinction and corrected five-case development examples | Applied in translator v0.10, correction v0.7 and verbalizer v0.5; retained translator runs record remaining errors |
 | Separate verbalization paragraphs for distinct element sections | v0.5 follows explicit v0.2 sections in completed cases; faithful reconstruction remains a separate concern |
 | Predicate opposition tables, extra negation operators, legal inference | Optional further work, not requirements for starting Phase 3 |
 
 [TRANSLATION_PIPELINE_DESIGN.md](TRANSLATION_PIPELINE_DESIGN.md) records the prepared
-packet-to-SR procedure. Translator v0.8 applies its chunk-first decomposition and
-two-direction source review within one initial call. The revised fictional book
-example demonstrates an intended handover connected to an actual movement. The
+packet-to-SR procedure. Direct translator v0.10 retains shared referents before
+attachment-preserving decomposition and event/claim graph construction in one call.
+Its fictional examples demonstrate direct SPOs alongside alias reuse, nested purposes
+and event properties, returning only final SR JSON. The v0.10 instructions clarify that
+identifying specifications can stay in an entity label while expressed relationships
+need edges. Its [v0.10 run](runs/development/20261026-direct-v010-five-case/review.md)
+accepted four SRs structurally but retained meaning errors and destructive repairs;
+Bale Bandung's repair created a rejected cycle. No tests or reconstruction were run.
+The preceding v0.9
+[five-case run](runs/development/20261026-direct-v09-five-case/review.md) accepted four
+SRs structurally and rejected one initial cycle. Source inspection found substantial
+meaning errors, so these conventions remain translation targets rather than reliably
+achieved behavior. No tests or reconstruction were run.
+The earlier v0.8
 [seven-case translation-only run](runs/development/20261022-seven-case-translation-v08/review.md)
-exercised this revision and completed structurally, but source review found meaning
+exercised the preceding prompt and completed structurally, but source review found meaning
 errors. No automated tests were run; the SR schema remains v0.2.
 
 ## Research scope
+
+Staged v0.1 now implements the same target core through three initial calls: referent
+resolution, connected decomposition and graph construction. Intermediate source links,
+trees and mappings are saved outside the core. Code applies referent substitutions
+and assembles sections/objects. The first authorized staged three-case attempt stopped
+at reference validation for every case, so no staged SR exists yet. No fixes, reruns or
+tests were performed. See the realization guide and retained run review for the limits.
 
 The current subject is substantive theft reasoning under the old KUHP provisions cited
 in the selected judgments. Cover taking an item, its ownership, and intention to possess
@@ -149,11 +167,13 @@ For a source saying that the defendant took a phone from inside a house, declare
 event such as `o_pengambilan_1` alongside the person, phone, and house. Then use:
 
 ```text
-o_terdakwa       --melakukan_pengambilan--> o_pengambilan_1
+o_pengambilan_1  --dilakukan_oleh---------> o_terdakwa
 o_pengambilan_1  --barang_yang_diambil----> o_handphone
 o_pengambilan_1  --dari_dalam-------------> o_rumah
 ```
 
+Direct v0.9 prefers the event as the subject of its property relations. Earlier actor-
+to-event encodings remain readable; they are not rewritten in historical examples.
 The event can also receive its stated time or lack of permission. A sale can connect
 its seller, sold item, buyer, and price. Keep these details connected to the same
 occurrence. Do not merge separate occurrences because their actors or items match.
@@ -240,7 +260,7 @@ The validator accepts v0.1 and v0.2 as distinct exact formats, rejecting a mixed
 The [fictional section fixture](data/examples/synthetic_sections.representation.json)
 illustrates technical traversal and a group referencing statements from another section.
 It predates the event/claim convention and is not its canonical example. Translator
-v0.8 and its fictional book/camera demonstrations apply the newer convention in
+v0.10 and its fictional book/camera demonstrations apply the newer convention in
 the same section-based format. Supporting a format is separate from evaluating how
 faithfully a model produces it.
 

@@ -1,24 +1,112 @@
 # Translation realization: direct and staged systems
 
-Status: working documentation updated on 25 October 2026. This file connects the
+Status: working documentation updated on 26 October 2026. This file connects the
 [conceptual design](TRANSLATION_PIPELINE_DESIGN.md) to concrete intermediate outputs
 and the implementation boundary. It records decisions discussed in conversation; discussion
 continues there, and this document is updated accordingly. It is not an executable
 specification, a task queue, or an automatically loaded model prompt.
 
-The existing implementation is translator v0.8: one joint initial translation call
-per prepared packet, followed by eligible structural reference correction. It returns
-v0.2 SR JSON without a saved reference rewrite or decomposition tree. That approach
-is now extracted as the selectable `direct` system, with model execution supplied
-through a runtime interface. Its templates were moved without rewriting their bytes.
-This refactor received source inspection only, without tests or model calls.
+The current direct implementation is translator v0.10: one joint initial translation call
+per prepared packet, followed by eligible structural reference correction. The prompt
+now places shared referent resolution/minimal mention substitution before connected
+decomposition and graph construction, favoring events as subjects of their properties.
+It returns only v0.2 SR JSON, without a saved reference rewrite or decomposition tree.
+V0.10 prioritizes a direct SPO whenever sufficient, keeps identifying entity descriptions
+in labels while decomposing relationships, checks argument roles and constructs event
+statements before their groups. Its two revised fictional pairs include simple direct
+and conceptual relationships. Its [five-case run](runs/development/20261026-direct-v010-five-case/review.md)
+accepted four SRs structurally and rejected Bale Bandung's correction-created cycle.
+Source inspection found local role/item improvements alongside severe accepted repair
+damage. No tests, reruns, fixes, reconstruction or independent judging were performed.
+The preceding authorized [v0.9 five-case run](runs/development/20261026-direct-v09-five-case/review.md)
+exercised v0.9 and its preceding demonstrations: four structurally accepted
+SRs and a rejected initial cycle in Bale Bandung, with one first-pass valid case.
+Source inspection found substantial errors, including hidden definitions and incorrect
+roles. No tests, reconstruction or independent semantic judging were run.
+
+The earlier v0.8 implementation was extracted as the selectable `direct` system with
+model execution supplied through a runtime interface. Its templates were initially
+moved without rewriting their bytes. That refactor received source inspection first.
 The later authorized [five-case direct check](runs/development/20261025-direct-refactor-five-case/verification.md)
 exercised the translation-only path: four accepted SRs and one cycle rejection after
 correction, with no import, configuration or transport failures. Its five initial
 request bodies matched the previous v0.8 run byte for byte. No reconstruction,
 independent semantic judging or broad test suite was run.
-Optional reference substitution, intermediate tree contracts, the `staged` system,
-hosted-model adapters and model-profile files remain proposed.
+The first staged implementation now provides the saved substitution, decomposition and
+graph stages described below. Its first authorized [three-case run](runs/development/20261027-staged-v01-hard-three/review.md)
+stopped every case at reference validation: overlapping substitutions or nonexistent
+quote occurrences. No resolved handoff, decomposition, graph or final SR was produced.
+Three normal requests used 31,204 tokens; no fixes, reruns, tests or reconstruction.
+Hosted adapters and model profiles remain proposed.
+
+## First staged implementation
+
+Select `--translation-system staged` in `translate`, `run`, or `scripts/run_batch.py`.
+This first version makes three initial calls per complete prepared packet, keeping
+element discussions organized within the decomposition. All three use the configured
+translator model through the existing runtime; no provider/model is hardcoded in stages.
+The original packet and upstream packet preparation stay unchanged. Model input presents
+only IDs/text in clearly labelled CONTEXT and SELECTED PASSAGES blocks, retaining passage
+order and exact text/newlines. The packet's newer `analyses` index is not consumed yet.
+
+| Stage | Model output | Code-produced inspection output |
+| --- | --- | --- |
+| References | `objects`, `resolutions`, optional `issues` | `resolved.json` with the full resolved passages/context; `replacements.json` with original-coordinate edits |
+| Decomposition | `sections` of source-anchored units, `shared_occurrences`, optional `issues` | `source_links.json`, plus a nested `tree.json` derived from parent links |
+| Graph | `new_objects`, `sections` of graph records, `unit_statements`, `occurrence_objects`, optional `issues` | `mappings.json`, followed by assembled v0.2 SR and final structural validation |
+
+Stage schemas are defined in `spo_legal/translation/staged/contracts.py`; prompts and two
+connected fictional demonstrations live in that folder's `prompt_templates/`. Demonstration
+inputs for later stages are derived from the preceding reference/decomposition records.
+Corrected development-case answers are not supplied as examples.
+
+Reference instructions anchor an exact quote and its 1-based occurrence in an original
+passage; `area` defaults to passages and can explicitly select context. `replace_mention`
+substitutes one declared ID. `resolve_suffix_nya` replaces referential `nya` or `-nya`
+with a space and the declared ID, preserving the lexical head. Code rejects unknown
+anchors/IDs/operations and overlapping edits and applies replacements from right to left.
+Everything outside those edit spans remains unchanged. The model must select actual
+mentions and correct antecedents; these mechanical checks cannot establish that judgment.
+No omitted actors or other participants are inserted into the resolved passage.
+
+Decomposition uses flat units with `id`, exact `text`, `passage_id`, `parent_id`, and
+`connector`. Optional `source` selects original rather than resolved wording; optional
+`occurrence` distinguishes repeated fragments. Optional `about` identifies the object/unit
+being qualified; `arguments` records supported omitted participants separately from text.
+Shared occurrences connect separate units discussing the same supported action. Parent
+links must be acyclic and remain in one section. Every selected passage must have a unit;
+this does not prove that every meaning was retained. Context cannot be quoted as a unit.
+Code also saves a nested view; it is not a second independently generated decomposition.
+
+Graph construction actually receives the saved decomposition, established objects and
+original selected text. The prompt requires reporting missing/conflicting intermediate
+information rather than silently bypassing it. Code preserves established objects and
+copies section order/headings from decomposition. A missing source heading is stored as
+empty in decomposition and gets the neutral container label `Uraian pertimbangan` in the
+final core, because existing v0.2 requires a nonempty heading. This label is not a source
+quotation. Each unit needs a mapping entry; empty mappings remain visible, including
+structural headings. Mappings refer to the initial assembled graph, not later repairs.
+
+### Failure and correction controls
+
+For staged execution, `enable_correction` defaults to false. CLI `--correction` enables
+the existing **final-SR reference repair only**; `--no-correction` disables it.
+`--reference-corrections 0|1|2` provides an explicit budget; otherwise staged defaults to
+zero and direct to two. Explicit enabling with a zero budget is rejected. Intermediate
+repair is not implemented. Invalid intermediate output stops that case and saves its
+stage report; no silent retry, direct fallback or independent judge is added. Provider
+transport retries remain a separate, recorded existing policy.
+
+Batch `--stop-on-failure` defaults to true for staged and false for direct.
+`--no-stop-on-failure` records a failed case and proceeds to the next case. Dependent
+stages of the failed case remain unrun. Summary records retain unstarted packet IDs.
+Failure categories, per-stage statuses, prompt versions, requests/responses and usage
+are retained. Contract validation, model-reported issues and semantic review are distinct.
+
+Staged v0.1 uses the live/injected model-runtime boundary. The existing fixture mode
+accepts only a final SR, so it is rejected for staged execution before run creation;
+it does not simulate the three stages. Saved-stage replay/resume and per-stage model
+selection are not implemented. A live run or any tests require separate user authorization.
 
 ## Objective and starting boundary
 
@@ -54,8 +142,10 @@ Connected graph: shared objects/events + SPO edges and groups
 The same graph packaged as v0.2 representation JSON
 ```
 
-These are semantic responsibilities and observable artifacts. They do not require
-one model call each. JSON packaging is formatting, not a separate interpretation.
+These are semantic responsibilities and proposed observable artifacts. They do not
+require one model call each. Direct v0.9 instructs these responsibilities within one
+call and exposes only the candidate SR; it does not save the intermediate rows below.
+JSON packaging is formatting, not a separate interpretation.
 
 | Responsibility | Input | Output |
 | --- | --- | --- |
@@ -64,7 +154,7 @@ one model call each. JSON packaging is formatting, not a separate interpretation
 | Construct the graph | Saved decomposition and referent descriptions | Event/object declarations, SPO statements, explicit AND/OR groups where needed, and tree-to-SPO mappings |
 | Package the graph | Those declarations and records, plus source section membership | Candidate v0.2 `objects` and ordered `sections` |
 
-The original text remains preserved beside derivatives. Rewriting, decomposition,
+The original text remains preserved beside derivatives. Referent substitution, decomposition,
 and graph construction can reveal missing referents; extend the shared dictionary
 without silently replacing established identities. Reuse relations for the same
 meaning and direction, while preserving differences in qualification or scope.
@@ -158,9 +248,9 @@ a clear destination. A meaningful clause can require several SPOs. Do not turn e
 leaf into an independently asserted fact or every connector into its own proposition.
 
 A tree follows the source's attachments, while cross-references record shared people,
-items, events and claims across its branches. Its machine-readable node fields and
-the representation of ambiguous attachment remain open design decisions; the tree
-above illustrates the required content, not a frozen parser schema.
+items, events and claims across its branches. Staged v0.1 implements the parent-linked
+contract above. The readable tree here remains an illustrative researcher draft;
+ambiguous interpretation must be reported rather than resolved by a new premise.
 
 ## From tree branches to graph edges
 
@@ -205,8 +295,9 @@ obat_nenek -- untuk -> nenek
 Each line is an SPO edge; common IDs connect the graph. Predicate wording is a
 proposal, not a fixed vocabulary. Creating an event ID does not itself assert that
 the event happened. Preserve its intended, denied, conditional or attributed scope.
-This event-first direction is documented for the proposed realization; the active
-v0.8 instructions and historical outputs are not changed here.
+This event-first direction is now preferred by direct v0.9 and its fictional examples.
+The edges above remain an illustrative researcher proposal, not a runtime answer
+supplied for Bondowoso. Historical outputs are not rewritten.
 
 A source link points to original packet wording, preferably a passage ID and an
 exact character span. Keep original and rewritten coordinates distinct. A tree-to-SPO
@@ -218,26 +309,25 @@ The final core remains shared `objects` plus ordered `sections`, each containing
 
 ## Two selectable translation systems
 
-The proposed system choice concerns how initial translation is performed. Keep it
+The system choice concerns how initial translation is performed. Keep it
 separate from model selection and from the outer validation/correction/reconstruction
 workflow. Both systems sit inside the translation part of `translate` or `run`;
 they do not replace the distinction between those commands and `verbalize`.
 
 | System | Initial translation flow | Saved semantic outputs |
 | --- | --- | --- |
-| `direct` | Original packet -> one main translation call -> candidate SR | Candidate SR; no claim that a separately inspected decomposition exists |
-| `direct` with reference rewriting | Reference substitution -> one main translation call -> candidate SR | Object list, substituted input and source mapping, then candidate SR |
+| `direct` | Original packet -> referent resolution/substitution, decomposition and graph construction inside one main call -> candidate SR | Candidate SR only; no separately inspected rewrite or decomposition |
+| `direct` with a separate rewrite stage (proposed) | Saved reference substitution -> one main translation call -> candidate SR | Object list, substituted input and source mapping, then candidate SR |
 | `staged` | Reference substitution -> explicit decomposition -> graph construction -> deterministic packaging | Object list/substitutions, decomposition tree, graph/SPO records, mappings and candidate SR |
 
-Only `direct` without reference rewriting is currently implemented. Select it with
-`--translation-system direct`, or omit the option to retain the same default. The CLI
-and batch runner reject other system names; there is no staged-to-direct fallback.
+Both `direct` and `staged` are implemented. Direct remains the default; its referent
+handling is internal. Staged exposes three saved semantic stages. A separate two-call
+direct-with-rewrite variant remains proposed. There is no staged-to-direct fallback.
 
-For `direct`, this is one main logical model call, or two initial calls when a separate
-model performs reference substitution. Corrections, HTTP retries, reconstruction and
-judging are additional work and must be counted separately. A staged realization with
-one call for each of its three semantic stages would have three initial calls; exact
-call boundaries and packet-versus-element batching are not fixed by this document.
+For current `direct`, this is one main logical model call. A future separately executed
+reference-substitution stage would make two initial calls. Corrections, HTTP retries,
+reconstruction and judging are additional work and must be counted separately. Staged
+v0.1 makes three initial calls for the complete packet; sections stay inside those calls.
 These counts describe one translation invocation. A case processed through several
 element invocations can require more calls; record the actual number of input units.
 
@@ -247,8 +337,8 @@ each element. Intermediate mappings and stage metadata are additional artifacts.
 
 In the staged system, downstream work must actually consume the saved intermediate
 output. Generating a tree for display while independently translating the source again
-would not establish that the graph was constructed from that tree. Whether graph
-construction can also read original wording is an explicit experimental choice.
+would not establish that the graph was constructed from that tree. Staged v0.1 also
+supplies original wording for support inspection, recording this choice explicitly.
 
 ## Code boundary and planned extensions
 
@@ -264,8 +354,13 @@ spo_legal/
 |   |   |-- system.py
 |   |   |-- prompts.py
 |   |   `-- prompt_templates/
-|   |-- staged/               # planned; not created yet
+|   |-- staged/               # implemented v0.1; first run rejected reference outputs
 |   |   |-- system.py
+|   |   |-- contracts.py
+|   |   |-- references.py
+|   |   |-- decomposition.py
+|   |   |-- graph.py
+|   |   |-- prompts.py
 |   |   `-- prompt_templates/
 |   `-- references.py         # planned shared optional substitution stage
 |
@@ -307,9 +402,10 @@ TranslationSystem.translate(packet, prompt_style, services)
     -> TranslationResult(raw_representation, selected_input, schema_version)
 ```
 
-`TranslationServices` supplies recorded input storage and generation callbacks. The
+`TranslationServices` supplies recorded input, output-artifact and generation callbacks. The
 generation callback uses the injected `ModelRuntime` or the supplied fixture response.
-`DirectTranslationSystem` invokes it once. Stage requests, responses and metadata are
+`DirectTranslationSystem` invokes it once; `StagedTranslationSystem` invokes it three
+times when all preceding stages pass their checks. Stage requests, responses and metadata are
 saved by the outer controller; final validation and correction remain outside the system.
 
 System code specifies the semantic stage, instructions and expected response contract.
@@ -318,8 +414,9 @@ keys, or own reconstruction and evaluation. The outer runner handles shared fina
 validation and the configured bounded correction policy. Detailed semantic correction
 and acceptance policies remain a separate discussion.
 
-Existing top-level artifact categories remain the starting point. Proposed intermediate
-outputs can live under `02_translation/` with named subdirectories. Any runtime layout
+Existing top-level artifact categories remain. Staged intermediate outputs live under
+`02_translation/01_references`, `02_decomposition`, and `03_graph`. The artifact layout
+version is now 3; existing paths are preserved. Any further runtime layout
 change must update deterministic path mapping and recorded metadata; do not rearrange
 historical evidence to resemble a newer system.
 
@@ -412,16 +509,20 @@ valid JSON, or fluent reconstruction is not proof of preserved meaning.
 
 Implementation status and remaining sequence:
 
-1. Implemented: extract the existing direct path and inject model execution, preserving
-   its prompt and shared correction policy. Source inspection only; execution verification
-   remains deferred until explicitly requested.
-2. Add optional reference substitution with saved object descriptions, substituted
-   wording and source mappings.
-3. Implement the staged tree-to-graph path against concrete agreed intermediate records.
+1. Implemented: extract the direct path and inject model execution. The v0.8 refactor
+   was exercised by the linked five-case run. Direct v0.9 subsequently updates the
+   one-call prompt/examples with early referent handling and the tree-to-graph procedure;
+   the linked five-case run records execution and remaining meaning errors. Shared
+   correction policy remains v0.7.
+2. Implemented: staged v0.1's reference substitution, decomposition and graph path,
+   three stage contracts, connected examples and controls. The first three-case run
+   rejected all reference outputs; downstream stages remain unexercised.
+3. Next discussion: simplify the reference anchoring/selection contract, address the
+   recorded meaning risks, then authorize any further implementation or runtime iteration.
 4. Add a hosted-model adapter when its serving protocol and required capabilities are
    selected; model profiles remain external to both systems.
 
-Exact intermediate JSON schemas, graph-stage source access, call granularity, model-profile
-configuration syntax and further CLI options still need agreement before their
-implementation. This document does not authorize model calls, tests, dataset generation
+Intermediate contracts, graph-stage source access, initial call granularity and controls
+are implemented as described above. Model-profile configuration and intermediate repair
+remain future work. This document does not authorize model calls, tests, dataset generation
 or new correction behavior.

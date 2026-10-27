@@ -30,7 +30,7 @@ Exact selected reasoning + marked context
 | Document | What it explains |
 | --- | --- |
 | [TRANSLATION_PIPELINE_DESIGN.md](TRANSLATION_PIPELINE_DESIGN.md) | Prepared-packet-to-SR procedure and the first single-call realization |
-| [TRANSLATION_PIPELINE_REALIZATION.md](TRANSLATION_PIPELINE_REALIZATION.md) | Concrete reference/tree/SPO outputs, implemented direct-system boundary, and proposed staged realization |
+| [TRANSLATION_PIPELINE_REALIZATION.md](TRANSLATION_PIPELINE_REALIZATION.md) | Direct/staged execution, concrete intermediate outputs, settings, and inspection paths |
 | [SYMBOLIC_REPRESENTATION.md](SYMBOLIC_REPRESENTATION.md) | Phase 2 baseline, paper adaptation, general conventions, section organization, and open work |
 | [PLAN.md](PLAN.md) | Objectives, research phases, current evidence, and the next development iteration |
 | [PROMPTING.md](PROMPTING.md) | Current translator/correction/verbalizer instructions and demonstrations |
@@ -44,7 +44,7 @@ Exact selected reasoning + marked context
 Technical readers support flat **v0.1** and section-based **v0.2**. The latter shares
 objects while organizing statements/groups inside ordered sections. Validation,
 reference repair, verbalizer input, and fixture rendering preserve that organization.
-The active translator requests v0.2: its v0.8 instructions and two fixed synthetic
+The active translator requests v0.2: its v0.10 instructions and two fixed synthetic
 demonstrations use the same section-based contract. They guide shared referent and
 predicate reuse while preserving each source's divisions. Input discovery and cleanup
 are deferred; five substantive inputs have been prepared manually. The baseline uses
@@ -52,9 +52,45 @@ one joint translation call per judgment.
 
 The existing approach is now named `direct` and lives under `spo_legal/translation/direct/`.
 `--translation-system direct` is the default for `translate`, `run`, and the batch runner.
-Its v0.8 prompt and demonstrations are unchanged. Validation, bounded correction and
-reconstruction remain shared. The staged system and optional reference rewriting are
-not implemented yet; selecting an unknown system fails before run creation.
+Its v0.10 prompt handles shared referents/minimal mention substitution, connected
+decomposition and SPO construction inside that one call. Only the final SR is returned;
+no rewritten passages or decomposition trees are saved. The small v0.10 revision
+prioritizes direct SPOs, keeps identifying descriptions in labels while decomposing
+relationships, and clarifies argument roles and event/group construction. Its
+[v0.10 five-case run](runs/development/20261026-direct-v010-five-case/review.md) accepted
+four SRs structurally, rejected Bale Bandung's repair-created cycle and retained
+serious meaning errors, particularly from correction. No test suite or reconstruction
+was run. The preceding v0.9
+[five-case development run](runs/development/20261026-direct-v09-five-case/review.md)
+produced four structurally accepted SRs and an initial cycle rejection in Bale Bandung.
+Source review found substantial meaning errors; no test suite or reconstruction was run.
+Validation, bounded correction and reconstruction remain shared.
+The first `staged` implementation is also selectable. It makes three initial calls:
+referent resolution -> connected decomposition -> graph construction. Code applies
+anchored referent substitutions and assembles the same v0.2 SR. The model sees readable
+passage/context text; packet preparation is unchanged. Full resolved passages, a nested
+tree view, source links and graph mappings are saved under `02_translation/`.
+Two connected fictional demonstrations cover simple SPOs, planned events, coreference,
+definitions, and attributed conclusions. The first authorized
+[staged run](runs/development/20261027-staged-v01-hard-three/review.md) attempted Bondowoso,
+Bale Bandung and Sleman: all failed reference validation (overlap or nonexistent quote
+occurrence), leaving decomposition/graph unrun. Additional source/meaning risks were
+inspected. Three calls used 31,204 tokens; no fixes, reruns, tests or reconstruction.
+
+For example, to select staged translation when a run is explicitly desired:
+
+```powershell
+python -X utf8 -m spo_legal translate --provider gemini --packet data/packets/bondowoso_substantive.json --translation-system staged --env-file .env.local
+```
+
+Staged defaults to correction disabled. `--correction` enables the existing final-SR
+reference repair; `--no-correction` disables it. `--reference-corrections 0|1|2` sets its
+budget. Intermediate-stage failure always skips dependent stages; intermediate repair
+is not implemented. Batches default to stopping on the first failed staged case;
+`--no-stop-on-failure` continues to the next case. Direct retains its defaults of up to
+two final-SR repairs and continuing the batch. Flags and effective budgets are recorded.
+See the [realization guide](TRANSLATION_PIPELINE_REALIZATION.md#first-staged-implementation)
+for the exact handoffs and remaining limitations. Unknown systems fail before run creation.
 
 Model execution goes through `spo_legal/models/`, independently of the translation
 procedure. The installed backend remains Gemini, with the same model-name and credential
@@ -81,11 +117,11 @@ execution paths, not semantic fidelity or reconstruction. No broad test suite wa
 
 The SR guide now clarifies how event objects connect an action's participants and
 circumstances, while statement references describe claims and their stated grounds.
-The corrected five-case examples illustrate that target. Translator v0.8, correction
+The corrected five-case examples illustrate that target. Translator v0.10, correction
 v0.7 and verbalizer v0.5 now apply the conventions; the two active demonstrations use
 fictional books and a camera. Corrected case answers remain outside the model input.
 
-Translator v0.8 implements the first single-call decomposition procedure: read complete
+Translator v0.8 implemented the first single-call decomposition procedure: read complete
 element discussions, separate smaller meanings while retaining their connections, then
 construct SPOs and review source coverage in both directions. The book demonstration
 also preserves an intended handover. This revision was inspected without tests or new

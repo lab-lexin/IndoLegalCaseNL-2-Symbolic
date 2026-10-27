@@ -4,6 +4,38 @@ Read [SYMBOLIC_REPRESENTATION.md](SYMBOLIC_REPRESENTATION.md) for the general ta
 This document explains the implemented prompting mechanism, section organization,
 and the boundary between instructions and evaluated model behavior.
 
+## Staged v0.1
+
+`--translation-system staged` selects three initial calls with separate response
+contracts, templates, versions/hashes, requests/responses and usage. The first authorized
+[three-case attempt](runs/development/20261027-staged-v01-hard-three/review.md) rejected
+all reference outputs for overlap/nonexistent occurrences. Downstream stages remain
+unexercised; no fixes, reruns, tests or reconstruction were performed.
+
+| Template under `translation/staged/prompt_templates/` | Responsibility |
+| --- | --- |
+| `references.md` | Shared referents, coreference/nya and exact anchored substitutions; code saves complete resolved passages |
+| `decomposition.md` | Exact fragments, parent links, qualifications/scope, supported omitted arguments and shared occurrences |
+| `graph.md` | Consume decomposition, choose direct/event/claim SPOs, preserve identities and map units to graph records |
+
+Each follows task -> input -> procedure -> preservation rules -> output format -> final
+inspection. Few-shot mode includes two fixed fictional chains from `examples.json`;
+the compiler derives each later example's input from earlier outputs. Zero-shot omits
+those demonstrations. Corrected development-case answers are not supplied.
+
+The first model sees clearly labelled context/passages with exact text and IDs. Code
+applies replacements, preserving all characters outside the selected edit spans. The
+second model sees original and resolved text with shared referents. The graph model
+receives the actual decomposition, established objects and original text for inspection.
+Reported source links/mappings and structural checks do not prove semantic fidelity.
+
+Staged defaults to no correction. Explicit `--correction` enables existing final-SR
+reference repair only; intermediate-stage repair is not implemented. Batch stopping is
+independent: `--no-stop-on-failure` continues to the next case while dependent stages of
+the failed case remain unrun. See the realization guide for the full contracts.
+
+## Direct-system background
+
 ```text
 Prepared passage IDs/text + marked context
      + general instructions + optional fixed demonstrations
@@ -22,8 +54,8 @@ Prepared passage IDs/text + marked context
 
 | Resource | Responsibility | Current version |
 | --- | --- | --- |
-| [Translator](spo_legal/translation/direct/prompt_templates/translator.md) | Joint v0.2 translation with chunk-first meaning decomposition, connected SPOs, and source review in both directions | 0.8 |
-| [Synthetic examples](spo_legal/translation/direct/prompt_templates/examples.json) | Two fixed fictional input/output demonstrations | Book movement/intended handover/sale intention and joint camera sale/evidence/conclusion |
+| [Translator](spo_legal/translation/direct/prompt_templates/translator.md) | Direct SPO first, entity/relationship separation, shared referents, connected decomposition and role/source audit | 0.10 |
+| [Synthetic examples](spo_legal/translation/direct/prompt_templates/examples.json) | Two fixed fictional input/output demonstrations | Simple carrying plus nested purposes; simple conceptual inclusions plus joint sale/evidence/conclusion |
 | [Reference correction](spo_legal/correction/prompt_templates/reference_correction.md) | Proposed edits for flagged records and necessary additions; Python checks scope and assembles the SR | 0.7 |
 | [Verbalizer](spo_legal/reconstruction/prompt_templates/verbalizer.md) | Follow event and claim links in the accepted core; preserve unknown participants and source scope | 0.5 |
 
@@ -37,7 +69,7 @@ also completed a [five-case live batch](runs/development/20261020-restricted-edi
 All five completed structurally; repairs still erased meaningful arguments in two cases.
 The SR schema remains v0.2.
 
-Translator v0.8 is the first realization of
+Translator v0.8 was the first realization of
 [TRANSLATION_PIPELINE_DESIGN.md](TRANSLATION_PIPELINE_DESIGN.md). It adds an explicit
 decomposition step and extends the book example with a purpose-linked handover. The
 camera example remains the second pair. After source inspection, the authorized
@@ -46,7 +78,37 @@ exercised this revision. All cases completed structurally; source review found m
 errors, destructive corrections, and broad omissions in Sleman. No automated tests or
 independent semantic judging were run.
 
+Translator v0.9 updates the direct call to follow
+[TRANSLATION_PIPELINE_REALIZATION.md](TRANSLATION_PIPELINE_REALIZATION.md): establish
+shared referents before decomposing, interpret mentions through those IDs without
+paraphrasing source clauses, retain attachments recursively, and construct event/claim
+links before packaging the final SR. Both fictional pairs use event subjects for event
+properties. The first now includes context-supported aliases and nested intended spending.
+The final audit explicitly guards against lost targets and circular claim/group references.
+The subsequent authorized
+[five-case translation-only run](runs/development/20261026-direct-v09-five-case/review.md)
+returned four structurally accepted SRs and rejected Bale Bandung for an initial cycle.
+Only Sukoharjo was first-pass valid. Source inspection found missing definition content,
+incorrect roles and participant links, and a damaging Bondowoso group repair. No test
+suite, reconstruction or independent semantic judge was run. The prompt procedure is
+implemented, but this run does not demonstrate an overall quality improvement.
+
 ## A general translation contract
+
+Direct v0.10 is a small prompt revision after the v0.9 source review. Use a single
+direct SPO whenever sufficient; preserve identifying item descriptions in labels while
+decomposing expressed relationships. Check argument roles, resolve pronoun arguments
+into actual item links, and use event-property predicates when the subject is an event.
+Construct event statements before any group that combines them, then add group-level
+attribution/grounds outside that group. No new schema, runtime check or correction
+policy is introduced. The two existing fictional pairs now also demonstrate simple
+carrying and generic conceptual inclusion without additional event structures.
+The subsequent authorized [v0.10 five-case run](runs/development/20261026-direct-v010-five-case/review.md)
+returned four structurally accepted SRs and rejected Bale Bandung after correction
+created cycles. Only Sukoharjo was first-pass valid. Local participant/role improvements
+coexist with damaging reference repairs: Bondowoso substituted unrelated IDs and
+Wonosari lost six definition targets to null. Ten calls reported 103,891 tokens.
+No tests, reruns, fixes, reconstruction or independent judging were performed.
 
 The translator receives selected content in source order and separately marked context.
 It represents stated conclusions and connections without supplying missing premises.
@@ -59,20 +121,27 @@ is `0.2`; loaded demonstrations must match. The request and local model-output c
 the same version. Legacy v0.1 cores remain readable, but are rejected as responses to a
 v0.2 translation request.
 
-The template orders the task as section identification → smaller meanings with their
-connections → shared objects and reusable relations → meaningful SPOs and event/claim
-links → qualifications → stated grounds. Its final audit checks structure, global
-references, reuse, and source coverage in both directions. These responsibilities
-share one initial model call; no intermediate decomposition or process report is emitted.
+The template orders the task as complete discussions → shared referents/minimal mention
+substitution → smaller meanings with their attachments → connected SPO graph → packaging
+and source audit. Qualifications, attribution and stated grounds retain their scope
+throughout. These responsibilities share one initial model call; no substituted text,
+decomposition tree or process report is emitted or independently inspected.
 
 ### The single-call realization
 
 Code projects the packet to selected passage/context IDs and text, prepares the
-instructions and optional demonstrations, and requests one complete SR. The model
-reads complete element discussions as working chunks, separates each expressed
-relationship while retaining what it describes, then applies the direct-relation,
-event-object, and claim-reference conventions. Chunks can share referents and explicit
-grounds; each keeps the source's actual section placement.
+instructions and optional demonstrations, and requests one complete SR. The model is
+instructed to read complete discussions, establish a shared referent dictionary and use
+minimal mention substitution internally. For example, context can identify `terdakwa`,
+`Ina` and a clearly referring `ia` as one Rina object. This does not authorize rewriting
+verbs/connectors or importing context-only findings. Decomposition then retains the
+relationships and attachments before choosing direct relations, event properties or
+claim references. Each chunk keeps the source's actual section placement.
+
+No Python substitution stage, separate rewrite request or saved intermediate contract
+is introduced. The dictionary can grow as decomposition reveals events or other
+referents; existing supported identities remain stable. These are prompting instructions,
+not deterministic guarantees that the model performed each responsibility correctly.
 
 Splitting repeats within a smaller part when it contains further relationships. It
 does not occur mechanically at commas, conjunctions, or line breaks. Qualifications
@@ -97,8 +166,9 @@ dynamic Indonesian names; reuse a name for equivalent meaning, direction, and
 qualifications rather than introducing synonyms. Distinct meanings remain distinct.
 These are model instructions, not deterministic entity resolution or predicate matching.
 Use a shared event object when an action needs connected participants or circumstances.
-The event can receive actor, affected item, origin, destination, time, permission or
-price relations. Ordinary ownership and simple states can remain direct SPOs; every
+The event is preferably the subject of actor, affected item, origin, destination, time,
+permission or price relations, such as `o_movement --dilakukan_oleh--> o_rina`.
+Ordinary ownership and simple states can remain direct SPOs; every
 verb does not require an event. Fulfilment can be a unary predicate with `null`.
 
 Statement IDs identify claims. Attribution, proof assessment and stated grounds attach
@@ -120,13 +190,14 @@ Few-shot mode supplies two fixed synthetic pairs; zero-shot mode omits the pairs
 retaining the general instructions. Demonstrations teach format and reusable distinctions.
 The actual target case's manual representation is not supplied as its answer.
 
-The first pair has two headings: Rina moves three books from a cupboard to a desk without
-Damar's permission, for an intended handover to a buyer, then intends to sell the same
-books but has not sold them at arrest. It connects the movement's item, origin,
-destination, time and permission, preserves entire ownership, and links its purpose
-to an intended handover of the same books to an unnamed intended recipient. It asserts
-neither a completed handover nor a completed sale, and supplies no handover performer
-that the passive source wording leaves unstated.
+The first pair has two headings and a short identity context. `Terdakwa`, `Ina` and
+`ia` resolve to `o_rina`, labeled Rina alias Ina. Actual movement of three books keeps
+its origin, destination, time, absent permission and Lilis's instruction connected.
+An intended handover retains its unspecified performer and intended recipient. The
+later sale, its expected proceeds and the medicine purchase stay in the plan; police
+arrest and Damar's report are connected separately. The same books, people and intended
+sale are reused across mentions. No completed handover, sale, proceeds or spending
+is asserted. This is a fictional example, not a corrected answer to a real packet.
 
 The second pair has two headings inside one passage. Bima and Sari jointly sell a camera
 to Nuri for Rp750,000; their compatible accounts support the finding. A later section
@@ -139,8 +210,9 @@ Neither pair supplies a general legal sufficiency rule.
 
 `load_examples()` reads only the packaged
 `translation/direct/prompt_templates/examples.json` resource. The direct-system
-extraction relocated this file and `translator.md` without rewriting their bytes;
-prompt versions and demonstration content remain unchanged. Correction and reconstruction
+extraction initially relocated this file and `translator.md` without rewriting their
+bytes. The subsequent v0.9 revision changes both resources and records new example IDs
+and hashes; historical requests retain their original content. Correction and reconstruction
 own their compilers and templates under `correction/` and `reconstruction/`. Shared
 `prompts/common.py` owns only reusable prompt records, loading and formatting helpers.
 The loader does not discover examples in `data/examples` or read the corrected five-case drafts,
@@ -219,7 +291,8 @@ Five substantive inputs are prepared manually in
 The active baseline uses one joint translation call per judgment and returns the v0.2
 section-based core. Translator v0.7 was exercised in the retained 2026-10-20 five-case
 run; v0.8 was exercised in the linked seven-case translation-only batch, which retained
-substantial meaning errors. Preserve original divisions, including
+substantial meaning errors. The linked v0.9 five-case run also retains source meaning
+errors. Preserve original divisions, including
 combined elements and within-line boundaries. Automated input
 normalization and corpus-level section discovery are deferred.
 

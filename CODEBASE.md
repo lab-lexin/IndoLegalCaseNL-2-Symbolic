@@ -6,6 +6,25 @@ source-free verbalizer → saved reconstruction → researcher review.
 
 ## Responsibilities
 
+The first `staged` system is implemented. Its first authorized three-case run rejected
+all reference outputs; decomposition/graph remain unexercised. No fixes, reruns or tests
+were performed; see the retained run review. `translation/staged/system.py` coordinates three
+recorded calls. `references.py` applies exact anchored substitutions, `decomposition.py`
+checks parent-linked source units and derives a nested inspection tree, and `graph.py`
+assembles the v0.2 core while preserving established objects and source section order.
+`contracts.py` owns the intermediate schemas/check helpers. `prompts.py` loads three
+templates and two connected fictional demonstrations. The graph call receives the saved
+decomposition and original text. Recorded mappings are traceability, not semantic proof.
+
+`TranslationServices.save_artifact` lets a system save parsed outputs and stage reports
+through the runner's deterministic artifact mapping. `pipeline.py` records internal
+failures and unrun dependent stages. `batch.py` owns stop/continue between cases;
+`--no-stop-on-failure` never bypasses a failed intermediate inside a case. Staged defaults
+to correction off and batch stopping on; direct retains its previous defaults. Optional
+`--correction` uses existing final-SR reference repair only. Intermediate repair is not
+implemented. The current final-SR fixture cannot simulate staged calls and is rejected
+for staged execution before run creation.
+
 The independent [small-model inference engine](spo_legal/small_lm/inference/README.md)
 owns private vLLM deployment, its process lifecycle/resource measurements, and optional
 prepared-message inference with saved streams and resume. It exposes an authenticated
@@ -22,7 +41,7 @@ were performed for it.
 | [translation/contracts.py](spo_legal/translation/contracts.py) | Define recorded generation services and the unchecked translation result |
 | [translation/registry.py](spo_legal/translation/registry.py) | Select an implemented translation system; currently `direct` only |
 | [translation/direct/system.py](spo_legal/translation/direct/system.py) | Perform the existing input projection and one initial generation |
-| [translation/direct/prompts.py](spo_legal/translation/direct/prompts.py) | Own the direct v0.8 compiler, demonstrations, and their resource loading |
+| [translation/direct/prompts.py](spo_legal/translation/direct/prompts.py) | Own the direct v0.10 compiler, demonstrations, and their resource loading |
 | [schema.py](spo_legal/schema.py) | Parse JSON, check the core and dependencies, and provide a generation schema |
 | [correction/edits.py](spo_legal/correction/edits.py) | Define permitted repairs, check edit authority, and assemble an SR copy |
 | [correction/prompts.py](spo_legal/correction/prompts.py) | Compile the v0.7 repair request and load its own template |
@@ -68,8 +87,9 @@ Standalone `verbalize` does not select or invoke a translation system.
 
 `translator_input()` selects only passage/context IDs and text. `compile_translator()`
 loads the direct system's Markdown template and, in few-shot mode, two fixed synthetic
-pairs from `translation/direct/prompt_templates/`. Those files were moved without byte
-changes. The compiler is `translation/direct/prompts.py`; the shared input projection
+pairs from `translation/direct/prompt_templates/`. The refactor initially moved these
+resources without byte changes; the subsequent v0.9 revision updates both. The compiler
+is `translation/direct/prompts.py`; the shared input projection
 is `packets.translator_input()`. Correction and reconstruction own their separate
 compilers and templates. No root compatibility modules duplicate their implementations.
 `prompts/common.py` supplies `CompiledPrompt`, which stores separate instructions and
@@ -78,17 +98,33 @@ user data with versions and hashes.
 Its `schema_version` identifies the SR format; correction additionally supplies its own
 `response_schema` and `response_contract`. The active translator
 uses v0.2 with matching section-based instructions and examples. The prompt version is
-0.8; fixed demonstration IDs and hashes distinguish revised examples from historical runs.
+0.10; fixed demonstration IDs and hashes distinguish revised examples from historical runs.
 Only the packaged fictional pairs are loaded. Corrected development drafts and review
 metadata are not discovered or injected as answers. The same compiler handles event
 objects and claim references through the existing schema; no extra extraction call is added.
 
-V0.8 adds an explicit meaning-decomposition responsibility before referent assignment
-and SPO construction. The model reads each complete element discussion, separates
-relationships with their scope intact, and reviews source -> SR and SR -> source.
-Only the resulting SR is returned. The first fictional pair also includes a movement's
-intended handover; the joint-sale pair remains the second demonstration. This revision
-was initially inspected without execution, then exercised by the authorized
+V0.10 changes only the direct instructions/demonstrations and recorded prompt version:
+prefer a direct SPO when sufficient, separate identifying descriptions from relationships,
+check participant roles and construct event statements before their claim groups. It
+was exercised by the [v0.10 five-case batch](runs/development/20261026-direct-v010-five-case/review.md):
+four structural completions and one correction-cycle rejection, with serious remaining
+meaning errors. No tests or reconstruction were run. Runtime orchestration, schema and
+correction remain the preceding mechanisms.
+
+V0.9 orders the prompt as complete discussions -> shared referents/minimal mention
+substitution -> recursive decomposition with attachments -> connected SPO graph ->
+packaging and source audit. This all happens within the same `generate` invocation;
+Python neither rewrites source text nor receives a decomposition tree. Event properties
+prefer event subjects, while statements remain claim references. The revised book pair
+demonstrates alias reuse and nested purposes; the camera pair demonstrates a joint event,
+evidence and conclusion references without a cycle. The authorized
+[v0.9 five-case run](runs/development/20261026-direct-v09-five-case/review.md) exercised
+the updated prompt: four accepted SRs and one initial cycle rejection. Source inspection
+found meaning errors even in accepted outputs. No tests or reconstruction were run.
+These are prompting conventions, not independently verified internal stages.
+
+The preceding v0.8 revision introduced chunk-first decomposition and was exercised by the
+authorized
 [seven-case translation-only batch](runs/development/20261022-seven-case-translation-v08/review.md).
 All cases completed structurally and usage was recorded; source review found meaning
 errors. No automated tests were run.
@@ -126,10 +162,12 @@ run cannot receive a model runtime. A hosted-model adapter and external model-pr
 file are not implemented by this extraction. The CLI obtains available providers from
 the runtime module, and the batch runner passes its selected `--provider` explicitly.
 
-`run.json.translation_system` and batch settings record `direct`; standalone
-verbalization records no translation system. Artifact paths and the shared acceptance
-flow remain unchanged. Source inspection was performed; tests and model calls were
-not run for this refactor.
+`run.json.translation_system` and batch settings record `direct` or `staged`; standalone
+verbalization records no translation system. Existing artifact paths are preserved;
+layout v3 adds three subdirectories under `02_translation/` for staged execution.
+Final SR validation and accepted-output routing remain shared. Source inspection was
+performed initially; the later three-case attempt exercised reference generation and
+rejection only, without automated tests or downstream model calls.
 
 The later authorized [five-case direct runtime check](runs/development/20261025-direct-refactor-five-case/verification.md)
 exercised translation, correction, final-SR routing and normalized usage. Four cases
