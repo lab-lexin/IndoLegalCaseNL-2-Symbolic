@@ -55,7 +55,7 @@ def main(argv: list[str] | None = None) -> int:
             "--translation-system",
             choices=TRANSLATION_SYSTEMS,
             default="direct",
-            help="Translation procedure; direct preserves the existing approach",
+            help="Translation procedure: direct or three-call staged generation",
         )
         command.add_argument(
             "--prompt-style",
@@ -73,8 +73,15 @@ def main(argv: list[str] | None = None) -> int:
             "--reference-corrections",
             type=int,
             choices=(0, 1, 2),
-            default=2,
-            help="Maximum reference repair calls; default 2; use 0 for first-pass only",
+            default=None,
+            help="Final-SR reference repair budget; defaults: direct 2, staged 0",
+        )
+        command.add_argument(
+            "--correction",
+            dest="enable_correction",
+            action=argparse.BooleanOptionalAction,
+            default=None,
+            help="Enable/disable final-SR reference repair; staged defaults to disabled",
         )
 
     verbalizer = commands.add_parser(
@@ -151,6 +158,7 @@ def main(argv: list[str] | None = None) -> int:
             output_mode=getattr(args, "output_mode", "schema"),
             temperature=args.temperature,
             reference_corrections=getattr(args, "reference_corrections", 0),
+            enable_correction=getattr(args, "enable_correction", None),
             translation_system=getattr(args, "translation_system", "direct"),
         )
         summary = {"status": result.status, "output_dir": str(result.output_dir)}

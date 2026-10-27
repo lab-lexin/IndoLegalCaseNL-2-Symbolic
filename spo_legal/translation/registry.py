@@ -5,8 +5,9 @@ from __future__ import annotations
 from ..errors import InputError
 from .contracts import TranslationSystem
 from .direct.system import DirectTranslationSystem
+from .staged.system import StagedTranslationSystem
 
-_SYSTEMS = {"direct": DirectTranslationSystem}
+_SYSTEMS = {"direct": DirectTranslationSystem, "staged": StagedTranslationSystem}
 TRANSLATION_SYSTEMS = tuple(_SYSTEMS)
 
 

@@ -6,6 +6,7 @@ from collections.abc import Callable
 from dataclasses import dataclass
 from typing import Any, Protocol
 
+from ..errors import InputError
 from ..prompts.common import CompiledPrompt
 
 
@@ -15,6 +16,7 @@ class TranslationServices:
 
     save_input: Callable[[str, dict[str, Any]], None]
     generate: Callable[[str, CompiledPrompt], str]
+    save_artifact: Callable[[str, str, Any], None] | None = None
 
 
 @dataclass(frozen=True)
@@ -39,3 +41,22 @@ class TranslationSystem(Protocol):
         prompt_style: str,
         services: TranslationServices,
     ) -> TranslationResult: ...
+
+
+def correction_limit(
+    system: str, requested: int | None, enabled: bool | None
+) -> int:
+    """Resolve one effective repair budget; staged generation starts without repair."""
+    if requested is not None and (
+        type(requested) is not int or requested not in (0, 1, 2)
+    ):
+        raise InputError("invalid_reference_corrections")
+    if enabled is not None and type(enabled) is not bool:
+        raise InputError("invalid_correction_setting")
+    if enabled is False:
+        return 0
+    if enabled is True and requested == 0:
+        raise InputError("incompatible_correction_settings")
+    if requested is not None:
+        return requested
+    return 2 if enabled is True or system == "direct" else 0

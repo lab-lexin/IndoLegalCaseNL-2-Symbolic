@@ -1,0 +1,618 @@
+[
+  {
+    "id": "fictional_direct_and_planned_sale_v1",
+    "input": {
+      "passages": [
+        {
+          "id": "p1",
+          "text": "Lilis membawa tas biru."
+        },
+        {
+          "id": "p2",
+          "text": "Rina membawa buku milik Sari ke kios untuk dijual."
+        },
+        {
+          "id": "p3",
+          "text": "Buku itu belum sempat dijual ketika Rina ditangkap."
+        }
+      ],
+      "context": [
+        {
+          "id": "c1",
+          "text": "Rina juga disebut Ina."
+        }
+      ]
+    },
+    "references": {
+      "objects": {
+        "o_lilis": "Lilis",
+        "o_tas": "tas biru",
+        "o_rina": "Rina, juga disebut Ina",
+        "o_buku": "buku yang dibahas",
+        "o_sari": "Sari",
+        "o_kios": "kios yang disebutkan"
+      },
+      "resolutions": [
+        {
+          "passage_id": "p1",
+          "source_text": "Lilis",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_lilis"
+        },
+        {
+          "passage_id": "p1",
+          "source_text": "tas biru",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_tas"
+        },
+        {
+          "passage_id": "p2",
+          "source_text": "Rina",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_rina"
+        },
+        {
+          "passage_id": "p2",
+          "source_text": "buku",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_buku"
+        },
+        {
+          "passage_id": "p2",
+          "source_text": "Sari",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_sari"
+        },
+        {
+          "passage_id": "p2",
+          "source_text": "kios",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_kios"
+        },
+        {
+          "passage_id": "p3",
+          "source_text": "Buku itu",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_buku"
+        },
+        {
+          "passage_id": "p3",
+          "source_text": "Rina",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_rina"
+        }
+      ]
+    },
+    "decomposition": {
+      "sections": [
+        {
+          "id": "sec_uraian",
+          "heading": "",
+          "units": [
+            {
+              "id": "u1",
+              "text": "o_lilis membawa o_tas.",
+              "passage_id": "p1",
+              "parent_id": null,
+              "connector": ""
+            },
+            {
+              "id": "u2",
+              "text": "o_rina membawa o_buku",
+              "passage_id": "p2",
+              "parent_id": null,
+              "connector": ""
+            },
+            {
+              "id": "u3",
+              "text": "milik o_sari",
+              "passage_id": "p2",
+              "parent_id": "u2",
+              "connector": "milik",
+              "about": "o_buku"
+            },
+            {
+              "id": "u4",
+              "text": "ke o_kios",
+              "passage_id": "p2",
+              "parent_id": "u2",
+              "connector": "ke"
+            },
+            {
+              "id": "u5",
+              "text": "untuk dijual",
+              "passage_id": "p2",
+              "parent_id": "u2",
+              "connector": "untuk",
+              "arguments": [
+                {
+                  "role": "barang_yang_dijual",
+                  "referent_id": "o_buku"
+                }
+              ]
+            },
+            {
+              "id": "u6",
+              "text": "o_buku belum sempat dijual",
+              "passage_id": "p3",
+              "parent_id": null,
+              "connector": ""
+            },
+            {
+              "id": "u7",
+              "text": "ketika o_rina ditangkap.",
+              "passage_id": "p3",
+              "parent_id": "u6",
+              "connector": "ketika"
+            }
+          ]
+        }
+      ],
+      "shared_occurrences": [
+        {
+          "id": "r_sale",
+          "unit_ids": [
+            "u5",
+            "u6"
+          ]
+        }
+      ]
+    },
+    "graph": {
+      "new_objects": {
+        "e_bawa": "pembawaan buku ke kios yang disebutkan",
+        "e_jual": "penjualan buku yang dimaksud",
+        "e_tangkap": "penangkapan Rina yang disebutkan"
+      },
+      "sections": [
+        {
+          "id": "sec_uraian",
+          "statements": [
+            {
+              "id": "s1",
+              "spo": [
+                "o_lilis",
+                "membawa",
+                "o_tas"
+              ]
+            },
+            {
+              "id": "s2",
+              "spo": [
+                "o_buku",
+                "milik",
+                "o_sari"
+              ]
+            },
+            {
+              "id": "s3",
+              "spo": [
+                "e_bawa",
+                "dilakukan_oleh",
+                "o_rina"
+              ]
+            },
+            {
+              "id": "s4",
+              "spo": [
+                "e_bawa",
+                "barang_yang_dibawa",
+                "o_buku"
+              ]
+            },
+            {
+              "id": "s5",
+              "spo": [
+                "e_bawa",
+                "tujuan_lokasi",
+                "o_kios"
+              ]
+            },
+            {
+              "id": "s6",
+              "spo": [
+                "e_bawa",
+                "untuk",
+                "e_jual"
+              ]
+            },
+            {
+              "id": "s7",
+              "spo": [
+                "e_jual",
+                "barang_yang_dijual",
+                "o_buku"
+              ]
+            },
+            {
+              "id": "s8",
+              "spo": [
+                "e_jual",
+                "belum_sempat_dilakukan_ketika",
+                "e_tangkap"
+              ]
+            },
+            {
+              "id": "s9",
+              "spo": [
+                "e_tangkap",
+                "terhadap",
+                "o_rina"
+              ]
+            }
+          ],
+          "groups": []
+        }
+      ],
+      "unit_statements": {
+        "u1": [
+          "s1"
+        ],
+        "u2": [
+          "s3",
+          "s4"
+        ],
+        "u3": [
+          "s2"
+        ],
+        "u4": [
+          "s5"
+        ],
+        "u5": [
+          "s6",
+          "s7"
+        ],
+        "u6": [
+          "s8"
+        ],
+        "u7": [
+          "s8",
+          "s9"
+        ]
+      },
+      "occurrence_objects": {
+        "r_sale": "e_jual"
+      }
+    }
+  },
+  {
+    "id": "fictional_definition_claim_and_suffix_v1",
+    "input": {
+      "passages": [
+        {
+          "id": "p1",
+          "text": "Ad 2. Unsur mengambil barang."
+        },
+        {
+          "id": "p2",
+          "text": "Dalam uraian ini, barang mencakup benda berwujud dan benda tidak berwujud."
+        },
+        {
+          "id": "p3",
+          "text": "Dimas mengambil kamera milik Rudi. Pemiliknya adalah Rudi."
+        },
+        {
+          "id": "p4",
+          "text": "Majelis berpendapat bahwa unsur mengambil barang terpenuhi berdasarkan pengambilan kamera tersebut."
+        }
+      ],
+      "context": []
+    },
+    "references": {
+      "objects": {
+        "o_unsur": "unsur mengambil barang dalam uraian ini",
+        "o_barang": "konsep barang",
+        "o_berwujud": "benda berwujud",
+        "o_tidak_berwujud": "benda tidak berwujud",
+        "o_dimas": "Dimas",
+        "o_kamera": "kamera yang dibahas",
+        "o_rudi": "Rudi",
+        "o_majelis": "Majelis yang menyampaikan pendapat"
+      },
+      "resolutions": [
+        {
+          "passage_id": "p1",
+          "source_text": "Unsur mengambil barang",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_unsur"
+        },
+        {
+          "passage_id": "p2",
+          "source_text": "barang",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_barang"
+        },
+        {
+          "passage_id": "p2",
+          "source_text": "benda berwujud",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_berwujud"
+        },
+        {
+          "passage_id": "p2",
+          "source_text": "benda tidak berwujud",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_tidak_berwujud"
+        },
+        {
+          "passage_id": "p3",
+          "source_text": "Dimas",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_dimas"
+        },
+        {
+          "passage_id": "p3",
+          "source_text": "kamera",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_kamera"
+        },
+        {
+          "passage_id": "p3",
+          "source_text": "Rudi",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_rudi"
+        },
+        {
+          "passage_id": "p3",
+          "source_text": "Pemiliknya",
+          "occurrence": 1,
+          "operation": "resolve_suffix_nya",
+          "referent_id": "o_kamera"
+        },
+        {
+          "passage_id": "p3",
+          "source_text": "Rudi",
+          "occurrence": 2,
+          "operation": "replace_mention",
+          "referent_id": "o_rudi"
+        },
+        {
+          "passage_id": "p4",
+          "source_text": "Majelis",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_majelis"
+        },
+        {
+          "passage_id": "p4",
+          "source_text": "unsur mengambil barang",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_unsur"
+        },
+        {
+          "passage_id": "p4",
+          "source_text": "kamera tersebut",
+          "occurrence": 1,
+          "operation": "replace_mention",
+          "referent_id": "o_kamera"
+        }
+      ]
+    },
+    "decomposition": {
+      "sections": [
+        {
+          "id": "sec_ad2",
+          "heading": "Ad 2. Unsur mengambil barang.",
+          "units": [
+            {
+              "id": "u1",
+              "text": "Ad 2. o_unsur.",
+              "passage_id": "p1",
+              "parent_id": null,
+              "connector": ""
+            },
+            {
+              "id": "u2",
+              "text": "Dalam uraian ini, o_barang mencakup",
+              "passage_id": "p2",
+              "parent_id": null,
+              "connector": ""
+            },
+            {
+              "id": "u3",
+              "text": "o_berwujud",
+              "passage_id": "p2",
+              "parent_id": "u2",
+              "connector": ""
+            },
+            {
+              "id": "u4",
+              "text": "dan o_tidak_berwujud.",
+              "passage_id": "p2",
+              "parent_id": "u2",
+              "connector": "dan"
+            },
+            {
+              "id": "u5",
+              "text": "o_dimas mengambil o_kamera",
+              "passage_id": "p3",
+              "parent_id": null,
+              "connector": ""
+            },
+            {
+              "id": "u6",
+              "text": "milik o_rudi.",
+              "passage_id": "p3",
+              "parent_id": "u5",
+              "connector": "milik",
+              "about": "o_kamera"
+            },
+            {
+              "id": "u7",
+              "text": "Pemilik o_kamera adalah o_rudi.",
+              "passage_id": "p3",
+              "parent_id": null,
+              "connector": ""
+            },
+            {
+              "id": "u8",
+              "text": "o_majelis berpendapat",
+              "passage_id": "p4",
+              "parent_id": null,
+              "connector": ""
+            },
+            {
+              "id": "u9",
+              "text": "bahwa o_unsur terpenuhi",
+              "passage_id": "p4",
+              "parent_id": "u8",
+              "connector": "bahwa"
+            },
+            {
+              "id": "u10",
+              "text": "berdasarkan pengambilan o_kamera.",
+              "passage_id": "p4",
+              "parent_id": "u9",
+              "connector": "berdasarkan"
+            }
+          ]
+        }
+      ],
+      "shared_occurrences": [
+        {
+          "id": "r_take",
+          "unit_ids": [
+            "u5",
+            "u10"
+          ]
+        }
+      ]
+    },
+    "graph": {
+      "new_objects": {
+        "e_ambil": "pengambilan kamera yang dibahas"
+      },
+      "sections": [
+        {
+          "id": "sec_ad2",
+          "statements": [
+            {
+              "id": "s1",
+              "spo": [
+                "o_barang",
+                "mencakup",
+                "o_berwujud"
+              ]
+            },
+            {
+              "id": "s2",
+              "spo": [
+                "o_barang",
+                "mencakup",
+                "o_tidak_berwujud"
+              ]
+            },
+            {
+              "id": "s3",
+              "spo": [
+                "e_ambil",
+                "dilakukan_oleh",
+                "o_dimas"
+              ]
+            },
+            {
+              "id": "s4",
+              "spo": [
+                "e_ambil",
+                "barang_yang_diambil",
+                "o_kamera"
+              ]
+            },
+            {
+              "id": "s5",
+              "spo": [
+                "o_kamera",
+                "milik",
+                "o_rudi"
+              ]
+            },
+            {
+              "id": "s6",
+              "spo": [
+                "o_unsur",
+                "terpenuhi",
+                null
+              ]
+            },
+            {
+              "id": "s7",
+              "spo": [
+                "s6",
+                "merupakan_pendapat_dari",
+                "o_majelis"
+              ]
+            },
+            {
+              "id": "s8",
+              "spo": [
+                "s6",
+                "berdasarkan",
+                "e_ambil"
+              ]
+            }
+          ],
+          "groups": [
+            {
+              "id": "g_definition",
+              "operator": "AND",
+              "members": [
+                "s1",
+                "s2"
+              ]
+            }
+          ]
+        }
+      ],
+      "unit_statements": {
+        "u1": [],
+        "u2": [
+          "g_definition"
+        ],
+        "u3": [
+          "s1"
+        ],
+        "u4": [
+          "s2"
+        ],
+        "u5": [
+          "s3",
+          "s4"
+        ],
+        "u6": [
+          "s5"
+        ],
+        "u7": [
+          "s5"
+        ],
+        "u8": [
+          "s7"
+        ],
+        "u9": [
+          "s6"
+        ],
+        "u10": [
+          "s8"
+        ]
+      },
+      "occurrence_objects": {
+        "r_take": "e_ambil"
+      }
+    }
+  }
+]

@@ -53,8 +53,9 @@ from .schema import (
     representation_version,
     validate,
 )
-from .translation.contracts import TranslationServices
+from .translation.contracts import TranslationServices, correction_limit
 from .translation.registry import get_translation_system
+from .translation.staged.contracts import STAGES, StagedTranslationError
 from .usage import summarize_usage
 
 
@@ -183,7 +184,8 @@ def execute(
     prompt_style: str = "few-shot",
     output_mode: str = "schema",
     temperature: float = DEFAULT_TEMPERATURE,
-    reference_corrections: int = 2,
+    reference_corrections: int | None = None,
+    enable_correction: bool | None = None,
     translation_system: str = "direct",
     model_runtime: ModelRuntime | None = None,
 ) -> RunResult:
@@ -192,13 +194,16 @@ def execute(
         raise InputError("incompatible_run_modes")
     validate_request_timeout(request_timeout)
     validate_temperature(temperature)
-    if type(reference_corrections) is not int or reference_corrections not in (0, 1, 2):
-        raise InputError("invalid_reference_corrections")
+    reference_corrections = correction_limit(
+        translation_system, reference_corrections, enable_correction
+    )
     if prompt_style not in PROMPT_STYLES:
         raise InputError("invalid_prompt_style")
     if output_mode not in ("schema", "json"):
         raise InputError("invalid_output_mode")
     system = None if verbalize_only else get_translation_system(translation_system)
+    if provider == "fixture" and system is not None and system.name == "staged":
+        raise InputError("staged_fixture_not_supported")
     if model_runtime is not None:
         if provider == "fixture" or model_runtime.provider != provider:
             raise InputError("incompatible_model_runtime")
@@ -264,6 +269,7 @@ def execute(
             "prompt_style": prompt_style,
             "output_mode": output_mode,
             "reference_corrections": reference_corrections,
+            "enable_correction": reference_corrections > 0,
         },
         "translation_outcome": None,
         "reconstruction_outcome": "not_requested" if translation_only else "not_started",
@@ -277,6 +283,8 @@ def execute(
         "stages": {},
         "corrections": [],
     }
+    if system is not None and system.name == "staged":
+        metadata["translation_stage_statuses"] = {stage: "not_run" for stage in STAGES}
     write_json(directory / "run.json", metadata)
     (directory / "review.md").write_text(REVIEW, encoding="utf-8")
 
@@ -324,7 +332,7 @@ def execute(
 
     def completion(stage: str, request: PreparedRequest) -> str:
         metadata["stage"] = stage
-        if stage == "translator":
+        if stage == "translator" or stage in STAGES:
             metadata["model_translation"] = True
         write_json(directory / "run.json", metadata)
         try:
@@ -349,7 +357,28 @@ def execute(
         return result.text
 
     def save_translation_input(stage: str, value: dict[str, Any]) -> None:
+        metadata["stage"] = stage
+        if stage in metadata.get("translation_stage_statuses", {}):
+            metadata["translation_stage_statuses"][stage] = "running"
         write_json(artifact(stage, "input.json"), value)
+        write_json(directory / "run.json", metadata)
+
+    def save_translation_artifact(stage: str, filename: str, value: Any) -> None:
+        if stage not in STAGES or filename not in {
+            "output.json", "validation.json", "resolved.json", "replacements.json",
+            "source_links.json", "tree.json", "mappings.json",
+        }:
+            raise InputError("unknown_translation_artifact")
+        write_json(artifact(stage, filename), value, allow_nan=filename == "output.json")
+        metadata["artifacts"][f"{stage}_{Path(filename).stem}"] = stage_file(
+            stage, filename
+        )
+        if filename == "validation.json":
+            metadata["stage"] = stage + "_validation"
+            metadata["translation_stage_statuses"][stage] = (
+                "passed_structure" if value["valid"] else "failed"
+            )
+        write_json(directory / "run.json", metadata)
 
     def generate_translation(stage: str, prompt: CompiledPrompt) -> str:
         request = save_prompt(stage, prompt, output_mode)
@@ -427,6 +456,7 @@ def execute(
                 services=TranslationServices(
                     save_input=save_translation_input,
                     generate=generate_translation,
+                    save_artifact=save_translation_artifact,
                 ),
             )
             raw_representation = translation.raw_representation
@@ -612,7 +642,11 @@ def execute(
         TypeError,
         RecursionError,
     ) as exc:
-        if isinstance(exc, CompletionFailure):
+        if isinstance(exc, StagedTranslationError):
+            metadata["stage"] = exc.stage + "_validation"
+            metadata["translation_outcome"] = "invalid_staged_intermediate"
+            diagnostic = {"category": str(exc), "translation_stage": exc.stage}
+        elif isinstance(exc, CompletionFailure):
             diagnostic = exc.diagnostic()
         elif isinstance(exc, InputError):
             diagnostic = {"category": str(exc)}
@@ -623,6 +657,9 @@ def execute(
                 "exception_type": type(exc).__name__,
             }
         metadata["status"] = "failed"
+        for stage in metadata.get("translation_stage_statuses", {}):
+            if metadata["translation_stage_statuses"][stage] == "running":
+                metadata["translation_stage_statuses"][stage] = "failed"
         metadata["failure"] = diagnostic
         write_json(
             directory / "failure.json", {"stage": metadata["stage"], **diagnostic}

@@ -29,6 +29,7 @@ namespaces = false
 [tool.setuptools.package-data]
 "spo_legal.small_lm" = ["checkpoints.json"]
 "spo_legal.translation.direct" = ["prompt_templates/*.md", "prompt_templates/*.json"]
+"spo_legal.translation.staged" = ["prompt_templates/*.md", "prompt_templates/*.json"]
 "spo_legal.correction" = ["prompt_templates/*.md"]
 "spo_legal.reconstruction" = ["prompt_templates/*.md"]
 "spo_legal.small_lm.inference" = ["profiles/*.json"]

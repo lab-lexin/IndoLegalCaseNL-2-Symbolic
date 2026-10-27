@@ -1,0 +1,108 @@
+"""Three recorded semantic stages followed by deterministic SR assembly."""
+
+from __future__ import annotations
+
+import json
+from collections.abc import Callable
+from typing import Any
+
+from ...errors import InputError
+from ...packets import translator_input
+from ...schema import SECTION_SCHEMA_VERSION, parse_json
+from ..contracts import TranslationResult, TranslationServices
+from .contracts import STAGED_VERSION, STAGES, StagedTranslationError
+from .decomposition import inspect_decomposition, tree_view
+from .graph import assemble_graph
+from .prompts import compile_stage
+from .references import resolve_references
+
+
+class StagedTranslationSystem:
+    """Resolve referents, decompose, then construct a graph from the saved handoff."""
+
+    name = "staged"
+
+    @property
+    def prompt_versions(self) -> dict[str, str]:
+        return {stage: STAGED_VERSION for stage in STAGES}
+
+    def translate(
+        self,
+        packet: Any,
+        *,
+        prompt_style: str,
+        services: TranslationServices,
+    ) -> TranslationResult:
+        if services.save_artifact is None:
+            raise InputError("staged_recording_service_required")
+        save = services.save_artifact
+        selected = translator_input(packet)
+        services.save_input("translator", selected)
+
+        def checked_stage(
+            stage: str,
+            data: dict[str, Any],
+            consume: Callable[[Any], Any],
+        ) -> tuple[Any, Any]:
+            services.save_input(stage, data)
+            try:
+                prompt = compile_stage(stage, data, style=prompt_style)
+                raw = services.generate(stage, prompt)
+                output = parse_json(raw)
+                save(stage, "output.json", output)
+                consumed = consume(output)
+            except InputError as error:
+                save(
+                    stage,
+                    "validation.json",
+                    {
+                        "valid": False,
+                        "errors": [
+                            {"path": getattr(error, "path", "$"), "code": str(error)}
+                        ],
+                        "meaning_assessed": False,
+                    },
+                )
+                raise StagedTranslationError(stage, str(error)) from None
+            save(
+                stage,
+                "validation.json",
+                {
+                    "valid": True,
+                    "errors": [],
+                    "meaning_assessed": False,
+                    "issues": output.get("issues", []),
+                },
+            )
+            return output, consumed
+
+        _, (resolved, replacements) = checked_stage(
+            STAGES[0], selected, lambda output: resolve_references(output, selected)
+        )
+        save(STAGES[0], "resolved.json", resolved)
+        save(STAGES[0], "replacements.json", replacements)
+
+        decomposition, inspection = checked_stage(
+            STAGES[1],
+            {"original": selected, "resolved": resolved},
+            lambda output: inspect_decomposition(output, selected, resolved),
+        )
+        save(STAGES[1], "source_links.json", inspection)
+        save(STAGES[1], "tree.json", tree_view(decomposition))
+
+        _, (core, mappings) = checked_stage(
+            STAGES[2],
+            {
+                "original": selected,
+                "objects": resolved["objects"],
+                "decomposition": decomposition,
+            },
+            lambda output: assemble_graph(output, resolved["objects"], decomposition),
+        )
+        save(STAGES[2], "mappings.json", mappings)
+        # Preserve invalid numeric candidates for the shared SR validator to report.
+        return TranslationResult(
+            json.dumps(core, ensure_ascii=False, allow_nan=True),
+            selected,
+            SECTION_SCHEMA_VERSION,
+        )

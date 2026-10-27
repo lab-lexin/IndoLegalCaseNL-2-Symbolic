@@ -14,6 +14,7 @@ from .packets import check_manifest
 from .pipeline import execute, write_json
 from .reconstruction.prompts import VERBALIZER_PROMPT_VERSION
 from .schema import InputError, read_json
+from .translation.contracts import correction_limit
 from .translation.registry import TRANSLATION_SYSTEMS, get_translation_system
 from .usage import combine_usage, summarize_usage
 
@@ -44,12 +45,33 @@ def main(argv: list[str] | None = None) -> int:
         "--prompt-style", choices=("zero-shot", "few-shot"), default="few-shot"
     )
     parser.add_argument(
-        "--reference-corrections", type=int, choices=(0, 1, 2), default=2
+        "--reference-corrections", type=int, choices=(0, 1, 2), default=None
+    )
+    parser.add_argument(
+        "--correction",
+        dest="enable_correction",
+        action=argparse.BooleanOptionalAction,
+        default=None,
+        help="Final-SR reference repair; staged defaults to disabled",
+    )
+    parser.add_argument(
+        "--stop-on-failure",
+        action=argparse.BooleanOptionalAction,
+        default=None,
+        help="Stop the batch after a failed case; defaults: staged yes, direct no",
     )
     args = parser.parse_args(argv)
 
     try:
         system = get_translation_system(args.translation_system)
+        repairs = correction_limit(
+            args.translation_system, args.reference_corrections, args.enable_correction
+        )
+        stop_on_failure = (
+            args.translation_system == "staged"
+            if args.stop_on_failure is None
+            else args.stop_on_failure
+        )
         validate_temperature(args.temperature)
         manifest = read_json(args.manifest)
         provenance = check_manifest(manifest, PROJECT_ROOT)
@@ -83,10 +105,13 @@ def main(argv: list[str] | None = None) -> int:
                 else VERBALIZER_PROMPT_VERSION,
                 "prompt_style": args.prompt_style,
                 "output_mode": "schema",
-                "reference_corrections": args.reference_corrections,
+                "reference_corrections": repairs,
+                "enable_correction": repairs > 0,
+                "stop_on_failure": stop_on_failure,
             },
             "cases": [],
             "usage": combine_usage([]),
+            "not_run_packet_ids": [entry["packet_id"] for entry in manifest["entries"]],
         }
         write_json(output / "summary.json", summary)
 
@@ -102,7 +127,7 @@ def main(argv: list[str] | None = None) -> int:
                 verbalizer_model=args.verbalizer_model,
                 temperature=args.temperature,
                 prompt_style=args.prompt_style,
-                reference_corrections=args.reference_corrections,
+                reference_corrections=repairs,
                 translation_only=args.translation_only,
             )
             run = read_json(result.output_dir / "run.json")
@@ -124,15 +149,22 @@ def main(argv: list[str] | None = None) -> int:
                 "usage": run.get("usage") or summarize_usage(run.get("stages", {})),
             }
             summary["cases"].append(row)
+            summary["not_run_packet_ids"].remove(entry["packet_id"])
             summary["usage"] = combine_usage(
                 case["usage"] for case in summary["cases"]
             )
             write_json(output / "summary.json", summary)
             print(json.dumps(row, ensure_ascii=False), flush=True)
+            if stop_on_failure and result.exit_code != 0:
+                summary["stopped_after_packet_id"] = entry["packet_id"]
+                break
 
         summary["finished_at"] = datetime.now(timezone.utc).isoformat()
         write_json(output / "summary.json", summary)
-        return 0 if all(row["status"] == "completed" for row in summary["cases"]) else 2
+        complete = not summary["not_run_packet_ids"] and all(
+            row["status"] == "completed" for row in summary["cases"]
+        )
+        return 0 if complete else 2
     except (InputError, OSError) as error:
         category = str(error) if isinstance(error, InputError) else "batch_io_failure"
         print(json.dumps({"status": "failed", "category": category}))
