@@ -1,0 +1,66 @@
+"""Export a credential reference and immutable model identity from an owned launch."""
+
+from __future__ import annotations
+
+import os
+from pathlib import Path
+
+from .records import EngineError, fingerprint, owned_identity, read_json, write_json
+
+
+def export_connection(run_dir: Path, output: Path) -> Path:
+    record = read_json(run_dir / "server.json")
+    profile = read_json(run_dir / "profile.json")
+    endpoint = read_json(run_dir / "endpoint.json")
+    if (
+        record.get("status") != "ready"
+        or not owned_identity(record.get("supervisor", {}))
+        or not owned_identity(record.get("engine", {}))
+    ):
+        raise EngineError("connection_export_requires_live_owned_ready_server")
+    if record.get("profile_sha256") != fingerprint(profile) or endpoint.get(
+        "server_id"
+    ) != record.get("server_id"):
+        raise EngineError("server_record_identity_mismatch")
+    model = profile["model"]
+    value = {
+        "format_version": 1,
+        "base_url": endpoint["base_url"],
+        "model": endpoint["model"],
+        "backend": "vllm",
+        "api_key_file": endpoint["api_key_file"],
+        "idle_timeout_seconds": 180,
+        "context_capacity": profile["server"]["max_model_len"],
+        "capabilities": {
+            "output_modes": ["text", "json", "schema"],
+            "generation_controls": [
+                "thinking",
+                "top_p",
+                "top_k",
+                "min_p",
+                "presence_penalty",
+                "frequency_penalty",
+                "repetition_penalty",
+                "seed",
+            ],
+            "tokenize": True,
+        },
+        "model_identity": {
+            "repository": model["repository"],
+            "revision": model["revision"],
+            "tokenizer_revision": model["revision"],
+            "dtype": model["dtype"],
+            "vllm_version": profile["server"]["vllm_version"],
+            "profile_sha256": record["profile_sha256"],
+            "server_id": record["server_id"],
+        },
+    }
+    if output.exists():
+        raise EngineError("connection_output_already_exists")
+    previous = os.umask(0o077)
+    try:
+        output.parent.mkdir(parents=True, exist_ok=True, mode=0o700)
+        write_json(output, value)
+    finally:
+        os.umask(previous)
+    return output

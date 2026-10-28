@@ -12,6 +12,7 @@ dependencies = []
 [project.scripts]
 spo-legal = "spo_legal.__main__:main"
 spo-legal-inference = "spo_legal.small_lm.inference.__main__:main"
+spo-legal-serving = "spo_legal.serving.__main__:main"
 
 [tool.setuptools.packages.find]
 include = [
@@ -21,6 +22,7 @@ include = [
     "spo_legal.representation*",
     "spo_legal.translation*",
     "spo_legal.models*",
+    "spo_legal.serving*",
     "spo_legal.prompts*",
     "spo_legal.correction*",
     "spo_legal.reconstruction*",
@@ -30,7 +32,6 @@ include = [
 namespaces = false
 
 [tool.setuptools.package-data]
-"spo_legal.small_lm" = ["checkpoints.json"]
 "spo_legal.translation.direct" = ["prompt_templates/*.md", "prompt_templates/*.json"]
 "spo_legal.translation.staged" = ["prompt_templates/*.md", "prompt_templates/*.json"]
 "spo_legal.correction" = ["prompt_templates/*.md"]
