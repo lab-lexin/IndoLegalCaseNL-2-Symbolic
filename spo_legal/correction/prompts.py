@@ -7,7 +7,7 @@ from typing import Any
 from ..errors import InputError
 from ..packets import translator_input
 from ..prompts.common import CompiledPrompt, json_block, load_template
-from ..schema import (
+from ..representation.schema import (
     LEGACY_SCHEMA_VERSION,
     SECTION_SCHEMA_VERSION,
     core_records,

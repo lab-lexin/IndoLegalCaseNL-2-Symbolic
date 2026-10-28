@@ -13,6 +13,7 @@ class DirectTranslationSystem:
     """Ask for the complete SR once; shared code handles validation and correction."""
 
     name = "direct"
+    stages: tuple[str, ...] = ()
 
     @property
     def prompt_versions(self) -> dict[str, str]:

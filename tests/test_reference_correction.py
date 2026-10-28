@@ -11,12 +11,12 @@ from pathlib import Path
 from unittest.mock import patch
 from urllib.error import URLError
 
-from spo_legal.artifacts import stage_file
+from spo_legal.execution.layout import stage_file
 from spo_legal.models.adapters.gemini.settings import (
     Settings,
 )
-from spo_legal.pipeline import execute
-from spo_legal.schema import InputError
+from spo_legal.execution.case import execute
+from spo_legal.errors import InputError
 
 
 def valid_core():

@@ -9,7 +9,7 @@ from pathlib import Path
 from spo_legal.correction.edits import (
     apply_reference_edits,
 )
-from spo_legal.schema import read_json, validate
+from spo_legal.representation.schema import read_json, validate
 
 
 def incomplete_core():

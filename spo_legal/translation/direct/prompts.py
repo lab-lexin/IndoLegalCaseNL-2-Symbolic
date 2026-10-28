@@ -16,7 +16,7 @@ from ...prompts.common import (
     load_template,
     read_resource,
 )
-from ...schema import (
+from ...representation.schema import (
     SECTION_SCHEMA_VERSION,
     parse_json,
     representation_version,

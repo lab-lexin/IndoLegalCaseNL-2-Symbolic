@@ -10,7 +10,8 @@ from typing import Any
 
 from data_preparation.paths import resolve_project_path
 
-from .schema import InputError, read_json
+from .errors import InputError
+from .representation.schema import read_json
 
 
 def read_manifest(path: Path, project_root: Path) -> dict[str, Any]:

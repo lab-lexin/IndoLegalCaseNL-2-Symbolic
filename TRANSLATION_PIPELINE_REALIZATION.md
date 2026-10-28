@@ -421,15 +421,20 @@ spo_legal/
 |       `-- chat_endpoint.py  # future adapter for a compatible hosted endpoint
 |
 |-- prompts/common.py        # reusable prompt structures, resources and formatting
-|-- correction/             # edit policy, compiler and template
-|-- reconstruction/         # source-free compiler, template and fixture rendering
-|-- batch.py                 # shared manifest-based runner
-|-- pipeline.py              # outer orchestration and stage recording
-|-- schema.py                # shared final-SR validation
+|-- correction/              # procedure, edit policy, compiler and template
+|-- reconstruction/          # procedure, source-free compiler and fixture rendering
+|-- execution/
+|   |-- case.py              # coordinate one packet or supplied SR
+|   |-- batch.py             # reusable execute_batch() and CLI wrapper
+|   |-- calls.py             # recorded model requests and completions
+|   |-- recording.py         # artifact writing, metadata and structural reports
+|   |-- layout.py            # deterministic artifact paths
+|   `-- usage.py             # aggregate standardized token counters
+|-- representation/
+|   |-- __init__.py
+|   `-- schema.py            # shared SR parsing and structural validation
 |-- errors.py                # shared safe input/configuration categories
-|-- diagnostics.py           # provider-neutral failure guidance
-|-- usage.py                 # aggregate standardized token counters
-`-- artifacts.py             # deterministic artifact paths
+`-- diagnostics.py           # provider-neutral failure guidance
 ```
 
 The direct, registry/contracts and model-runtime modules are implemented. The direct
@@ -438,7 +443,21 @@ prompt utilities live in `prompts/common.py`; correction and reconstruction each
 their compiler/template. The root Gemini/network/prompt/correction implementations
 have been relocated, with active imports and package resources updated. Shared SR
 rules and genuinely shared preparation should not drift into duplicated versions.
-The batch script is only a thin entry point into `batch.py`.
+The batch script is a thin entry point into `execution/batch.py`. Its reusable
+`execute_batch()` function owns selection checks, iteration, progress and aggregate
+records; `main()` only handles CLI options/output. `execution/case.py` coordinates the
+selected translation and calls `correction/procedure.py` or
+`reconstruction/procedure.py` when requested. Internal method stages are declared in
+the translation contract rather than imported from staged code by the shared runner.
+The 28 October extraction retains layout v3, existing prompts and generation controls;
+new experiment configuration and revised output routing remain later work. No tests,
+compilation, fixture runs or model calls were performed for this extraction.
+The follow-up cleanup removes the root compatibility runner/helper files and moves
+SR parsing/validation into `representation/schema.py`. Active imports, package
+discovery and bundle inventories use that location. Sectionizer runtime 1.3 supports
+both the original schema path in retained archives and the new dependency path in
+builder 0.9.3 archives; historical archives and outputs are not rewritten. Review of
+this cleanup is also source-only, without tests, compilation or model calls.
 
 The implemented translation boundary is:
 

@@ -13,7 +13,7 @@ from types import ModuleType
 from zipfile import BadZipFile, ZipFile
 
 
-VERSION = "1.2"
+VERSION = "1.3"
 EXPERIMENT_ROOT = Path(__file__).resolve().parents[1]
 PROJECT_ROOT = EXPERIMENT_ROOT.parents[1]
 sys.path.insert(0, str(PROJECT_ROOT))
@@ -22,8 +22,12 @@ from data_preparation.paths import resolve_project_path
 
 SCRIPT_ROOT = EXPERIMENT_ROOT.relative_to(PROJECT_ROOT).as_posix() + "/scripts"
 LEGACY_SCRIPT_ROOT = "data/indo-law-cleaned/codex-luna-sectionizer/scripts"
-MODULE_FILES = {
+SCHEMA_FILES = {
+    # Historical archives retain their original member names and imports.
     "spo_legal.schema": "spo_legal/schema.py",
+    "spo_legal.representation.schema": "spo_legal/representation/schema.py",
+}
+MODULE_FILES = {
     "spo_legal.packets": "spo_legal/packets.py",
 }
 _CACHE: dict[Path, tuple[str, ModuleType, ModuleType]] = {}
@@ -34,6 +38,15 @@ def archive_modules(names: list[str]) -> dict[str, str]:
     modules = {}
     if "data_preparation/paths.py" in names:
         modules["data_preparation.paths"] = "data_preparation/paths.py"
+    schema = {name: path for name, path in SCHEMA_FILES.items() if path in names}
+    if len(schema) != 1:
+        raise ValueError("Code archive has missing or ambiguous SR schema dependencies.")
+    if (
+        "spo_legal.representation.schema" in schema
+        and "spo_legal/representation/__init__.py" not in names
+    ):
+        raise ValueError("Code archive is missing the representation package.")
+    modules.update(schema)
     modules.update(MODULE_FILES)
     reader = (
         {"data_preparation.xml_source": "data_preparation/xml_source.py"}
@@ -85,7 +98,10 @@ def load_batch(path: Path) -> tuple[ModuleType, ModuleType]:
 
     identity = hashlib.sha256(str(output).encode("utf-8")).hexdigest()[:12]
     prefix = f"_sectionizer_{identity}_{fingerprint[:12]}"
-    for name in (prefix, f"{prefix}.spo_legal", f"{prefix}.data_preparation"):
+    packages = [prefix, f"{prefix}.spo_legal", f"{prefix}.data_preparation"]
+    if "spo_legal.representation.schema" in module_files:
+        packages.append(f"{prefix}.spo_legal.representation")
+    for name in packages:
         package = ModuleType(name)
         package.__package__ = name
         package.__path__ = []

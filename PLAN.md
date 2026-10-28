@@ -213,7 +213,7 @@ Make the existing flow controllable before comparing more expensive variants:
 - Let the batch runner choose the operation and retain enough status to evaluate
   an existing SR later. Separate translation completion from reconstruction completion.
 
-Initial files: `spo_legal/pipeline.py`, `spo_legal/__main__.py`,
+Implementation files: `spo_legal/execution/case.py`, `spo_legal/__main__.py`,
 `scripts/run_batch.py`, and the existing artifact/documentation contracts. Keep the
 stage folders and raw evidence. This package changes execution control and reporting;
 it introduces no new model call, evaluator, or SR field.

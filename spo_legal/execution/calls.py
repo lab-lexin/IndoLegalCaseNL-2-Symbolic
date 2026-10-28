@@ -1,0 +1,147 @@
+"""Execute and record model calls independently of a translation procedure."""
+
+from __future__ import annotations
+
+import hashlib
+from collections.abc import Callable
+
+from ..errors import InputError
+from ..models.contracts import (
+    CompletionFailure,
+    ModelRequest,
+    ModelRuntime,
+    PreparedRequest,
+)
+from ..prompts.common import CompiledPrompt
+from .layout import stage_directory
+from .recording import RunRecorder, write_json
+
+
+class RecordedCalls:
+    """Reuse one injected runtime and retain exact request/response evidence."""
+
+    def __init__(
+        self,
+        recorder: RunRecorder,
+        runtime: ModelRuntime | None,
+        *,
+        temperature: float,
+        max_output_tokens: int,
+        output_mode: str,
+    ):
+        self.recorder = recorder
+        self.runtime = runtime
+        self.temperature = temperature
+        self.max_output_tokens = max_output_tokens
+        self.output_mode = output_mode
+
+    def save_prompt(
+        self, stage: str, prompt: CompiledPrompt, mode: str
+    ) -> PreparedRequest | None:
+        """Save exact roles and the credential-free serialized request before calling."""
+        # Keep actual role text separately; the combined file is for human inspection.
+        self.recorder.artifact(stage, "system.txt").write_bytes(
+            prompt.instructions.encode("utf-8")
+        )
+        self.recorder.artifact(stage, "user.txt").write_bytes(
+            prompt.user_payload.encode("utf-8")
+        )
+        self.recorder.artifact(stage, "prompt.txt").write_bytes(
+            prompt.readable().encode("utf-8")
+        )
+        request = (
+            self.runtime.prepare(
+                ModelRequest(
+                    prompt.instructions,
+                    prompt.user_payload,
+                    output_mode=mode,
+                    temperature=self.temperature,
+                    schema_version=prompt.schema_version,
+                    response_schema=prompt.response_schema,
+                    max_output_tokens=self.max_output_tokens,
+                )
+            )
+            if self.runtime is not None
+            else None
+        )
+        request_bytes = request.encoded_body if request is not None else None
+        if request_bytes is not None:
+            self.recorder.artifact(stage, "request.json").write_bytes(request_bytes)
+        self.recorder.metadata["prompts"][stage] = {
+            **prompt.metadata(),
+            "directory": stage_directory(stage),
+            "generation_config": request.generation_config
+            if request is not None
+            else None,
+            "request_sha256": hashlib.sha256(request_bytes).hexdigest()
+            if request_bytes is not None
+            else None,
+        }
+        self.recorder.save()
+        return request
+
+    def complete(self, stage: str, request: PreparedRequest | None) -> str:
+        """Retain a completion or adapter failure, including available partial text."""
+        self.recorder.metadata["stage"] = stage
+        translation_stages = self.recorder.metadata.get("translation_stage_statuses", {})
+        if stage == "translator" or stage in translation_stages:
+            self.recorder.metadata["model_translation"] = True
+        self.recorder.save()
+        try:
+            if self.runtime is None or request is None:
+                raise InputError("missing_model_runtime")
+            self.runtime.configure()
+            self.recorder.metadata["requested_models"] = self.runtime.requested_models
+            self.recorder.save()
+            result = self.runtime.complete(request, stage=stage)
+        except CompletionFailure as exc:
+            self.recorder.metadata["stages"][stage] = {
+                **self.recorder.metadata["prompts"][stage],
+                **exc.diagnostic(),
+            }
+            write_json(
+                self.recorder.artifact(stage, "metadata.json"),
+                self.recorder.metadata["stages"][stage],
+            )
+            if exc.text is not None:
+                self.recorder.artifact(stage, "response.txt").write_bytes(
+                    exc.text.encode("utf-8")
+                )
+            raise
+        self.recorder.metadata["stages"][stage] = {
+            **self.recorder.metadata["prompts"][stage],
+            **result.metadata,
+        }
+        write_json(
+            self.recorder.artifact(stage, "metadata.json"),
+            self.recorder.metadata["stages"][stage],
+        )
+        self.recorder.artifact(stage, "response.txt").write_bytes(result.text.encode("utf-8"))
+        return result.text
+
+    def generate(
+        self,
+        stage: str,
+        prompt: CompiledPrompt,
+        *,
+        output_mode: str | None = None,
+        fixture: Callable[[], str] | None = None,
+        fixture_origin: str = "supplied_representation_file",
+    ) -> str:
+        """Record a normal call, or explicitly supplied offline fixture content."""
+        request = self.save_prompt(stage, prompt, output_mode or self.output_mode)
+        if self.runtime is not None:
+            return self.complete(stage, request)
+        if fixture is None:
+            raise InputError("missing_model_runtime")
+        raw = fixture()
+        self.recorder.artifact(stage, "response.txt").write_text(raw, encoding="utf-8")
+        metadata = {
+            **self.recorder.metadata["prompts"][stage],
+            "provider": "fixture",
+            "model_called": False,
+            "origin": fixture_origin,
+        }
+        self.recorder.metadata["stages"][stage] = metadata
+        write_json(self.recorder.artifact(stage, "metadata.json"), metadata)
+        return raw

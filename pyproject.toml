@@ -17,6 +17,8 @@ spo-legal-inference = "spo_legal.small_lm.inference.__main__:main"
 include = [
     "data_preparation*",
     "spo_legal",
+    "spo_legal.execution*",
+    "spo_legal.representation*",
     "spo_legal.translation*",
     "spo_legal.models*",
     "spo_legal.prompts*",

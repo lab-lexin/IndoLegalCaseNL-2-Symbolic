@@ -9,7 +9,7 @@ from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
 from ....errors import InputError
-from ....schema import LEGACY_SCHEMA_VERSION, provider_schema
+from ....representation.schema import LEGACY_SCHEMA_VERSION, provider_schema
 from ...contracts import (
     DEFAULT_MAX_OUTPUT_TOKENS,
     DEFAULT_REQUEST_TIMEOUT,

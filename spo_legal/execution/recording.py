@@ -1,0 +1,134 @@
+"""Persist one run's artifacts, structural reports and execution metadata."""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+from typing import Any
+
+from ..errors import InputError
+from ..representation.schema import parse_json, validate
+from .layout import stage_file
+
+
+def write_json(path: Path, value: Any, *, allow_nan: bool = False) -> None:
+    path.write_text(
+        json.dumps(value, ensure_ascii=False, indent=2, allow_nan=allow_nan) + "\n",
+        encoding="utf-8",
+    )
+
+
+REVIEW = """# Manual comparison (pending)
+
+No semantic score has been assigned. Structural validity is not semantic fidelity.
+Fixture stages use supplied data or deterministic notation; no model was called.
+
+Compare the packet (if present), representation, and reconstruction independently.
+Record source passage ID, relevant statement/group IDs, observed difference, and correction.
+
+| Check | Finding | Source / SPO IDs |
+| --- | --- | --- |
+| Explicit content omitted | Pending | |
+| Unsupported content added | Pending | |
+| Labels and referents | Pending | |
+| Attribution / negation / modality / quantities | Pending | |
+| AND / OR and scope | Pending | |
+| Conclusions and their stated grounds | Pending | |
+| Information lost by reconstruction | Pending | |
+
+Reviewer:
+Date:
+Changes proposed (do not overwrite the retained original run):
+"""
+
+
+class RunRecorder:
+    """Own artifact paths and mutable run metadata; acceptance belongs to procedures."""
+
+    def __init__(self, directory: Path, metadata: dict[str, Any]):
+        self.directory = directory
+        self.metadata = metadata
+        self.save()
+        (directory / "review.md").write_text(REVIEW, encoding="utf-8")
+
+    def save(self) -> None:
+        """Persist the current execution boundary without rewriting prior outputs."""
+        write_json(self.directory / "run.json", self.metadata)
+
+    def artifact(self, stage: str, filename: str) -> Path:
+        """Locate an artifact and create only the directory needed to write it."""
+        path = self.directory / stage_file(stage, filename)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        return path
+
+    def save_input(self, stage: str, value: dict[str, Any]) -> None:
+        """Record a method's handoff and mark a declared internal step as running."""
+        self.metadata["stage"] = stage
+        if stage in self.metadata.get("translation_stage_statuses", {}):
+            self.metadata["translation_stage_statuses"][stage] = "running"
+        write_json(self.artifact(stage, "input.json"), value)
+        self.save()
+
+    def save_translation_artifact(self, stage: str, filename: str, value: Any) -> None:
+        """Retain an internal output/check without accepting its semantic content."""
+        stages = self.metadata.get("translation_stage_statuses", {})
+        if stage not in stages or filename not in {
+            "output.json",
+            "validation.json",
+            "resolved.json",
+            "replacements.json",
+            "source_links.json",
+            "tree.json",
+            "mappings.json",
+        }:
+            raise InputError("unknown_translation_artifact")
+        write_json(
+            self.artifact(stage, filename), value, allow_nan=filename == "output.json"
+        )
+        self.metadata["artifacts"][f"{stage}_{Path(filename).stem}"] = stage_file(
+            stage, filename
+        )
+        if filename == "validation.json":
+            self.metadata["stage"] = stage + "_validation"
+            self.metadata["translation_stage_statuses"][stage] = (
+                "passed_structure" if value["valid"] else "failed"
+            )
+        self.save()
+
+    def checked_representation(
+        self, raw: str, *, stage: str = "translator", expected_version: str | None = None
+    ) -> tuple[Any, dict[str, Any]]:
+        """Retain each attempt separately; the caller decides eligibility and acceptance."""
+        is_correction = stage.startswith("reference_correction")
+        self.metadata["stage"] = stage + "_validation" if is_correction else "validation"
+        try:
+            value = parse_json(raw)
+        except InputError as exc:
+            write_json(
+                self.artifact(stage, "validation.json"),
+                {
+                    "valid": False,
+                    "schema_version": None,
+                    "errors": [{"path": "$", "code": str(exc)}],
+                    "meaning_assessed": False,
+                },
+            )
+            self.metadata["validation"][
+                "corrected_valid" if is_correction else "initial_valid"
+            ] = False
+            self.metadata["translation_outcome"] = (
+                "invalid_after_reference_correction"
+                if is_correction
+                else "invalid_initial_representation"
+            )
+            raise InputError("invalid_representation_json") from None
+        report = validate(value, expected_version=expected_version)
+        self.metadata["schema_version"] = report["schema_version"]
+        # Invalid numeric outputs are retained as parsed, never silently repaired.
+        write_json(self.artifact(stage, "representation.json"), value, allow_nan=True)
+        write_json(self.artifact(stage, "validation.json"), report)
+        self.metadata["validation"][
+            "corrected_valid" if is_correction else "initial_valid"
+        ] = report["valid"]
+        self.save()
+        return value, report

@@ -15,7 +15,7 @@ from ...prompts.common import (
     load_template,
     read_resource,
 )
-from ...schema import parse_json
+from ...representation.schema import parse_json
 from .contracts import (
     PROMPT_VERSIONS,
     STAGES,

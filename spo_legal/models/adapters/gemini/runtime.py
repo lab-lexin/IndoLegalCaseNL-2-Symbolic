@@ -6,7 +6,7 @@ from pathlib import Path
 from typing import Any
 
 from ....errors import InputError
-from ....schema import LEGACY_SCHEMA_VERSION
+from ....representation.schema import LEGACY_SCHEMA_VERSION
 from ...contracts import MAX_ATTEMPTS, Completion, ModelRequest, PreparedRequest
 from .client import Gemini, build_request, encode_request
 from .settings import Settings, load_settings

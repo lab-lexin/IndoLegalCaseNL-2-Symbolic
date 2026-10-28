@@ -19,7 +19,7 @@ from unittest.mock import patch
 from urllib.error import HTTPError
 
 from spo_legal.__main__ import main
-from spo_legal.artifacts import stage_file
+from spo_legal.execution.layout import stage_file
 from spo_legal.models.contracts import (
     CompletionFailure,
 )
@@ -30,7 +30,7 @@ from spo_legal.models.adapters.gemini.client import (
 from spo_legal.models.adapters.gemini.settings import (
     Settings,
 )
-from spo_legal.pipeline import execute
+from spo_legal.execution.case import execute
 from spo_legal.translation.direct.prompts import (
     compile_translator,
     load_examples,
@@ -38,7 +38,8 @@ from spo_legal.translation.direct.prompts import (
 from spo_legal.reconstruction.prompts import (
     compile_verbalizer,
 )
-from spo_legal.schema import InputError, validate
+from spo_legal.errors import InputError
+from spo_legal.representation.schema import validate
 
 
 def minimal_core():

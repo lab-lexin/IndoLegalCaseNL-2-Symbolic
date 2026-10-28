@@ -10,6 +10,14 @@ from ..errors import InputError
 from ..prompts.common import CompiledPrompt
 
 
+class TranslationStageError(InputError):
+    """Identify a rejected internal handoff without coupling execution to its method."""
+
+    def __init__(self, stage: str, code: str):
+        super().__init__(code)
+        self.stage = stage
+
+
 @dataclass(frozen=True)
 class TranslationServices:
     """Recorded generation and input storage supplied by the outer run controller."""
@@ -30,6 +38,7 @@ class TranslationResult:
 
 class TranslationSystem(Protocol):
     name: str
+    stages: tuple[str, ...]
 
     @property
     def prompt_versions(self) -> dict[str, str]: ...

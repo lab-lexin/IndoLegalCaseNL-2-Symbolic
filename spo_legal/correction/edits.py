@@ -5,7 +5,7 @@ from __future__ import annotations
 from copy import deepcopy
 from typing import Any
 
-from ..schema import core_sections, provider_schema, validate
+from ..representation.schema import core_sections, provider_schema, validate
 
 REFERENCE_EDIT_FORMAT = "reference_edits_v1"
 REFERENCE_ERRORS = {"undeclared_reference", "expected_statement_or_group_reference"}

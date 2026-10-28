@@ -8,7 +8,7 @@ import math
 from pathlib import Path
 from typing import Any
 
-from .errors import InputError
+from ..errors import InputError
 
 LEGACY_SCHEMA_VERSION = "0.1"
 SECTION_SCHEMA_VERSION = "0.2"

@@ -304,7 +304,7 @@ collection needs one packet store and membership manifests; separate packet copi
 split are unnecessary. Executable worker instructions stay with their sectionizer.
 
 `Source` and `read_source` were extracted into `data_preparation/xml_source.py`. New
-Luna builders freeze that reader; runtime 1.2 can also load older archives containing
+Luna builders freeze that reader; runtime 1.3 can also load older archives containing
 `reasoning_candidates.py` without live regex code. Shared packet verification remains
 in `spo_legal.packets`, using `data_preparation/paths.py` to locate moved historical
 snapshots and Luna artifacts while retaining old packet bytes.
@@ -464,7 +464,7 @@ cleanup, training run or model call was performed by this documentation update.
 
 Scripts and CLI commands are entry points for research tasks. Reusable processing
 belongs in the relevant modules so that different commands can call the same
-capability. The existing `scripts/run_batch.py`, which delegates to `spo_legal.batch`,
+capability. The existing `scripts/run_batch.py`, which delegates to `spo_legal.execution.batch`,
 already follows this pattern.
 
 The required operations are:
@@ -640,7 +640,7 @@ diagnostics with clear callers rather than creating a miscellaneous utility pack
 
 ### Execution ownership and control flow
 
-The current `pipeline.py:execute()` combines option resolution, runtime construction,
+Before the execution extraction, `pipeline.py:execute()` combined option resolution, runtime construction,
 run recording, model calls, final-SR checks, the correction loop and reconstruction.
 The refactor separates these responsibilities while retaining the selected methods:
 
@@ -694,8 +694,9 @@ Fine-tuning exports a checkpoint, or a base-model-plus-adapter reference, that s
 can load. It then becomes available to the same inference and comparison workflow.
 Training and serving dependencies should not be required just to call an external API.
 
-No inference-framework refactor, deployment, or model call has been performed as part
-of this design discussion. The preparation-only refactor is recorded in Step 1.
+The initial design discussion performed no inference refactor, deployment or model
+call. The later execution extraction is recorded below; preparation work is recorded
+in Step 1.
 
 ### Implementation sequence agreed on 28 October 2026
 
@@ -717,9 +718,80 @@ implementation item rather than requiring a second broad architecture discussion
    outside `spo_legal` and deferred under Step 6.
 
 Each approved implementation item includes relevant documentation updates and a short
-explanation of changed files. This documentation update authorizes no code refactor,
-automated tests, serving changes or paid model runs. Tests and live verification remain
-separately requested operations. The next concrete item is shared execution extraction.
+explanation of changed files. Tests, serving changes and live verification remain
+separately requested operations.
+
+### Implemented execution extraction, 28 October 2026
+
+The first increment is implemented with source inspection only:
+
+- `execution/case.py` coordinates one packet or supplied SR using the existing
+  selection, generation, acceptance and failure boundaries.
+- `execution/calls.py` supplies recorded model generation through the current injected
+  `ModelRuntime`; `recording.py` retains artifacts, metadata and structural reports.
+- `execution/layout.py` and `usage.py` contain the existing deterministic layout and
+  normalized usage aggregation.
+- `execution/batch.py` exposes a reusable `execute_batch()` returning `BatchResult`,
+  plus a CLI wrapper. It accepts an explicit project root and optional progress callback,
+  preserving current JSON/CSV selection provenance, stop policy and unstarted inputs.
+- `correction/procedure.py` owns bounded reference repair and preservation checks;
+  `reconstruction/procedure.py` owns source-free SR verbalization. Initial staged
+  correction remains disabled.
+- Translation methods declare their internal stage names and share a stage-error
+  contract. The case runner no longer imports the staged method's implementation.
+- Active CLI/script callers, package discovery, the Kaggle helper's layout import and
+  bundle inventory, and existing test import/mock targets follow the extracted owners.
+  The initial extraction retained root compatibility imports; the follow-up cleanup
+  below removes them after migrating active callers.
+
+This increment retains CLI flags, prompt versions and per-run layout v3. It does not
+implement `configuration.py`, per-stage providers, the revised experiment/condition/
+direct-call layout, comparison/evaluation, or serving changes. The subsequent SR schema
+move is recorded below. No historical artifacts were migrated. No tests, compilation, fixture
+execution or model calls were run; existing test changes only update imports/mocks.
+
+Next: implement experiment/connection configuration and effective settings, then new-run
+routing and stage model selection against the shared execution foundation. The separate
+SLM session can use `models/contracts.py` and `execution/calls.py` to see the current
+boundary; configurable routing and additional generation controls remain pending.
+
+### Implemented root cleanup, 28 October 2026
+
+The root compatibility files `pipeline.py`, `batch.py`, `artifacts.py` and `usage.py`
+were removed after inspecting active imports. SR parsing/validation moved to
+`representation/schema.py`; package discovery, all current callers and the Kaggle
+bundle inventory use the new path. Shared `InputError` imports use `errors.py` directly.
+Only `__init__.py`, `__main__.py`, `packets.py`, `errors.py` and `diagnostics.py` remain
+as Python files at the package root.
+
+The sectionizer dependency boundary was updated with this move. Builder 0.9.3 snapshots
+the new representation package/schema. Frozen runtime 1.3 chooses either the original
+`spo_legal.schema` or the new `spo_legal.representation.schema` from the authenticated
+archive and creates its private package hierarchy. Older batch code ZIPs, requests,
+reports and outputs remain unchanged. This keeps archive compatibility in the loader,
+without retaining obsolete modules in the live package root.
+
+This cleanup changes import locations and snapshot dependency paths, not SR semantics,
+prompts, selection rules or run layout. Review was source-only. No automated tests,
+compilation, model calls, batch initialization, frozen-runtime execution or historical
+artifact migration were performed. Configuration and new-run routing remain next.
+
+### Authorized translation verification after cleanup
+
+The later [Bale Bandung direct/staged check](../runs/development/20261028-r1/review.md)
+ran one translation-only execution per method with Gemini 3.5 Flash-Lite, few-shot,
+temperature 1.0, correction off and no reconstruction. The ceilings were the existing
+direct 8,192 and staged 24,576 tokens. Both completed and passed final structural
+validation; staged passed references, decomposition and graph. Four calls/attempts
+reported 33,152 tokens with no retries, truncation or import/recording failures.
+
+The source review distinguishes this execution success from remaining location and
+relationship-decomposition errors. The same prepared packet was supplied, but direct
+uses its text projection while staged also consumes prepared article/element membership;
+this was not a controlled quality comparison. No code/prompt fixes, automated suite,
+batch execution, correction, reconstruction, frozen-runtime loading, serving or further
+paid calls were performed for this verification. The remaining configuration/routing
+work is unchanged.
 
 ### Small-model integration handoff (27 October 2026)
 

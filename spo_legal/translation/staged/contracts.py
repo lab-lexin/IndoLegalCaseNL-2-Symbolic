@@ -5,9 +5,11 @@ from __future__ import annotations
 from typing import Any
 
 from ...errors import InputError
-from ...schema import SECTION_SCHEMA_VERSION, provider_schema
+from ...representation.schema import SECTION_SCHEMA_VERSION, provider_schema
+from ..contracts import TranslationStageError
 
 STAGED_VERSION = "0.4"
+StagedTranslationError = TranslationStageError
 STAGES = ("translation_references", "translation_decomposition", "translation_graph")
 PROMPT_VERSIONS = dict.fromkeys(STAGES, "0.4")
 
@@ -18,14 +20,6 @@ class ContractError(InputError):
     def __init__(self, code: str, path: str = "$"):
         super().__init__(code)
         self.path = path
-
-
-class StagedTranslationError(InputError):
-    """Keep a failed internal stage identifiable to the outer run controller."""
-
-    def __init__(self, stage: str, code: str):
-        super().__init__(code)
-        self.stage = stage
 
 
 def require(condition: bool, code: str, path: str = "$") -> None:

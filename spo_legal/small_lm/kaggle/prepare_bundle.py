@@ -26,7 +26,7 @@ from data_preparation.paths import resolve_project_path
 from spo_legal.translation.direct.prompts import (
     compile_translator,
 )
-from spo_legal.schema import read_json
+from spo_legal.representation.schema import read_json
 from spo_legal.small_lm.kaggle.engine import digest, write_json
 from spo_legal.small_lm.kaggle.run import validate_settings
 
@@ -34,10 +34,12 @@ BASE_FILES = (
     "data_preparation/__init__.py",
     "data_preparation/paths.py",
     "spo_legal/__init__.py",
-    "spo_legal/artifacts.py",
+    "spo_legal/execution/__init__.py",
+    "spo_legal/execution/layout.py",
     "spo_legal/errors.py",
     "spo_legal/packets.py",
-    "spo_legal/schema.py",
+    "spo_legal/representation/__init__.py",
+    "spo_legal/representation/schema.py",
     "spo_legal/prompts/__init__.py",
     "spo_legal/prompts/common.py",
     "spo_legal/translation/__init__.py",

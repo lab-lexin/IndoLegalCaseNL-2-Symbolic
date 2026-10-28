@@ -7,7 +7,7 @@ from collections.abc import Callable
 from typing import Any
 
 from ...errors import InputError
-from ...schema import SECTION_SCHEMA_VERSION, parse_json
+from ...representation.schema import SECTION_SCHEMA_VERSION, parse_json
 from ..contracts import TranslationResult, TranslationServices
 from .contracts import PROMPT_VERSIONS, STAGES, StagedTranslationError
 from .decomposition import inspect_decomposition, tree_view
@@ -21,6 +21,7 @@ class StagedTranslationSystem:
     """Resolve referents, decompose, then construct a graph from the saved handoff."""
 
     name = "staged"
+    stages = STAGES
     default_max_output_tokens = 24_576
 
     @property

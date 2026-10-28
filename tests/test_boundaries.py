@@ -10,7 +10,7 @@ from pathlib import Path
 from unittest.mock import patch
 from urllib.error import HTTPError, URLError
 
-from spo_legal.artifacts import stage_file
+from spo_legal.execution.layout import stage_file
 from spo_legal.models.contracts import (
     Completion,
     CompletionFailure,
@@ -24,7 +24,7 @@ from spo_legal.models.adapters.gemini.settings import (
     load_settings,
 )
 from spo_legal.packets import check_manifest, check_packet
-from spo_legal.pipeline import execute
+from spo_legal.execution.case import execute
 from spo_legal.translation.direct.prompts import (
     compile_translator,
 )
@@ -34,7 +34,8 @@ from spo_legal.packets import (
 from spo_legal.reconstruction.prompts import (
     verbalizer_input,
 )
-from spo_legal.schema import InputError, parse_json, validate
+from spo_legal.errors import InputError
+from spo_legal.representation.schema import parse_json, validate
 
 
 def representation():

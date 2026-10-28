@@ -13,7 +13,7 @@ Successful packets still require the researcher's chosen content-review procedur
 | [config/selection.schema.json](config/selection.schema.json) | Selection v4 contract with explicit line/column coordinates. |
 | [scripts/batch.py](scripts/batch.py) | Initialize common inputs/code and generate complete requests. |
 | [scripts/progress.py](scripts/progress.py) | Prepare/reopen one batch and refresh its live progress table. |
-| [scripts/build_packet.py](scripts/build_packet.py) | Build one candidate packet and report. New batches use builder 0.9.2. |
+| [scripts/build_packet.py](scripts/build_packet.py) | Build one candidate packet and report. New batches use builder 0.9.3. |
 | [scripts/frozen_runtime.py](scripts/frozen_runtime.py) | Authenticate and execute the batch's archived builder/dependencies. |
 | [batches/corpus/manifest.json](batches/corpus/manifest.json) | Frozen collection plan; lists of at most 250 XMLs. |
 | [CODEX_ENVIRONMENT.md](CODEX_ENVIRONMENT.md) | Recorded environment information; not evidence of resolved model behavior. |
@@ -115,9 +115,14 @@ analysis content and copied source text. The packet stores `source`, `passages`,
 `context`, `analyses` and `selection`; the index references the existing text slices.
 Translation currently reads passage/context IDs and text, not the index explicitly.
 
-Existing batches keep their exact code ZIPs. Runtime 1.2 loads the older archived
+Existing batches keep their exact code ZIPs. Runtime 1.3 loads the older archived
 finder module or the standalone XML reader, and recognizes archive member names from
-both folder layouts. It redirects filesystem access to this workspace; historical
+both folder layouts. New builder 0.9.3 archives include the relocated
+`spo_legal/representation/schema.py` and its package initializer. Older archives retain
+their original `spo_legal/schema.py`; the loader selects the matching archived module
+and creates the needed private package hierarchy, without importing a live schema.
+This dependency-path update received source inspection only, without tests, batch
+initialization or builder execution. It redirects filesystem access to this workspace; historical
 packet/source references resolve through `data_preparation/paths.py`. It never requires
 the retired live regex finder or replaces a batch archive.
 

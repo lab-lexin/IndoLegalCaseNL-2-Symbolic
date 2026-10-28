@@ -11,8 +11,9 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from spo_legal.batch import main
-from spo_legal.pipeline import RunResult, write_json
+from spo_legal.execution.batch import main
+from spo_legal.execution.case import RunResult
+from spo_legal.execution.recording import write_json
 
 
 class BatchBoundaries(unittest.TestCase):
@@ -59,7 +60,7 @@ class BatchBoundaries(unittest.TestCase):
 
     def run_batch(self, root: Path, manifest: Path, output: Path) -> int:
         with (
-            patch("spo_legal.batch.PROJECT_ROOT", root),
+            patch("spo_legal.execution.batch.PROJECT_ROOT", root),
             contextlib.redirect_stdout(io.StringIO()),
         ):
             return main(["--manifest", str(manifest), "--output-dir", str(output)])
@@ -69,7 +70,7 @@ class BatchBoundaries(unittest.TestCase):
             root = Path(temporary)
             manifest = self.make_manifest(root, valid=False)
             output = root / "batch"
-            with patch("spo_legal.batch.execute") as execute:
+            with patch("spo_legal.execution.batch.execute") as execute:
                 self.assertEqual(self.run_batch(root, manifest, output), 2)
             execute.assert_not_called()
             self.assertFalse(
@@ -84,7 +85,7 @@ class BatchBoundaries(unittest.TestCase):
             output.mkdir()
             sentinel = output / "summary.json"
             sentinel.write_text("original evidence", encoding="utf-8")
-            with patch("spo_legal.batch.execute") as execute:
+            with patch("spo_legal.execution.batch.execute") as execute:
                 self.assertEqual(self.run_batch(root, manifest, output), 2)
             execute.assert_not_called()
             self.assertEqual(sentinel.read_text(), "original evidence")
@@ -115,7 +116,7 @@ class BatchBoundaries(unittest.TestCase):
                     "completed", directory, 0, translation_outcome="first_pass_valid"
                 )
 
-            with patch("spo_legal.batch.execute", side_effect=complete):
+            with patch("spo_legal.execution.batch.execute", side_effect=complete):
                 self.assertEqual(self.run_batch(root, manifest, output), 0)
             summary = json.loads((output / "summary.json").read_text())
             row = summary["cases"][0]

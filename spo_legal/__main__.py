@@ -7,13 +7,14 @@ import json
 import sys
 from pathlib import Path
 
+from .diagnostics import failure_hint
+from .errors import InputError
+from .execution.case import execute
 from .models.contracts import DEFAULT_REQUEST_TIMEOUT, DEFAULT_TEMPERATURE
 from .models.runtime import MODEL_PROVIDERS
-from .diagnostics import failure_hint
 from .packets import check_manifest, check_packet, read_manifest
-from .pipeline import execute
 from .prompts.common import PROMPT_STYLES
-from .schema import InputError, read_json, validate
+from .representation.schema import read_json, validate
 from .translation.registry import TRANSLATION_SYSTEMS
 
 

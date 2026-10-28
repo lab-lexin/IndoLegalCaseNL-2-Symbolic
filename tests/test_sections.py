@@ -17,12 +17,12 @@ from spo_legal.models.adapters.gemini.settings import (
 from spo_legal.models.adapters.gemini.client import (
     build_request,
 )
-from spo_legal.pipeline import (
+from spo_legal.correction.procedure import (
     correction_preservation,
-    execute,
     reference_only,
-    write_json,
 )
+from spo_legal.execution.case import execute
+from spo_legal.execution.recording import write_json
 from spo_legal.correction.prompts import (
     compile_reference_correction,
 )
@@ -34,8 +34,8 @@ from spo_legal.reconstruction.prompts import (
     compile_verbalizer,
     verbalizer_input,
 )
-from spo_legal.schema import (
-    InputError,
+from spo_legal.errors import InputError
+from spo_legal.representation.schema import (
     core_records,
     provider_schema,
     read_json,

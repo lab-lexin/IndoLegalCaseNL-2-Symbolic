@@ -12,7 +12,7 @@ from pathlib import Path
 from ..errors import InputError
 from ..packets import check_manifest, translator_input
 from ..prompts.common import PROMPT_STYLES
-from ..schema import read_json
+from ..representation.schema import read_json
 from ..translation.direct.prompts import compile_translator
 from .inference.records import EngineError, fingerprint, utc_now, write_json
 

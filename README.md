@@ -71,7 +71,7 @@ Source review found substantial meaning errors; no test suite or reconstruction 
 Validation, bounded correction and reconstruction remain shared.
 The first `staged` implementation is also selectable. It makes three initial calls:
 referent resolution -> connected decomposition -> graph construction. Code applies
-anchored referent substitutions and assembles the same v0.2 SR. The model sees readable
+reference annotations and assembles the same v0.2 SR. The model sees readable
 passage/context text; packet preparation is unchanged. Full resolved passages, a nested
 tree view, source links and graph mappings are saved under `02_translation/`.
 Two connected fictional demonstrations cover simple SPOs, planned events, coreference,
@@ -81,10 +81,38 @@ Bale Bandung and Sleman: all failed reference validation (overlap or nonexistent
 occurrence), leaving decomposition/graph unrun. Additional source/meaning risks were
 inspected. Three calls used 31,204 tokens; no fixes, reruns, tests or reconstruction.
 
+Since v0.2, downstream prompts omit original text: decomposition consumes resolved
+passages/context plus referents, and graph construction consumes decomposition plus
+referents. The original packet stays saved for inspection. Reference prompt v0.2 now
+returns an object dictionary and complete passages with ref tags. Code strips only the
+tags and requires exact source equality before rendering IDs, including attached -nya
+spacing. There are no word numbers, character offsets or occurrence lists in that model
+contract. The later [annotation run](runs/development/20261027-annot2/review.md) received
+one response per case: nested tags, an added comma and a missing word stopped all three
+at references. Its combined three calls used 28,597 tokens. Original path-length I/O
+failures were preserved and the two uncalled cases recovered under a shorter path;
+no paid response was repeated. No code/prompt fixes, correction or automated tests ran.
+The earlier three-case edit-list run used v0.1 throughout.
+
+Current staged prompts are v0.4. `translation/staged/scopes.py` reads prepared `analyses`
+and displays fixed article/charge and element containers from the first call onward.
+Code retains their membership after reference rendering and rejects decomposition
+that changes sections or assigns a passage to another element. The dictionary remains
+shared across the case. The [structured development manifest](data/development/staged/manifest.json)
+contains copies of the five original theft inputs plus Sleman, with manually added
+membership; archived packet text and historical runs are unchanged.
+
+The latest [v0.3 live run](runs/development/20261027-a3/review.md) completed Bale Bandung
+structurally, rejected Bondowoso's source changes, and hit the output limit during
+Sleman's decomposition. Source review found semantic errors in accepted output.
+V0.4 raises the staged default ceiling to 24,576 tokens per call; `--max-output-tokens`
+overrides it in single and batch runs. Direct and standalone verbalization retain their
+8,192-token defaults. V0.4 has source inspection only, with no tests or model calls.
+
 For example, to select staged translation when a run is explicitly desired:
 
 ```powershell
-python -X utf8 -m spo_legal translate --provider gemini --packet data/packets/bondowoso_substantive.json --translation-system staged --env-file .env.local
+python -X utf8 -m spo_legal translate --provider gemini --packet data/development/staged/packets/bondowoso_substantive.json --translation-system staged --env-file .env.local --max-output-tokens 24576 --no-correction
 ```
 
 Staged defaults to correction disabled. `--correction` enables the existing final-SR
@@ -102,13 +130,23 @@ settings. Python callers can inject a `ModelRuntime` through `execute(model_runt
 hosted-model adapters and a model-profile configuration file remain future work.
 This extraction was reviewed through source inspection without tests or model calls.
 
-The package root contains shared experiment orchestration, source/SR handling,
-diagnostics, artifact storage and usage aggregation. Provider-specific code lives
+`spo_legal/execution/` owns case/batch orchestration, recorded model calls, artifact
+storage and usage aggregation. Start with `case.py` for one input, `calls.py` for model
+requests and `recording.py`/`layout.py` for outputs. Correction and reconstruction now
+own callable procedures alongside their prompts. `representation/schema.py` owns SR
+parsing and structural checks. The package root contains only `__init__.py`,
+`__main__.py`, `packets.py`, `errors.py` and `diagnostics.py`; old runner/helper
+compatibility files have been removed after updating active callers.
+Provider-specific code lives
 under `models/adapters/gemini/`: settings, REST requests, retries, response parsing
 and conversion of provider token fields. Direct, correction and reconstruction
 components own their compilers/templates. `prompts/common.py` contains reusable
 prompt structures and helpers; `models/transport.py` contains reusable HTTP error
-classification. `scripts/run_batch.py` is a thin entry point to `spo_legal/batch.py`.
+classification. `scripts/run_batch.py` is a thin entry point to
+`spo_legal/execution/batch.py`, whose `execute_batch()` API can also be called from Python.
+The execution extraction received source inspection only; no tests or model calls ran.
+Layout v3 and current options remain in use. The planned experiment configuration and
+revised run organization are recorded in [the system plan](docs/EXPERIMENT_SYSTEM_PLAN.md).
 The former root Gemini/network/prompt/correction modules were removed, with active
 imports and bundle dependencies updated.
 
@@ -118,6 +156,11 @@ rejection for a cycle after correction. All eight model calls returned without t
 errors; normalized usage totaled 77,844 reported tokens. Initial request bodies matched
 the prior v0.8 batch byte for byte for all five cases. This verifies the exercised
 execution paths, not semantic fidelity or reconstruction. No broad test suite was run.
+
+The original five theft inputs are joined by five more Pasal 362 inputs, one Pasal 363
+input, and four non-theft inputs. All exclude the first element discussion; the traffic
+case retains the remaining discussion from both examined charges. See the
+[packet inventory](data/README.md#ten-additional-substantive-inputs) for exact selections.
 
 The SR guide now clarifies how event objects connect an action's participants and
 circumstances, while statement references describe claims and their stated grounds.
@@ -194,7 +237,7 @@ current pipeline for joint v0.2 translation. The earlier event-object batch was 
 are separate manual derivatives, not model outputs. Use a new output directory for each
 later model iteration.
 It reads only local project data and explicit configuration. Installing this package
-with `rtk proxy python -m pip install .` is optional; direct module execution works from the checkout.
+with `python -m pip install .` is optional; direct module execution works from the checkout.
 
 | Setting | Current behavior |
 | --- | --- |
@@ -203,6 +246,7 @@ with `rtk proxy python -m pip install .` is optional; direct module execution wo
 | Translator | Few-shot with two fixed synthetic pairs; `--prompt-style zero-shot` omits them |
 | Output mode | Schema by default; `--output-mode json` is an explicit alternative |
 | Temperature | Default 1.0; `--temperature` accepts 0–2 and applies to every model stage |
+| Output tokens | `--max-output-tokens` sets a per-call ceiling; defaults: staged 24,576, direct/standalone verbalization 8,192 |
 | Request timeout | Default 90 seconds per attempt; maximum 120 |
 | Reference repair | At most two eligible corrections; `--reference-corrections 0` or `1` changes the bound |
 | New CLI outputs | Timestamped directories under `runs/development`, or the explicit `--output-dir` |

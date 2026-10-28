@@ -39,8 +39,11 @@ no automatic retries, reference corrections, verbalization calls, or model fallb
 
 ## What is reused and what is new
 
-The code imports the existing `prompts.py`, `packets.py`, `schema.py`, and `artifacts.py`.
-Translator v0.7 and schema v0.2 are unchanged. Few-shot input contains only the two
+The current helper imports `translation/direct/prompts.py`, `packets.py`,
+`representation/schema.py` and `execution/layout.py`. Its allowlisted bundle includes
+the representation and execution package initializers and the required modules.
+The retained pilot used translator v0.7 and schema v0.2; new preparations use the active
+translator compiler and record its metadata. Few-shot input contains only the two
 packaged fictional demonstrations, then the selected passage/context IDs and text.
 Corrected case representations and review notes never enter the bundle or model input.
 

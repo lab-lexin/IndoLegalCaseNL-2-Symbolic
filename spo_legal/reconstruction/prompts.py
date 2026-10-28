@@ -6,7 +6,7 @@ import json
 from typing import Any
 
 from ..prompts.common import CompiledPrompt, json_block, load_template
-from ..schema import core_sections, representation_version, semantic_core
+from ..representation.schema import core_sections, representation_version, semantic_core
 
 VERBALIZER_PROMPT_VERSION = "0.5"
 
