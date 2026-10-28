@@ -11,7 +11,6 @@ dependencies = []
 
 [project.scripts]
 spo-legal = "spo_legal.__main__:main"
-spo-legal-inference = "spo_legal.small_lm.inference.__main__:main"
 spo-legal-serving = "spo_legal.serving.__main__:main"
 
 [tool.setuptools.packages.find]
@@ -26,8 +25,6 @@ include = [
     "spo_legal.prompts*",
     "spo_legal.correction*",
     "spo_legal.reconstruction*",
-    "spo_legal.small_lm",
-    "spo_legal.small_lm.inference*",
 ]
 namespaces = false
 
@@ -36,7 +33,6 @@ namespaces = false
 "spo_legal.translation.staged" = ["prompt_templates/*.md", "prompt_templates/*.json"]
 "spo_legal.correction" = ["prompt_templates/*.md"]
 "spo_legal.reconstruction" = ["prompt_templates/*.md"]
-"spo_legal.small_lm.inference" = ["profiles/*.json"]
 
 [tool.ruff]
 target-version = "py310"

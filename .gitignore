@@ -21,5 +21,9 @@ runs/manual/bondowoso/*
 
 # Generated preparation artifacts remain inspectable locally.
 deprecated/*
+!deprecated/small_lm/
+
+# Runtime environments, weights, private credentials and serving records.
+/work/
 
 AGENTS.md

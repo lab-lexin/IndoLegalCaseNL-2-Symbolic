@@ -7,7 +7,6 @@ import json
 import os
 import platform
 import signal
-import time
 from datetime import datetime, timezone
 from pathlib import Path
 from uuid import uuid4
@@ -135,7 +134,3 @@ class RunLock:
     def __exit__(self, *_):
         if self.handle is not None:
             self.handle.close()
-
-
-def elapsed(started: float) -> float:
-    return round(time.monotonic() - started, 3)

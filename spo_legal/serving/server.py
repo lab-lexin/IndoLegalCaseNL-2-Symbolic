@@ -16,7 +16,7 @@ import time
 from pathlib import Path
 
 from .config import launch_command, require_cached_model
-from .local_endpoint import Endpoint
+from .local_endpoint import OwnedEndpoint
 from .records import (
     EngineError,
     RunLock,
@@ -232,7 +232,7 @@ def serve(profile: dict, workspace: Path, run_dir: Path | None = None) -> Path:
                 )
                 record.update(status="starting", engine=identity(child.pid))
                 write_json(directory / "server.json", record)
-                endpoint = Endpoint(directory, require_ready=False)
+                endpoint = OwnedEndpoint(directory)
                 low_samples = 0
                 last_print = 0.0
                 previous_metrics = None

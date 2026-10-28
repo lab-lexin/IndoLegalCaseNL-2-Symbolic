@@ -14,12 +14,7 @@ _PACKAGE_PARENT = Path(__file__).resolve().parents[2]
 _SOURCE_CHECKOUT = (_PACKAGE_PARENT / "pyproject.toml").is_file()
 PROJECT_ROOT = _PACKAGE_PARENT if _SOURCE_CHECKOUT else Path.cwd()
 DEFAULT_PROFILE = PROJECT_ROOT / "configs/serving/qwen35_4b_bf16.json"
-# Reuse existing caches, environments and records; moving code never migrates evidence.
-DEFAULT_WORKSPACE = (
-    PROJECT_ROOT / "spo_legal/small_lm/inference/work"
-    if _SOURCE_CHECKOUT
-    else Path.cwd() / "work/model_serving"
-)
+DEFAULT_WORKSPACE = PROJECT_ROOT / "work/serving"
 
 
 def keys(value: Any, required: set[str], optional: set[str] | None = None) -> None:
@@ -41,17 +36,11 @@ def load_profile(path: Path) -> dict[str, Any]:
     if not isinstance(profile, dict):
         raise EngineError("invalid_configuration_fields")
     version = profile.get("format_version")
-    if type(version) is not int or version not in (1, 2):
+    if type(version) is not int or version != 2:
         raise EngineError("unsupported_profile_version")
-    required = {"format_version", "model", "server", "monitoring"}
-    if version == 1:
-        # Legacy diagnostic defaults are retained but never used by serving.
-        required.update({"generation", "sampling", "request"})
-    else:
-        required.add("backend")
-        if profile.get("backend") != "vllm":
-            raise EngineError("unsupported_serving_backend")
-    keys(profile, required)
+    keys(profile, {"format_version", "model", "server", "monitoring", "backend"})
+    if profile["backend"] != "vllm":
+        raise EngineError("unsupported_serving_backend")
     model = profile["model"]
     keys(model, {"repository", "revision", "served_name", "dtype"})
     if not isinstance(model["repository"], str) or not re.fullmatch(
