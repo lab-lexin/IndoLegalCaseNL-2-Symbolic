@@ -1022,6 +1022,43 @@ request deadline must be checked together before choosing it. The next integrati
 milestone remains an existing translation procedure calling Qwen through the normal
 runner, with the same recording and validation boundaries used for other models.
 
+### Concurrent endpoint cases: handover, 28 October 2026
+
+The configured launcher and batch CLI now accept bounded endpoint concurrency.
+`configuration.py` validates/passes `execution.concurrency`; `batch.py` owns case
+records and delegates parallel work to `scheduling.py`. Gemini is explicitly limited
+to concurrency 1 while the shared chat adapter supports the concurrent path.
+`case.py`, translation prompts and stage dependencies are unchanged. Serving remains
+independent; experiments reuse the selected endpoint and never launch model weights.
+
+At most the configured number of complete case workflows are in flight. Workers
+write only their own case directories. The calling coordinator alone writes the
+batch summary and emits progress. Summaries distinguish unstarted `not_run_packet_ids`
+from `active_packet_ids`, preserve normal result rows in manifest order, aggregate
+usage, and record elapsed wall time. Duplicate packet IDs are refused before dispatch.
+Unexpected worker exceptions retain a safe type/category and available run pointer.
+
+Stop-on-failure or an uncertain submitted request stops new dispatch; active cases
+finish and their outcomes are recorded. For concurrent CLI runs, Ctrl-C changes the
+batch to `draining` and waits for active case workflows, then records `interrupted`.
+It does not cancel server generation or forcibly terminate threads. This can take
+until request deadlines. SIGTERM/host loss and batch resume are separate concerns;
+partial files and the last active/unstarted membership remain inspection evidence.
+
+The prepared experiment `configs/experiments/qwen_two_case_concurrent.json` uses
+Wonosari and Bale Bandung, direct few-shot translation, native schema output,
+non-thinking generation, temperature 0.7, 16,384 output tokens, a 7,200-second deadline,
+no correction/reconstruction, and concurrency 2. It selects the exported connection
+`work/serving/connections/qwen-concurrent-001.json`. Output is
+`runs/development/qwen_direct_two_case_concurrent/`; use a fresh experiment ID for
+another run. Endpoint readiness/model preflight before case dispatch and batch ETA
+are still pending; request/response model checks remain in the adapter.
+
+Verification is static source/config inspection and Ruff only. No tests, fixture
+execution, model calls, serving restart, deployment or concurrent performance run
+was performed. First run this two-case experiment explicitly; compare a fresh
+concurrency-1 condition with the same inputs/settings before claiming a speedup.
+
 ## Step 6: Training boundary; training task deferred
 
 Training lives in a sibling package outside `spo_legal`, tentatively named `training/`.

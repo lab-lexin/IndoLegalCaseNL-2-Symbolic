@@ -9,6 +9,7 @@ from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
+from time import monotonic
 from typing import Any
 
 from ..correction.prompts import REFERENCE_CORRECTION_PROMPT_VERSION
@@ -29,6 +30,7 @@ from ..translation.contracts import correction_limit
 from ..translation.registry import TRANSLATION_SYSTEMS, get_translation_system
 from .case import execute
 from .recording import write_json
+from .scheduling import run_concurrent_cases, validate_concurrency
 from .usage import combine_usage, summarize_usage
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
@@ -66,13 +68,18 @@ def execute_batch(
     generation_controls: dict[str, Any] | None = None,
     request_timeout: float = DEFAULT_REQUEST_TIMEOUT,
     output_mode: str = "schema",
+    concurrency: int = 1,
 ) -> BatchResult:
     """Run a checked selection without CLI parsing or implicit console output.
 
     Preflight/I/O errors propagate to the caller. Individual case failures are retained
     and follow stop_on_failure; dependent stages never continue through invalid input.
     """
+    started = monotonic()
     project_root = PROJECT_ROOT if project_root is None else project_root
+    validate_concurrency(concurrency)
+    if concurrency > 1 and provider != "chat_endpoint":
+        raise InputError("concurrent_cases_require_chat_endpoint")
     system = get_translation_system(translation_system)
     if max_output_tokens is None:
         max_output_tokens = getattr(
@@ -106,6 +113,9 @@ def execute_batch(
     )
     manifest = read_manifest(manifest_file, project_root)
     provenance = check_manifest(manifest, project_root)
+    packet_ids = [entry["packet_id"] for entry in manifest["entries"]]
+    if len(packet_ids) != len(set(packet_ids)):
+        raise InputError("duplicate_batch_packet_id")
     output = output_dir.resolve()
     output.mkdir(parents=True, exist_ok=False)
     write_json(output / "packet_validation.json", provenance)
@@ -148,61 +158,46 @@ def execute_batch(
             "reference_corrections": repairs,
             "enable_correction": repairs > 0,
             "stop_on_failure": stop_on_failure,
+            "concurrency": concurrency,
         },
         "cases": [],
         "usage": combine_usage([]),
         "not_run_packet_ids": [entry["packet_id"] for entry in manifest["entries"]],
+        "active_packet_ids": [],
     }
     write_json(output / "summary.json", summary)
 
-    for entry in manifest["entries"]:
+    order = {identifier: index for index, identifier in enumerate(packet_ids)}
+
+    def run_entry(entry):
+        return execute(
+            provider=provider,
+            translation_system=translation_system,
+            packet_file=project_root / entry["packet_path"],
+            output_dir=output / entry["packet_id"],
+            env_file=env_file,
+            translator_model=translator_model,
+            verbalizer_model=verbalizer_model,
+            temperature=temperature,
+            max_output_tokens=max_output_tokens,
+            prompt_style=prompt_style,
+            reference_corrections=repairs,
+            translation_only=translation_only,
+            connection_file=None if endpoint_runtime is not None else connection_file,
+            model_runtime=endpoint_runtime,
+            generation_controls=generation_controls,
+            request_timeout=request_timeout,
+            output_mode=output_mode,
+        )
+
+    def start_entry(entry):
+        summary["not_run_packet_ids"].remove(entry["packet_id"])
+        summary["active_packet_ids"].append(entry["packet_id"])
+        write_json(output / "summary.json", summary)
         if progress is not None:
             progress({"event": "case_started", "packet_id": entry["packet_id"]})
-        try:
-            result = execute(
-                provider=provider,
-                translation_system=translation_system,
-                packet_file=project_root / entry["packet_path"],
-                output_dir=output / entry["packet_id"],
-                env_file=env_file,
-                translator_model=translator_model,
-                verbalizer_model=verbalizer_model,
-                temperature=temperature,
-                max_output_tokens=max_output_tokens,
-                prompt_style=prompt_style,
-                reference_corrections=repairs,
-                translation_only=translation_only,
-                connection_file=None
-                if endpoint_runtime is not None
-                else connection_file,
-                model_runtime=endpoint_runtime,
-                generation_controls=generation_controls,
-                request_timeout=request_timeout,
-                output_mode=output_mode,
-            )
-        except KeyboardInterrupt:
-            summary.update(
-                status="interrupted", interrupted_packet_id=entry["packet_id"]
-            )
-            saved = list((output / entry["packet_id"]).glob("*/run.json"))
-            if len(saved) == 1:
-                interrupted = read_json(saved[0])
-                summary["interrupted_case"] = {
-                    "packet_id": entry["packet_id"],
-                    "run_path": saved[0].parent.relative_to(output).as_posix(),
-                    "status": interrupted["status"],
-                    "usage": interrupted.get("usage"),
-                }
-                summary["not_run_packet_ids"].remove(entry["packet_id"])
-                summary["usage"] = combine_usage(
-                    [
-                        *[row["usage"] for row in summary["cases"]],
-                        interrupted.get("usage") or combine_usage([]),
-                    ]
-                )
-            summary["finished_at"] = datetime.now(timezone.utc).isoformat()
-            write_json(output / "summary.json", summary)
-            raise
+
+    def finish_entry(entry, result):
         run = read_json(result.output_dir / "run.json")
         row = {
             "packet_id": entry["packet_id"],
@@ -222,26 +217,107 @@ def execute_batch(
             "usage": run.get("usage") or summarize_usage(run.get("stages", {})),
         }
         summary["cases"].append(row)
-        summary["not_run_packet_ids"].remove(entry["packet_id"])
+        summary["active_packet_ids"].remove(entry["packet_id"])
+        summary["cases"].sort(key=lambda item: order[item["packet_id"]])
         summary["usage"] = combine_usage(case["usage"] for case in summary["cases"])
-        write_json(output / "summary.json", summary)
-        if progress is not None:
-            progress({"event": "case_finished", "case": row})
+        summary["elapsed_seconds"] = round(monotonic() - started, 3)
         completion = run.get("failure", {}).get("completion_metadata", {})
         uncertain = completion.get("request_state") == "uncertain"
-        if uncertain or (stop_on_failure and result.exit_code != 0):
+        stopped = uncertain or (stop_on_failure and result.exit_code != 0)
+        if stopped and "stop_reason" not in summary:
             summary["stopped_after_packet_id"] = entry["packet_id"]
             summary["stop_reason"] = (
                 "unconfirmed_request_termination" if uncertain else "case_failed"
             )
-            break
+            summary["status"] = "draining"
+        write_json(output / "summary.json", summary)
+        if progress is not None:
+            progress({"event": "case_finished", "case": row})
+        return stopped
+
+    def interrupt_batch():
+        summary.update(status="draining", stop_reason="interrupted")
+        write_json(output / "summary.json", summary)
+
+    def failed_worker(entry, error):
+        # Keep unexpected worker failures auditable without leaking exception text.
+        saved = list((output / entry["packet_id"]).glob("*/run.json"))
+        run = read_json(saved[0]) if len(saved) == 1 else {}
+        row = {
+            "packet_id": entry["packet_id"],
+            "status": "failed",
+            "failure_category": "case_worker_failed",
+            "exception_type": type(error).__name__,
+            "run_path": saved[0].parent.relative_to(output).as_posix()
+            if len(saved) == 1
+            else None,
+            "usage": run.get("usage") or summarize_usage(run.get("stages", {})),
+        }
+        summary["cases"].append(row)
+        summary["cases"].sort(key=lambda item: order[item["packet_id"]])
+        summary["active_packet_ids"].remove(entry["packet_id"])
+        summary["usage"] = combine_usage(case["usage"] for case in summary["cases"])
+        summary["status"] = "draining"
+        summary.setdefault("stop_reason", "case_worker_failed")
+        write_json(output / "summary.json", summary)
+        if progress is not None:
+            progress({"event": "case_finished", "case": row})
+
+    interrupted = False
+    if concurrency > 1:
+        interrupted = run_concurrent_cases(
+            manifest["entries"],
+            concurrency=concurrency,
+            worker=run_entry,
+            on_start=start_entry,
+            on_result=finish_entry,
+            on_error=failed_worker,
+            on_interrupt=interrupt_batch,
+        )
+    else:
+        for entry in manifest["entries"]:
+            start_entry(entry)
+            try:
+                result = run_entry(entry)
+            except KeyboardInterrupt:
+                summary.update(
+                    status="interrupted", interrupted_packet_id=entry["packet_id"]
+                )
+                saved = list((output / entry["packet_id"]).glob("*/run.json"))
+                if len(saved) == 1:
+                    interrupted = read_json(saved[0])
+                    summary["interrupted_case"] = {
+                        "packet_id": entry["packet_id"],
+                        "run_path": saved[0].parent.relative_to(output).as_posix(),
+                        "status": interrupted["status"],
+                        "usage": interrupted.get("usage"),
+                    }
+                    summary["active_packet_ids"].remove(entry["packet_id"])
+                    summary["usage"] = combine_usage(
+                        [
+                            *[row["usage"] for row in summary["cases"]],
+                            interrupted.get("usage") or combine_usage([]),
+                        ]
+                    )
+                summary["finished_at"] = datetime.now(timezone.utc).isoformat()
+                write_json(output / "summary.json", summary)
+                raise
+            if finish_entry(entry, result):
+                break
 
     summary["finished_at"] = datetime.now(timezone.utc).isoformat()
-    complete = not summary["not_run_packet_ids"] and all(
-        row["status"] == "completed" for row in summary["cases"]
+    complete = (
+        not summary["active_packet_ids"]
+        and not summary["not_run_packet_ids"]
+        and all(row["status"] == "completed" for row in summary["cases"])
     )
-    summary["status"] = "completed" if complete else "failed"
+    summary["elapsed_seconds"] = round(monotonic() - started, 3)
+    summary["status"] = (
+        "interrupted" if interrupted else "completed" if complete else "failed"
+    )
     write_json(output / "summary.json", summary)
+    if interrupted:
+        raise KeyboardInterrupt
     return BatchResult(
         "completed" if complete else "failed", output, 0 if complete else 2, summary
     )
@@ -259,6 +335,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", type=Path, required=True)
     parser.add_argument("--manifest", type=Path, required=True)
+    parser.add_argument("--concurrency", type=int, default=1)
     parser.add_argument("--env-file", type=Path)
     parser.add_argument("--provider", choices=MODEL_PROVIDERS, default="gemini")
     parser.add_argument(
@@ -326,6 +403,7 @@ def main(argv: list[str] | None = None) -> int:
             generation_controls=read_generation_controls(args.generation_config),
             request_timeout=args.request_timeout,
             output_mode=args.output_mode,
+            concurrency=args.concurrency,
         )
         if result.status == "invalid_input":
             print("Packet verification failed; inspect packet_validation.json.")

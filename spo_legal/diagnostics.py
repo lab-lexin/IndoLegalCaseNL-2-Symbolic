@@ -6,6 +6,10 @@ from __future__ import annotations
 def failure_hint(category: str) -> str:
     """Use static guidance without incorporating external exception text."""
     hints = {
+        "invalid_case_concurrency": "Use an integer execution.concurrency between 1 and 64; the default is 1.",
+        "concurrent_cases_require_chat_endpoint": "Use chat_endpoint for concurrent cases; Gemini currently requires concurrency 1.",
+        "duplicate_batch_packet_id": "Select each packet ID once so concurrent cases have distinct output directories.",
+        "case_worker_failed": "Inspect the case run and batch summary; new case dispatch stopped and active work was drained.",
         "connection_refused": "The server or proxy refused the connection. Check endpoint and proxy settings before retrying.",
         "dns_failure": "Name resolution failed. Check DNS and proxy settings, then retry.",
         "tls_certificate_failure": "TLS certificate verification failed. Check certificate trust and proxy settings; keep TLS verification enabled.",
