@@ -16,8 +16,10 @@ python scripts/run_experiment.py --config configs/experiments/gemini_direct.exam
 This command makes model calls when executed. Edit the example's packet selection and
 experiment ID first. Endpoint experiments support bounded case concurrency through
 `execution.concurrency` (default 1); Gemini currently requires 1. Each case keeps its
-stage order and uses the selected model for the procedure. Initial review is source-only; no automated tests or new model
-calls accompanied implementation. See the experiment plan's
+stage order and uses the selected model for the procedure. The later authorized
+[two-case Gemini check](runs/development/g2/review.md) completed the configured direct
+route with two calls and first-pass structural acceptance. Endpoint/staged and other
+operations were not exercised by that check. See the experiment plan's
 [configuration and launcher](docs/EXPERIMENT_SYSTEM_PLAN.md#implemented-experiment-configuration-and-launcher)
 section for fields, defaults and remaining work.
 

@@ -15,7 +15,10 @@ An existing experiment directory is refused; choose a new ID for an explicit rer
 There is no automatic resume. The original flag-based batch command keeps its existing
 directory layout. Historical artifacts have not been moved. Comparison conditions,
 independent saved-result evaluation and direct-call layout changes remain future work.
-The launcher has source inspection only; runtime verification remains pending.
+The authorized [two-case Gemini check](development/g2/review.md) completed the configured
+direct route: two calls/attempts, first-pass structural acceptance for both cases, and
+22,014 reported tokens. Source spot checks still found semantic issues. The longer-ID
+zero-call path failure remains preserved alongside the successful run.
 
 Runs are organized by experiment and packet. Inside each timestamped run, numbered
 folders follow the pipeline. The folder layout is defined deterministically by the

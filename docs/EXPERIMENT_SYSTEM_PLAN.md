@@ -1111,6 +1111,20 @@ Verification was read-only source inspection. No automated tests, compilation, f
 or prompt execution, model calls, serving commands or experimental runs accompanied
 this increment. Runtime verification remains pending explicit authorization.
 
+The subsequent authorized [two-case launcher check](../runs/development/g2/review.md)
+ran Gemini direct translation on Wonosari and Bale Bandung through
+`scripts/run_experiment.py --config configs/experiments/gemini_two_case_check.json`.
+Both completed with first-pass structural acceptance: two calls/attempts, no repairs
+or reconstruction, 22,014 reported tokens. The primary inspected resolved settings,
+input membership, records and final SRs; source spot checks still found semantic issues.
+Original setup failures made zero model calls and are retained. A short experiment
+ID avoided the Windows temporary-file path limit. No implementation fix, automated
+suite, staged/endpoint execution or additional paid retry accompanied this check.
+
+The current launcher selects one config with `--config`. A shell script can execute
+an explicit ordered list using that command. Built-in suite or directory-wide
+selection has not been implemented.
+
 ### Concurrent endpoint cases: handover, 28 October 2026
 
 The configured launcher and batch CLI now accept bounded endpoint concurrency.

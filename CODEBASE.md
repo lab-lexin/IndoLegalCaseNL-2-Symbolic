@@ -23,7 +23,9 @@ project-relative settings and constructs the existing adapter without reading
 credentials or making requests. `execution/experiment.py` passes that resolved runtime
 and its settings to `execute_batch()`. Configured runs additionally save `experiment.json`
 and `packets.json`, with cases under `cases/<packet_id>/<run_id>/`. Server lifecycle
-remains independently owned by `serving/`. This increment has source inspection only.
+remains independently owned by `serving/`. Initial implementation had source inspection
+only; the later [two-case Gemini check](runs/development/g2/review.md) completed the
+config-driven direct path. Endpoint and other procedures were not exercised there.
 
 Start with `execution/case.py` to follow one run, then `calls.py` for the model boundary
 and `recording.py`/`layout.py` for saved evidence. `execute_batch()` is a Python API;

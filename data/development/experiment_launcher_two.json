@@ -1,0 +1,29 @@
+{
+  "version": "staged-scoped-development-v1",
+  "source_profile": "normalized_xml",
+  "split": "development",
+  "independent_semantic_evaluation": false,
+  "original_pdfs_verified": false,
+  "entries": [
+    {
+      "packet_id": "wonosari_substantive",
+      "case_id": "73cfb187fc23d3634b5ada048c158b8d",
+      "case_label": "PN Wonosari 1/Pid.B/2017",
+      "packet_path": "data/development/staged/packets/wonosari_substantive.json",
+      "source_path": "deprecated/data/sources/73cfb187fc23d3634b5ada048c158b8d.xml",
+      "source_sha256": "c65e29213b05b6dca1a3ef2a82edd63988b3eee0dd21128be02bf7a8341c93cd",
+      "start_line": 216,
+      "end_line": 226
+    },
+    {
+      "packet_id": "bale_bandung_substantive",
+      "case_id": "0111e5a2c35be09fbd7c7896bbd6e884",
+      "case_label": "PN Bale Bandung 891/Pid.B/2017",
+      "packet_path": "data/development/staged/packets/bale_bandung_substantive.json",
+      "source_path": "deprecated/data/sources/0111e5a2c35be09fbd7c7896bbd6e884.xml",
+      "source_sha256": "557fa398e861f2fae11ae122ce905951d955d7724e0cf170dc5e41e4c5472187",
+      "start_line": 113,
+      "end_line": 116
+    }
+  ]
+}
