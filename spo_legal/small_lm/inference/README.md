@@ -1,30 +1,34 @@
 # Qwen inference engine
 
+**28 October integration:** active server/acquisition implementation now lives in
+[`serving/`](../../serving/README.md), and `chat_endpoint` connects it to the normal
+translation runner. This folder retains compatibility imports and the standalone
+diagnostic runner. Use the serving guide for the new route. The workspace stays here
+to preserve existing environments, caches and pilot records.
+
 Run the original Qwen3.5-4B checkpoint through a private vLLM endpoint on a Linux
 NVIDIA machine. This folder owns deployment and recorded inference requests. The
 existing `translation/direct/`, future staged system, prompts, SR validation,
 correction and reconstruction remain outside this engine.
 
-**Status:** dependency installation succeeded on Spark. The first server launches
-did not reach readiness while the checkpoint downloads were incomplete. The
-download-first workflow below separates network transfer from GPU startup and
-requires complete local weight files before launch. End-to-end model loading,
-generation, loading peak and throughput remain unverified; no tests were run.
+**Historical status:** installation and the later Qwen 4B five-case generation succeeded
+on Spark on 26 October. Two outputs hit the generation limit; the three normal-stop
+outputs failed SR validation during later inspection. Those pilot records do not
+verify the new endpoint adapter or refactored serving path. No tests were run.
 
 ## How it connects
 
 ```text
 direct / staged translation
-          -> models/ runtime + future chat-endpoint adapter
+          -> models/ runtime + chat-endpoint adapter
           -> authenticated HTTP endpoint
           -> this supervisor -> vLLM -> original Qwen weights
 ```
 
-The main pipeline still offers Gemini/fixture. This change does not add a provider
-or change `ModelRequest`, Gemini's request policy, translation settings or prompts.
-The future adapter can use `endpoint.json` to discover the address/model, obtain
-the key privately, and submit chat requests. The optional `infer` command below
-executes already-prepared messages; it does not build a second translation pipeline.
+The main pipeline now offers `chat_endpoint` alongside Gemini/fixture. The adapter
+uses an explicit connection file; the diagnostic `infer` command below still consumes
+prepared messages and local supervision records. It remains separate from formal
+pipeline execution and does not invoke SR validation, correction or reconstruction.
 
 The generated `response.txt` contains final content only. Reasoning is saved
 separately. Neither completion nor JSON-looking output establishes SR validity or
@@ -211,7 +215,7 @@ have a 60-second timeout. Do not start another download while one is running.
 
 The separate `small_lm/download_models.py` command downloads original BF16
 checkpoints before their serving integration is ready. Its pinned inventory is
-`small_lm/checkpoints.json`; this is a download manifest, not a vLLM serving profile.
+`configs/serving/checkpoints.json`; this is a download manifest, not a vLLM serving profile.
 
 | Queue ID | Repository | Weight files, approximately |
 | --- | --- | --- |

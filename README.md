@@ -38,7 +38,7 @@ Exact selected reasoning + marked context
 | [PLAN.md](PLAN.md) | Objectives, research phases, current evidence, and the next development iteration |
 | [PROMPTING.md](PROMPTING.md) | Current translator/correction/verbalizer instructions and demonstrations |
 | [CODEBASE.md](CODEBASE.md) | How the code moves data through one run |
-| [Small-model inference engine](spo_legal/small_lm/inference/README.md) | Independent Qwen BF16/vLLM deployment, monitoring and recorded requests; not yet connected to the translation runtime |
+| [Model serving and endpoint inference](spo_legal/serving/README.md) | Qwen serving, separate connection/generation settings, and the shared translation route; integration is implemented with static review only |
 | [Data preparation](docs/DATA_PREPARATION.md) | Audit, Luna selection, packet export, proportional selection and stratified split/subset CSVs |
 | [Codex Luna sectionizer](data_preparation/codex_luna_sectionizer/README.md) | Article/element selection, 250-case collection lists and resumable named batches |
 | [Archived development material](deprecated/README.md) | Older finder, pilot outputs, manual packets and source-linked drafts |
@@ -247,7 +247,7 @@ with `python -m pip install .` is optional; direct module execution works from t
 | Output mode | Schema by default; `--output-mode json` is an explicit alternative |
 | Temperature | Default 1.0; `--temperature` accepts 0–2 and applies to every model stage |
 | Output tokens | `--max-output-tokens` sets a per-call ceiling; defaults: staged 24,576, direct/standalone verbalization 8,192 |
-| Request timeout | Default 90 seconds per attempt; maximum 120 |
+| Request timeout | Default 90 seconds; Gemini maximum 120, chat-endpoint maximum 86,400; select a suitable deadline explicitly for local generation |
 | Reference repair | At most two eligible corrections; `--reference-corrections 0` or `1` changes the bound |
 | New CLI outputs | Timestamped directories under `runs/development`, or the explicit `--output-dir` |
 

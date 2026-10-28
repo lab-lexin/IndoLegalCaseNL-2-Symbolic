@@ -41,6 +41,16 @@ batch, correction, reconstruction and frozen sectionizer loading remain unexerci
 
 ## Responsibilities
 
+The serving/endpoint increment connects `models/adapters/chat_endpoint/` to
+`execution/calls.py` through `ModelRuntime`. Calls preserve streaming evidence under
+their ordinary stage directory and return final content to the same translation,
+validation, correction and reconstruction procedures. `serving/` owns installation,
+downloads, launch, monitoring and owned-process shutdown. Separate component configs
+live in `configs/serving/`, `configs/connections/` and `configs/generation/`; the global
+experiment resolver/per-stage provider routing remain pending. See the
+[serving guide](spo_legal/serving/README.md). This increment has static verification
+only; the retained Spark pilot used the earlier diagnostic route.
+
 The `staged` system is implemented. The latest v0.3 run completed Bale Bandung
 structurally, rejected Bondowoso at references and truncated Sleman's decomposition;
 see [its source review](runs/development/20261027-a3/review.md). No fixes or tests ran
@@ -85,13 +95,12 @@ to correction off and batch stopping on; direct retains its previous defaults. O
 implemented. The current final-SR fixture cannot simulate staged calls and is rejected
 for staged execution before run creation.
 
-The independent [small-model inference engine](spo_legal/small_lm/inference/README.md)
-owns private vLLM deployment, its process lifecycle/resource measurements, and optional
-prepared-message inference with saved streams and resume. It exposes an authenticated
-local endpoint for a future model adapter. It does not add a translation provider,
-change this pipeline, or compile alternative translation prompts. The initial Qwen
-BF16 implementation has source inspection only; no installation, tests or live run
-were performed for it.
+The [serving component](spo_legal/serving/README.md) owns private vLLM deployment,
+process/resource monitoring and acquisition. `models/adapters/chat_endpoint/` connects
+an explicit endpoint to this pipeline without local PID dependencies. The old
+`small_lm/inference/` command remains a compatibility/diagnostic route with explicit
+batch resume. The 26 October Qwen pilot exercised that earlier route; the new adapter
+and refactored serving increment have static inspection only.
 
 | Module | Responsibility |
 | --- | --- |

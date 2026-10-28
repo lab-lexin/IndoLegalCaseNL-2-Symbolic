@@ -793,6 +793,41 @@ batch execution, correction, reconstruction, frozen-runtime loading, serving or 
 paid calls were performed for this verification. The remaining configuration/routing
 work is unchanged.
 
+### Implemented serving/endpoint increment, 28 October 2026
+
+The separate SLM integration now fits the extracted execution framework:
+
+- `serving/` owns the existing installer, pinned downloads, cached-checkpoint checks,
+  supervisor, measurements, ownership checks and status/stop. Its new CLI adds a
+  connection export for an owned live ready server. Legacy diagnostic imports/commands
+  forward to this owner; the workspace path and historical records remain unchanged.
+- Prepared-request export now lives in `execution/prepare_requests.py`; the old
+  `small_lm.prepare_requests` module forwards its diagnostic command/API. Formal
+  execution constructs prompts directly through the selected translation procedure.
+- Deployment-only version-2 profiles live in `configs/serving/`, independently of
+  connection examples and experiment generation controls. Qwen 4B/9B BF16 are the
+  current deployment scope; acquiring Gemma/SEA-LION does not claim serving support.
+- `models/adapters/chat_endpoint/` implements `ModelRuntime` using configured HTTP,
+  without local PID checks or GPU dependencies. Declared vLLM tokenization checks
+  prompt-plus-output capacity; generic endpoints can explicitly lack this capability.
+  Schema/JSON modes are sent as native response-format controls without fallback.
+- The neutral request adds optional validated generation controls. Unsupported controls
+  are explicit errors; Gemini's existing wire generation and 120-second maximum remain.
+  Endpoint request deadlines can be longer. Final content, separate reasoning, usage,
+  finish reason, errors and transport/partial evidence use the shared stage records.
+- Normal case/batch CLI operations accept `chat_endpoint`, `--connection-config` and
+  `--generation-config`, plus the existing procedure/prompt/validation controls. Length
+  limits fail the stage before dependent work. One endpoint currently serves every
+  model stage; per-stage connection routing/global experiment configuration remain
+  the main framework's next increment. Shared experiment resume is not implemented;
+  the retained diagnostic runner keeps its explicit resume behavior.
+
+See [the serving guide](../spo_legal/serving/README.md) for responsibilities and commands.
+Source inspection, Ruff and syntax/data parsing are the verification scope. No tests,
+fixture/prompt execution, installation, deployment, server restart, model generation or
+historical output migration were performed for this increment. In particular, the
+old Qwen pilot is not evidence that the new adapter/schema path has executed correctly.
+
 ### Small-model integration handoff (27 October 2026)
 
 The overall package structure above is agreed as sufficient for this work. The
