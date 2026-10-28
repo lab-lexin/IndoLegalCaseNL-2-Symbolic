@@ -49,9 +49,11 @@ limitation; do not add a new representation mechanism for every hypothetical sen
 
 ## Phase 3: the next iteration
 
-Use all five existing development judgments. Their complete targeted substantive
+The development pool contains 15 judgments: the original five, five additional Pasal
+362 cases, one Pasal 363 case, and four non-theft cases. Their selected substantive
 discussions have been manually prepared in
-[data/selection_manifest_substantive.json](data/selection_manifest_substantive.json).
+[deprecated/data/selection_manifest_substantive.json](deprecated/data/selection_manifest_substantive.json).
+The additions broaden development coverage; their preparation does not imply a model run.
 Automated input discovery and cleanup belong to a later end-to-end system.
 
 The development iteration should:
@@ -94,8 +96,6 @@ anchor/meaning risks before any further fix or run. No tests or reruns were perf
 
 The approach was extracted as the selectable `direct` system, initially preserving
 the v0.8 prompt, demonstrations, and shared validation/correction/reconstruction flow.
-Model execution is supplied through an independent runtime interface, initially backed
-by the existing Gemini transport. This structural refactor was inspected without
 
 Direct v0.9 subsequently updates that one-call prompt with early shared-referent
 resolution/minimal mention substitution, recursive attachment-preserving decomposition,
@@ -107,6 +107,8 @@ first-pass valid; source inspection found substantial meaning errors. No test su
 reconstruction or independent judge was run. Staged v0.1 is a separate implemented
 condition whose first runtime attempt rejected all references before decomposition.
 
+Model execution is supplied through an independent runtime interface, initially backed
+by the existing Gemini transport. This structural refactor was inspected without
 tests or model calls, followed by the separately authorized five-case runtime check.
 That check is execution evidence, not a translation-quality result. A separately saved
 reference rewrite and staged tree-to-graph translation now have a first implementation
@@ -124,7 +126,7 @@ and v0.7 correction instructions; the later v0.9 prompt update is a separate cha
 Proceed item by item: discuss the concrete scope, obtain approval, implement and verify,
 then recap. Technical support, initial prompt alignment, offline verification and the
 first substantive development batch are complete. The current follow-up documents the
-event/claim convention and supplies [corrected five-case examples](data/examples/reviewed_five_case_v02/review.md).
+event/claim convention and supplies [corrected five-case examples](deprecated/data/examples/reviewed_five_case_v02/review.md).
 Prompt alignment, focused offline checks, and the 2026-10-20 run and source review are
 complete. Restricted-edit correction v0.7 is implemented with focused offline verification:
 the model proposes edits, Python enforces scope and assembles the SR, and each attempt
@@ -250,7 +252,7 @@ do not guess a single supporting passage and lose cross-sentence context. Any sm
 repair view must retain access to the context needed to resolve identity and scope.
 
 Compare revisions on source-to-SR faithfulness first, then reconstruction and total
-usage. The five current cases are development inputs; success on them is not a benchmark.
+usage. All 15 prepared cases are development inputs; success on them is not a benchmark.
 Do not invoke an extra LLM review or rewrite unconditionally just to obtain a valid graph.
 Reference repair still cannot restore omissions in structurally valid content.
 
@@ -325,8 +327,10 @@ and cost remain separate reported outcomes; neither substitutes for the other.
 | Bale Bandung | Ad 2–3, line 113 from column 64 through line 116 | Taking and ownership combined; boundaries share XML lines |
 | Sidoarjo | Ad 2, lines 238–241 | Taking, ownership and intention combined |
 
-The [data documentation](data/README.md) describes local sources and packet verification.
-These five cases are development material, not a benchmark. The manual Bondowoso core
+The [data documentation](data/README.md) describes all 15 local source packets and their
+verification, including the ten additions prepared on 2026-10-22. The five cases above
+are the original baseline; the expanded pool is development material, not a benchmark.
+The manual Bondowoso core
 is a researcher-authored historical draft, not an independently annotated target.
 
 The [earlier five-case review](runs/development/20261008-five-case-baseline/review.md)
