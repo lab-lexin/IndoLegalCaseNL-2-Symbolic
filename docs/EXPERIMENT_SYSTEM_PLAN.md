@@ -664,10 +664,10 @@ and validation from `schema.py` into `representation/schema.py`. Update active i
 and entry points together. Compatibility shims are warranted only for actual callers;
 preserved historical requests, code snapshots and run outputs are not rewritten.
 
-The current standalone small-model request runner can remain a diagnostic tool.
-Prepared-request export belongs with experiment execution, while checkpoint downloads
-and server start/stop belong with serving. Formal model comparisons should use the
-shared experiment route.
+The earlier standalone small-model runner and its direct-only prompt exporter are
+archived after integration. Current translation builds prompts through the selected
+procedure and shared execution. Checkpoint downloads and server start/stop belong
+with serving. Formal model comparisons use the shared experiment route.
 
 ### Integration work identified during source inspection
 
@@ -795,6 +795,9 @@ work is unchanged.
 
 ### Implemented serving/endpoint increment, 28 October 2026
 
+This records the first integration state. The source/workspace cleanup below
+supersedes its temporary compatibility paths and diagnostic entry points.
+
 The separate SLM integration now fits the extracted execution framework:
 
 - `serving/` owns the existing installer, pinned downloads, cached-checkpoint checks,
@@ -828,7 +831,40 @@ fixture/prompt execution, installation, deployment, server restart, model genera
 historical output migration were performed for this increment. In particular, the
 old Qwen pilot is not evidence that the new adapter/schema path has executed correctly.
 
-### Small-model integration handoff (27 October 2026)
+### SLM source/workspace cleanup, 28 October 2026
+
+The follow-up cleanup removes the temporary compatibility layer from the active
+package. `spo_legal/small_lm/` is archived at `deprecated/small_lm/`, including the
+retired Kaggle pilot and standalone request runner. The direct-only diagnostic exporter
+is archived there too. The old console script, package-discovery entries and combined
+version-1 profile support are removed. Archived source is for inspection, not another
+supported execution path; local historical artifacts were retained without regeneration.
+
+Serving's owned local HTTP client now has readiness/metrics responsibilities only.
+Generation and streaming are owned by `models/adapters/chat_endpoint/`, and experiment
+execution/validation by `execution/`. This removes the duplicate generation transport
+and overlapping request-runner route rather than adding more compatibility abstractions.
+
+Runtime data defaults to ignored project `work/serving/`, outside Python source.
+The existing DGX account's `work/serving` is a link to its original physical workspace
+at `spo_legal/small_lm/inference/work/`. The environment and cache were verified to be
+the same filesystem objects through the link. The physical backing directory remains
+necessary while that link is used; this is data compatibility, not an installed Python
+package or old command compatibility. Virtual-environment launchers, credentials,
+weight files, locks and run records were not moved, rewritten or reinstalled.
+
+A read-only DGX inspection on 28 October found the pinned Qwen 4B, Qwen 9B, Gemma E4B
+and SEA-LION E2B weight files and required tokenizer/config files complete. This checks
+presence and recorded sizes, not cryptographic integrity or serving support for every
+family. Qwen can reuse its local cached snapshots; no weight redownload is required.
+No GPU model execution, deployment, automated tests or server restart accompanied the
+cleanup. The broader experiment resolver/per-stage selection remains the next shared
+framework increment.
+
+### Historical small-model integration handoff (27 October 2026)
+
+This is the pre-integration design context. Its old paths are retained as a relocation
+reference; the implementation and cleanup entries above describe the active code.
 
 The overall package structure above is agreed as sufficient for this work. The
 end-to-end translation/execution refactor comes first; the small-model integration
@@ -844,7 +880,7 @@ both the base checkpoint and adapter identity.
 
 #### Existing code to reuse
 
-| Current location under `spo_legal/` | Responsibility in the proposed framework |
+| Pre-refactor location under `spo_legal/` | Responsibility in the proposed framework |
 | --- | --- |
 | `models/contracts.py`, `models/adapters/gemini/` | Shared requests/results and the existing external-provider implementation. |
 | `small_lm/inference/server.py`, `environment.py`, `resources.py` | Serving: private environment, launch, supervision, resource measurements, and owned-process shutdown. |
@@ -854,7 +890,7 @@ both the base checkpoint and adapter identity.
 | `small_lm/inference/records.py` | Existing atomic writes, locks, and process identities; retain clear ownership when extracting shared helpers. |
 
 The component guide at
-[`small_lm/inference/README.md`](../spo_legal/small_lm/inference/README.md)
+[`archived small_lm/inference/README.md`](../deprecated/small_lm/inference/README.md)
 documents the current commands and records. These paths describe the implementation
 before the planned moves; they are not a required final layout. The earlier Kaggle
 pilot and saved outputs remain historical evidence, not a second formal experiment

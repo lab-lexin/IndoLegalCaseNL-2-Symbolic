@@ -33,16 +33,35 @@ model when its connection describes the actual supported controls and identity.
 ## Start serving, then export the connection
 
 Put the complete updated project source on the serving machine before using these
-commands; copying only the old `small_lm/` subtree omits the new owners and adapter.
-Keep the existing `work/` contents when updating source. Run Linux commands from the
-project root. The existing workspace remains at
-`spo_legal/small_lm/inference/work/`, so environments, weight caches and historical
-server/request records need not move. `--workspace` selects another location. The
-private interpreter path below assumes the earlier environment already exists.
+commands. Run Linux commands from the project root. Runtime files belong under the
+ignored `work/serving/` workspace, outside the Python package:
+
+```text
+work/serving/
+  environments/       private Python environments
+  cache/              downloaded weights and runtime caches
+  credentials/        private per-launch keys
+  downloads/          acquisition records
+  servers/            lifecycle logs and measurements
+  connections/        generated endpoint connection files
+```
+
+On the existing DGX installation, `work/serving` was linked to the earlier physical
+workspace at `spo_legal/small_lm/inference/work/` on 28 October. The link and file
+identities were checked: it reuses the same environment and cache. Do not delete that
+backing directory while the link refers to it. No environment/weight files were moved
+or reinstalled, and historical records retain their original paths. Fresh machines
+create an ordinary `work/serving/` directory. `--workspace` selects another location.
+
+The DGX inspection found complete weight files and required config/tokenizer files for
+all four selected checkpoints, with matching pinned revisions. This is cache presence/
+size evidence, not a checksum audit or runtime verification of Gemma/SEA-LION. Qwen
+serving uses its cached local snapshot in Hub offline mode; those weights need no
+redownload. The interpreter path below assumes the earlier environment already exists.
 
 ```bash
-ENGINE_PYTHON="$PWD/spo_legal/small_lm/inference/work/environments/vllm032/bin/python"
-SERVER_RUN="$PWD/spo_legal/small_lm/inference/work/servers/qwen-integrated-001"
+ENGINE_PYTHON="$PWD/work/serving/environments/vllm032/bin/python"
+SERVER_RUN="$PWD/work/serving/servers/qwen-integrated-001"
 ```
 
 For a new machine/environment, explicitly run `python3 -m spo_legal.serving install`.
@@ -65,7 +84,7 @@ the paths again and export a connection to a fresh path:
 ```bash
 "$ENGINE_PYTHON" -m spo_legal.serving connection \
   --run-dir "$SERVER_RUN" \
-  --output "$PWD/spo_legal/small_lm/inference/work/connections/qwen-integrated-001.json"
+  --output "$PWD/work/serving/connections/qwen-integrated-001.json"
 ```
 
 Export verifies the owned live supervisor/engine and matching recorded profile. It
@@ -90,7 +109,7 @@ Set `PACKET` to a prepared packet path, then run the direct procedure:
 ```bash
 "$ENGINE_PYTHON" -m spo_legal translate \
   --provider chat_endpoint \
-  --connection-config spo_legal/small_lm/inference/work/connections/qwen-integrated-001.json \
+  --connection-config work/serving/connections/qwen-integrated-001.json \
   --generation-config configs/generation/qwen35_thinking.json \
   --packet "$PACKET" \
   --translation-system direct --prompt-style few-shot \
@@ -111,7 +130,7 @@ The batch entry point accepts the same connection/generation settings:
 ```bash
 "$ENGINE_PYTHON" -m spo_legal.execution.batch \
   --provider chat_endpoint \
-  --connection-config spo_legal/small_lm/inference/work/connections/qwen-integrated-001.json \
+  --connection-config work/serving/connections/qwen-integrated-001.json \
   --generation-config configs/generation/qwen35_thinking.json \
   --manifest "$MANIFEST" --translation-only --no-correction --stop-on-failure \
   --max-output-tokens 16384 --request-timeout 7200 \
@@ -136,8 +155,8 @@ Shared stage directories retain `system.txt`, `user.txt`, exact credential-free
 Generation errors retain partial output. A length limit is an explicit failed stage;
 dependent translation stages or reconstruction never consume it as a completed SR.
 No automatic request retries are made. Rerunning a case creates a new run and does
-not resume an unfinished token/KV state. The retained diagnostic runner still has its
-own explicit batch resume; shared experiment resume remains separate framework work.
+not resume an unfinished token/KV state. Shared experiment resume remains separate
+framework work; the earlier standalone runner is archived, not an active alternative.
 If a submitted stream fails without a confirmed finish, the adapter records its
 request state as uncertain and the batch stops before submitting another case, even
 when ordinary case failures would continue. Check backend request state or stop/restart
@@ -157,6 +176,8 @@ and normal stream completion remain distinct from semantic faithfulness.
 
 Ctrl-c stops the monitor. The explicit stop command retains the existing identity and
 owned-process checks. Resource guards remain best-effort monitoring on a shared host,
-not a reservation or hard memory cap. Legacy `small_lm.inference` and
-`small_lm.download_models` commands remain compatibility entry points for the pilot;
-formal experiments use the shared route above.
+not a reservation or hard memory cap. The old `small_lm` commands and package are
+retired. Their source is preserved under
+[`deprecated/small_lm/`](../../deprecated/small_lm/ARCHIVE.md); current experiments use
+the shared route above. Serving's owned-endpoint client contains readiness/metrics
+only. Model generation has one transport implementation in the chat-endpoint adapter.

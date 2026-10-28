@@ -97,10 +97,12 @@ for staged execution before run creation.
 
 The [serving component](spo_legal/serving/README.md) owns private vLLM deployment,
 process/resource monitoring and acquisition. `models/adapters/chat_endpoint/` connects
-an explicit endpoint to this pipeline without local PID dependencies. The old
-`small_lm/inference/` command remains a compatibility/diagnostic route with explicit
-batch resume. The 26 October Qwen pilot exercised that earlier route; the new adapter
-and refactored serving increment have static inspection only.
+an explicit endpoint to this pipeline without local PID dependencies. The old Kaggle
+and standalone workflows are archived under `deprecated/small_lm/`; they are outside
+the installed package. The direct-only diagnostic exporter and compatibility commands
+were retired. Runtime files use `work/serving/`, with a link to the original cache and
+environment on the existing DGX. The 26 October Qwen pilot exercised the earlier route;
+the new adapter and refactored serving increment have static inspection only.
 
 | Module | Responsibility |
 | --- | --- |
