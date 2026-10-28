@@ -2,7 +2,7 @@
   "experiment_version": "0.1",
   "stage": "first-then-five",
   "first_packet_id": "sidoarjo_substantive",
-  "manifest": "data/selection_manifest_substantive.json",
+  "manifest": "deprecated/data/selection_manifest_substantive.json",
   "prompt_style": "few-shot",
   "schema_version": "0.2",
   "model": {

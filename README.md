@@ -5,10 +5,13 @@ explicit Indonesian judicial reasoning into a readable, reusable symbolic repres
 A separate model reconstructs Indonesian prose from the representation alone. Review
 compares the source, representation, and reconstruction to identify lost or changed meaning.
 
-The current research scope covers substantive theft elements discussed in judgments
-using the old KUHP: taking an item, ownership, and intention to possess unlawfully. The
-`barangsiapa` analysis is outside the target for now. Preserve each judgment's own element
-divisions, including combined elements.
+The retained translation development inputs focus on substantive theft elements under
+the old KUHP: taking an item, ownership, and intention to possess unlawfully. Those
+earlier inputs excluded `barangsiapa`. The current upstream sectionizer locates the
+whole reasoning block, each examined article/charge and its complete element discussions,
+including Ad 1. Reasoning stays in `passages`, routine setup becomes `context`, and an
+`analyses` index records the hierarchy. The final overall conclusion stays outside the
+selected block. Preserve each judgment's own divisions, including combined elements.
 
 ```text
 Exact selected reasoning + marked context
@@ -36,8 +39,9 @@ Exact selected reasoning + marked context
 | [PROMPTING.md](PROMPTING.md) | Current translator/correction/verbalizer instructions and demonstrations |
 | [CODEBASE.md](CODEBASE.md) | How the code moves data through one run |
 | [Small-model inference engine](spo_legal/small_lm/inference/README.md) | Independent Qwen BF16/vLLM deployment, monitoring and recorded requests; not yet connected to the translation runtime |
-| [data/README.md](data/README.md) | Included XML snapshots, exact selected passages, and manual draft |
-| [Corrected five-case examples](data/examples/reviewed_five_case_v02/review.md) | Source-linked development drafts applying the clarified event/claim conventions |
+| [Data preparation](docs/DATA_PREPARATION.md) | Audit, Luna selection, packet export, proportional selection and stratified split/subset CSVs |
+| [Codex Luna sectionizer](data_preparation/codex_luna_sectionizer/README.md) | Article/element selection, 250-case collection lists and resumable named batches |
+| [Archived development material](deprecated/README.md) | Older finder, pilot outputs, manual packets and source-linked drafts |
 | [runs/README.md](runs/README.md) | Retained evidence, artifact reading order, and output layout |
 | [AGENTS.md](AGENTS.md) | Local rules for maintaining this project |
 
@@ -47,7 +51,7 @@ reference repair, verbalizer input, and fixture rendering preserve that organiza
 The active translator requests v0.2: its v0.10 instructions and two fixed synthetic
 demonstrations use the same section-based contract. They guide shared referent and
 predicate reuse while preserving each source's divisions. Input discovery and cleanup
-are deferred; five substantive inputs have been prepared manually. The baseline uses
+are deferred; 15 substantive development inputs have been prepared manually. The baseline uses
 one joint translation call per judgment.
 
 The existing approach is now named `direct` and lives under `spo_legal/translation/direct/`.
@@ -134,20 +138,20 @@ meaning, particularly in the longer Sleman input; this is not a semantic-quality
 ## Run locally without a model
 
 Run commands from this folder. Python 3.10+ and the standard library are sufficient.
-The five included source XML snapshots make packet verification independent of other folders.
+The 15 included source XML snapshots make packet verification independent of other folders.
 
 ```powershell
-rtk proxy python -X utf8 -m spo_legal check-packets
-rtk proxy python -X utf8 -m spo_legal validate data/examples/bondowoso_ad2.representation.json
-rtk proxy python -X utf8 -m spo_legal validate data/examples/synthetic_sections.representation.json
-rtk proxy python -X utf8 -m spo_legal run --packet data/packets/bondowoso_ad2.json --provider fixture --representation data/examples/bondowoso_ad2.representation.json --output-dir runs/fixtures
-rtk proxy python -X utf8 -m unittest discover -s tests
+python -X utf8 -m spo_legal check-packets --manifest deprecated/data/selection_manifest_substantive.json
+python -X utf8 -m spo_legal validate deprecated/data/examples/bondowoso_ad2.representation.json
+python -X utf8 -m spo_legal validate deprecated/data/examples/synthetic_sections.representation.json
+python -X utf8 -m spo_legal run --packet deprecated/data/packets/bondowoso_ad2.json --provider fixture --representation deprecated/data/examples/bondowoso_ad2.representation.json --output-dir runs/fixtures
+python -X utf8 -m unittest discover -s tests
 ```
 
 The fixture path exercises validation and saved artifacts using a supplied representation.
 Its reconstruction is deterministic SPO notation, not model-generated Indonesian.
 The supplied Bondowoso representation is a historical researcher draft, not gold.
-The [section fixture](data/examples/synthetic_sections.representation.json) is fictional
+The [section fixture](deprecated/data/examples/synthetic_sections.representation.json) is fictional
 technical data illustrating a cross-section grounds reference, not a model translation.
 
 ## Run a model experiment
@@ -156,16 +160,16 @@ Copy `.env.example` to an ignored `.env.local`, then supply credentials and stag
 names. No env file is automatically discovered. Model commands incur API usage.
 
 ```powershell
-rtk proxy python -X utf8 -m spo_legal run --packet data/packets/wonosari_ad2.json --provider gemini --env-file .env.local --output-dir runs/development/translator-baseline
-rtk proxy python -X utf8 -m spo_legal verbalize --representation data/examples/bondowoso_ad2.representation.json --provider gemini --env-file .env.local --output-dir runs/manual/bondowoso
+python -X utf8 -m spo_legal run --packet deprecated/data/packets/wonosari_ad2.json --provider gemini --env-file .env.local --output-dir runs/development/translator-baseline
+python -X utf8 -m spo_legal verbalize --representation deprecated/data/examples/bondowoso_ad2.representation.json --provider gemini --env-file .env.local --output-dir runs/manual/bondowoso
 ```
 
 Use `translate` to generate and validate/repair an SR without reconstruction. It needs
 only the translator model. The accepted SR can be reconstructed later with `verbalize`:
 
 ```powershell
-rtk proxy python -X utf8 -m spo_legal translate --packet data/packets/wonosari_substantive.json --provider gemini --env-file .env.local --output-dir runs/development/sr-generation
-rtk proxy python -X utf8 -m spo_legal verbalize --representation "runs/development/sr-generation/<run-id>/05_final/representation.json" --provider gemini --env-file .env.local --output-dir runs/development/reconstruction
+python -X utf8 -m spo_legal translate --packet deprecated/data/packets/wonosari_substantive.json --provider gemini --env-file .env.local --output-dir runs/development/sr-generation
+python -X utf8 -m spo_legal verbalize --representation "runs/development/sr-generation/<run-id>/05_final/representation.json" --provider gemini --env-file .env.local --output-dir runs/development/reconstruction
 ```
 
 `run` still performs the full round trip. Each operation creates its own run; reconstructing
@@ -173,12 +177,12 @@ a saved SR does not change its original run or repeat translation. `translate` w
 accepted SR and structural validation to `05_final` without `04_verbalization` or a
 reconstruction file. Structural acceptance does not assess semantic faithfulness.
 
-The example above uses the substantive Wonosari packet. Five complete substantive inputs
-are now listed in [data/selection_manifest_substantive.json](data/selection_manifest_substantive.json).
+The example above uses the substantive Wonosari packet. Fifteen substantive development inputs
+are now listed in [deprecated/data/selection_manifest_substantive.json](deprecated/data/selection_manifest_substantive.json).
 For a new batch over those manually prepared inputs:
 
 ```powershell
-rtk proxy python -X utf8 scripts/run_batch.py --manifest data/selection_manifest_substantive.json --env-file .env.local --output-dir runs/development/new-five-case-iteration
+python -X utf8 scripts/run_batch.py --manifest deprecated/data/selection_manifest_substantive.json --env-file .env.local --output-dir runs/development/new-development-iteration
 ```
 
 Add `--translation-only` to generate SRs for the batch without reconstruction.
@@ -226,7 +230,7 @@ supplying meaning absent from the graph. Researcher confirmation remains pending
 
 The 2026-10-14 substantive five-case batch completed with translator v0.6, correction
 v0.5, verbalizer v0.4, and schema v0.2. Source review found meaning errors despite
-structural completion. The [corrected development examples](data/examples/reviewed_five_case_v02/review.md)
+structural completion. The [corrected development examples](deprecated/data/examples/reviewed_five_case_v02/review.md)
 preserve the original outputs and clarify the target for the next prompt revision.
 
 The [run index](runs/index.json) also identifies the earlier successful manual-draft

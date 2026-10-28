@@ -10,7 +10,7 @@ from pathlib import Path
 from .models.contracts import DEFAULT_REQUEST_TIMEOUT, DEFAULT_TEMPERATURE
 from .models.runtime import MODEL_PROVIDERS
 from .diagnostics import failure_hint
-from .packets import check_manifest, check_packet
+from .packets import check_manifest, check_packet, read_manifest
 from .pipeline import execute
 from .prompts.common import PROMPT_STYLES
 from .schema import InputError, read_json, validate
@@ -32,7 +32,7 @@ def main(argv: list[str] | None = None) -> int:
         "check-packets",
         help="Verify source hashes, exact line/column slices, and manifest consistency",
     )
-    selection = packet_checker.add_mutually_exclusive_group()
+    selection = packet_checker.add_mutually_exclusive_group(required=True)
     selection.add_argument("--manifest", type=Path)
     selection.add_argument("--packet", type=Path)
     packet_checker.add_argument("--project-root", type=Path, default=Path("."))
@@ -130,11 +130,7 @@ def main(argv: list[str] | None = None) -> int:
             if args.packet:
                 report = check_packet(read_json(args.packet), args.project_root)
             else:
-                manifest = (
-                    args.manifest
-                    or args.project_root / "data" / "selection_manifest.json"
-                )
-                report = check_manifest(read_json(manifest), args.project_root)
+                report = check_manifest(read_manifest(args.manifest, args.project_root), args.project_root)
             print(json.dumps(report, ensure_ascii=False, indent=2))
             return 0 if report["valid"] else 2
         if args.command == "validate":

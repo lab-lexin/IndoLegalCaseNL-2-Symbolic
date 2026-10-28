@@ -19,4 +19,7 @@ runs/manual/bondowoso/*
 *.egg-info/
 .ruff_cache/
 
+# Generated preparation artifacts remain inspectable locally.
+deprecated/*
+
 AGENTS.md

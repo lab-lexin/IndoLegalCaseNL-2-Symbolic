@@ -15,6 +15,7 @@ spo-legal-inference = "spo_legal.small_lm.inference.__main__:main"
 
 [tool.setuptools.packages.find]
 include = [
+    "data_preparation*",
     "spo_legal",
     "spo_legal.translation*",
     "spo_legal.models*",

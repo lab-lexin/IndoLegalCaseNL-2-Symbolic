@@ -46,7 +46,7 @@ PROJECT = Path(__file__).resolve().parents[1]
 
 
 def section_core():
-    return read_json(PROJECT / "data/examples/synthetic_sections.representation.json")
+    return read_json(PROJECT / "deprecated/data/examples/synthetic_sections.representation.json")
 
 
 def missing_shelf():

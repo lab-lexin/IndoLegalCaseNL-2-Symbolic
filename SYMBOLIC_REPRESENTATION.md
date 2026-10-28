@@ -257,7 +257,7 @@ implemented as v0.2 technical support. Section IDs identify containers, not prop
 an element appearing in an SPO must still be represented as a referent in `objects`.
 The validator accepts v0.1 and v0.2 as distinct exact formats, rejecting a mixed core.
 
-The [fictional section fixture](data/examples/synthetic_sections.representation.json)
+The [fictional section fixture](deprecated/data/examples/synthetic_sections.representation.json)
 illustrates technical traversal and a group referencing statements from another section.
 It predates the event/claim convention and is not its canonical example. Translator
 v0.10 and its fictional book/camera demonstrations apply the newer convention in
@@ -306,10 +306,10 @@ Inspect source → SPO before inspecting SPO → reconstruction. When an output 
 
 ## Corrected development examples
 
-The [five-case review](data/examples/reviewed_five_case_v02/review.md) starts from the
+The [five-case review](deprecated/data/examples/reviewed_five_case_v02/review.md) starts from the
 accepted outputs of the 2026-10-14 development batch and supplies separate corrected
 v0.2 examples. Read the selected source, corrected representation, and passage mapping
-together. [manifest.json](data/examples/reviewed_five_case_v02/manifest.json) records
+together. [manifest.json](deprecated/data/examples/reviewed_five_case_v02/manifest.json) records
 the original packet/output hashes, statement mappings, and unresolved source issues.
 
 These are Codex-assisted, source-reviewed development drafts awaiting researcher

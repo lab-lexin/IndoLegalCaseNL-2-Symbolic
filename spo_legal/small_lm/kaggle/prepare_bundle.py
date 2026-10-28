@@ -22,6 +22,7 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from spo_legal.packets import check_manifest
+from data_preparation.paths import resolve_project_path
 from spo_legal.translation.direct.prompts import (
     compile_translator,
 )
@@ -30,6 +31,8 @@ from spo_legal.small_lm.kaggle.engine import digest, write_json
 from spo_legal.small_lm.kaggle.run import validate_settings
 
 BASE_FILES = (
+    "data_preparation/__init__.py",
+    "data_preparation/paths.py",
     "spo_legal/__init__.py",
     "spo_legal/artifacts.py",
     "spo_legal/errors.py",
@@ -59,7 +62,7 @@ EXPERIMENT_FILES = (
 
 def project_file(relative: str) -> Path:
     """Only package resolved regular files from this checkout."""
-    path = (PROJECT_ROOT / relative).resolve()
+    path = resolve_project_path(relative, PROJECT_ROOT)
     if not path.is_relative_to(PROJECT_ROOT) or not path.is_file():
         raise ValueError("bundle_path_outside_project_or_missing")
     return path

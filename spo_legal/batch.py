@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 from datetime import datetime, timezone
 from pathlib import Path
@@ -15,7 +16,7 @@ from .models.contracts import (
     validate_temperature,
 )
 from .models.runtime import MODEL_PROVIDERS
-from .packets import check_manifest
+from .packets import check_manifest, read_manifest
 from .pipeline import execute, write_json
 from .reconstruction.prompts import VERBALIZER_PROMPT_VERSION
 from .schema import InputError, read_json
@@ -31,7 +32,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", type=Path, required=True)
     parser.add_argument(
-        "--manifest", type=Path, default=PROJECT_ROOT / "data/selection_manifest.json"
+        "--manifest", type=Path, required=True
     )
     parser.add_argument("--env-file", type=Path)
     parser.add_argument("--provider", choices=MODEL_PROVIDERS, default="gemini")
@@ -90,7 +91,7 @@ def main(argv: list[str] | None = None) -> int:
             else args.stop_on_failure
         )
         validate_temperature(args.temperature)
-        manifest = read_json(args.manifest)
+        manifest = read_manifest(args.manifest, PROJECT_ROOT)
         provenance = check_manifest(manifest, PROJECT_ROOT)
         output = args.output_dir.resolve()
         output.mkdir(parents=True, exist_ok=False)
@@ -101,7 +102,12 @@ def main(argv: list[str] | None = None) -> int:
 
         summary = {
             "started_at": datetime.now(timezone.utc).isoformat(),
-            "split": "development",
+            "split": manifest.get("split", "unspecified"),
+            "selection_name": manifest.get("selection_name"),
+            "selection_input": {
+                "path": str(args.manifest),
+                "sha256": hashlib.sha256(args.manifest.read_bytes()).hexdigest(),
+            },
             "independent_semantic_evaluation": False,
             "settings": {
                 "provider": args.provider,

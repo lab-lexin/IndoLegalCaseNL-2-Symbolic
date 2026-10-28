@@ -156,11 +156,11 @@ causation, or support. Grouping is not a substitute for the other stated relatio
 These passages illustrate decisions to preserve; they are not gold annotations or a
 requirement to reproduce one exact decomposition.
 
-- [Sukoharjo, Ad 2, p123-p126](data/packets/sukoharjo_substantive.json): keep the taxi
+- [Sukoharjo, Ad 2, p123-p126](deprecated/data/packets/sukoharjo_substantive.json): keep the taxi
   shared across actions. Preserve driving immediacy, direction toward Bonoloyo, and
   intended handover. Preserve the court's stated conclusion and its reference to the
   preceding explanation. An intended handover must not become a completed handover.
-- [Bondowoso, Ad 2, p214-p222](data/packets/bondowoso_substantive.json): preserve the
+- [Bondowoso, Ad 2, p214-p222](deprecated/data/packets/bondowoso_substantive.json): preserve the
   attributed definition, conduct, court's explicit application, and qualified element
   conclusion. In p220, grandmother's instruction is the stated reason for taking;
   sale and medicine spending belong to the described purpose, while arrest occurs

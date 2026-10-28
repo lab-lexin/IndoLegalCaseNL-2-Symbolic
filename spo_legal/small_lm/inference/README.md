@@ -352,7 +352,7 @@ python3 -m spo_legal.small_lm.prepare_requests --limit 5 --prompt-style few-shot
 
 This bridge uses `translator_input()` and `translation.direct.prompts.compile_translator()`
 from the main codebase. It takes the first five entries of
-`data/selection_manifest_substantive.json`, in order: Bondowoso, Wonosari, Sukoharjo,
+`deprecated/data/selection_manifest_substantive.json`, in order: Bondowoso, Wonosari, Sukoharjo,
 Bale Bandung and Sidoarjo. It verifies their source slices and exports the current
 instructions, the same two synthetic demonstrations, and each selected case input.
 It makes no model calls. Use `--prompt-style zero-shot` with a new output directory

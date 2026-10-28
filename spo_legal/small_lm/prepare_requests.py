@@ -17,7 +17,7 @@ from ..translation.direct.prompts import compile_translator
 from .inference.records import EngineError, fingerprint, utc_now, write_json
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_MANIFEST = PROJECT_ROOT / "data/selection_manifest_substantive.json"
+DEFAULT_MANIFEST = PROJECT_ROOT / "deprecated/data/selection_manifest_substantive.json"
 
 
 def prepare_requests(

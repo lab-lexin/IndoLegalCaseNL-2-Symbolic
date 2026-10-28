@@ -61,14 +61,45 @@ were performed for it.
 
 ## Prepare and verify input
 
-`check_packet()` reads the declared local XML snapshot and compares its byte hash and
-exact 1-based line / 0-based half-open Unicode character slices. `check_manifest()` also
-checks packet identities and selection metadata. It performs no source normalization,
-PDF verification, or automatic judicial-section discovery.
+The active preparation route is audit -> Luna selection/building -> packet export.
+See [DATA_PREPARATION.md](docs/DATA_PREPARATION.md) for the input/output boundary and
+commands. Root-level `data_preparation/` owns reusable audit, XML reading, collection
+planning and export code; `configs/data_preparation/` owns settings and source exclusions.
+Root `scripts/` exposes thin launchers.
 
-`run` consumes a prepared packet; `check-packets` is a separate operation. The batch
-runner performs packet checks before model calls. The included sources live in
-`data/sources/`, so the checkout needs no sibling corpus folder.
+The [Luna sectionizer](data_preparation/codex_luna_sectionizer/README.md) retains its
+prompts, schema, helpers and named batch evidence together under `data_preparation/`. It selects
+examined article/charge and complete element reasoning, including Ad 1, with exact
+columns for same-line boundaries. Setup becomes context; the final overall conclusion
+is excluded. Packet `analyses` references existing `passages`/`context` text.
+
+New builder 0.9.2 freezes `data_preparation/xml_source.py` and `paths.py`. Runtime 1.2
+also reads older archive paths containing the original finder module, without requiring
+live deprecated code. Historical source paths resolve centrally; completed case contents
+and code archives were not rewritten. `batch.py` and `progress.py` remain separate.
+Only `not_run` rows resume. Successful builds remain pending content review.
+
+`data_preparation/export.py` checks report/packet/source agreement and applies an
+explicit review, exclusion and optional exact article-label policy. It copies whole
+packets into `data/nl_packets/<dataset_id>/`, with a translation manifest, selection CSV
+and export summary. The default requires accepted supplied review decisions. Export v1.1
+adds an audit-backed category index and pins reference counts. `catalog.py` joins audited
+source identities; `sampling.py` implements deterministic quotas and seeded draws;
+`splits.py` selects mixtures, stratifies whole judgments and writes nested training CSVs.
+`scripts/make_dataset_splits.ps1` launches it. Configuration defaults to theft-only,
+seed 42 and 80/10/10, with an empty optional training-size list. Article-specific packet
+derivatives remain later work. No export/split/model run or automated tests were performed.
+
+`check_packet()` still verifies XML bytes and exact line/column slices; `check_manifest()`
+also checks identities and selection metadata. The verifier resolves missing historical
+`data/sources/` references under `deprecated/` and old Luna paths under `data_preparation/`.
+Manual manifests now point to archived
+packets; archived packet contents and source hashes are unchanged. Active runtime
+prompt examples remain with translation code, separate from those development drafts.
+The translation batch runner and `check-packets` require an explicit manifest/input.
+`read_manifest()` accepts existing JSON or a single-split CSV and checks recorded packet
+hashes. It rejects the mixed `membership.csv` table. Batch metadata records selection
+path/hash and role; model prompts still receive only the existing packet projection.
 
 ## Compile the translator request
 
