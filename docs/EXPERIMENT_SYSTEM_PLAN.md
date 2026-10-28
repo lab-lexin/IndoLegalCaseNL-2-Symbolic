@@ -861,6 +861,49 @@ No GPU model execution, deployment, automated tests or server restart accompanie
 cleanup. The broader experiment resolver/per-stage selection remains the next shared
 framework increment.
 
+### Configurable serving concurrency and launch script, 28 October 2026
+
+This increment covers one vLLM instance independently of experiment scheduling.
+`scripts/start_model.py` delegates to the serving CLI and accepts `--config`,
+`--run-dir`, `--workspace` and `--connection-output`. It runs in the foreground,
+uses the selected interpreter/environment and existing pinned cache, and never
+installs dependencies, downloads weights or submits translation calls automatically.
+The server exports its connection only after model readiness. Its default location
+is the launch's `connection.json`; an explicit output path must be fresh. Publication
+is atomic and refuses to overwrite another connection, including export races.
+Connection export failure is a startup failure and shuts down the owned engine.
+
+Serving profiles now accept configurable `max_num_seqs` rather than requiring 1,
+with numeric and batched-token consistency checks. The original single-sequence
+profiles are unchanged. `qwen35_4b_bf16_concurrent.json` is an experimental alternative
+with two sequences and a 4 GiB explicit KV pool; checkpoint, BF16 precision, context
+32,768 and batched-token budget 1,024 remain unchanged. This is not a measured capacity
+or speed claim. Resource guards and the workspace-wide single-engine lock remain.
+The same downloaded weights/environment are reused, including the existing DGX
+`work/serving` alias; no remote files or services were changed for this increment.
+
+The chat adapter locks lazy credential/client initialization, not generation, and
+uses separate HTTP handlers for each call. Streams, partial output and request state
+are local to each completion. Callers must isolate stage artifact directories.
+Serving status exposes configured capacity, connection path, heartbeat age, queue
+counts, cache percent, sampled output throughput, preemptions and device utilization.
+Full samples, startup logs and failed launch records remain available.
+
+The handoff to the overall session is the existing `chat_endpoint` connection format.
+Experiment execution owns endpoint readiness/model checks before dispatch, bounded
+concurrent cases, stage dependency order, failure/interrupt dispatch, batch records
+and ETA. It does not launch or stop serving. Changing a connection selects an already
+served model, not a request to load weights. The earlier configured launcher supports
+concurrency 1; its concurrent scheduler is a separate increment. Multiple instances,
+per-stage connections and additional model-family deployment remain later work.
+
+Verification for this serving increment is source/config inspection and lint only.
+No automated tests, fixture/smoke runs, compilation, server startup, model calls,
+downloads or deployment were performed. The next authorized runtime comparison
+should keep workload/generation fixed and compare concurrency 1 versus 2, recording
+total time, latency, throughput, memory, queueing/preemption and failures. See the
+[serving guide](../spo_legal/serving/README.md) for commands and configuration fields.
+
 ### Historical small-model integration handoff (27 October 2026)
 
 This is the pre-integration design context. Its old paths are retained as a relocation

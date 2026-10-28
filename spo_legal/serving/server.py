@@ -13,9 +13,11 @@ import subprocess
 import sys
 import threading
 import time
+from datetime import datetime, timezone
 from pathlib import Path
 
 from .config import launch_command, require_cached_model
+from .connection import export_connection
 from .local_endpoint import OwnedEndpoint
 from .records import (
     EngineError,
@@ -31,7 +33,7 @@ from .records import (
     utc_now,
     write_json,
 )
-from .resources import GIB, pressure, snapshot
+from .resources import GIB, metric_summary, pressure, snapshot
 
 
 def plan(profile: dict, workspace: Path) -> dict:
@@ -127,7 +129,14 @@ def terminate_child(child: subprocess.Popen, grace: int) -> None:
         child.wait(timeout=10)
 
 
-def serve(profile: dict, workspace: Path, run_dir: Path | None = None) -> Path:
+def serve(
+    profile: dict,
+    workspace: Path,
+    run_dir: Path | None = None,
+    *,
+    connection_output: Path | None = None,
+) -> Path:
+    """Run in the foreground and publish a connection only after model readiness."""
     linux_required()
     os.umask(0o077)
     workspace = workspace.resolve()
@@ -135,6 +144,7 @@ def serve(profile: dict, workspace: Path, run_dir: Path | None = None) -> Path:
     server_id = new_id()
     directory = (run_dir or workspace / "servers" / server_id).resolve()
     directory.mkdir(parents=True, exist_ok=False, mode=0o700)
+    connection_path = (connection_output or directory / "connection.json").absolute()
     started = time.monotonic()
     stop_event = threading.Event()
     previous_handlers = {}
@@ -147,6 +157,16 @@ def serve(profile: dict, workspace: Path, run_dir: Path | None = None) -> Path:
         "supervisor": identity(os.getpid()),
         "profile_sha256": fingerprint(profile),
         "failure_category": None,
+        "connection_output": str(connection_path),
+        "capacity": {
+            name: profile["server"][name]
+            for name in (
+                "max_num_seqs",
+                "max_model_len",
+                "kv_cache_memory_bytes",
+                "max_num_batched_tokens",
+            )
+        },
     }
     write_json(directory / "server.json", record)
     write_json(directory / "profile.json", profile)
@@ -154,6 +174,8 @@ def serve(profile: dict, workspace: Path, run_dir: Path | None = None) -> Path:
     workspace_lock = RunLock(workspace / "serve.lock")
     lock_acquired = False
     try:
+        if connection_path.exists() or connection_path.is_symlink():
+            raise EngineError("connection_output_already_exists")
         workspace_lock.__enter__()
         lock_acquired = True
         with (directory / "supervisor.log").open(
@@ -258,15 +280,6 @@ def serve(profile: dict, workspace: Path, run_dir: Path | None = None) -> Path:
                                 for item in models.get("data", [])
                             ):
                                 raise EngineError("served_model_identity_mismatch")
-                            record.update(
-                                status="ready",
-                                ready_at=utc_now(),
-                                startup_seconds=round(time.monotonic() - started, 3),
-                            )
-                            append_json(
-                                directory / "events.jsonl",
-                                {"at": utc_now(), "event": "ready"},
-                            )
                         except EngineError as error:
                             record["last_readiness_category"] = str(error)
                             if (
@@ -276,6 +289,31 @@ def serve(profile: dict, workspace: Path, run_dir: Path | None = None) -> Path:
                                 raise EngineError(
                                     "server_startup_deadline_exceeded"
                                 ) from error
+                        else:
+                            record.update(
+                                status="ready",
+                                ready_at=utc_now(),
+                                startup_seconds=round(time.monotonic() - started, 3),
+                                last_readiness_category=None,
+                            )
+                            write_json(directory / "server.json", record)
+                            record["connection_file"] = str(
+                                export_connection(directory, connection_path)
+                            )
+                            write_json(directory / "server.json", record)
+                            append_json(
+                                directory / "events.jsonl",
+                                {
+                                    "at": utc_now(),
+                                    "event": "ready",
+                                    "connection_file": record["connection_file"],
+                                },
+                            )
+                            print(
+                                f"ready | model {endpoint.model} | "
+                                f"connection {record['connection_file']}",
+                                flush=True,
+                            )
                     if record["status"] == "ready":
                         try:
                             sample["engine_metrics"] = endpoint.metrics()
@@ -297,6 +335,7 @@ def serve(profile: dict, workspace: Path, run_dir: Path | None = None) -> Path:
                                     )
                                 previous_metrics = (metrics_at, generated)
                         except EngineError as error:
+                            previous_metrics = None
                             sample.update(engine_metrics=None, metrics_error=str(error))
                     append_json(directory / "resources.jsonl", sample)
                     record.update(
@@ -306,11 +345,16 @@ def serve(profile: dict, workspace: Path, run_dir: Path | None = None) -> Path:
                     )
                     write_json(directory / "server.json", record)
                     if time.monotonic() - last_print >= 10:
+                        summary = metric_summary(sample)
                         available = (
                             sample["system_memory_bytes"].get("MemAvailable", 0) / GIB
                         )
                         print(
-                            f"{record['status']} | available RAM {available:.1f} GiB | {directory}",
+                            f"{record['status']} | available RAM {available:.1f} GiB | "
+                            f"running {summary['requests_running']} | "
+                            f"waiting {summary['requests_waiting']} | "
+                            f"output {sample.get('engine_output_tokens_per_second')} tokens/s | "
+                            f"{directory}",
                             flush=True,
                         )
                         last_print = time.monotonic()
@@ -340,10 +384,27 @@ def serve(profile: dict, workspace: Path, run_dir: Path | None = None) -> Path:
 
 def status(directory: Path) -> dict:
     record = read_json(directory / "server.json")
+    heartbeat = record.get("heartbeat_at")
+    heartbeat_age = None
+    if heartbeat is not None:
+        try:
+            heartbeat_age = round(
+                max(
+                    0,
+                    (
+                        datetime.now(timezone.utc) - datetime.fromisoformat(heartbeat)
+                    ).total_seconds(),
+                ),
+                1,
+            )
+        except (TypeError, ValueError):
+            pass
     return {
         **record,
         "supervisor_alive": owned_identity(record.get("supervisor", {})),
         "engine_alive": owned_identity(record.get("engine", {})),
+        "heartbeat_age_seconds": heartbeat_age,
+        **metric_summary(record.get("resources") or {}),
     }
 
 

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
+from threading import Lock
 
 from ....errors import InputError
 from ....representation.schema import provider_schema
@@ -37,6 +38,7 @@ class ChatEndpointRuntime:
         self.connection = load_connection(connection_file)
         self.env_file, self.timeout = env_file, request_timeout
         self.client = None
+        self._configuration_lock = Lock()
         self.translator_enabled = translator_enabled
         self.verbalizer_enabled = verbalizer_enabled
 
@@ -108,8 +110,12 @@ class ChatEndpointRuntime:
         return PreparedRequest(body, encoded, generation)
 
     def configure(self) -> None:
-        if self.client is not None:
-            return
+        """Initialize credentials once; the lock never covers HTTP generation."""
+        with self._configuration_lock:
+            if self.client is None:
+                self.client = self._create_client()
+
+    def _create_client(self) -> ChatClient:
         token = None
         if "api_key_file" in self.connection:
             try:
@@ -127,7 +133,7 @@ class ChatEndpointRuntime:
             )
         if token is not None and (not token or "\n" in token or "\r" in token):
             raise InputError("missing_api_key")
-        self.client = ChatClient(self.connection, token, self.timeout)
+        return ChatClient(self.connection, token, self.timeout)
 
     def complete(
         self, request: PreparedRequest, *, stage: str, artifact_dir: Path | None = None

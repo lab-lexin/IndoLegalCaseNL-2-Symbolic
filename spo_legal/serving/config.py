@@ -81,12 +81,8 @@ def load_profile(path: Path) -> dict[str, Any]:
     )
     if server["host"] != "127.0.0.1":
         raise EngineError("loopback_bind_required")
-    if (
-        type(server["max_num_seqs"]) is not int
-        or server["max_num_seqs"] != 1
-        or type(server["enforce_eager"]) is not bool
-    ):
-        raise EngineError("invalid_initial_server_policy")
+    if type(server["enforce_eager"]) is not bool:
+        raise EngineError("invalid_eager_execution_setting")
     number(server["gpu_memory_utilization"], 0.01, 0.9)
     if server["cuda_home"] is not None and (
         not isinstance(server["cuda_home"], str)
@@ -105,6 +101,7 @@ def load_profile(path: Path) -> dict[str, Any]:
         ("port", 1024, 65535),
         ("max_model_len", 1024, 262144),
         ("kv_cache_memory_bytes", 1, 128 * 1024**3),
+        ("max_num_seqs", 1, 1024),
         ("max_num_batched_tokens", 1, 262144),
         ("cpu_threads", 1, 64),
         ("startup_timeout_seconds", 1, 7200),
@@ -113,6 +110,8 @@ def load_profile(path: Path) -> dict[str, Any]:
         number(server[key], low, high, integer=True)
     if server["max_num_batched_tokens"] > server["max_model_len"]:
         raise EngineError("prefill_budget_exceeds_context")
+    if server["max_num_batched_tokens"] < server["max_num_seqs"]:
+        raise EngineError("batched_token_budget_below_sequence_capacity")
     monitor = profile["monitoring"]
     keys(
         monitor,

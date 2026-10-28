@@ -15,6 +15,7 @@ installation, model call, fixture execution or automated test accompanied this c
 | Configuration | Responsibility |
 | --- | --- |
 | `configs/serving/qwen35_4b_bf16.json` and `qwen35_9b_bf16.json` | Pinned weights, backend/environment, device, context, memory and resource guard settings. |
+| `configs/serving/qwen35_4b_bf16_concurrent.json` | Experimental two-sequence Qwen 4B profile, with a 4 GiB KV pool and the same context, precision and checkpoint. Not runtime-verified. |
 | A connection file | Endpoint, served model, credential reference, declared capabilities and model/launch identity. |
 | `configs/generation/qwen35_thinking.json` or `qwen35_non_thinking.json` | Explicit thinking and sampling controls for experiment calls. |
 | Existing run flags | Packet, direct/staged procedure, prompt style, temperature, output ceiling, timeout, correction and requested reconstruction. |
@@ -30,7 +31,7 @@ are Qwen 3.5 BF16 only; Gemma/SEA-LION family launch support and local fine-tune
 loading remain separate work. The HTTP adapter can call a separately served compatible
 model when its connection describes the actual supported controls and identity.
 
-## Start serving, then export the connection
+## Start serving with its own configuration
 
 Put the complete updated project source on the serving machine before using these
 commands. Run Linux commands from the project root. Runtime files belong under the
@@ -70,21 +71,37 @@ Reuse an existing successful installation. Acquire the profile's checkpoint with
 `"$ENGINE_PYTHON" -m spo_legal.serving.download_models`; it keeps the previous cache,
 queue records and download behavior, using `configs/serving/checkpoints.json`.
 
-Inside tmux, launch the model using a fresh server-record directory:
+Inside tmux, launch the model using a fresh server-record directory. The script is a
+thin entry point to `serving/`; it uses the Python you select and never installs an
+environment or downloads weights automatically:
 
 ```bash
-"$ENGINE_PYTHON" -m spo_legal.serving serve \
-  --profile configs/serving/qwen35_4b_bf16.json \
-  --run-dir "$SERVER_RUN"
+"$ENGINE_PYTHON" scripts/start_model.py \
+  --config configs/serving/qwen35_4b_bf16.json \
+  --run-dir "$SERVER_RUN" \
+  --connection-output "$PWD/work/serving/connections/qwen-integrated-001.json"
 ```
 
-Wait for `ready`, then detach with Ctrl-b followed by d. In a second terminal, define
-the paths again and export a connection to a fresh path:
+Wait for `ready | model ... | connection ...`, then detach with Ctrl-b followed by d.
+The connection file is published automatically after the model passes readiness. If
+`--connection-output` is omitted, it is saved as `connection.json` inside this launch's
+record directory. The module form `python -m spo_legal.serving serve` accepts the same
+options (`--profile` and `--config` are aliases).
+
+The server stays in the foreground under tmux. A translation batch finishing does
+not stop it. If readiness or connection export fails, startup is recorded as failed
+and the supervisor shuts down its own engine. Existing connection files are refused
+before GPU loading and are never overwritten, including a concurrent export race.
+Use a fresh run/connection name for another launch; saved connection files remain as
+evidence after shutdown and do not prove an endpoint is still alive.
+
+The explicit exporter remains available if you need another fresh connection file
+for an already ready launch:
 
 ```bash
 "$ENGINE_PYTHON" -m spo_legal.serving connection \
   --run-dir "$SERVER_RUN" \
-  --output "$PWD/work/serving/connections/qwen-integrated-001.json"
+  --output "$PWD/work/serving/connections/qwen-integrated-001-copy.json"
 ```
 
 Export verifies the owned live supervisor/engine and matching recorded profile. It
@@ -101,6 +118,81 @@ SSH tunnel. The adapter does not open tunnels or discover remote credentials.
 Capabilities/model identity in a manual connection are declarations, not remote
 attestation; configure them accurately. Endpoint redirects and inherited proxies are
 disabled, and unknown configuration fields or unsupported controls are rejected.
+
+## Configure concurrency in one engine
+
+Choose `configs/serving/qwen35_4b_bf16_concurrent.json` in the start command to try
+two sequences. It reuses exactly the same pinned BF16 checkpoint/cache as the
+single-sequence profile, uses the same port, and is an alternative launch rather
+than a second simultaneous engine. The original profiles remain unchanged.
+
+| Serving field | Meaning |
+| --- | --- |
+| `server.max_num_seqs` | Sequence scheduling capacity; configurable from 1 to 1024. This validation range is not a hardware capacity recommendation. |
+| `server.kv_cache_memory_bytes` | Explicit cache allocation. The concurrent example increases 2 GiB to 4 GiB; this is not a total process memory cap. |
+| `server.max_model_len` | Per-request context capacity, including prompt and generated tokens; remains 32,768. |
+| `server.max_num_batched_tokens` | Token budget per engine iteration; remains 1,024 with chunked prefill. It must be at least `max_num_seqs`. |
+| `monitoring.*` | Available RAM/disk thresholds and sampling policy, independently of request scheduling. |
+
+Changing serving capacity requires a server restart. It never silently lowers
+context, output allowances or precision. Increasing sequence capacity does not
+guarantee that two maximum-length requests fit together or that throughput improves;
+cache pressure can cause waiting or preemption. With an explicit KV allocation,
+`gpu_memory_utilization` does not size the cache. See the pinned
+[vLLM engine arguments](https://docs.vllm.ai/en/v0.32.0/configuration/engine_args/).
+The shared-host guard still provides best-effort protection, not memory reservation.
+
+The experiment owns its separate `execution.concurrency` limit. Increasing only
+`max_num_seqs` cannot make a sequential batch submit more work. Independent cases can
+advance together; each staged case must preserve references -> decomposition -> graph
+order. The serving component does not schedule cases or modify pipeline dependencies.
+Concurrent requests use one shared adapter with initialization locked only while
+loading credentials. HTTP handlers, streams and partial-output state are local to
+each call; the caller must provide distinct stage artifact directories.
+
+First compare one engine at concurrency 1 and 2 with the same workload and generation
+settings. Record total batch time, per-request latency, throughput, memory, queueing,
+preemption and failures. The example profile has static verification only, not a
+performance or maximum-context result. Multiple model instances remain separate work:
+the workspace-wide serving lock still deliberately allows only one owned engine.
+
+## Handoff to the experiment runner
+
+Select the generated connection in the experiment's existing `model` block:
+
+```json
+{
+  "provider": "chat_endpoint",
+  "connection_config": "work/serving/connections/qwen-integrated-001.json",
+  "generation_config": "configs/generation/qwen35_non_thinking.json"
+}
+```
+
+These fields extend the experiment's normal model settings, including temperature,
+output allowance and request deadline. No Qwen-specific translation code or model
+registry is needed. Selecting another compatible running model means selecting its
+connection; changing a name does not reload the server's checkpoint. Connection
+authentication references must be readable on the experiment host; for a different
+host, explicitly adapt the address and credential reference as described above.
+
+The overall execution layer owns readiness/model checks before dispatch, bounded
+case concurrency, failure/interrupt dispatch policy, aggregate progress and batch ETA.
+It must never automatically start/stop this server. The subsequent execution increment
+now supports bounded case concurrency for `chat_endpoint` (1 to 64; default 1).
+Gemini remains at 1. `configs/experiments/qwen_two_case_concurrent.json` selects the
+Wonosari/Bale Bandung two-case manifest and the `qwen-concurrent-001` connection with
+concurrency 2. It uses direct few-shot translation, non-thinking, no correction and
+no reconstruction, with a 16,384-token output ceiling. This configuration has not
+been run through the refactored concurrent runner.
+
+Ctrl-C in a concurrent experiment requests a drain: it stops new case dispatch and
+waits for complete active case workflows, potentially until their request deadlines.
+Further Ctrl-C presses also request draining; threads are not forcibly killed. The
+summary stays `draining` until active cases finish and is then `interrupted`. An
+uncertain request or stop-on-failure also halts dispatch and drains active cases.
+SIGTERM/machine failure can interrupt the process abruptly; retained case artifacts
+and active/not-run membership help inspection but automatic recovery is not provided.
+The recorded elapsed time covers the whole batch, not the sum of overlapping cases.
 
 ## Use the ordinary translation runner
 
@@ -168,6 +260,17 @@ the configured socket/idle timeout, so it may outlast the overall deadline by up
 that read timeout. Usage keeps missing counters null. `/metrics` is used for owned
 server monitoring, not required for ordinary endpoint generation. Structural success
 and normal stream completion remain distinct from semantic faithfulness.
+
+`status --watch` also displays recorded sequence/context/cache capacity, the published
+connection path, heartbeat age, running/waiting requests, KV-cache usage in percent,
+sampled output tokens/s, preemption count and device-wide GPU utilization. Metrics
+describe all clients of this engine, not only one experiment. Missing values stay
+null; stale heartbeats and process-liveness flags must be considered alongside a
+recorded `ready` status. Queue delays count toward request timeouts, so configure the
+experiment deadline and connection idle timeout for the intended workload. Native
+[vLLM metrics](https://docs.vllm.ai/en/v0.32.0/usage/metrics/) and complete samples remain
+in `resources.jsonl`; the startup log remains `engine.log`. A serving endpoint cannot
+estimate a whole experiment's ETA because it does not own its case list.
 
 ```bash
 "$ENGINE_PYTHON" -m spo_legal.serving status --run-dir "$SERVER_RUN" --watch

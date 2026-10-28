@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import os
 from pathlib import Path
+from uuid import uuid4
 
 from .records import EngineError, fingerprint, owned_identity, read_json, write_json
 
@@ -55,12 +56,24 @@ def export_connection(run_dir: Path, output: Path) -> Path:
             "server_id": record["server_id"],
         },
     }
-    if output.exists():
+    if output.exists() or output.is_symlink():
         raise EngineError("connection_output_already_exists")
     previous = os.umask(0o077)
+    temporary = output.with_name(output.name + "." + uuid4().hex + ".tmp")
     try:
         output.parent.mkdir(parents=True, exist_ok=True, mode=0o700)
-        write_json(output, value)
+        write_json(temporary, value)
+        # Publish a complete file without replacing another launch's connection.
+        try:
+            os.link(temporary, output)
+        except FileExistsError:
+            raise EngineError("connection_output_already_exists") from None
+        descriptor = os.open(output.parent, os.O_RDONLY | os.O_DIRECTORY)
+        try:
+            os.fsync(descriptor)
+        finally:
+            os.close(descriptor)
     finally:
         os.umask(previous)
+        temporary.unlink(missing_ok=True)
     return output

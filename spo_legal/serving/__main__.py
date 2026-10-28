@@ -21,12 +21,19 @@ def main(argv: list[str] | None = None) -> int:
     commands = parser.add_subparsers(dest="command", required=True)
     for name in ("plan", "install", "download", "serve"):
         command = commands.add_parser(name)
-        command.add_argument("--profile", type=Path, default=DEFAULT_PROFILE)
+        command.add_argument(
+            "--profile", "--config", type=Path, default=DEFAULT_PROFILE
+        )
         command.add_argument("--workspace", type=Path, default=DEFAULT_WORKSPACE)
         if name == "install":
             command.add_argument("--environment", type=Path)
         if name == "serve":
             command.add_argument("--run-dir", type=Path)
+            command.add_argument(
+                "--connection-output",
+                type=Path,
+                help="Fresh connection path, published on readiness; defaults to RUN/connection.json",
+            )
     command = commands.add_parser("status")
     command.add_argument("--run-dir", type=Path, required=True)
     command.add_argument("--watch", action="store_true")
@@ -51,6 +58,7 @@ def main(argv: list[str] | None = None) -> int:
                     .get("system_memory_bytes", {})
                     .get("MemAvailable")
                 )
+                gpu = (result.get("resources") or {}).get("gpu") or {}
                 print(
                     json.dumps(
                         {
@@ -61,6 +69,24 @@ def main(argv: list[str] | None = None) -> int:
                             if memory is not None
                             else None,
                             "failure_category": result.get("failure_category"),
+                            "capacity": result.get("capacity"),
+                            "connection_file": result.get("connection_file"),
+                            "heartbeat_age_seconds": result["heartbeat_age_seconds"],
+                            "requests_running": result["requests_running"],
+                            "requests_waiting": result["requests_waiting"],
+                            "kv_cache_usage_percent": result["kv_cache_usage_percent"],
+                            "engine_output_tokens_per_second": result[
+                                "engine_output_tokens_per_second"
+                            ],
+                            "preemptions_total": result["preemptions_total"],
+                            "metrics_error": result["metrics_error"],
+                            "device_gpu_utilization_percent": gpu.get(
+                                "device_utilization_percent"
+                            ),
+                            "startup_seconds": result.get("startup_seconds"),
+                            "last_readiness_category": result.get(
+                                "last_readiness_category"
+                            ),
                         }
                     ),
                     flush=True,
@@ -80,7 +106,14 @@ def main(argv: list[str] | None = None) -> int:
             elif args.command == "download":
                 print(download(profile, args.workspace))
             elif args.command == "serve":
-                print(serve(profile, args.workspace, args.run_dir))
+                print(
+                    serve(
+                        profile,
+                        args.workspace,
+                        args.run_dir,
+                        connection_output=args.connection_output,
+                    )
+                )
         return 0
     except KeyboardInterrupt:
         print(json.dumps({"status": "interrupted"}), file=sys.stderr)

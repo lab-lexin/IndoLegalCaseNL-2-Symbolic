@@ -57,8 +57,6 @@ def normalized_usage(usage: dict | None) -> dict:
 class ChatClient:
     def __init__(self, connection: dict, token: str | None, timeout: float):
         self.connection, self.token, self.timeout = connection, token, timeout
-        # Explicit connections never inherit proxy credentials or follow redirects.
-        self.opener = build_opener(ProxyHandler({}), NoRedirect())
 
     def open(self, suffix: str, body: bytes, timeout: float):
         headers = {"Content-Type": "application/json", "Accept": "text/event-stream"}
@@ -68,7 +66,10 @@ class ChatClient:
         if suffix == "/tokenize":
             base = base.removesuffix("/v1")
         request = Request(base + suffix, data=body, headers=headers)
-        return self.opener.open(request, timeout=timeout)
+        # urllib handlers retain request state. Keep them local to each HTTP call
+        # so a shared runtime never shares handlers between concurrent streams.
+        opener = build_opener(ProxyHandler({}), NoRedirect())
+        return opener.open(request, timeout=timeout)
 
     def complete(
         self, request: PreparedRequest, artifact_dir: Path | None

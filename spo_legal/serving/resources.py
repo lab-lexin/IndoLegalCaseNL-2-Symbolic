@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import csv
+import math
 import os
 import shutil
 import subprocess
@@ -23,7 +24,8 @@ def command(args: list[str]) -> dict:
 
 def numeric(text: str):
     try:
-        return float(text.strip())
+        value = float(text.strip())
+        return value if math.isfinite(value) else None
     except ValueError:
         return None
 
@@ -135,3 +137,20 @@ def parse_metrics(text: str) -> dict:
             if value is not None:
                 values[name] = values.get(name, 0) + value
     return values
+
+
+def metric_summary(sample: dict) -> dict:
+    """Expose queue/cache measurements, retaining null when a metric is unavailable."""
+    metrics = sample.get("engine_metrics") or {}
+    cache = metrics.get("vllm:kv_cache_usage_perc")
+    return {
+        "requests_running": metrics.get("vllm:num_requests_running"),
+        "requests_waiting": metrics.get("vllm:num_requests_waiting"),
+        # Despite its name, the native gauge is a fraction: 1 means 100 percent.
+        "kv_cache_usage_percent": round(cache * 100, 2) if cache is not None else None,
+        "engine_output_tokens_per_second": sample.get(
+            "engine_output_tokens_per_second"
+        ),
+        "preemptions_total": metrics.get("vllm:num_preemptions_total"),
+        "metrics_error": sample.get("metrics_error"),
+    }
