@@ -7,8 +7,9 @@ from typing import Any
 from ...errors import InputError
 from ...schema import SECTION_SCHEMA_VERSION, provider_schema
 
-STAGED_VERSION = "0.1"
+STAGED_VERSION = "0.4"
 STAGES = ("translation_references", "translation_decomposition", "translation_graph")
+PROMPT_VERSIONS = dict.fromkeys(STAGES, "0.4")
 
 
 class ContractError(InputError):
@@ -90,23 +91,15 @@ ID_LISTS = {"type": "object", "additionalProperties": TEXT_LIST}
 
 
 def reference_schema() -> dict[str, Any]:
-    resolution = obj(
-        {
-            "area": {"type": "string", "enum": ["passages", "context"]},
-            "passage_id": TEXT,
-            "source_text": TEXT,
-            "occurrence": {"type": "integer", "minimum": 1},
-            "operation": {
-                "type": "string",
-                "enum": ["replace_mention", "resolve_suffix_nya"],
-            },
-            "referent_id": TEXT,
-        },
-        ["passage_id", "source_text", "occurrence", "operation", "referent_id"],
-    )
+    passage = obj({"id": TEXT, "text": TEXT}, ["id", "text"])
     return obj(
-        {"objects": LABELS, "resolutions": array(resolution), "issues": TEXT_LIST},
-        ["objects", "resolutions"],
+        {
+            "objects": LABELS,
+            "passages": array(passage),
+            "context": array(passage),
+            "issues": TEXT_LIST,
+        },
+        ["objects", "passages"],
     )
 
 
@@ -120,7 +113,7 @@ def decomposition_schema() -> dict[str, Any]:
             "text": TEXT,
             "passage_id": TEXT,
             "occurrence": {"type": "integer", "minimum": 1},
-            "source": {"type": "string", "enum": ["original", "resolved"]},
+            "source": {"type": "string", "enum": ["resolved"]},
             "parent_id": NULLABLE_TEXT,
             "connector": TEXT,
             "about": TEXT,

@@ -1,6 +1,6 @@
 # Translation realization: direct and staged systems
 
-Status: working documentation updated on 26 October 2026. This file connects the
+Status: working documentation updated on 27 October 2026. This file connects the
 [conceptual design](TRANSLATION_PIPELINE_DESIGN.md) to concrete intermediate outputs
 and the implementation boundary. It records decisions discussed in conversation; discussion
 continues there, and this document is updated accordingly. It is not an executable
@@ -39,7 +39,41 @@ quote occurrences. No resolved handoff, decomposition, graph or final SR was pro
 Three normal requests used 31,204 tokens; no fixes, reruns, tests or reconstruction.
 Hosted adapters and model profiles remain proposed.
 
-## First staged implementation
+## Current staged implementation
+
+After the first v0.1 run, v0.2 changed the reference annotation mechanism. Decomposition and graph
+receive no original text. References returns a complete reference-annotated copy instead
+of an occurrence-based edit list. The later [annotation attempt](runs/development/20261027-annot2/review.md)
+received three normal responses, all rejected at references for nested tags or source
+copy changes. Local path failures and their recovery are preserved; no paid response
+was repeated. No code/prompt fixes, automated tests, corrections or downstream calls
+were performed. Historical v0.1 requests/outputs remain unchanged.
+
+The v0.3 prompt-only revision distinguishes a whole phrase
+from the reference embedded inside it, preserves relational head words, requires flat
+tags, and reinforces exact copying of noisy judicial text. Both fictional demonstration
+chains and their downstream handoffs were updated together. Parser behavior and response
+contracts were unchanged. The later [v0.3 run](runs/development/20261027-a3/review.md)
+completed Bale Bandung structurally, rejected Bondowoso's source changes and reached
+MAX_TOKENS during Sleman's decomposition. Its source review found remaining semantic
+errors. See [PROMPTING.md](PROMPTING.md) for the revision and its literature rationale.
+
+Current prompts are v0.4. The staged projection consumes prepared `analyses`, retains
+article/charge and element membership through all three calls, and checks decomposition
+against fixed container IDs, headings and passage membership. Article-level passages
+outside element discussions retain their own ordered shared sections. Labels are
+container metadata, not additional source assertions. One shared dictionary spans the
+case; joint provisions and combined elements follow the prepared index. Missing scope
+is rejected before the first model call rather than inferred automatically. The six
+[structured development copies](data/development/staged/README.md) supply manually
+prepared membership without rewriting archived packets or selected text.
+
+The staged default output ceiling is now 24,576 tokens per call. Single/batch
+`--max-output-tokens` sets another positive integer; provider-specific model limits
+still apply. Direct/standalone verbalization defaults remain 8,192. The request's neutral
+setting reaches Gemini serialization and is saved with run/batch metadata. Correction
+remains disabled by default, with no intermediate repair. V0.4 has source inspection
+only: no tests, prompt-compilation checks or model calls have exercised it.
 
 Select `--translation-system staged` in `translate`, `run`, or `scripts/run_batch.py`.
 This first version makes three initial calls per complete prepared packet, keeping
@@ -47,11 +81,12 @@ element discussions organized within the decomposition. All three use the config
 translator model through the existing runtime; no provider/model is hardcoded in stages.
 The original packet and upstream packet preparation stay unchanged. Model input presents
 only IDs/text in clearly labelled CONTEXT and SELECTED PASSAGES blocks, retaining passage
-order and exact text/newlines. The packet's newer `analyses` index is not consumed yet.
+order and exact text/newlines, inside prepared article/element containers derived from
+the packet's `analyses` index. The upstream packet builder itself is unchanged.
 
 | Stage | Model output | Code-produced inspection output |
 | --- | --- | --- |
-| References | `objects`, `resolutions`, optional `issues` | `resolved.json` with the full resolved passages/context; `replacements.json` with original-coordinate edits |
+| References | `objects`, full annotated `passages`, optional `context`/`issues` | `resolved.json` with complete resolved passages/context; `replacements.json` with code-derived source/resolved positions |
 | Decomposition | `sections` of source-anchored units, `shared_occurrences`, optional `issues` | `source_links.json`, plus a nested `tree.json` derived from parent links |
 | Graph | `new_objects`, `sections` of graph records, `unit_statements`, `occurrence_objects`, optional `issues` | `mappings.json`, followed by assembled v0.2 SR and final structural validation |
 
@@ -60,17 +95,25 @@ connected fictional demonstrations live in that folder's `prompt_templates/`. De
 inputs for later stages are derived from the preceding reference/decomposition records.
 Corrected development-case answers are not supplied as examples.
 
-Reference instructions anchor an exact quote and its 1-based occurrence in an original
-passage; `area` defaults to passages and can explicitly select context. `replace_mention`
-substitutes one declared ID. `resolve_suffix_nya` replaces referential `nya` or `-nya`
-with a space and the declared ID, preserving the lexical head. Code rejects unknown
-anchors/IDs/operations and overlapping edits and applies replacements from right to left.
-Everything outside those edit spans remains unchanged. The model must select actual
-mentions and correct antecedents; these mechanical checks cannot establish that judgment.
-No omitted actors or other participants are inserted into the resolved passage.
+Reference response contract v2 contains objects and every selected passage as {id, text},
+in the original order. Text is copied exactly with <ref id="o_id">mention</ref> annotations.
+Code strips only those tags and requires exact source equality, including whitespace,
+punctuation, case and newlines. Unknown IDs, malformed/nested tags and ordinary mentions
+cutting through words are rejected. There is no word-number/offset/occurrence generation
+task for the LLM. The copied text is not HTML-escaped or parsed as arbitrary XML.
+
+An attached suffix is marked as nenek<ref id="o_terdakwa" form="suffix">nya</ref>.
+Code replaces just nya (or -nya) with a space and the ID, preserving the lexical head
+and surrounding punctuation. Standalone nya is a normal whole-mention annotation.
+All references are rendered against the unchanged source in one pass, avoiding position
+drift after earlier replacements. Optional context annotations use the same exact-copy
+rule; omitted context is carried forward unchanged. Code derives both source and resolved
+coordinates for inspection. Exact copying cannot establish antecedent/span correctness;
+quantifiers or relationships wrongly swallowed by a tag remain semantic errors. No
+omitted actors or other participants are inserted into the resolved passage.
 
 Decomposition uses flat units with `id`, exact `text`, `passage_id`, `parent_id`, and
-`connector`. Optional `source` selects original rather than resolved wording; optional
+`connector`. Optional `source` can only be resolved; optional
 `occurrence` distinguishes repeated fragments. Optional `about` identifies the object/unit
 being qualified; `arguments` records supported omitted participants separately from text.
 Shared occurrences connect separate units discussing the same supported action. Parent
@@ -78,8 +121,9 @@ links must be acyclic and remain in one section. Every selected passage must hav
 this does not prove that every meaning was retained. Context cannot be quoted as a unit.
 Code also saves a nested view; it is not a second independently generated decomposition.
 
-Graph construction actually receives the saved decomposition, established objects and
-original selected text. The prompt requires reporting missing/conflicting intermediate
+Decomposition receives only the complete resolved passages/context and established
+objects, without a second copy of original text. Graph construction receives only the
+saved decomposition and established objects. The prompt requires reporting missing/conflicting intermediate
 information rather than silently bypassing it. Code preserves established objects and
 copies section order/headings from decomposition. A missing source heading is stored as
 empty in decomposition and gets the neutral container label `Uraian pertimbangan` in the
@@ -119,10 +163,10 @@ selection is upstream, not another translation stage. Read a complete unsur disc
 before decomposing its parts, with supplied context available for reference resolution.
 Preserve actual combined-element discussions and references across sections.
 
-The current translator projection keeps passage/context IDs and text. Newer upstream
-packets also provide an `analyses` index; current translation does not explicitly use
-that index. Deciding how to consume it belongs to the input boundary of the refactor,
-not to changing the upstream extraction experiment.
+The direct projection keeps passage/context IDs and text. Staged v0.4 additionally
+consumes the prepared `analyses` index and carries its fixed article/element containers
+through each call. This uses existing packet metadata; it does not change the upstream
+extraction experiment or rewrite selected passages.
 
 ## Concrete procedure and its outputs
 
@@ -150,7 +194,7 @@ JSON packaging is formatting, not a separate interpretation.
 | Responsibility | Input | Output |
 | --- | --- | --- |
 | Identify and reuse referents | Original passages, context, and available case referents | Shared object descriptions, substituted passages, and mention-to-source links |
-| Decompose connected meanings | Original/substituted passages and object descriptions | A tree of clauses and attached relationships, with original source links and cross-references |
+| Decompose connected meanings | Resolved passages and object descriptions | A tree of clauses and attached relationships, with resolved-source links and cross-references |
 | Construct the graph | Saved decomposition and referent descriptions | Event/object declarations, SPO statements, explicit AND/OR groups where needed, and tree-to-SPO mappings |
 | Package the graph | Those declarations and records, plus source section membership | Candidate v0.2 `objects` and ordered `sections` |
 
@@ -161,7 +205,7 @@ meaning and direction, while preserving differences in qualification or scope.
 
 ## Worked reference substitution: Bondowoso p220
 
-The source is [the substantive Bondowoso packet](data/packets/bondowoso_substantive.json),
+The source is [the substantive Bondowoso packet](deprecated/data/packets/bondowoso_substantive.json),
 passage `p220`. The complete unsur provides context; this example covers one passage.
 It is an illustrative researcher draft, not gold or a new model result.
 
@@ -337,8 +381,9 @@ each element. Intermediate mappings and stage metadata are additional artifacts.
 
 In the staged system, downstream work must actually consume the saved intermediate
 output. Generating a tree for display while independently translating the source again
-would not establish that the graph was constructed from that tree. Staged v0.1 also
-supplies original wording for support inspection, recording this choice explicitly.
+would not establish that the graph was constructed from that tree. The initial v0.1
+design supplied original wording for support inspection. Since v0.2, downstream prompts
+exclude it; original text remains available outside model inputs for external review.
 
 ## Code boundary and planned extensions
 

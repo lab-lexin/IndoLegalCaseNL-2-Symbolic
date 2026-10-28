@@ -7,24 +7,25 @@ from collections.abc import Callable
 from typing import Any
 
 from ...errors import InputError
-from ...packets import translator_input
 from ...schema import SECTION_SCHEMA_VERSION, parse_json
 from ..contracts import TranslationResult, TranslationServices
-from .contracts import STAGED_VERSION, STAGES, StagedTranslationError
+from .contracts import PROMPT_VERSIONS, STAGES, StagedTranslationError
 from .decomposition import inspect_decomposition, tree_view
 from .graph import assemble_graph
 from .prompts import compile_stage
 from .references import resolve_references
+from .scopes import select_staged_input
 
 
 class StagedTranslationSystem:
     """Resolve referents, decompose, then construct a graph from the saved handoff."""
 
     name = "staged"
+    default_max_output_tokens = 24_576
 
     @property
     def prompt_versions(self) -> dict[str, str]:
-        return {stage: STAGED_VERSION for stage in STAGES}
+        return dict(PROMPT_VERSIONS)
 
     def translate(
         self,
@@ -36,7 +37,7 @@ class StagedTranslationSystem:
         if services.save_artifact is None:
             raise InputError("staged_recording_service_required")
         save = services.save_artifact
-        selected = translator_input(packet)
+        selected = select_staged_input(packet)
         services.save_input("translator", selected)
 
         def checked_stage(
@@ -84,8 +85,8 @@ class StagedTranslationSystem:
 
         decomposition, inspection = checked_stage(
             STAGES[1],
-            {"original": selected, "resolved": resolved},
-            lambda output: inspect_decomposition(output, selected, resolved),
+            resolved,
+            lambda output: inspect_decomposition(output, resolved),
         )
         save(STAGES[1], "source_links.json", inspection)
         save(STAGES[1], "tree.json", tree_view(decomposition))
@@ -93,8 +94,8 @@ class StagedTranslationSystem:
         _, (core, mappings) = checked_stage(
             STAGES[2],
             {
-                "original": selected,
                 "objects": resolved["objects"],
+                "analyses": resolved["analyses"],
                 "decomposition": decomposition,
             },
             lambda output: assemble_graph(output, resolved["objects"], decomposition),

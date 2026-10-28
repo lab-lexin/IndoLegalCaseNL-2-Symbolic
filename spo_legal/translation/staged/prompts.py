@@ -17,7 +17,7 @@ from ...prompts.common import (
 )
 from ...schema import parse_json
 from .contracts import (
-    STAGED_VERSION,
+    PROMPT_VERSIONS,
     STAGES,
     decomposition_schema,
     graph_schema,
@@ -27,21 +27,38 @@ from .contracts import (
     string,
 )
 from .references import resolve_references
+from .scopes import section_layout, select_staged_input
 
 TEMPLATES = dict(zip(STAGES, ("references.md", "decomposition.md", "graph.md")))
 SCHEMAS = dict(zip(STAGES, (reference_schema, decomposition_schema, graph_schema)))
 
 
 def passage_document(data: dict[str, Any]) -> str:
-    """Display exact text and passage order; metadata remains in the saved packet."""
+    """Display unchanged text within the prepared article and element containers."""
     sections = ["CONTEXT — reference resolution only"]
     for passage in data["context"]:
         sections.append(f"[{passage['id']}]\n{passage['text']}")
     if not data["context"]:
         sections.append("(No supplied context.)")
     sections.append("SELECTED PASSAGES — translation target")
-    for passage in data["passages"]:
-        sections.append(f"[{passage['id']}]\n{passage['text']}")
+    passages = {item["id"]: item["text"] for item in data["passages"]}
+    layout = {item["id"]: item for item in section_layout(data)}
+    for analysis in data["analyses"]:
+        sections.append(
+            f"ANALYSIS {analysis['id']}\n"
+            + "Articles: " + (" jo. ".join(analysis["articles"]) or "Not supplied")
+            + "\nCharge: " + (analysis["charge"] or "Not supplied")
+            + "\nContext IDs: " + (", ".join(analysis["context_ids"]) or "None")
+        )
+        members = set(analysis["passage_ids"])
+        for section in layout.values():
+            if not members.intersection(section["passage_ids"]):
+                continue
+            sections.append(
+                f"SECTION {section['id']}\nContainer heading: {section['heading']}"
+            )
+            for identifier in section["passage_ids"]:
+                sections.append(f"[{identifier}]\n{passages[identifier]}")
     return "\n\n".join(sections)
 
 
@@ -50,13 +67,13 @@ def stage_input(stage: str, data: dict[str, Any]) -> str:
         return passage_document(data)
     if stage == STAGES[1]:
         return (
-            "## Original text\n\n" + passage_document(data["original"])
-            + "\n\n## Shared referents\n\n" + json_block(data["resolved"]["objects"])
-            + "\n\n## Resolved text\n\n" + passage_document(data["resolved"])
+            "## Shared referents\n\n" + json_block(data["objects"])
+            + "\n\n## Resolved text\n\n" + passage_document(data)
         )
     return (
-        "## Original text for source inspection\n\n" + passage_document(data["original"])
-        + "\n\n## Established objects\n\n" + json_block(data["objects"])
+        "## Established objects\n\n" + json_block(data["objects"])
+        + "\n\n## Prepared article and element membership\n\n"
+        + json_block(data["analyses"])
         + "\n\n## Decomposition to consume\n\n" + json_block(data["decomposition"])
     )
 
@@ -89,16 +106,17 @@ def compile_stage(
             )
             string(example["id"], "$examples[].id")
             require(example["id"] not in example_ids, "duplicate_example_id")
-            selected = example["input"]
+            selected = select_staged_input(example["input"])
             resolved, _ = resolve_references(example["references"], selected)
             if stage == STAGES[0]:
                 example_input, output = selected, example["references"]
             elif stage == STAGES[1]:
-                example_input = {"original": selected, "resolved": resolved}
+                example_input = resolved
                 output = example["decomposition"]
             else:
                 example_input = {
-                    "original": selected, "objects": resolved["objects"],
+                    "objects": resolved["objects"],
+                    "analyses": resolved["analyses"],
                     "decomposition": example["decomposition"],
                 }
                 output = example["graph"]
@@ -118,12 +136,15 @@ def compile_stage(
     return CompiledPrompt(
         instructions=instructions,
         user_payload="\n\n".join(blocks) + "\n",
-        version=STAGED_VERSION,
+        version=PROMPT_VERSIONS[stage],
         template_sha256=template_hash,
         style=style,
         example_ids=tuple(example_ids),
         examples_sha256=examples_hash,
         example_hashes=tuple(example_hashes),
         response_schema=SCHEMAS[stage](),
-        response_contract=f"staged_{stage.removeprefix('translation_')}_v1",
+        response_contract=(
+            f"staged_{stage.removeprefix('translation_')}"
+            + ("_v1" if stage == STAGES[2] else "_v2")
+        ),
     )

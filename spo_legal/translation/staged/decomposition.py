@@ -6,20 +6,20 @@ from copy import deepcopy
 from typing import Any
 
 from .contracts import issues, locate, record, require, string
+from .scopes import section_layout
 
 
-def inspect_decomposition(
-    output: Any, original: dict[str, Any], resolved: dict[str, Any]
-) -> dict[str, Any]:
+def inspect_decomposition(output: Any, resolved: dict[str, Any]) -> dict[str, Any]:
     """Resolve fragment coordinates and check links without judging interpretation."""
     record(output, {"sections", "shared_occurrences"}, {"issues"}, "$")
     issues(output)
     sections = output["sections"]
     require(isinstance(sections, list) and bool(sections), "expected_nonempty_sections")
+    expected_sections = section_layout(resolved)
+    require(len(sections) == len(expected_sections), "changed_section_count")
     sources = {
-        (version, item["id"]): item["text"]
-        for version, data in (("original", original), ("resolved", resolved))
-        for item in data["passages"]
+        ("resolved", item["id"]): item["text"]
+        for item in resolved["passages"]
     }
     units: dict[str, dict[str, Any]] = {}
     unit_sections: dict[str, str] = {}
@@ -31,6 +31,13 @@ def inspect_decomposition(
         identifier = section["id"]
         string(identifier, section_path)
         string(section["heading"], section_path, empty=True)
+        expected = expected_sections[section_index]
+        require(identifier == expected["id"], "changed_section_order_or_id", section_path)
+        require(
+            section["heading"] == expected["heading"],
+            "changed_section_heading",
+            section_path,
+        )
         require(identifier not in section_ids, "duplicate_section_id", section_path)
         section_ids.add(identifier)
         require(
@@ -50,9 +57,14 @@ def inspect_decomposition(
             string(unit_id, path)
             require(unit_id not in units, "duplicate_unit_id", path)
             string(unit["passage_id"], path)
+            require(
+                unit["passage_id"] in expected["passage_ids"],
+                "passage_in_other_section",
+                path,
+            )
             string(unit["connector"], path, empty=True)
             version = unit.get("source", "resolved")
-            require(version in ("original", "resolved"), "unknown_source_version", path)
+            require(version == "resolved", "unknown_source_version", path)
             key = (version, unit["passage_id"])
             require(key in sources, "unknown_passage", path)
             start, end = locate(
@@ -111,7 +123,7 @@ def inspect_decomposition(
             current = units[current]["parent_id"]
 
     require(
-        {item["id"] for item in original["passages"]}
+        {item["id"] for item in resolved["passages"]}
         <= {unit["passage_id"] for unit in units.values()},
         "passage_without_decomposition",
     )

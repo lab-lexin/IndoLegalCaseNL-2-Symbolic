@@ -1,0 +1,871 @@
+# Experiment System Plan
+
+This document records the system design as each part is discussed and agreed.
+It is a planning document, not a description of fully implemented behavior.
+
+## Step 1: Data pools and splits
+
+The main experiment compares methods for translating Indonesian judicial reasoning
+from natural language (NL) into the symbolic representation (SR). The methods need
+the same held-out NL inputs, while the small model may also need generated SR examples
+for fine-tuning.
+
+### The three data collections
+
+```text
+Data collections (peers)
+├─ NL packet pool
+│  ├─ Train
+│  ├─ Validation
+│  └─ Test
+├─ Silver SR pool
+│  ├─ Train       ← generated from train NL packets
+│  └─ Validation  ← generated from validation NL packets
+└─ Development cases and hand-authored examples
+```
+
+The **NL packet pool** contains the prepared translation inputs. It is split by case
+into train, validation, and test. All translation methods receive the same test packets
+for the final comparison.
+
+The **silver SR pool** is a separate, peer collection containing SR outputs generated
+for the NL train and validation splits. It does not duplicate the packet text; each SR
+record links to its source packet and records how it was generated. Silver SR is intended
+to support small-model fine-tuning and its validation. The test split has no silver SR
+labels, so test outputs are assessed against their NL sources using the experiment's
+evaluation procedure.
+
+**Development cases** are separate from both pools. They are used to develop prompts,
+inspect intermediate pipeline results, and diagnose errors. Hand-authored SR examples
+used in prompts also belong to development material, not to the silver pool or final
+test set.
+
+Cases must be assigned as a whole to one split or role. Splitting different passages or
+elements from the same case across train, validation, and test could leak names, facts,
+or reasoning patterns into the evaluation set.
+
+### From XML to an eligible NL packet
+
+The planned input-preparation flow is:
+
+```text
+Raw XML
+  → audit source conditions and preserve the supplied XML
+  → select reasoning sections with a replaceable sectionizer
+  → save sectionizer results, including candidate packets and reports
+  → filter and export eligible candidate packets
+  → assign the case to development or an experiment split
+```
+
+The sectionizer is a replaceable choice. The existing rule-based and Luna approaches,
+and possible future approaches should feed the same review, filtering,
+and packet-building boundary. A failed, skipped, or review-needed result must retain
+its status and reason; it must not silently become an eligible packet.
+
+The packet JSON is the handoff to the translation system. It preserves the selected
+source passages and their source links so that generated SR can be traced back to the
+judicial text.
+
+Text normalization is not currently an implemented preparation stage. If adopted later,
+it must retain its source mapping and a separate derivative rather than replacing the
+XML against which existing coordinates were selected.
+
+### Keep sectionizer outputs separate from the NL pool
+
+The active named Luna batches now retain their results in the relocated
+`data_preparation/codex_luna_sectionizer/outputs/` location. Its saved requests,
+selections, candidate packets, reports, and failed or skipped outcomes remain the
+evidence for that preparation run.
+
+A separate filtering/export script, `scripts/export_nl_packets.ps1`, now reads these
+results, applies an explicit policy, and copies eligible packet JSON files into the
+NL packet pool. It records preparation references and inclusion/exclusion reasons.
+Export does not relocate or delete original sectionizer results. The script has
+source inspection only; it has not been executed during this refactor.
+
+The export boundary should also support results from other sectionizers. Successful
+execution or mechanical export alone does not establish content correctness; the
+content-review policy remains an open design choice.
+
+### Roles of existing material
+
+The manually prepared packets are useful development inputs. Manually authored or
+reviewed SR examples may help explain the target format or provide prompt examples.
+XML-derived packets are candidates for assignment to the NL pool. These roles must be
+recorded separately so that development examples do not enter training or final
+evaluation by accident.
+
+### Agreed boundaries and open details
+
+- The NL packet pool and silver SR pool are separate peer collections; silver SR links
+  to NL packets by stable identifiers rather than copying their text.
+- The NL pool has train, validation, and test splits. The silver SR pool has train and
+  validation splits only.
+- Development cases and prompt examples remain outside those experiment splits.
+- Luna sectionizer results remain in their existing output location. A separate
+  filtering/export script populates the NL pool while preserving original results.
+- The final test inputs are shared across compared translation methods and have no
+  silver SR labels.
+- The implemented export policy requires accepted supplied review decisions by default;
+  an explicit `allow_pending` override retains pending-review status. Review workload,
+  final dataset acceptance, split sizes, silver settings and evaluation remain open.
+
+### Data-preparation scope for the refactor
+
+This part owns the workflow from supplied XML to a selected, source-linked NL packet
+collection with recorded dataset membership. SR generation begins after that boundary.
+The map below distinguishes implemented preparation code from unexecuted dataset
+allocation. Root-level preparation folders and `deprecated/` were approved and created.
+The implementation has source inspection only; no automated tests or new pipeline runs
+were performed. See [DATA_PREPARATION.md](DATA_PREPARATION.md) for the current entry points.
+
+```text
+Supplied XML
+  -> source inventory
+  -> collection batches
+  -> section selection and deterministic packet construction
+  -> eligibility filtering and export
+  -> development / train / validation / test membership
+  -> translation
+```
+
+Each stage saves its result so that a later decision can be changed without repeating
+earlier extraction. For example, selecting only Pasal 362 should reuse saved article
+analyses instead of requiring another Luna run.
+
+### Existing implementation and the missing pieces
+
+| Stage | Current implementation | Saved result or next addition |
+| --- | --- | --- |
+| Inventory | `data_preparation/audit.py`, launched by `scripts/audit_xml.ps1`, reads XML, hashes it, and records metadata, section conditions, damage markers and duplicate indicators. | `xml_quality.csv`, `section_quality.csv`, `summary.json` and `run.json` under the unchanged audit baseline. This inventories supplied XML; it does not rewrite or clean its text. |
+| Collection planning | `data_preparation/collection.py`, launched by `scripts/make_sectionizer_batches.ps1`, reads the audit and produces seeded, nonoverlapping source lists. | Source CSVs and one collection manifest. Current batches contain at most 250 sources: metadata-labelled theft first, proportional other known categories next, unclassified sources last. These are work assignments, not experimental splits. |
+| Section selection | The active Luna workflow uses `prompts/coordinator.md`, `prompts/sectionizing.md`, a selection schema, and fresh workers assigned one XML each. | Exact requests and proposed source locations. The retired regex finder and its outputs are under root-level `deprecated/`. |
+| Packet construction | `build_packet.py` resolves proposed spans, builds the packet and performs mechanical checks. `progress.py` manages resumable status through the archived batch runtime. | Selection, report, candidate packet, and batch progress. Candidate status does not establish content correctness. |
+| Eligibility and export | `data_preparation/export.py`, launched by `scripts/export_nl_packets.ps1`; implemented, not runtime-verified. | Exact packet copies, translation manifest, inclusion/exclusion table and export summary under `data/nl_packets/<dataset_id>/`. |
+| Dataset membership | `data_preparation/splits.py`, launched by `scripts/make_dataset_splits.ps1`; implemented with static inspection only. | Selected mixture, stratified train/validation/test CSVs, nested training lists and provenance summary. |
+
+The Luna workspace is `data_preparation/codex_luna_sectionizer/` at the project root.
+Manual development packets now live under
+`deprecated/data/packets/`, retaining their bytes and earlier scope. They are separate
+from corpus sectionization and the exported NL pool.
+
+### The packet is the preparation output
+
+Keep the current packet interface during this refactor:
+
+- `packet_id`, `case_id`, and `case_label` identify the prepared record and case.
+- `source` links to the preserved XML and its byte fingerprint.
+- `passages` contains exact translation-target slices; `context` contains supporting
+  setup, with separate IDs and exact coordinates.
+- `analyses` indexes each examined article/charge and its element discussions through
+  passage/context IDs. It references existing text rather than repeating it.
+- `selection` records the preparation method, outer bounds and notes.
+
+The Luna scope includes complete element discussions, including Ad 1, and substantive
+reasoning outside individual elements. Routine introductions become context. The final
+overall conclusion is excluded. Same-line boundaries use character columns; no stage
+should rewrite the XML to manufacture paragraph boundaries.
+
+An article analysis may contain several statutory references or reasoning that adopts
+earlier findings without new element discussions. Keep those source structures rather
+than forcing every case into a fixed number of articles or elements. Direct translation
+consumes passage/context IDs and text. Staged v0.4 also consumes the prepared `analyses`
+index and carries article/element membership through its calls. This later translation
+change leaves upstream packet preparation unchanged; older manual development inputs
+have separate structured copies. V0.4 has source inspection only, without tests or calls.
+
+### Filtering: decide which prepared records to use
+
+Filtering has two responsibilities: determine whether a candidate meets the chosen
+preparation policy, then determine whether it belongs in a particular research scope.
+Both decisions must be recorded with reasons.
+
+The initial implementation checks frozen batch membership and code fingerprints,
+successful report/packet agreement, source bytes and slices, development exclusions,
+supplied review decisions, and optional exact article labels. Its default policy is
+`configs/data_preparation/export.json`. It copies whole packets and does not create
+article-specific derivatives or infer normalized legal classifications.
+
+For preparation eligibility, require a packet, a mechanically successful report and
+matching source slices. Failed, skipped, incomplete and unstarted attempts are not
+exported. Content-review status is a separate condition: the researcher must choose
+and record the review policy before a final export. Pending review must remain visible;
+neither a successful builder nor a second model automatically certifies completeness.
+Missing XML tags or `_unk_` markers are observations, not automatic exclusion rules.
+Any threshold on source damage needs an explicit policy and reported exclusions.
+
+For research scope, distinguish supplied offence metadata from examined legal basis:
+
+| Requested scope | Selection basis |
+| --- | --- |
+| Metadata-labelled theft | Audit `meta_sub_klasifikasi`; useful for scheduling, with its reliability limitation recorded. |
+| Cases with an examined Pasal 362 KUHP analysis | The prepared `analyses` entries and their linked reasoning, subject to the content-review policy. A citation somewhere in the XML is insufficient. |
+| Cases examining only Pasal 362 KUHP | The same evidence, plus an explicit definition of how additional examined articles and joint citations affect inclusion. |
+
+Retain the worker's original article labels. Any normalized article identifiers used
+for filtering should be derived metadata with a recorded rule; do not classify by
+the number `362` alone. A whole-case export keeps the existing packet unchanged.
+If a later experiment selects only one analysis or omits Ad 1, create a separately
+identified derivative with links to its parent packet, selected passage IDs and
+necessary context. Do not silently discard other analyses from the canonical packet.
+
+The export table should identify the source XML, packet, sectionizer batch/report,
+mechanical status, review status, inclusion decision and reason. Exported packets retain
+working source links; copying a packet must not break its snapshot reference. Where
+multiple preparation attempts exist for one source, select one explicitly and record
+the choice instead of silently using whichever file is found last.
+
+### Splitting: decide the experimental role of each case
+
+Collection batches such as `theft_001` are processing queues. They do not become train,
+validation or test simply because they were processed earlier or by a particular model.
+Assign roles after selecting the intended NL collection and before generating silver SR
+or tuning translation on held-out inputs.
+
+Keep every article, element and packet derivative from one judgment in the same role.
+Identify duplicate sources and repeated judgments before allocation; use the audit's
+duplicate indicators as leads rather than assuming different filenames guarantee
+independence. Record how uncertain duplicate identities are resolved or excluded.
+
+Known development exposure is consolidated in
+`configs/data_preparation/development_sources.csv`: 163 distinct sources from manual
+manifests, the archived 79-source inspection list and the development sectionizer CSVs.
+The current corpus collection manifest records no exclusions; existing assignments are
+unchanged. The default exporter now excludes those sources. This conservative choice
+includes sectionizer development cases; any revision must be explicit before splitting.
+
+The implemented allocator saves seed, effective settings, reference audit and code
+fingerprints, exact membership, and actual per-category split counts. Defaults are
+editable: seed 42 and train/validation/test 80/10/10. Stratification uses supplied audit
+categories in the selected mixture. Whole-judgment IDs and identical source bytes must
+be unique in the input pool. Counts are rounded to exact overall role sizes; small
+categories cannot always appear in all roles. New membership versions use new split IDs;
+existing IDs cannot be overwritten. No actual split has been run.
+
+### Selected mixtures and smaller training experiments
+
+Export v1.1 joins source identities and hashes to audit category metadata. Pool manifests
+and `index.csv` retain category and theft/other-known/unknown group fields without
+altering packet JSON. Reference weights come from parsed sources in the audited corpus;
+available counts come from exported packets after exclusions. The source metadata is
+not upgraded to a verified legal classification.
+
+| Selection mode | Behavior |
+| --- | --- |
+| `theft_only` | All eligible theft cases or a chosen base count. |
+| `theft_plus_other` | Preserve the chosen theft base. Allocate a requested extra budget proportionally among non-theft categories; theft has no proportional quota. |
+| `all` | Keep all eligible cases in the known/unknown scope. |
+| `proportional` | Allocate the whole selected dataset according to the reference shares, including theft; downsample abundant categories as needed. |
+
+Unknown classification is opt-in. Reference shares are normalized over the relevant
+scope, excluding theft for the extra-case budget. Thus a 50% narcotics reference share
+means 50 of 100 extra cases in the base-plus mode, or half of the total selected data
+in whole-dataset proportional mode. Quotas use largest remainders; draws are seeded,
+without replacement and based on stable input ordering. Shortages either fail explicitly
+or shrink the requested total without substituting another category. An omitted total
+in proportional mode chooses the largest feasible rounded allocation.
+
+The command stratifies train/validation/test after selecting the mixture. Membership
+is saved as CSV lists referencing existing packets, not new packet folders. Smaller
+training sets are configurable counts or percentages, using nested prefixes of a fixed
+seeded category-interleaved training order. No sizes such as 100 or 500 are hardcoded;
+the default subset list is empty. Validation and test remain unchanged when only
+training-size settings vary. A remainder CSV excludes the largest requested subset.
+
+The batch runner and packet checker accept single-split CSV lists through `read_manifest()`;
+the mixed membership table is rejected as a model input. Batch records save selection
+path/hash and role. Existing JSON manifests remain supported. No translation prompts,
+representation semantics or model-call procedure were changed for this input support.
+
+Composition changes produce separate plans; cross-plan holdout coordination is not
+automatic. Use one fixed validation/test plan within a model or training-size comparison.
+Silver generation consumes the chosen train/validation lists; no silver SR or training
+run was generated by this implementation. See [DATA_PREPARATION.md](DATA_PREPARATION.md)
+for flags, defaults, integer-rounding limits and file responsibilities.
+
+### Implemented code and folder cleanup
+
+Reusable preparation code, editable configuration and saved data are now separated:
+
+```text
+data_preparation/                 audit, XML reader, collection planning and export code
+  paths.py                       known historical-path resolution
+  outputs/xml_audit/              retained audit baseline
+  codex_luna_sectionizer/         Luna helpers, prompts, batches, snapshots and outputs
+configs/data_preparation/         editable preparation policies and settings
+scripts/                         PowerShell preparation launchers and other entry points
+data/
+  nl_packets/<dataset_id>/        created on export; packets, manifest, decisions and summary
+deprecated/                      retired finder, old pilots and manual development data
+```
+
+Executing dataset allocation and creating the peer silver SR collection remain later work. The NL
+collection needs one packet store and membership manifests; separate packet copies per
+split are unnecessary. Executable worker instructions stay with their sectionizer.
+
+`Source` and `read_source` were extracted into `data_preparation/xml_source.py`. New
+Luna builders freeze that reader; runtime 1.2 can also load older archives containing
+`reasoning_candidates.py` without live regex code. Shared packet verification remains
+in `spo_legal.packets`, using `data_preparation/paths.py` to locate moved historical
+snapshots and Luna artifacts while retaining old packet bytes.
+
+Named Luna batches, code ZIPs and shared snapshots moved together to the new workspace.
+Their contents are preserved, as are audit baseline contents. `batch.py` and `progress.py`
+remain separate. Coordinator revision 1.5 changes paths; the extraction guide is unchanged.
+The 11 unstarted `other_001` requests received new paths, with original requests and
+fingerprints saved in one batch-level ZIP. All completed requests and case artifacts,
+progress CSVs, metadata and original code archives retained their bytes.
+The retired finder work, timestamped Luna pilots, manual examples and development CSVs
+were moved to `deprecated/` as approved. Their original requests, reports, packets and
+source bytes were retained; manual manifests were updated to locate archived packets.
+Historical documents retain original path references; `deprecated/README.md` supplies
+the relocation map. Translation run evidence has not moved.
+
+The current milestone includes code separation, archived development material, audit-backed
+export metadata, seeded mixture selection, stratified splitting and training-list support.
+Next: choose the export review policy and actual selection/split settings before execution.
+No dataset acceptance, split allocation, new audit, export execution or model run was
+performed during implementation. Automated tests remain deferred at the user's request.
+
+## Step 2: Run records
+
+Data pools contain reusable research inputs and labels. Run records preserve how an
+execution produced its results: settings, requests, responses, intermediate outputs,
+corrections, failures, and usage. A result selected for a data pool links back to its
+generation run.
+
+### Organization by purpose
+
+The agreed high-level layout is:
+
+```text
+runs/
+├─ development/<experiment_id>/
+├─ silver_generation/<batch_id>/
+├─ training/<training_run_id>/
+└─ comparison/<experiment_id>/
+```
+
+| Category | Responsibility |
+| --- | --- |
+| Development | Prompt iterations, direct/staged trials, debugging, and exploratory runs. |
+| Silver generation | Executions producing candidate SR labels for NL train and validation packets. |
+| Training | Fine-tuning configuration, logs, metrics, and model/checkpoint references. |
+| Comparison | Formal experiment conditions, generated outputs, and their evaluation. |
+
+Sectionizer results keep their existing preparation output location described in
+Step 1. They do not need to be moved into this run layout.
+
+Silver generation retains its complete execution record under `runs/`. A separate
+selection/export step places chosen SR labels in the silver SR pool with references
+to their generation records. Exporting a label does not replace or relocate its run.
+
+### Comparison experiments
+
+Each comparison experiment records one shared packet list and the settings for each
+condition. The agreed target layout is:
+
+```text
+runs/comparison/<experiment_id>/
+├─ experiment.json
+├─ packets.json
+├─ summary.json
+└─ conditions/
+   ├─ large_model_direct/cases/<packet_id>/<run_id>/
+   ├─ small_model_base/cases/<packet_id>/<run_id>/
+   └─ small_model_finetuned/cases/<packet_id>/<run_id>/
+```
+
+These condition names are examples; the actual experimental comparisons remain open.
+The same held-out NL packets are supplied to every condition in a comparison.
+
+Development and silver-generation batches use the same experiment-level files and a
+direct `cases/<packet_id>/<run_id>/` subtree, without the condition level. Training
+records follow the training package's responsibilities in Step 6 rather than being
+forced into a translation-case layout.
+
+| Record | Responsibility |
+| --- | --- |
+| `experiment.json` | Effective settings after defaults and overrides are resolved, including the selected procedures, connections and generation settings. Exclude credential values. |
+| `packets.json` | Exact ordered input selection, packet/case IDs, packet fingerprints, source locations and declared dataset roles. Preserve selection provenance, including the supplied manifest fingerprint. |
+| `summary.json` | Progress, case/condition outcomes, links to individual runs, unstarted inputs and aggregate usage. |
+| `cases/<packet_id>/<run_id>/run.json` | The individual execution's effective settings, stage outcomes, artifact links, model identity and usage. |
+
+The experiment record provides shared settings; each case record must still identify
+its effective execution, including any stage-specific settings and the actual model
+reported by the adapter. An output destination does not determine dataset membership.
+Explicit reruns receive new run IDs and retain earlier attempts.
+
+### Individual executions and later evaluation
+
+Retain the existing progression from inputs through translation, corrections,
+verbalization, and final outputs. Only reached stages produce artifact folders:
+
+```text
+<run_id>/
+├─ run.json
+├─ failure.json                  when execution fails
+├─ 01_inputs/
+├─ 02_translation/
+├─ 03_corrections/               when enabled and attempted
+├─ 04_verbalization/             when requested and reached
+└─ 05_final/                     available accepted results
+```
+
+Within translation, the target is a consistent recorded-call structure for direct
+and staged procedures:
+
+```text
+02_translation/
+├─ input.json
+├─ 01_direct/                    direct method only
+│  └─ common call artifacts
+├─ 01_references/                staged method only
+│  ├─ common call artifacts
+│  └─ resolved.json / replacements.json
+├─ 02_decomposition/             staged method only
+│  ├─ common call artifacts
+│  └─ source_links.json / tree.json
+├─ 03_graph/                     staged method only
+│  ├─ common call artifacts
+│  └─ mappings.json
+├─ representation.json           assembled initial SR
+└─ validation.json               shared final-SR structural checks
+```
+
+Common call artifacts cover `input.json`, `system.txt`, `user.txt`, `request.json`,
+`response.txt`, `output.json`, `validation.json` and `metadata.json` where applicable.
+The raw response is retained even when it cannot be parsed; parsed output and checks
+appear only when reached. Step-specific derived artifacts distinguish model output
+from code-derived handoffs. Metadata retains effective generation settings, finish
+reason, timing, usage and failures. Partial responses and retry evidence must survive;
+the exact attempt sublayout remains to be settled during implementation.
+
+This is the target for new runs. The current direct call stores its files directly
+under `02_translation/`; the target introduces `01_direct/`. Current staged recording
+already has its three step directories. Review redundant inspection files such as
+the combined `prompt.txt` during implementation; its removal is not yet a decision.
+Do not generate per-run README files. Historical run contents and paths are preserved.
+
+Evaluation must be able to consume an already generated SR without repeating
+translation. Its results reference the original run and preserve that run's outputs.
+This permits later evaluation or comparison of evaluation procedures without paying
+for another translation.
+
+Statuses distinguish execution completion, structural acceptance, and semantic review.
+Successful execution or structurally accepted SR alone is not a quality finding.
+
+This section records the agreed target, updated on 28 October 2026. It does not claim
+that experiment routing or the new common direct-call layout is implemented. The
+current layout is documented in [../runs/README.md](../runs/README.md). No run migration,
+cleanup, training run or model call was performed by this documentation update.
+
+## Step 3: Scripts and reusable processing
+
+Scripts and CLI commands are entry points for research tasks. Reusable processing
+belongs in the relevant modules so that different commands can call the same
+capability. The existing `scripts/run_batch.py`, which delegates to `spo_legal.batch`,
+already follows this pattern.
+
+The required operations are:
+
+| Operation | Input | Output |
+| --- | --- | --- |
+| Export NL packets | Sectionizer results and filtering policy | Eligible NL packets and an inclusion/exclusion report. |
+| Assign splits | Packet collection and split settings | Recorded train/validation/test membership. |
+| Run translation | Packet list, translation system, and model settings | Translation run records. |
+| Prepare training data | Matching NL packets and silver SR | Training-ready examples. |
+| Run fine-tuning | Training examples and training configuration | Models/checkpoints, logs, and metrics. |
+| Run a comparison | Shared test packets and condition configurations | Runs for each condition. |
+| Evaluate saved results | Source packets and existing SR outputs | Evaluation records and comparison results. |
+
+These are responsibilities, not finalized script filenames. They may be exposed as
+separate scripts or CLI subcommands.
+
+Silver generation and formal comparison reuse the same translation runner, with
+different packet lists, settings, and output destinations. A comparison launcher
+iterates over condition configurations; the selected translation system owns the
+packet-to-SR procedure.
+
+Training-data preparation joins NL packets and silver SR by packet ID. A training
+framework may require combined NL/SR examples; these are derived training artifacts.
+The canonical NL packet pool and silver SR pool remain separate.
+
+The agreed responsibility boundaries are:
+
+- Data-preparation modules own filtering, export, and dataset splits.
+- `spo_legal` owns translation, model inference, reconstruction, and evaluation.
+- Training modules outside `spo_legal` own training-data formatting and fine-tuning.
+- `scripts/` supplies entry points that launch those capabilities.
+
+The preparation package and entry points described in Step 1 are now implemented with
+source inspection only. Names/interfaces for the remaining operations are still open.
+No training or comparison implementation was added by this preparation refactor.
+Automated tests remain deferred at the user's request.
+
+## Step 4: Documentation organization
+
+Keep `README.md` as the project entry point and `AGENTS.md` as contributor/agent
+instructions at the project root. Move project-level explanatory documents into
+`docs/` during the later refactor, updating their links and descriptions of behavior.
+This planning update has not moved those existing files.
+
+| Document role | Responsibility |
+| --- | --- |
+| README | Objective, getting started, and links to further reading. |
+| Experiment system plan | How data preparation, inference, training, and comparison fit together. |
+| Research plan | Objectives, research questions, phases, and experimental choices. |
+| SR guide | Representation semantics, constructs, and examples. |
+| Translation design | Packet-to-SR procedure and intermediate inputs/outputs. |
+| Codebase guide | Implementation locations and responsibility boundaries. |
+| Prompting guide | Active prompts, their inputs, and their relation to the design. |
+
+Review overlapping documents during the refactor. Keep translation design and
+realization separate only if they clearly explain method and implementation;
+otherwise merge overlapping material. Exact filenames and consolidation remain open.
+
+Executable prompt templates stay beside the code that loads them. Run reviews stay
+with run evidence. Component-specific instructions can remain with their component.
+The move to `docs/` applies to project-level explanatory documents.
+
+Documents distinguish implemented behavior, agreed design, and open decisions so that
+proposed capabilities are not presented as available functionality.
+
+## Step 5: Shared inference framework and model serving
+
+`spo_legal` provides the shared inference and experiment workflow. Configuration
+selects the translation procedure, model for each stage, generation settings, and
+requested operations. Model training remains outside this package.
+
+### Separate procedure, model communication, and serving
+
+```text
+Experiment configuration + selected packets
+  → shared execution
+  → translation / correction / reconstruction / evaluation
+  → model selected for the stage
+  → shared model interface
+      ├─ provider-specific adapter → external API
+      └─ chat-endpoint adapter → compatible model endpoint
+                                   ↑
+                             model serving
+```
+
+Each procedure builds its prompts and interprets its results. An adapter communicates
+with a provider or endpoint and returns a consistent completion record. Serving loads
+model weights, applies deployment settings, exposes an endpoint, and supervises the
+model process. Starting a server does not itself execute a translation experiment.
+
+The immediate chat-endpoint use is locally served small models. Its boundary is the
+supported request/response protocol, not model size: a compatible larger model or
+external endpoint can use the same adapter. Gemini is one provider-specific adapter;
+other APIs can have their own adapters without changing the translation procedure.
+Protocol compatibility does not imply identical generation controls or capabilities.
+
+### Configuration responsibilities
+
+| Configuration | Owns |
+| --- | --- |
+| Serving | Checkpoint or base-plus-LoRA identity, backend, precision, context capacity, memory settings, endpoint binding, and model-family templates/parsers. |
+| Experiment | Packet list, translation system, prompt style, stage models, thinking/sampling/output allowances, correction policy, and requested evaluation. |
+| Connection | Provider or endpoint address, served model name, credential reference, and request policy. |
+
+Editable configurations belong under project-level `configs/`; package code owns
+their loading and validation. Record effective settings and model/checkpoint identity
+with the run, excluding credentials. Unsupported controls need an explicit outcome
+rather than being silently ignored.
+
+The agreed configuration locations are:
+
+```text
+configs/
+├─ experiments/                  packet selection, procedures and stage settings
+├─ connections/                  provider/endpoint and credential references
+├─ serving/                      deployment settings owned by the serving work
+└─ data_preparation/             existing preparation policies
+```
+
+Experiments reference named connections. Resolve defaults and explicit overrides once,
+then preserve effective settings in the run record. Configuration files use JSON; the
+exact fields and override rules are part of the implementation work. Connection and
+serving settings remain separate so an experiment can use an already available remote
+endpoint without local process supervision. Generation controls belong to experiment
+settings, including per-stage overrides when supported.
+
+Allow different providers/models per stage. For example, translation and correction
+may use a served Qwen model while reconstruction uses Gemini. A staged translation
+system can later select models for its constituent steps as well.
+
+### Agreed package and file responsibilities
+
+```text
+spo_legal/
+├─ __main__.py                   CLI entry point
+├─ configuration.py              load, validate and resolve experiment settings
+├─ packets.py                    prepared-packet input boundary
+├─ execution/
+│  ├─ case.py                    coordinate one packet or supplied SR
+│  ├─ batch.py                   execute a packet list and aggregate outcomes
+│  ├─ comparison.py              later: execute experimental conditions
+│  ├─ calls.py                   select stage models and record generation
+│  ├─ recording.py               artifact writing and execution metadata
+│  ├─ layout.py                  deterministic output paths
+│  └─ usage.py                   aggregate adapter-normalized token counters
+├─ translation/
+│  ├─ contracts.py               method interface and execution services
+│  ├─ registry.py                select an implemented method
+│  ├─ direct/                    procedure, prompt compiler and examples
+│  └─ staged/                    procedure, stage checks, prompts and examples
+├─ correction/
+│  ├─ procedure.py               optional correction workflow
+│  └─ ...                        existing prompts and restricted-edit handling
+├─ reconstruction/
+│  ├─ procedure.py               reconstruct a supplied SR
+│  └─ ...                        prompt compiler and templates
+├─ representation/
+│  └─ schema.py                  SR parsing and structural validation
+├─ models/
+│  ├─ contracts.py               shared model requests and completion results
+│  ├─ runtime.py                 construct/select model connections
+│  └─ adapters/                  Gemini and later compatible-endpoint adapters
+├─ evaluation/                   later: assess saved results
+├─ serving/                      model acquisition, deployment and supervision
+└─ prompts/                      shared prompt-building utilities
+```
+
+This is an agreed target rather than the current filesystem. Add modules when their
+responsibilities are implemented; empty comparison/evaluation frameworks are not a
+prerequisite. Shared helpers move only where they have a clear owner. Keep errors and
+diagnostics with clear callers rather than creating a miscellaneous utility package.
+
+### Execution ownership and control flow
+
+The current `pipeline.py:execute()` combines option resolution, runtime construction,
+run recording, model calls, final-SR checks, the correction loop and reconstruction.
+The refactor separates these responsibilities while retaining the selected methods:
+
+| Owner | Responsibility |
+| --- | --- |
+| Case runner | Coordinate selected operations, final-SR structural acceptance and final results for one packet or supplied SR. |
+| Translation method | Choose and interpret its own steps. Staged owns reference, decomposition and graph handoffs and their dependency checks. |
+| Recorded model calls | Resolve the stage's model connection, prepare/execute its request and pass completion evidence to the recorder. |
+| Run recorder/layout | Write artifacts and execution status at deterministic locations. Do not interpret judicial meaning. |
+| Correction procedure | Own correction eligibility, bounded attempts, restricted-edit application and preservation checks, using shared calls and recording. |
+| Reconstruction procedure | Reconstruct a newly accepted or previously saved SR through the same model/recording boundary. |
+| Batch runner | Iterate the recorded input selection, retain unstarted cases and aggregate outcomes/usage under the selected failure policy. |
+
+A failed intermediate dependency stops that packet. Whether execution proceeds to the
+next packet is a separate batch policy. Initial staged execution keeps correction off;
+this refactor does not add intermediate correction, a judge or a direct fallback.
+
+Extract existing `artifacts.py` into `execution/layout.py`, `usage.py` into
+`execution/usage.py`, the reusable batch loop into `execution/batch.py`, and SR parsing
+and validation from `schema.py` into `representation/schema.py`. Update active imports
+and entry points together. Compatibility shims are warranted only for actual callers;
+preserved historical requests, code snapshots and run outputs are not rewritten.
+
+The current standalone small-model request runner can remain a diagnostic tool.
+Prepared-request export belongs with experiment execution, while checkpoint downloads
+and server start/stop belong with serving. Formal model comparisons should use the
+shared experiment route.
+
+### Integration work identified during source inspection
+
+The discussion baseline has a model-runtime interface and Gemini integration, but
+selects one provider per run. The shared model request exposes temperature and a
+configurable output-token ceiling (added for staged v0.4), while
+the Qwen profile separately combines serving and additional generation settings.
+The artifact helper now includes the three initial staged translation steps
+(references, decomposition, and graph). Additional procedures will need explicit
+recording support rather than assuming arbitrary stage names already work.
+
+The initial integration milestone is running the existing direct procedure through
+either Gemini or the served Qwen endpoint using the normal runner. This requires
+the endpoint adapter, suitable generation/request settings, and consistent recording.
+Subsequent work extends per-stage selection and reorganizes modules incrementally.
+
+The current Qwen client assumes an authenticated loopback server and same-host
+supervision records. A general endpoint adapter must separate HTTP completion from
+local process supervision. Experiments may execute on the serving host or use an
+explicitly configured connection such as a tunnel. Live endpoint readiness was not
+verified during this design discussion.
+
+Fine-tuning exports a checkpoint, or a base-model-plus-adapter reference, that serving
+can load. It then becomes available to the same inference and comparison workflow.
+Training and serving dependencies should not be required just to call an external API.
+
+No inference-framework refactor, deployment, or model call has been performed as part
+of this design discussion. The preparation-only refactor is recorded in Step 1.
+
+### Implementation sequence agreed on 28 October 2026
+
+The structure is sufficiently defined to start incremental implementation. Detailed
+configuration fields and call/attempt recording are finalized with the corresponding
+implementation item rather than requiring a second broad architecture discussion.
+
+1. Extract shared execution and recording, including layout and usage ownership;
+   separate the existing correction and reconstruction procedures and update active
+   callers. Preserve the selected translation methods and their prompt semantics.
+2. Introduce experiment/connection configuration and effective-setting resolution,
+   then connect the agreed new-run layout and stage-specific model selection. Record
+   input provenance and declared dataset roles rather than inferring them from paths.
+3. Complete the shared model-interface handoff for the separate SLM integration:
+   configurable connections, supported generation controls, completion/partial-output
+   evidence and model identity. That work owns the endpoint adapter and serving moves.
+4. Add silver-generation orchestration/export, condition comparisons and saved-result
+   evaluation as separately scoped workflows over this foundation. Training remains
+   outside `spo_legal` and deferred under Step 6.
+
+Each approved implementation item includes relevant documentation updates and a short
+explanation of changed files. This documentation update authorizes no code refactor,
+automated tests, serving changes or paid model runs. Tests and live verification remain
+separately requested operations. The next concrete item is shared execution extraction.
+
+### Small-model integration handoff (27 October 2026)
+
+The overall package structure above is agreed as sufficient for this work. The
+end-to-end translation/execution refactor comes first; the small-model integration
+will follow its resulting interfaces. This handoff supplies constraints and retained
+evidence for that refactor, without authorizing an inference refactor or another run.
+
+The intended operation remains two explicit actions: start a model server from a
+serving configuration, then run an experiment against its configured endpoint.
+Direct/staged translation, zero/few-shot prompting, and original/fine-tuned weights
+use the same experiment route. Changing the translation procedure need not restart
+the server. Changing a checkpoint uses the serving workflow; a LoRA deployment records
+both the base checkpoint and adapter identity.
+
+#### Existing code to reuse
+
+| Current location under `spo_legal/` | Responsibility in the proposed framework |
+| --- | --- |
+| `models/contracts.py`, `models/adapters/gemini/` | Shared requests/results and the existing external-provider implementation. |
+| `small_lm/inference/server.py`, `environment.py`, `resources.py` | Serving: private environment, launch, supervision, resource measurements, and owned-process shutdown. |
+| `small_lm/inference/download.py`, `small_lm/download_models.py`, `small_lm/checkpoints.json` | Serving: checkpoint acquisition and pinned download inventories. |
+| `small_lm/inference/client.py` | Reusable streaming/response handling; separate endpoint communication from its current local-supervisor assumptions. |
+| `small_lm/inference/runner.py`, `small_lm/prepare_requests.py` | Diagnostic request execution and prompt export; formal experiments use shared execution. |
+| `small_lm/inference/records.py` | Existing atomic writes, locks, and process identities; retain clear ownership when extracting shared helpers. |
+
+The component guide at
+[`small_lm/inference/README.md`](../spo_legal/small_lm/inference/README.md)
+documents the current commands and records. These paths describe the implementation
+before the planned moves; they are not a required final layout. The earlier Kaggle
+pilot and saved outputs remain historical evidence, not a second formal experiment
+framework.
+
+#### Interfaces the refactor should leave available
+
+The model-request interface still needs explicit thinking-mode controls and supported
+sampling options. Output allowance is now a neutral request field; request deadlines
+remain a run-level setting.
+Resolve defaults once and retain the effective request settings. Unsupported options
+must be rejected or explicitly reported. Keep provider/model-specific limits scoped
+to that connection rather than applying the current Gemini timeout policy globally.
+
+The endpoint adapter accepts a configured address, served model name, and credential
+reference. It must be usable independently of local PID files and supervisor identity
+checks. Those checks still belong to serving and remain required for stopping owned
+processes. The current client also uses vLLM `/metrics` and `/tokenize`; these are
+backend-specific capabilities, not requirements to impose on every compatible chat
+endpoint. Record token accounting and any unavailable capabilities explicitly.
+
+Each completion preserves final content, returned reasoning separately when available,
+finish reason, usage, timing, and failures. Length-limited or interrupted output remains
+distinct from normal generation completion, SR structural acceptance, and semantic
+review. Preserve incremental output and explicit retry/resume behavior when connecting
+the engine to shared recording. An experiment should reference the exact serving launch
+and checkpoint identity, not identify its weights solely by a port or mutable alias.
+
+Serving retains its own lifecycle/resource logs; case requests and research outputs
+belong to the shared run layout. Reuse the existing guards, private credentials, and
+process ownership checks. Resource polling is best-effort protection on a shared host,
+not a memory reservation or hard isolation guarantee. External-API execution must not
+require installing GPU-serving packages.
+
+#### Model scope and model-specific support
+
+The initial comparison shortlist uses the original BF16 instruction/post-trained
+checkpoints:
+
+- `Qwen/Qwen3.5-4B`
+- `Qwen/Qwen3.5-9B`
+- `google/gemma-4-E4B-it`
+- `aisingapore/Gemma-SEA-LION-v4.5-E2B-IT` (original weights, not its GGUF variant)
+
+The existing queue manifest pins the three additional checkpoints. Acquisition is
+separate from serving compatibility; this handoff does not assert that those models
+have finished downloading or have run successfully. Gemma E2B's original parent model
+is optional if a matched comparison of SEA-LION adaptation is later selected.
+
+The current server is a Qwen-specific vLLM implementation: it permits only Qwen 3.5
+4B/9B, requires BF16, and hardcodes the `qwen3` reasoning parser. Model-family template,
+parser, and launch handling must be explicit before adding Gemma/SEA-LION. Backend,
+environment, precision, cache/context, device, and host paths remain serving settings;
+per-request thinking/sampling/output choices remain experiment settings. Begin with
+the required models and backend; additional backends are extensions of this boundary.
+
+#### Retained Qwen 4B pilot evidence
+
+On 26 October, the original Qwen 4B checkpoint completed loading and generated the five
+development-case responses on the Spark. The request batch is retained on that host
+under `spo_legal/small_lm/inference/work/requests/development-five-few-shot/`; its server
+records are under `work/servers/qwen-third/`. These are host-local pilot records, not
+files assumed present in every checkout. Preserve them when changing the active code.
+
+This was the prepared-message route, using thinking enabled, a 32,768-token context,
+and an 8,192-token generation allowance. Shared correction and verbalization were not
+run. Read-only inspection afterward applied the existing SR validator:
+
+| Case | Generation outcome | Saved-output inspection |
+| --- | --- | --- |
+| Bondowoso | Length limit | Truncated JSON. |
+| Wonosari | Normal stop | One undeclared reference; source review also found meaning loss. |
+| Sukoharjo | Normal stop | Malformed triples, duplicate IDs, and undeclared references. |
+| Bale Bandung | Length limit | Truncated JSON. |
+| Sidoarjo | Normal stop | Four undeclared references; source review found a reversed search-performer role. |
+
+The batch took about 80 minutes with no recorded request transport failures. About
+78% of generated tokens were reasoning; Bale Bandung used 7,568 of 8,192 tokens for
+reasoning, leaving 624 for final content. All prompts plus generated outputs fit the
+configured context. Output truncation and representation errors are therefore separate
+issues; increasing the allowance alone does not establish translation correctness.
+
+A 131,072-token context and 32,768-token output allowance were discussed as a possible
+later configuration, not applied or verified. Context/cache feasibility and a suitable
+request deadline must be checked together before choosing it. The next integration
+milestone remains an existing translation procedure calling Qwen through the normal
+runner, with the same recording and validation boundaries used for other models.
+
+## Step 6: Training boundary; training task deferred
+
+Training lives in a sibling package outside `spo_legal`, tentatively named `training/`.
+It owns training-data formatting, model training, validation during training, and
+checkpoint export. It may reuse packet readers, SR validation, and prompt utilities
+where appropriate. Inference through a served endpoint remains a separate operation
+from the model forward/backward passes used to update weights.
+
+```text
+NL train/validation packets + corresponding silver SR
+  → prepare training examples
+  → fine-tune
+  → checkpoint or base-model-plus-LoRA reference
+  → model serving
+  → normal spo_legal inference
+  → comparison on the shared held-out NL test packets
+```
+
+Join NL and SR by packet ID and record the exact input versions. Combined examples
+required by a training framework are derived training artifacts; the canonical NL
+and silver SR pools remain separate.
+
+Training records belong under `runs/training/<run_id>/` and identify dataset
+membership, configuration, metrics, and checkpoint locations. The resulting model
+uses the same inference workflow as the original model when compared.
+
+The training task remains explicitly deferred. Packet-to-final-SR training can use
+final silver SR labels; training a decomposition or referent-resolution stage would
+also require its corresponding intermediate targets. The staged system's saved
+outputs can support later exploration, but no stage-training experiment has been
+selected. Training framework, hyperparameters, and exact package/file names are also
+open. No training implementation or execution is authorized by this plan.
+

@@ -4,7 +4,7 @@ Read [SYMBOLIC_REPRESENTATION.md](SYMBOLIC_REPRESENTATION.md) for the general ta
 This document explains the implemented prompting mechanism, section organization,
 and the boundary between instructions and evaluated model behavior.
 
-## Staged v0.1
+## Staged prompts
 
 `--translation-system staged` selects three initial calls with separate response
 contracts, templates, versions/hashes, requests/responses and usage. The first authorized
@@ -14,7 +14,7 @@ unexercised; no fixes, reruns, tests or reconstruction were performed.
 
 | Template under `translation/staged/prompt_templates/` | Responsibility |
 | --- | --- |
-| `references.md` | Shared referents, coreference/nya and exact anchored substitutions; code saves complete resolved passages |
+| `references.md` | Shared referents and complete reference-annotated passages; code verifies the copied text and renders resolved passages |
 | `decomposition.md` | Exact fragments, parent links, qualifications/scope, supported omitted arguments and shared occurrences |
 | `graph.md` | Consume decomposition, choose direct/event/claim SPOs, preserve identities and map units to graph records |
 
@@ -24,10 +24,82 @@ the compiler derives each later example's input from earlier outputs. Zero-shot 
 those demonstrations. Corrected development-case answers are not supplied.
 
 The first model sees clearly labelled context/passages with exact text and IDs. Code
-applies replacements, preserving all characters outside the selected edit spans. The
-second model sees original and resolved text with shared referents. The graph model
-receives the actual decomposition, established objects and original text for inspection.
+strips reference tags to require exact equality with the source, then renders all
+references in one pass. Annotated multiword mentions identify their own location;
+form="suffix" marks just an attached nya/-nya and inserts a separating space on rendering.
+The model does not generate word numbers, character offsets or occurrence lists. The
+second model now sees only resolved text/context with shared referents. The graph model
+receives only the actual decomposition and established objects. Original text is retained
+outside downstream requests for inspection. All three stage prompts are now v0.4. Reference
+response contract v2 uses objects/passages, with optional context and issues; tags must
+not nest and ordinary mentions cannot cut words. Exact copying does not prove correct
+antecedents or mention boundaries. The [later annotation run](runs/development/20261027-annot2/review.md)
+received three normal responses (28,597 tokens), all rejected at references: nested
+tags, an inserted comma and a deleted word. Local path recovery is recorded separately;
+no paid response was repeated. No code/prompt fixes or automated tests were performed.
+Both that attempt and the prior v0.1 run left decomposition/graph unexercised.
 Reported source links/mappings and structural checks do not prove semantic fidelity.
+
+### Prepared article and element scope (v0.4)
+
+The first input now includes the packet's prepared `analyses` membership. The compiler
+displays article/charge analyses and fixed element sections around the unchanged passage
+text. Context is still separate. Code carries the index through reference rendering;
+the model returns only objects and annotated passages, not a replacement hierarchy.
+Decomposition receives that same structure around resolved text and must use the supplied
+section IDs, container headings and passage membership exactly. Structural checks reject
+merging sections, changing their order/headings, or moving a unit into another section.
+Graph input contains the index and checked decomposition, without original source text.
+
+Article-level target text outside element blocks stays in ordered shared-text sections.
+Multiple jointly examined provisions and combined elements remain together as prepared.
+Container headings retain article/charge context; neutral shared-text labels are metadata,
+not source quotations. The final SR schema remains v0.2, with these sections and one
+shared case-wide object dictionary. Structural scope does not prove correct antecedents.
+
+The two fictional chains now include prepared scope. The second demonstrates `unsur ini`
+resolving to different element objects across Ad 2 and Ad 3 while reusing the same camera,
+owner and court. Reference/decomposition/graph response shapes are unchanged. Older
+packets without an index must be explicitly prepared; the staged system does not guess
+boundaries. See [six structured development inputs](data/development/staged/README.md).
+
+Staged calls default to 24,576 maximum output tokens, configurable with
+`--max-output-tokens`; direct and standalone verbalization retain 8,192 by default.
+The shared request carries this neutral setting into Gemini's `maxOutputTokens`, and
+run/batch settings record it. V0.4 received source inspection only: no tests, fixture
+execution, prompt-compilation checks or model calls. The latest execution evidence is
+the [v0.3 three-case run](runs/development/20261027-a3/review.md): one complete staged SR
+with semantic problems, one reference rejection and one decomposition token cutoff.
+Correction remains disabled by default; no intermediate repair was added.
+
+### Reference prompt revision after the annotation run
+
+V0.3 makes the exact marked span the basis for selecting an antecedent. In
+`buahnya`, the whole phrase can denote fruit while `nya` refers to its tree;
+`buah<ref id="o_pohon" form="suffix">nya</ref>` preserves that distinction. Relational
+heads such as `nenek`, `pemilik`, `penasehat hukum` and `kata kata` stay in the passage
+when the embedded reference is annotated. The prompt asks for safe flat substitutions,
+not exhaustive nested mention markup. Uncertain identities remain unmarked with an issue;
+conflicting identifying details must not be merged into a slash-separated label.
+
+The two fictional chains now demonstrate these decisions, standalone `nya`, and exact
+copying of an unpunctuated judicial-style passage. Their decomposition and graph outputs
+retain the same relationships through the later handoffs. All three prompt versions
+advance because the shared examples changed; only the reference instruction template
+changed in this revision. Response contracts, validators, call boundaries, token limits,
+and correction controls are unchanged. This revision has received source inspection
+only: no automated tests, prompt-compilation checks, or model calls.
+
+The distinction between a clitic and its host is supported by the Indonesian system in
+[Artari et al. (2021), section 3.7](https://aclanthology.org/2021.ranlp-1.10/), which excludes
+the host phrase from antecedent candidates for its clitic. Annotation conventions vary:
+[ezCoref (2023)](https://aclanthology.org/2023.findings-eacl.24/) discusses possessive and
+containing noun-phrase mentions. Flat annotations here are a substitution-contract choice,
+not a claim that nested mentions are linguistically invalid. These papers motivate the
+distinction; they do not establish the correctness of this prompt. Exact copying remains
+a separate model requirement checked by code. [Gan et al. (2025)](https://aclanthology.org/2025.sigdial-1.25/)
+address regeneration/alignment errors with a different controlled generation procedure;
+that procedure is not implemented here.
 
 Staged defaults to no correction. Explicit `--correction` enables existing final-SR
 reference repair only; intermediate-stage repair is not implemented. Batch stopping is
@@ -215,7 +287,7 @@ bytes. The subsequent v0.9 revision changes both resources and records new examp
 and hashes; historical requests retain their original content. Correction and reconstruction
 own their compilers and templates under `correction/` and `reconstruction/`. Shared
 `prompts/common.py` owns only reusable prompt records, loading and formatting helpers.
-The loader does not discover examples in `data/examples` or read the corrected five-case drafts,
+The loader does not discover examples in `deprecated/data/examples` or read the corrected five-case drafts,
 their manifest, review notes or saved model answers. `translator_input()` independently
 projects the current packet to passage/context IDs and text; reference annotations
 attached to packet metadata are excluded in both prompt styles.
@@ -233,7 +305,8 @@ enter `systemInstruction` and data enter a user message. Schema mode requests th
 core schema; explicit JSON mode requests JSON without that schema. The local validator
 still checks references and graph constraints afterward.
 
-Temperature defaults to 1.0, the output-token limit is 8,192, and each request records
+Temperature defaults to 1.0. The configurable output-token ceiling defaults to 24,576
+for staged runs and 8,192 for direct or standalone verbalization; each request records
 its actual settings. These are implementation settings, not evidence of optimal translation.
 There is no silent output-mode or model fallback. Saved request bytes are the bytes sent.
 
@@ -287,7 +360,7 @@ phone label is not sufficient to supply that missing participant. Previously sav
 statement-based action links remain readable without completing their missing content.
 
 Five substantive inputs are prepared manually in
-[data/selection_manifest_substantive.json](data/selection_manifest_substantive.json).
+[deprecated/data/selection_manifest_substantive.json](deprecated/data/selection_manifest_substantive.json).
 The active baseline uses one joint translation call per judgment and returns the v0.2
 section-based core. Translator v0.7 was exercised in the retained 2026-10-20 five-case
 run; v0.8 was exercised in the linked seven-case translation-only batch, which retained
@@ -299,7 +372,7 @@ normalization and corpus-level section discovery are deferred.
 ## What changes after a development run
 
 Compare source → SPO first, then SPO → prose. The
-[corrected five-case review](data/examples/reviewed_five_case_v02/review.md) records the
+[corrected five-case review](deprecated/data/examples/reviewed_five_case_v02/review.md) records the
 source-linked observations behind this revision. Those drafts remain review references,
 not runtime answers or independent gold labels.
 
