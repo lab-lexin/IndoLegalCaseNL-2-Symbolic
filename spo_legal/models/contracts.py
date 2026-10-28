@@ -10,6 +10,7 @@ from ..errors import InputError
 
 DEFAULT_REQUEST_TIMEOUT = 90
 DEFAULT_TEMPERATURE = 1.0
+DEFAULT_MAX_OUTPUT_TOKENS = 8192
 MAX_REQUEST_TIMEOUT = 120
 MAX_ATTEMPTS = 2
 
@@ -24,6 +25,12 @@ def validate_temperature(value: float) -> None:
         raise InputError("invalid_temperature")
 
 
+def validate_max_output_tokens(value: int) -> None:
+    """Check the shared setting; individual providers enforce model-specific limits."""
+    if type(value) is not int or value <= 0:
+        raise InputError("invalid_max_output_tokens")
+
+
 @dataclass(frozen=True)
 class ModelRequest:
     """Instructions and output requirements before provider-specific serialization."""
@@ -34,6 +41,7 @@ class ModelRequest:
     temperature: float = DEFAULT_TEMPERATURE
     schema_version: str | None = None
     response_schema: dict[str, Any] | None = None
+    max_output_tokens: int = DEFAULT_MAX_OUTPUT_TOKENS
 
 
 @dataclass(frozen=True)

@@ -13,7 +13,7 @@ Artifact layout v3 adds staged translation subdirectories without moving older o
     input.json / system.txt / user.txt / prompt.txt / request.json
     response.txt / output.json / validation.json / metadata.json
     resolved.json           shared objects and complete resolved passages/context
-    replacements.json       exact original-coordinate substitutions
+    replacements.json       code-derived reference spans in original/resolved text
   02_decomposition/
     input.json / system.txt / user.txt / prompt.txt / request.json
     response.txt / output.json / validation.json / metadata.json
@@ -39,6 +39,13 @@ resolved handoff, decomposition, graph or final SR. Three normal requests used 3
 tokens. The review compares the retained direct baselines and records overlaps,
 nonexistent occurrences, substring anchoring and meaning risks. No fixes, reruns,
 automated tests, correction, reconstruction or independent judge were performed.
+
+The latest [staged v0.3 run](development/20261027-a3/review.md) completed Bale Bandung
+structurally, rejected Bondowoso's changed source, and reached the output limit in
+Sleman's decomposition. Six calls used 63,928 reported tokens; source review found
+semantic errors in the accepted SR. V0.4 now carries fixed article/element membership
+and defaults to a configurable 24,576-token ceiling, but has not been run. Its structured
+development manifest is at `data/development/staged/manifest.json` in the project root.
 
 The latest [direct v0.10 source review](development/20261026-direct-v010-five-case/review.md)
 records four structural completions and Bale Bandung's correction-created cycle.

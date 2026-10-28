@@ -11,11 +11,13 @@ from urllib.request import Request, urlopen
 from ....errors import InputError
 from ....schema import LEGACY_SCHEMA_VERSION, provider_schema
 from ...contracts import (
+    DEFAULT_MAX_OUTPUT_TOKENS,
     DEFAULT_REQUEST_TIMEOUT,
     DEFAULT_TEMPERATURE,
     MAX_ATTEMPTS,
     Completion,
     CompletionFailure,
+    validate_max_output_tokens,
     validate_request_timeout,
     validate_temperature,
 )
@@ -46,10 +48,15 @@ def generation_config(
     temperature: float = DEFAULT_TEMPERATURE,
     schema_version: str = LEGACY_SCHEMA_VERSION,
     response_schema: dict[str, Any] | None = None,
+    max_output_tokens: int = DEFAULT_MAX_OUTPUT_TOKENS,
 ) -> dict[str, Any]:
     """Select schema/legacy JSON/text explicitly; never downgrade after failure."""
     validate_temperature(temperature)
-    config: dict[str, Any] = {"temperature": temperature, "maxOutputTokens": 8192}
+    validate_max_output_tokens(max_output_tokens)
+    config: dict[str, Any] = {
+        "temperature": temperature,
+        "maxOutputTokens": max_output_tokens,
+    }
     if output_mode == "schema":
         config["responseFormat"] = {
             "text": {
@@ -74,6 +81,7 @@ def build_request(
     temperature: float = DEFAULT_TEMPERATURE,
     schema_version: str = LEGACY_SCHEMA_VERSION,
     response_schema: dict[str, Any] | None = None,
+    max_output_tokens: int = DEFAULT_MAX_OUTPUT_TOKENS,
 ) -> dict[str, Any]:
     """Build the credential-free body once, for both artifact storage and execution."""
     return {
@@ -84,6 +92,7 @@ def build_request(
             temperature=temperature,
             schema_version=schema_version,
             response_schema=response_schema,
+            max_output_tokens=max_output_tokens,
         ),
     }
 

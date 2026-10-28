@@ -116,6 +116,12 @@ def main(argv: list[str] | None = None) -> int:
             default=Path("runs/development"),
             help="Experiment directory for a new timestamped run; default runs/development",
         )
+        command.add_argument(
+            "--max-output-tokens",
+            type=int,
+            default=None,
+            help="Output ceiling per call; defaults: staged 24576, other modes 8192",
+        )
     for command in (runner, verbalizer):
         command.add_argument("--verbalizer-model")
     args = parser.parse_args(argv)
@@ -157,6 +163,7 @@ def main(argv: list[str] | None = None) -> int:
             prompt_style=getattr(args, "prompt_style", "few-shot"),
             output_mode=getattr(args, "output_mode", "schema"),
             temperature=args.temperature,
+            max_output_tokens=args.max_output_tokens,
             reference_corrections=getattr(args, "reference_corrections", 0),
             enable_correction=getattr(args, "enable_correction", None),
             translation_system=getattr(args, "translation_system", "direct"),

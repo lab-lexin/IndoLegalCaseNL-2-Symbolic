@@ -27,6 +27,7 @@ from .correction.prompts import (
 from .diagnostics import failure_hint
 from .errors import InputError
 from .models.contracts import (
+    DEFAULT_MAX_OUTPUT_TOKENS,
     DEFAULT_REQUEST_TIMEOUT,
     DEFAULT_TEMPERATURE,
     MAX_ATTEMPTS,
@@ -34,6 +35,7 @@ from .models.contracts import (
     ModelRequest,
     ModelRuntime,
     PreparedRequest,
+    validate_max_output_tokens,
     validate_request_timeout,
     validate_temperature,
 )
@@ -184,6 +186,7 @@ def execute(
     prompt_style: str = "few-shot",
     output_mode: str = "schema",
     temperature: float = DEFAULT_TEMPERATURE,
+    max_output_tokens: int | None = None,
     reference_corrections: int | None = None,
     enable_correction: bool | None = None,
     translation_system: str = "direct",
@@ -202,6 +205,11 @@ def execute(
     if output_mode not in ("schema", "json"):
         raise InputError("invalid_output_mode")
     system = None if verbalize_only else get_translation_system(translation_system)
+    if max_output_tokens is None:
+        max_output_tokens = getattr(
+            system, "default_max_output_tokens", DEFAULT_MAX_OUTPUT_TOKENS
+        )
+    validate_max_output_tokens(max_output_tokens)
     if provider == "fixture" and system is not None and system.name == "staged":
         raise InputError("staged_fixture_not_supported")
     if model_runtime is not None:
@@ -262,6 +270,7 @@ def execute(
                 }
             ),
             "temperature": temperature,
+            "max_output_tokens": max_output_tokens,
         },
         "translator_options": None
         if verbalize_only
@@ -309,6 +318,7 @@ def execute(
                     temperature=temperature,
                     schema_version=prompt.schema_version,
                     response_schema=prompt.response_schema,
+                    max_output_tokens=max_output_tokens,
                 )
             )
             if runtime is not None

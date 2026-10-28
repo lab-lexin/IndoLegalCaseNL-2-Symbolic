@@ -63,6 +63,7 @@ class GeminiRuntime:
             temperature=request.temperature,
             schema_version=request.schema_version or LEGACY_SCHEMA_VERSION,
             response_schema=request.response_schema,
+            max_output_tokens=request.max_output_tokens,
         )
         return PreparedRequest(body, encode_request(body), body["generationConfig"])
 

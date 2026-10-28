@@ -8,7 +8,12 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from .correction.prompts import REFERENCE_CORRECTION_PROMPT_VERSION
-from .models.contracts import DEFAULT_TEMPERATURE, validate_temperature
+from .models.contracts import (
+    DEFAULT_MAX_OUTPUT_TOKENS,
+    DEFAULT_TEMPERATURE,
+    validate_max_output_tokens,
+    validate_temperature,
+)
 from .models.runtime import MODEL_PROVIDERS
 from .packets import check_manifest
 from .pipeline import execute, write_json
@@ -42,6 +47,12 @@ def main(argv: list[str] | None = None) -> int:
     )
     parser.add_argument("--temperature", type=float, default=DEFAULT_TEMPERATURE)
     parser.add_argument(
+        "--max-output-tokens",
+        type=int,
+        default=None,
+        help="Output ceiling per call; defaults: staged 24576, direct 8192",
+    )
+    parser.add_argument(
         "--prompt-style", choices=("zero-shot", "few-shot"), default="few-shot"
     )
     parser.add_argument(
@@ -64,6 +75,12 @@ def main(argv: list[str] | None = None) -> int:
 
     try:
         system = get_translation_system(args.translation_system)
+        max_output_tokens = args.max_output_tokens
+        if max_output_tokens is None:
+            max_output_tokens = getattr(
+                system, "default_max_output_tokens", DEFAULT_MAX_OUTPUT_TOKENS
+            )
+        validate_max_output_tokens(max_output_tokens)
         repairs = correction_limit(
             args.translation_system, args.reference_corrections, args.enable_correction
         )
@@ -97,6 +114,7 @@ def main(argv: list[str] | None = None) -> int:
                 if args.translation_only
                 else args.verbalizer_model,
                 "temperature": args.temperature,
+                "max_output_tokens": max_output_tokens,
                 "translator_prompt": system.prompt_versions.get("translator"),
                 "translation_prompt_versions": system.prompt_versions,
                 "reference_correction_prompt": REFERENCE_CORRECTION_PROMPT_VERSION,
@@ -126,6 +144,7 @@ def main(argv: list[str] | None = None) -> int:
                 translator_model=args.translator_model,
                 verbalizer_model=args.verbalizer_model,
                 temperature=args.temperature,
+                max_output_tokens=max_output_tokens,
                 prompt_style=args.prompt_style,
                 reference_corrections=repairs,
                 translation_only=args.translation_only,

@@ -22,6 +22,8 @@ def failure_hint(category: str) -> str:
         "missing_model_runtime": "Supply a configured model runtime or select an installed provider adapter.",
         "incompatible_run_modes": "Choose translation-only or standalone verbalization; these modes cannot be combined. Use run for translation followed by reconstruction.",
         "invalid_temperature": "Use a finite --temperature value from 0 to 2; the default is 1.0.",
+        "invalid_max_output_tokens": "Use a positive integer for --max-output-tokens within the selected model's output limit.",
+        "missing_analysis_structure": "Staged translation requires prepared article/element membership in packet.analyses. Use a structured packet; the development manifest is data/development/staged/manifest.json.",
         "invalid_reference_corrections": "Use --reference-corrections 0 to disable correction, 1 for one attempt, or 2 for at most two attempts (default).",
         "invalid_reference_edits": "The proposed repair has invalid fields or exceeds the permitted edit scope. Inspect 03_corrections/<attempt>/edits_validation.json and the raw response; no candidate was accepted.",
         "invalid_reference_edits_json": "The correction response could not be parsed as JSON edits. Inspect its response.txt and edits_validation.json; reconstruction did not run.",
