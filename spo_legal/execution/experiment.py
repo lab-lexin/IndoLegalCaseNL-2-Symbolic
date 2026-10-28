@@ -1,0 +1,74 @@
+"""Launch a configured translation experiment against an existing model service."""
+
+from __future__ import annotations
+
+import argparse
+import json
+from collections.abc import Callable
+from pathlib import Path
+from typing import Any
+
+from ..diagnostics import failure_hint
+from ..errors import InputError
+from .batch import BatchResult, execute_batch
+from .configuration import PROJECT_ROOT, resolve_experiment
+
+
+def execute_experiment(
+    config_file: Path,
+    *,
+    project_root: Path = PROJECT_ROOT,
+    env_file: Path | None = None,
+    progress: Callable[[dict[str, Any]], None] | None = None,
+) -> BatchResult:
+    """Resolve settings once and reuse batch/case execution and artifact recording."""
+    experiment = resolve_experiment(
+        config_file, project_root=project_root, env_file=env_file
+    )
+    if experiment.output_dir.exists():
+        raise InputError("experiment_output_exists")
+    return execute_batch(
+        **experiment.batch_options,
+        output_dir=experiment.output_dir,
+        model_runtime=experiment.runtime,
+        experiment_record=experiment.record,
+        progress=progress,
+    )
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--config", type=Path, required=True)
+    parser.add_argument("--project-root", type=Path, default=PROJECT_ROOT)
+    parser.add_argument("--env-file", type=Path)
+    args = parser.parse_args(argv)
+
+    def report(event: dict[str, Any]) -> None:
+        print(json.dumps(event, ensure_ascii=True), flush=True)
+
+    try:
+        result = execute_experiment(
+            args.config,
+            project_root=args.project_root,
+            env_file=args.env_file,
+            progress=report,
+        )
+        print(
+            json.dumps({"status": result.status, "output_dir": str(result.output_dir)})
+        )
+        return result.exit_code
+    except KeyboardInterrupt:
+        print(json.dumps({"status": "interrupted"}))
+        return 130
+    except (InputError, OSError) as error:
+        category = str(error) if isinstance(error, InputError) else "experiment_io_failure"
+        print(
+            json.dumps(
+                {"status": "failed", "category": category, "hint": failure_hint(category)}
+            )
+        )
+        return 2
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

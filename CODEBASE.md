@@ -17,6 +17,14 @@ CLI / scripts/run_batch.py
   → reconstruction.procedure            optional source-free reconstruction
 ```
 
+Configured experiments enter through `scripts/run_experiment.py` or
+`python -m spo_legal.execution.experiment`. `execution/configuration.py` resolves
+project-relative settings and constructs the existing adapter without reading
+credentials or making requests. `execution/experiment.py` passes that resolved runtime
+and its settings to `execute_batch()`. Configured runs additionally save `experiment.json`
+and `packets.json`, with cases under `cases/<packet_id>/<run_id>/`. Server lifecycle
+remains independently owned by `serving/`. This increment has source inspection only.
+
 Start with `execution/case.py` to follow one run, then `calls.py` for the model boundary
 and `recording.py`/`layout.py` for saved evidence. `execute_batch()` is a Python API;
 `execution.batch.main()` only parses flags and prints progress. The batch API accepts
@@ -26,9 +34,9 @@ It preserves JSON/CSV manifest handling, selection provenance and unstarted pack
 The extraction retains layout v3, CLI flags and prompt versions. The follow-up root
 cleanup removes `pipeline.py`, `batch.py`, `artifacts.py` and `usage.py` after updating
 active callers. Import execution capabilities from `execution/` directly.
-Experiment configuration files, per-stage provider routing and the revised experiment/
-condition/direct-call output layout remain the next work. SR parsing and structural
-validation live in `representation/schema.py`. No tests, compilation,
+Experiment configuration and the single-condition case hierarchy are now implemented.
+Per-stage provider routing, comparison conditions and the revised direct-call output
+layout remain future work. SR parsing and structural validation live in `representation/schema.py`. No tests, compilation,
 fixture runs or model calls were performed for this extraction; review was source-only.
 
 Afterward, the explicitly authorized [Bale Bandung direct/staged verification](runs/development/20261028-r1/review.md)
@@ -47,7 +55,7 @@ their ordinary stage directory and return final content to the same translation,
 validation, correction and reconstruction procedures. `serving/` owns installation,
 downloads, launch, monitoring and owned-process shutdown. Separate component configs
 live in `configs/serving/`, `configs/connections/` and `configs/generation/`; the global
-experiment resolver/per-stage provider routing remain pending. See the
+experiment resolver is described above; per-stage provider routing remains pending. See the
 [serving guide](spo_legal/serving/README.md). This increment has static verification
 only; the retained Spark pilot used the earlier diagnostic route.
 

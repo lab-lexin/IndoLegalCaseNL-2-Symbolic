@@ -601,9 +601,10 @@ system can later select models for its constituent steps as well.
 ```text
 spo_legal/
 ├─ __main__.py                   CLI entry point
-├─ configuration.py              load, validate and resolve experiment settings
 ├─ packets.py                    prepared-packet input boundary
 ├─ execution/
+│  ├─ configuration.py           load, validate and resolve experiment settings
+│  ├─ experiment.py              launch one configured experiment
 │  ├─ case.py                    coordinate one packet or supplied SR
 │  ├─ batch.py                   execute a packet list and aggregate outcomes
 │  ├─ comparison.py              later: execute experimental conditions
@@ -1021,6 +1022,94 @@ later configuration, not applied or verified. Context/cache feasibility and a su
 request deadline must be checked together before choosing it. The next integration
 milestone remains an existing translation procedure calling Qwen through the normal
 runner, with the same recording and validation boundaries used for other models.
+
+### Implemented experiment configuration and launcher
+
+The shared framework now loads an overall experiment JSON and references the existing
+model connection/generation configs. Model serving is an independent operation with
+its own script/configuration. Experiment execution neither starts/stops vLLM nor loads
+weights. The serving session retains ownership of its component configs and adapter.
+
+```text
+scripts/run_experiment.py --config <experiment.json>
+  -> execution/configuration.py       resolve and validate settings
+  -> existing ModelRuntime adapter    selected once; credentials read on execution
+  -> execution/batch.py               input checks, case dispatch and aggregate records
+      -> execution/scheduling.py      bounded concurrent endpoint cases
+  -> execution/case.py                direct/staged, optional repair/reconstruction
+```
+
+The loader lives under `execution/`, rather than adding a new package-root module.
+Examples are `configs/experiments/gemini_direct.example.json` and
+`qwen_direct.example.json`. Both select the existing structured development manifest;
+that manifest is not an experimental train/test allocation. Copy/edit a config before
+a deliberate run. The Qwen example references a manual connection example; replace it
+with the exported connection for the actual running endpoint when appropriate.
+Example generation settings are editable choices, not validated optimal settings.
+
+| Field | Meaning and default |
+| --- | --- |
+| `format_version` | Required integer `1`. |
+| `experiment_id` | Required fresh directory name using letters, digits, underscores or hyphens; starts with a letter/digit. |
+| `purpose` | `development` (default) or `silver_generation`. This controls output organization, not input split membership or label acceptance. |
+| `manifest` | Required existing JSON manifest or single-split CSV packet list. |
+| `translation.system` | Required `direct` or `staged`; staged requires prepared `analyses`. |
+| `translation.prompt_style` / `output_mode` | Defaults `few-shot` / `schema`. |
+| `translation.correction` | Defaults false for configured experiments, including direct. Optional `reference_corrections` is 1 or 2 when enabled; the default enabled budget is 2. Contradictory settings are rejected. |
+| `model.provider` | Required `gemini` or `chat_endpoint`, selecting the existing runtime adapter. |
+| `model.name` | Required explicit model for Gemini; endpoint identity comes from `connection_config`. An optional endpoint name must match that connection. |
+| `model.connection_config` | Required for endpoints; forbidden for Gemini. Uses the existing connection format unchanged. |
+| `model.generation_config` | Optional existing thinking/sampling profile. Unsupported controls are rejected. |
+| `model.temperature` | Defaults 1.0. Sampling profile files currently contain other controls, so temperature is specified here. |
+| `model.max_output_tokens` | Defaults direct 8,192 / staged 24,576 per call. |
+| `model.request_timeout_seconds` | Defaults 90; existing adapter-specific limits apply. |
+| `reconstruction` | Defaults false. True adds reconstruction using the same selected model. |
+| `execution.concurrency` | Integer 1 to 64, default 1. Values above 1 currently require `chat_endpoint`; Gemini remains at 1. This range is validation, not a hardware capacity recommendation. |
+| `execution.stop_on_failure` | Defaults staged true / direct false; uncertain endpoint request termination still stops submission. |
+| `output_root` | Defaults `runs`; the destination is `<output_root>/<purpose>/<experiment_id>/`. |
+
+All config references are project-root-relative, even when the JSON lives in
+`configs/experiments/`; absolute paths are also supported. Unknown fields, duplicate
+JSON keys and invalid types are rejected. The launcher accepts an explicit `--env-file`
+and optional `--project-root`; it does not discover env files or persist credentials.
+Settings come from the config plus documented defaults; there are no overlapping
+generation CLI overrides in this initial launcher. Gemini's existing flag-based route
+can still use environment model names, while configured experiments require a name.
+
+From the project root, an explicitly authorized Gemini run would use:
+
+```powershell
+python scripts/run_experiment.py --config configs/experiments/gemini_direct.example.json --env-file .env.local
+```
+
+The same Python entry point works from a Linux `.sh` script and a Windows `.ps1` script.
+Use the appropriate installed interpreter, such as `python3` on Linux. It needs no
+GPU-serving environment when calling a remote endpoint or Gemini. API/model execution
+begins when the launcher is invoked; documentation is not authorization to run it.
+
+New configured experiments save `experiment.json` (effective settings, prompt versions,
+model policy and config hashes), `packets.json` (ordered selection, packet hashes and
+declared split), `packet_validation.json` and `summary.json`. Per-case artifacts use
+`cases/<packet_id>/<run_id>/` with the existing numbered layout. The adapter instance
+resolved from the connection is reused throughout the batch. Invalid input prevents
+model calls; failures/interrupts retain the batch's existing records and unstarted IDs.
+The launcher refuses an existing experiment directory. Reruns use a new experiment ID;
+automatic resume and retry scheduling are not implemented. Old flag-based commands
+keep their layout, and historical outputs are unchanged.
+CSV selections without `case_label` use the supplied case ID in summaries; no display
+label is required to record a completed translation. On Windows, a shorter `output_root`
+can help keep deeply nested stage/transport artifact paths within host path limits.
+
+This implements the single-model configuration/launcher foundation. Remaining work:
+per-stage model/generation selection, comparison conditions,
+independent saved-result evaluation, and silver selection/export. Selecting the
+silver-generation purpose only records candidate-generation execution. It does not
+create an accepted label pool or train a model. The proposed normalized direct-call
+subdirectory layout remains deferred.
+
+Verification was read-only source inspection. No automated tests, compilation, fixture
+or prompt execution, model calls, serving commands or experimental runs accompanied
+this increment. Runtime verification remains pending explicit authorization.
 
 ### Concurrent endpoint cases: handover, 28 October 2026
 

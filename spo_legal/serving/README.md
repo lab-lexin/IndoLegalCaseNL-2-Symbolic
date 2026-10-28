@@ -18,12 +18,13 @@ installation, model call, fixture execution or automated test accompanied this c
 | `configs/serving/qwen35_4b_bf16_concurrent.json` | Experimental two-sequence Qwen 4B profile, with a 4 GiB KV pool and the same context, precision and checkpoint. Not runtime-verified. |
 | A connection file | Endpoint, served model, credential reference, declared capabilities and model/launch identity. |
 | `configs/generation/qwen35_thinking.json` or `qwen35_non_thinking.json` | Explicit thinking and sampling controls for experiment calls. |
-| Existing run flags | Packet, direct/staged procedure, prompt style, temperature, output ceiling, timeout, correction and requested reconstruction. |
+| Experiment JSON or existing run flags | Packet selection, direct/staged procedure, prompt style, temperature, output ceiling, timeout, correction and requested reconstruction. |
 
-The project-wide experiment configuration and per-stage connection routing remain
-the next shared-framework increment. The options here are integration points for it,
-not another experiment scheduler. One selected endpoint currently serves all requested
-model stages in a run. Selecting different providers per stage is not implemented.
+The project-wide launcher now references these existing connection and generation
+files through `configs/experiments/`. See the
+[experiment configuration guide](../../docs/EXPERIMENT_SYSTEM_PLAN.md#implemented-experiment-configuration-and-launcher).
+Serving remains an independent operation. One selected endpoint currently serves all
+requested model stages in a run; different providers per stage are not implemented.
 
 These editable configs live in the project checkout. For an installed wheel outside
 the checkout, provide copied configuration paths explicitly. Default serving profiles

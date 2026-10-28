@@ -6,10 +6,23 @@ from __future__ import annotations
 def failure_hint(category: str) -> str:
     """Use static guidance without incorporating external exception text."""
     hints = {
+        "unreadable_experiment_config": "Provide an existing UTF-8 JSON experiment config; paths are relative to the project root.",
+        "invalid_experiment_config_fields": "Check the experiment fields and nested sections in docs/EXPERIMENT_SYSTEM_PLAN.md; unknown fields are rejected.",
+        "invalid_experiment_config_value": "Check the declared experiment choices and use JSON true/false for Boolean settings.",
+        "invalid_experiment_config_path": "Use a nonempty file or directory path relative to the project root, or an absolute path.",
+        "duplicate_experiment_config_field": "Remove repeated JSON keys; each experiment setting must have one value.",
+        "unsupported_experiment_config_version": "Use experiment format_version 1.",
+        "invalid_experiment_id": "Start experiment_id with a letter or digit; use only letters, digits, underscores and hyphens.",
+        "invalid_experiment_packet_id": "Experiment packet IDs must start with a letter or digit and contain only letters, digits, underscores and hyphens.",
+        "experiment_manifest_unavailable": "Select an existing JSON manifest or single-split CSV packet list.",
+        "experiment_model_name_required": "Set model.name explicitly for Gemini; endpoint models come from their connection config.",
+        "experiment_env_file_unavailable": "Provide an existing --env-file or use process environment credentials.",
         "invalid_case_concurrency": "Use an integer execution.concurrency between 1 and 64; the default is 1.",
         "concurrent_cases_require_chat_endpoint": "Use chat_endpoint for concurrent cases; Gemini currently requires concurrency 1.",
         "duplicate_batch_packet_id": "Select each packet ID once so concurrent cases have distinct output directories.",
         "case_worker_failed": "Inspect the case run and batch summary; new case dispatch stopped and active work was drained.",
+        "experiment_output_exists": "Choose a new experiment_id or output_root; retained experiment outputs are never overwritten or resumed automatically.",
+        "experiment_io_failure": "Check input and output file accessibility; the launcher did not expose external exception text.",
         "connection_refused": "The server or proxy refused the connection. Check endpoint and proxy settings before retrying.",
         "dns_failure": "Name resolution failed. Check DNS and proxy settings, then retry.",
         "tls_certificate_failure": "TLS certificate verification failed. Check certificate trust and proxy settings; keep TLS verification enabled.",

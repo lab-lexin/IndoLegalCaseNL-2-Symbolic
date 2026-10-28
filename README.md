@@ -5,6 +5,22 @@ explicit Indonesian judicial reasoning into a readable, reusable symbolic repres
 A separate model reconstructs Indonesian prose from the representation alone. Review
 compares the source, representation, and reconstruction to identify lost or changed meaning.
 
+Run a configured experiment through `scripts/run_experiment.py`. Start any local model
+server independently, then select its existing connection and generation profiles in
+the experiment JSON. Gemini and Qwen examples live under `configs/experiments/`:
+
+```powershell
+python scripts/run_experiment.py --config configs/experiments/gemini_direct.example.json --env-file .env.local
+```
+
+This command makes model calls when executed. Edit the example's packet selection and
+experiment ID first. Endpoint experiments support bounded case concurrency through
+`execution.concurrency` (default 1); Gemini currently requires 1. Each case keeps its
+stage order and uses the selected model for the procedure. Initial review is source-only; no automated tests or new model
+calls accompanied implementation. See the experiment plan's
+[configuration and launcher](docs/EXPERIMENT_SYSTEM_PLAN.md#implemented-experiment-configuration-and-launcher)
+section for fields, defaults and remaining work.
+
 The retained translation development inputs focus on substantive theft elements under
 the old KUHP: taking an item, ownership, and intention to possess unlawfully. Those
 earlier inputs excluded `barangsiapa`. The current upstream sectionizer locates the

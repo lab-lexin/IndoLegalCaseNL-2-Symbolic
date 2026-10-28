@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import datetime, timezone
@@ -18,6 +19,7 @@ from ..models.contracts import (
     DEFAULT_MAX_OUTPUT_TOKENS,
     DEFAULT_REQUEST_TIMEOUT,
     DEFAULT_TEMPERATURE,
+    ModelRuntime,
     validate_max_output_tokens,
     validate_temperature,
 )
@@ -68,6 +70,8 @@ def execute_batch(
     generation_controls: dict[str, Any] | None = None,
     request_timeout: float = DEFAULT_REQUEST_TIMEOUT,
     output_mode: str = "schema",
+    model_runtime: ModelRuntime | None = None,
+    experiment_record: dict[str, Any] | None = None,
     concurrency: int = 1,
 ) -> BatchResult:
     """Run a checked selection without CLI parsing or implicit console output.
@@ -98,7 +102,11 @@ def execute_batch(
         raise InputError("invalid_output_mode")
     if connection_file is not None and provider != "chat_endpoint":
         raise InputError("connection_config_requires_chat_endpoint")
-    endpoint_runtime = (
+    if model_runtime is not None and (
+        model_runtime.provider != provider or connection_file is not None
+    ):
+        raise InputError("incompatible_model_runtime")
+    runtime = model_runtime or (
         create_model_runtime(
             provider,
             connection_file=connection_file,
@@ -116,10 +124,54 @@ def execute_batch(
     packet_ids = [entry["packet_id"] for entry in manifest["entries"]]
     if len(packet_ids) != len(set(packet_ids)):
         raise InputError("duplicate_batch_packet_id")
+    if experiment_record is not None and any(
+        not isinstance(entry, dict)
+        or not isinstance(entry.get("packet_id"), str)
+        or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]*", entry["packet_id"])
+        for entry in manifest["entries"]
+    ):
+        raise InputError("invalid_experiment_packet_id")
     output = output_dir.resolve()
     output.mkdir(parents=True, exist_ok=False)
+    case_root = output / "cases" if experiment_record is not None else output
+    if experiment_record is not None:
+        write_json(output / "experiment.json", experiment_record)
+        write_json(
+            output / "packets.json",
+            {
+                "selection_input": {
+                    "path": str(manifest_file),
+                    "sha256": hashlib.sha256(manifest_file.read_bytes()).hexdigest(),
+                },
+                "split": manifest.get("split", "unspecified"),
+                "selection_name": manifest.get("selection_name"),
+                "entries": [
+                    {
+                        **entry,
+                        "packet_sha256": hashlib.sha256(
+                            (project_root / entry["packet_path"]).read_bytes()
+                        ).hexdigest(),
+                    }
+                    for entry in manifest["entries"]
+                ]
+                if provenance["valid"]
+                else manifest["entries"],
+            },
+        )
     write_json(output / "packet_validation.json", provenance)
     if not provenance["valid"]:
+        if experiment_record is not None:
+            write_json(
+                output / "summary.json",
+                {
+                    "status": "invalid_input",
+                    "cases": [],
+                    "not_run_packet_ids": [
+                        entry.get("packet_id") for entry in manifest["entries"]
+                    ],
+                    "usage": combine_usage([]),
+                },
+            )
         return BatchResult("invalid_input", output, 2, None)
 
     summary = {
@@ -152,9 +204,7 @@ def execute_batch(
             else VERBALIZER_PROMPT_VERSION,
             "prompt_style": prompt_style,
             "output_mode": output_mode,
-            "connection": endpoint_runtime.request_policy
-            if endpoint_runtime is not None
-            else None,
+            "connection": runtime.request_policy if runtime is not None else None,
             "reference_corrections": repairs,
             "enable_correction": repairs > 0,
             "stop_on_failure": stop_on_failure,
@@ -174,7 +224,7 @@ def execute_batch(
             provider=provider,
             translation_system=translation_system,
             packet_file=project_root / entry["packet_path"],
-            output_dir=output / entry["packet_id"],
+            output_dir=case_root / entry["packet_id"],
             env_file=env_file,
             translator_model=translator_model,
             verbalizer_model=verbalizer_model,
@@ -183,8 +233,8 @@ def execute_batch(
             prompt_style=prompt_style,
             reference_corrections=repairs,
             translation_only=translation_only,
-            connection_file=None if endpoint_runtime is not None else connection_file,
-            model_runtime=endpoint_runtime,
+            connection_file=None if runtime is not None else connection_file,
+            model_runtime=runtime,
             generation_controls=generation_controls,
             request_timeout=request_timeout,
             output_mode=output_mode,
@@ -201,7 +251,9 @@ def execute_batch(
         run = read_json(result.output_dir / "run.json")
         row = {
             "packet_id": entry["packet_id"],
-            "case_label": entry["case_label"],
+            "case_label": entry.get("case_label")
+            or entry.get("case_id")
+            or entry["packet_id"],
             "run_path": result.output_dir.relative_to(output).as_posix(),
             "status": result.status,
             "mode": run.get("mode"),
@@ -241,7 +293,7 @@ def execute_batch(
 
     def failed_worker(entry, error):
         # Keep unexpected worker failures auditable without leaking exception text.
-        saved = list((output / entry["packet_id"]).glob("*/run.json"))
+        saved = list((case_root / entry["packet_id"]).glob("*/run.json"))
         run = read_json(saved[0]) if len(saved) == 1 else {}
         row = {
             "packet_id": entry["packet_id"],
@@ -283,7 +335,7 @@ def execute_batch(
                 summary.update(
                     status="interrupted", interrupted_packet_id=entry["packet_id"]
                 )
-                saved = list((output / entry["packet_id"]).glob("*/run.json"))
+                saved = list((case_root / entry["packet_id"]).glob("*/run.json"))
                 if len(saved) == 1:
                     interrupted = read_json(saved[0])
                     summary["interrupted_case"] = {

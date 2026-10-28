@@ -1,5 +1,22 @@
 # Read outputs by stage
 
+The config-driven launcher now writes new development/silver-generation experiments as:
+
+```text
+runs/<purpose>/<experiment_id>/
+  experiment.json              resolved settings, model policy and config fingerprints
+  packets.json                 ordered membership, packet hashes and selection provenance
+  packet_validation.json       exact-source input checks
+  summary.json                 progress, outcomes, unstarted cases and aggregate usage
+  cases/<packet_id>/<run_id>/   existing numbered case artifacts
+```
+
+An existing experiment directory is refused; choose a new ID for an explicit rerun.
+There is no automatic resume. The original flag-based batch command keeps its existing
+directory layout. Historical artifacts have not been moved. Comparison conditions,
+independent saved-result evaluation and direct-call layout changes remain future work.
+The launcher has source inspection only; runtime verification remains pending.
+
 Runs are organized by experiment and packet. Inside each timestamped run, numbered
 folders follow the pipeline. The folder layout is defined deterministically by the
 `spo_legal/execution/layout.py` path helper. Read `run.json` for status and `05_final`
