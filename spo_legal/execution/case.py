@@ -23,6 +23,7 @@ from ..models.contracts import (
     validate_request_timeout,
     validate_temperature,
 )
+from ..models.generation import validate_generation_controls
 from ..models.runtime import create_model_runtime
 from ..prompts.common import PROMPT_STYLES, CompiledPrompt
 from ..reconstruction.procedure import reconstruct
@@ -73,11 +74,18 @@ def execute(
     enable_correction: bool | None = None,
     translation_system: str = "direct",
     model_runtime: ModelRuntime | None = None,
+    connection_file: Path | None = None,
+    generation_controls: dict[str, Any] | None = None,
 ) -> RunResult:
     """Process one packet/core, optionally stopping at SR, and retain each boundary."""
     if verbalize_only and translation_only:
         raise InputError("incompatible_run_modes")
-    validate_request_timeout(request_timeout)
+    validate_request_timeout(
+        request_timeout, maximum=86400 if provider == "chat_endpoint" else 120
+    )
+    generation_controls = validate_generation_controls(generation_controls or {})
+    if provider == "fixture" and (connection_file is not None or generation_controls):
+        raise InputError("fixture_model_settings_not_supported")
     validate_temperature(temperature)
     reference_corrections = correction_limit(
         translation_system, reference_corrections, enable_correction
@@ -95,6 +103,8 @@ def execute(
     if provider == "fixture" and system is not None and system.name == "staged":
         raise InputError("staged_fixture_not_supported")
     if model_runtime is not None:
+        if connection_file is not None:
+            raise InputError("injected_runtime_connection_conflict")
         if provider == "fixture" or model_runtime.provider != provider:
             raise InputError("incompatible_model_runtime")
         runtime = model_runtime
@@ -109,6 +119,7 @@ def execute(
             translator_enabled=not verbalize_only,
             verbalizer_enabled=not translation_only,
             request_timeout=request_timeout,
+            connection_file=connection_file,
         )
     run_id = (
         datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "_" + uuid4().hex[:8]
@@ -153,6 +164,7 @@ def execute(
             ),
             "temperature": temperature,
             "max_output_tokens": max_output_tokens,
+            "generation_controls": generation_controls,
         },
         "translator_options": None
         if verbalize_only
@@ -163,7 +175,9 @@ def execute(
             "enable_correction": reference_corrections > 0,
         },
         "translation_outcome": None,
-        "reconstruction_outcome": "not_requested" if translation_only else "not_started",
+        "reconstruction_outcome": "not_requested"
+        if translation_only
+        else "not_started",
         "validation": {
             "initial_valid": None,
             "correction_attempted": False,
@@ -185,6 +199,7 @@ def execute(
         temperature=temperature,
         max_output_tokens=max_output_tokens,
         output_mode=output_mode,
+        generation_controls=generation_controls,
     )
 
     def fixture_translation() -> str:
@@ -207,7 +222,9 @@ def execute(
             if packet_file is None:
                 raise InputError("packet_required")
             packet = read_json(packet_file)
-            recorder.artifact("input", "packet.json").write_bytes(packet_file.read_bytes())
+            recorder.artifact("input", "packet.json").write_bytes(
+                packet_file.read_bytes()
+            )
             translation = system.translate(
                 packet,
                 prompt_style=prompt_style,
@@ -271,6 +288,16 @@ def execute(
         )
         metadata["stage"] = "complete"
         exit_code = 0
+    except KeyboardInterrupt:
+        metadata["status"] = "interrupted"
+        metadata["finished_at"] = datetime.now(timezone.utc).isoformat()
+        metadata["failure"] = {"category": "interrupted"}
+        metadata["usage"] = summarize_usage(metadata["stages"])
+        for stage in metadata.get("translation_stage_statuses", {}):
+            if metadata["translation_stage_statuses"][stage] == "running":
+                metadata["translation_stage_statuses"][stage] = "interrupted"
+        recorder.save()
+        raise
     except (
         InputError,
         CompletionFailure,

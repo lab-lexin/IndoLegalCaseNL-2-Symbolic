@@ -12,6 +12,7 @@ from ..models.contracts import (
     ModelRuntime,
     PreparedRequest,
 )
+from ..models.generation import validate_generation_controls
 from ..prompts.common import CompiledPrompt
 from .layout import stage_directory
 from .recording import RunRecorder, write_json
@@ -28,12 +29,16 @@ class RecordedCalls:
         temperature: float,
         max_output_tokens: int,
         output_mode: str,
+        generation_controls: dict | None = None,
     ):
         self.recorder = recorder
         self.runtime = runtime
         self.temperature = temperature
         self.max_output_tokens = max_output_tokens
         self.output_mode = output_mode
+        self.generation_controls = validate_generation_controls(
+            generation_controls or {}
+        )
 
     def save_prompt(
         self, stage: str, prompt: CompiledPrompt, mode: str
@@ -59,6 +64,7 @@ class RecordedCalls:
                     schema_version=prompt.schema_version,
                     response_schema=prompt.response_schema,
                     max_output_tokens=self.max_output_tokens,
+                    generation_controls=self.generation_controls,
                 )
             )
             if self.runtime is not None
@@ -83,7 +89,9 @@ class RecordedCalls:
     def complete(self, stage: str, request: PreparedRequest | None) -> str:
         """Retain a completion or adapter failure, including available partial text."""
         self.recorder.metadata["stage"] = stage
-        translation_stages = self.recorder.metadata.get("translation_stage_statuses", {})
+        translation_stages = self.recorder.metadata.get(
+            "translation_stage_statuses", {}
+        )
         if stage == "translator" or stage in translation_stages:
             self.recorder.metadata["model_translation"] = True
         self.recorder.save()
@@ -93,11 +101,16 @@ class RecordedCalls:
             self.runtime.configure()
             self.recorder.metadata["requested_models"] = self.runtime.requested_models
             self.recorder.save()
-            result = self.runtime.complete(request, stage=stage)
+            result = self.runtime.complete(
+                request,
+                stage=stage,
+                artifact_dir=self.recorder.artifact(stage, "response.txt").parent,
+            )
         except CompletionFailure as exc:
             self.recorder.metadata["stages"][stage] = {
                 **self.recorder.metadata["prompts"][stage],
                 **exc.diagnostic(),
+                "model_called": exc.metadata.get("model_called", True),
             }
             write_json(
                 self.recorder.artifact(stage, "metadata.json"),
@@ -116,7 +129,13 @@ class RecordedCalls:
             self.recorder.artifact(stage, "metadata.json"),
             self.recorder.metadata["stages"][stage],
         )
-        self.recorder.artifact(stage, "response.txt").write_bytes(result.text.encode("utf-8"))
+        self.recorder.artifact(stage, "response.txt").write_bytes(
+            result.text.encode("utf-8")
+        )
+        if result.reasoning is not None:
+            self.recorder.artifact(stage, "reasoning.txt").write_text(
+                result.reasoning, encoding="utf-8"
+            )
         return result.text
 
     def generate(

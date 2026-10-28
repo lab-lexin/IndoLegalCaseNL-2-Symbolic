@@ -11,6 +11,7 @@ from .diagnostics import failure_hint
 from .errors import InputError
 from .execution.case import execute
 from .models.contracts import DEFAULT_REQUEST_TIMEOUT, DEFAULT_TEMPERATURE
+from .models.generation import read_generation_controls
 from .models.runtime import MODEL_PROVIDERS
 from .packets import check_manifest, check_packet, read_manifest
 from .prompts.common import PROMPT_STYLES
@@ -103,7 +104,7 @@ def main(argv: list[str] | None = None) -> int:
             "--request-timeout",
             type=float,
             default=DEFAULT_REQUEST_TIMEOUT,
-            help="Timeout per API attempt in seconds; default 90, maximum 120",
+            help="Request deadline in seconds; default 90, Gemini maximum 120, endpoint maximum 86400",
         )
         command.add_argument(
             "--temperature",
@@ -123,6 +124,16 @@ def main(argv: list[str] | None = None) -> int:
             default=None,
             help="Output ceiling per call; defaults: staged 24576, other modes 8192",
         )
+        command.add_argument(
+            "--connection-config",
+            type=Path,
+            help="Explicit chat-endpoint connection; requires --provider chat_endpoint",
+        )
+        command.add_argument(
+            "--generation-config",
+            type=Path,
+            help="Optional thinking/sampling controls JSON; unsupported controls are rejected",
+        )
     for command in (runner, verbalizer):
         command.add_argument("--verbalizer-model")
     args = parser.parse_args(argv)
@@ -131,7 +142,9 @@ def main(argv: list[str] | None = None) -> int:
             if args.packet:
                 report = check_packet(read_json(args.packet), args.project_root)
             else:
-                report = check_manifest(read_manifest(args.manifest, args.project_root), args.project_root)
+                report = check_manifest(
+                    read_manifest(args.manifest, args.project_root), args.project_root
+                )
             print(json.dumps(report, ensure_ascii=False, indent=2))
             return 0 if report["valid"] else 2
         if args.command == "validate":
@@ -164,6 +177,8 @@ def main(argv: list[str] | None = None) -> int:
             reference_corrections=getattr(args, "reference_corrections", 0),
             enable_correction=getattr(args, "enable_correction", None),
             translation_system=getattr(args, "translation_system", "direct"),
+            connection_file=args.connection_config,
+            generation_controls=read_generation_controls(args.generation_config),
         )
         summary = {"status": result.status, "output_dir": str(result.output_dir)}
         if result.usage is not None:

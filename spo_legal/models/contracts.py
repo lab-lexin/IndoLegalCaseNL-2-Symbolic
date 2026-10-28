@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+import math
+from dataclasses import dataclass, field
+from pathlib import Path
 from typing import Any, Protocol
 
 from ..diagnostics import failure_hint
@@ -15,8 +17,14 @@ MAX_REQUEST_TIMEOUT = 120
 MAX_ATTEMPTS = 2
 
 
-def validate_request_timeout(value: float) -> None:
-    if type(value) not in (float, int) or not 0 < value <= MAX_REQUEST_TIMEOUT:
+def validate_request_timeout(
+    value: float, *, maximum: float = MAX_REQUEST_TIMEOUT
+) -> None:
+    if (
+        type(value) not in (float, int)
+        or not math.isfinite(value)
+        or not 0 < value <= maximum
+    ):
         raise InputError("invalid_timeout")
 
 
@@ -42,6 +50,7 @@ class ModelRequest:
     schema_version: str | None = None
     response_schema: dict[str, Any] | None = None
     max_output_tokens: int = DEFAULT_MAX_OUTPUT_TOKENS
+    generation_controls: dict[str, Any] = field(default_factory=dict)
 
 
 @dataclass(frozen=True)
@@ -64,6 +73,7 @@ class Completion:
 
     text: str
     metadata: dict[str, Any]
+    reasoning: str | None = None
 
 
 class CompletionFailure(Exception):
@@ -109,4 +119,8 @@ class ModelRuntime(Protocol):
         """Resolve model settings lazily when an actual model stage is entered."""
         ...
 
-    def complete(self, request: PreparedRequest, *, stage: str) -> Completion: ...
+    def complete(
+        self, request: PreparedRequest, *, stage: str, artifact_dir: Path | None = None
+    ) -> Completion:
+        """Optional stage directory permits durable transport/partial-output evidence."""
+        ...

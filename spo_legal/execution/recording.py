@@ -3,8 +3,10 @@
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 from typing import Any
+from uuid import uuid4
 
 from ..errors import InputError
 from ..representation.schema import parse_json, validate
@@ -12,10 +14,21 @@ from .layout import stage_file
 
 
 def write_json(path: Path, value: Any, *, allow_nan: bool = False) -> None:
-    path.write_text(
-        json.dumps(value, ensure_ascii=False, indent=2, allow_nan=allow_nan) + "\n",
-        encoding="utf-8",
-    )
+    """Keep the previous complete record until its replacement is flushed."""
+    temporary = path.with_name(path.name + "." + uuid4().hex + ".tmp")
+    try:
+        with temporary.open("xb") as handle:
+            handle.write(
+                (
+                    json.dumps(value, ensure_ascii=False, indent=2, allow_nan=allow_nan)
+                    + "\n"
+                ).encode("utf-8")
+            )
+            handle.flush()
+            os.fsync(handle.fileno())
+        os.replace(temporary, path)
+    finally:
+        temporary.unlink(missing_ok=True)
 
 
 REVIEW = """# Manual comparison (pending)
@@ -96,11 +109,17 @@ class RunRecorder:
         self.save()
 
     def checked_representation(
-        self, raw: str, *, stage: str = "translator", expected_version: str | None = None
+        self,
+        raw: str,
+        *,
+        stage: str = "translator",
+        expected_version: str | None = None,
     ) -> tuple[Any, dict[str, Any]]:
         """Retain each attempt separately; the caller decides eligibility and acceptance."""
         is_correction = stage.startswith("reference_correction")
-        self.metadata["stage"] = stage + "_validation" if is_correction else "validation"
+        self.metadata["stage"] = (
+            stage + "_validation" if is_correction else "validation"
+        )
         try:
             value = parse_json(raw)
         except InputError as exc:

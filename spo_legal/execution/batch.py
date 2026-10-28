@@ -15,11 +15,13 @@ from ..correction.prompts import REFERENCE_CORRECTION_PROMPT_VERSION
 from ..errors import InputError
 from ..models.contracts import (
     DEFAULT_MAX_OUTPUT_TOKENS,
+    DEFAULT_REQUEST_TIMEOUT,
     DEFAULT_TEMPERATURE,
     validate_max_output_tokens,
     validate_temperature,
 )
-from ..models.runtime import MODEL_PROVIDERS
+from ..models.generation import read_generation_controls, validate_generation_controls
+from ..models.runtime import MODEL_PROVIDERS, create_model_runtime
 from ..packets import check_manifest, read_manifest
 from ..reconstruction.prompts import VERBALIZER_PROMPT_VERSION
 from ..representation.schema import read_json
@@ -60,6 +62,10 @@ def execute_batch(
     enable_correction: bool | None = None,
     stop_on_failure: bool | None = None,
     progress: Callable[[dict[str, Any]], None] | None = None,
+    connection_file: Path | None = None,
+    generation_controls: dict[str, Any] | None = None,
+    request_timeout: float = DEFAULT_REQUEST_TIMEOUT,
+    output_mode: str = "schema",
 ) -> BatchResult:
     """Run a checked selection without CLI parsing or implicit console output.
 
@@ -73,13 +79,31 @@ def execute_batch(
             system, "default_max_output_tokens", DEFAULT_MAX_OUTPUT_TOKENS
         )
     validate_max_output_tokens(max_output_tokens)
-    repairs = correction_limit(translation_system, reference_corrections, enable_correction)
+    repairs = correction_limit(
+        translation_system, reference_corrections, enable_correction
+    )
     stop_on_failure = (
-        translation_system == "staged"
-        if stop_on_failure is None
-        else stop_on_failure
+        translation_system == "staged" if stop_on_failure is None else stop_on_failure
     )
     validate_temperature(temperature)
+    generation_controls = validate_generation_controls(generation_controls or {})
+    if output_mode not in {"schema", "json"}:
+        raise InputError("invalid_output_mode")
+    if connection_file is not None and provider != "chat_endpoint":
+        raise InputError("connection_config_requires_chat_endpoint")
+    endpoint_runtime = (
+        create_model_runtime(
+            provider,
+            connection_file=connection_file,
+            env_file=env_file,
+            translator_model=translator_model,
+            verbalizer_model=verbalizer_model,
+            verbalizer_enabled=not translation_only,
+            request_timeout=request_timeout,
+        )
+        if provider == "chat_endpoint"
+        else None
+    )
     manifest = read_manifest(manifest_file, project_root)
     provenance = check_manifest(manifest, project_root)
     output = output_dir.resolve()
@@ -89,6 +113,7 @@ def execute_batch(
         return BatchResult("invalid_input", output, 2, None)
 
     summary = {
+        "status": "running",
         "started_at": datetime.now(timezone.utc).isoformat(),
         "split": manifest.get("split", "unspecified"),
         "selection_name": manifest.get("selection_name"),
@@ -104,10 +129,10 @@ def execute_batch(
             if translation_only
             else "translate_then_verbalize",
             "translator_model_override": translator_model,
-            "verbalizer_model_override": None
-            if translation_only
-            else verbalizer_model,
+            "verbalizer_model_override": None if translation_only else verbalizer_model,
             "temperature": temperature,
+            "generation_controls": generation_controls,
+            "request_timeout_seconds": request_timeout,
             "max_output_tokens": max_output_tokens,
             "translator_prompt": system.prompt_versions.get("translator"),
             "translation_prompt_versions": system.prompt_versions,
@@ -116,7 +141,10 @@ def execute_batch(
             if translation_only
             else VERBALIZER_PROMPT_VERSION,
             "prompt_style": prompt_style,
-            "output_mode": "schema",
+            "output_mode": output_mode,
+            "connection": endpoint_runtime.request_policy
+            if endpoint_runtime is not None
+            else None,
             "reference_corrections": repairs,
             "enable_correction": repairs > 0,
             "stop_on_failure": stop_on_failure,
@@ -130,20 +158,51 @@ def execute_batch(
     for entry in manifest["entries"]:
         if progress is not None:
             progress({"event": "case_started", "packet_id": entry["packet_id"]})
-        result = execute(
-            provider=provider,
-            translation_system=translation_system,
-            packet_file=project_root / entry["packet_path"],
-            output_dir=output / entry["packet_id"],
-            env_file=env_file,
-            translator_model=translator_model,
-            verbalizer_model=verbalizer_model,
-            temperature=temperature,
-            max_output_tokens=max_output_tokens,
-            prompt_style=prompt_style,
-            reference_corrections=repairs,
-            translation_only=translation_only,
-        )
+        try:
+            result = execute(
+                provider=provider,
+                translation_system=translation_system,
+                packet_file=project_root / entry["packet_path"],
+                output_dir=output / entry["packet_id"],
+                env_file=env_file,
+                translator_model=translator_model,
+                verbalizer_model=verbalizer_model,
+                temperature=temperature,
+                max_output_tokens=max_output_tokens,
+                prompt_style=prompt_style,
+                reference_corrections=repairs,
+                translation_only=translation_only,
+                connection_file=None
+                if endpoint_runtime is not None
+                else connection_file,
+                model_runtime=endpoint_runtime,
+                generation_controls=generation_controls,
+                request_timeout=request_timeout,
+                output_mode=output_mode,
+            )
+        except KeyboardInterrupt:
+            summary.update(
+                status="interrupted", interrupted_packet_id=entry["packet_id"]
+            )
+            saved = list((output / entry["packet_id"]).glob("*/run.json"))
+            if len(saved) == 1:
+                interrupted = read_json(saved[0])
+                summary["interrupted_case"] = {
+                    "packet_id": entry["packet_id"],
+                    "run_path": saved[0].parent.relative_to(output).as_posix(),
+                    "status": interrupted["status"],
+                    "usage": interrupted.get("usage"),
+                }
+                summary["not_run_packet_ids"].remove(entry["packet_id"])
+                summary["usage"] = combine_usage(
+                    [
+                        *[row["usage"] for row in summary["cases"]],
+                        interrupted.get("usage") or combine_usage([]),
+                    ]
+                )
+            summary["finished_at"] = datetime.now(timezone.utc).isoformat()
+            write_json(output / "summary.json", summary)
+            raise
         run = read_json(result.output_dir / "run.json")
         row = {
             "packet_id": entry["packet_id"],
@@ -164,21 +223,25 @@ def execute_batch(
         }
         summary["cases"].append(row)
         summary["not_run_packet_ids"].remove(entry["packet_id"])
-        summary["usage"] = combine_usage(
-            case["usage"] for case in summary["cases"]
-        )
+        summary["usage"] = combine_usage(case["usage"] for case in summary["cases"])
         write_json(output / "summary.json", summary)
         if progress is not None:
             progress({"event": "case_finished", "case": row})
-        if stop_on_failure and result.exit_code != 0:
+        completion = run.get("failure", {}).get("completion_metadata", {})
+        uncertain = completion.get("request_state") == "uncertain"
+        if uncertain or (stop_on_failure and result.exit_code != 0):
             summary["stopped_after_packet_id"] = entry["packet_id"]
+            summary["stop_reason"] = (
+                "unconfirmed_request_termination" if uncertain else "case_failed"
+            )
             break
 
     summary["finished_at"] = datetime.now(timezone.utc).isoformat()
-    write_json(output / "summary.json", summary)
     complete = not summary["not_run_packet_ids"] and all(
         row["status"] == "completed" for row in summary["cases"]
     )
+    summary["status"] = "completed" if complete else "failed"
+    write_json(output / "summary.json", summary)
     return BatchResult(
         "completed" if complete else "failed", output, 0 if complete else 2, summary
     )
@@ -203,6 +266,12 @@ def main(argv: list[str] | None = None) -> int:
     )
     parser.add_argument("--translator-model")
     parser.add_argument("--verbalizer-model")
+    parser.add_argument("--connection-config", type=Path)
+    parser.add_argument("--generation-config", type=Path)
+    parser.add_argument("--output-mode", choices=("schema", "json"), default="schema")
+    parser.add_argument(
+        "--request-timeout", type=float, default=DEFAULT_REQUEST_TIMEOUT
+    )
     parser.add_argument(
         "--translation-only",
         action="store_true",
@@ -253,6 +322,10 @@ def main(argv: list[str] | None = None) -> int:
             enable_correction=args.enable_correction,
             stop_on_failure=args.stop_on_failure,
             progress=_print_progress,
+            connection_file=args.connection_config,
+            generation_controls=read_generation_controls(args.generation_config),
+            request_timeout=args.request_timeout,
+            output_mode=args.output_mode,
         )
         if result.status == "invalid_input":
             print("Packet verification failed; inspect packet_validation.json.")

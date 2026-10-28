@@ -56,6 +56,8 @@ class GeminiRuntime:
         }
 
     def prepare(self, request: ModelRequest) -> PreparedRequest:
+        if request.generation_controls:
+            raise InputError("unsupported_generation_controls")
         body = build_request(
             request.instructions,
             request.user_payload,
@@ -76,14 +78,16 @@ class GeminiRuntime:
             self._verbalizer_model,
             verbalizer_enabled=self._verbalizer_enabled,
         )
-        if (
-            self._translator_enabled and settings.translator_model is None
-        ) or (self._verbalizer_enabled and settings.verbalizer_model is None):
+        if (self._translator_enabled and settings.translator_model is None) or (
+            self._verbalizer_enabled and settings.verbalizer_model is None
+        ):
             raise InputError("missing_model")
         self._settings = settings
         self._client = Gemini(settings, timeout=self._request_timeout)
 
-    def complete(self, request: PreparedRequest, *, stage: str) -> Completion:
+    def complete(
+        self, request: PreparedRequest, *, stage: str, artifact_dir: Path | None = None
+    ) -> Completion:
         self.configure()
         model = self.requested_models[
             "verbalizer" if stage == "verbalizer" else "translator"

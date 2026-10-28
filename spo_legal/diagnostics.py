@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 
-
 def failure_hint(category: str) -> str:
     """Use static guidance without incorporating external exception text."""
     hints = {
@@ -17,7 +16,14 @@ def failure_hint(category: str) -> str:
         "invalid_request": "The request or proxy configuration is invalid. Check the saved request and configuration without exposing credentials.",
         "missing_api_key": "Configure authentication for the selected model adapter through the process environment or an explicit --env-file.",
         "missing_model": "Configure stage model names or pass the documented model options explicitly.",
-        "unknown_translation_system": "Select an implemented --translation-system. Only direct is currently available; the staged system is not implemented yet.",
+        "unknown_translation_system": "Select an implemented --translation-system: direct or staged.",
+        "connection_config_required": "Select an explicit --connection-config for --provider chat_endpoint; serving can export one from a ready owned launch.",
+        "invalid_connection_config": "Inspect the explicit connection file against the serving guide; unknown fields and inline credentials are not accepted.",
+        "unsupported_generation_controls": "The selected adapter/connection does not support the requested controls. Select supported settings explicitly; no control was silently discarded.",
+        "unsupported_endpoint_output_mode": "The connection does not declare this output mode. Configure a supported mode explicitly; no schema downgrade was attempted.",
+        "output_limit_reached": "The model exhausted its output allowance. Inspect retained content/reasoning and usage; increase the allowance and deadline only after checking context/cache capacity.",
+        "prompt_and_output_budget_exceed_context_no_truncation": "Prompt tokens plus output allowance exceed the configured endpoint context. Revise the experiment budget or serving capacity; the source was not truncated.",
+        "returned_model_identity_mismatch": "The endpoint returned a different model name. Check the selected connection and served alias before another run.",
         "incompatible_model_runtime": "Use a model runtime whose provider matches the run provider. Fixture runs use supplied data without a model runtime.",
         "missing_model_runtime": "Supply a configured model runtime or select an installed provider adapter.",
         "incompatible_run_modes": "Choose translation-only or standalone verbalization; these modes cannot be combined. Use run for translation followed by reconstruction.",
