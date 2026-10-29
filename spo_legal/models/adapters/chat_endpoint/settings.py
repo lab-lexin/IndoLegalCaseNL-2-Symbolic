@@ -130,6 +130,7 @@ def load_connection(path: Path) -> dict:
         "tokenizer_revision",
         "dtype",
         "vllm_version",
+        "reasoning_parser",
         "profile_sha256",
         "server_id",
     }

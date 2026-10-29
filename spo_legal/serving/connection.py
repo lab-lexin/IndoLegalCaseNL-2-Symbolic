@@ -52,6 +52,7 @@ def export_connection(run_dir: Path, output: Path) -> Path:
             "tokenizer_revision": model["revision"],
             "dtype": model["dtype"],
             "vllm_version": profile["server"]["vllm_version"],
+            "reasoning_parser": profile["server"].get("reasoning_parser", "qwen3"),
             "profile_sha256": record["profile_sha256"],
             "server_id": record["server_id"],
         },

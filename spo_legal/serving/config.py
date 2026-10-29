@@ -16,6 +16,14 @@ PROJECT_ROOT = _PACKAGE_PARENT if _SOURCE_CHECKOUT else Path.cwd()
 DEFAULT_PROFILE = PROJECT_ROOT / "configs/serving/qwen35_4b_bf16.json"
 DEFAULT_WORKSPACE = PROJECT_ROOT / "work/serving"
 
+# These native BF16 checkpoints share the HTTP contract, but not the reasoning parser.
+MODEL_PARSERS = {
+    "Qwen/Qwen3.5-4B": "qwen3",
+    "Qwen/Qwen3.5-9B": "qwen3",
+    "google/gemma-4-E4B-it": "gemma4",
+    "aisingapore/Gemma-SEA-LION-v4.5-E2B-IT": "gemma4",
+}
+
 
 def keys(value: Any, required: set[str], optional: set[str] | None = None) -> None:
     """Reject misspellings instead of quietly ignoring execution settings."""
@@ -51,14 +59,14 @@ def load_profile(path: Path) -> dict[str, Any]:
         r"[0-9a-f]{40}", model["revision"]
     ):
         raise EngineError("immutable_model_revision_required")
-    if model["repository"] not in {"Qwen/Qwen3.5-4B", "Qwen/Qwen3.5-9B"}:
-        raise EngineError("this_initial_engine_supports_qwen35_4b_and_9b_only")
+    if model["repository"] not in MODEL_PARSERS:
+        raise EngineError("unsupported_serving_model_repository")
     if not isinstance(model["served_name"], str) or not re.fullmatch(
         r"[\w.-]+", model["served_name"]
     ):
         raise EngineError("invalid_served_name")
     if model["dtype"] != "bfloat16":
-        raise EngineError("this_initial_engine_requires_bfloat16")
+        raise EngineError("serving_profile_requires_bfloat16")
     server = profile["server"]
     keys(
         server,
@@ -78,7 +86,12 @@ def load_profile(path: Path) -> dict[str, Any]:
             "startup_timeout_seconds",
             "shutdown_grace_seconds",
         },
+        {"reasoning_parser"},
     )
+    # Older Qwen v2 profiles omitted this field. Gemma profiles must select it explicitly.
+    parser = server.setdefault("reasoning_parser", "qwen3")
+    if parser != MODEL_PARSERS[model["repository"]]:
+        raise EngineError("reasoning_parser_does_not_match_model")
     if server["host"] != "127.0.0.1":
         raise EngineError("loopback_bind_required")
     if type(server["enforce_eager"]) is not bool:
@@ -145,8 +158,19 @@ def require_cached_model(profile: dict[str, Any], workspace: Path) -> dict[str, 
     """Reject missing weight shards before allocating a GPU engine or starting its timer."""
     directory = model_snapshot_path(profile, workspace)
     required = ["config.json", "tokenizer.json", "tokenizer_config.json"]
+    # Gemma supplies additional EOS IDs here. The pinned Qwen 9B has no such file.
+    if MODEL_PARSERS[profile["model"]["repository"]] == "gemma4":
+        required.append("generation_config.json")
     if any(not (directory / name).is_file() for name in required):
         raise EngineError("model_cache_incomplete_run_download_first")
+    tokenizer = read_json(directory / "tokenizer_config.json")
+    if not isinstance(tokenizer, dict):
+        raise EngineError("invalid_cached_tokenizer_config")
+    if (
+        not tokenizer.get("chat_template")
+        and not (directory / "chat_template.jinja").is_file()
+    ):
+        raise EngineError("model_cache_missing_chat_template_run_download_first")
     index = directory / "model.safetensors.index.json"
     expected_bytes = None
     if index.is_file():
@@ -207,7 +231,7 @@ def launch_command(profile: dict[str, Any], workspace: Path) -> list[str]:
         "--generation-config",
         "vllm",
         "--reasoning-parser",
-        "qwen3",
+        server.get("reasoning_parser", "qwen3"),
         "--language-model-only",
         "--no-enable-prefix-caching",
         "--enable-chunked-prefill",

@@ -21,7 +21,8 @@
     "cpu_threads": 2,
     "enforce_eager": true,
     "startup_timeout_seconds": 1200,
-    "shutdown_grace_seconds": 30
+    "shutdown_grace_seconds": 30,
+    "reasoning_parser": "qwen3"
   },
   "monitoring": {
     "sample_interval_seconds": 5,
