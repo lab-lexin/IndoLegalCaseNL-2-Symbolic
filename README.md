@@ -56,7 +56,7 @@ Exact selected reasoning + marked context
 | [PLAN.md](PLAN.md) | Objectives, research phases, current evidence, and the next development iteration |
 | [PROMPTING.md](PROMPTING.md) | Current translator/correction/verbalizer instructions and demonstrations |
 | [CODEBASE.md](CODEBASE.md) | How the code moves data through one run |
-| [Model serving and endpoint inference](spo_legal/serving/README.md) | Qwen serving, separate connection/generation settings, and the shared translation route; integration is implemented with static review only |
+| [Model serving and endpoint inference](spo_legal/serving/README.md) | Qwen, Gemma and SEA-LION serving profiles, separate connection/generation settings, and the shared translation route; new model profiles have static verification only |
 | [Archived small-model pilots](deprecated/small_lm/ARCHIVE.md) | Retired Kaggle/standalone workflows; active inference uses the shared runner and runtime assets live under `work/serving/` |
 | [Data preparation](docs/DATA_PREPARATION.md) | Audit, Luna selection, packet export, proportional selection and stratified split/subset CSVs |
 | [Codex Luna sectionizer](data_preparation/codex_luna_sectionizer/README.md) | Article/element selection, 250-case collection lists and resumable named batches |

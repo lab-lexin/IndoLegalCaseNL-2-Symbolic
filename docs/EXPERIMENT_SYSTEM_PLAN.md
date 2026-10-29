@@ -984,10 +984,24 @@ separate from serving compatibility; this handoff does not assert that those mod
 have finished downloading or have run successfully. Gemma E2B's original parent model
 is optional if a matched comparison of SEA-LION adaptation is later selected.
 
-The current server is a Qwen-specific vLLM implementation: it permits only Qwen 3.5
-4B/9B, requires BF16, and hardcodes the `qwen3` reasoning parser. Model-family template,
-parser, and launch handling must be explicit before adding Gemma/SEA-LION. Backend,
-environment, precision, cache/context, device, and host paths remain serving settings;
+The 29 October serving extension accepts all four native BF16 checkpoints, with an
+explicit family-checked `server.reasoning_parser`: `qwen3` for Qwen and `gemma4` for
+Gemma/SEA-LION. Pinned checkpoint templates are reused; both families accept the
+existing adapter's `enable_thinking` switch. Cache preflight also checks template
+presence and Gemma's supplied generation config. Qwen 9B has no such config at its
+pinned revision, so it is not required there. The same vLLM 0.32.0 environment and
+cached revisions are reused. Gemma/SEA-LION runtime compatibility on the DGX remains unverified; no server,
+experiment or automated test was run for this increment.
+
+New `gemma4_e4b_bf16.json` and `sea_lion45_e2b_bf16.json` serving profiles, shared
+`gemma4_thinking.json` / `gemma4_non_thinking.json` generation controls and three
+matching direct experiment examples cover the remaining models. The 9B profile now
+uses two sequences and a 4 GiB KV pool; the new Gemma profiles use the same capacity.
+All retain 32K context and eager execution. Profiles are alternate launches under
+the existing single-engine workspace lock, not multi-instance support. See the
+[serving model table and commands](../spo_legal/serving/README.md#select-a-comparison-model).
+
+Backend, environment, precision, cache/context, device, and host paths remain serving settings;
 per-request thinking/sampling/output choices remain experiment settings. Begin with
 the required models and backend; additional backends are extensions of this boundary.
 

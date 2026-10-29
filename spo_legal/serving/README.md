@@ -14,10 +14,11 @@ installation, model call, fixture execution or automated test accompanied this c
 
 | Configuration | Responsibility |
 | --- | --- |
-| `configs/serving/qwen35_4b_bf16.json` and `qwen35_9b_bf16.json` | Pinned weights, backend/environment, device, context, memory and resource guard settings. |
+| `configs/serving/*_bf16.json` | Pinned Qwen 4B/9B, Gemma E4B or SEA-LION E2B weights, parser, device, context, memory and resource guard settings. |
 | `configs/serving/qwen35_4b_bf16_concurrent.json` | Experimental two-sequence Qwen 4B profile, with a 4 GiB KV pool and the same context, precision and checkpoint. Not runtime-verified. |
 | A connection file | Endpoint, served model, credential reference, declared capabilities and model/launch identity. |
 | `configs/generation/qwen35_thinking.json` or `qwen35_non_thinking.json` | Explicit thinking and sampling controls for experiment calls. |
+| `configs/generation/gemma4_thinking.json` or `gemma4_non_thinking.json` | Gemma-family controls, shared by Gemma E4B and SEA-LION E2B. |
 | Experiment JSON or existing run flags | Packet selection, direct/staged procedure, prompt style, temperature, output ceiling, timeout, correction and requested reconstruction. |
 
 The project-wide launcher now references these existing connection and generation
@@ -28,9 +29,86 @@ requested model stages in a run; different providers per stage are not implement
 
 These editable configs live in the project checkout. For an installed wheel outside
 the checkout, provide copied configuration paths explicitly. Default serving profiles
-are Qwen 3.5 BF16 only; Gemma/SEA-LION family launch support and local fine-tuned/LoRA
-loading remain separate work. The HTTP adapter can call a separately served compatible
+cover the four BF16 checkpoints below; local fine-tuned/LoRA loading remains separate
+work. The HTTP adapter can call a separately served compatible
 model when its connection describes the actual supported controls and identity.
+
+## Select a comparison model
+
+The 29 October extension adds local launch configuration for all four selected models.
+Gemma/SEA-LION launch and generation have not been verified on the DGX. The same pinned
+vLLM 0.32.0 environment is used; no dependency upgrade or new backend is introduced.
+
+| Serving config in `configs/serving/` | Served name | Parser | Sequences / KV pool | Minimum available RAM before start |
+| --- | --- | --- | --- | --- |
+| `qwen35_4b_bf16.json` | `spo-qwen35-4b` | `qwen3` | 1 / 2 GiB | 32 GiB |
+| `qwen35_4b_bf16_concurrent.json` | `spo-qwen35-4b` | `qwen3` | 2 / 4 GiB | 32 GiB |
+| `qwen35_9b_bf16.json` | `spo-qwen35-9b` | `qwen3` | 2 / 4 GiB | 48 GiB |
+| `gemma4_e4b_bf16.json` | `spo-gemma4-e4b` | `gemma4` | 2 / 4 GiB | 48 GiB |
+| `sea_lion45_e2b_bf16.json` | `spo-sea-lion45-e2b` | `gemma4` | 2 / 4 GiB | 40 GiB |
+
+All profiles use BF16, 32,768 total context tokens, chunked prefill with a 1,024-token
+iteration budget, and eager execution. The 9B profile now has two sequences and a 4 GiB
+KV pool; existing 4B capacities are unchanged. These are editable starting settings,
+not measured capacity/performance guarantees. Resource watermarks are best-effort
+checks, not memory reservations. One owned engine per workspace is still enforced;
+these profiles use the same port and are alternatives, not simultaneous launches.
+
+`server.reasoning_parser` is explicit and checked against the selected model family.
+Older Qwen version-2 profiles without it retain `qwen3`. Both families accept the
+adapter's `chat_template_kwargs.enable_thinking`. The launcher uses the pinned
+checkpoint's own template; cache checks require a template as well as the tokenizer
+and weight files. Gemma also requires its supplied generation config, which carries
+additional EOS IDs. The pinned Qwen 9B does not supply this file and does not require
+it. No shared replacement template is installed.
+The exported connection records the parser with the model/revision identity.
+
+On the existing DGX, these profiles reuse the previously downloaded native snapshots
+under `work/serving/cache/weights/`, including SEA-LION's original Safetensors rather
+than GGUF. Keep the existing workspace link and environment. If the cache check fails,
+finish acquisition separately before serving; there is no automatic network fallback.
+
+Choose the matching pair below. The launch names are fresh examples; change both
+paths and the experiment's connection reference for another launch.
+
+| Model | `MODEL_PROFILE` | `MODEL_LAUNCH` | Experiment config in `configs/experiments/` |
+| --- | --- | --- | --- |
+| Qwen 9B | `qwen35_9b_bf16` | `qwen35-9b-001` | `qwen35_9b_direct.example.json` |
+| Gemma E4B | `gemma4_e4b_bf16` | `gemma4-e4b-001` | `gemma4_e4b_direct.example.json` |
+| SEA-LION E2B | `sea_lion45_e2b_bf16` | `sea-lion45-e2b-001` | `sea_lion45_e2b_direct.example.json` |
+
+For example, inside a DGX tmux terminal from the project root, after the previous
+owned server has been shut down through its normal `stop` command:
+
+```bash
+ENGINE_PYTHON="$PWD/work/serving/environments/vllm032/bin/python"
+MODEL_PROFILE="gemma4_e4b_bf16"
+MODEL_LAUNCH="gemma4-e4b-001"
+
+"$ENGINE_PYTHON" scripts/start_model.py \
+  --config "configs/serving/$MODEL_PROFILE.json" \
+  --run-dir "work/serving/servers/$MODEL_LAUNCH" \
+  --connection-output "work/serving/connections/$MODEL_LAUNCH.json"
+```
+
+After readiness, a separate terminal can use the matching experiment JSON with
+`scripts/run_experiment.py --config ...`. The examples use the existing staged
+development packet manifest, direct few-shot translation, schema output, concurrency
+2, a 16,384-token output ceiling and a 7,200-second request deadline. Correction and
+reconstruction are disabled. Review packet selection and use a fresh experiment ID
+before running. No example starts the model server automatically.
+
+The Gemma-family generation files use top-p 0.95, top-k 64, repetition penalty 1.0,
+presence penalty 0.0 and seed 42. Their example experiments set temperature 1.0.
+These sampling starting points follow the pinned checkpoints' generation configs;
+they are not tuned for legal SR. Qwen examples retain their own sampling settings
+and temperature 0.7. Thinking is disabled in the examples; select the corresponding
+`thinking` file to enable it. The output allowance then includes reasoning and final
+answer tokens. A seed is recorded, not a guarantee of identical GPU outputs.
+
+References: [vLLM 0.32 reasoning parsers and thinking controls](https://docs.vllm.ai/en/v0.32.0/features/reasoning_outputs/),
+[pinned Gemma E4B generation config](https://huggingface.co/google/gemma-4-E4B-it/blob/ee0ef6023621cff504d758262d4e04895a5af4a2/generation_config.json),
+[pinned SEA-LION generation config](https://huggingface.co/aisingapore/Gemma-SEA-LION-v4.5-E2B-IT/blob/c028f609f6f84dd0e9b669dad9dc1f9fd61b8bed/generation_config.json).
 
 ## Start serving with its own configuration
 
@@ -125,7 +203,7 @@ disabled, and unknown configuration fields or unsupported controls are rejected.
 Choose `configs/serving/qwen35_4b_bf16_concurrent.json` in the start command to try
 two sequences. It reuses exactly the same pinned BF16 checkpoint/cache as the
 single-sequence profile, uses the same port, and is an alternative launch rather
-than a second simultaneous engine. The original profiles remain unchanged.
+than a second simultaneous engine. The single-sequence Qwen 4B capacity is unchanged.
 
 | Serving field | Meaning |
 | --- | --- |
