@@ -1,4 +1,4 @@
-"""Stage-specific instructions and two connected fictional demonstrations."""
+"""Stage-specific instructions and connected fictional demonstrations."""
 
 from __future__ import annotations
 
@@ -67,11 +67,12 @@ def stage_input(stage: str, data: dict[str, Any]) -> str:
         return passage_document(data)
     if stage == STAGES[1]:
         return (
-            "## Shared referents\n\n" + json_block(data["objects"])
+            "## Source referents (not final graph objects)\n\n" + json_block(data["referents"])
             + "\n\n## Resolved text\n\n" + passage_document(data)
+            + "\n\n## Reference issues\n\n" + json_block(data.get("issues", []))
         )
     return (
-        "## Established objects\n\n" + json_block(data["objects"])
+        "## Source referents to bind\n\n" + json_block(data["referents"])
         + "\n\n## Prepared article and element membership\n\n"
         + json_block(data["analyses"])
         + "\n\n## Decomposition to consume\n\n" + json_block(data["decomposition"])
@@ -115,7 +116,7 @@ def compile_stage(
                 output = example["decomposition"]
             else:
                 example_input = {
-                    "objects": resolved["objects"],
+                    "referents": resolved["referents"],
                     "analyses": resolved["analyses"],
                     "decomposition": example["decomposition"],
                 }
@@ -145,6 +146,6 @@ def compile_stage(
         response_schema=SCHEMAS[stage](),
         response_contract=(
             f"staged_{stage.removeprefix('translation_')}"
-            + ("_v1" if stage == STAGES[2] else "_v2")
+            + "_v4"
         ),
     )

@@ -46,6 +46,11 @@ Preserve the meaning carried by the relations and their scope:
 - Grounds: explain the stated link between reasons and a conclusion.
 - Source differences: retain differing descriptions and unresolved ambiguity without
   silently correcting or merging them.
+- Unknown source text: reproduce the literal marker `_unk_` exactly wherever the
+  represented content contains it. Keep its surrounding damaged digits/wording and
+  any separately supplied written amount. Do not replace it with a guessed number,
+  expand it to a word, remove its underscores, or silently repair a numeric form
+  from the written amount. Repeated `_unk_` markers do not establish shared identity.
 
 An intended sale is not an actual sale. An absent requirement is not a negative fact.
 A necessary condition must not become a sufficient condition. A court's stated conclusion

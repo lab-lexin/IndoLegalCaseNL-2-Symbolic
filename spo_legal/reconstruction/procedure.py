@@ -4,9 +4,11 @@ from __future__ import annotations
 
 from typing import Any
 
+from ..errors import InputError
 from ..execution.calls import RecordedCalls
 from ..execution.layout import stage_file
 from ..execution.recording import RunRecorder, write_json
+from ..representation.schema import core_sections
 from .prompts import compile_verbalizer, fixture_rendering, verbalizer_input
 
 
@@ -28,6 +30,24 @@ def reconstruct(
         fixture=lambda: fixture_rendering(core),
         fixture_origin="deterministic_spo_rendering",
     )
+    content = list(core["objects"].values())
+    for section in core_sections(core):
+        content.append(section.get("heading", ""))
+        content.extend(item["spo"][1] for item in section["statements"])
+    # IDs are identifiers, so a name such as o_unk_amount is not source text.
+    has_unknown = any("_unk_" in value for value in content)
+    marker_preserved = not has_unknown or "_unk_" in text
+    write_json(
+        recorder.artifact("verbalizer", "preservation.json"),
+        {
+            "valid": marker_preserved,
+            "unknown_marker_required": has_unknown,
+            "unknown_marker_present": "_unk_" in text,
+            "meaning_assessed": False,
+        },
+    )
+    if not marker_preserved:
+        raise InputError("unknown_marker_not_preserved")
     recorder.artifact("final", "reconstruction.txt").write_bytes(text.encode("utf-8"))
     recorder.metadata["artifacts"]["reconstruction"] = stage_file(
         "final", "reconstruction.txt"

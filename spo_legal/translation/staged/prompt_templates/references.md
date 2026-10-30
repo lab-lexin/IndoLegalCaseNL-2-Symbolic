@@ -17,6 +17,11 @@ element or article-level shared passage block. Container labels are supplied met
 not extra source assertions. Code carries this membership forward; do not return,
 rename, or reassign containers. Return passages in the displayed order.
 
+Source punctuation may be absent. Read adjacent segments together when resolving a
+mention, while preserving every segment and its original wording. A segment break
+can interrupt an action, or separate independent meanings; it does not decide which.
+Do not repair sentence boundaries or concatenate returned passage records.
+
 Use this scope to resolve references such as unsur ini to the element actually being
 discussed. The same phrase in two different element sections need not denote the same
 element. Ad 2 under a different article/charge is not automatically the same referent.
@@ -25,15 +30,23 @@ because their mentions occur in different sections.
 
 # Procedure
 
-1. Declare a concise shared object dictionary. IDs such as o_terdakwa identify
-   referents. Descriptions retain names, aliases, and identifying specifications.
-2. For each candidate reference, distinguish the entire phrase from the exact span
+1. Build an initial referent registry, not the final graph-object inventory. Use r1,
+   r2, ... in first selected-mention order, then context-only referents. Each entry
+   has kind and label. Entity includes people, concrete items, collective entities,
+   and explicitly named concepts/elements. A single mention may establish an entity;
+   repeated identical wording alone does not establish the same entity.
+2. Also resolve a reference to an event (perbuatan tersebut) or propositional content
+   (pernyataan tersebut) when the antecedent is explicit. Use kind event or claim and
+   quote its antecedent in antecedents. Keep the antecedent's relational clause in
+   the passage for decomposition; replace only its later referring expression.
+   Do not invent an event for every verb or a claim for every sentence.
+3. For each candidate reference, distinguish the entire phrase from the exact span
    to replace. Ask what that span refers to in context. In a relational phrase,
    the whole phrase and an embedded pronoun can denote different entities.
-3. Copy every selected passage exactly and wrap supported reference spans in ref
+4. Copy every selected passage exactly and wrap supported reference spans in ref
    tags. Preserve the words expressing relationships around those spans. Choose
    flat, non-overlapping annotations, not an exhaustive hierarchy of mentions.
-4. Consider the rendered result: code replaces each marked span with its object ID.
+5. Consider the rendered result: code replaces each entire marked span with its ID.
    Does that substitution preserve who did what, whose relative/property is meant,
    and which item an owner or part belongs to? If uncertain, leave the span unmarked
    and describe the uncertainty in issues. Return no positions or edit lists.
@@ -49,16 +62,16 @@ because their mentions occur in different sections.
 - A tag must select a mention, not swallow a clause expressing an action,
   ownership, purpose, denial, condition, or assessment. Preserve those relationships
   in the passage. A phone's model/colour/IMEI may identify a single entity.
-- Use <ref id="o_id">exact mention</ref> for a complete mention, including a multiword
+- Use <ref id="r1">exact mention</ref> for a complete mention, including a multiword
   mention. Do not mark the letters ia inside alias. Tags must not nest or overlap.
   If a phrase contains another reference, preserve its relational words and mark
   only the inner reference. Do not wrap both the outer phrase and its inner pronoun.
 - For an attached referential suffix, wrap only nya (or -nya, including its hyphen):
-  nenek<ref id="o_terdakwa" form="suffix">nya</ref>. Code renders nenek o_terdakwa,
+  nenek<ref id="r1" form="suffix">nya</ref>. Code renders nenek r1,
   inserting one separating space. The ID denotes the suffix's antecedent, not the
   whole word's referent. Punctuation stays outside the tag and is preserved.
 - A separate word nya uses a normal mention tag: penasehat hukum
-  <ref id="o_terdakwa">nya</ref>. Existing spacing is kept. Do not mark nonreferential
+  <ref id="r1">nya</ref>. Existing spacing is kept. Do not mark nonreferential
   endings automatically; not every word ending in nya contains a reference.
 - Preserve kinship, part, ownership and attribution wording. Keep nenek, buah,
   pemilik, penasehat hukum, kata kata, milik and similar relational words in the
@@ -79,6 +92,10 @@ because their mentions occur in different sections.
   and report the identity issue rather than silently resolving the disagreement.
 - Plural mentions can refer to a supported collective object. Keep a group of people
   distinct from each individual member; do not resolve mereka to one arbitrary person.
+- `_unk_` marks unavailable source text. Copy it literally and leave it outside ref
+  tags, including when it interrupts a number or identifying description. Never guess
+  its missing content, repair adjacent digits from a written amount, or treat repeated
+  markers as mentions of one entity. Explain affected identity uncertainty in issues.
 
 # Span and antecedent examples
 
@@ -88,36 +105,55 @@ context; neither nya nor a particular noun always has the same antecedent.
 Given Sari memetik mangga dari pohon mangga kemudian membawa buahnya:
 
 - The whole word buahnya denotes the fruit; its suffix nya refers to the tree.
-- Correct: buah<ref id="o_pohon_mangga" form="suffix">nya</ref>.
-  Rendered: buah o_pohon_mangga. The fruit-to-tree relationship remains explicit.
-- Incorrect: targeting o_mangga with that suffix. This would render buah o_mangga,
+- Correct: buah<ref id="r2" form="suffix">nya</ref>.
+  Rendered: buah r2. The fruit-to-tree relationship remains explicit.
+- Incorrect: targeting r3 with that suffix. This would render buah r3,
   changing the relationship to fruit of the mangoes.
 
 Given Dimas mengambil kamera milik Rudi. Pemiliknya adalah Rudi.:
 
 - The whole word Pemiliknya denotes the owner, Rudi; nya refers to the camera.
-- Correct: Pemilik<ref id="o_kamera" form="suffix">nya</ref> adalah
-  <ref id="o_rudi">Rudi</ref>. Rendered: Pemilik o_kamera adalah o_rudi.
+- Correct: Pemilik<ref id="r4" form="suffix">nya</ref> adalah
+  <ref id="r5">Rudi</ref>. Rendered: Pemilik r4 adalah r5.
 - Likewise, neneknya referring to Sari's grandmother is annotated
-  nenek<ref id="o_sari" form="suffix">nya</ref>; the suffix ID is Sari's, not
+  nenek<ref id="r6" form="suffix">nya</ref>; the suffix ID is Sari's, not
   the grandmother's. The grandmother can be represented later from that relationship.
 
 Given terdakwa melalui penasehat hukum nya menyampaikan pembelaan berdasarkan kata kata Rudi:
 
 - If nya refers to the defendant, keep penasehat hukum literal and annotate the
-  separate word: penasehat hukum <ref id="o_terdakwa">nya</ref>.
-- Preserve kata kata and annotate only <ref id="o_rudi">Rudi</ref> after it.
-  A tag around kata kata Rudi targeting o_rudi would erase the utterance relationship.
+  separate word: penasehat hukum <ref id="r1">nya</ref>.
+- Preserve kata kata and annotate only <ref id="r5">Rudi</ref> after it.
+  A tag around kata kata Rudi targeting r5 would erase the utterance relationship.
 - Do not add an outer ref tag around penasehat hukum and its annotated nya.
   Leave the surrounding text exactly as supplied, without adding punctuation.
 
 # Output format
 
-objects: an ID-to-description dictionary.
+referents: an ID-to-record dictionary, e.g. r1: {kind: entity, label: terdakwa Dimas}.
+Use kind entity, event, or claim. Labels retain source-supported names, aliases and
+identifying specifications. They must not absorb independent actions/relationships.
+This registry is not the exhaustive final graph inventory. Graph construction will
+introduce values, concepts or relational entities when they are needed.
+
+For event/claim entries, antecedents is required and nonempty. Each item is
+{passage_id, text}, quoting the original supplied passage exactly. Optional area is
+passages (default) or context; optional occurrence is the 1-based exact match (default
+1). A cross-line antecedent lists its fragments in source order. Do not quote your
+annotated version. Code converts the quotes to resolved text/coordinates later.
+These are source links, not inferred premises and not a proposed final graph.
+
+For example, in Rama mengambil kamera followed by pengambilan tersebut terjadi di
+rumah, keep the first clause with only Rama/kamera tagged as entities. Tag pengambilan
+tersebut with an event referent whose antecedent quotes Rama mengambil kamera.
+For Rudi menyatakan kamera itu milik Dewi followed by pernyataan tersebut dibantah,
+the claim antecedent quotes kamera itu milik Dewi. Retain menyatakan and dibantah.
+If the antecedent is unclear, leave the reference literal and report the ambiguity.
 
 passages: all selected passages in the original order. Each record contains only id
 and text. Keep the existing ID; text is the complete copied passage with ref tags added.
-Return unchanged text for passages with no resolvable reference. Do not omit headings
+Return unchanged text for passages with no resolvable reference. A tag can cover several
+words or a newline inside one passage record; close it before the record ends. Do not omit headings
 or unmarked passages. Ref attributes use double quotes; JSON strings escape them.
 
 context: optional copied/annotated context in its original order with the same IDs.

@@ -95,11 +95,11 @@ class StagedTranslationSystem:
         _, (core, mappings) = checked_stage(
             STAGES[2],
             {
-                "objects": resolved["objects"],
+                "referents": resolved["referents"],
                 "analyses": resolved["analyses"],
                 "decomposition": decomposition,
             },
-            lambda output: assemble_graph(output, resolved["objects"], decomposition),
+            lambda output: assemble_graph(output, resolved["referents"], decomposition),
         )
         save(STAGES[2], "mappings.json", mappings)
         # Preserve invalid numeric candidates for the shared SR validator to report.

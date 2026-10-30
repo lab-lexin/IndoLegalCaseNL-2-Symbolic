@@ -8,10 +8,10 @@ from ...errors import InputError
 from ...representation.schema import SECTION_SCHEMA_VERSION, provider_schema
 from ..contracts import TranslationStageError
 
-STAGED_VERSION = "0.4"
+STAGED_VERSION = "0.8"
 StagedTranslationError = TranslationStageError
 STAGES = ("translation_references", "translation_decomposition", "translation_graph")
-PROMPT_VERSIONS = dict.fromkeys(STAGES, "0.4")
+PROMPT_VERSIONS = dict.fromkeys(STAGES, "0.8")
 
 
 class ContractError(InputError):
@@ -86,47 +86,87 @@ ID_LISTS = {"type": "object", "additionalProperties": TEXT_LIST}
 
 def reference_schema() -> dict[str, Any]:
     passage = obj({"id": TEXT, "text": TEXT}, ["id", "text"])
+    antecedent = obj(
+        {
+            "passage_id": TEXT,
+            "text": TEXT,
+            "area": {"type": "string", "enum": ["passages", "context"]},
+            "occurrence": {"type": "integer", "minimum": 1},
+        },
+        ["passage_id", "text"],
+    )
+    referent = {
+        "anyOf": [
+            obj(
+                {"kind": {"type": "string", "enum": ["entity"]},
+                 "label": TEXT, "antecedents": array(antecedent)},
+                ["kind", "label"],
+            ),
+            obj(
+                {"kind": {"type": "string", "enum": ["event", "claim"]},
+                 "label": TEXT, "antecedents": {**array(antecedent), "minItems": 1}},
+                ["kind", "label", "antecedents"],
+            ),
+        ]
+    }
     return obj(
         {
-            "objects": LABELS,
+            "referents": {"type": "object", "additionalProperties": referent},
             "passages": array(passage),
             "context": array(passage),
             "issues": TEXT_LIST,
         },
-        ["objects", "passages"],
+        ["referents", "passages"],
     )
 
 
 def decomposition_schema() -> dict[str, Any]:
-    argument = obj(
-        {"role": TEXT, "referent_id": TEXT}, ["role", "referent_id"]
+    fragment = obj(
+        {
+            "passage_id": TEXT,
+            "text": TEXT,
+            "occurrence": {"type": "integer", "minimum": 1},
+        },
+        ["passage_id", "text"],
     )
+    argument = {
+        "anyOf": [
+            obj({"role": TEXT, "referent_id": TEXT}, ["role", "referent_id"]),
+            obj({"role": TEXT, "unit_id": TEXT}, ["role", "unit_id"]),
+        ]
+    }
     unit = obj(
         {
             "id": TEXT,
-            "text": TEXT,
-            "passage_id": TEXT,
-            "occurrence": {"type": "integer", "minimum": 1},
-            "source": {"type": "string", "enum": ["resolved"]},
+            "source_fragments": array(fragment),
             "parent_id": NULLABLE_TEXT,
             "connector": TEXT,
+            "predicate": NULLABLE_TEXT,
             "about": TEXT,
             "arguments": array(argument),
         },
-        ["id", "text", "passage_id", "parent_id", "connector"],
+        ["id", "source_fragments", "parent_id", "connector", "predicate"],
     )
     section = obj(
         {"id": TEXT, "heading": TEXT, "units": array(unit)},
         ["id", "heading", "units"],
     )
-    occurrence = obj({"id": TEXT, "unit_ids": TEXT_LIST}, ["id", "unit_ids"])
+    occurrence = obj(
+        {"id": TEXT, "unit_ids": TEXT_LIST, "referent_id": TEXT},
+        ["id", "unit_ids"],
+    )
+    connection = obj(
+        {"id": TEXT, "from": TEXT, "relation": TEXT, "to": TEXT, "cue": TEXT},
+        ["id", "from", "relation", "to", "cue"],
+    )
     return obj(
         {
             "sections": array(section),
             "shared_occurrences": array(occurrence),
+            "connections": array(connection),
             "issues": TEXT_LIST,
         },
-        ["sections", "shared_occurrences"],
+        ["sections", "shared_occurrences", "connections"],
     )
 
 
@@ -144,8 +184,13 @@ def graph_schema() -> dict[str, Any]:
             "new_objects": LABELS,
             "sections": array(section),
             "unit_statements": ID_LISTS,
+            "connection_statements": ID_LISTS,
             "occurrence_objects": LABELS,
+            "referent_bindings": LABELS,
             "issues": TEXT_LIST,
         },
-        ["new_objects", "sections", "unit_statements", "occurrence_objects"],
+        [
+            "new_objects", "sections", "unit_statements",
+            "connection_statements", "occurrence_objects", "referent_bindings",
+        ],
     )

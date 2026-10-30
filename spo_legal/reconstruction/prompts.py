@@ -8,7 +8,7 @@ from typing import Any
 from ..prompts.common import CompiledPrompt, json_block, load_template
 from ..representation.schema import core_sections, representation_version, semantic_core
 
-VERBALIZER_PROMPT_VERSION = "0.5"
+VERBALIZER_PROMPT_VERSION = "0.6"
 
 
 def verbalizer_input(representation: Any) -> dict[str, Any]:
