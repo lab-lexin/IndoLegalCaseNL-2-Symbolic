@@ -49,7 +49,7 @@ Completed requests, packets, reports, metadata, CSVs and code ZIPs retained thei
 The 11 unstarted requests in `other_001` received current paths; their original versions
 and before/after fingerprints are saved once in
 `outputs/other_001/01_inputs/request_paths_before_move.zip`, relative to the Luna workspace.
-The central path resolver handles historical packet/CSV references. Runtime 1.2 loads
+The central path resolver handles historical packet/CSV references. Runtime 1.3 loads
 old archive member names and relocates their filesystem access without replacing ZIPs.
 
 ## Inventory and collection planning

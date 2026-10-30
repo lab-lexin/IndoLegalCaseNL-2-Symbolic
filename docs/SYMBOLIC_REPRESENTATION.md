@@ -27,27 +27,39 @@ attachment-preserving decomposition and event/claim graph construction in one ca
 Its fictional examples demonstrate direct SPOs alongside alias reuse, nested purposes
 and event properties, returning only final SR JSON. The v0.10 instructions clarify that
 identifying specifications can stay in an entity label while expressed relationships
-need edges. Its [v0.10 run](runs/development/20261026-direct-v010-five-case/review.md)
+need edges. Its [v0.10 run](../runs/development/20261026-direct-v010-five-case/review.md)
 accepted four SRs structurally but retained meaning errors and destructive repairs;
 Bale Bandung's repair created a rejected cycle. No tests or reconstruction were run.
 The preceding v0.9
-[five-case run](runs/development/20261026-direct-v09-five-case/review.md) accepted four
+[five-case run](../runs/development/20261026-direct-v09-five-case/review.md) accepted four
 SRs structurally and rejected one initial cycle. Source inspection found substantial
 meaning errors, so these conventions remain translation targets rather than reliably
 achieved behavior. No tests or reconstruction were run.
 The earlier v0.8
-[seven-case translation-only run](runs/development/20261022-seven-case-translation-v08/review.md)
+[seven-case translation-only run](../runs/development/20261022-seven-case-translation-v08/review.md)
 exercised the preceding prompt and completed structurally, but source review found meaning
 errors. No automated tests were run; the SR schema remains v0.2.
 
 ## Research scope
 
-Staged v0.1 now implements the same target core through three initial calls: referent
-resolution, connected decomposition and graph construction. Intermediate source links,
-trees and mappings are saved outside the core. Code applies referent substitutions
-and assembles sections/objects. The first authorized staged three-case attempt stopped
-at reference validation for every case, so no staged SR exists yet. No fixes, reruns or
-tests were performed. See the realization guide and retained run review for the limits.
+Staged v0.8 targets the same v0.2 core through three calls: reference resolution,
+decomposition and graph construction. Its initial `rN` registry identifies entities,
+events and claims; it is not the exhaustive final object inventory. A whole multiword
+mention becomes one ID, with its description available beside the resolved text.
+Embedded suffixes retain surrounding relational words. Event/claim antecedents remain
+decomposable clauses, then bind to event objects or statement/group content in the graph.
+
+Decomposition uses a concrete working unit: a central predication with arguments and
+scoped qualifications. Simple predications use direct SPOs. Introduce event anchors
+only where roles, circumstances, reference or scope require them. Do not force a
+reasoning template or infer unstated links. Source order is separate from event time.
+Code assigns sequential final `oN/eN/sN/gN` IDs without changing source-sensitive
+predicate distinctions. These conventions reduce naming variation, not all possible
+semantic variation. Trees and mappings stay outside the final core.
+
+This increment has source inspection only; it has not been exercised through tests
+or model calls. Earlier v0.7 fictional execution and failed judicial attempts remain
+separate evidence. See the [current realization contract](TRANSLATION_PIPELINE_REALIZATION.md#current-implementation-explicit-reference-and-predication-handoffs-v08).
 
 The current subject is substantive theft reasoning under the old KUHP provisions cited
 in the selected judgments. Cover taking an item, its ownership, and intention to possess
@@ -257,7 +269,7 @@ implemented as v0.2 technical support. Section IDs identify containers, not prop
 an element appearing in an SPO must still be represented as a referent in `objects`.
 The validator accepts v0.1 and v0.2 as distinct exact formats, rejecting a mixed core.
 
-The [fictional section fixture](deprecated/data/examples/synthetic_sections.representation.json)
+The [fictional section fixture](../deprecated/data/examples/synthetic_sections.representation.json)
 illustrates technical traversal and a group referencing statements from another section.
 It predates the event/claim convention and is not its canonical example. Translator
 v0.10 and its fictional book/camera demonstrations apply the newer convention in
@@ -306,10 +318,10 @@ Inspect source → SPO before inspecting SPO → reconstruction. When an output 
 
 ## Corrected development examples
 
-The [five-case review](deprecated/data/examples/reviewed_five_case_v02/review.md) starts from the
+The [five-case review](../deprecated/data/examples/reviewed_five_case_v02/review.md) starts from the
 accepted outputs of the 2026-10-14 development batch and supplies separate corrected
 v0.2 examples. Read the selected source, corrected representation, and passage mapping
-together. [manifest.json](deprecated/data/examples/reviewed_five_case_v02/manifest.json) records
+together. [manifest.json](../deprecated/data/examples/reviewed_five_case_v02/manifest.json) records
 the original packet/output hashes, statement mappings, and unresolved source issues.
 
 These are Codex-assisted, source-reviewed development drafts awaiting researcher
@@ -329,11 +341,11 @@ The v0.2 pipeline passed its earlier offline checks and completed the five-case
 The corrected examples clarified the target first applied by translator v0.7, correction
 v0.7 and verbalizer v0.5. Their two fictional demonstrations remain separate from the
 five corrected case answers. Focused offline checks passed. The
-[2026-10-20 development review](runs/development/20261020-five-case-events-v07/review.md)
+[2026-10-20 development review](../runs/development/20261020-five-case-events-v07/review.md)
 records four completed cases and one failed correction; accepted outputs still omit or
 change meaning. Correction v0.7 now proposes restricted edits for deterministic assembly,
 verified offline and used in the subsequent
-[five-case live batch](runs/development/20261020-restricted-edits-v07/review.md). All five
+[five-case live batch](../runs/development/20261020-restricted-edits-v07/review.md). All five
 completed, but some repairs erased meaningful targets by replacing them with `null`.
 This is a repair-quality problem; scope checks do not establish semantic faithfulness.
 The remaining work is:

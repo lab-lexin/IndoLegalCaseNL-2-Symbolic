@@ -506,9 +506,27 @@ Automated tests remain deferred at the user's request.
 ## Step 4: Documentation organization
 
 Keep `README.md` as the project entry point and `AGENTS.md` as contributor/agent
-instructions at the project root. Move project-level explanatory documents into
-`docs/` during the later refactor, updating their links and descriptions of behavior.
-This planning update has not moved those existing files.
+instructions at the project root. Project-level explanatory documents now live in
+`docs/`. The 28 October documentation cleanup moved the six existing root guides,
+rebased their relative links, and updated README and contributor reading paths.
+
+```text
+README.md
+AGENTS.md
+docs/
+  EXPERIMENT_SYSTEM_PLAN.md
+  PLAN.md
+  DATA_PREPARATION.md
+  SYMBOLIC_REPRESENTATION.md
+  TRANSLATION_PIPELINE_DESIGN.md
+  TRANSLATION_PIPELINE_REALIZATION.md
+  PROMPTING.md
+  CODEBASE.md
+```
+
+Commands documented in these guides use the project root as their working directory.
+Existing research decisions, implementation notes and retained evidence remain in
+their respective guides; document consolidation is a separate editorial decision.
 
 | Document role | Responsibility |
 | --- | --- |

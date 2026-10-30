@@ -6,11 +6,22 @@ and the boundary between instructions and evaluated model behavior.
 
 ## Staged prompts
 
+Current staged prompts are v0.8; the source-free verbalizer is v0.6. References returns
+typed `referents` and full flat-tagged copies, with checked antecedents for event/claim
+anaphora. Whole multiword mentions still become one ID. Decomposition returns exact
+fragments, a central `predicate`, argument links and optional explicit connections.
+Graph construction returns abstract `referent_bindings` alongside SPOs and mappings;
+code normalizes identifiers for a structurally valid candidate without changing labels
+or predicate meanings. Three fictional chains illustrate the handoffs. See the
+[current contracts](TRANSLATION_PIPELINE_REALIZATION.md#current-implementation-explicit-reference-and-predication-handoffs-v08).
+This increment has source review only, without tests, compilation or model calls.
+The earlier milestones below retain the versions and limitations of their own runs.
+
 `--translation-system staged` selects three initial calls with separate response
 contracts, templates, versions/hashes, requests/responses and usage. The first authorized
-[three-case attempt](runs/development/20261027-staged-v01-hard-three/review.md) rejected
-all reference outputs for overlap/nonexistent occurrences. Downstream stages remain
-unexercised; no fixes, reruns, tests or reconstruction were performed.
+[three-case attempt](../runs/development/20261027-staged-v01-hard-three/review.md) rejected
+all reference outputs for overlap/nonexistent occurrences. Downstream stages were
+unexercised in that attempt; no fixes, reruns, tests or reconstruction accompanied it.
 
 | Template under `translation/staged/prompt_templates/` | Responsibility |
 | --- | --- |
@@ -19,7 +30,7 @@ unexercised; no fixes, reruns, tests or reconstruction were performed.
 | `graph.md` | Consume decomposition, choose direct/event/claim SPOs, preserve identities and map units to graph records |
 
 Each follows task -> input -> procedure -> preservation rules -> output format -> final
-inspection. Few-shot mode includes two fixed fictional chains from `examples.json`;
+inspection. Few-shot mode includes three fixed fictional chains from `examples.json`;
 the compiler derives each later example's input from earlier outputs. Zero-shot omits
 those demonstrations. Corrected development-case answers are not supplied.
 
@@ -27,13 +38,14 @@ The first model sees clearly labelled context/passages with exact text and IDs. 
 strips reference tags to require exact equality with the source, then renders all
 references in one pass. Annotated multiword mentions identify their own location;
 form="suffix" marks just an attached nya/-nya and inserts a separating space on rendering.
-The model does not generate word numbers, character offsets or occurrence lists. The
+The model does not generate word numbers or character offsets. An abstract antecedent
+quote can use an optional 1-based occurrence to distinguish repeated wording. The
 second model now sees only resolved text/context with shared referents. The graph model
-receives only the actual decomposition and established objects. Original text is retained
-outside downstream requests for inspection. All three stage prompts are now v0.4. Reference
+receives only the actual decomposition and referents. Original text is retained
+outside downstream requests for inspection. The v0.4 milestone used all three prompts at v0.4. Reference
 response contract v2 uses objects/passages, with optional context and issues; tags must
 not nest and ordinary mentions cannot cut words. Exact copying does not prove correct
-antecedents or mention boundaries. The [later annotation run](runs/development/20261027-annot2/review.md)
+antecedents or mention boundaries. The [later annotation run](../runs/development/20261027-annot2/review.md)
 received three normal responses (28,597 tokens), all rejected at references: nested
 tags, an inserted comma and a deleted word. Local path recovery is recorded separately;
 no paid response was repeated. No code/prompt fixes or automated tests were performed.
@@ -61,14 +73,14 @@ The two fictional chains now include prepared scope. The second demonstrates `un
 resolving to different element objects across Ad 2 and Ad 3 while reusing the same camera,
 owner and court. Reference/decomposition/graph response shapes are unchanged. Older
 packets without an index must be explicitly prepared; the staged system does not guess
-boundaries. See [six structured development inputs](data/development/staged/README.md).
+boundaries. See [six structured development inputs](../data/development/staged/README.md).
 
 Staged calls default to 24,576 maximum output tokens, configurable with
 `--max-output-tokens`; direct and standalone verbalization retain 8,192 by default.
 The shared request carries this neutral setting into Gemini's `maxOutputTokens`, and
 run/batch settings record it. V0.4 received source inspection only: no tests, fixture
 execution, prompt-compilation checks or model calls. The latest execution evidence is
-the [v0.3 three-case run](runs/development/20261027-a3/review.md): one complete staged SR
+the [v0.3 three-case run](../runs/development/20261027-a3/review.md): one complete staged SR
 with semantic problems, one reference rejection and one decomposition token cutoff.
 Correction remains disabled by default; no intermediate repair was added.
 
@@ -126,18 +138,18 @@ Prepared passage IDs/text + marked context
 
 | Resource | Responsibility | Current version |
 | --- | --- | --- |
-| [Translator](spo_legal/translation/direct/prompt_templates/translator.md) | Direct SPO first, entity/relationship separation, shared referents, connected decomposition and role/source audit | 0.10 |
-| [Synthetic examples](spo_legal/translation/direct/prompt_templates/examples.json) | Two fixed fictional input/output demonstrations | Simple carrying plus nested purposes; simple conceptual inclusions plus joint sale/evidence/conclusion |
-| [Reference correction](spo_legal/correction/prompt_templates/reference_correction.md) | Proposed edits for flagged records and necessary additions; Python checks scope and assembles the SR | 0.7 |
-| [Verbalizer](spo_legal/reconstruction/prompt_templates/verbalizer.md) | Follow event and claim links in the accepted core; preserve unknown participants and source scope | 0.5 |
+| [Translator](../spo_legal/translation/direct/prompt_templates/translator.md) | Direct SPO first, entity/relationship separation, shared referents, connected decomposition and role/source audit | 0.10 |
+| [Synthetic examples](../spo_legal/translation/direct/prompt_templates/examples.json) | Two fixed fictional input/output demonstrations | Simple carrying plus nested purposes; simple conceptual inclusions plus joint sale/evidence/conclusion |
+| [Reference correction](../spo_legal/correction/prompt_templates/reference_correction.md) | Proposed edits for flagged records and necessary additions; Python checks scope and assembles the SR | 0.7 |
+| [Verbalizer](../spo_legal/reconstruction/prompt_templates/verbalizer.md) | Follow event and claim links in the accepted core; preserve unknown participants and source scope | 0.5 |
 
 Templates are package resources, not an explanatory copy. Each component's `prompts.py` loads
 their actual text and records versions and hashes. The 2026-10-14 development batch
 used translator 0.6, correction 0.5 and verbalizer 0.4. The
-[2026-10-20 development run](runs/development/20261020-five-case-events-v07/review.md)
+[2026-10-20 development run](../runs/development/20261020-five-case-events-v07/review.md)
 used translator 0.7, correction 0.6 and verbalizer 0.5: four cases completed and one
 failed correction validation. Source review still found meaning errors. Correction 0.7
-also completed a [five-case live batch](runs/development/20261020-restricted-edits-v07/review.md).
+also completed a [five-case live batch](../runs/development/20261020-restricted-edits-v07/review.md).
 All five completed structurally; repairs still erased meaningful arguments in two cases.
 The SR schema remains v0.2.
 
@@ -145,7 +157,7 @@ Translator v0.8 was the first realization of
 [TRANSLATION_PIPELINE_DESIGN.md](TRANSLATION_PIPELINE_DESIGN.md). It adds an explicit
 decomposition step and extends the book example with a purpose-linked handover. The
 camera example remains the second pair. After source inspection, the authorized
-[seven-case translation-only batch](runs/development/20261022-seven-case-translation-v08/review.md)
+[seven-case translation-only batch](../runs/development/20261022-seven-case-translation-v08/review.md)
 exercised this revision. All cases completed structurally; source review found meaning
 errors, destructive corrections, and broad omissions in Sleman. No automated tests or
 independent semantic judging were run.
@@ -158,7 +170,7 @@ links before packaging the final SR. Both fictional pairs use event subjects for
 properties. The first now includes context-supported aliases and nested intended spending.
 The final audit explicitly guards against lost targets and circular claim/group references.
 The subsequent authorized
-[five-case translation-only run](runs/development/20261026-direct-v09-five-case/review.md)
+[five-case translation-only run](../runs/development/20261026-direct-v09-five-case/review.md)
 returned four structurally accepted SRs and rejected Bale Bandung for an initial cycle.
 Only Sukoharjo was first-pass valid. Source inspection found missing definition content,
 incorrect roles and participant links, and a damaging Bondowoso group repair. No test
@@ -175,7 +187,7 @@ Construct event statements before any group that combines them, then add group-l
 attribution/grounds outside that group. No new schema, runtime check or correction
 policy is introduced. The two existing fictional pairs now also demonstrate simple
 carrying and generic conceptual inclusion without additional event structures.
-The subsequent authorized [v0.10 five-case run](runs/development/20261026-direct-v010-five-case/review.md)
+The subsequent authorized [v0.10 five-case run](../runs/development/20261026-direct-v010-five-case/review.md)
 returned four structurally accepted SRs and rejected Bale Bandung after correction
 created cycles. Only Sukoharjo was first-pass valid. Local participant/role improvements
 coexist with damaging reference repairs: Bondowoso substituted unrelated IDs and
@@ -335,7 +347,7 @@ edits, and edit-validation report. Authorized edits also produce an assembled SR
 structural report, and preservation report. A second eligible attempt receives that
 assembled SR and freshly computed errors, not the previous edit object. The limit is
 two. Malformed edits, unauthorized changes, cycles, and other nonreference failures
-stop reconstruction. See [runs/README.md](runs/README.md) for the file sequence.
+stop reconstruction. See [runs/README.md](../runs/README.md) for the file sequence.
 
 This edits references under a restricted contract. It does not establish semantic correctness
 or fill omitted meaning. Report initial validity separately from validity after correction.
@@ -360,7 +372,7 @@ phone label is not sufficient to supply that missing participant. Previously sav
 statement-based action links remain readable without completing their missing content.
 
 Five substantive inputs are prepared manually in
-[deprecated/data/selection_manifest_substantive.json](deprecated/data/selection_manifest_substantive.json).
+[deprecated/data/selection_manifest_substantive.json](../deprecated/data/selection_manifest_substantive.json).
 The active baseline uses one joint translation call per judgment and returns the v0.2
 section-based core. Translator v0.7 was exercised in the retained 2026-10-20 five-case
 run; v0.8 was exercised in the linked seven-case translation-only batch, which retained
@@ -372,7 +384,7 @@ normalization and corpus-level section discovery are deferred.
 ## What changes after a development run
 
 Compare source → SPO first, then SPO → prose. The
-[corrected five-case review](deprecated/data/examples/reviewed_five_case_v02/review.md) records the
+[corrected five-case review](../deprecated/data/examples/reviewed_five_case_v02/review.md) records the
 source-linked observations behind this revision. Those drafts remain review references,
 not runtime answers or independent gold labels.
 
@@ -391,7 +403,7 @@ but omissions, wrong referents, and verbalizer gap filling remain. Wonosari's co
 also changed an unaffected record into a self-reference and was rejected. That
 historical corrector returned a complete core. Correction v0.7 now uses restricted edits,
 with focused offline checks including rejection of the observed Wonosari `s22` rewrite.
-The subsequent [restricted-edit batch](runs/development/20261020-restricted-edits-v07/review.md)
+The subsequent [restricted-edit batch](../runs/development/20261020-restricted-edits-v07/review.md)
 completed all five cases with four accepted repairs. Bondowoso's 17 edited targets and
 Sidoarjo's three edited targets became `null`, losing explicit content while passing
 scope and reference checks. The next repair-quality discussion must address this loss;

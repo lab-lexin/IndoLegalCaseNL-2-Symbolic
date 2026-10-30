@@ -1,13 +1,21 @@
 # Translation pipeline design: prepared packet to final SR
 
-Status: working design updated on 26 October 2026. Translator v0.10 retains shared
+Status: conceptual design realigned on 29 October 2026. The agreed hierarchy is one
+ordered tree rooted at each prepared element discussion; see
+[Element-rooted decomposition](#element-rooted-decomposition). Staged v0.7 now realizes
+cross-line units and explicit connections; see the
+[implementation contract](TRANSLATION_PIPELINE_REALIZATION.md#implemented-cross-line-units-and-connections-v07).
+Packet preparation and final SR v0.2 remain unchanged.
+
+The earlier implementation notes retain their original versions and run evidence.
+Translator v0.10 retains shared
 referent resolution/minimal mention substitution before connected decomposition and
 graph construction inside one direct call. It returns only the existing v0.2 SR.
 V0.10 adds direct-SPO priority, an entity-label/relationship boundary and role/group
-construction guidance. The [v0.10 run](runs/development/20261026-direct-v010-five-case/review.md)
+construction guidance. The [v0.10 run](../runs/development/20261026-direct-v010-five-case/review.md)
 accepted four SRs structurally and rejected one correction-created cycle; source
 inspection found serious remaining errors and repair damage. No tests or reconstruction.
-The preceding [v0.9 five-case run](runs/development/20261026-direct-v09-five-case/review.md) accepted
+The preceding [v0.9 five-case run](../runs/development/20261026-direct-v09-five-case/review.md) accepted
 four SRs structurally and rejected one initial cycle; source review found substantial
 meaning errors. No automated tests or independent semantic judge were run. The preceding
 v0.8 seven-case run completed
@@ -17,11 +25,12 @@ Semantic-review and general repair policies below remain design work.
 [TRANSLATION_PIPELINE_REALIZATION.md](TRANSLATION_PIPELINE_REALIZATION.md) connects
 this design to the working referent-substitution, decomposition-tree and SPO outputs,
 plus direct/staged system selection and independent model execution. The direct system
-and injected model-runtime boundary are implemented. Staged v0.1 now implements three
+and injected model-runtime boundary are implemented. Staged v0.1 introduced three
 initial calls, code-applied referent substitutions, saved decomposition and graph
 mappings, and deterministic v0.2 assembly. The first authorized three-case run rejected
-all reference outputs; downstream stages remain unexercised. No fixes, reruns or tests.
-See [the run review](runs/development/20261027-staged-v01-hard-three/review.md) and the linked realization guide
+all reference outputs; downstream stages were not exercised in that run. No fixes,
+reruns or tests were performed during that run.
+See [the run review](../runs/development/20261027-staged-v01-hard-three/review.md) and the linked realization guide
 for contracts, simplified passage input, correction-off default and batch stopping.
 
 ## Objective and boundary
@@ -39,13 +48,13 @@ and experimental evaluation are separate downstream activities.
 Prepared packet JSON
         |
         v
-Understand the input and identify its reasoning chunks
+Read prepared article/element boundaries and ordered source segments
         |
         v
 Establish shared referents / minimally substitute mentions
         |
         v
-Decompose each chunk into smaller meanings and their connections
+Decompose each element into an ordered tree of meanings and their connections
         |
         v
 Construct SPOs using shared referents
@@ -54,7 +63,7 @@ Construct SPOs using shared referents
 Assemble the complete representation
         |
         v
-Check -> correct identified problems -> check again
+Check structure and record issues; apply only the configured correction policy
         |
         v
 Final representation JSON + separately recorded check status
@@ -73,21 +82,146 @@ it is not an additional passage to summarize. Preserve the supplied source text.
 
 The primary working unit is a complete **unsur discussion**, called a chunk here.
 Follow the judgment's actual divisions, including discussions combining several
-elements. A chunk is a focused reading context, not a declaration of independence:
-people, items, events, and expressly reused findings may be shared across chunks.
+elements. Each chunk supplies one organizational tree root. People and items can
+retain supported identities across chunks. Event nodes primarily organize local
+descriptions; broader event reconciliation is not a required translation step.
 
 A line or packet passage is a source location, not necessarily a meaning boundary.
-One passage can contain two element sections, and one section can span many passages.
+A source line can contain two element sections, and one section can span many source
+segments. Prepared packets already distinguish their membership, including same-line
+slices where necessary; translation does not rediscover those boundaries.
+
+## Element-rooted decomposition
+
+### One root, with children in source order
+
+The complete reasoning for one element forms **one ordered tree rooted at that
+element**. The root organizes all material selected for that discussion, including
+definitions, accounts, findings and the court's stated element conclusion. Keep an
+actual combined-element discussion under its prepared combined root.
+
+The root's children follow the source's presentation order. Decompose a child further
+where its wording contains related smaller meanings. A source segment is an anchor,
+not a mandatory child: meanings can cross segments, and one segment can contain
+several meanings.
+
+```text
+Element discussion (organizational root)
+|-- 1. Definition appearing first
+|   `-- Smaller meanings within the definition, where needed
+|-- 2. Description appearing next, possibly spanning several source segments
+|   |-- Action and participants
+|   |-- Ownership attached to the item
+|   `-- Purpose attached to the action
+|-- 3. Another account or finding appearing later
+`-- 4. The court's stated conclusion
+```
+
+This is an illustration, not a fixed four-part template or an actual case annotation.
+The conclusion stays wherever it occurs in the source, including before later
+discussion. Sibling order is textual, not temporal chronology. Preserve source
+anchors so nesting does not erase where each detail originally appeared.
+
+Distinguish **organizational containment/order** from **semantic connection**:
+
+- Every child belongs to this element discussion and has a source position.
+- Ownership, purpose, condition, timing, attribution, grounds and other semantic
+  relationships require support in the wording.
+
+Neighboring children need not have a direct semantic connection. Do not infer a
+support edge from every child to the conclusion. The root is not an AND/OR group,
+a legal premise, or an assertion that the element is fulfilled. Keep the stated
+conclusion as translated content in its source position.
+
+Cross-references can connect supported identities and explicit relationships across
+branches. Do not force those relationships into artificial parent-child chains.
+One organizational tree can therefore yield an SPO graph with separate semantic
+components.
+
+### Meaning units and the stopping rule
+
+Use **meaning unit** as the general term. A unit can express a proposition, an
+attached qualification, or connecting wording. It need not be an independently
+asserted fact: `ke kios` needs the action it describes, and `milik Rina` needs the item.
+
+Stop when each relationship has a clear destination in the representation and its
+participants, attachments and scope are preserved. Use a direct SPO when sufficient,
+several connected SPOs for a locally described event, and statement references for
+claims being attributed or assessed. AND/OR represents the source's actual joint or
+alternative meaning, not shared membership in the tree.
+
+### Referents and local events
+
+The first stage resolves source identity; it does not finalize graph objects. Its
+registry can identify a person/item/concept, an explicitly referred-to event, or
+propositional content. Full mention substitution uses one ID for the entire marked
+span, including multiple words, while a dictionary retains its label. A relational
+phrase must retain its relational words when only an embedded reference is replaced.
+Event/claim anaphora needs an explicit antecedent link; the antecedent clause remains
+available for decomposition and later binds to an event or statement/group in the graph.
+The `<ref>` annotation and full-replacement rendering are project implementation
+choices. Standard mention-chain annotation does not itself require rewriting the text.
+
+Resolve supported pronouns, repeated mentions and referential suffixes while retaining
+surrounding wording. Reusing an ID records an identity decision. Reconciling duplicate
+extracted entity IDs afterward is also possible, but this optional mechanism remains
+unspecified and unimplemented. Similar descriptions alone do not justify a merge.
+
+Event nodes organize local action descriptions and their participants/circumstances.
+Share a node across the details of that description and supported local references.
+Global event deduplication is not required; matching actors or action labels do not
+establish the same occurrence. Local event scope is semantic: the final JSON still
+uses a shared dictionary and globally unique IDs.
+
+Events can connect through ordinary SPOs, such as a taking linked to an intended
+purchase by a purpose relation. No new recursive event type is required. Preserve
+intended, denied and conditional scope; an event node alone does not assert completion.
+
+### Literature-informed choices and evaluation
+
+CoDe-KG informs recognition of sentence structure before splitting; Graphene informs
+retention of contextual connections through splitting and extraction. These ideas
+are complementary and do not dictate our intermediate JSON.
+
+Structural recognition can initially be part of decomposition. A later comparison
+may add explicit classification while keeping the intermediate target, final SR
+and evaluation criteria fixed. A separate classifier, additional call, entity-merge
+stage and predicate-canonicalization stage are not required by this design. Preserve
+source-sensitive predicates and encourage reuse only for equivalent meaning/direction.
+
+For this project, a decomposition unit has one central **predication** (relation and
+arguments), its attached qualifications, or an explicit container/structural role.
+Actions, states, properties, ownership and definitions all qualify. Embedded content
+can be a predication's argument. One predication can require several binary SPOs;
+neither word count, punctuation nor a fixed tuple count determines its boundary.
+This is an operational adaptation, not a claim to implement a complete linguistic
+annotation standard. Keep simple SPOs direct, use events only when needed, and retain
+explicit scope/connections without supplying missing reasoning.
+
+The staged realization fixes ID namespaces and presentation order in code to reduce
+avoidable target variation for later SFT. This does not prove better training results,
+establish one unique correct graph, or justify merging differently qualified predicates.
+See the [v0.8 handoffs](TRANSLATION_PIPELINE_REALIZATION.md#current-implementation-explicit-reference-and-predication-handoffs-v08).
+
+Source-free verbalization compared with the original is the primary planned fidelity
+assessment. It provides evidence, not proof: a verbalizer may omit correctly encoded
+meaning or supply a plausible missing connection. Supplement it with structural
+checks and targeted source/SR inspection. Successful reconstruction does not justify
+hiding entire assertions inside object labels.
+
+The current contribution centers on the translation framework. Better translation
+and data resources, and downstream uses, are possible extensions; credible fidelity
+evaluation is still required within the current experimental scope.
 
 ## The conceptual procedure
 
 | Responsibility | Work | Result |
 | --- | --- | --- |
 | 1. Understand the packet and establish referents | Read actual element boundaries, headings, order and context. Resolve supported mentions into shared objects before decomposition, using minimal substitution without paraphrasing verbs or connectors. | Source divisions and a shared referent dictionary, extended when later decomposition reveals more referents. |
-| 2. Decompose each chunk | Separate expressed relationships while preserving what qualifies what and how the pieces connect. Revisit smaller parts when they contain further relationships. | Smaller meanings with their qualifications and connections intact. |
+| 2. Decompose each chunk | Place the complete discussion under one element root; preserve source order, smaller meanings, attachments and explicit connections. | One ordered element tree with meaning units and supported cross-references. |
 | 3. Construct connected SPOs | Choose direct relations, event objects, or claim references. Reuse supported identities and equivalent predicates. Encode explicit combinations or alternatives. | Connected SPO statements and any required AND/OR groups. |
 | 4. Assemble the case representation | Organize statements and groups into the source's element sections, using shared objects across the case. | One candidate representation in the agreed v0.2 format. |
-| 5. Check and handle problems | Check structure and compare represented meaning with the source. Correct identified problems while preserving unrelated content; check the result again. | Final SR and separate information about completed checks and unresolved issues. |
+| 5. Check and handle problems | Check structure, retain issues, and assess fidelity under the experiment's review procedure. Apply only an explicitly configured repair policy. | Final SR and separate information about completed checks and unresolved issues. |
 
 ### Separate a relationship and retain its attachment
 
@@ -133,7 +267,8 @@ Event circumstances attach to the event; an item's properties attach to the item
 attribution and assessment of a claim attach to that claim. Do not use a statement ID
 as a way to append the next words of an action description.
 
-Reuse an ID when identity is supported. Repeated participants or matching labels alone
+Reuse entity IDs when identity is supported, and local event references where supported.
+Broader event reconciliation is deferred. Repeated participants or matching labels alone
 do not establish the same event. Reuse a predicate for equivalent meaning and direction,
 without merging different qualifications. Preserve unresolved ambiguity or conflicting
 source descriptions rather than silently selecting an interpretation.
@@ -142,25 +277,27 @@ source descriptions rather than silently selecting an interpretation.
 
 Connections have three main forms:
 
-1. **Shared identity:** statements reuse the same supported object, event, or claim ID.
+1. **Shared identity:** statements reuse supported entity/claim IDs or a local event
+   ID where its description/reference supports that identity.
 2. **Explicit combinations or alternatives:** AND/OR groups combine statements or
    groups at the source's intended scope.
 3. **Other stated relationships:** SPOs express purpose, timing, attribution, grounds,
    and other relationships between the appropriate referents.
 
-Sections organize content by its place in the judgment. They do not imply AND, OR,
-causation, or support. Grouping is not a substitute for the other stated relationships.
+Sections supply the organizational roots of the element trees, with ordered children.
+That containment does not imply AND, OR, causation, or support. Grouping is not a
+substitute for other stated relationships.
 
 ## Development examples informing this design
 
 These passages illustrate decisions to preserve; they are not gold annotations or a
 requirement to reproduce one exact decomposition.
 
-- [Sukoharjo, Ad 2, p123-p126](deprecated/data/packets/sukoharjo_substantive.json): keep the taxi
+- [Sukoharjo, Ad 2, p123-p126](../deprecated/data/packets/sukoharjo_substantive.json): keep the taxi
   shared across actions. Preserve driving immediacy, direction toward Bonoloyo, and
   intended handover. Preserve the court's stated conclusion and its reference to the
   preceding explanation. An intended handover must not become a completed handover.
-- [Bondowoso, Ad 2, p214-p222](deprecated/data/packets/bondowoso_substantive.json): preserve the
+- [Bondowoso, Ad 2, p214-p222](../deprecated/data/packets/bondowoso_substantive.json): preserve the
   attributed definition, conduct, court's explicit application, and qualified element
   conclusion. In p220, grandmother's instruction is the stated reason for taking;
   sale and medicine spending belong to the described purpose, while arrest occurs
@@ -227,7 +364,7 @@ The input projection, v0.2 schema, structural validator, and conditional referen
 remain the existing mechanisms. No independent semantic judge or general semantic
 correction stage is added. Source review and unresolved-case acceptance still need
 specification beyond the translator's instructed review. The
-[seven-case development review](runs/development/20261022-seven-case-translation-v08/review.md)
+[seven-case development review](../runs/development/20261022-seven-case-translation-v08/review.md)
 records runtime execution, exact source/SR observations, and usage. The longer Sleman
 input exposes coverage failures despite a normally completed response.
 
@@ -245,3 +382,34 @@ The adapted ideas are atomic SPO statements, shared object identity, explicit lo
 grouping, and structured representation construction. The court-oriented chunk,
 event/claim conventions, and translation-faithfulness objective are project choices;
 we do not automatically import the paper's compliance decision procedure.
+
+Additional methodological references for the 29 October decomposition discussion:
+
+- Anuyah, S., Kaushik, M. M., Dwarampudi, K., Shiradkar, R., Durresi, A., and
+  Chakraborty, S. (2025). *Automated Knowledge Graph Construction using Large Language
+  Models and Sentence Complexity Modelling*. Proceedings of EMNLP, 15515-15539.
+  [DOI: 10.18653/v1/2025.emnlp-main.783](https://aclanthology.org/2025.emnlp-main.783/).
+- Cetto, M., Niklaus, C., Freitas, A., and Handschuh, S. (2018). *Graphene: A
+  Context-Preserving Open Information Extraction System*. Proceedings of COLING:
+  System Demonstrations, 94-98. [Paper](https://aclanthology.org/C18-2021/).
+
+Further grounding for the 30 October conventions:
+
+- Del Corro, L., and Gemulla, R. (2013). *ClausIE: Clause-Based Open Information
+  Extraction*. Proceedings of WWW, 355-366.
+  [Author-hosted paper](https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_People/Profs/rgemulla/publications/delcorro13clausie.pdf).
+  Separates identifying relational information from its extraction format. We adapt
+  that separation; its English dependency rules are not an Indonesian pipeline.
+- Abend, O., and Rappoport, A. (2013). *UCCA: A Semantics-based Grammatical Annotation
+  Scheme*. Proceedings of IWCS, 1-12. [Paper](https://aclanthology.org/W13-0101/).
+  Provides a precedent for hierarchical semantic units. Our lightweight contracts
+  are not UCCA annotations or a substitute for all its categories.
+- Yu, J., Khosla, S., Manuvinakurike, R., Levin, L., Ng, V., Poesio, M., Strube, M.,
+  and Rosé, C. (2022). *The CODI-CRAC 2022 Shared Task on Anaphora, Bridging, and
+  Discourse Deixis in Dialogue*. Proceedings of CODI-CRAC, 1-14.
+  [Paper](https://aclanthology.org/2022.codi-crac.1/). Distinguishes identity,
+  bridging and discourse deixis; not all reference resolution is entity deduplication.
+- Stanford NLP Group. *Stanza: Coreference documentation*.
+  [Documentation](https://stanfordnlp.github.io/stanza/coref.html). Mention chains,
+  spans and representatives support separating identity annotation from the project's
+  chosen full-replacement rendering. We are not adopting Stanza's English model.

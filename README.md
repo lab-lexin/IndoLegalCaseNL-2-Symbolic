@@ -48,17 +48,20 @@ Exact selected reasoning + marked context
 
 ## Start with the research, then the implementation
 
+Project-level guides live in `docs/`. Run their command examples from the project root.
+
 | Document | What it explains |
 | --- | --- |
-| [TRANSLATION_PIPELINE_DESIGN.md](TRANSLATION_PIPELINE_DESIGN.md) | Prepared-packet-to-SR procedure and the first single-call realization |
-| [TRANSLATION_PIPELINE_REALIZATION.md](TRANSLATION_PIPELINE_REALIZATION.md) | Direct/staged execution, concrete intermediate outputs, settings, and inspection paths |
-| [SYMBOLIC_REPRESENTATION.md](SYMBOLIC_REPRESENTATION.md) | Phase 2 baseline, paper adaptation, general conventions, section organization, and open work |
-| [PLAN.md](PLAN.md) | Objectives, research phases, current evidence, and the next development iteration |
-| [PROMPTING.md](PROMPTING.md) | Current translator/correction/verbalizer instructions and demonstrations |
-| [CODEBASE.md](CODEBASE.md) | How the code moves data through one run |
+| [Experiment system plan](docs/EXPERIMENT_SYSTEM_PLAN.md) | Overall architecture, agreed boundaries, implemented refactors, and remaining work |
+| [PLAN.md](docs/PLAN.md) | Objectives, research phases, current evidence, and the next development iteration |
+| [Data preparation](docs/DATA_PREPARATION.md) | Audit, Luna selection, packet export, proportional selection and stratified split/subset CSVs |
+| [SYMBOLIC_REPRESENTATION.md](docs/SYMBOLIC_REPRESENTATION.md) | Phase 2 baseline, paper adaptation, general conventions, section organization, and open work |
+| [TRANSLATION_PIPELINE_DESIGN.md](docs/TRANSLATION_PIPELINE_DESIGN.md) | Prepared-packet-to-SR procedure and the first single-call realization |
+| [TRANSLATION_PIPELINE_REALIZATION.md](docs/TRANSLATION_PIPELINE_REALIZATION.md) | Direct/staged execution, concrete intermediate outputs, settings, and inspection paths |
+| [PROMPTING.md](docs/PROMPTING.md) | Current translator/correction/verbalizer instructions and demonstrations |
+| [CODEBASE.md](docs/CODEBASE.md) | How the code moves data through one run |
 | [Model serving and endpoint inference](spo_legal/serving/README.md) | Qwen, Gemma and SEA-LION serving profiles, separate connection/generation settings, and the shared translation route; new model profiles have static verification only |
 | [Archived small-model pilots](deprecated/small_lm/ARCHIVE.md) | Retired Kaggle/standalone workflows; active inference uses the shared runner and runtime assets live under `work/serving/` |
-| [Data preparation](docs/DATA_PREPARATION.md) | Audit, Luna selection, packet export, proportional selection and stratified split/subset CSVs |
 | [Codex Luna sectionizer](data_preparation/codex_luna_sectionizer/README.md) | Article/element selection, 250-case collection lists and resumable named batches |
 | [Archived development material](deprecated/README.md) | Older finder, pilot outputs, manual packets and source-linked drafts |
 | [runs/README.md](runs/README.md) | Retained evidence, artifact reading order, and output layout |
@@ -93,8 +96,8 @@ referent resolution -> connected decomposition -> graph construction. Code appli
 reference annotations and assembles the same v0.2 SR. The model sees readable
 passage/context text; packet preparation is unchanged. Full resolved passages, a nested
 tree view, source links and graph mappings are saved under `02_translation/`.
-Two connected fictional demonstrations cover simple SPOs, planned events, coreference,
-definitions, and attributed conclusions. The first authorized
+Three connected fictional demonstrations cover simple SPOs, planned events, coreference,
+definitions, attributed conclusions, and event/claim anaphora. The first authorized
 [staged run](runs/development/20261027-staged-v01-hard-three/review.md) attempted Bondowoso,
 Bale Bandung and Sleman: all failed reference validation (overlap or nonexistent quote
 occurrence), leaving decomposition/graph unrun. Additional source/meaning risks were
@@ -113,7 +116,19 @@ failures were preserved and the two uncalled cases recovered under a shorter pat
 no paid response was repeated. No code/prompt fixes, correction or automated tests ran.
 The earlier three-case edit-list run used v0.1 throughout.
 
-Current staged prompts are v0.4. `translation/staged/scopes.py` reads prepared `analyses`
+Current staged prompts are v0.8, with source-free verbalizer v0.6. References returns a
+typed source registry, distinct from final graph objects, while retaining full multiword
+mention replacement through flat tags. Decomposition exposes central predicates and
+argument links; graph construction binds event/claim references to their represented
+nodes. Code normalizes IDs without changing predicates or labels. This increment has
+source review only: no tests, compilation, fixture execution or model calls.
+Units can span
+consecutive lines using exact `source_fragments`; explicit `connections` retain temporal
+or other stated links independently of tree order. `_unk_` must remain literal through
+references, decomposition, graph and verbalization. See the
+[current contract and inspection files](docs/TRANSLATION_PIPELINE_REALIZATION.md#current-implementation-explicit-reference-and-predication-handoffs-v08).
+
+The v0.4 scope increment in `translation/staged/scopes.py` reads prepared `analyses`
 and displays fixed article/charge and element containers from the first call onward.
 Code retains their membership after reference rendering and rejects decomposition
 that changes sections or assigns a passage to another element. The dictionary remains
@@ -121,7 +136,7 @@ shared across the case. The [structured development manifest](data/development/s
 contains copies of the five original theft inputs plus Sleman, with manually added
 membership; archived packet text and historical runs are unchanged.
 
-The latest [v0.3 live run](runs/development/20261027-a3/review.md) completed Bale Bandung
+The earlier [v0.3 live run](runs/development/20261027-a3/review.md) completed Bale Bandung
 structurally, rejected Bondowoso's source changes, and hit the output limit during
 Sleman's decomposition. Source review found semantic errors in accepted output.
 V0.4 raises the staged default ceiling to 24,576 tokens per call; `--max-output-tokens`
@@ -140,7 +155,7 @@ budget. Intermediate-stage failure always skips dependent stages; intermediate r
 is not implemented. Batches default to stopping on the first failed staged case;
 `--no-stop-on-failure` continues to the next case. Direct retains its defaults of up to
 two final-SR repairs and continuing the batch. Flags and effective budgets are recorded.
-See the [realization guide](TRANSLATION_PIPELINE_REALIZATION.md#first-staged-implementation)
+See the [realization guide](docs/TRANSLATION_PIPELINE_REALIZATION.md#current-staged-implementation)
 for the exact handoffs and remaining limitations. Unknown systems fail before run creation.
 
 Model execution goes through `spo_legal/models/`, independently of the translation

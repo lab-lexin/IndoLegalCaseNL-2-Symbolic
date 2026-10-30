@@ -1,5 +1,13 @@
 # Research plan: faithful judicial-text translation
 
+Current implementation checkpoint (30 October): staged v0.8 retains three calls,
+with typed source references, full mention replacement, predicate/argument-based
+decomposition and event/claim graph bindings. IDs are normalized without changing
+meaning. Source review only; no tests or model calls exercised this increment.
+Next empirical checkpoint: authorized development runs with handoff-by-handoff review,
+then source-free reconstruction. Dataset generation and SFT remain later phases.
+See [the concrete handoffs](TRANSLATION_PIPELINE_REALIZATION.md#current-implementation-explicit-reference-and-predication-handoffs-v08).
+
 ## Objective and research questions
 
 Develop a general procedure for translating explicit Indonesian judicial reasoning into
@@ -52,7 +60,7 @@ limitation; do not add a new representation mechanism for every hypothetical sen
 The development pool contains 15 judgments: the original five, five additional Pasal
 362 cases, one Pasal 363 case, and four non-theft cases. Their selected substantive
 discussions have been manually prepared in
-[deprecated/data/selection_manifest_substantive.json](deprecated/data/selection_manifest_substantive.json).
+[deprecated/data/selection_manifest_substantive.json](../deprecated/data/selection_manifest_substantive.json).
 The additions broaden development coverage; their preparation does not imply a model run.
 Automated input discovery and cleanup belong to a later end-to-end system.
 
@@ -76,17 +84,17 @@ development batch used translator v0.6 and exposed missing or changed meaning.
 Translator v0.10, correction v0.7 and verbalizer v0.5 apply the clarified event/claim
 conventions. V0.8 first realized the chunk-first decomposition procedure in
 [TRANSLATION_PIPELINE_DESIGN.md](TRANSLATION_PIPELINE_DESIGN.md) within one initial call.
-The authorized [seven-case translation-only batch](runs/development/20261022-seven-case-translation-v08/review.md)
+The authorized [seven-case translation-only batch](../runs/development/20261022-seven-case-translation-v08/review.md)
 completed structurally but retained meaning errors, with substantial omissions on the
 new non-theft Sleman input. No automated tests were run. Two fictional demonstrations teach the
-patterns without loading corrected case answers. The [2026-10-20 development review](runs/development/20261020-five-case-events-v07/review.md)
+patterns without loading corrected case answers. The [2026-10-20 development review](../runs/development/20261020-five-case-events-v07/review.md)
 records four completed cases and one failed correction, using correction v0.6.
 Meaning errors remain in the accepted outputs; detailed comparison conditions remain
 to be fixed.
 
 The quick direct v0.10 prompt revision generalizes the v0.9 findings into direct-SPO
 priority, entity-label/relationship separation, participant-role checks and event/group
-construction order. Its [v0.10 run](runs/development/20261026-direct-v010-five-case/review.md)
+construction order. Its [v0.10 run](../runs/development/20261026-direct-v010-five-case/review.md)
 accepted four SRs structurally, rejected one correction-created cycle and retained
 serious meaning errors. Ten calls reported 103,891 tokens. No tests or reconstruction;
 the next development path is the separately implemented staged v0.1 system. It has
@@ -101,7 +109,7 @@ Direct v0.9 subsequently updates that one-call prompt with early shared-referent
 resolution/minimal mention substitution, recursive attachment-preserving decomposition,
 event-property SPOs and a source/reference audit. Both fictional pairs are aligned.
 There is no separately saved rewrite or tree. Its
-[five-case translation-only run](runs/development/20261026-direct-v09-five-case/review.md)
+[five-case translation-only run](../runs/development/20261026-direct-v09-five-case/review.md)
 accepted four SRs structurally and rejected Bale Bandung's initial cycle. Only one was
 first-pass valid; source inspection found substantial meaning errors. No test suite,
 reconstruction or independent judge was run. Staged v0.1 is a separate implemented
@@ -126,12 +134,12 @@ and v0.7 correction instructions; the later v0.9 prompt update is a separate cha
 Proceed item by item: discuss the concrete scope, obtain approval, implement and verify,
 then recap. Technical support, initial prompt alignment, offline verification and the
 first substantive development batch are complete. The current follow-up documents the
-event/claim convention and supplies [corrected five-case examples](deprecated/data/examples/reviewed_five_case_v02/review.md).
+event/claim convention and supplies [corrected five-case examples](../deprecated/data/examples/reviewed_five_case_v02/review.md).
 Prompt alignment, focused offline checks, and the 2026-10-20 run and source review are
 complete. Restricted-edit correction v0.7 is implemented with focused offline verification:
 the model proposes edits, Python enforces scope and assembles the SR, and each attempt
 retains edits and its assembled candidate separately. The authorized
-[restricted-edit live batch](runs/development/20261020-restricted-edits-v07/review.md)
+[restricted-edit live batch](../runs/development/20261020-restricted-edits-v07/review.md)
 completed all five cases, but exposed meaningful arguments being erased through `null`
 replacements in Bondowoso and Sidoarjo. Preventing that loss is the next correction
 discussion. Other omissions, wrong referents, and reconstruction filling gaps remain
@@ -179,7 +187,7 @@ Current code supports full translation/reconstruction and standalone verbalizati
 supplied SR. It does not yet expose translation-only operation, a model judge, batch
 resume controls, or aggregate cost reporting. Per-stage provider usage is already saved.
 
-The [latest five-case run](runs/development/20261020-restricted-edits-v07/review.md)
+The [latest five-case run](../runs/development/20261020-restricted-edits-v07/review.md)
 used 107,537 recorded tokens across 14 model-stage calls:
 
 | Stage | Calls | Input tokens | Output tokens | Total tokens | Share of total |
@@ -327,13 +335,13 @@ and cost remain separate reported outcomes; neither substitutes for the other.
 | Bale Bandung | Ad 2–3, line 113 from column 64 through line 116 | Taking and ownership combined; boundaries share XML lines |
 | Sidoarjo | Ad 2, lines 238–241 | Taking, ownership and intention combined |
 
-The [data documentation](data/README.md) describes all 15 local source packets and their
+The [data documentation](../data/README.md) describes all 15 local source packets and their
 verification, including the ten additions prepared on 2026-10-22. The five cases above
 are the original baseline; the expanded pool is development material, not a benchmark.
 The manual Bondowoso core
 is a researcher-authored historical draft, not an independently annotated target.
 
-The [earlier five-case review](runs/development/20261008-five-case-baseline/review.md)
+The [earlier five-case review](../runs/development/20261008-five-case-baseline/review.md)
 documents execution and meaning issues before multi-element section organization.
 The 2026-10-14 substantive batch informed separate corrected development drafts. The
 retained 2026-10-20 batch assesses the revised prompts on the same development cases.

@@ -1,10 +1,220 @@
 # Translation realization: direct and staged systems
 
-Status: working documentation updated on 27 October 2026. This file connects the
+Status: realization notes updated on 30 October 2026. This file connects the
 [conceptual design](TRANSLATION_PIPELINE_DESIGN.md) to concrete intermediate outputs
 and the implementation boundary. It records decisions discussed in conversation; discussion
 continues there, and this document is updated accordingly. It is not an executable
 specification, a task queue, or an automatically loaded model prompt.
+
+## Current implementation: explicit reference and predication handoffs (v0.8)
+
+The research target remains faithful translation of explicit text into SPOs, not a
+derived verdict or an inferred proof. The three calls still run once per prepared
+packet, preserving its fixed article/element sections. A whole element is the reading
+context; a line is only a source location. Default output allowance remains 24,576
+tokens per call, with correction disabled. This increment has source review only:
+no automated tests, compilation, fixture execution or model calls were performed.
+
+| Step | Input | Output and deterministic work |
+| --- | --- | --- |
+| References | Exact selected text/context in prepared article/element containers | Model returns typed `referents` and full `<ref>`-annotated passages. Code verifies exact copying, replaces whole mentions, assigns sequential `rN` IDs and resolves antecedent source links. |
+| Decomposition | Resolved text, referents, reference issues and retained scope | Exact `source_fragments`, central `predicate`, supported `arguments`, parent/qualification links, optional shared occurrences and explicit connections. Code derives locations, coverage and the inspection tree. |
+| Graph | Checked decomposition, referents and retained scope | Direct/event/claim SPOs, new objects, abstract-reference bindings and unit/connection mappings. Code assembles sections, binds aliases and normalizes IDs only for a structurally valid core. |
+
+### Full mention replacement
+
+The first model copies text and inserts flat tags; it does not calculate offsets:
+
+```text
+Source:    rama mengambil kamera canon berwarna hitam
+Annotated: <ref id="r1">rama</ref> mengambil <ref id="r2">kamera canon berwarna hitam</ref>
+Resolved:  r1 mengambil r2
+Registry:  r1 = {kind: entity, label: rama}
+           r2 = {kind: entity, label: kamera canon berwarna hitam}
+```
+
+A tag replaces its entire mention, including multiple words. Removing tags must recover
+the exact source. Tags cannot nest or overlap; each closes within its passage record.
+Code derives coordinates and substitutes against the original text without position
+drift. No token numbering or model-generated character positions are introduced.
+
+For an embedded reference, retain the relational head:
+`nenek<ref id="r1" form="suffix">nya</ref>` becomes `nenek r1`, not just `r1`.
+Whole-phrase replacement is appropriate only when the selected span names that referent;
+it must not swallow a separate ownership, purpose, attribution or action clause.
+Ambiguous mentions remain literal and are reported in `issues`. `_unk_` remains literal.
+
+### Identity registry versus graph inventory
+
+`referents` maps each `rN` to `{kind, label}`. Entity includes concrete entities, people,
+collectives and named concepts. It can be introduced on its first mention; this stage
+need not discover every graph object in advance. The label preserves supported names,
+aliases and identifying details without absorbing independent relationships.
+
+Event and claim references additionally require `antecedents`: exact `{passage_id, text}`
+quotes, with optional `area` and 1-based `occurrence`. For example, `pengambilan tersebut`
+can refer to `rama mengambil kamera`, and `pernyataan tersebut` can refer to the content
+`kamera itu milik dewi`. Preserve those antecedent clauses for decomposition; replace
+only their referring expressions. Code checks the quotes and converts their boundaries
+to resolved text. Original and resolved coordinates remain inspectable. A quote cutting
+through a replaced mention, or a whole antecedent swallowed as one replacement, rejects
+the stage. Source matching does not prove the identity decision itself.
+
+Graph output contains `referent_bindings`, e.g. an event `r4 -> e1` and a claim
+`r7 -> s3`. Entity referents become graph objects automatically. Event aliases bind to
+event objects whose roles are expressed through SPOs; claim aliases bind to statements
+or groups expressing their content. They do not become objects hiding whole clauses.
+Context-only content is not additional translation material.
+
+### Concrete decomposition and stable conventions
+
+A predication is one central relation with its arguments. It can be an action, state,
+ownership, property or definition. Each unit's `predicate` quotes the central wording
+exactly, retaining negation/modality; `null` marks a heading, larger container or attached
+qualifier without its own central predication. Arguments point to a source referent
+or an embedded unit, exactly one target. For `rudi menyatakan [kamera milik dewi]`, the
+ownership unit can be the content argument of the saying unit. This records attribution,
+not an independently invented ownership finding.
+
+One predication may need several binary SPOs. Use a direct SPO when sufficient. Create
+an event only when shared participants/circumstances, reference, scope or event-to-event
+links require an anchor. Flat independent predications are valid. Do not force causal
+links, legal templates, a fixed number of units, or one unit per line/tuple.
+
+Code orders graph records by their earliest supporting unit, preserving ties. Final
+IDs are `o1, o2, ...` for ordinary objects/concepts/values, `e1, e2, ...` for event
+anchors, `s1, s2, ...` for statements, and `g1, g2, ...` for groups. Object numbering
+follows first graph use; unused declarations follow registry order. Section IDs/headings
+are retained. `mappings.json` contains the alias bindings and old-to-final `id_map`.
+This normalization changes identifiers only: it neither merges entities nor rewrites
+predicates. Invalid candidates retain their original IDs for final validation.
+
+Three fictional prompt chains demonstrate these contracts, including event/claim
+anaphora. Real corrected development answers remain outside model prompts. Historical
+runs retain their original formats and versions. Direct translation is unchanged.
+
+Remaining work is empirical: run authorized development inputs, inspect each saved
+handoff for identity, decomposition/scope and graph errors, then review source-free
+reconstruction separately. SFT preparation and experimental comparisons follow a
+stable convention; no dataset generation or training is performed by this increment.
+
+## Implemented cross-line units and connections (v0.7)
+
+The three calls remain references -> decomposition -> graph. They read the prepared
+packet's article/element membership; there is no punctuation restoration, sentence
+tokenizer, new classifier, automatic semantic correction or direct fallback.
+
+- References copies `_unk_` literally and cannot wrap it in a replacement tag.
+- Decomposition units contain `id`, `source_fragments`, `parent_id`, and `connector`,
+  with optional `about` and `arguments`. Each source fragment is `{passage_id, text}`,
+  optionally with a 1-based `occurrence`. Multiple fragments must cover consecutive
+  lines without skipping intervening non-whitespace text. The model decides whether
+  lines continue one meaning or describe separate meanings. Siblings retain source order.
+- `connections` contains `{id, from, relation, to, cue}` records. Source order and
+  event chronology are separate. Code locates literal cue candidates within/between
+  endpoints, including a cue immediately before the first endpoint. Multiple matches
+  are retained as ambiguous candidates rather than silently selecting one.
+- `source_links.json` saves per-unit fragment coordinates, connection cue candidates,
+  fragment-only coverage gaps, and unknown-marker positions. Gaps can include wording
+  represented in connector metadata; neither coverage nor matching proves semantics.
+- Graph output adds `connection_statements`, mapping every connection to nonempty
+  graph records. Every unit containing `_unk_` must map to content reaching the marker.
+  The assembled final core still contains only `objects` and ordered `sections`.
+- Verbalizer v0.6 receives only the valid SR. Its prompt requires the exact `_unk_`
+  spelling and damaged surrounding expression. `04_verbalization/preservation.json`
+  records a literal-marker presence check. Missing `_unk_` rejects the reconstruction
+  while retaining its raw response and accepted SR. This presence check does not prove
+  that every unknown occurrence or surrounding amount was preserved correctly.
+
+The two fictional prompt chains now use the new contracts. The first includes an
+action broken across lines, separate adjacent meanings, explicit sequence/non-completion
+connections, and an unrepaired unknown amount. Failed live outputs retain their original
+prompt versions and bytes. No automated tests accompany this increment.
+
+The authorized [focused development run](../runs/development/s7/review.md) completed
+all three v0.7 stages and source-free verbalization on a fresh fictional passage:
+11 units, one cross-line unit, three connections and 20 SPOs. The literal damaged
+amount survived reconstruction. The preceding real Sleman Ad 4 v0.5 attempt failed
+final SR validation with 46 undeclared-reference errors; v0.6 exposed an overly strict
+connector-location check, corrected in v0.7. This is limited development evidence,
+not demonstrated reliability on full judgments. Correction stayed off throughout.
+
+## Agreed direction: one ordered tree per element
+
+The [element-rooted design](TRANSLATION_PIPELINE_DESIGN.md#element-rooted-decomposition)
+is the current conceptual target. Each complete prepared element discussion supplies
+one tree root. Its children follow source presentation order; related material can
+be decomposed further beneath a child. Meanings with no direct semantic connection
+still belong to this same element tree.
+
+```text
+Article/charge context
+`-- Element root (prepared section ID and heading)
+    |-- First part of the reasoning, in source order
+    |   `-- Smaller meanings and their attachments, where needed
+    |-- Next part of the reasoning
+    |-- Further parts ...
+    `-- Stated element conclusion, if it occurs here in the source
+```
+
+This is textual ordering, not a timeline or proof. A conclusion stays wherever it
+occurs, including before later discussion. Common indentation implies membership,
+not AND, causation, or support for the conclusion. Explicit semantic connections
+can refer across branches. The diagram is illustrative, not a new executable schema.
+
+### Input terminology
+
+| Term | Meaning |
+| --- | --- |
+| Element discussion / chunk | Complete selected reasoning for one element, or an actual prepared combined-element discussion; the tree's scope. |
+| Source segment | Existing packet `passages[]` record; often a line or same-line slice, not necessarily a sentence. |
+| Sentence or clause | Linguistic structure within the discussion; it can cross source-segment boundaries. |
+| Meaning unit | A decomposed proposition, attached qualification, or connecting expression. |
+
+Read all source segments of the element together and retain their IDs, exact wording
+and positions. Do not require one sentence, one source segment and one tree child
+to coincide. A chunk is a semantic scope; the number of chunks per model call is a
+separate execution choice. Input packet preparation remains unchanged.
+
+### Mapping the design to the existing staged output
+
+The `sections[].units` contract supplies a prepared section with an
+ordered unit list. `parent_id: null` units become children of that section in the
+saved tree; nested units use parent links. The section is the organizational root,
+not another content unit to invent. This shape can illustrate the agreed hierarchy,
+and v0.7 checks sibling order and source spans. Exact semantic granularity and attachment
+quality remain model decisions to inspect in retained outputs.
+
+The final v0.2 section remains a container for statements/groups. The decomposition
+tree stays intermediate: this agreement adds no tree field to the final SR and does
+not make section IDs valid SPO content references.
+
+Supported entity identities can be shared; a later duplicate-entity-ID reconciliation
+step is optional and undecided. Events primarily organize local descriptions and
+supported local references. Global event matching is not required. Local scope does
+not change case-wide ID uniqueness or the shared dictionary's technical storage.
+Connections between events use ordinary SPOs and retain intended/non-completed scope.
+
+### Next design discussion and implementation boundary
+
+Work through a complete element's ordered tree: the meaning units, attachments,
+cross-references and their eventual SPO realization. Structural recognition inspired
+by CoDe-KG can be integrated into decomposition; explicit classification can later
+be compared with a baseline using the same output target. Graphene informs retention
+of contextual connections. The design guide contains the references and scope decisions.
+
+The initial documentation update introduced no executable changes. The subsequent
+v0.7 increment above implements the revised contract and prompts, without a classifier,
+entity reconciliation, canonicalization or repair stage. Source-free reconstruction is the primary planned fidelity
+assessment, supplemented by structural checks and targeted source/SR inspection; it
+does not by itself prove fidelity.
+
+The following notes retain earlier implementation milestones. For current execution
+configuration/provider support, consult [CODEBASE.md](CODEBASE.md) and
+[EXPERIMENT_SYSTEM_PLAN.md](EXPERIMENT_SYSTEM_PLAN.md). Those concerns are independent
+of the element-tree design.
+
+## Earlier direct and staged milestones
 
 The current direct implementation is translator v0.10: one joint initial translation call
 per prepared packet, followed by eligible structural reference correction. The prompt
@@ -14,11 +224,11 @@ It returns only v0.2 SR JSON, without a saved reference rewrite or decomposition
 V0.10 prioritizes a direct SPO whenever sufficient, keeps identifying entity descriptions
 in labels while decomposing relationships, checks argument roles and constructs event
 statements before their groups. Its two revised fictional pairs include simple direct
-and conceptual relationships. Its [five-case run](runs/development/20261026-direct-v010-five-case/review.md)
+and conceptual relationships. Its [five-case run](../runs/development/20261026-direct-v010-five-case/review.md)
 accepted four SRs structurally and rejected Bale Bandung's correction-created cycle.
 Source inspection found local role/item improvements alongside severe accepted repair
 damage. No tests, reruns, fixes, reconstruction or independent judging were performed.
-The preceding authorized [v0.9 five-case run](runs/development/20261026-direct-v09-five-case/review.md)
+The preceding authorized [v0.9 five-case run](../runs/development/20261026-direct-v09-five-case/review.md)
 exercised v0.9 and its preceding demonstrations: four structurally accepted
 SRs and a rejected initial cycle in Bale Bandung, with one first-pass valid case.
 Source inspection found substantial errors, including hidden definitions and incorrect
@@ -27,13 +237,13 @@ roles. No tests, reconstruction or independent semantic judging were run.
 The earlier v0.8 implementation was extracted as the selectable `direct` system with
 model execution supplied through a runtime interface. Its templates were initially
 moved without rewriting their bytes. That refactor received source inspection first.
-The later authorized [five-case direct check](runs/development/20261025-direct-refactor-five-case/verification.md)
+The later authorized [five-case direct check](../runs/development/20261025-direct-refactor-five-case/verification.md)
 exercised the translation-only path: four accepted SRs and one cycle rejection after
 correction, with no import, configuration or transport failures. Its five initial
 request bodies matched the previous v0.8 run byte for byte. No reconstruction,
 independent semantic judging or broad test suite was run.
 The first staged implementation now provides the saved substitution, decomposition and
-graph stages described below. Its first authorized [three-case run](runs/development/20261027-staged-v01-hard-three/review.md)
+graph stages described below. Its first authorized [three-case run](../runs/development/20261027-staged-v01-hard-three/review.md)
 stopped every case at reference validation: overlapping substitutions or nonexistent
 quote occurrences. No resolved handoff, decomposition, graph or final SR was produced.
 Three normal requests used 31,204 tokens; no fixes, reruns, tests or reconstruction.
@@ -43,7 +253,7 @@ Hosted adapters and model profiles remain proposed.
 
 After the first v0.1 run, v0.2 changed the reference annotation mechanism. Decomposition and graph
 receive no original text. References returns a complete reference-annotated copy instead
-of an occurrence-based edit list. The later [annotation attempt](runs/development/20261027-annot2/review.md)
+of an occurrence-based edit list. The later [annotation attempt](../runs/development/20261027-annot2/review.md)
 received three normal responses, all rejected at references for nested tags or source
 copy changes. Local path failures and their recovery are preserved; no paid response
 was repeated. No code/prompt fixes, automated tests, corrections or downstream calls
@@ -53,19 +263,19 @@ The v0.3 prompt-only revision distinguishes a whole phrase
 from the reference embedded inside it, preserves relational head words, requires flat
 tags, and reinforces exact copying of noisy judicial text. Both fictional demonstration
 chains and their downstream handoffs were updated together. Parser behavior and response
-contracts were unchanged. The later [v0.3 run](runs/development/20261027-a3/review.md)
+contracts were unchanged. The later [v0.3 run](../runs/development/20261027-a3/review.md)
 completed Bale Bandung structurally, rejected Bondowoso's source changes and reached
 MAX_TOKENS during Sleman's decomposition. Its source review found remaining semantic
 errors. See [PROMPTING.md](PROMPTING.md) for the revision and its literature rationale.
 
-Current prompts are v0.4. The staged projection consumes prepared `analyses`, retains
+The v0.4 scope increment introduced the projection of prepared `analyses`, retaining
 article/charge and element membership through all three calls, and checks decomposition
 against fixed container IDs, headings and passage membership. Article-level passages
 outside element discussions retain their own ordered shared sections. Labels are
 container metadata, not additional source assertions. One shared dictionary spans the
 case; joint provisions and combined elements follow the prepared index. Missing scope
 is rejected before the first model call rather than inferred automatically. The six
-[structured development copies](data/development/staged/README.md) supply manually
+[structured development copies](../data/development/staged/README.md) supply manually
 prepared membership without rewriting archived packets or selected text.
 
 The staged default output ceiling is now 24,576 tokens per call. Single/batch
@@ -86,23 +296,23 @@ the packet's `analyses` index. The upstream packet builder itself is unchanged.
 
 | Stage | Model output | Code-produced inspection output |
 | --- | --- | --- |
-| References | `objects`, full annotated `passages`, optional `context`/`issues` | `resolved.json` with complete resolved passages/context; `replacements.json` with code-derived source/resolved positions |
-| Decomposition | `sections` of source-anchored units, `shared_occurrences`, optional `issues` | `source_links.json`, plus a nested `tree.json` derived from parent links |
-| Graph | `new_objects`, `sections` of graph records, `unit_statements`, `occurrence_objects`, optional `issues` | `mappings.json`, followed by assembled v0.2 SR and final structural validation |
+| References | Typed `referents`, full annotated `passages`, optional `context`/`issues` | `resolved.json` with complete resolved passages/context and resolved antecedents; `replacements.json` with code-derived source/resolved positions |
+| Decomposition | `sections` of source-anchored units, `shared_occurrences`, `connections`, optional `issues` | `source_links.json`, plus a nested `tree.json` derived from parent links |
+| Graph | `new_objects`, `referent_bindings`, `sections` of graph records, `unit_statements`, `connection_statements`, `occurrence_objects`, optional `issues` | `mappings.json` with bindings/ID map, followed by assembled v0.2 SR and final structural validation |
 
-Stage schemas are defined in `spo_legal/translation/staged/contracts.py`; prompts and two
+Stage schemas are defined in `spo_legal/translation/staged/contracts.py`; prompts and three
 connected fictional demonstrations live in that folder's `prompt_templates/`. Demonstration
 inputs for later stages are derived from the preceding reference/decomposition records.
 Corrected development-case answers are not supplied as examples.
 
-Reference response contract v2 contains objects and every selected passage as {id, text},
-in the original order. Text is copied exactly with <ref id="o_id">mention</ref> annotations.
+Reference response contract v4 contains typed referents and every selected passage as {id, text},
+in the original order. Text is copied exactly with <ref id="r1">mention</ref> annotations.
 Code strips only those tags and requires exact source equality, including whitespace,
 punctuation, case and newlines. Unknown IDs, malformed/nested tags and ordinary mentions
 cutting through words are rejected. There is no word-number/offset/occurrence generation
 task for the LLM. The copied text is not HTML-escaped or parsed as arbitrary XML.
 
-An attached suffix is marked as nenek<ref id="o_terdakwa" form="suffix">nya</ref>.
+An attached suffix is marked as nenek<ref id="r1" form="suffix">nya</ref>.
 Code replaces just nya (or -nya) with a space and the ID, preserving the lexical head
 and surrounding punctuation. Standalone nya is a normal whole-mention annotation.
 All references are rendered against the unchanged source in one pass, avoiding position
@@ -112,19 +322,21 @@ coordinates for inspection. Exact copying cannot establish antecedent/span corre
 quantifiers or relationships wrongly swallowed by a tag remain semantic errors. No
 omitted actors or other participants are inserted into the resolved passage.
 
-Decomposition uses flat units with `id`, exact `text`, `passage_id`, `parent_id`, and
-`connector`. Optional `source` can only be resolved; optional
+Decomposition uses flat units with `id`, exact `source_fragments`, `predicate`, `parent_id`, and
+`connector`. Each fragment carries `passage_id` and `text`; optional
 `occurrence` distinguishes repeated fragments. Optional `about` identifies the object/unit
-being qualified; `arguments` records supported omitted participants separately from text.
+being qualified; `arguments` records supported referents or embedded-unit content separately from text.
 Shared occurrences connect separate units discussing the same supported action. Parent
 links must be acyclic and remain in one section. Every selected passage must have a unit;
 this does not prove that every meaning was retained. Context cannot be quoted as a unit.
 Code also saves a nested view; it is not a second independently generated decomposition.
+Explicit `connections` remain separate from nesting and source order. The current
+contract at the top of this document describes cross-line and cue-location checks.
 
 Decomposition receives only the complete resolved passages/context and established
-objects, without a second copy of original text. Graph construction receives only the
-saved decomposition and established objects. The prompt requires reporting missing/conflicting intermediate
-information rather than silently bypassing it. Code preserves established objects and
+referents, without a second copy of original text. Graph construction receives only the
+saved decomposition and referents. The prompt requires reporting missing/conflicting intermediate
+information rather than silently bypassing it. Code carries entity identities and binds abstract referents, then
 copies section order/headings from decomposition. A missing source heading is stored as
 empty in decomposition and gets the neutral container label `Uraian pertimbangan` in the
 final core, because existing v0.2 requires a nonempty heading. This label is not a source
@@ -205,9 +417,12 @@ meaning and direction, while preserving differences in qualification or scope.
 
 ## Worked reference substitution: Bondowoso p220
 
-The source is [the substantive Bondowoso packet](deprecated/data/packets/bondowoso_substantive.json),
+The source is [the substantive Bondowoso packet](../deprecated/data/packets/bondowoso_substantive.json),
 passage `p220`. The complete unsur provides context; this example covers one passage.
 It is an illustrative researcher draft, not gold or a new model result.
+The displayed `p220` tree below is a local subtree within its complete element tree,
+not a separate top-level reasoning tree. Other selected parts of that element remain
+under the element root in source order, even without a direct relation to `p220`.
 
 Original wording:
 
@@ -253,11 +468,13 @@ because their words or participants match.
 
 ## Worked decomposition tree
 
-A passage or sentence is a starting container, not an atomic meaning. Identify its
-main clauses, then inspect each attached phrase or clause recursively. Retain what
-each part qualifies. Do not split mechanically at every comma or conjunction.
+A complete element discussion supplies the organizational root. Within its ordered
+children, identify clauses and inspect attached phrases/clauses recursively. A passage
+or sentence is a source/linguistic boundary, not an atomic meaning. Retain what each
+part qualifies; do not split mechanically at every comma or conjunction.
 
-For this example, the readable intermediate output is:
+For this single-segment example, the local subtree is shown below. Its `p220` label
+is a source anchor for the example, not a required extra node or a final-SR field:
 
 ```text
 p220
@@ -291,8 +508,9 @@ Stop splitting when a relationship can be expressed clearly and its attachments 
 a clear destination. A meaningful clause can require several SPOs. Do not turn every
 leaf into an independently asserted fact or every connector into its own proposition.
 
-A tree follows the source's attachments, while cross-references record shared people,
-items, events and claims across its branches. Staged v0.1 implements the parent-linked
+A tree's element root and ordered children organize the discussion; deeper branches
+preserve local attachments. Cross-references can record supported shared entities,
+claims and local events across branches. Staged v0.1 introduced the parent-linked
 contract above. The readable tree here remains an illustrative researcher draft;
 ambiguous interpretation must be reported rather than resolved by a new premise.
 
