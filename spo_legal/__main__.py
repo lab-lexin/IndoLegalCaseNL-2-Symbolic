@@ -127,7 +127,7 @@ def main(argv: list[str] | None = None) -> int:
         command.add_argument(
             "--connection-config",
             type=Path,
-            help="Explicit chat-endpoint connection; requires --provider chat_endpoint",
+            help="Explicit connection/routing settings for chat_endpoint or openrouter",
         )
         command.add_argument(
             "--generation-config",

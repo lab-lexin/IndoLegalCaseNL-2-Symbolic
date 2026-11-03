@@ -23,7 +23,7 @@ from ..models.contracts import (
     validate_request_timeout,
     validate_temperature,
 )
-from ..models.generation import validate_generation_controls
+from ..models.generation import validate_generation_controls, validate_stage_generation_controls
 from ..models.runtime import create_model_runtime
 from ..prompts.common import PROMPT_STYLES, CompiledPrompt
 from ..reconstruction.procedure import reconstruct
@@ -76,15 +76,17 @@ def execute(
     model_runtime: ModelRuntime | None = None,
     connection_file: Path | None = None,
     generation_controls: dict[str, Any] | None = None,
+    stage_generation_controls: dict[str, dict[str, Any]] | None = None,
 ) -> RunResult:
     """Process one packet/core, optionally stopping at SR, and retain each boundary."""
     if verbalize_only and translation_only:
         raise InputError("incompatible_run_modes")
     validate_request_timeout(
-        request_timeout, maximum=86400 if provider == "chat_endpoint" else 120
+        request_timeout, maximum=86400 if provider in {"chat_endpoint", "openrouter"} else 120
     )
     generation_controls = validate_generation_controls(generation_controls or {})
-    if provider == "fixture" and (connection_file is not None or generation_controls):
+    stage_generation_controls = validate_stage_generation_controls(stage_generation_controls or {})
+    if provider == "fixture" and (connection_file is not None or generation_controls or stage_generation_controls):
         raise InputError("fixture_model_settings_not_supported")
     validate_temperature(temperature)
     reference_corrections = correction_limit(
@@ -165,6 +167,7 @@ def execute(
             "temperature": temperature,
             "max_output_tokens": max_output_tokens,
             "generation_controls": generation_controls,
+            "stage_generation_controls": stage_generation_controls,
         },
         "translator_options": None
         if verbalize_only
@@ -200,6 +203,7 @@ def execute(
         max_output_tokens=max_output_tokens,
         output_mode=output_mode,
         generation_controls=generation_controls,
+        stage_generation_controls=stage_generation_controls,
     )
 
     def fixture_translation() -> str:

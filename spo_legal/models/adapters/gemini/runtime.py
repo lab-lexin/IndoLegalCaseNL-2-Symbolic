@@ -56,8 +56,6 @@ class GeminiRuntime:
         }
 
     def prepare(self, request: ModelRequest) -> PreparedRequest:
-        if request.generation_controls:
-            raise InputError("unsupported_generation_controls")
         body = build_request(
             request.instructions,
             request.user_payload,
@@ -66,6 +64,7 @@ class GeminiRuntime:
             schema_version=request.schema_version or LEGACY_SCHEMA_VERSION,
             response_schema=request.response_schema,
             max_output_tokens=request.max_output_tokens,
+            generation_controls=request.generation_controls,
         )
         return PreparedRequest(body, encode_request(body), body["generationConfig"])
 

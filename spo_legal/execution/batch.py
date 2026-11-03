@@ -23,7 +23,9 @@ from ..models.contracts import (
     validate_max_output_tokens,
     validate_temperature,
 )
-from ..models.generation import read_generation_controls, validate_generation_controls
+from ..models.generation import (
+    read_generation_controls, validate_generation_controls, validate_stage_generation_controls,
+)
 from ..models.runtime import MODEL_PROVIDERS, create_model_runtime
 from ..packets import check_manifest, read_manifest
 from ..reconstruction.prompts import VERBALIZER_PROMPT_VERSION
@@ -68,6 +70,7 @@ def execute_batch(
     progress: Callable[[dict[str, Any]], None] | None = None,
     connection_file: Path | None = None,
     generation_controls: dict[str, Any] | None = None,
+    stage_generation_controls: dict[str, dict[str, Any]] | None = None,
     request_timeout: float = DEFAULT_REQUEST_TIMEOUT,
     output_mode: str = "schema",
     model_runtime: ModelRuntime | None = None,
@@ -98,9 +101,10 @@ def execute_batch(
     )
     validate_temperature(temperature)
     generation_controls = validate_generation_controls(generation_controls or {})
+    stage_generation_controls = validate_stage_generation_controls(stage_generation_controls or {})
     if output_mode not in {"schema", "json"}:
         raise InputError("invalid_output_mode")
-    if connection_file is not None and provider != "chat_endpoint":
+    if connection_file is not None and provider not in {"chat_endpoint", "openrouter"}:
         raise InputError("connection_config_requires_chat_endpoint")
     if model_runtime is not None and (
         model_runtime.provider != provider or connection_file is not None
@@ -116,7 +120,7 @@ def execute_batch(
             verbalizer_enabled=not translation_only,
             request_timeout=request_timeout,
         )
-        if provider == "chat_endpoint"
+        if provider in {"chat_endpoint", "openrouter"}
         else None
     )
     manifest = read_manifest(manifest_file, project_root)
@@ -194,6 +198,7 @@ def execute_batch(
             "verbalizer_model_override": None if translation_only else verbalizer_model,
             "temperature": temperature,
             "generation_controls": generation_controls,
+            "stage_generation_controls": stage_generation_controls,
             "request_timeout_seconds": request_timeout,
             "max_output_tokens": max_output_tokens,
             "translator_prompt": system.prompt_versions.get("translator"),
@@ -236,6 +241,7 @@ def execute_batch(
             connection_file=None if runtime is not None else connection_file,
             model_runtime=runtime,
             generation_controls=generation_controls,
+            stage_generation_controls=stage_generation_controls,
             request_timeout=request_timeout,
             output_mode=output_mode,
         )

@@ -7,9 +7,10 @@ from pathlib import Path
 from ..errors import InputError
 from .adapters.chat_endpoint import ChatEndpointRuntime
 from .adapters.gemini import GeminiRuntime
+from .adapters.openrouter import OpenRouterRuntime
 from .contracts import DEFAULT_REQUEST_TIMEOUT, ModelRuntime
 
-MODEL_PROVIDERS = ("gemini", "chat_endpoint")
+MODEL_PROVIDERS = ("gemini", "chat_endpoint", "openrouter")
 
 
 def create_model_runtime(
@@ -24,6 +25,15 @@ def create_model_runtime(
     connection_file: Path | None = None,
 ) -> ModelRuntime:
     """Construct the runtime lazily; no credentials are read and no call is made here."""
+    if provider == "openrouter":
+        if connection_file is None:
+            raise InputError("connection_config_required")
+        return OpenRouterRuntime(
+            connection_file, env_file=env_file,
+            translator_model=translator_model, verbalizer_model=verbalizer_model,
+            translator_enabled=translator_enabled, verbalizer_enabled=verbalizer_enabled,
+            request_timeout=request_timeout,
+        )
     if provider == "chat_endpoint":
         if connection_file is None:
             raise InputError("connection_config_required")

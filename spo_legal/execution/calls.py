@@ -12,7 +12,7 @@ from ..models.contracts import (
     ModelRuntime,
     PreparedRequest,
 )
-from ..models.generation import validate_generation_controls
+from ..models.generation import validate_generation_controls, validate_stage_generation_controls
 from ..prompts.common import CompiledPrompt
 from .layout import stage_directory
 from .recording import RunRecorder, write_json
@@ -30,6 +30,7 @@ class RecordedCalls:
         max_output_tokens: int,
         output_mode: str,
         generation_controls: dict | None = None,
+        stage_generation_controls: dict | None = None,
     ):
         self.recorder = recorder
         self.runtime = runtime
@@ -38,6 +39,9 @@ class RecordedCalls:
         self.output_mode = output_mode
         self.generation_controls = validate_generation_controls(
             generation_controls or {}
+        )
+        self.stage_generation_controls = validate_stage_generation_controls(
+            stage_generation_controls or {}
         )
 
     def save_prompt(
@@ -64,7 +68,10 @@ class RecordedCalls:
                     schema_version=prompt.schema_version,
                     response_schema=prompt.response_schema,
                     max_output_tokens=self.max_output_tokens,
-                    generation_controls=self.generation_controls,
+                    generation_controls={
+                        **self.generation_controls,
+                        **self.stage_generation_controls.get(stage, {}),
+                    },
                 )
             )
             if self.runtime is not None

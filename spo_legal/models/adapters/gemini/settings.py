@@ -6,9 +6,19 @@ import os
 import re
 from dataclasses import dataclass, field
 from pathlib import Path
+from typing import Any
 
 from ....errors import InputError
 from ...environment import explicit_environment
+from ...generation import validate_generation_controls
+
+
+def validate_controls(value: Any) -> dict[str, Any]:
+    """Expose explicit reasoning effort without borrowing endpoint-only controls."""
+    controls = validate_generation_controls(value)
+    if controls.keys() - {"thinking_level"}:
+        raise InputError("unsupported_generation_controls")
+    return controls
 
 
 @dataclass(frozen=True)

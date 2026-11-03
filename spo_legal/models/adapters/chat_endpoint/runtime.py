@@ -18,7 +18,7 @@ from ...contracts import (
 )
 from ...environment import explicit_environment
 from ...generation import validate_generation_controls
-from .client import ChatClient
+from ...chat_transport import ChatClient
 from .settings import load_connection
 
 

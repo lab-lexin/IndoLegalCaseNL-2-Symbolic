@@ -1,4 +1,4 @@
-"""One-attempt HTTP/SSE transport with incremental, credential-free stage artifacts."""
+"""Shared one-attempt chat/SSE transport with durable partial-response evidence."""
 
 from __future__ import annotations
 
@@ -12,8 +12,8 @@ from urllib.error import HTTPError, URLError
 from urllib.request import HTTPRedirectHandler, ProxyHandler, Request, build_opener
 from uuid import uuid4
 
-from ...contracts import Completion, CompletionFailure, PreparedRequest
-from ...transport import classify_transport
+from .contracts import Completion, CompletionFailure, PreparedRequest
+from .transport import classify_transport
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -55,8 +55,29 @@ def normalized_usage(usage: dict | None) -> dict:
 
 
 class ChatClient:
+    provider = "chat_endpoint"
+    use_environment_proxy = False
+
     def __init__(self, connection: dict, token: str | None, timeout: float):
         self.connection, self.token, self.timeout = connection, token, timeout
+
+    def model_matches(self, requested: str, returned: str | None) -> bool:
+        return returned == requested
+
+    def safe_error(self, value: dict) -> dict:
+        """Retain bounded provider diagnostics, redacting any echoed bearer token."""
+        source = value.get("error", value)
+        if not isinstance(source, dict):
+            return {}
+        result = {}
+        for key in ("code", "message", "status"):
+            item = source.get(key)
+            if isinstance(item, str):
+                item = item.replace(self.token, "[REDACTED]") if self.token else item
+                result[key] = item[:2000]
+            elif type(item) is int:
+                result[key] = item
+        return result
 
     def open(self, suffix: str, body: bytes, timeout: float):
         headers = {"Content-Type": "application/json", "Accept": "text/event-stream"}
@@ -68,7 +89,10 @@ class ChatClient:
         request = Request(base + suffix, data=body, headers=headers)
         # urllib handlers retain request state. Keep them local to each HTTP call
         # so a shared runtime never shares handlers between concurrent streams.
-        opener = build_opener(ProxyHandler({}), NoRedirect())
+        handlers = [NoRedirect()]
+        if not self.use_environment_proxy:
+            handlers.insert(0, ProxyHandler({}))
+        opener = build_opener(*handlers)
         return opener.open(request, timeout=timeout)
 
     def complete(
@@ -80,6 +104,7 @@ class ChatClient:
         done, events, prompt_check = False, 0, {"status": "not_supported_by_connection"}
         submitted = False
         rejected = False
+        upstream_provider = response_id = router_metadata = provider_error = None
         transport = None
         if artifact_dir is not None:
             transport = artifact_dir / "transport"
@@ -88,7 +113,7 @@ class ChatClient:
 
         def metadata():
             return {
-                "provider": "chat_endpoint",
+                "provider": self.provider,
                 "model_called": submitted,
                 "request_state": (
                     "completed"
@@ -101,6 +126,10 @@ class ChatClient:
                 ),
                 "requested_model": request.body["model"],
                 "returned_model": returned_model,
+                "upstream_provider": upstream_provider,
+                "response_id": response_id,
+                "router_metadata": router_metadata,
+                "provider_error": provider_error,
                 "finish_reason": finish,
                 "wall_seconds": round(time.monotonic() - started, 3),
                 "first_output_seconds": first_output,
@@ -204,10 +233,19 @@ class ChatClient:
                             done = True
                             break
                         chunk = json.loads(data)
-                        if not isinstance(chunk, dict) or "error" in chunk:
+                        if not isinstance(chunk, dict):
+                            raise ValueError("endpoint_stream_error")
+                        if "error" in chunk:
+                            provider_error = self.safe_error(chunk)
                             raise ValueError("endpoint_stream_error")
                         events += 1
                         returned_model = chunk.get("model", returned_model)
+                        if isinstance(chunk.get("provider"), str):
+                            upstream_provider = chunk["provider"]
+                        if isinstance(chunk.get("id"), str):
+                            response_id = chunk["id"]
+                        if isinstance(chunk.get("openrouter_metadata"), dict):
+                            router_metadata = chunk["openrouter_metadata"]
                         if chunk.get("usage") is not None:
                             if not isinstance(chunk["usage"], dict):
                                 raise ValueError("invalid_stream_usage")
@@ -255,7 +293,7 @@ class ChatClient:
                         os.fsync(handle.fileno())
                 if not done or finish is None:
                     raise ValueError("stream_ended_without_completion")
-                if returned_model != request.body["model"]:
+                if not self.model_matches(request.body["model"], returned_model):
                     raise ValueError("returned_model_identity_mismatch")
                 if finish != "stop" or not "".join(text).strip():
                     category = (
@@ -278,6 +316,12 @@ class ChatClient:
                 # Gateways can fail after the backend accepted generation work.
                 rejected = error.code < 500 and error.code != 408
                 category = "http_" + str(error.code)
+                try:
+                    payload = json.loads(error.read(128 * 1024))
+                    if isinstance(payload, dict):
+                        provider_error = self.safe_error(payload)
+                except (ValueError, OSError):
+                    pass
                 error.close()
             elif isinstance(error, (TimeoutError, URLError, OSError, HTTPException)):
                 category = classify_transport(error)["category"]

@@ -11,6 +11,8 @@ from ..errors import InputError
 
 GENERATION_CONTROLS = {
     "thinking",
+    "thinking_level",
+    "reasoning_effort",
     "top_p",
     "top_k",
     "min_p",
@@ -28,6 +30,12 @@ def validate_generation_controls(value: Any) -> dict[str, Any]:
     for name, item in value.items():
         if name == "thinking":
             valid = type(item) is bool
+        elif name == "thinking_level":
+            valid = isinstance(item, str) and item in {"minimal", "low", "medium", "high"}
+        elif name == "reasoning_effort":
+            valid = isinstance(item, str) and item in {
+                "none", "minimal", "low", "medium", "high", "xhigh", "max"
+            }
         elif name in {"seed", "top_k"}:
             valid = type(item) is int and (
                 (0 <= item <= 2**31 - 1)
@@ -56,3 +64,13 @@ def read_generation_controls(path: Path | None) -> dict[str, Any]:
     except (OSError, UnicodeError, ValueError):
         raise InputError("unreadable_generation_config") from None
     return validate_generation_controls(value)
+
+
+def validate_stage_generation_controls(value: Any) -> dict[str, dict[str, Any]]:
+    """Validate explicit per-stage overrides; callers merge them over global controls."""
+    if not isinstance(value, dict) or any(
+        not isinstance(stage, str) or not stage.strip() for stage in value
+    ):
+        raise InputError("invalid_stage_generation_controls")
+    return {stage: validate_generation_controls(controls)
+            for stage, controls in value.items()}

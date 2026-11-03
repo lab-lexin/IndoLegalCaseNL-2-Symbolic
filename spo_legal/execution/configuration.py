@@ -20,6 +20,8 @@ from ..models.contracts import (
     validate_temperature,
 )
 from ..models.generation import read_generation_controls
+from ..models.adapters.gemini.settings import validate_controls as validate_gemini_controls
+from ..models.adapters.openrouter.settings import validate_controls as validate_openrouter_controls
 from ..models.runtime import MODEL_PROVIDERS, create_model_runtime
 from ..prompts.common import PROMPT_STYLES
 from ..translation.contracts import correction_limit
@@ -154,6 +156,7 @@ def resolve_experiment(
             "name",
             "connection_config",
             "generation_config",
+            "stage_generation_configs",
             "temperature",
             "max_output_tokens",
             "request_timeout_seconds",
@@ -165,7 +168,7 @@ def resolve_experiment(
     name = model.get("name")
     if name is not None and (not isinstance(name, str) or not name.strip()):
         raise InputError("invalid_model_name")
-    if provider == "gemini" and name is None:
+    if provider in {"gemini", "openrouter"} and name is None:
         raise InputError("experiment_model_name_required")
     connection = (
         _path(model["connection_config"], root)
@@ -178,6 +181,14 @@ def resolve_experiment(
         else None
     )
     controls = read_generation_controls(generation)
+    stage_profiles = model.get("stage_generation_configs", {})
+    allowed_stages = {"translator", "verbalizer", *system.stages}
+    if (not isinstance(stage_profiles, dict)
+            or stage_profiles.keys() - allowed_stages):
+        raise InputError("invalid_stage_generation_configs")
+    stage_paths = {stage: _path(filename, root) for stage, filename in stage_profiles.items()}
+    stage_controls = {stage: read_generation_controls(filename)
+                      for stage, filename in stage_paths.items()}
     temperature = model.get("temperature", DEFAULT_TEMPERATURE)
     validate_temperature(temperature)
     allowance = model.get(
@@ -187,7 +198,7 @@ def resolve_experiment(
     validate_max_output_tokens(allowance)
     timeout = model.get("request_timeout_seconds", DEFAULT_REQUEST_TIMEOUT)
     validate_request_timeout(
-        timeout, maximum=86400 if provider == "chat_endpoint" else 120
+        timeout, maximum=86400 if provider in {"chat_endpoint", "openrouter"} else 120
     )
     environment = (root / env_file).resolve() if env_file is not None else None
     if environment is not None and not environment.is_file():
@@ -203,8 +214,18 @@ def resolve_experiment(
     )
     # Reuse adapter-declared capabilities without constructing a synthetic prompt.
     policy = runtime.request_policy
-    if provider == "gemini" and controls:
-        raise InputError("unsupported_generation_controls")
+    if provider == "gemini":
+        validate_gemini_controls(controls)
+    if provider == "openrouter":
+        validate_openrouter_controls(controls)
+    for override in stage_controls.values():
+        effective = {**controls, **override}
+        if provider == "gemini":
+            validate_gemini_controls(effective)
+        elif provider == "openrouter":
+            validate_openrouter_controls(effective)
+        elif effective.keys() - set(policy["capabilities"]["generation_controls"]):
+            raise InputError("unsupported_generation_controls")
     if provider == "chat_endpoint":
         capabilities = policy["capabilities"]
         if controls.keys() - set(capabilities["generation_controls"]):
@@ -229,6 +250,7 @@ def resolve_experiment(
         "enable_correction": repairs > 0,
         "stop_on_failure": stop_on_failure,
         "generation_controls": controls,
+        "stage_generation_controls": stage_controls,
         "request_timeout": timeout,
     }
     record = {
@@ -248,6 +270,8 @@ def resolve_experiment(
                 else None
             ),
             "generation_config": _fingerprint(generation) if generation else None,
+            "stage_generation_configs": {stage: _fingerprint(path)
+                                         for stage, path in stage_paths.items()},
             "request_policy": policy,
         },
         "settings": settings,
