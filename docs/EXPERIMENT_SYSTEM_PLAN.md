@@ -3,7 +3,14 @@
 This document records the system design as each part is discussed and agreed.
 It is a planning document, not a description of fully implemented behavior.
 
-Translation checkpoint, 2 November: staged v0.9 now has two semantic calls,
+Translation checkpoint, 3 November: staged v0.13 has five separate calls: inventory,
+references, division, unpacking and SPO encoding; code assembles final SR v0.2. The
+Morph/non-reasoning two-case configuration is prepared but unexecuted. Versioned
+development packets include unsur 1 in all six cases. See the
+[current handoffs](TRANSLATION_PIPELINE_REALIZATION.md#current-five-step-pipeline).
+No tests, compilation, fixture or model calls accompanied this implementation.
+
+Previous checkpoint, 2 November: staged v0.9 had two semantic calls,
 reference resolution and nested decomposition already containing SPOs/groups. Code
 collects the result into unchanged SR v0.2; no third graph-model call is made. This
 increment has source review only, without tests, compilation or model calls. See the

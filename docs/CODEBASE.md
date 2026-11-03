@@ -4,6 +4,16 @@ The runtime is a small standard-library Python package. Its path is prepared pac
 translator → structural validation → eligible reference repair → accepted semantic core →
 source-free verbalizer → saved reconstruction → researcher review.
 
+The separate `evaluation/` package currently owns prompt preparation only.
+`evaluation/prompts.py` exposes `compile_reconstruction_judge(source_text=...,
+candidate_text=...)`, loading a versioned Markdown template into the existing
+`CompiledPrompt`. The caller supplies the full original selection and reconstruction;
+there is no packet projection, model invocation, response parser, score calculator,
+or evaluation stage in the run flow yet. Its direct-SR template is explicitly a
+draft with no compiler. See [EVALUATION_DESIGN.md](EVALUATION_DESIGN.md) for the current
+contract and boundaries. This increment has source inspection only, without tests,
+compilation, prompt execution, fixtures, or model calls.
+
 The 28 October execution extraction gives that flow explicit owners:
 
 ```text
@@ -52,21 +62,23 @@ batch, correction, reconstruction and frozen sectionizer loading remain unexerci
 
 ## Responsibilities
 
-Staged v0.10 makes two model calls and keeps event/claim interpretation inside decomposition:
+Staged v0.13 makes five separate model calls, then code-only assembly:
 
 | File | Responsibility |
 | --- | --- |
-| `translation/staged/references.py` | Enforce entity-only entries and id-only flat tags; infer attached suffix rendering from source characters; preserve complete entity mentions and readable IDs. |
+| `translation/staged/handoffs.py` | Check entity inventory, reference handoff, division, unpacking and encoding; derive each next input and inspection artifacts. |
+| `translation/staged/references.py` | Check complete minimal rewrites and derive an inspection diff; no model coordinates or deterministic semantic repair. |
 | `translation/staged/decomposition.py` | Check recursive units, exact continuous spans, child containment, sibling order, record ownership, section membership and unknown-marker coverage. |
 | `translation/staged/graph.py` | Deterministically collect already-written SPOs/groups and derive mappings; no abstract-alias rewrite, generation or semantic extraction. |
-| `translation/staged/system.py` | Coordinate references and decomposition calls, then save deterministic assembly evidence. |
-| `translation/staged/contracts.py`, `prompts.py`, `prompt_templates/` | Define/compile v0.10 response shapes and four entity-only-reference demonstration chains. |
+| `translation/staged/system.py` | Coordinate inventory, references, division, unpacking and encoding as separate calls, then deterministic assembly. |
+| `translation/staged/contracts.py`, `prompts.py`, `prompt_templates/` | Define/compile five focused schemas/templates and five connected fictional chains. No external CONTEXT block. |
 
-Read those files in that order, with `system.py` as the two-call coordinator.
+Start at `system.py`, then read the five handlers in `handoffs.py` and their schemas/templates.
 `resolved.json`, `tree.json` and `mappings.json` expose the respective handoffs.
-No tests, compilation, fixtures or model calls accompanied the v0.10 increment.
-`02_translation/03_assembly` contains code-produced mappings/validation, not a third
-model response. The obsolete numeric-ID helper and graph-model prompt were removed.
+No tests, compilation, fixtures or model calls accompanied the v0.13 increment.
+`02_translation/06_assembly` contains code-produced mappings/validation, not a sixth
+model response. See the [current contracts](TRANSLATION_PIPELINE_REALIZATION.md#current-five-step-pipeline).
+Later sections describing two/three-call versions are retained historical notes.
 
 Staged v0.7 extends the intermediate contract in `translation/staged/contracts.py`:
 `decomposition.py` locates one or more exact source fragments per unit, checks continuous

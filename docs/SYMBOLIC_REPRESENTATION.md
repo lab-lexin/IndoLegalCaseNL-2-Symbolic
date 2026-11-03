@@ -2,6 +2,14 @@
 
 ## Purpose and current status
 
+Translation v0.13 now separates inventory, references, description division, recursive
+unpacking and SPO encoding. Final SR v0.2 remains the target. Decomposition nodes are
+inspection records, not automatically semantic objects. Each relationship can be an
+atomic SPO; a complete root-to-leaf path can contain multiple edges. The
+[current realization](TRANSLATION_PIPELINE_REALIZATION.md#current-five-step-pipeline)
+documents these handoffs. Implementation has source inspection only, without new
+tests or model execution.
+
 This representation is the target of a natural-language translation experiment. It
 should preserve the explicit content and stated connections of Indonesian judicial
 reasoning in small, readable, reusable statements. A separate verbalizer reconstructs

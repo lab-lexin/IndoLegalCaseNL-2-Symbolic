@@ -4,9 +4,40 @@ Read [SYMBOLIC_REPRESENTATION.md](SYMBOLIC_REPRESENTATION.md) for the general ta
 This document explains the implemented prompting mechanism, section organization,
 and the boundary between instructions and evaluated model behavior.
 
+## Evaluation prompts: preparation only
+
+`evaluation/prompts.py` compiles the v0.1
+[reconstruction judge](../spo_legal/evaluation/prompt_templates/reconstruction_judge.md)
+from the full original source text and an actual reconstructed candidate. It uses
+the shared `CompiledPrompt` and records template/input hashes, keeping instructions
+separate from the two text fields. It does not call the translator, verbalizer, or a
+model, and it does not render packets or parse judgments.
+
+The template asks the LLM to assess completeness/support directly and return binary
+verdicts with explicit abstention, brief reasons, evidenced findings, and uncertainty
+notes. No per-example checklist, mandatory discrepancy taxonomy, or content-retention
+percentage is required. Evidence is quoted exactly; empty lists indicate absent
+expressions. The [direct SR prompt](../spo_legal/evaluation/prompt_templates/sr_judge.draft.md)
+is a draft only, with no callable compiler. Its graph interpretation must be refined
+alongside the evolving SR conventions before activation.
+
+See [EVALUATION_DESIGN.md](EVALUATION_DESIGN.md) for input boundaries, the response
+contract/example, and later execution work. Prompt preparation has source inspection
+only; no tests, compilation, prompt execution or model calls accompanied it.
+
 ## Staged prompts
 
-Current staged prompts are v0.12; the source-free verbalizer is v0.6. References returns
+Current staged prompts are v0.13. Five separate templates implement entities,
+references, division, unpacking and encoding; final SR v0.2 and source-free verbalizer
+v0.6 remain. Each call has its own schema and five connected fictional examples.
+Inventory establishes explicit identities; reference resolution uses that fixed list;
+division returns exact excerpts; unpacking exposes relationships/scope; encoding returns
+SPO/group placements. External context is not included. Uncertain references stay literal.
+See the [current stage I/O guide](TRANSLATION_PIPELINE_REALIZATION.md#current-five-step-pipeline).
+This implementation has source inspection only; no tests, prompt compilation, fixtures
+or model calls accompanied it. The following v0.12 notes describe the preceding method.
+
+Previous staged prompts were v0.12; the source-free verbalizer was v0.6. References returns
 entity-only `referents` and full minimally rewritten `passages`. Whole multiword mentions still
 become one readable ID. Embedded entity references are resolved first, followed by
 remaining mentions, within a single response. Decomposition returns

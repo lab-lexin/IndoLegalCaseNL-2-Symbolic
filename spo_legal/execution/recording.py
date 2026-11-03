@@ -95,6 +95,7 @@ class RunRecorder:
             "source_links.json",
             "tree.json",
             "mappings.json",
+            "declarations.json",
         }:
             raise InputError("unknown_translation_artifact")
         write_json(

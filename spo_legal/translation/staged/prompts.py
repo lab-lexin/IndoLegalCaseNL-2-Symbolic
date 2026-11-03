@@ -19,17 +19,24 @@ from ...representation.schema import parse_json
 from .contracts import (
     PROMPT_VERSIONS,
     STAGES,
-    decomposition_schema,
+    division_schema,
+    encoding_schema,
+    entity_schema,
     record,
     reference_schema,
+    unpacking_schema,
     require,
     string,
 )
-from .references import resolve_references
+from .handoffs import advance
 from .scopes import section_layout, select_staged_input
 
-TEMPLATES = dict(zip(STAGES, ("references.md", "decomposition.md")))
-SCHEMAS = dict(zip(STAGES, (reference_schema, decomposition_schema)))
+TEMPLATES = dict(zip(STAGES, (
+    "entities.md", "references.md", "division.md", "unpacking.md", "encoding.md",
+)))
+SCHEMAS = dict(zip(STAGES, (
+    entity_schema, reference_schema, division_schema, unpacking_schema, encoding_schema,
+)))
 
 
 def passage_document(data: dict[str, Any]) -> str:
@@ -37,12 +44,7 @@ def passage_document(data: dict[str, Any]) -> str:
     def display(identifier: str, text: str) -> str:
         return f"[{identifier}]\n{text}"
 
-    sections = ["CONTEXT — reference resolution only"]
-    for passage in data["context"]:
-        sections.append(display(passage["id"], passage["text"]))
-    if not data["context"]:
-        sections.append("(No supplied context.)")
-    sections.append("SELECTED PASSAGES — translation target")
+    sections = ["SELECTED REASONING"]
     passages = {item["id"]: item["text"] for item in data["passages"]}
     layout = {item["id"]: item for item in section_layout(data)}
     for analysis in data["analyses"]:
@@ -50,7 +52,6 @@ def passage_document(data: dict[str, Any]) -> str:
             f"ANALYSIS {analysis['id']}\n"
             + "Articles: " + (" jo. ".join(analysis["articles"]) or "Not supplied")
             + "\nCharge: " + (analysis["charge"] or "Not supplied")
-            + "\nContext IDs: " + (", ".join(analysis["context_ids"]) or "None")
         )
         members = set(analysis["passage_ids"])
         for section in layout.values():
@@ -67,12 +68,17 @@ def passage_document(data: dict[str, Any]) -> str:
 def stage_input(stage: str, data: dict[str, Any]) -> str:
     if stage == STAGES[0]:
         return passage_document(data)
-    return (
-        "## Resolved entities (additional objects can be introduced during decomposition)\n\n"
-        + json_block(data["referents"])
-        + "\n\n## Resolved text\n\n" + passage_document(data)
-        + "\n\n## Reference issues\n\n" + json_block(data.get("issues", []))
+    result = (
+        "## Entity inventory\n\n"
+        + json_block({key: value["label"] for key, value in data["referents"].items()})
+        + "\n\n## Selected text\n\n" + passage_document(data)
+        + "\n\n## Unresolved issues\n\n" + json_block(data.get("issues", []))
     )
+    if stage == "translation_unpacking":
+        result += "\n\n## Descriptions to unpack\n\n" + json_block(data["division"])
+    if stage == "translation_encoding":
+        result += "\n\n## Structure to encode\n\n" + json_block(data["unpacking"])
+    return result
 
 
 def compile_stage(
@@ -97,19 +103,21 @@ def compile_stage(
         for example in examples:
             record(
                 example,
-                {"id", "input", "references", "decomposition"},
+                {"id", "input", "outputs"},
                 set(),
                 "$examples[]",
             )
             string(example["id"], "$examples[].id")
             require(example["id"] not in example_ids, "duplicate_example_id")
             selected = select_staged_input(example["input"])
-            resolved, _ = resolve_references(example["references"], selected)
-            if stage == STAGES[0]:
-                example_input, output = selected, example["references"]
-            else:
-                example_input = resolved
-                output = example["decomposition"]
+            example_input = selected
+            for previous_stage in STAGES:
+                if previous_stage == stage:
+                    break
+                example_input, _ = advance(
+                    previous_stage, example["outputs"][previous_stage], example_input,
+                )
+            output = example["outputs"][stage]
             identifier = example["id"]
             example_ids.append(identifier)
             canonical = json.dumps(
@@ -135,6 +143,6 @@ def compile_stage(
         response_schema=SCHEMAS[stage](),
         response_contract=(
             f"staged_{stage.removeprefix('translation_')}"
-            + "_v8"
+            + "_v10"
         ),
     )

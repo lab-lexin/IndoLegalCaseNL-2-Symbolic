@@ -73,6 +73,7 @@ Project-level guides live in `docs/`. Run their command examples from the projec
 | [Experiment system plan](docs/EXPERIMENT_SYSTEM_PLAN.md) | Overall architecture, agreed boundaries, implemented refactors, and remaining work |
 | [PLAN.md](docs/PLAN.md) | Objectives, research phases, current evidence, and the next development iteration |
 | [SFT experiment draft](docs/SFT_EXPERIMENT_DRAFT.md) | Rough silver-data/LoRA experiment structure, teacher/student boundaries, DGX pilot, validation and cost planning; implementation details remain provisional |
+| [Evaluation design](docs/EVALUATION_DESIGN.md) | Completeness/support dimensions, direct SR and reconstruction judging, illustrative verdicts, related research, and open implementation decisions |
 | [Data preparation](docs/DATA_PREPARATION.md) | Audit, Luna selection, packet export, proportional selection and stratified split/subset CSVs |
 | [SYMBOLIC_REPRESENTATION.md](docs/SYMBOLIC_REPRESENTATION.md) | Phase 2 baseline, paper adaptation, general conventions, section organization, and open work |
 | [TRANSLATION_PIPELINE_DESIGN.md](docs/TRANSLATION_PIPELINE_DESIGN.md) | Prepared-packet-to-SR procedure and the first single-call realization |
@@ -110,22 +111,33 @@ was run. The preceding v0.9
 produced four structurally accepted SRs and an initial cycle rejection in Bale Bandung.
 Source review found substantial meaning errors; no test suite or reconstruction was run.
 Validation, bounded correction and reconstruction remain shared.
-The `staged` implementation is selectable. Its v0.12 flow makes two initial calls:
-reference resolution -> nested decomposition containing explicit SPOs/groups. Code
-collects those records into the same v0.2 SR without a third graph-model call. The model sees readable
-passage/context text; packet preparation is unchanged. Full resolved passages, a nested
-tree view, source links and graph mappings are saved under `02_translation/`.
-Reference output contains entity referents and full minimally rewritten passages.
-The prompt permits only supported entity substitutions and necessary suffix spacing;
-the model no longer counts columns. Code checks IDs/order, line breaks and _unk_ counts,
-and saves rewrite_audit.json showing all source/output differences. This audit does
-not prove correct reference choices or preservation outside those substitutions.
-The Morph pilot is configs/experiments/staged_v012_morph_rewrite_two_theft.json:
-low reference-stage reasoning overrides a global high setting for later stages.
+The `staged` implementation is selectable. Its v0.13 flow makes five separate calls:
+entity inventory -> reference resolution -> description division -> recursive unpacking
+-> SPO encoding. Code collects the result into the same v0.2 SR. Models receive selected
+reasoning under prepared article/element headings, without an external CONTEXT block.
+The initial entity dictionary can be incomplete. References uses its supported identities
+and leaves uncertain expressions unchanged. Division returns exact source descriptions;
+unpacking exposes their participants, qualifications and connections; encoding writes
+the actual SPOs/groups. Code checks handoffs and saves differences/source mappings,
+without certifying semantic faithfulness. Five connected fictional examples demonstrate
+the stages. The [current I/O guide](docs/TRANSLATION_PIPELINE_REALIZATION.md#current-five-step-pipeline)
+explains each output and its owner.
+
+`configs/experiments/staged_v013_morph_none_two_theft.json` is the configuration for
+the [authorized non-reasoning pilot](runs/development/v13t2morph_none/review.md).
+Nine calls exercised all five stage types. Bondowoso failed unpacking order; Sukoharjo
+reached assembly but had 23 undeclared references. Neither produced an accepted SR.
+Both reference calls copied text unchanged despite passing structural checks.
+The configuration uses versioned development inputs including
+unsur 1. New runs organize `02_translation/` into `01_entities`, `02_references`,
+`03_division`, `04_unpacking`, `05_encoding`, then code-only `06_assembly`.
+The implementation initially had source inspection only. The later pilot ran the
+normal model/validation path without a separate test suite or correction.
+The earlier Morph pilot is configs/experiments/staged_v012_morph_rewrite_two_theft.json;
+its settings and retained results describe the previous two-call method.
 Gemini can use `configs/generation/gemini_high_thinking.json` through the experiment's
 `model.generation_config`; omitted thinking settings retain provider defaults.
-Four connected fictional demonstrations cover direct SPOs, purposes, attributed and
-conditional content, entity references and embedded possessors. The first authorized
+The first authorized
 [staged run](runs/development/20261027-staged-v01-hard-three/review.md) attempted Bondowoso,
 Bale Bandung and Sleman: all failed reference validation (overlap or nonexistent quote
 occurrence), leaving decomposition/graph unrun. Additional source/meaning risks were
@@ -145,7 +157,7 @@ failures were preserved and the two uncalled cases recovered under a shorter pat
 no paid response was repeated. No code/prompt fixes, correction or automated tests ran.
 The earlier three-case edit-list run used v0.1 throughout.
 
-Current staged prompts are v0.12, with source-free verbalizer v0.6. Reference resolution
+Historical staged prompts v0.12 used source-free verbalizer v0.6. Reference resolution
 accepts only entity referents and complete minimally rewritten passages. The model
 handles entity substitutions and suffix spacing; code derives a source/output audit
 without using string searches to place replacements. Faithfulness still needs review.

@@ -81,6 +81,11 @@ def select_staged_input(packet: dict[str, Any]) -> dict[str, Any]:
             "elements": prepared_elements,
         })
     require(covered == passage_ids, "incomplete_or_unordered_analysis_membership")
+    # Translation targets already carry their article/element membership. External
+    # context stays in the original packet for inspection, outside model inputs.
+    selected["context"] = []
+    for analysis in normalized:
+        analysis["context_ids"] = []
     selected["analyses"] = normalized
     # Also check generated shared-section IDs against supplied element IDs.
     layout = section_layout(selected)

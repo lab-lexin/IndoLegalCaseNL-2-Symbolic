@@ -1,6 +1,6 @@
 # Translation realization: direct and staged systems
 
-Status: realization notes updated on 2 November 2026. This file connects the
+Status: realization notes updated on 3 November 2026. This file connects the
 [conceptual design](TRANSLATION_PIPELINE_DESIGN.md) to concrete intermediate outputs
 and the implementation boundary. It records decisions discussed in conversation; discussion
 continues there, and this document is updated accordingly. It is not an executable
@@ -8,7 +8,105 @@ specification, a task queue, or an automatically loaded model prompt.
 
 <a id="current-implementation-nested-spo-decomposition-v09"></a>
 
-## Current implementation: minimal reference rewriting and nested SPO decomposition (v0.12)
+<a id="current-five-step-pipeline"></a>
+
+## Current implementation: five separate tasks (v0.13)
+
+Each prepared packet makes five sequential model calls. There is no grouping of
+tasks and no API recursion per node. Models see the whole selected discussion under
+fixed article/charge/element containers. External packet context is retained only
+in the original packet, not the model input. No new legal inference is introduced.
+
+| Stage / folder below 02_translation | Model input | Required model output |
+| --- | --- | --- |
+| translation_entities / 01_entities | Original selected text and fixed section headings | entities: ID-to-description dictionary; optional issues |
+| translation_references / 02_references | Original selected text, inventory and uncertainties | passages: all original IDs with complete minimally resolved text; optional issues |
+| translation_division / 03_division | Resolved selected text, inventory and uncertainties | sections with descriptions, each containing only exact source_fragments |
+| translation_unpacking / 04_unpacking | Resolved text, inventory, uncertainties and checked description roots | sections of recursive units, explicit connections and optional issues |
+| translation_encoding / 05_encoding | Resolved text, inventory, uncertainties and checked unpacked structure | new_objects and placements of SPOs/groups on existing unit IDs |
+| translation_assembly / 06_assembly | Code-derived encoded units and inspection mappings | Final objects/sections plus structural report; no model call |
+
+### Entity inventory and reference handoff
+
+The initial entities dictionary is deliberately incomplete. It establishes explicit
+people/items/places/documents/concepts, not final graph objects or all mentions.
+The reference call cannot rewrite that inventory or invent an identity for an unclear
+expression. It preserves lexical heads: rumahnya can become rumah adi, with house
+identity deferred. It keeps descriptive predicates such as adi adalah teman budi.
+Original text remains saved; downstream model text is the resolved copy.
+
+Code checks IDs/order, line breaks and _unk_ counts, then derives rewrite_audit.json.
+No model-generated coordinates, token numbers or annotation tags are requested.
+The diff does not certify correct identity or reference-only changes. An unresolved
+issue is carried forward, not silently turned into a resolved identity.
+
+### Description division
+
+Each section has descriptions: [{source_fragments: [{passage_id, text, occurrence?}]}].
+Fragments quote the resolved text exactly. Code assigns readable root IDs such as
+d_a1_u1_1, checks ordered nonoverlapping spans, and requires no uncovered lexical text.
+A description can span adjacent passages; it retains attached purpose/condition/etc.
+Headings remain selected text and can later have no factual assertions. No summaries
+or SPOs are returned here. The assigned roots are saved in tree.json.
+
+### Recursive unpacking
+
+Every root ID/span is fixed by division. Each recursive node has id, source_fragments,
+description, relation, referent, participants and parts. relation is null at roots;
+children name their parent relation. referent is an existing inventory entity or null.
+participants contains {role, entity_id, source_fragments}. Participant evidence may
+come from earlier text in the same element, allowing an explicitly shared subject
+without adding source words or inventing the performer of a passive action.
+
+connections contains {from_unit, to_unit, relation, source_fragments} for supported
+links between nodes, including separate roots. Do not infer chronology from order.
+Code checks IDs, exact source quotes, root preservation and child containment. A
+relationship may need further unpacking; stop at clear relationships/participants,
+not at an arbitrary depth. The tree is inspection structure, not automatic truth,
+AND, causation or a final graph object per node. A handover under untuk stays a purpose.
+
+### SPO encoding and assembly
+
+Encoding returns new_objects plus exactly one {unit_id, statements, groups} placement
+per unpacked node. Each graph record is placed once. Source units are not copied or
+renamed by the model. Code attaches records to the retained nodes and reuses existing
+source-span and SR validation. It derives unit/statement/group/section mappings.
+
+A simple relationship can be one direct SPO. Multiple properties can share an entity
+or activity object. A full root-to-leaf path can contain multiple SPO edges. Statement
+references describe content attributed/assessed/cited as a ground; action time/place
+must not attach to the actor-property statement. AND/OR groups contain statements
+or groups, not bare object IDs. Semantic completeness remains subject to review.
+
+### Prompts, configuration and prepared data
+
+contracts.py owns response schemas; handoffs.py owns transitions and structural checks;
+prompts.py selects exactly one template/schema and derives example inputs from checked
+upstream responses. Five fictional chains cover direct relationships, article/element
+scope, purposes, engine/vehicle distinction, ambiguity, conjunction and embedded -nya.
+Each template describes its own task, without an essay about the rest of the pipeline.
+
+The configuration used by the authorized development pilot is
+configs/experiments/staged_v013_morph_none_two_theft.json. It uses the existing Morph
+connection and reasoning_effort none for all five stages, 65,536 maximum output tokens,
+concurrency one, correction/reconstruction off. Model/provider settings remain outside
+translation. stage_generation_configs can independently override any of the five calls.
+
+Versioned packets in data/development/staged/v013/packets/ add inspected unsur 1 to
+all six development cases, including the combined Bale Bandung source line. Older
+packet IDs/selection files and run artifacts remain untouched. Manifests select two
+theft cases, all five theft cases, or all six cases. Original PDFs remain unverified.
+
+The implementation initially had source inspection only. The later authorized
+[non-reasoning pilot](../runs/development/v13t2morph_none/review.md) made nine calls,
+all with zero reported reasoning tokens. Both reference outputs were unchanged.
+Bondowoso failed unpacking source order; Sukoharjo completed encoding but failed
+graph validation with 23 undeclared references. Neither reached accepted final SR.
+No separate automated tests, fixture execution, correction or reconstruction followed.
+Existing structural validators are runtime safeguards, not semantic acceptance. The more elaborate
+mention/identity-clustering design remains deferred rather than implemented here.
+
+## Previous implementation: minimal reference rewriting and nested SPO decomposition (v0.12)
 
 Staged v0.12 makes two semantic calls for the complete prepared packet: references,
 then recursive decomposition containing the actual SPOs and groups. Code collects

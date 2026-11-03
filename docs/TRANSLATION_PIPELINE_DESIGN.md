@@ -1,6 +1,16 @@
 # Translation pipeline design: prepared packet to final SR
 
-Status: design realigned on 2 November 2026. The agreed hierarchy is one
+Status: design realigned on 3 November 2026. Staged v0.13 separates entity inventory,
+reference resolution, description division, recursive unpacking and SPO encoding into
+five calls, followed by code assembly. See the
+[current I/O contracts](TRANSLATION_PIPELINE_REALIZATION.md#current-five-step-pipeline).
+Selected reasoning includes unsur 1; external packet context is excluded. Ambiguous
+references stay literal. The richer mention/identity-cluster design remains a future
+option. Unit IDs organize inspection; semantic entity/activity IDs connect SPOs.
+Each edge can be atomic; an entire root-to-leaf path need not be one SPO.
+This increment has source review only, without tests or model execution.
+
+The preceding design was realigned on 2 November 2026. Its agreed hierarchy is one
 ordered tree rooted at each prepared element discussion; see
 [Element-rooted decomposition](#element-rooted-decomposition). Staged v0.12 realizes
 two model calls: exact entity-reference substitution, then nested decomposition already

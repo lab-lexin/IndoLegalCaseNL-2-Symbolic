@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import re
 
-ARTIFACT_LAYOUT_VERSION = 3
+ARTIFACT_LAYOUT_VERSION = 4
 
 
 def stage_directory(stage: str) -> str:
@@ -12,10 +12,14 @@ def stage_directory(stage: str) -> str:
     fixed = {
         "input": "01_inputs",
         "translator": "02_translation",
-        "translation_references": "02_translation/01_references",
+        "translation_entities": "02_translation/01_entities",
+        "translation_references": "02_translation/02_references",
+        "translation_division": "02_translation/03_division",
+        "translation_unpacking": "02_translation/04_unpacking",
+        "translation_encoding": "02_translation/05_encoding",
         "translation_decomposition": "02_translation/02_decomposition",
         "translation_graph": "02_translation/03_graph",  # Historical three-call runs.
-        "translation_assembly": "02_translation/03_assembly",
+        "translation_assembly": "02_translation/06_assembly",
         "verbalizer": "04_verbalization",
         "final": "05_final",
     }

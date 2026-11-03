@@ -1,24 +1,22 @@
-"""Two recorded semantic calls followed by deterministic collection into SR v0.2."""
+"""Five focused model calls followed by deterministic collection into SR v0.2."""
 
 from __future__ import annotations
 
 import json
-from collections.abc import Callable
 from typing import Any
 
 from ...errors import InputError
 from ...representation.schema import SECTION_SCHEMA_VERSION, parse_json
 from ..contracts import TranslationResult, TranslationServices
 from .contracts import ASSEMBLY_STAGE, PROMPT_VERSIONS, STAGES, StagedTranslationError
-from .decomposition import inspect_decomposition, tree_view
 from .graph import assemble_graph
+from .handoffs import advance
 from .prompts import compile_stage
-from .references import resolve_references
 from .scopes import select_staged_input
 
 
 class StagedTranslationSystem:
-    """Resolve references, then consume the nested SPOs without another model call."""
+    """Inventory, resolve, divide, unpack and encode in separate recorded calls."""
 
     name = "staged"
     stages = STAGES
@@ -44,7 +42,6 @@ class StagedTranslationSystem:
         def checked_stage(
             stage: str,
             data: dict[str, Any],
-            consume: Callable[[Any], Any],
         ) -> tuple[Any, Any]:
             services.save_input(stage, data)
             try:
@@ -52,7 +49,7 @@ class StagedTranslationSystem:
                 raw = services.generate(stage, prompt)
                 output = parse_json(raw)
                 save(stage, "output.json", output)
-                consumed = consume(output)
+                consumed = advance(stage, output, data)
             except InputError as error:
                 save(
                     stage,
@@ -78,22 +75,14 @@ class StagedTranslationSystem:
             )
             return output, consumed
 
-        _, (resolved, rewrite_audit) = checked_stage(
-            STAGES[0], selected, lambda output: resolve_references(output, selected)
-        )
-        save(STAGES[0], "resolved.json", resolved)
-        save(STAGES[0], "rewrite_audit.json", rewrite_audit)
-
-        decomposition, inspection = checked_stage(
-            STAGES[1],
-            resolved,
-            lambda output: inspect_decomposition(output, resolved),
-        )
-        save(STAGES[1], "source_links.json", inspection)
-        save(STAGES[1], "tree.json", tree_view(decomposition))
+        data = selected
+        for stage in STAGES:
+            _, (data, artifacts) = checked_stage(stage, data)
+            for filename, value in artifacts.items():
+                save(stage, filename, value)
 
         try:
-            core, mappings = assemble_graph(decomposition, resolved, inspection)
+            core, mappings = assemble_graph(data["encoded"], data, data["encoding_inspection"])
         except InputError as error:
             save(
                 ASSEMBLY_STAGE,

@@ -9,9 +9,15 @@ from ...errors import InputError
 from ...representation.schema import SECTION_SCHEMA_VERSION, provider_schema
 from ..contracts import TranslationStageError
 
-STAGED_VERSION = "0.12"
+STAGED_VERSION = "0.14"
 StagedTranslationError = TranslationStageError
-STAGES = ("translation_references", "translation_decomposition")
+STAGES = (
+    "translation_entities",
+    "translation_references",
+    "translation_division",
+    "translation_unpacking",
+    "translation_encoding",
+)
 ASSEMBLY_STAGE = "translation_assembly"
 PROMPT_VERSIONS = dict.fromkeys(STAGES, STAGED_VERSION)
 READABLE_ID = re.compile(r"[a-z][a-z0-9]*(?:_[a-z0-9]+)*\Z")
@@ -93,52 +99,61 @@ TEXT_LIST = array(TEXT)
 
 def reference_schema() -> dict[str, Any]:
     passage = obj({"id": TEXT, "text": TEXT}, ["id", "text"])
-    referent = obj(
-        {"kind": {"type": "string", "enum": ["entity"]}, "label": TEXT},
-        ["kind", "label"],
-    )
     return obj(
         {
-            "referents": {"type": "object", "additionalProperties": referent},
             "passages": array(passage),
-            "context": array(passage),
             "issues": TEXT_LIST,
         },
-        ["referents", "passages"],
+        ["passages"],
     )
 
 
-def decomposition_schema() -> dict[str, Any]:
-    fragment = obj(
-        {
-            "passage_id": TEXT,
-            "text": TEXT,
-            "occurrence": {"type": "integer", "minimum": 1},
-        },
-        ["passage_id", "text"],
-    )
-    core_section = provider_schema(SECTION_SCHEMA_VERSION)["properties"]["sections"]["items"]
-    records = core_section["properties"]
-    unit = obj(
-        {
-            "id": TEXT,
-            "source_fragments": array(fragment),
-            "statements": records["statements"],
-            "groups": records["groups"],
-            "parts": array({"$ref": "#/$defs/unit"}),
-        },
-        ["id", "source_fragments", "statements", "groups", "parts"],
-    )
-    section = obj(
-        {"id": TEXT, "units": array({"$ref": "#/$defs/unit"})}, ["id", "units"],
-    )
-    schema = obj(
-        {
-            "new_objects": LABELS,
-            "sections": array(section),
-            "issues": TEXT_LIST,
-        },
-        ["new_objects", "sections"],
-    )
-    schema["$defs"] = {"unit": unit}
+def entity_schema() -> dict[str, Any]:
+    return obj({"entities": LABELS, "issues": TEXT_LIST}, ["entities"])
+
+
+def fragment_schema() -> dict[str, Any]:
+    return obj({"passage_id": TEXT, "text": TEXT,
+                "occurrence": {"type": "integer", "minimum": 1}},
+               ["passage_id", "text"])
+
+
+def division_schema() -> dict[str, Any]:
+    description = obj({"description": TEXT, "source_fragments": array(fragment_schema())},
+                      ["description", "source_fragments"])
+    section = obj({"id": TEXT, "descriptions": array(description)}, ["id", "descriptions"])
+    return obj({"sections": array(section), "issues": TEXT_LIST}, ["sections"])
+
+
+def unpacking_schema() -> dict[str, Any]:
+    target = {"$ref": "#/$defs/target"}
+    edge = {"type": "array", "minItems": 2, "maxItems": 2,
+            "prefixItems": [TEXT, target]}
+    node = obj({"id": TEXT, "description": TEXT, "edges": array(edge)}, ["id", "edges"])
+    schema = obj({
+        "trees": {"type": "object", "additionalProperties": {
+            "anyOf": [{"$ref": "#/$defs/node"}, {"type": "null"}]}},
+        "sources": {"type": "object", "additionalProperties": array(fragment_schema())},
+        "issues": TEXT_LIST,
+    }, ["trees", "sources"])
+    schema["$defs"] = {
+        "node": node,
+        "target": {"anyOf": [TEXT, {"type": "null"}, {"$ref": "#/$defs/node"},
+                             obj({"value": TEXT}, ["value"]),
+                             obj({"and": array(target)}, ["and"]),
+                             obj({"or": array(target)}, ["or"])]},
+    }
     return schema
+
+
+def encoding_schema() -> dict[str, Any]:
+    core = provider_schema(SECTION_SCHEMA_VERSION)["properties"]["sections"]["items"]
+    records = core["properties"]
+    target = records["statements"]["items"]["properties"]["spo"]["prefixItems"][2]
+    target["anyOf"].append(obj({"value": TEXT}, ["value"]))
+    placement = obj({"unit_id": TEXT, "statements": records["statements"],
+                     "groups": records["groups"]}, ["unit_id", "statements", "groups"])
+    return obj({"new_objects": LABELS, "placements": array(placement),
+                "issues": TEXT_LIST}, ["new_objects", "placements"])
+
+

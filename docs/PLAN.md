@@ -1,6 +1,13 @@
 # Research plan: faithful judicial-text translation
 
-Current implementation checkpoint (2 November): staged v0.12 uses entity-only reference resolution
+Current implementation checkpoint (3 November): staged v0.13 implements five separate
+calls: entity inventory, references, description division, recursive unpacking and SPO
+encoding, followed by code-only assembly. Selected reasoning includes unsur 1; external
+context is excluded. Ambiguity stays explicit. The development config and six versioned
+packet copies are prepared. This increment has source inspection only; no tests or model
+calls were run. See the [current contracts](TRANSLATION_PIPELINE_REALIZATION.md#current-five-step-pipeline).
+
+Previous checkpoint (2 November): staged v0.12 used entity-only reference resolution
 and nested decomposition with explicit SPOs/groups, then deterministic assembly.
 Readable IDs are preserved; section membership is checked. References now return full
 minimally rewritten text; no model-generated columns are requested. Code checks shape,
