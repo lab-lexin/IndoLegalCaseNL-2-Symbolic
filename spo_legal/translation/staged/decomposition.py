@@ -1,59 +1,61 @@
-"""Locate cross-line meaning units and inspect their tree and explicit connections."""
+"""Inspect nested source units containing explicit SPOs; never interpret their meaning."""
 
 from __future__ import annotations
 
 from copy import deepcopy
-from typing import Any
+from typing import Any, Iterator
 
-from .contracts import issues, locate, record, require, string
+from .contracts import issues, locate, object_labels, readable_id, record, require
 from .scopes import section_layout
+
+
+def walk_units(units: list[dict[str, Any]]) -> Iterator[dict[str, Any]]:
+    """Yield the supplied tree in presentation order without inventing relations."""
+    for unit in units:
+        yield unit
+        yield from walk_units(unit["parts"])
 
 
 def _locate_fragments(
     fragments: Any, sources: dict[str, str], passage_ids: list[str], path: str
 ) -> list[dict[str, Any]]:
-    """A multi-line unit covers one continuous stretch of its section's text."""
+    """A unit can span part of a line or one continuous stretch across adjacent lines."""
     require(isinstance(fragments, list) and bool(fragments), "expected_source_fragments", path)
     locations = []
     for index, fragment in enumerate(fragments):
         fragment_path = f"{path}.source_fragments[{index}]"
         record(fragment, {"passage_id", "text"}, {"occurrence"}, fragment_path)
-        passage_id = fragment["passage_id"]
-        string(passage_id, fragment_path)
-        require(passage_id in passage_ids, "passage_in_other_section", fragment_path)
-        start, end = locate(
-            sources[passage_id], fragment["text"],
-            fragment.get("occurrence", 1), fragment_path,
-        )
+        identifier = fragment["passage_id"]
+        require(isinstance(identifier, str) and identifier in passage_ids,
+                "passage_in_other_section", fragment_path)
+        start, end = locate(sources[identifier], fragment["text"],
+                            fragment.get("occurrence", 1), fragment_path)
         if locations:
             previous = locations[-1]
             require(
-                passage_ids.index(passage_id) == passage_ids.index(previous["passage_id"]) + 1,
+                passage_ids.index(identifier) == passage_ids.index(previous["passage_id"]) + 1,
                 "nonconsecutive_unit_fragments", fragment_path,
             )
             require(
-                not sources[previous["passage_id"]][previous["end"] :].strip()
-                and not sources[passage_id][:start].strip(),
+                not sources[previous["passage_id"]][previous["end"]:].strip()
+                and not sources[identifier][:start].strip(),
                 "gap_between_unit_fragments", fragment_path,
             )
-        locations.append({
-            "passage_id": passage_id, "source": "resolved", "start": start, "end": end,
-        })
+        locations.append({"passage_id": identifier, "source": "resolved",
+                          "start": start, "end": end})
     return locations
 
 
-def _coverage(
-    sources: dict[str, str], locations: dict[str, list[dict[str, Any]]]
-) -> dict[str, Any]:
-    """Report uncovered wording and reject dropped literal unknown markers."""
+def _coverage(sources: dict[str, str], locations: dict[str, list[dict]]) -> dict[str, Any]:
+    """Report lexical gaps; enclosing parent spans do not prove semantic coverage."""
     ranges = {identifier: [] for identifier in sources}
     for fragments in locations.values():
         for fragment in fragments:
             ranges[fragment["passage_id"]].append((fragment["start"], fragment["end"]))
-    uncovered, unknown_markers = [], []
-    for passage_id, text in sources.items():
+    uncovered, markers = [], []
+    for identifier, text in sources.items():
         merged = []
-        for start, end in sorted(ranges[passage_id]):
+        for start, end in sorted(ranges[identifier]):
             if merged and start <= merged[-1][1]:
                 merged[-1][1] = max(merged[-1][1], end)
             else:
@@ -61,272 +63,99 @@ def _coverage(
         cursor = 0
         for start, end in [*merged, [len(text), len(text)]]:
             if text[cursor:start].strip():
-                uncovered.append({
-                    "passage_id": passage_id, "start": cursor, "end": start,
-                    "text": text[cursor:start],
-                })
+                uncovered.append({"passage_id": identifier, "start": cursor,
+                                  "end": start, "text": text[cursor:start]})
             cursor = end
         start = text.find("_unk_")
         while start >= 0:
             end = start + len("_unk_")
-            require(
-                any(a <= start and b >= end for a, b in merged),
-                "unknown_source_marker_uncovered", passage_id,
-            )
-            unknown_markers.append({"passage_id": passage_id, "start": start, "end": end})
+            require(any(a <= start and b >= end for a, b in merged),
+                    "unknown_source_marker_uncovered", identifier)
+            markers.append({"passage_id": identifier, "start": start, "end": end})
             start = text.find("_unk_", end)
-    return {"uncovered_fragments": uncovered, "unknown_markers": unknown_markers}
-
-
-def _connection_sources(
-    connection: dict[str, str],
-    locations: dict[str, list[dict[str, Any]]],
-    sources: dict[str, str],
-) -> dict[str, Any]:
-    """Locate cue candidates between endpoints, including words outside unit quotes."""
-    offsets = {}
-    cursor = 0
-    for passage_id, text in sources.items():
-        offsets[passage_id] = cursor
-        cursor += len(text) + 1
-    document = "\n".join(sources.values())
-    endpoints = [
-        fragment
-        for identifier in (connection["from"], connection["to"])
-        for fragment in locations[identifier]
-    ]
-    lower = min(offsets[item["passage_id"]] + item["start"] for item in endpoints)
-    upper = max(offsets[item["passage_id"]] + item["end"] for item in endpoints)
-    cue = connection["cue"]
-    prefix = document[:lower].rstrip()
-    if prefix.endswith(cue):
-        lower = len(prefix) - len(cue)
-    candidates = []
-    start = document.find(cue, lower, upper)
-    while start >= 0:
-        end = start + len(cue)
-        candidates.append([
-            {
-                "passage_id": passage_id,
-                "start": max(start - offset, 0),
-                "end": min(end - offset, len(sources[passage_id])),
-            }
-            for passage_id, offset in offsets.items()
-            if start < offset + len(sources[passage_id]) and end > offset
-        ])
-        start = document.find(cue, start + 1, upper)
-    require(bool(candidates), "connection_cue_not_in_source_span", connection["id"])
-    return {"candidates": candidates, "ambiguous": len(candidates) > 1}
+    return {"uncovered_fragments": uncovered, "unknown_markers": markers}
 
 
 def inspect_decomposition(output: Any, resolved: dict[str, Any]) -> dict[str, Any]:
-    """Resolve fragment coordinates and check links without judging interpretation."""
-    record(output, {"sections", "shared_occurrences", "connections"}, {"issues"}, "$")
+    """Check containment/order and record ownership, without scoring semantic choices."""
+    record(output, {"new_objects", "sections"}, {"issues"}, "$")
+    object_labels(output["new_objects"], "$.new_objects")
+    for identifier in output["new_objects"]:
+        readable_id(identifier, "$.new_objects")
     issues(output)
+    expected = section_layout(resolved)
     sections = output["sections"]
-    require(isinstance(sections, list) and bool(sections), "expected_nonempty_sections")
-    expected_sections = section_layout(resolved)
-    require(len(sections) == len(expected_sections), "changed_section_count")
-    sources = {
-        item["id"]: item["text"]
-        for item in resolved["passages"]
-    }
-    units: dict[str, dict[str, Any]] = {}
-    unit_sections: dict[str, str] = {}
-    section_ids: set[str] = set()
-    locations = {}
+    require(isinstance(sections, list) and len(sections) == len(expected),
+            "changed_section_count", "$.sections")
+    sources = {item["id"]: item["text"] for item in resolved["passages"]}
     passage_order = {identifier: index for index, identifier in enumerate(sources)}
-    for section_index, section in enumerate(sections):
-        section_path = f"$.sections[{section_index}]"
-        record(section, {"id", "heading", "units"}, set(), section_path)
-        identifier = section["id"]
-        string(identifier, section_path)
-        string(section["heading"], section_path, empty=True)
-        expected = expected_sections[section_index]
-        require(identifier == expected["id"], "changed_section_order_or_id", section_path)
-        require(
-            section["heading"] == expected["heading"],
-            "changed_section_heading",
-            section_path,
-        )
-        require(identifier not in section_ids, "duplicate_section_id", section_path)
-        section_ids.add(identifier)
-        require(
-            isinstance(section["units"], list) and bool(section["units"]),
-            "expected_nonempty_units",
-            section_path,
-        )
-        sibling_positions = {}
-        for index, unit in enumerate(section["units"]):
-            path = f"{section_path}.units[{index}]"
-            record(
-                unit,
-                {"id", "source_fragments", "parent_id", "connector", "predicate"},
-                {"about", "arguments"},
-                path,
-            )
-            unit_id = unit["id"]
-            string(unit_id, path)
-            require(unit_id not in units, "duplicate_unit_id", path)
-            fragments = _locate_fragments(
-                unit["source_fragments"], sources, expected["passage_ids"], path
-            )
-            string(unit["connector"], path, empty=True)
-            quoted = "\n".join(item["text"] for item in unit["source_fragments"])
-            if unit["predicate"] is not None:
-                string(unit["predicate"], path)
-                require(unit["predicate"] in quoted, "predicate_not_in_unit", path)
-            connector = unit["connector"]
-            if connector:
-                # A connective can immediately precede an otherwise atomic quote.
-                first = fragments[0]
-                prefix = sources[first["passage_id"]][:first["start"]].rstrip()
-                require(
-                    connector in quoted or prefix.endswith(connector),
-                    "connector_not_at_unit", path,
-                )
-            parent = unit["parent_id"]
-            if parent is not None:
-                string(parent, path)
+    locations: dict[str, list[dict[str, Any]]] = {}
+    unit_sections, parents, mappings, group_mappings = {}, {}, {}, {}
+    records: set[str] = set()
+
+    def visit(units: Any, section: dict, parent: str | None, path: str) -> None:
+        require(isinstance(units, list), "expected_units_array", path)
+        previous_position = None
+        for index, unit in enumerate(units):
+            unit_path = f"{path}[{index}]"
+            record(unit, {"id", "source_fragments", "statements", "groups", "parts"},
+                   set(), unit_path)
+            identifier = unit["id"]
+            readable_id(identifier, unit_path + ".id")
+            require(identifier not in locations, "duplicate_unit_id", unit_path)
+            fragments = _locate_fragments(unit["source_fragments"], sources,
+                                         section["passage_ids"], unit_path)
             position = (passage_order[fragments[0]["passage_id"]], fragments[0]["start"])
-            require(
-                parent not in sibling_positions or position >= sibling_positions[parent],
-                "unordered_sibling_units", path,
-            )
-            sibling_positions[parent] = position
-            if "about" in unit:
-                string(unit["about"], path)
-            arguments = unit.get("arguments", [])
-            require(isinstance(arguments, list), "expected_arguments_array", path)
-            for argument in arguments:
-                record(argument, {"role"}, {"referent_id", "unit_id"}, path)
-                string(argument["role"], path)
-                targets = argument.keys() & {"referent_id", "unit_id"}
-                require(len(targets) == 1, "expected_one_argument_target", path)
-                key = next(iter(targets))
-                string(argument[key], path)
-                require(
-                    key == "unit_id" or argument[key] in resolved["referents"],
-                    "unknown_argument_referent",
-                    path,
-                )
-            units[unit_id] = unit
-            unit_sections[unit_id] = identifier
-            locations[unit_id] = fragments
+            require(previous_position is None or position >= previous_position,
+                    "unordered_sibling_units", unit_path)
+            previous_position = position
+            if parent is not None:
+                for fragment in fragments:
+                    require(any(
+                        outer["passage_id"] == fragment["passage_id"]
+                        and outer["start"] <= fragment["start"]
+                        and fragment["end"] <= outer["end"]
+                        for outer in locations[parent]
+                    ), "child_span_outside_parent", unit_path)
+            locations[identifier] = fragments
+            unit_sections[identifier] = section["id"]
+            parents[identifier] = parent
+            mappings[identifier], group_mappings[identifier] = [], []
+            for container, fields in (("statements", {"id", "spo"}),
+                                      ("groups", {"id", "operator", "members"})):
+                require(isinstance(unit[container], list), "expected_record_array", unit_path)
+                for item in unit[container]:
+                    record(item, fields, set(), unit_path + "." + container)
+                    readable_id(item["id"], unit_path + "." + container + ".id")
+                    require(item["id"] not in records, "duplicate_graph_record_id", unit_path)
+                    records.add(item["id"])
+                    if container == "statements":
+                        require(isinstance(item["spo"], list) and len(item["spo"]) == 3,
+                                "expected_spo_triple", unit_path)
+                        mappings[identifier].append(item["id"])
+                    else:
+                        group_mappings[identifier].append(item["id"])
+            visit(unit["parts"], section, identifier, unit_path + ".parts")
 
-    for identifier, unit in units.items():
-        parent = unit["parent_id"]
-        if parent is not None:
-            require(parent in units, "unknown_parent_unit", identifier)
-            require(
-                unit_sections[parent] == unit_sections[identifier],
-                "parent_in_other_section",
-                identifier,
-            )
-        if "about" in unit:
-            require(
-                unit["about"] in units or unit["about"] in resolved["referents"],
-                "unknown_attachment_referent",
-                identifier,
-            )
-        for argument in unit.get("arguments", []):
-            if "unit_id" in argument:
-                target = argument["unit_id"]
-                require(target in units, "unknown_argument_unit", identifier)
-                require(target != identifier, "self_argument_unit", identifier)
-                require(
-                    unit_sections[target] == unit_sections[identifier],
-                    "argument_unit_in_other_section", identifier,
-                )
-        seen = set()
-        current = identifier
-        while current is not None:
-            require(current not in seen, "cyclic_unit_parent", identifier)
-            seen.add(current)
-            require(current in units, "unknown_parent_unit", identifier)
-            current = units[current]["parent_id"]
-
-    require(
-        {item["id"] for item in resolved["passages"]}
-        <= {
-            fragment["passage_id"]
-            for fragments in locations.values()
-            for fragment in fragments
-        },
-        "passage_without_decomposition",
-    )
-    occurrences = output["shared_occurrences"]
-    require(isinstance(occurrences, list), "expected_shared_occurrences_array")
-    occurrence_ids: set[str] = set()
-    for occurrence in occurrences:
-        record(occurrence, {"id", "unit_ids"}, {"referent_id"}, "$.shared_occurrences[]")
-        identifier = occurrence["id"]
-        string(identifier, "$.shared_occurrences[].id")
-        require(identifier not in occurrence_ids, "duplicate_occurrence_id")
-        occurrence_ids.add(identifier)
-        if "referent_id" in occurrence:
-            referent_id = occurrence["referent_id"]
-            string(referent_id, "$.shared_occurrences[].referent_id")
-            require(
-                resolved["referents"].get(referent_id, {}).get("kind") == "event",
-                "occurrence_referent_not_event", identifier,
-            )
-        members = occurrence["unit_ids"]
-        require(isinstance(members, list) and bool(members), "empty_shared_occurrence")
-        seen_members: set[str] = set()
-        for member in members:
-            string(member, "$.shared_occurrences[].unit_ids[]")
-            require(member in units, "unknown_occurrence_unit")
-            require(member not in seen_members, "duplicate_occurrence_unit")
-            seen_members.add(member)
-    connections = output["connections"]
-    require(isinstance(connections, list), "expected_connections_array")
-    connection_ids = set()
-    connection_sources = {}
-    for connection in connections:
-        path = "$.connections[]"
-        record(connection, {"id", "from", "relation", "to", "cue"}, set(), path)
-        for value in connection.values():
-            string(value, path)
-        require(connection["id"] not in connection_ids, "duplicate_connection_id", path)
-        connection_ids.add(connection["id"])
-        require(
-            connection["from"] in units and connection["to"] in units,
-            "unknown_connection_unit", path,
-        )
-        require(connection["from"] != connection["to"], "self_connection", path)
-        connection_sources[connection["id"]] = _connection_sources(
-            connection, locations, sources
-        )
+    for index, (section, prepared) in enumerate(zip(sections, expected)):
+        path = f"$.sections[{index}]"
+        record(section, {"id", "units"}, set(), path)
+        require(section["id"] == prepared["id"], "changed_section_order_or_id", path)
+        require(isinstance(section["units"], list) and bool(section["units"]),
+                "expected_nonempty_units", path)
+        visit(section["units"], prepared, None, path + ".units")
+    semantic_ids = set(resolved["referents"]) | set(output["new_objects"]) | records
+    require(not locations.keys() & semantic_ids, "unit_id_is_semantic_id")
+    covered = {fragment["passage_id"] for group in locations.values() for fragment in group}
+    require(set(sources) <= covered, "passage_without_decomposition")
     return {
         "source_locations": locations, "unit_sections": unit_sections,
-        "connection_sources": connection_sources,
-        **_coverage(sources, locations), "meaning_assessed": False,
+        "parent_units": parents, "unit_statements": mappings,
+        "unit_groups": group_mappings, **_coverage(sources, locations),
+        "meaning_assessed": False,
     }
 
 
 def tree_view(output: dict[str, Any]) -> dict[str, Any]:
-    """Nest already checked parent links for inspection; do not reinterpret text."""
-    result = []
-    for section in output["sections"]:
-        nodes = {}
-        for unit in section["units"]:
-            node = deepcopy(unit)
-            node.pop("parent_id")
-            node["text"] = "\n".join(fragment["text"] for fragment in unit["source_fragments"])
-            node["parts"] = []
-            nodes[unit["id"]] = node
-        roots = []
-        for unit in section["units"]:
-            node = nodes[unit["id"]]
-            if unit["parent_id"] is None:
-                roots.append(node)
-            else:
-                nodes[unit["parent_id"]]["parts"].append(node)
-        result.append(
-            {"id": section["id"], "heading": section["heading"], "units": roots}
-        )
-    return {
-        "sections": result, "shared_occurrences": deepcopy(output["shared_occurrences"]),
-        "connections": deepcopy(output["connections"]),
-    }
+    """Return the actual supplied tree; no second model or inferred nesting."""
+    return {"sections": deepcopy(output["sections"]), "issues": issues(output)}

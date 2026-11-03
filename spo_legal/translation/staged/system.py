@@ -1,4 +1,4 @@
-"""Three recorded semantic stages followed by deterministic SR assembly."""
+"""Two recorded semantic calls followed by deterministic collection into SR v0.2."""
 
 from __future__ import annotations
 
@@ -9,7 +9,7 @@ from typing import Any
 from ...errors import InputError
 from ...representation.schema import SECTION_SCHEMA_VERSION, parse_json
 from ..contracts import TranslationResult, TranslationServices
-from .contracts import PROMPT_VERSIONS, STAGES, StagedTranslationError
+from .contracts import ASSEMBLY_STAGE, PROMPT_VERSIONS, STAGES, StagedTranslationError
 from .decomposition import inspect_decomposition, tree_view
 from .graph import assemble_graph
 from .prompts import compile_stage
@@ -18,7 +18,7 @@ from .scopes import select_staged_input
 
 
 class StagedTranslationSystem:
-    """Resolve referents, decompose, then construct a graph from the saved handoff."""
+    """Resolve references, then consume the nested SPOs without another model call."""
 
     name = "staged"
     stages = STAGES
@@ -78,11 +78,11 @@ class StagedTranslationSystem:
             )
             return output, consumed
 
-        _, (resolved, replacements) = checked_stage(
+        _, (resolved, rewrite_audit) = checked_stage(
             STAGES[0], selected, lambda output: resolve_references(output, selected)
         )
         save(STAGES[0], "resolved.json", resolved)
-        save(STAGES[0], "replacements.json", replacements)
+        save(STAGES[0], "rewrite_audit.json", rewrite_audit)
 
         decomposition, inspection = checked_stage(
             STAGES[1],
@@ -92,16 +92,21 @@ class StagedTranslationSystem:
         save(STAGES[1], "source_links.json", inspection)
         save(STAGES[1], "tree.json", tree_view(decomposition))
 
-        _, (core, mappings) = checked_stage(
-            STAGES[2],
-            {
-                "referents": resolved["referents"],
-                "analyses": resolved["analyses"],
-                "decomposition": decomposition,
-            },
-            lambda output: assemble_graph(output, resolved["referents"], decomposition),
-        )
-        save(STAGES[2], "mappings.json", mappings)
+        try:
+            core, mappings = assemble_graph(decomposition, resolved, inspection)
+        except InputError as error:
+            save(
+                ASSEMBLY_STAGE,
+                "validation.json",
+                {
+                    "valid": False,
+                    "errors": [{"path": getattr(error, "path", "$"), "code": str(error)}],
+                    "meaning_assessed": False,
+                },
+            )
+            raise StagedTranslationError(ASSEMBLY_STAGE, str(error)) from None
+        save(ASSEMBLY_STAGE, "mappings.json", mappings)
+        save(ASSEMBLY_STAGE, "validation.json", mappings["final_structure"])
         # Preserve invalid numeric candidates for the shared SR validator to report.
         return TranslationResult(
             json.dumps(core, ensure_ascii=False, allow_nan=True),

@@ -85,11 +85,13 @@ class RunRecorder:
     def save_translation_artifact(self, stage: str, filename: str, value: Any) -> None:
         """Retain an internal output/check without accepting its semantic content."""
         stages = self.metadata.get("translation_stage_statuses", {})
-        if stage not in stages or filename not in {
+        assembly = stage == "translation_assembly"
+        if (stage not in stages and not assembly) or filename not in {
             "output.json",
             "validation.json",
             "resolved.json",
             "replacements.json",
+            "rewrite_audit.json",
             "source_links.json",
             "tree.json",
             "mappings.json",
@@ -103,9 +105,13 @@ class RunRecorder:
         )
         if filename == "validation.json":
             self.metadata["stage"] = stage + "_validation"
-            self.metadata["translation_stage_statuses"][stage] = (
-                "passed_structure" if value["valid"] else "failed"
-            )
+            status = "passed_structure" if value["valid"] else "failed"
+            if assembly:
+                self.metadata["translation_assembly"] = {
+                    "status": status, "model_call": False,
+                }
+            else:
+                self.metadata["translation_stage_statuses"][stage] = status
         self.save()
 
     def checked_representation(

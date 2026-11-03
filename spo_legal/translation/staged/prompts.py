@@ -20,7 +20,6 @@ from .contracts import (
     PROMPT_VERSIONS,
     STAGES,
     decomposition_schema,
-    graph_schema,
     record,
     reference_schema,
     require,
@@ -29,15 +28,18 @@ from .contracts import (
 from .references import resolve_references
 from .scopes import section_layout, select_staged_input
 
-TEMPLATES = dict(zip(STAGES, ("references.md", "decomposition.md", "graph.md")))
-SCHEMAS = dict(zip(STAGES, (reference_schema, decomposition_schema, graph_schema)))
+TEMPLATES = dict(zip(STAGES, ("references.md", "decomposition.md")))
+SCHEMAS = dict(zip(STAGES, (reference_schema, decomposition_schema)))
 
 
 def passage_document(data: dict[str, Any]) -> str:
     """Display unchanged text within the prepared article and element containers."""
+    def display(identifier: str, text: str) -> str:
+        return f"[{identifier}]\n{text}"
+
     sections = ["CONTEXT — reference resolution only"]
     for passage in data["context"]:
-        sections.append(f"[{passage['id']}]\n{passage['text']}")
+        sections.append(display(passage["id"], passage["text"]))
     if not data["context"]:
         sections.append("(No supplied context.)")
     sections.append("SELECTED PASSAGES — translation target")
@@ -58,24 +60,18 @@ def passage_document(data: dict[str, Any]) -> str:
                 f"SECTION {section['id']}\nContainer heading: {section['heading']}"
             )
             for identifier in section["passage_ids"]:
-                sections.append(f"[{identifier}]\n{passages[identifier]}")
+                sections.append(display(identifier, passages[identifier]))
     return "\n\n".join(sections)
 
 
 def stage_input(stage: str, data: dict[str, Any]) -> str:
     if stage == STAGES[0]:
         return passage_document(data)
-    if stage == STAGES[1]:
-        return (
-            "## Source referents (not final graph objects)\n\n" + json_block(data["referents"])
-            + "\n\n## Resolved text\n\n" + passage_document(data)
-            + "\n\n## Reference issues\n\n" + json_block(data.get("issues", []))
-        )
     return (
-        "## Source referents to bind\n\n" + json_block(data["referents"])
-        + "\n\n## Prepared article and element membership\n\n"
-        + json_block(data["analyses"])
-        + "\n\n## Decomposition to consume\n\n" + json_block(data["decomposition"])
+        "## Resolved entities (additional objects can be introduced during decomposition)\n\n"
+        + json_block(data["referents"])
+        + "\n\n## Resolved text\n\n" + passage_document(data)
+        + "\n\n## Reference issues\n\n" + json_block(data.get("issues", []))
     )
 
 
@@ -101,7 +97,7 @@ def compile_stage(
         for example in examples:
             record(
                 example,
-                {"id", "input", "references", "decomposition", "graph"},
+                {"id", "input", "references", "decomposition"},
                 set(),
                 "$examples[]",
             )
@@ -111,16 +107,9 @@ def compile_stage(
             resolved, _ = resolve_references(example["references"], selected)
             if stage == STAGES[0]:
                 example_input, output = selected, example["references"]
-            elif stage == STAGES[1]:
+            else:
                 example_input = resolved
                 output = example["decomposition"]
-            else:
-                example_input = {
-                    "referents": resolved["referents"],
-                    "analyses": resolved["analyses"],
-                    "decomposition": example["decomposition"],
-                }
-                output = example["graph"]
             identifier = example["id"]
             example_ids.append(identifier)
             canonical = json.dumps(
@@ -146,6 +135,6 @@ def compile_stage(
         response_schema=SCHEMAS[stage](),
         response_contract=(
             f"staged_{stage.removeprefix('translation_')}"
-            + "_v4"
+            + "_v8"
         ),
     )

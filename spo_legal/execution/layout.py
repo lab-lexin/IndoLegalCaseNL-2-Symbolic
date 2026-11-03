@@ -14,7 +14,8 @@ def stage_directory(stage: str) -> str:
         "translator": "02_translation",
         "translation_references": "02_translation/01_references",
         "translation_decomposition": "02_translation/02_decomposition",
-        "translation_graph": "02_translation/03_graph",
+        "translation_graph": "02_translation/03_graph",  # Historical three-call runs.
+        "translation_assembly": "02_translation/03_assembly",
         "verbalizer": "04_verbalization",
         "final": "05_final",
     }
