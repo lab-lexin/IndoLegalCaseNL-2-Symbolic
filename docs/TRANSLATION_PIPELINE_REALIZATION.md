@@ -1,12 +1,156 @@
 # Translation realization: direct and staged systems
 
-Status: realization notes updated on 30 October 2026. This file connects the
+Status: realization notes updated on 2 November 2026. This file connects the
 [conceptual design](TRANSLATION_PIPELINE_DESIGN.md) to concrete intermediate outputs
 and the implementation boundary. It records decisions discussed in conversation; discussion
 continues there, and this document is updated accordingly. It is not an executable
 specification, a task queue, or an automatically loaded model prompt.
 
+<a id="current-implementation-nested-spo-decomposition-v09"></a>
+
+## Current implementation: minimal reference rewriting and nested SPO decomposition (v0.12)
+
+Staged v0.12 makes two semantic calls for the complete prepared packet: references,
+then recursive decomposition containing the actual SPOs and groups. Code collects
+the result into unchanged final SR v0.2. There is no third graph-model call, per-node
+API recursion, new classifier, implicit legal reasoning, correction/judge pass or
+direct fallback. Direct translation and reconstruction semantics are unchanged.
+The authorized [Morph/direct-rewrite pilot](../runs/development/v12t2morph/review.md)
+records the v0.12 live outcome and limitations. The preceding
+[coordinate/high-thinking pilot](../runs/development/v11t2h/review.md) retains its
+historical contract. No separate tests, compilation or fixture execution accompanied
+these runs. Structural completion does not establish semantic faithfulness.
+
+| Boundary | Input | Output |
+| --- | --- | --- |
+| Reference call | Original selected passages/context inside fixed article/element scope | Entity-only referents and complete minimally rewritten passages; optional context/issues |
+| Reference inspection | Model-written text and original input | Structural report, resolved handoff and code-derived rewrite_audit.json |
+| Decomposition call | Whole resolved discussion, entities, fixed scope and reference issues | new_objects, ordered sections of nested units, optional issues |
+| Deterministic assembly | Checked nested units and registry | Shared objects, ordered section statements/groups, derived mappings and structural report |
+
+The response requires referents and passages, with optional context and issues. Every
+passage contains its original id and complete rewritten text; omitted context is
+carried unchanged. The model is instructed to substitute only supported entity
+references and necessary suffix spacing. It must copy other spelling, quantities,
+predicates, connectors, whitespace and _unk_ literally. No model-generated columns,
+offsets, tags or occurrence searches remain. Thus rumahnya can become rumah terdakwa
+while the house-to-person relationship remains available for decomposition.
+
+Code checks entity record shapes, passage membership/order, exact line-break sequences
+and unknown-marker counts. It then derives token/whitespace source/output differences
+for rewrite_audit.json. These differences include both source and resolved coordinates,
+calculated by code for inspection only. Alignment neither places replacements nor
+repairs text. The audit explicitly leaves meaning and reference-only change validity
+unverified; copying errors and wrong referents still require review.
+
+The prompt resolves inner references before remaining mentions. Later rumah tersebut
+can identify the supported house. It must not silently replace rumahnya with an
+ownership assertion or confuse the entity inside pemiliknya with the whole owner phrase.
+The preceding coordinate/flat-tag responses remain only in retained historical runs.
+
+Generation profiles are independent of prompts. model.stage_generation_configs maps
+known stage names to profile paths and merges each override over global controls.
+The exact effective settings and profile fingerprints are recorded. The Morph pilot
+configs/experiments/staged_v012_morph_rewrite_two_theft.json uses low reference reasoning
+while retaining global high for decomposition. Its routing profile pins morph/fp8,
+requires parameter support and disables fallback. Morph's catalog entry was checked
+before dispatch. Changing host, reasoning and reference contract together is a
+development check, not an isolated comparison of any one factor.
+
+Observation mode/intermediate correction remain deferred. Structural errors still
+stop invalid dependencies; the inspection diff does not introduce a semantic judge.
+
+IDs use readable lowercase source-based names with underscores, such as membawa_tas
+or penilaian_sertifikat. Source/context mention order controls registry presentation;
+code does not renumber IDs or infer identity from labels. The reference schema and
+parser accept only kind entity plus label, without antecedent fields. Activity,
+request, allegation and proposition clauses, including their referring expressions,
+remain literal for decomposition to interpret in context. Entity
+referents enter final objects automatically. The registry is not the exhaustive object
+inventory; decomposition can declare new supported participants/activities/concepts.
+
+### Nested response contract
+
+The top-level response requires new_objects and sections. Abstract reference bindings
+are no longer part of either handoff; code does not rewrite statement endpoints.
+Optional issues records
+unresolved meaning or boundaries; it is not a semantic confidence score.
+
+Each section has its supplied id and an ordered units list. Code copies the prepared
+heading. Every unit contains these five fields:
+
+| Field | Meaning |
+| --- | --- |
+| id | Readable analysis-unit ID, distinct from all object/statement/group IDs |
+| source_fragments | Exact resolved-text {passage_id, text} quotes, optional 1-based occurrence |
+| statements | Explicit {id, spo: [subject, predicate, target]} records |
+| groups | Explicit {id, operator: AND or OR, members} records |
+| parts | Smaller units recursively following this same shape |
+
+An isolated relationship can be one direct SPO. Several properties can share an
+existing entity. A particular activity/state gets an anchor when its participants,
+circumstances, reference or scope require one. Descriptions are concise yet specific;
+they do not replace the relationships they summarize. Use source-sensitive Indonesian
+wording, preserving negation/modality and intended rather than assumed completed acts.
+Statements about attributed/assessed content use statement/group references. A group
+qualifying two assessments is a group of statements, not an ordinary paragraph object.
+
+Unit source spans cover complete descriptions and their nested qualifications without
+absorbing unrelated text. Parent spans enclose children; ancestor overlap is expected.
+Siblings follow source presentation order and need not be disjoint. Cross-line spans
+cover consecutive passages without skipping intervening wording. Code checks literal
+matches, order, containment and passage coverage, reporting lexical gaps. Parent spans
+covering all words do not prove correct boundaries or sufficient semantic decomposition.
+Empty statement/group lists remain possible for structural headings/containers; the
+prompt requires exposing meaningful omissions rather than inventing assertions.
+
+Every semantic connection, including cross-unit links and shared scope, is an explicit
+SPO. Tree edges themselves create no AND, chronology, causation or occurrence assertion.
+Each record has one owning unit; code derives ownership mappings instead of asking
+the model to repeat unit/connection bookkeeping. Forward statement/group references
+are allowed, while final shared validation still rejects missing endpoints and cycles.
+Unknown markers must be literally source-covered and reachable from represented
+content in the unit/subtree that quotes them. These are structural safeguards only.
+
+### Prompts, artifacts and integration
+
+The prompt describes observable operations: understand the complete discussion,
+identify coherent descriptions, apply direct-SPO sufficiency, recursively unpack
+attachments, express explicit connections, and inspect omissions/additions. It returns
+the structured tree, not a free-form reasoning essay. Four connected fictional chains
+cover direct SPOs, cross-line purpose/non-completion and suffix/unknown references,
+and literal claim anaphora with conditional grouped assessments. The added entity
+span chain demonstrates rumahnya followed by rumah tersebut, standalone nya after
+penasehat hukum, and a normal mobil mention in mesin mobil menyala. Real development answers
+are not runtime demonstrations.
+
+The recursive provider schema uses a compact $defs/unit with $ref. This avoids an
+arbitrary fixed nesting depth. Gemini documents recursive structured schemas, but
+provider limits can reject large/deep schemas; no live compatibility check accompanies
+this change. See [Gemini structured output documentation](https://ai.google.dev/gemini-api/docs/structured-output).
+
+Saved model artifacts stay in 02_translation/01_references and 02_decomposition.
+Decomposition also saves source_links.json and its actual nested tree.json.
+Code-produced mappings/validation go to 02_translation/03_assembly. Run metadata has
+two translation_stage_statuses; translation_assembly is explicitly marked model_call:
+false and has no prompt version or usage entry. Full final-SR eligibility and any
+explicitly enabled final-reference repair remain owned by the shared execution runner.
+Correction stays off by default; no intermediate repair was introduced.
+
+The old numeric normalizer and active graph prompt were removed. Historical outputs,
+three-call requests, failed runs and their recorded versions remain unchanged. The
+earlier contracts and examples below document their own historical milestones.
+
+The [v0.9 two-case rerun](../runs/development/v9t2/review.md) stopped at reference
+annotation in both cases: nested rumahnya tags and mobil marked as a suffix. It did
+not exercise decomposition. V0.10 addresses that task/format boundary through an
+entity-only contract and code-derived suffix handling. Semantic entity selection,
+correct antecedents and complete spans still require review; this increment has no
+new execution evidence.
+
 ## Current implementation: explicit reference and predication handoffs (v0.8)
+
+Historical v0.8 contract, superseded by v0.9 above. The heading remains for older links.
 
 The research target remains faithful translation of explicit text into SPOs, not a
 derived verdict or an inferred proof. The three calls still run once per prepared
@@ -250,6 +394,9 @@ Three normal requests used 31,204 tokens; no fixes, reruns, tests or reconstruct
 Hosted adapters and model profiles remain proposed.
 
 ## Current staged implementation
+
+The following is the historical v0.1-v0.8 implementation account. The current v0.9
+contract and two-call routing are described at the top of this guide.
 
 After the first v0.1 run, v0.2 changed the reference annotation mechanism. Decomposition and graph
 receive no original text. References returns a complete reference-annotated copy instead

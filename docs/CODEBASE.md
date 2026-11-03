@@ -52,19 +52,21 @@ batch, correction, reconstruction and frozen sectionizer loading remain unexerci
 
 ## Responsibilities
 
-Staged v0.8 separates source identity from final graph construction:
+Staged v0.10 makes two model calls and keeps event/claim interpretation inside decomposition:
 
 | File | Responsibility |
 | --- | --- |
-| `translation/staged/references.py` | Check flat annotated copies; replace complete mentions; retain typed entity/event/claim identities and checked antecedents; assign `rN` IDs. |
-| `translation/staged/decomposition.py` | Check exact fragments, predicates, argument targets, scope/tree links, shared occurrences, connections and unknown markers. |
-| `translation/staged/graph.py` | Bind abstract references, carry entity identities, check mappings and order records by supporting units. |
-| `representation/naming.py` | Normalize valid staged graph IDs to `oN/eN/sN/gN`, preserving labels, predicates and sections; leave invalid candidates unchanged. |
-| `translation/staged/contracts.py`, `prompts.py`, `prompt_templates/` | Define/compile the v0.8 response shapes and three fictional chains. |
+| `translation/staged/references.py` | Enforce entity-only entries and id-only flat tags; infer attached suffix rendering from source characters; preserve complete entity mentions and readable IDs. |
+| `translation/staged/decomposition.py` | Check recursive units, exact continuous spans, child containment, sibling order, record ownership, section membership and unknown-marker coverage. |
+| `translation/staged/graph.py` | Deterministically collect already-written SPOs/groups and derive mappings; no abstract-alias rewrite, generation or semantic extraction. |
+| `translation/staged/system.py` | Coordinate references and decomposition calls, then save deterministic assembly evidence. |
+| `translation/staged/contracts.py`, `prompts.py`, `prompt_templates/` | Define/compile v0.10 response shapes and four entity-only-reference demonstration chains. |
 
-Read those files in that order, with `system.py` as the three-call coordinator.
+Read those files in that order, with `system.py` as the two-call coordinator.
 `resolved.json`, `tree.json` and `mappings.json` expose the respective handoffs.
-No tests, compilation, fixtures or model calls accompanied the v0.8 increment.
+No tests, compilation, fixtures or model calls accompanied the v0.10 increment.
+`02_translation/03_assembly` contains code-produced mappings/validation, not a third
+model response. The obsolete numeric-ID helper and graph-model prompt were removed.
 
 Staged v0.7 extends the intermediate contract in `translation/staged/contracts.py`:
 `decomposition.py` locates one or more exact source fragments per unit, checks continuous
@@ -73,6 +75,21 @@ cross-line spans and sibling order, and records connection cue candidates/covera
 assembling the unchanged v0.2 core. `reconstruction/procedure.py` records a literal
 `_unk_` preservation check alongside the source-free verbalizer response. These are
 structural safeguards; boundary selection and semantic attachment still need review.
+
+The OpenRouter adapter is `models/adapters/openrouter/`. Its settings module validates
+credential-free routing; runtime maps neutral requests to messages, reasoning.effort,
+strict response schemas and explicit provider preferences. The model ID stays in the
+experiment, while the key is loaded lazily from its env-variable reference. Initial
+support uses one model across enabled stages, with case concurrency 1.
+
+`models/chat_transport.py` is shared by chat_endpoint and OpenRouter. It preserves
+raw SSE, partial content/reasoning, progress, provider diagnostics and usage. Each
+adapter retains its network/identity policy: local endpoints bypass environment
+proxies and require exact model IDs; OpenRouter honors environment proxies and accepts
+only explicitly configured aliases for the same model snapshot. Gateway responses
+record the returned model, serving provider when reported, response ID and native
+usage/cost. No automatic retry, model fallback or output-mode downgrade is introduced.
+The old chat_endpoint/client.py implementation was moved into this shared module.
 
 The serving/endpoint increment connects `models/adapters/chat_endpoint/` to
 `execution/calls.py` through `ModelRuntime`. Calls preserve streaming evidence under
@@ -109,18 +126,23 @@ dependencies are retained. Gemini concurrency above 1 is rejected. Static review
 The `staged` system is implemented. The earlier v0.3 run completed Bale Bandung
 structurally, rejected Bondowoso at references and truncated Sleman's decomposition;
 see [its source review](../runs/development/20261027-a3/review.md). No fixes or tests ran
-during that batch. `translation/staged/system.py` coordinates three
-recorded calls. `references.py` parses reference-annotated passages, requires the copied
-text to equal the source after stripping tags, then renders IDs in one pass. `decomposition.py`
-checks parent-linked source units and derives a nested inspection tree, and `graph.py`
-assembles the v0.2 core while preserving established objects and source section order.
-`contracts.py` owns the intermediate schemas/check helpers. `prompts.py` loads three
-templates and three connected fictional demonstrations. Current decomposition/graph prompts
-are v0.8: decomposition receives resolved text/referents and prepared scope, graph receives
-saved decomposition/referents and the retained scope. Original text stays outside downstream model input for
-external inspection. The reference response contract v4 returns typed referents and annotated passages rather
-than an edit/occurrence list. Code derives source/resolved coordinates for inspection;
-the model supplies none. Attached suffix tags preserve the lexical head and punctuation.
+during that batch. Current `translation/staged/system.py` coordinates two
+recorded calls. `references.py` checks the model's complete minimally rewritten
+passages and derives source/output diffs for inspection. `decomposition.py`
+checks the returned nested units and saves the actual inspection tree, and `graph.py`
+collects the v0.2 core while preserving established objects and source section order.
+`contracts.py` owns the intermediate schemas/check helpers. `prompts.py` loads two
+templates and four connected fictional demonstrations. Current staged prompts
+are v0.12: decomposition receives resolved text/entities and prepared scope, then
+code consumes that nested SPO output directly. Original text stays outside downstream model input for
+external inspection. Reference contract v8 returns entity referents and full rewritten
+passages, without model-generated locations. `references.py` checks IDs/order, line
+breaks and unknown-marker counts. Its token/whitespace alignment derives only an audit,
+never edit placement, semantic validation or automatic repair. rewrite_audit.json
+records every detected source/output change and explicitly leaves meaning unassessed.
+`execution/calls.py` merges configured per-stage generation controls over the global
+profile; requests retain the exact resulting settings. Morph's low reference-stage
+reasoning therefore does not lower decomposition's global high setting.
 The later annotation attempt received one response per selected case and rejected all
 three at reference validation. See `runs/development/20261027-annot2/review.md` for its
 path recovery, exact source changes and semantic-span findings. Downstream calls remain
@@ -177,6 +199,10 @@ the new adapter and refactored serving increment have static inspection only.
 | [reconstruction/procedure.py](../spo_legal/reconstruction/procedure.py) | Reconstruct an SR using recorded calls and retain the resulting prose |
 | [models/contracts.py](../spo_legal/models/contracts.py) | Define neutral requests, prepared requests, completions, failures and the runtime interface |
 | [models/runtime.py](../spo_legal/models/runtime.py) | Construct the installed model adapter without loading credentials or calling it |
+| [models/adapters/openrouter/runtime.py](../spo_legal/models/adapters/openrouter/runtime.py) | Serialize the selected hosted model, reasoning, schema and upstream preferences |
+| [models/adapters/openrouter/settings.py](../spo_legal/models/adapters/openrouter/settings.py) | Validate credential-free routing profiles and generation controls |
+| [models/adapters/openrouter/client.py](../spo_legal/models/adapters/openrouter/client.py) | Own gateway network policy and explicit same-snapshot model aliases |
+| [models/chat_transport.py](../spo_legal/models/chat_transport.py) | Shared streamed HTTP, partial artifacts, safe diagnostics and usage conversion |
 | [models/adapters/gemini/runtime.py](../spo_legal/models/adapters/gemini/runtime.py) | Bind stage requests to the Gemini client and lazy settings |
 | [models/adapters/gemini/settings.py](../spo_legal/models/adapters/gemini/settings.py) | Own Gemini credential loading and stage model selection |
 | [models/adapters/gemini/client.py](../spo_legal/models/adapters/gemini/client.py) | Own Gemini request formatting, bounded HTTP calls, response parsing and counter conversion |
@@ -250,7 +276,8 @@ compiles the existing prompt, and requests one generation through
 and expected schema version. The case runner requests final validation and invokes
 the correction procedure only when enabled and eligible. Methods declare their internal
 stage names through `TranslationSystem.stages`; direct declares none and staged declares
-its three calls. `TranslationStageError` identifies a failed handoff for shared execution.
+its two calls. Deterministic assembly is recorded separately and consumes no model
+usage. `TranslationStageError` identifies a failed handoff for shared execution.
 Standalone `verbalize` does not select or invoke a translation system.
 
 `translator_input()` selects only passage/context IDs and text. `compile_translator()`

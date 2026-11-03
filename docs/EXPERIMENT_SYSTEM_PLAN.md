@@ -3,6 +3,13 @@
 This document records the system design as each part is discussed and agreed.
 It is a planning document, not a description of fully implemented behavior.
 
+Translation checkpoint, 2 November: staged v0.9 now has two semantic calls,
+reference resolution and nested decomposition already containing SPOs/groups. Code
+collects the result into unchanged SR v0.2; no third graph-model call is made. This
+increment has source review only, without tests, compilation or model calls. See the
+[current handoffs](TRANSLATION_PIPELINE_REALIZATION.md#current-implementation-nested-spo-decomposition-v09).
+The earlier experiment, data and serving plans below retain their own status.
+
 ## Step 1: Data pools and splits
 
 The main experiment compares methods for translating Indonesian judicial reasoning
@@ -426,9 +433,8 @@ and staged procedures:
 ├─ 02_decomposition/             staged method only
 │  ├─ common call artifacts
 │  └─ source_links.json / tree.json
-├─ 03_graph/                     staged method only
-│  ├─ common call artifacts
-│  └─ mappings.json
+├─ 03_assembly/                  staged method only, deterministic code
+│  └─ mappings.json / validation.json
 ├─ representation.json           assembled initial SR
 └─ validation.json               shared final-SR structural checks
 ```
@@ -443,7 +449,7 @@ the exact attempt sublayout remains to be settled during implementation.
 
 This is the target for new runs. The current direct call stores its files directly
 under `02_translation/`; the target introduces `01_direct/`. Current staged recording
-already has its three step directories. Review redundant inspection files such as
+already has two model directories and one deterministic assembly directory. Review redundant inspection files such as
 the combined `prompt.txt` during implementation; its removal is not yet a decision.
 Do not generate per-run README files. Historical run contents and paths are preserved.
 
@@ -694,8 +700,9 @@ The discussion baseline has a model-runtime interface and Gemini integration, bu
 selects one provider per run. The shared model request exposes temperature and a
 configurable output-token ceiling (added for staged v0.4), while
 the Qwen profile separately combines serving and additional generation settings.
-The artifact helper now includes the three initial staged translation steps
-(references, decomposition, and graph). Additional procedures will need explicit
+The artifact helper includes the two staged model steps (references, decomposition)
+and deterministic assembly. The old graph directory remains a historical layout key.
+Additional procedures will need explicit
 recording support rather than assuming arbitrary stage names already work.
 
 The initial integration milestone is running the existing direct procedure through
@@ -1088,17 +1095,37 @@ Example generation settings are editable choices, not validated optimal settings
 | `translation.system` | Required `direct` or `staged`; staged requires prepared `analyses`. |
 | `translation.prompt_style` / `output_mode` | Defaults `few-shot` / `schema`. |
 | `translation.correction` | Defaults false for configured experiments, including direct. Optional `reference_corrections` is 1 or 2 when enabled; the default enabled budget is 2. Contradictory settings are rejected. |
-| `model.provider` | Required `gemini` or `chat_endpoint`, selecting the existing runtime adapter. |
-| `model.name` | Required explicit model for Gemini; endpoint identity comes from `connection_config`. An optional endpoint name must match that connection. |
-| `model.connection_config` | Required for endpoints; forbidden for Gemini. Uses the existing connection format unchanged. |
-| `model.generation_config` | Optional existing thinking/sampling profile. Unsupported controls are rejected. |
+| `model.provider` | Required `gemini`, `chat_endpoint` or `openrouter`. |
+| `model.name` | Required explicit model for Gemini/OpenRouter; local endpoint identity comes from connection_config and an optional name must match it. |
+| `model.connection_config` | Required for chat_endpoint/OpenRouter, each using its own format; forbidden for Gemini. |
+| `model.generation_config` | Optional thinking/sampling profile. Gemini maps thinking_level to thinkingConfig.thinkingLevel; OpenRouter maps reasoning_effort to reasoning.effort; endpoint controls remain capability-checked. Unsupported controls are rejected. |
+| `model.stage_generation_configs` | Optional map from known stage names to generation-profile paths. Each profile overrides the global controls only for that stage; effective values and profile fingerprints are saved. |
 | `model.temperature` | Defaults 1.0. Sampling profile files currently contain other controls, so temperature is specified here. |
 | `model.max_output_tokens` | Defaults direct 8,192 / staged 24,576 per call. |
 | `model.request_timeout_seconds` | Defaults 90; existing adapter-specific limits apply. |
 | `reconstruction` | Defaults false. True adds reconstruction using the same selected model. |
-| `execution.concurrency` | Integer 1 to 64, default 1. Values above 1 currently require `chat_endpoint`; Gemini remains at 1. This range is validation, not a hardware capacity recommendation. |
+| `execution.concurrency` | Integer 1 to 64, default 1. Values above 1 currently require chat_endpoint; Gemini/OpenRouter remain at 1. This range is validation, not a hardware capacity recommendation. |
 | `execution.stop_on_failure` | Defaults staged true / direct false; uncertain endpoint request termination still stops submission. |
 | `output_root` | Defaults `runs`; the destination is `<output_root>/<purpose>/<experiment_id>/`. |
+
+OpenRouter connection format v1 contains base_url, api_key_env and explicit provider
+preferences (only, allow_fallbacks, require_parameters), plus optional idle timeout and
+same-snapshot model aliases. It uses the HTTPS OpenRouter endpoint and requires
+parameter-support filtering. Initial experiments select DeepInfra FP8 with fallback
+off. The gateway loads OPENROUTER_API_KEY only when entering a model stage; no secrets
+enter prepared requests or metadata. Context/output/schema support remains dependent
+on the selected model/host and must be verified through saved responses.
+
+The hosted adapter supports streamed requests with a configurable total deadline
+(the prepared pilot uses 600 seconds) and idle timeout (180 seconds), without
+automatic retry after uncertain submission. As with local streamed endpoints, an
+uncertain request stops further batch submission even when stop_on_failure is false.
+Reasoning is saved separately from final content; OpenRouter completion_tokens may
+already include reasoning, so do not add the reasoning breakdown to total_tokens.
+Reported cost remains in native_usage when supplied. See the official
+[chat API](https://openrouter.ai/docs/api/api-reference/chat/create-a-chat-completion),
+[routing](https://openrouter.ai/docs/guides/routing/provider-selection) and
+[schema support](https://openrouter.ai/docs/guides/features/structured-outputs).
 
 All config references are project-root-relative, even when the JSON lives in
 `configs/experiments/`; absolute paths are also supported. Unknown fields, duplicate
@@ -1196,6 +1223,12 @@ concurrency-1 condition with the same inputs/settings before claiming a speedup.
 
 ## Step 6: Training boundary; training task deferred
 
+The [SFT experiment draft](SFT_EXPERIMENT_DRAFT.md) records the 31 October discussion:
+direct final-SR SFT using silver pairs, LoRA, a DGX-first feasibility pilot, and separate
+loss/semantic evaluation schedules. It is a rough research structure, not an implemented
+training interface or frozen experimental protocol. Finalize it after packet and
+translation development; numerical settings and evaluation rules remain provisional.
+
 Training lives in a sibling package outside `spo_legal`, tentatively named `training/`.
 It owns training-data formatting, model training, validation during training, and
 checkpoint export. It may reuse packet readers, SR validation, and prompt utilities
@@ -1224,6 +1257,8 @@ The training task remains explicitly deferred. Packet-to-final-SR training can u
 final silver SR labels; training a decomposition or referent-resolution stage would
 also require its corresponding intermediate targets. The staged system's saved
 outputs can support later exploration, but no stage-training experiment has been
-selected. Training framework, hyperparameters, and exact package/file names are also
-open. No training implementation or execution is authorized by this plan.
+selected. SFT with LoRA is the agreed initial training direction; framework integration,
+hyperparameters, checkpoint-scoring rules and exact package/file names remain draft
+choices in the linked document. No training implementation or execution is authorized
+by this plan.
 

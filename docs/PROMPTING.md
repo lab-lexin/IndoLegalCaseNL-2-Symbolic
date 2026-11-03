@@ -6,18 +6,31 @@ and the boundary between instructions and evaluated model behavior.
 
 ## Staged prompts
 
-Current staged prompts are v0.8; the source-free verbalizer is v0.6. References returns
-typed `referents` and full flat-tagged copies, with checked antecedents for event/claim
-anaphora. Whole multiword mentions still become one ID. Decomposition returns exact
-fragments, a central `predicate`, argument links and optional explicit connections.
-Graph construction returns abstract `referent_bindings` alongside SPOs and mappings;
-code normalizes identifiers for a structurally valid candidate without changing labels
-or predicate meanings. Three fictional chains illustrate the handoffs. See the
-[current contracts](TRANSLATION_PIPELINE_REALIZATION.md#current-implementation-explicit-reference-and-predication-handoffs-v08).
-This increment has source review only, without tests, compilation or model calls.
+Current staged prompts are v0.12; the source-free verbalizer is v0.6. References returns
+entity-only `referents` and full minimally rewritten `passages`. Whole multiword mentions still
+become one readable ID. Embedded entity references are resolved first, followed by
+remaining mentions, within a single response. Decomposition returns
+recursive source-linked units ALREADY containing explicit SPOs/groups, new_objects
+without abstract referent_bindings. Event/claim text remains available for decomposition
+to resolve in the full discussion. Code derives ownership mappings and collects
+the final SR without a graph model or numeric ID renaming. Four fictional chains
+illustrate the handoffs. See the
+[current contracts](TRANSLATION_PIPELINE_REALIZATION.md#current-implementation-nested-spo-decomposition-v09).
+The authorized [Morph/direct-rewrite pilot](../runs/development/v12t2morph/review.md)
+records v0.12 live evidence and limitations. The preceding
+[coordinate/high-thinking pilot](../runs/development/v11t2h/review.md) is historical.
+No separate automated tests accompanied these runs.
 The earlier milestones below retain the versions and limitations of their own runs.
 
-`--translation-system staged` selects three initial calls with separate response
+The current Morph pilot requests low reasoning for translation_references through
+model.stage_generation_configs while retaining high reasoning globally. This is a
+recorded generation override, not an instruction to emit a chain of thought. The
+reference prompt specifically prohibits paraphrasing, spelling cleanup, inferred
+ownership, predicate changes and numerical locations. It asks for unchanged text
+when resolution is ambiguous. All four demonstrations have rewritten-text outputs;
+their downstream inputs are still derived from those responses by the compiler.
+
+`--translation-system staged` selects two initial calls with separate response
 contracts, templates, versions/hashes, requests/responses and usage. The first authorized
 [three-case attempt](../runs/development/20261027-staged-v01-hard-three/review.md) rejected
 all reference outputs for overlap/nonexistent occurrences. Downstream stages were
@@ -25,23 +38,44 @@ unexercised in that attempt; no fixes, reruns, tests or reconstruction accompani
 
 | Template under `translation/staged/prompt_templates/` | Responsibility |
 | --- | --- |
-| `references.md` | Shared referents and complete reference-annotated passages; code verifies the copied text and renders resolved passages |
-| `decomposition.md` | Exact fragments, parent links, qualifications/scope, supported omitted arguments and shared occurrences |
-| `graph.md` | Consume decomposition, choose direct/event/claim SPOs, preserve identities and map units to graph records |
+| `references.md` | Entity registry and complete passages changed only through supported reference substitutions; code checks structure and saves a diff audit |
+| `decomposition.md` | Read the whole discussion, recursively unpack descriptions and produce their explicit SPOs/groups with exact spans and preserved scope |
+
+The decomposition prompt orders the operations: read fixed scope -> identify coherent
+descriptions -> apply direct-SPO sufficiency -> recursively unpack attachments -> write
+explicit connections -> inspect omissions/additions. It requests structured results,
+not a free-form reasoning essay. Large event/state descriptions get readable IDs and
+concise distinguishing Indonesian labels; relationships remain explicit SPOs.
+
+The response has new_objects and sections. Each section has its supplied id and units;
+each unit has id, source_fragments, statements, groups and parts. Parent source spans
+enclose their child spans, with overlap allowed; sibling order follows the source.
+The first-stage schema/parser permit only kind entity and label, without antecedents.
+Event/claim aliases and referent_bindings are no longer accepted. Section headings
+and mappings are supplied by code. Recursive
+schema references use a compact $defs/unit contract, not a fixed maximum tree depth.
+
+The four fictional chains cover direct SPOs and court attribution; cross-line activity
+descriptions, purpose/non-completion, suffixes and _unk_; literal claim anaphora plus
+a conditional AND group; and inner/outer entity spans in rumahnya, mesin mobil and
+penasehat hukum nya. Later rumah tersebut can name the house while the earlier
+possessor substitution retains rumah and its relationship. The old graph-model
+prompt is no longer loaded or retained.
 
 Each follows task -> input -> procedure -> preservation rules -> output format -> final
-inspection. Few-shot mode includes three fixed fictional chains from `examples.json`;
+inspection. Few-shot mode includes four fixed fictional chains from `examples.json`;
 the compiler derives each later example's input from earlier outputs. Zero-shot omits
 those demonstrations. Corrected development-case answers are not supplied.
 
-The first model sees clearly labelled context/passages with exact text and IDs. Code
-strips reference tags to require exact equality with the source, then renders all
-references in one pass. Annotated multiword mentions identify their own location;
-form="suffix" marks just an attached nya/-nya and inserts a separating space on rendering.
-The model does not generate word numbers or character offsets. An abstract antecedent
-quote can use an optional 1-based occurrence to distinguish repeated wording. The
+The first model sees clearly labelled original context/passages and fixed scope.
+It returns complete minimally rewritten text, without numeric locations or tags. The
+prompt permits only supported entity substitutions and necessary suffix spacing;
+unselected spelling, numbers, predicates, connectors, whitespace and _unk_ must stay.
+Code checks passage IDs/order, line breaks and unknown-marker counts, then saves a
+token/whitespace-aligned diff in rewrite_audit.json. It does not use that alignment
+to apply edits, repair text, or certify semantic correctness. The
 second model now sees only resolved text/context with shared referents. The graph model
-receives only the actual decomposition and referents. Original text is retained
+was used only by earlier three-call versions. Original text is retained
 outside downstream requests for inspection. The v0.4 milestone used all three prompts at v0.4. Reference
 response contract v2 uses objects/passages, with optional context and issues; tags must
 not nest and ordinary mentions cannot cut words. Exact copying does not prove correct

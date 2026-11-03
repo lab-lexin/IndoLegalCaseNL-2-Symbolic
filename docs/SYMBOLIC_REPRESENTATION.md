@@ -42,24 +42,31 @@ errors. No automated tests were run; the SR schema remains v0.2.
 
 ## Research scope
 
-Staged v0.8 targets the same v0.2 core through three calls: reference resolution,
-decomposition and graph construction. Its initial `rN` registry identifies entities,
-events and claims; it is not the exhaustive final object inventory. A whole multiword
+Staged v0.12 targets the same v0.2 core through two calls: entity reference resolution and
+nested decomposition already containing explicit SPOs/groups. Its readable registry identifies
+entities only; it is not the exhaustive final object inventory. A whole multiword
 mention becomes one ID, with its description available beside the resolved text.
-Embedded suffixes retain surrounding relational words. Event/claim antecedents remain
-decomposable clauses, then bind to event objects or statement/group content in the graph.
+Embedded suffixes retain surrounding relational words. Reference resolution now
+returns complete minimally rewritten passages without counting positions; the model
+performs substitutions and suffix spacing, while code saves an inspection diff.
+Structural checks and that diff do not establish semantic fidelity.
+Event/claim clauses and referring expressions remain literal for
+decomposition to represent using its objects, statements and groups. There is no
+first-stage abstract alias or later binding rewrite.
 
-Decomposition uses a concrete working unit: a central predication with arguments and
-scoped qualifications. Simple predications use direct SPOs. Introduce event anchors
+Decomposition uses source-linked nested descriptions with actual statements, groups
+and smaller parts. Simple relationships use direct SPOs. Introduce event anchors
 only where roles, circumstances, reference or scope require them. Do not force a
 reasoning template or infer unstated links. Source order is separate from event time.
-Code assigns sequential final `oN/eN/sN/gN` IDs without changing source-sensitive
-predicate distinctions. These conventions reduce naming variation, not all possible
-semantic variation. Trees and mappings stay outside the final core.
+Code collects the records, copies section headings and derives source mappings without
+interpreting tree edges or renaming readable IDs. Descriptions should distinguish
+particular activities without replacing their explicit relationships. Trees and
+mappings stay outside the final core; no separate graph-model call remains.
 
-This increment has source inspection only; it has not been exercised through tests
-or model calls. Earlier v0.7 fictional execution and failed judicial attempts remain
-separate evidence. See the [current realization contract](TRANSLATION_PIPELINE_REALIZATION.md#current-implementation-explicit-reference-and-predication-handoffs-v08).
+The authorized [coordinate/high-thinking pilot](../runs/development/v11t2h/review.md)
+records the current live evidence; no separate automated tests accompanied it.
+Earlier v0.7 fictional execution and failed judicial attempts remain
+separate evidence. See the [current realization contract](TRANSLATION_PIPELINE_REALIZATION.md#current-implementation-nested-spo-decomposition-v09).
 
 The current subject is substantive theft reasoning under the old KUHP provisions cited
 in the selected judgments. Cover taking an item, its ownership, and intention to possess

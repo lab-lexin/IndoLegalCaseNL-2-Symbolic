@@ -1,12 +1,22 @@
 # Research plan: faithful judicial-text translation
 
-Current implementation checkpoint (30 October): staged v0.8 retains three calls,
-with typed source references, full mention replacement, predicate/argument-based
-decomposition and event/claim graph bindings. IDs are normalized without changing
-meaning. Source review only; no tests or model calls exercised this increment.
+Current implementation checkpoint (2 November): staged v0.12 uses entity-only reference resolution
+and nested decomposition with explicit SPOs/groups, then deterministic assembly.
+Readable IDs are preserved; section membership is checked. References now return full
+minimally rewritten text; no model-generated columns are requested. Code checks shape,
+line breaks and _unk_ counts and saves a diff audit without certifying reference-only
+changes. Event/claim references stay for decomposition. Per-stage generation profiles
+allow low reference reasoning and high decomposition in the Morph pilot.
+Observation mode and intermediate correction remain deferred.
+The authorized [Morph/direct-rewrite pilot](../runs/development/v12t2morph/review.md)
+completed reference validation for both cases; Sukoharjo completed final structural
+checks, while Bondowoso decomposition exhausted its reasoning/output budget. Direct
+inspection still found semantic/convention problems. The preceding
+[coordinate/high-thinking pilot](../runs/development/v11t2h/review.md) is historical;
+no separate automated test suite accompanied these runs.
 Next empirical checkpoint: authorized development runs with handoff-by-handoff review,
 then source-free reconstruction. Dataset generation and SFT remain later phases.
-See [the concrete handoffs](TRANSLATION_PIPELINE_REALIZATION.md#current-implementation-explicit-reference-and-predication-handoffs-v08).
+See [the concrete handoffs](TRANSLATION_PIPELINE_REALIZATION.md#current-implementation-nested-spo-decomposition-v09).
 
 ## Objective and research questions
 
@@ -380,6 +390,10 @@ source-to-SPO review supporting reconstruction-based assessment. Silver-referenc
 comparison remains an option. Neither the judge nor a held-out benchmark is implemented.
 Silver training-data production and small-model fine-tuning are planned after pipeline
 development; their generation, filtering, split, and training protocols are not frozen.
+The [SFT experiment draft](SFT_EXPERIMENT_DRAFT.md) records the agreed direct-SFT/LoRA
+direction and provisional dataset, DGX pilot, checkpoint-selection and cost structure.
+It is a rough plan to refine when packets and translation are ready, not implemented
+training or a frozen evaluation protocol.
 
 ## Deferred work
 

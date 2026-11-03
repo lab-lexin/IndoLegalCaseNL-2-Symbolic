@@ -1,11 +1,22 @@
 # Translation pipeline design: prepared packet to final SR
 
-Status: conceptual design realigned on 29 October 2026. The agreed hierarchy is one
+Status: design realigned on 2 November 2026. The agreed hierarchy is one
 ordered tree rooted at each prepared element discussion; see
-[Element-rooted decomposition](#element-rooted-decomposition). Staged v0.7 now realizes
-cross-line units and explicit connections; see the
-[implementation contract](TRANSLATION_PIPELINE_REALIZATION.md#implemented-cross-line-units-and-connections-v07).
+[Element-rooted decomposition](#element-rooted-decomposition). Staged v0.12 realizes
+two model calls: exact entity-reference substitution, then nested decomposition already
+containing explicit SPOs/groups. Code collects these records without reinterpreting
+them or generating links from tree edges. Readable identifiers and distinguishing
+Indonesian descriptions are retained. See the
+[implementation contract](TRANSLATION_PIPELINE_REALIZATION.md#current-implementation-nested-spo-decomposition-v09).
 Packet preparation and final SR v0.2 remain unchanged.
+
+The current intermediate unit has id, exact source_fragments, statements, groups and
+recursive parts. Simple relationships stay direct; several properties can share an
+entity; a particular activity/state gets an anchor where its details or connections
+need one. Parent spans include their subdescriptions, with ancestor overlap allowed.
+All source qualifiers, attribution, conditions and cross-unit connections are explicit
+SPO records. Statement groups represent content, not ordinary paragraph objects.
+This increment has source review only; no tests, compilation or model calls.
 
 The earlier implementation notes retain their original versions and run evidence.
 Translator v0.10 retains shared
@@ -152,15 +163,23 @@ alternative meaning, not shared membership in the tree.
 
 ### Referents and local events
 
-The first stage resolves source identity; it does not finalize graph objects. Its
-registry can identify a person/item/concept, an explicitly referred-to event, or
-propositional content. Full mention substitution uses one ID for the entire marked
-span, including multiple words, while a dictionary retains its label. A relational
-phrase must retain its relational words when only an embedded reference is replaced.
-Event/claim anaphora needs an explicit antecedent link; the antecedent clause remains
-available for decomposition and later binds to an event or statement/group in the graph.
-The `<ref>` annotation and full-replacement rendering are project implementation
-choices. Standard mention-chain annotation does not itself require rewriting the text.
+The first stage resolves entity identity; it does not finalize graph objects. Its
+registry identifies people, items, places, documents and explicitly named concepts.
+Full mention substitution uses one ID for the entire marked span, including multiple
+words, while a dictionary retains its label. Resolve embedded entity references
+first: rumahnya retains rumah and substitutes only nya with the supported person ID.
+Choose the inner expression rather than simultaneously replacing its containing
+phrase. The minimal rewrite retains its lexical head and necessary suffix spacing.
+Event/claim expressions remain literal for decomposition, which interprets their
+supported content and links to the relevant event or statement/group. Stage one
+does not create event/claim aliases or antecedent-binding records.
+The current v0.12 contract returns full minimally rewritten passages, not generated
+coordinates. Code checks structure, line breaks and unknown markers and derives a
+source/output diff for inspection. It neither places edits by matching generated
+quotes nor certifies that every change is a valid reference substitution. The preceding
+coordinate and flat-tag contracts remain in historical artifacts.
+These are project implementation choices; standard mention-chain annotation does
+not itself require rewriting the text.
 
 Resolve supported pronouns, repeated mentions and referential suffixes while retaining
 surrounding wording. Reusing an ID records an identity decision. Reconciling duplicate

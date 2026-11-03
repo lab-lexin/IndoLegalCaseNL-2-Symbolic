@@ -7,7 +7,7 @@ compares the source, representation, and reconstruction to identify lost or chan
 
 Run a configured experiment through `scripts/run_experiment.py`. Start any local model
 server independently, then select its existing connection and generation profiles in
-the experiment JSON. Gemini and Qwen examples live under `configs/experiments/`:
+the experiment JSON. Gemini, hosted OpenRouter and Qwen examples live under `configs/experiments/`:
 
 ```powershell
 python scripts/run_experiment.py --config configs/experiments/gemini_direct.example.json --env-file .env.local
@@ -22,6 +22,24 @@ route with two calls and first-pass structural acceptance. Endpoint/staged and o
 operations were not exercised by that check. See the experiment plan's
 [configuration and launcher](docs/EXPERIMENT_SYSTEM_PLAN.md#implemented-experiment-configuration-and-launcher)
 section for fields, defaults and remaining work.
+
+OpenRouter is selected with `model.provider: "openrouter"`. Put its key in the explicit
+env file as `OPENROUTER_API_KEY`; never put a key in a connection or experiment JSON.
+The prepared DeepSeek example is
+`configs/experiments/staged_v011_deepseek41_two_theft.json`: model ID
+`deepseek/deepseek-v4.1-flash-1017`, DeepInfra FP8 routing, high reasoning and a
+65,536-token response allowance. Choose a fresh experiment ID before executing:
+
+```powershell
+python scripts/run_experiment.py --config configs/experiments/staged_v011_deepseek41_two_theft.json --env-file .env.local
+```
+
+The model belongs in the experiment JSON; upstream provider selection belongs in
+`configs/connections/openrouter_deepinfra_fp8.json`; reasoning/sampling belongs in
+`configs/generation/openrouter_high_reasoning.json`. Provider fallback is disabled,
+requested parameters are required, and structural checks remain active. OpenRouter
+currently uses one model across enabled stages and one case at a time. It streams
+partial content, reasoning and safe diagnostics under each stage's `transport/`.
 
 The retained translation development inputs focus on substantive theft elements under
 the old KUHP: taking an item, ownership, and intention to possess unlawfully. Those
@@ -54,6 +72,7 @@ Project-level guides live in `docs/`. Run their command examples from the projec
 | --- | --- |
 | [Experiment system plan](docs/EXPERIMENT_SYSTEM_PLAN.md) | Overall architecture, agreed boundaries, implemented refactors, and remaining work |
 | [PLAN.md](docs/PLAN.md) | Objectives, research phases, current evidence, and the next development iteration |
+| [SFT experiment draft](docs/SFT_EXPERIMENT_DRAFT.md) | Rough silver-data/LoRA experiment structure, teacher/student boundaries, DGX pilot, validation and cost planning; implementation details remain provisional |
 | [Data preparation](docs/DATA_PREPARATION.md) | Audit, Luna selection, packet export, proportional selection and stratified split/subset CSVs |
 | [SYMBOLIC_REPRESENTATION.md](docs/SYMBOLIC_REPRESENTATION.md) | Phase 2 baseline, paper adaptation, general conventions, section organization, and open work |
 | [TRANSLATION_PIPELINE_DESIGN.md](docs/TRANSLATION_PIPELINE_DESIGN.md) | Prepared-packet-to-SR procedure and the first single-call realization |
@@ -91,19 +110,29 @@ was run. The preceding v0.9
 produced four structurally accepted SRs and an initial cycle rejection in Bale Bandung.
 Source review found substantial meaning errors; no test suite or reconstruction was run.
 Validation, bounded correction and reconstruction remain shared.
-The first `staged` implementation is also selectable. It makes three initial calls:
-referent resolution -> connected decomposition -> graph construction. Code applies
-reference annotations and assembles the same v0.2 SR. The model sees readable
+The `staged` implementation is selectable. Its v0.12 flow makes two initial calls:
+reference resolution -> nested decomposition containing explicit SPOs/groups. Code
+collects those records into the same v0.2 SR without a third graph-model call. The model sees readable
 passage/context text; packet preparation is unchanged. Full resolved passages, a nested
 tree view, source links and graph mappings are saved under `02_translation/`.
-Three connected fictional demonstrations cover simple SPOs, planned events, coreference,
-definitions, attributed conclusions, and event/claim anaphora. The first authorized
+Reference output contains entity referents and full minimally rewritten passages.
+The prompt permits only supported entity substitutions and necessary suffix spacing;
+the model no longer counts columns. Code checks IDs/order, line breaks and _unk_ counts,
+and saves rewrite_audit.json showing all source/output differences. This audit does
+not prove correct reference choices or preservation outside those substitutions.
+The Morph pilot is configs/experiments/staged_v012_morph_rewrite_two_theft.json:
+low reference-stage reasoning overrides a global high setting for later stages.
+Gemini can use `configs/generation/gemini_high_thinking.json` through the experiment's
+`model.generation_config`; omitted thinking settings retain provider defaults.
+Four connected fictional demonstrations cover direct SPOs, purposes, attributed and
+conditional content, entity references and embedded possessors. The first authorized
 [staged run](runs/development/20261027-staged-v01-hard-three/review.md) attempted Bondowoso,
 Bale Bandung and Sleman: all failed reference validation (overlap or nonexistent quote
 occurrence), leaving decomposition/graph unrun. Additional source/meaning risks were
 inspected. Three calls used 31,204 tokens; no fixes, reruns, tests or reconstruction.
 
-Since v0.2, downstream prompts omit original text: decomposition consumes resolved
+In the historical three-call v0.2-v0.8 flow, downstream prompts omitted original text:
+decomposition consumed resolved
 passages/context plus referents, and graph construction consumes decomposition plus
 referents. The original packet stays saved for inspection. Reference prompt v0.2 now
 returns an object dictionary and complete passages with ref tags. Code strips only the
@@ -116,17 +145,24 @@ failures were preserved and the two uncalled cases recovered under a shorter pat
 no paid response was repeated. No code/prompt fixes, correction or automated tests ran.
 The earlier three-case edit-list run used v0.1 throughout.
 
-Current staged prompts are v0.8, with source-free verbalizer v0.6. References returns a
-typed source registry, distinct from final graph objects, while retaining full multiword
-mention replacement through flat tags. Decomposition exposes central predicates and
-argument links; graph construction binds event/claim references to their represented
-nodes. Code normalizes IDs without changing predicates or labels. This increment has
-source review only: no tests, compilation, fixture execution or model calls.
-Units can span
-consecutive lines using exact `source_fragments`; explicit `connections` retain temporal
+Current staged prompts are v0.12, with source-free verbalizer v0.6. Reference resolution
+accepts only entity referents and complete minimally rewritten passages. The model
+handles entity substitutions and suffix spacing; code derives a source/output audit
+without using string searches to place replacements. Faithfulness still needs review.
+The prompt resolves inner entity references
+before remaining mentions within one call. Event/claim text stays for decomposition. Readable
+IDs such as membawa_tas remain unchanged. Decomposition returns nested source-linked
+units containing statements/groups, plus new objects. Abstract-reference bindings
+are no longer part of the response contract.
+Code derives mappings and collects the records; nesting does not invent relationships.
+The authorized [Morph/direct-rewrite pilot](runs/development/v12t2morph/review.md)
+records v0.12 results and limitations. The preceding coordinate/high-thinking run is
+retained at [v11t2h](runs/development/v11t2h/review.md). No separate automated tests or
+fixture execution accompanied these runs. Historical runs retain their original versions. Units can span
+consecutive lines using exact `source_fragments`; explicit SPO statements retain temporal
 or other stated links independently of tree order. `_unk_` must remain literal through
 references, decomposition, graph and verbalization. See the
-[current contract and inspection files](docs/TRANSLATION_PIPELINE_REALIZATION.md#current-implementation-explicit-reference-and-predication-handoffs-v08).
+[current contract and inspection files](docs/TRANSLATION_PIPELINE_REALIZATION.md#current-implementation-nested-spo-decomposition-v09).
 
 The v0.4 scope increment in `translation/staged/scopes.py` reads prepared `analyses`
 and displays fixed article/charge and element containers from the first call onward.
@@ -159,10 +195,10 @@ See the [realization guide](docs/TRANSLATION_PIPELINE_REALIZATION.md#current-sta
 for the exact handoffs and remaining limitations. Unknown systems fail before run creation.
 
 Model execution goes through `spo_legal/models/`, independently of the translation
-procedure. The installed backend remains Gemini, with the same model-name and credential
-settings. Python callers can inject a `ModelRuntime` through `execute(model_runtime=...)`;
-hosted-model adapters and a model-profile configuration file remain future work.
-This extraction was reviewed through source inspection without tests or model calls.
+procedure. Installed backends are Gemini, compatible chat endpoints and OpenRouter.
+Python callers can inject a `ModelRuntime` through `execute(model_runtime=...)`.
+The original extraction received source inspection; subsequent run reviews distinguish
+which providers and operations have actually been exercised.
 
 `spo_legal/execution/` owns case/batch orchestration, recorded model calls, artifact
 storage and usage aggregation. Start with `case.py` for one input, `calls.py` for model
@@ -172,8 +208,10 @@ parsing and structural checks. The package root contains only `__init__.py`,
 `__main__.py`, `packets.py`, `errors.py` and `diagnostics.py`; old runner/helper
 compatibility files have been removed after updating active callers.
 Provider-specific code lives
-under `models/adapters/gemini/`: settings, REST requests, retries, response parsing
-and conversion of provider token fields. Direct, correction and reconstruction
+under `models/adapters/`: Gemini owns its REST/retry/counter conversion, chat_endpoint
+owns endpoint/vLLM serialization, and OpenRouter owns reasoning/routing configuration.
+`models/chat_transport.py` supplies shared SSE/partial-output recording and token usage.
+Direct, correction and reconstruction
 components own their compilers/templates. `prompts/common.py` contains reusable
 prompt structures and helpers; `models/transport.py` contains reusable HTTP error
 classification. `scripts/run_batch.py` is a thin entry point to
