@@ -2,6 +2,34 @@
   "layout_version": 2,
   "retained_evidence": [
     {
+      "id": "staged-v02-annotation-hard-three-20261027",
+      "kind": "automatic_translation_only_with_source_review",
+      "path": "development/20261027-annot2",
+      "review": "development/20261027-annot2/review.md",
+      "comparison": "development/20261027-annot2/comparison.json",
+      "companion_batch": "development/20261027-staged-v02-annotation-hard-three",
+      "scope": "three-case logical experiment; saved Bondowoso response plus two-case path recovery",
+      "translation_system": "staged",
+      "target_schema_version": "0.2",
+      "translation_prompt_versions": {
+        "translation_references": "0.2",
+        "translation_decomposition": "0.2",
+        "translation_graph": "0.2"
+      },
+      "status": "three_reference_rejections_after_local_path_recovery",
+      "completed": 0,
+      "failed": 3,
+      "model_calls": 3,
+      "reported_total_tokens": 28597,
+      "correction_enabled": false,
+      "independent_semantic_evaluation": false,
+      "failed_packet_ids": [
+        "bondowoso_substantive",
+        "bale_bandung_substantive",
+        "sleman_399_2019_substantive"
+      ]
+    },
+    {
       "id": "staged-v01-hard-three-20261027",
       "kind": "automatic_translation_only_with_source_review",
       "path": "development/20261027-staged-v01-hard-three",

@@ -1,0 +1,26 @@
+{
+  "format_version": 1,
+  "experiment_id": "v11t2f36",
+  "purpose": "development",
+  "manifest": "data/development/staged/manifests/v08_two_theft.json",
+  "reconstruction": false,
+  "translation": {
+    "system": "staged",
+    "prompt_style": "few-shot",
+    "output_mode": "schema",
+    "correction": false
+  },
+  "model": {
+    "provider": "gemini",
+    "name": "gemini-3.6-flash",
+    "generation_config": "configs/generation/gemini_high_thinking.json",
+    "temperature": 1.0,
+    "max_output_tokens": 65536,
+    "request_timeout_seconds": 120
+  },
+  "execution": {
+    "concurrency": 1,
+    "stop_on_failure": false
+  },
+  "output_root": "\\\\?\\C:\\Users\\nano\\Documents\\Kuliah\\SEM 9\\Undergrad Thesis\\NL2Symbolic-indo-legal\\Reset-ComplyPaperBased-Symbolic\\runs"
+}

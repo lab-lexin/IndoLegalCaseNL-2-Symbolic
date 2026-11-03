@@ -1,0 +1,129 @@
+{
+  "packet_id": "sidoarjo_all_elements",
+  "case_id": "23eb5fc696ed9513ae6aa8ee13dde789",
+  "case_label": "PN Sidoarjo 13/Pid.S/2017",
+  "source": {
+    "path": "deprecated/data/sources/23eb5fc696ed9513ae6aa8ee13dde789.xml",
+    "sha256": "1f41fcbebc930f8db7a9c376e6559ed093c61505863c3ee9a7fb4bd4072c743c",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "id": "p235_identity",
+      "text": "ad 1 unsur barang siapa",
+      "line": 235,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 23
+    },
+    {
+      "id": "p236_identity",
+      "text": "menimbang bahwa unsur barang siapa menunjuk kepada manusia sebagai subyek hukum yang karena keadaan atau perbuatannya menyebabkan ia disidik dan diajukan kepersidangan",
+      "line": 236,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 167
+    },
+    {
+      "id": "p237_identity",
+      "text": "menimbang bahwa terdakwa eka prasetya noegraha dengan identitas sebagaimana terurai dalam surat dakwaan adalah orang yang disidik dan diajukan kepersidangan sehingga tidak terjadi kekeliruan mengenai orang dan terdakwa dipersidangan terdakwa adalah orang yang sehat jasmani maupun rohani sehingga dapat dipertanggungjawabkan apabila perbuatannya terbukti maka unsur barang siapa telah terpenuhi",
+      "line": 237,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 394
+    },
+    {
+      "id": "p238",
+      "text": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 238,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 136
+    },
+    {
+      "id": "p239",
+      "text": "menimbang bahwa yang dimaksud dengan unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 239,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 168
+    },
+    {
+      "id": "p240",
+      "text": "bahwa pada hari jumat tanggal 20 januari 2017 sekitar pukul 12 30 wib bertempat di masjid baiturrahman desa jati rt 03 rw 01 kec kab sidoarjo setelah selesai sholat hari jumat terdakwa melihat kotak amal yang disimpan di teras masjid dalam keadaan terbuka dan tidak terkunci pada saat itu suasana sepi sehingga timbul niat terdakwa untukmengambil uang di dalam kotak amal dan kemudian uang itu dimasukkan ke dalam saku baju yang dipakainya namun saat terdakwa memasukkan uang ke dalam saku bajunya perbuatan terdakwa tersebut diketahui takmir masjid baiturrahman dan akhirnya para takmir tersebt menggeledah baju terdakwa dan ditemukan uang tnai sebesar rp 508 000 lima ratus delapan ribu rupiah",
+      "line": 240,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 695
+    },
+    {
+      "id": "p241",
+      "text": "dengan demikian unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 241,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 163
+    }
+  ],
+  "context": [],
+  "selection": {
+    "method": "manual_review",
+    "start_line": 235,
+    "end_line": 241,
+    "notes": [
+      "Complete combined Ad 2 taking, ownership, and unlawful-intention discussion.",
+      "The existing Ad 2 selection already covers all targeted substantive elements; preserve its combined structure.",
+      "The definition-like line 239 is incomplete in the normalized source; preserve it without completing the text.",
+      "Structured development copy: original selected passages/context and coordinates retained; article/element membership added manually from inspected XML headings.",
+      "v0.13 development copy includes the inspected first-element reasoning.",
+      "Original substantive selections are retained after the added first element."
+    ]
+  },
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 362 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "passage_ids": [
+        "p235_identity",
+        "p236_identity",
+        "p237_identity",
+        "p238",
+        "p239",
+        "p240",
+        "p241"
+      ],
+      "context_ids": [],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "unsur 1 barang siapa",
+          "passage_ids": [
+            "p235_identity",
+            "p236_identity",
+            "p237_identity"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+          "passage_ids": [
+            "p238",
+            "p239",
+            "p240",
+            "p241"
+          ]
+        }
+      ]
+    }
+  ],
+  "scope_preparation": {
+    "method": "manual_source_inspection",
+    "archived_packet": "deprecated/data/packets/sidoarjo_substantive.json",
+    "article_basis": "Archived normalized XML charge introduction; selected substantive discussions unchanged.",
+    "limitations": "Development input metadata only; not independent gold or a full-judgment selection."
+  }
+}
