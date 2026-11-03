@@ -1,9 +1,11 @@
 # Semantic evaluation design: judicial NL to SR
 
-**Status:** Working high-level design, 3 November 2026. This document records the
-current evaluation direction. It is not an executable prompt, implemented evaluator,
-validated metric, or authorization for model calls. Discussion and later evidence
-will refine the design.
+**Status:** Working design with reconstruction-judge prompt preparation v0.1,
+3 November 2026. A versioned template and compiler now exist; judge execution,
+response parsing, and score aggregation are not connected. Direct SR judging remains
+a draft. No evaluator is qualified and no metric is validated by this increment.
+The agreed early scoring baseline is binary pass/fail for each dimension, with
+uncertainty recorded separately from the binary decisions.
 
 ## 1. Objective and terminology
 
@@ -50,7 +52,12 @@ unsupported location, or omit a stated reason while expressing only supported
 content. One alteration can affect both dimensions; their error counts must not be
 added as though they were independent mistakes.
 
-### Proposed verdicts
+### Agreed early baseline: binary decisions per dimension
+
+For each selected source/candidate pair, assess completeness and support separately
+using pass/fail. There is no partial-credit or model-estimated percentage score for
+an individual input. `uncertain` is an explicit abstention when a relevant
+interpretation cannot be resolved, not an intermediate quality grade.
 
 | Verdict | Completeness | Support |
 | --- | --- | --- |
@@ -61,6 +68,11 @@ added as though they were independent mistakes.
 A definite failure remains a failure even if another part is uncertain. A pass is
 an automated assessment, not proof of equivalence. Uncertainty should be explained;
 it is not an invented source fact or a transport/parsing failure.
+
+This is a strict criterion: one definite omission or alteration fails completeness;
+one definite unsupported or conflicting candidate meaning fails support. The judge
+must inspect the whole comparison, rather than accepting an input after checking
+only a few easy statements.
 
 ## 3. Two evaluation approaches
 
@@ -140,15 +152,22 @@ The judge can inspect individual assertions within that call. This does not requ
 a separate annotation pipeline or a canonical gold SR for every input. Detailed
 meaning-unit counts and partial-credit scores are deferred rather than assumed.
 
-The exact evaluation unit remains open: a prepared packet, a complete unsur
-discussion, or another justified scope. A source line is not automatically a
-complete sentence or independent meaning. Whatever unit is chosen must retain the
-context needed for shared identities and cross-section references.
+The agreed early unit is the complete selected reasoning in one prepared packet,
+retaining article/unsur organization and shared references. Give one verdict per
+dimension for that full input, with findings located in its content. A source line
+is not automatically a complete sentence or independent meaning. Per-unsur scoring
+and graph slicing are not prerequisites for the early baseline.
 
 Source passages and permitted context must be distinguished. Context can resolve a
 reference without becoming extra target content. Missing input context must not
 silently become a translator error. Preserve unresolved ambiguity and literal
 `_unk_` content; do not fill unknowns with guessed facts.
+
+The initial compiler accepts only original `source_text` and reconstructed
+`candidate_text`; no separate external context is injected. The caller supplies the
+whole selected text and headings unchanged. Packet projection and any additional
+interpretation-context policy belong to the later execution design. Do not evaluate
+against translator-rewritten text or silently read the rest of a judgment.
 
 ### General instruction outline
 
@@ -168,24 +187,34 @@ Return pass, fail, or uncertain for each dimension.
 Report discrepancies with exact evidence and a concise explanation.
 ```
 
-## 5. Findings and proposed response shape
+## 5. Findings and response contract v0.1
 
-| Finding type | Operational meaning |
-| --- | --- |
-| `missing` | An explicit source meaning has no corresponding expression in the candidate. |
-| `altered` | A corresponding expression changes an argument, relation, attachment, attribution, qualification, or other meaning. |
-| `unsupported` | The candidate expresses something the source does not establish. |
-| `contradicted` | The candidate conflicts with an explicitly incompatible source meaning under matching scope. |
+The judge reports discrepancies without mandatory error-type categories. It does
+not have to decide whether to label a discrepancy missing, altered, unsupported,
+or contradictory before making a verdict. The evidence and explanation communicate
+what happened; later analysis can optionally categorize those findings.
 
-Unsupported does not necessarily mean false. An intention to sell does not establish
-a completed sale, but does not by itself establish that no sale ever happened.
-An explicit non-sale status at arrest can conflict with a candidate sale before
-that same arrest.
+For example, intention does not establish completion, but also does not establish
+that a sale never happened. Explain that difference instead of forcing a taxonomy.
+Both dimensions failing does not imply one alteration: they can fail because of
+independent omissions and additions.
 
 Findings explain the verdicts; they are not an exhaustive list of all correctly
 preserved meanings. A single discrepancy can explain failures in both dimensions.
-The exact JSON schema, evidence addressing, and handling of uncertain findings
-remain implementation decisions.
+Their number is not a denominator for measuring the proportion of meaning retained.
+The response should associate each finding with its affected dimension or
+dimensions, so a definite omission cannot coexist with a completeness pass. Code
+can check that consistency and the evidence addresses; the LLM remains responsible
+for the semantic interpretation.
+The reconstruction template specifies five root fields: `completeness`, `support`,
+`reasons`, `findings`, and `uncertainties`. `reasons` gives a brief justification for
+each dimension, including passing decisions. Each finding/uncertainty has `affects`,
+`source_evidence`, `candidate_evidence`, and `explanation`. Evidence fields are lists
+of exact quotes from the respective input strings; use `[]` where an expression is
+absent. A definite finding supports every failed dimension. An uncertainty entry
+explains every abstaining dimension; local uncertainty may remain alongside a
+definite failure elsewhere. No overall score, confidence percentage, or partial
+credit is requested. Response validation is not implemented yet.
 
 ### Worked reconstruction example
 
@@ -207,20 +236,25 @@ With the quoted source as the evidence boundary, the intended response is:
 {
   "completeness": "fail",
   "support": "fail",
+  "reasons": {
+    "completeness": "Dasar penangkapan berupa laporan saksi tidak dipertahankan.",
+    "support": "Rekonstruksi menambahkan lokasi penangkapan yang tidak disebutkan."
+  },
   "findings": [
     {
-      "type": "missing",
-      "source_evidence": "berdasarkan laporan saksi moh samsud",
-      "candidate_evidence": null,
-      "explanation": "The witness's report as the stated basis for arrest is omitted."
+      "affects": ["completeness"],
+      "source_evidence": ["berdasarkan laporan saksi moh samsud"],
+      "candidate_evidence": [],
+      "explanation": "Laporan saksi sebagai dasar penangkapan tidak dinyatakan dalam rekonstruksi."
     },
     {
-      "type": "unsupported",
-      "source_evidence": null,
-      "candidate_evidence": "di rumahnya",
-      "explanation": "The selected source does not establish the arrest location."
+      "affects": ["support"],
+      "source_evidence": [],
+      "candidate_evidence": ["di rumahnya"],
+      "explanation": "Teks sumber yang dipilih tidak menetapkan lokasi penangkapan."
     }
-  ]
+  ],
+  "uncertainties": []
 }
 ```
 
@@ -237,21 +271,51 @@ In direct SR evaluation, the judge would inspect the represented report/arrest
 connection and any arrest-location statements, citing their actual IDs. Absence
 must be assessed across relevant connected records, not inferred from one triple.
 
-## 6. What the baseline can quantify
+## 6. From binary verdicts to quantitative results
 
-Candidate measures are completeness pass rate, support pass rate, and overall
-equivalence pass rate. Overall equivalence requires both dimensions to pass;
-a definite failure in either prevents overall acceptance.
+The early quantitative measures aggregate categorical decisions: completeness
+pass rate, support pass rate, and overall equivalence pass rate. Overall
+equivalence requires both dimensions to pass; a definite failure in either makes
+the overall result fail. With no definite failure, unresolved uncertainty prevents
+overall acceptance.
+
+For illustration, suppose ten selected inputs all receive valid judge responses:
+
+| Completeness | Support | Number of inputs |
+| --- | --- | ---: |
+| pass | pass | 5 |
+| pass | fail | 1 |
+| fail | pass | 3 |
+| uncertain | uncertain | 1 |
+
+The confirmed pass rates over these ten inputs are:
+
+| Measure | Calculation | Result |
+| --- | --- | ---: |
+| Completeness pass rate | completeness passes / evaluated inputs = 6 / 10 | 60% |
+| Support pass rate | support passes / evaluated inputs = 8 / 10 | 80% |
+| Overall equivalence pass rate | both dimensions pass / evaluated inputs = 5 / 10 | 50% |
+| Uncertain rate, for each dimension in this example | uncertain verdicts / evaluated inputs = 1 / 10 | 10% |
+
+This table is hypothetical, not an experimental result. An uncertain item receives
+no confirmed pass credit but remains distinguishable from a definite failure.
 
 These rates describe the fraction of evaluated inputs meeting the criterion. They
 do **not** mean that a particular percentage of all semantic content was preserved
-inside each input. A discrepancy list alone is not a denominator for that claim.
+inside each input. Thus, "60% of inputs passed completeness" is justified by the
+example; "60% of the source information survived" is not.
 
 Report uncertain verdicts and technical evaluation failures separately. Judge
 parsing failures are not semantic decisions; missing translator outputs cannot
 silently disappear from the experiment denominator. Exact denominator policy,
 aggregation over unsur/judgment, and confidence intervals remain open. Unevaluated
 and failed inputs must remain visible alongside scored candidates.
+
+Strict binary scoring cannot distinguish a small omission from a major omission
+through the verdict alone; findings provide that diagnosis. Longer inputs also
+have more opportunities to fail. Compare systems on the same selected inputs and
+scope, retain length/scope information, and qualify the evaluator before treating
+its pass rates as reliable translation-quality estimates.
 
 Structural completion, resource usage, and semantic verdicts provide different
 evidence. Do not merge them into an unexplained composite quality score. If finer
@@ -314,20 +378,44 @@ judicial representation or its evaluator.
 | Lee, Y., et al. (2025). _CheckEval: A reliable LLM-as-a-Judge framework for evaluating text generation using checklists_. EMNLP 2025, pp. 15771–15798. [Paper](https://aclanthology.org/2025.emnlp-main.796/), [code](https://github.com/yukyunglee/CheckEval). | Uses decomposed binary questions instead of only broad subjective ratings. | Motivates explicit criteria, not a requirement for a separate exhaustive checklist for every judicial passage. |
 | Chen, D., Wang, X., Ren, S., Ma, Q., Zhao, P., and Liu, A. (2026). _GBV-SQL: Guided Generation and SQL2Text Back-Translation Validation for Multi-Agent Text2SQL_. ACL 2026, pp. 18391–18406. [Paper](https://aclanthology.org/2026.acl-long.837/). | Uses SQL-to-text back-translation to assess alignment with an original question. | A reconstruction analogue; SQL semantics and its benchmark results do not establish fidelity for this SR or our verbalizer. |
 
-## 9. Open decisions before implementation
+## 9. Prompt mechanism now present
 
-The next discussion should turn this baseline into an exact protocol: evaluation
-unit and permitted context, prompt and SR interpretation instructions, response and
-evidence schema, uncertainty and failure policy, and aggregation. Model selection,
-generation settings, evaluator/verbalizer qualification, held-out sampling, and
-cost must then be specified before a final comparative experiment.
+| File under `spo_legal/evaluation/` | Responsibility |
+| --- | --- |
+| `prompt_templates/reconstruction_judge.md` | Source/NL̂ rubric, binary verdict rules, equivalence boundaries, evidence and JSON response instructions. Version 0.1. |
+| `prompts.py` | `compile_reconstruction_judge(source_text=..., candidate_text=...)` returns the existing shared `CompiledPrompt`, including version and resource/input hashes. |
+| `prompt_templates/sr_judge.draft.md` | Direct SR rubric and current graph interpretation notes; explicitly unfinished and not selected by the compiler. |
+
+This uses the same Markdown-resource and system/user separation as reconstruction
+and translation. The compiler is provider-neutral and performs no model calls or
+artifact writes. It imports no translator, packet projector, or model adapter.
+The source must be a nonblank string; the candidate must be a string and may be
+empty so a missing reconstruction cannot escape evaluation. Neither text is
+stripped or rewritten. An empty candidate can pass support vacuously while failing
+completeness; it cannot receive overall acceptance.
+
+The payload contains only the two supplied text fields. A caller can later pass
+the compiled instructions/payload to the shared model layer and preserve prompt
+metadata through the execution recorder. That connection, native response schema,
+parser, evidence checks, aggregation, CLI/configuration, and generation policy
+remain unimplemented. The direct SR draft has no compiler or execution route.
+Only source inspection accompanied this increment: no tests, compilation, prompt
+execution, fixture calls, or model runs were performed.
+
+## 10. Open decisions before execution
+
+Next specify original-source projection from a prepared packet and alignment with
+the actual reconstruction, response validation and evidence handling, operational
+uncertainty/failure policy, and aggregation details around the agreed binary
+baseline. Model selection, generation settings, evaluator/verbalizer qualification,
+held-out sampling, and cost must be specified before a final comparative experiment.
 
 It remains open whether reconstruction is the main automated route with direct
 audits, whether both run on all evaluation inputs, and whether finer scores are
 worth their complexity. Any combination of approaches needs evidence; agreement
 or averaging is not automatically more accurate.
 
-This document adds no runtime evaluator, changes no translation/SR contract, and
+This increment adds prompt preparation, changes no translation/SR contract, and
 records no new model-run results. The next implementation discussion should start
 from the source/candidate/verdict flow above rather than reinstate a mandatory
 per-example checklist workflow.
