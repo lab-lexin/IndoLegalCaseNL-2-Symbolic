@@ -77,10 +77,13 @@ def execute(
     connection_file: Path | None = None,
     generation_controls: dict[str, Any] | None = None,
     stage_generation_controls: dict[str, dict[str, Any]] | None = None,
+    judge_configuration=None,
 ) -> RunResult:
     """Process one packet/core, optionally stopping at SR, and retain each boundary."""
     if verbalize_only and translation_only:
         raise InputError("incompatible_run_modes")
+    if judge_configuration is not None and (translation_only or verbalize_only):
+        raise InputError("evaluation_requires_source_and_reconstruction")
     validate_request_timeout(
         request_timeout, maximum=86400 if provider in {"chat_endpoint", "openrouter"} else 120
     )
@@ -181,6 +184,7 @@ def execute(
         "reconstruction_outcome": "not_requested"
         if translation_only
         else "not_started",
+        "evaluation": {"status": "not_run" if judge_configuration is not None else "not_requested"},
         "validation": {
             "initial_valid": None,
             "correction_attempted": False,
@@ -286,7 +290,12 @@ def execute(
         )
         recorder.save()
         if not translation_only:
-            reconstruct(representation, recorder=recorder, calls=calls)
+            reconstruction = reconstruct(representation, recorder=recorder, calls=calls)
+            if judge_configuration is not None:
+                from .evaluation import judge_pair, original_source_text
+
+                judge_pair(original_source_text(packet), reconstruction,
+                           judge=judge_configuration, recorder=recorder)
         metadata["status"] = (
             "completed_fixture" if provider == "fixture" else "completed"
         )
@@ -296,6 +305,8 @@ def execute(
         metadata["status"] = "interrupted"
         metadata["finished_at"] = datetime.now(timezone.utc).isoformat()
         metadata["failure"] = {"category": "interrupted"}
+        if judge_configuration is not None and metadata["evaluation"]["status"] == "not_run":
+            metadata["evaluation"] = {"status": "skipped", "reason": "preceding_stage_interrupted"}
         metadata["usage"] = summarize_usage(metadata["stages"])
         for stage in metadata.get("translation_stage_statuses", {}):
             if metadata["translation_stage_statuses"][stage] == "running":
@@ -326,6 +337,8 @@ def execute(
                 "exception_type": type(exc).__name__,
             }
         metadata["status"] = "failed"
+        if judge_configuration is not None and metadata["evaluation"]["status"] == "not_run":
+            metadata["evaluation"] = {"status": "skipped", "reason": "preceding_stage_failed"}
         for stage in metadata.get("translation_stage_statuses", {}):
             if metadata["translation_stage_statuses"][stage] == "running":
                 metadata["translation_stage_statuses"][stage] = "failed"

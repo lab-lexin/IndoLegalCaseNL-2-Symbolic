@@ -76,6 +76,7 @@ def execute_batch(
     model_runtime: ModelRuntime | None = None,
     experiment_record: dict[str, Any] | None = None,
     concurrency: int = 1,
+    judge_configuration=None,
 ) -> BatchResult:
     """Run a checked selection without CLI parsing or implicit console output.
 
@@ -85,6 +86,10 @@ def execute_batch(
     started = monotonic()
     project_root = PROJECT_ROOT if project_root is None else project_root
     validate_concurrency(concurrency)
+    if judge_configuration is not None and translation_only:
+        raise InputError("reconstruction_required_for_evaluation")
+    if concurrency > 1 and judge_configuration is not None and judge_configuration.runtime.provider != "chat_endpoint":
+        raise InputError("concurrent_cases_require_chat_endpoint_judge")
     if concurrency > 1 and provider != "chat_endpoint":
         raise InputError("concurrent_cases_require_chat_endpoint")
     system = get_translation_system(translation_system)
@@ -223,6 +228,18 @@ def execute_batch(
     write_json(output / "summary.json", summary)
 
     order = {identifier: index for index, identifier in enumerate(packet_ids)}
+    evaluation_rows = [{"evaluation_id": key, "status": "not_run"} for key in packet_ids]
+
+    def save_evaluations():
+        if judge_configuration is not None:
+            from ..evaluation.aggregation import save_evaluation_reports
+
+            save_evaluation_reports(output, evaluation_rows, protocol=judge_configuration.record)
+            summary["evaluation_summary"] = "evaluation_summary.json"
+            summary["evaluation_cases"] = "evaluation_cases.csv"
+
+    save_evaluations()
+    write_json(output / "summary.json", summary)
 
     def run_entry(entry):
         return execute(
@@ -240,6 +257,7 @@ def execute_batch(
             translation_only=translation_only,
             connection_file=None if runtime is not None else connection_file,
             model_runtime=runtime,
+            judge_configuration=judge_configuration,
             generation_controls=generation_controls,
             stage_generation_controls=stage_generation_controls,
             request_timeout=request_timeout,
@@ -255,6 +273,13 @@ def execute_batch(
 
     def finish_entry(entry, result):
         run = read_json(result.output_dir / "run.json")
+        if judge_configuration is not None:
+            from .evaluation import evaluation_row
+
+            evaluation_rows[order[entry["packet_id"]]] = evaluation_row(
+                entry["packet_id"], run, run_path=result.output_dir.relative_to(output).as_posix()
+            )
+            save_evaluations()
         row = {
             "packet_id": entry["packet_id"],
             "case_label": entry.get("case_label")
@@ -298,6 +323,12 @@ def execute_batch(
         write_json(output / "summary.json", summary)
 
     def failed_worker(entry, error):
+        if judge_configuration is not None:
+            evaluation_rows[order[entry["packet_id"]]] = {
+                "evaluation_id": entry["packet_id"], "status": "failed",
+                "failure_category": "case_worker_failed",
+            }
+            save_evaluations()
         # Keep unexpected worker failures auditable without leaking exception text.
         saved = list((case_root / entry["packet_id"]).glob("*/run.json"))
         run = read_json(saved[0]) if len(saved) == 1 else {}
@@ -344,6 +375,14 @@ def execute_batch(
                 saved = list((case_root / entry["packet_id"]).glob("*/run.json"))
                 if len(saved) == 1:
                     interrupted = read_json(saved[0])
+                    if judge_configuration is not None:
+                        from .evaluation import evaluation_row
+
+                        evaluation_rows[order[entry["packet_id"]]] = evaluation_row(
+                            entry["packet_id"], interrupted,
+                            run_path=saved[0].parent.relative_to(output).as_posix(),
+                        )
+                        save_evaluations()
                     summary["interrupted_case"] = {
                         "packet_id": entry["packet_id"],
                         "run_path": saved[0].parent.relative_to(output).as_posix(),

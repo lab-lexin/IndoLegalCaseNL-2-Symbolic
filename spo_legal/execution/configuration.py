@@ -109,7 +109,7 @@ def resolve_experiment(
             "translation",
             "model",
         },
-        optional={"purpose", "reconstruction", "execution", "output_root"},
+        optional={"purpose", "reconstruction", "execution", "output_root", "evaluation"},
     )
     if type(config["format_version"]) is not int or config["format_version"] != 1:
         raise InputError("unsupported_experiment_config_version")
@@ -119,7 +119,7 @@ def resolve_experiment(
     ):
         raise InputError("invalid_experiment_id")
     purpose = _choice(
-        config.get("purpose", "development"), ("development", "silver_generation")
+        config.get("purpose", "development"), ("development", "silver_generation", "evaluation")
     )
     manifest = _path(config["manifest"], root)
     if not manifest.is_file():
@@ -279,11 +279,23 @@ def resolve_experiment(
         "translation_prompt_versions": system.prompt_versions,
         "semantic_evaluation": "not_requested",
     }
+    judge_options = {}
+    if "evaluation" in config:
+        if not reconstruction:
+            raise InputError("reconstruction_required_for_evaluation")
+        from .evaluation_configuration import resolve_judge
+
+        judge = resolve_judge(config["evaluation"], root=root, env_file=environment)
+        if concurrency > 1 and judge.runtime.provider != "chat_endpoint":
+            raise InputError("concurrent_cases_require_chat_endpoint_judge")
+        record["semantic_evaluation"] = judge.record
+        judge_options["judge_configuration"] = judge
     return ResolvedExperiment(
         output_dir=output,
         record=record,
         runtime=runtime,
         batch_options={
+            **judge_options,
             **settings,
             "concurrency": concurrency,
             "manifest_file": manifest,

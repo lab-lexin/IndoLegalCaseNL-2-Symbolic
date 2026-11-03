@@ -33,7 +33,8 @@ def write_json(path: Path, value: Any, *, allow_nan: bool = False) -> None:
 
 REVIEW = """# Manual comparison (pending)
 
-No semantic score has been assigned. Structural validity is not semantic fidelity.
+No human semantic review has been assigned. Structural validity is not semantic fidelity.
+Any automated judgment is retained separately under 06_evaluation/.
 Fixture stages use supplied data or deterministic notation; no model was called.
 
 Compare the packet (if present), representation, and reconstruction independently.

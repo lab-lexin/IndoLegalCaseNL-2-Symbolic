@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import re
 
-ARTIFACT_LAYOUT_VERSION = 4
+ARTIFACT_LAYOUT_VERSION = 5
 
 
 def stage_directory(stage: str) -> str:
@@ -22,6 +22,7 @@ def stage_directory(stage: str) -> str:
         "translation_assembly": "02_translation/06_assembly",
         "verbalizer": "04_verbalization",
         "final": "05_final",
+        "evaluation_reconstruction": "06_evaluation/reconstruction",
     }
     if stage in fixed:
         return fixed[stage]

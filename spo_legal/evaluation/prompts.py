@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from ..errors import InputError
 from ..prompts.common import CompiledPrompt, json_block, load_template
+from .schema import JUDGMENT_SCHEMA
 
 RECONSTRUCTION_JUDGE_PROMPT_VERSION = "0.1"
 RECONSTRUCTION_JUDGE_RESPONSE_CONTRACT = "reconstruction_judgment_v0.1"
@@ -37,4 +38,5 @@ def compile_reconstruction_judge(
         template_sha256=template_hash,
         style="zero-shot",
         response_contract=RECONSTRUCTION_JUDGE_RESPONSE_CONTRACT,
+        response_schema=JUDGMENT_SCHEMA,
     )

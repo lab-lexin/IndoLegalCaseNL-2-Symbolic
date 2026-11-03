@@ -13,6 +13,45 @@ from .contracts import DEFAULT_REQUEST_TIMEOUT, ModelRuntime
 MODEL_PROVIDERS = ("gemini", "chat_endpoint", "openrouter")
 
 
+class JudgeRuntime:
+    """Bind an independent model to the judge role using installed transports.
+
+    Legacy adapters dispatch their default completion through a translator slot.
+    This compatibility boundary maps that slot explicitly; callers and recorded
+    metadata see only the judge role, never the translation experiment's model.
+    """
+
+    def __init__(self, backend: ModelRuntime):
+        self.backend = backend
+        self.provider = backend.provider
+
+    @property
+    def request_policy(self) -> dict:
+        return {**self.backend.request_policy, "model_role": "judge"}
+
+    @property
+    def requested_models(self) -> dict:
+        return {"judge": self.backend.requested_models.get("translator")}
+
+    def prepare(self, request):
+        return self.backend.prepare(request)
+
+    def configure(self) -> None:
+        self.backend.configure()
+
+    def complete(self, request, *, stage: str, artifact_dir: Path | None = None):
+        if stage != "evaluation_reconstruction":
+            raise InputError("unsupported_judge_stage")
+        return self.backend.complete(request, stage="translator", artifact_dir=artifact_dir)
+
+
+def create_judge_runtime(provider: str, *, model: str | None, **options) -> ModelRuntime:
+    """Construct a separate judge binding without credentials or generation calls."""
+    return JudgeRuntime(create_model_runtime(
+        provider, translator_model=model, verbalizer_enabled=False, **options
+    ))
+
+
 def create_model_runtime(
     provider: str,
     *,

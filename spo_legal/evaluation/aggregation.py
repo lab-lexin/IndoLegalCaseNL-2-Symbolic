@@ -1,0 +1,89 @@
+"""Deterministic evaluation counts and reports, independent of model execution."""
+
+from __future__ import annotations
+
+import csv
+import io
+import json
+import os
+from pathlib import Path
+from uuid import uuid4
+
+from ..errors import InputError
+from ..execution.recording import write_json
+from ..execution.usage import combine_usage
+from .schema import overall_verdict
+
+
+def aggregate_evaluations(rows: list[dict]) -> dict:
+    """One row per selected pair, including failures and unstarted dependencies."""
+    identifiers = [row["evaluation_id"] for row in rows]
+    if len(set(identifiers)) != len(identifiers):
+        raise InputError("duplicate_evaluation_id")
+    statuses = {name: 0 for name in ("completed", "failed", "skipped", "not_run", "running")}
+    counts = {name: {v: 0 for v in ("pass", "fail", "uncertain")}
+              for name in ("completeness", "support", "overall")}
+    usages = []
+    for row in rows:
+        status = row["status"]
+        if status not in statuses:
+            raise InputError("invalid_evaluation_status")
+        statuses[status] += 1
+        if row.get("usage") is not None:
+            usages.append(row["usage"])
+        if status == "completed":
+            for dimension in counts:
+                verdict = row.get(dimension)
+                if not isinstance(verdict, str) or verdict not in counts[dimension]:
+                    raise InputError("invalid_aggregate_verdict")
+                counts[dimension][verdict] += 1
+            if row["overall"] != overall_verdict(row):
+                raise InputError("inconsistent_aggregate_verdict")
+
+    def rate(numerator: int, denominator: int) -> dict:
+        return {"numerator": numerator, "denominator": denominator,
+                "rate": numerator / denominator if denominator else None}
+
+    valid = statuses["completed"]
+    return {
+        "selected": len(rows), "execution_counts": statuses, "verdict_counts": counts,
+        "coverage": rate(valid, len(rows)),
+        "pass_rates": {name: rate(values["pass"], valid) for name, values in counts.items()},
+        "uncertain_rates": {name: rate(values["uncertain"], valid) for name, values in counts.items()},
+        "selected_input_acceptance": rate(counts["overall"]["pass"], len(rows)),
+        "usage": combine_usage(usages),
+        "interpretation_verified": False,
+    }
+
+
+def save_evaluation_reports(directory: Path, rows: list[dict], *, protocol: dict) -> dict:
+    """Regenerate reports from ordered case rows within one frozen protocol."""
+    if any(row["status"] == "completed"
+           and row.get("protocol_sha256") != protocol["protocol_sha256"] for row in rows):
+        raise InputError("mixed_evaluation_protocols")
+    summary = {"protocol": protocol, **aggregate_evaluations(rows)}
+    write_json(directory / "evaluation_records.json", {"protocol": protocol, "cases": rows})
+    write_json(directory / "evaluation_summary.json", summary)
+    fields = ["evaluation_id", "status", "completeness", "support", "overall",
+              "failure_category", "run_path", "source_sha256", "candidate_sha256", "protocol_sha256"]
+    output = io.StringIO(newline="")
+    writer = csv.DictWriter(output, fieldnames=fields, extrasaction="ignore")
+    writer.writeheader()
+    writer.writerows(rows)
+    path = directory / "evaluation_cases.csv"
+    temporary = path.with_name(path.name + "." + uuid4().hex + ".tmp")
+    try:
+        temporary.write_text(output.getvalue(), encoding="utf-8", newline="")
+        os.replace(temporary, path)
+    finally:
+        temporary.unlink(missing_ok=True)
+    return summary
+
+
+def reaggregate_evaluation(directory: Path) -> dict:
+    """Rebuild summaries from retained records without any model calls."""
+    try:
+        record = json.loads((directory / "evaluation_records.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError, UnicodeError):
+        raise InputError("evaluation_records_unavailable") from None
+    return save_evaluation_reports(directory, record["cases"], protocol=record["protocol"])

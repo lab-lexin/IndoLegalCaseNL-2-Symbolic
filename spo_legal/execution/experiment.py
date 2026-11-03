@@ -22,6 +22,15 @@ def execute_experiment(
     progress: Callable[[dict[str, Any]], None] | None = None,
 ) -> BatchResult:
     """Resolve settings once and reuse batch/case execution and artifact recording."""
+    from ..representation.schema import read_json
+
+    config = read_json((project_root / config_file).resolve())
+    if isinstance(config, dict) and config.get("operation") == "evaluate":
+        from .evaluation import execute_evaluation_experiment
+
+        return execute_evaluation_experiment(
+            config_file, project_root=project_root, env_file=env_file, progress=progress
+        )
     experiment = resolve_experiment(
         config_file, project_root=project_root, env_file=env_file
     )

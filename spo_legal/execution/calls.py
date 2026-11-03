@@ -106,7 +106,8 @@ class RecordedCalls:
             if self.runtime is None or request is None:
                 raise InputError("missing_model_runtime")
             self.runtime.configure()
-            self.recorder.metadata["requested_models"] = self.runtime.requested_models
+            model_key = "evaluation_models" if stage == "evaluation_reconstruction" else "requested_models"
+            self.recorder.metadata[model_key] = self.runtime.requested_models
             self.recorder.save()
             result = self.runtime.complete(
                 request,

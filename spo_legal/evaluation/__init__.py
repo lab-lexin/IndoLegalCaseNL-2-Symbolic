@@ -1,1 +1,1 @@
-"""Semantic-judgment prompt preparation; model execution is not connected yet."""
+"""Reconstruction judging, response checks and deterministic aggregate reports."""

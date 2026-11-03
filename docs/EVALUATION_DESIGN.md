@@ -1,9 +1,10 @@
 # Semantic evaluation design: judicial NL to SR
 
-**Status:** Working design with reconstruction-judge prompt preparation v0.1,
-3 November 2026. A versioned template and compiler now exist; judge execution,
-response parsing, and score aggregation are not connected. Direct SR judging remains
-a draft. No evaluator is qualified and no metric is validated by this increment.
+**Status:** Working design with reconstruction evaluation implementation v0.1,
+3 November 2026. Prompt compilation, recorded calls, response/evidence checks,
+standalone/integrated execution and aggregation are connected in source. This
+increment has not been executed or tested. Direct SR judging remains a draft.
+No evaluator is qualified and no metric is validated by this increment.
 The agreed early scoring baseline is binary pass/fail for each dimension, with
 uncertainty recorded separately from the binary decisions.
 
@@ -165,8 +166,9 @@ silently become a translator error. Preserve unresolved ambiguity and literal
 
 The initial compiler accepts only original `source_text` and reconstructed
 `candidate_text`; no separate external context is injected. The caller supplies the
-whole selected text and headings unchanged. Packet projection and any additional
-interpretation-context policy belong to the later execution design. Do not evaluate
+whole selected text and headings unchanged. Integrated execution joins original
+target passage text in order, retaining source headings already within it. Any additional
+interpretation-context policy belongs to later design. Do not evaluate
 against translator-rewritten text or silently read the rest of a judgment.
 
 ### General instruction outline
@@ -214,7 +216,8 @@ of exact quotes from the respective input strings; use `[]` where an expression 
 absent. A definite finding supports every failed dimension. An uncertainty entry
 explains every abstaining dimension; local uncertainty may remain alongside a
 definite failure elsewhere. No overall score, confidence percentage, or partial
-credit is requested. Response validation is not implemented yet.
+credit is requested. Local response validation now checks these constraints and
+exact quotation presence; it does not verify semantic interpretations.
 
 ### Worked reconstruction example
 
@@ -307,9 +310,11 @@ example; "60% of the source information survived" is not.
 
 Report uncertain verdicts and technical evaluation failures separately. Judge
 parsing failures are not semantic decisions; missing translator outputs cannot
-silently disappear from the experiment denominator. Exact denominator policy,
-aggregation over unsur/judgment, and confidence intervals remain open. Unevaluated
-and failed inputs must remain visible alongside scored candidates.
+silently disappear from experiment reports. The implementation reports semantic
+pass rates over completed valid judgments, including uncertainty in that denominator,
+and separately reports coverage and overall acceptance over all selected inputs.
+Confidence intervals remain future work. Unevaluated and failed inputs stay visible
+alongside scored candidates. See [EVALUATION_EXECUTION.md](EVALUATION_EXECUTION.md).
 
 Strict binary scoring cannot distinguish a small omission from a major omission
 through the verdict alone; findings provide that diagnosis. Longer inputs also
@@ -385,6 +390,9 @@ judicial representation or its evaluator.
 | `prompt_templates/reconstruction_judge.md` | Source/NL̂ rubric, binary verdict rules, equivalence boundaries, evidence and JSON response instructions. Version 0.1. |
 | `prompts.py` | `compile_reconstruction_judge(source_text=..., candidate_text=...)` returns the existing shared `CompiledPrompt`, including version and resource/input hashes. |
 | `prompt_templates/sr_judge.draft.md` | Direct SR rubric and current graph interpretation notes; explicitly unfinished and not selected by the compiler. |
+| `schema.py` | Native response schema, strict parsing, evidence/consistency validation, and derived overall verdict. |
+| `procedure.py` | One reusable recorded reconstruction-judge call and accepted judgment persistence. |
+| `aggregation.py` | Pure counts/rates, JSON/CSV reports, and code-only reaggregation. |
 
 This uses the same Markdown-resource and system/user separation as reconstruction
 and translation. The compiler is provider-neutral and performs no model calls or
@@ -394,28 +402,28 @@ empty so a missing reconstruction cannot escape evaluation. Neither text is
 stripped or rewritten. An empty candidate can pass support vacuously while failing
 completeness; it cannot receive overall acceptance.
 
-The payload contains only the two supplied text fields. A caller can later pass
-the compiled instructions/payload to the shared model layer and preserve prompt
-metadata through the execution recorder. That connection, native response schema,
-parser, evidence checks, aggregation, CLI/configuration, and generation policy
-remain unimplemented. The direct SR draft has no compiler or execution route.
+The payload contains only the two supplied text fields. The evaluation procedure
+passes the compiled prompt to shared recorded calls with its own configured judge
+runtime. Execution chooses standalone saved pairs or integrated evaluation after
+reconstruction. A native response schema and local validator reject malformed or
+inconsistent reports without semantic correction. The direct SR draft has no compiler
+or execution route. [EVALUATION_EXECUTION.md](EVALUATION_EXECUTION.md) documents configuration,
+input provenance, recording, failure policy and aggregation.
 Only source inspection accompanied this increment: no tests, compilation, prompt
 execution, fixture calls, or model runs were performed.
 
-## 10. Open decisions before execution
+## 10. Qualification and remaining experiment decisions
 
-Next specify original-source projection from a prepared packet and alignment with
-the actual reconstruction, response validation and evidence handling, operational
-uncertainty/failure policy, and aggregation details around the agreed binary
-baseline. Model selection, generation settings, evaluator/verbalizer qualification,
-held-out sampling, and cost must be specified before a final comparative experiment.
+Before a final comparative experiment, qualify the evaluator and verbalizer and
+freeze source/candidate pairing, model/settings, held-out sampling and cost policy.
+Explicitly authorize live verification of the source-inspected implementation.
 
 It remains open whether reconstruction is the main automated route with direct
 audits, whether both run on all evaluation inputs, and whether finer scores are
 worth their complexity. Any combination of approaches needs evidence; agreement
 or averaging is not automatically more accurate.
 
-This increment adds prompt preparation, changes no translation/SR contract, and
+This increment adds evaluation execution, changes no translation/SR contract, and
 records no new model-run results. The next implementation discussion should start
 from the source/candidate/verdict flow above rather than reinstate a mandatory
 per-example checklist workflow.
