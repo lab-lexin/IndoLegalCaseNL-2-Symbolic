@@ -1,6 +1,21 @@
 # Research plan: faithful judicial-text translation
 
-Current implementation checkpoint (3 November): staged v0.13 implements five separate
+Current implementation checkpoint: staged v0.15 retains five calls, with immutable
+division descriptions and property-tree unpacking of their source. Dictionaries are
+flat; optional notes replace compulsory node labels/child quotations. New intermediate
+names are pending until encoding completes and validates all final declarations.
+Diagnostics identify paths/records and retain failed graph candidates. Five fictional
+chains are aligned. No tests, fixture/prompt execution or model calls accompanied
+the implementation; the new non-reasoning config is prepared only.
+
+Previous implementation checkpoint (3 November): staged v0.14 keeps five separate calls
+but replaces verbose unpacking with compact semantic trees and a separate source trace.
+Division names simpler activities/states/relationships; encoding remains model-based,
+with code declaring explicitly marked values. Identity grouping/deduplication remains
+deferred. The new non-reasoning config is prepared, not executed. No tests or model
+calls accompanied this change. See the [current contract](TRANSLATION_PIPELINE_REALIZATION.md#current-five-step-pipeline).
+
+Previous implementation checkpoint (3 November): staged v0.13 implements five separate
 calls: entity inventory, references, description division, recursive unpacking and SPO
 encoding, followed by code-only assembly. Selected reasoning includes unsur 1; external
 context is excluded. Ambiguity stays explicit. The development config and six versioned

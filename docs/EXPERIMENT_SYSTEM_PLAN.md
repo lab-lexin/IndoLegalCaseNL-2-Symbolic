@@ -3,12 +3,15 @@
 This document records the system design as each part is discussed and agreed.
 It is a planning document, not a description of fully implemented behavior.
 
-Translation checkpoint, 3 November: staged v0.13 has five separate calls: inventory,
-references, division, unpacking and SPO encoding; code assembles final SR v0.2. The
-Morph/non-reasoning two-case configuration is prepared but unexecuted. Versioned
+Translation checkpoint, 3 November: staged v0.15 keeps five separate calls: inventory,
+references, division, unpacking and SPO encoding; code assembles final SR v0.2.
+Division descriptions/source excerpts stay fixed. Unpacking builds recursive property
+trees with readable IDs, edges and optional notes; encoding completes declarations.
+The v0.15 Morph/non-reasoning two-case configuration is prepared but unexecuted.
+The older v0.13/v0.14 pilots remain historical evidence, not v0.15 results. Versioned
 development packets include unsur 1 in all six cases. See the
 [current handoffs](TRANSLATION_PIPELINE_REALIZATION.md#current-five-step-pipeline).
-No tests, compilation, fixture or model calls accompanied this implementation.
+No tests, compilation, fixture or model calls accompanied this v0.15 implementation.
 
 Previous checkpoint, 2 November: staged v0.9 had two semantic calls,
 reference resolution and nested decomposition already containing SPOs/groups. Code

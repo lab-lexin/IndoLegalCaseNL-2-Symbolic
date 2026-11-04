@@ -37,9 +37,7 @@ def assemble_graph(output: dict, resolved: dict, inspection: dict) -> tuple[dict
     Full core validity is reported here and remains enforced by the shared run
     controller, retaining its existing explicitly enabled final-reference repair path.
     """
-    labels = {
-        key: value["label"] for key, value in resolved["referents"].items()
-    }
+    labels = deepcopy(resolved["referents"])
     require(not resolved["referents"].keys() & output["new_objects"].keys(),
             "redeclared_referent")
     labels.update(deepcopy(output["new_objects"]))
@@ -64,7 +62,7 @@ def assemble_graph(output: dict, resolved: dict, inspection: dict) -> tuple[dict
             supported = [item["id"] for child in descendants
                          for container in ("statements", "groups") for item in child[container]]
             require(any(_has_unknown(member, labels, records, set()) for member in supported),
-                    "unknown_marker_unrepresented", identifier)
+                    "unknown_marker_unrepresented", "$.placements", unit_id=identifier)
     core = {"objects": labels, "sections": sections}
     mappings = {
         "unit_statements": deepcopy(inspection["unit_statements"]),

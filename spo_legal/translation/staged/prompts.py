@@ -70,15 +70,40 @@ def stage_input(stage: str, data: dict[str, Any]) -> str:
         return passage_document(data)
     result = (
         "## Entity inventory\n\n"
-        + json_block({key: value["label"] for key, value in data["referents"].items()})
+        + json_block(data["referents"])
         + "\n\n## Selected text\n\n" + passage_document(data)
         + "\n\n## Unresolved issues\n\n" + json_block(data.get("issues", []))
     )
-    if stage == "translation_unpacking":
-        result += "\n\n## Descriptions to unpack\n\n" + json_block(data["division"])
+    if stage in {"translation_unpacking", "translation_encoding"}:
+        descriptions = {"sections": [
+            {"id": section["id"], "descriptions": [
+                {key: unit[key] for key in ("id", "description", "source_fragments")}
+                for unit in section["units"]
+            ]}
+            for section in data["division"]["sections"]
+        ]}
+        result += "\n\n## Description roots and source trace\n\n" + json_block(descriptions)
     if stage == "translation_encoding":
         result += "\n\n## Structure to encode\n\n" + json_block(data["unpacking"])
+        result += "\n\n## Object declarations to resolve here\n\n" + json_block(data["pending_objects"])
     return result
+
+
+def stage_snapshot(stage: str, data: dict[str, Any]) -> dict[str, Any]:
+    """Save only a stage's structured inputs, not the accumulated runner state."""
+    snapshot = {
+        "passages": data["passages"],
+        "analyses": [{key: analysis[key] for key in (
+            "id", "articles", "charge", "passage_ids", "elements",
+        )} for analysis in data["analyses"]],
+    }
+    if stage != STAGES[0]:
+        snapshot.update(referents=data["referents"], issues=data.get("issues", []))
+    if stage in {"translation_unpacking", "translation_encoding"}:
+        snapshot["division"] = data["division"]
+    if stage == "translation_encoding":
+        snapshot.update(unpacking=data["unpacking"], pending_objects=data["pending_objects"])
+    return snapshot
 
 
 def compile_stage(
@@ -121,7 +146,7 @@ def compile_stage(
             identifier = example["id"]
             example_ids.append(identifier)
             canonical = json.dumps(
-                {"input": example_input, "output": output},
+                {"input": stage_snapshot(stage, example_input), "output": output},
                 ensure_ascii=False, sort_keys=True, allow_nan=False,
             )
             example_hashes.append((identifier, digest(canonical)))
@@ -143,6 +168,6 @@ def compile_stage(
         response_schema=SCHEMAS[stage](),
         response_contract=(
             f"staged_{stage.removeprefix('translation_')}"
-            + "_v10"
+            + "_v11"
         ),
     )

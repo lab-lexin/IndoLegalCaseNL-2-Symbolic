@@ -10,7 +10,193 @@ specification, a task queue, or an automatically loaded model prompt.
 
 <a id="current-five-step-pipeline"></a>
 
-## Current implementation: five separate tasks (v0.13)
+## Current implementation: source descriptions to property trees (v0.15)
+
+Five calls remain separate: entity inventory, reference resolution, division, unpacking
+and encoding. Division identifies manageable activities/states/relationships/propositions
+in the selected reasoning. Each fixed ID owns its description and exact source excerpts.
+Unpacking breaks down THAT SOURCE into properties, recursively unpacking embedded content.
+It neither replaces the division description nor has to complete the object registry.
+
+| Stage | Required output | Structural responsibility |
+| --- | --- | --- |
+| Inventory | entities: flat ID-to-label dictionary | Nonempty labels/readable IDs; no kind wrapper |
+| References | Complete resolved passages, optional issues | Passage IDs/order, line breaks and _unk_; deterministic diff, not semantic certification |
+| Division | Sections of descriptions with exact source_fragments | Fixed sections, continuous excerpts, ordered full partition; code assigns IDs |
+| Unpacking | trees keyed by fixed description IDs, optional issues | Node/edge shape and root membership; collect pending object names without requiring declarations |
+| Encoding | new_objects and SPO/group placements per description | Complete object declarations, valid graph references/groups/types, no content cycles |
+| Code assembly | Final candidate and mappings | Persist the checked SR v0.2 candidate; shared controller decides structural acceptance |
+
+### Minimal unpacking result
+
+```json
+{
+  "trees": {
+    "d_a1_u2_5": {
+      "id": "barang_sesuatu",
+      "edges": [["tidak perlu mempunyai", "harga_ekonomis"]]
+    }
+  }
+}
+```
+
+The matching division record already contains the unchanged description and exact source
+excerpt. id is a readable semantic name, not a mandatory label-plus-description record.
+Each node has id, edges and optional note when clarification is necessary. A node can
+contain further nodes, and/or target combinations, explicit value targets or unary null.
+There is no sources dictionary or duplicated source text per participant/child.
+
+New names such as barang_sesuatu and harga_ekonomis are allowed. inspection.json records
+them in pending_objects with their exact tree locations. A pending name is not accepted
+as a proven entity/meaning; it is an encoding task to resolve from the source. The initial
+entity inventory is deliberately incomplete. Existing inventory IDs retain their labels.
+
+Encoding declares additional objects it actually uses, for example:
+
+```json
+{
+  "new_objects": {
+    "barang_sesuatu": "barang sesuatu yang dibahas dalam uraian",
+    "harga_ekonomis": "harga ekonomis yang disebut dalam uraian"
+  },
+  "placements": [{
+    "unit_id": "d_a1_u2_5",
+    "statements": [{"id": "s_harga", "spo": ["barang_sesuatu", "tidak perlu mempunyai", "harga_ekonomis"]}],
+    "groups": []
+  }]
+}
+```
+
+These are shape illustrations, not model-run results. A bare target name might instead
+need to become a predicate; encoding must not declare every pending item blindly. Source
+roles/scopes matter: a person is accused of an offence, not the element being defined;
+a state is not the person who bears responsibility. Explicit {value: text} targets are
+declared by code with an audit. There is no guessed label for an unresolved final ID.
+
+### Files to inspect
+
+Each stage retains input.json, output.json, validation.json and the shared request/log
+records. input.json now projects task-relevant fields instead of copying the whole runner
+state. system.txt/user.txt remain the exact prompt; input.json is its structured input.
+
+- References: rewrite_audit.json. The next stage's input contains the resolved handoff;
+  no duplicate resolved.json is saved.
+- Division: descriptions.json adds stable IDs without rewriting descriptions. source_links.json
+  gives exact positions and coverage, without inherited empty statement/group maps.
+- Unpacking: output.json is the authoritative tree. inspection.json links roots to source
+  locations and lists pending names/paths. No duplicate tree.json or child source list.
+- Encoding: declarations.json audits literal allocations. If final graph validation fails,
+  candidate.json and every graph error are retained. Error entries identify that artifact,
+  exact JSON paths and record IDs. On success, ordinary final/translation artifacts contain
+  the checked representation and code assembly saves mappings.
+
+Malformed records can stop at the first invalid structure, with an exact node/edge path;
+final graph validation collects its full error list. Error reports distinguish missing
+fields from unknown references. This is not semantic evaluation or automatic correction.
+The shared run controller still rejects an invalid final candidate, or invokes its existing
+final-reference repair only if explicitly enabled. The prepared v0.15 configuration disables
+correction; no intermediate repair or automatic paid retry was added.
+No identity grouping/deduplication is implemented. Original runs keep their old contracts.
+
+### Annotation policy and evidence
+
+Division's granularity is a project annotation policy, not unrestricted model choice.
+The working rule is one main predication (activity, state or relationship with its
+participants) with attached qualifications whose scope must survive. Distinct coordinated
+activities can separate; nested purpose/condition/attributed content remains connected.
+The LLM applies this policy; boundary correctness still needs semantic review.
+
+[Graphene](https://aclanthology.org/C18-1195/) motivates clause/phrase decomposition with
+contextual relationships retained. [RED guidelines](https://github.com/timjogorman/RicherEventDescription/blob/master/guidelines.md#when-many-words-relate-to-one-event)
+show why multiple words need not mean multiple events and why semantic decisions differ
+from selecting annotation spans. These inform our adaptation; neither validates a unique
+Indonesian judicial-text decomposition or our exact JSON convention.
+
+Five connected fictional examples cover multi-activity passages, nested purposes,
+conjunction, direct SPOs, suffixes, uncertain pronouns, generic definitions, pending
+declarations and _unk_. configs/experiments/staged_v015_morph_none_two_theft.json is
+prepared but unexecuted. This increment has source inspection only: no tests, compilation,
+fixture/prompt execution or model calls. Evaluation protocols and final SR v0.2 are unchanged.
+
+## Previous implementation: five tasks with compact trees (v0.14)
+
+The five model calls remain separate: inventory, references, semantic division,
+recursive unpacking and SPO encoding. Code then assembles final SR v0.2. The new
+config configs/experiments/staged_v014_morph_none_two_theft.json was used for the
+[authorized non-reasoning pilot](../runs/development/v14t2morph_none/review.md).
+Eight calls returned with zero reasoning tokens, USD 0.014074266 total, in 242.359
+seconds. Division passed with 65/25 descriptions, but both cases stopped at unpacking
+for missing declarations. Bondowoso reference output changed; Sukoharjo stayed unchanged.
+Neither reached encoding/literal declaration/assembly, so those new paths remain
+unexercised by real cases. No separate tests, correction or paid rerun followed.
+
+Division now returns description plus exact source_fragments. A description names
+one main activity, state, relationship or proposition, retaining attached qualifications.
+One punctuation-free passage can yield multiple descriptions. The fixed example chain
+demonstrates leaving a taxi with a purpose, driving it, and bringing it for a handover
+as distinct descriptions within one passage. Code still checks partition/source order
+and assigns description IDs. These IDs are bookkeeping, not semantic object IDs.
+
+Unpacking returns a compact semantic forest and a separate trace:
+
+```json
+{
+  "trees": {
+    "d_a1_u1_1": {
+      "id": "membawa_mobil",
+      "description": "kegiatan membawa mobil yang disebut dalam uraian",
+      "edges": [
+        ["pelaku", "terdakwa"],
+        ["objek", "mobil_taksi"],
+        ["untuk", {
+          "id": "penyerahan_mobil",
+          "description": "penyerahan mobil yang disebut sebagai tujuan",
+          "edges": [["objek", "mobil_taksi"], ["kepada", {"and": ["didik", "hengki"]}]]
+        }]
+      ]
+    }
+  },
+  "sources": {
+    "penyerahan_mobil": [{"passage_id": "p1", "text": "untuk diserahkan kepada didik dan hengki"}]
+  }
+}
+```
+
+This is a shape illustration, not a new empirical result. Root nodes inherit their
+division source excerpts. Nested nodes require their own source entry in the same
+element. Existing entity nodes need no repeated description; new IDs require one.
+Targets are declared IDs, nested nodes, explicit {value: text}, and/or conjunctions,
+or unary null. A structural heading can map to null. Bare unknown string references
+are rejected by tree inspection. Properties need no source ordering or parent-span
+containment: the trace establishes evidence separately. No per-participant quote
+arrays or separate inter-node connections array remain. Cross-root links use semantic
+node IDs in ordinary edges. Each edge can be atomic; a full path can contain several SPOs.
+
+Encoding remains a separate LLM call, not a deterministic tree compiler. It receives
+the resolved source, description index/trace, inventory and compact trees. It returns
+new_objects plus exactly one placement per division description, collecting all nested
+relationships at their supporting root. Conjunction targets expand into statements
+and AND/OR statement groups, never final groups of bare object IDs. Node definitions
+already declare new referents. null-tree placements must be empty.
+
+Code declares explicitly marked literal targets, allocates collision-safe readable
+value IDs and saves declarations.json. Original value strings are retained exactly.
+An undeclared raw ID is not assigned a guessed label; it remains invalid. Semantic
+errors such as a health state acting as a responsible person still require review.
+
+No entity/occurrence grouping or deduplication is implemented. Distinct IDs and their
+descriptions remain available for a later explicit same-referent grouping operation;
+surface similarity must not silently merge individuals, groups or intended/actual acts.
+More elaborate coreference mention clustering remains deferred. The four connected
+fictional chains now demonstrate multi-description passages, direct SPOs, nested
+purpose, conjunction, suffix resolution, ambiguity, unary state and literal _unk_.
+
+Code owners: contracts.py defines schemas; trees.py inspects compact trees and declares
+values; handoffs.py derives each input; prompts.py selects the focused task and its
+connected examples. The earlier v0.13 pilot remains evidence for its own contracts,
+not a verified result for this representation revision.
+
+## Previous implementation: five separate tasks (v0.13)
 
 Each prepared packet makes five sequential model calls. There is no grouping of
 tasks and no API recursion per node. Models see the whole selected discussion under

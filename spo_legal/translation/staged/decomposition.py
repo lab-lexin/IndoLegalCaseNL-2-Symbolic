@@ -124,14 +124,16 @@ def inspect_decomposition(output: Any, resolved: dict[str, Any]) -> dict[str, An
             for container, fields in (("statements", {"id", "spo"}),
                                       ("groups", {"id", "operator", "members"})):
                 require(isinstance(unit[container], list), "expected_record_array", unit_path)
-                for item in unit[container]:
-                    record(item, fields, set(), unit_path + "." + container)
-                    readable_id(item["id"], unit_path + "." + container + ".id")
-                    require(item["id"] not in records, "duplicate_graph_record_id", unit_path)
+                for item_index, item in enumerate(unit[container]):
+                    item_path = f"{unit_path}.{container}[{item_index}]"
+                    record(item, fields, set(), item_path)
+                    readable_id(item["id"], item_path + ".id")
+                    require(item["id"] not in records, "duplicate_graph_record_id", item_path + ".id",
+                            record_id=item["id"], unit_id=identifier)
                     records.add(item["id"])
                     if container == "statements":
                         require(isinstance(item["spo"], list) and len(item["spo"]) == 3,
-                                "expected_spo_triple", unit_path)
+                                "expected_spo_triple", item_path + ".spo", record_id=item["id"])
                         mappings[identifier].append(item["id"])
                     else:
                         group_mappings[identifier].append(item["id"])

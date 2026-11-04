@@ -9,9 +9,8 @@ from ...errors import InputError
 from ...representation.schema import SECTION_SCHEMA_VERSION, parse_json
 from ..contracts import TranslationResult, TranslationServices
 from .contracts import ASSEMBLY_STAGE, PROMPT_VERSIONS, STAGES, StagedTranslationError
-from .graph import assemble_graph
 from .handoffs import advance
-from .prompts import compile_stage
+from .prompts import compile_stage, stage_snapshot
 from .scopes import select_staged_input
 
 
@@ -37,13 +36,13 @@ class StagedTranslationSystem:
             raise InputError("staged_recording_service_required")
         save = services.save_artifact
         selected = select_staged_input(packet)
-        services.save_input("translator", selected)
+        services.save_input("translator", stage_snapshot(STAGES[0], selected))
 
         def checked_stage(
             stage: str,
             data: dict[str, Any],
         ) -> tuple[Any, Any]:
-            services.save_input(stage, data)
+            services.save_input(stage, stage_snapshot(stage, data))
             try:
                 prompt = compile_stage(stage, data, style=prompt_style)
                 raw = services.generate(stage, prompt)
@@ -56,23 +55,28 @@ class StagedTranslationSystem:
                     "validation.json",
                     {
                         "valid": False,
-                        "errors": [
+                        "errors": getattr(error, "errors", [
                             {"path": getattr(error, "path", "$"), "code": str(error)}
-                        ],
+                        ]),
                         "meaning_assessed": False,
                     },
                 )
                 raise StagedTranslationError(stage, str(error)) from None
-            save(
-                stage,
-                "validation.json",
-                {
+            report = (
+                consumed[0]["encoding_validation"]
+                if stage == "translation_encoding"
+                else None
+            )
+            if report is None:
+                report = {
                     "valid": True,
                     "errors": [],
                     "meaning_assessed": False,
                     "issues": output.get("issues", []),
-                },
-            )
+                }
+                if stage == "translation_unpacking":
+                    report["pending_object_count"] = len(consumed[0]["pending_objects"])
+            save(stage, "validation.json", report)
             return output, consumed
 
         data = selected
@@ -81,22 +85,11 @@ class StagedTranslationSystem:
             for filename, value in artifacts.items():
                 save(stage, filename, value)
 
-        try:
-            core, mappings = assemble_graph(data["encoded"], data, data["encoding_inspection"])
-        except InputError as error:
-            save(
-                ASSEMBLY_STAGE,
-                "validation.json",
-                {
-                    "valid": False,
-                    "errors": [{"path": getattr(error, "path", "$"), "code": str(error)}],
-                    "meaning_assessed": False,
-                },
-            )
-            raise StagedTranslationError(ASSEMBLY_STAGE, str(error)) from None
+        core, mappings = data["assembled"], data["assembly_mappings"]
         save(ASSEMBLY_STAGE, "mappings.json", mappings)
         save(ASSEMBLY_STAGE, "validation.json", mappings["final_structure"])
-        # Preserve invalid numeric candidates for the shared SR validator to report.
+        # Encoding checked the full candidate. The shared runner accepts or rejects it,
+        # retaining its existing final-reference repair only when explicitly enabled.
         return TranslationResult(
             json.dumps(core, ensure_ascii=False, allow_nan=True),
             selected,

@@ -8,18 +8,14 @@ from difflib import SequenceMatcher
 from itertools import accumulate
 from typing import Any
 
-from .contracts import issues, readable_id, record, require, string
+from .contracts import issues, object_labels, readable_id, record, require, string
 
 
 def _registry(value: Any) -> None:
     """Check declared entity records, without judging whether their identity is right."""
-    require(isinstance(value, dict), "expected_referent_dictionary", "$.referents")
-    for identifier, referent in value.items():
-        path = f"$.referents.{identifier}"
-        readable_id(identifier, path)
-        record(referent, {"kind", "label"}, set(), path)
-        require(referent["kind"] == "entity", "non_entity_referent", path)
-        string(referent["label"], path)
+    object_labels(value, "$.referents")
+    for identifier in value:
+        readable_id(identifier, f"$.referents.{identifier}")
 
 
 def _position(text: str, offset: int) -> dict[str, int]:

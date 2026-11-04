@@ -2,7 +2,18 @@
 
 ## Purpose and current status
 
-Translation v0.13 now separates inventory, references, description division, recursive
+Translation v0.15 preserves division descriptions while unpacking their source into
+property trees. Intermediate readable names are not compulsory dictionary records;
+encoding owns final object declarations. An optional note clarifies a node without
+rewriting the division description. Identity grouping remains deferred; SR v0.2 is
+unchanged. See the current realization guide for outputs and validation boundaries.
+
+Translation v0.14 used compact semantic trees during unpacking; final SR v0.2 is
+unchanged. Each edge is a relationship, and nested content can be a shared activity
+referent. Explicit literal targets are declared by code at encoding. Object identity
+grouping/deduplication is deferred, preserving descriptions rather than merging them.
+
+Translation v0.13 separated inventory, references, description division, recursive
 unpacking and SPO encoding. Final SR v0.2 remains the target. Decomposition nodes are
 inspection records, not automatically semantic objects. Each relationship can be an
 atomic SPO; a complete root-to-leaf path can contain multiple edges. The

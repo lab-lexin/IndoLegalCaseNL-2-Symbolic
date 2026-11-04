@@ -97,10 +97,13 @@ class RunRecorder:
             "tree.json",
             "mappings.json",
             "declarations.json",
+            "descriptions.json",
+            "inspection.json",
+            "candidate.json",
         }:
             raise InputError("unknown_translation_artifact")
         write_json(
-            self.artifact(stage, filename), value, allow_nan=filename == "output.json"
+            self.artifact(stage, filename), value, allow_nan=filename in {"output.json", "candidate.json"}
         )
         self.metadata["artifacts"][f"{stage}_{Path(filename).stem}"] = stage_file(
             stage, filename

@@ -160,7 +160,6 @@
             ]
           }
         },
-        "sources": {},
         "issues": []
       },
       "translation_encoding": {
@@ -324,7 +323,6 @@
         "trees": {
           "d_a1_u1_1": {
             "id": "meninggalkan_mobil",
-            "description": "kegiatan adi meninggalkan mobil taksi",
             "edges": [
               [
                 "pelaku",
@@ -338,7 +336,6 @@
                 "untuk",
                 {
                   "id": "makan_di_warung",
-                  "description": "makan di warung yang disebut sebagai tujuan; pelaksanaan tidak dinyatakan",
                   "edges": [
                     [
                       "pelaku",
@@ -355,7 +352,6 @@
           },
           "d_a1_u1_2": {
             "id": "mengendarai_mobil",
-            "description": "kegiatan budi mengendarai mobil taksi",
             "edges": [
               [
                 "pelaku",
@@ -373,7 +369,6 @@
           },
           "d_a1_u1_3": {
             "id": "membawa_mobil",
-            "description": "kegiatan budi membawa mobil taksi ke kota",
             "edges": [
               [
                 "pelaku",
@@ -391,7 +386,6 @@
                 "untuk",
                 {
                   "id": "penyerahan_mobil",
-                  "description": "penyerahan mobil kepada didik dan hengki sebagai tujuan, bukan pernyataan selesai",
                   "edges": [
                     [
                       "objek",
@@ -425,24 +419,16 @@
             ]
           }
         },
-        "sources": {
-          "makan_di_warung": [
-            {
-              "passage_id": "p1",
-              "text": "untuk makan di warung"
-            }
-          ],
-          "penyerahan_mobil": [
-            {
-              "passage_id": "p1",
-              "text": "untuk diserahkan kepada didik dan hengki"
-            }
-          ]
-        },
         "issues": []
       },
       "translation_encoding": {
-        "new_objects": {},
+        "new_objects": {
+          "meninggalkan_mobil": "kegiatan adi meninggalkan mobil taksi",
+          "makan_di_warung": "makan di warung yang disebut sebagai tujuan; pelaksanaan tidak dinyatakan",
+          "mengendarai_mobil": "kegiatan budi mengendarai mobil taksi",
+          "membawa_mobil": "kegiatan budi membawa mobil taksi ke kota",
+          "penyerahan_mobil": "penyerahan mobil kepada didik dan hengki sebagai tujuan, bukan pernyataan selesai"
+        },
         "placements": [
           {
             "unit_id": "d_a1_u1_1",
@@ -760,13 +746,13 @@
           },
           "d_a1_u1_2": {
             "id": "dia_belum_jelas",
-            "description": "orang yang disebut dia dalam p2; adi atau budi belum dapat dipastikan",
             "edges": [
               [
                 "belum sempat menjual",
                 "kamera"
               ]
-            ]
+            ],
+            "note": "orang yang disebut dia dalam p2; adi atau budi belum dapat dipastikan"
           },
           "d_a1_u1_3": {
             "id": "kamera",
@@ -780,13 +766,14 @@
             ]
           }
         },
-        "sources": {},
         "issues": [
           "Rujukan dia dalam p2 belum jelas; dipertahankan."
         ]
       },
       "translation_encoding": {
-        "new_objects": {},
+        "new_objects": {
+          "dia_belum_jelas": "orang yang disebut dia dalam p2; adi atau budi belum dapat dipastikan"
+        },
         "placements": [
           {
             "unit_id": "d_a1_u1_1",
@@ -935,7 +922,6 @@
           },
           "d_a1_u1_2": {
             "id": "membawa_kamera_p2",
-            "description": "kegiatan adi membawa kamera ke rumah adi dalam p2",
             "edges": [
               [
                 "pelaku",
@@ -949,7 +935,6 @@
                 "ke",
                 {
                   "id": "rumah_adi",
-                  "description": "rumah yang disebut sebagai rumah adi; kepemilikan tidak ditegaskan",
                   "edges": [
                     [
                       "rumah dari",
@@ -961,18 +946,13 @@
             ]
           }
         },
-        "sources": {
-          "rumah_adi": [
-            {
-              "passage_id": "p2",
-              "text": "rumah adi"
-            }
-          ]
-        },
         "issues": []
       },
       "translation_encoding": {
-        "new_objects": {},
+        "new_objects": {
+          "membawa_kamera_p2": "kegiatan adi membawa kamera ke rumah adi dalam p2",
+          "rumah_adi": "rumah yang disebut sebagai rumah adi; kepemilikan tidak ditegaskan"
+        },
         "placements": [
           {
             "unit_id": "d_a1_u1_1",
@@ -1021,6 +1001,169 @@
                   "rumah_adi",
                   "rumah dari",
                   "adi"
+                ]
+              }
+            ],
+            "groups": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "pengertian_dan_objek_baru_dideklarasikan_saat_encoding",
+    "input": {
+      "passages": [
+        {
+          "id": "p1",
+          "text": "yang dimaksud barang siapa adalah orang yang didakwa melakukan tindak pidana"
+        },
+        {
+          "id": "p2",
+          "text": "barang sesuatu tidak perlu mempunyai harga ekonomis"
+        }
+      ],
+      "context": [],
+      "analyses": [
+        {
+          "id": "a1",
+          "articles": [
+            "Pasal 362 KUHP"
+          ],
+          "charge": "contoh fiktif",
+          "passage_ids": [
+            "p1",
+            "p2"
+          ],
+          "context_ids": [],
+          "elements": [
+            {
+              "id": "a1_u1",
+              "heading": "contoh pengertian",
+              "passage_ids": [
+                "p1",
+                "p2"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outputs": {
+      "translation_entities": {
+        "entities": {
+          "unsur_barang_siapa": "konsep barang siapa yang didefinisikan dalam p1"
+        }
+      },
+      "translation_references": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "yang dimaksud unsur_barang_siapa adalah orang yang didakwa melakukan tindak pidana"
+          },
+          {
+            "id": "p2",
+            "text": "barang sesuatu tidak perlu mempunyai harga ekonomis"
+          }
+        ]
+      },
+      "translation_division": {
+        "sections": [
+          {
+            "id": "a1_u1",
+            "descriptions": [
+              {
+                "description": "definisi barang siapa menunjuk orang yang didakwa melakukan tindak pidana",
+                "source_fragments": [
+                  {
+                    "passage_id": "p1",
+                    "text": "yang dimaksud unsur_barang_siapa adalah orang yang didakwa melakukan tindak pidana"
+                  }
+                ]
+              },
+              {
+                "description": "barang sesuatu tidak perlu mempunyai harga ekonomis",
+                "source_fragments": [
+                  {
+                    "passage_id": "p2",
+                    "text": "barang sesuatu tidak perlu mempunyai harga ekonomis"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "translation_unpacking": {
+        "trees": {
+          "d_a1_u1_1": {
+            "id": "unsur_barang_siapa",
+            "edges": [
+              [
+                "menunjuk",
+                {
+                  "id": "orang_dalam_definisi",
+                  "note": "orang dalam definisi; bukan penetapan bahwa terdakwa tertentu adalah pelaku",
+                  "edges": [
+                    [
+                      "didakwa melakukan",
+                      "tindak_pidana"
+                    ]
+                  ]
+                }
+              ]
+            ]
+          },
+          "d_a1_u1_2": {
+            "id": "barang_sesuatu",
+            "edges": [
+              [
+                "tidak perlu mempunyai",
+                "harga_ekonomis"
+              ]
+            ]
+          }
+        }
+      },
+      "translation_encoding": {
+        "new_objects": {
+          "orang_dalam_definisi": "orang yang dimaksud dalam definisi barang siapa pada p1",
+          "tindak_pidana": "tindak pidana yang disebut sebagai isi dakwaan dalam definisi pada p1",
+          "barang_sesuatu": "barang sesuatu yang dibahas dalam p2",
+          "harga_ekonomis": "harga ekonomis yang disebut tidak harus dimiliki barang dalam p2"
+        },
+        "placements": [
+          {
+            "unit_id": "d_a1_u1_1",
+            "statements": [
+              {
+                "id": "s_definisi",
+                "spo": [
+                  "unsur_barang_siapa",
+                  "menunjuk",
+                  "orang_dalam_definisi"
+                ]
+              },
+              {
+                "id": "s_orang_didakwa",
+                "spo": [
+                  "orang_dalam_definisi",
+                  "didakwa melakukan",
+                  "tindak_pidana"
+                ]
+              }
+            ],
+            "groups": []
+          },
+          {
+            "unit_id": "d_a1_u1_2",
+            "statements": [
+              {
+                "id": "s_harga_tidak_perlu",
+                "spo": [
+                  "barang_sesuatu",
+                  "tidak perlu mempunyai",
+                  "harga_ekonomis"
                 ]
               }
             ],

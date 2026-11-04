@@ -9,7 +9,7 @@ from ...errors import InputError
 from ...representation.schema import SECTION_SCHEMA_VERSION, provider_schema
 from ..contracts import TranslationStageError
 
-STAGED_VERSION = "0.14"
+STAGED_VERSION = "0.15"
 StagedTranslationError = TranslationStageError
 STAGES = (
     "translation_entities",
@@ -26,20 +26,23 @@ READABLE_ID = re.compile(r"[a-z][a-z0-9]*(?:_[a-z0-9]+)*\Z")
 class ContractError(InputError):
     """A safe category and JSON path retained in the stage validation report."""
 
-    def __init__(self, code: str, path: str = "$"):
+    def __init__(self, code: str, path: str = "$", *, details: dict | None = None):
         super().__init__(code)
         self.path = path
+        self.errors = [{"path": path, "code": code, **(details or {})}]
 
 
-def require(condition: bool, code: str, path: str = "$") -> None:
+def require(condition: bool, code: str, path: str = "$", **details: Any) -> None:
     if not condition:
-        raise ContractError(code, path)
+        raise ContractError(code, path, details=details)
 
 
 def record(value: Any, required: set[str], optional: set[str], path: str) -> None:
     require(isinstance(value, dict), "expected_object", path)
-    require(required <= value.keys(), "missing_fields", path)
-    require(value.keys() <= required | optional, "unexpected_fields", path)
+    require(required <= value.keys(), "missing_fields", path,
+            missing_fields=sorted(required - value.keys()))
+    require(value.keys() <= required | optional, "unexpected_fields", path,
+            unexpected_fields=sorted(value.keys() - required - optional))
 
 
 def string(value: Any, path: str, *, empty: bool = False) -> None:
@@ -129,13 +132,12 @@ def unpacking_schema() -> dict[str, Any]:
     target = {"$ref": "#/$defs/target"}
     edge = {"type": "array", "minItems": 2, "maxItems": 2,
             "prefixItems": [TEXT, target]}
-    node = obj({"id": TEXT, "description": TEXT, "edges": array(edge)}, ["id", "edges"])
+    node = obj({"id": TEXT, "note": TEXT, "edges": array(edge)}, ["id", "edges"])
     schema = obj({
         "trees": {"type": "object", "additionalProperties": {
             "anyOf": [{"$ref": "#/$defs/node"}, {"type": "null"}]}},
-        "sources": {"type": "object", "additionalProperties": array(fragment_schema())},
         "issues": TEXT_LIST,
-    }, ["trees", "sources"])
+    }, ["trees"])
     schema["$defs"] = {
         "node": node,
         "target": {"anyOf": [TEXT, {"type": "null"}, {"$ref": "#/$defs/node"},

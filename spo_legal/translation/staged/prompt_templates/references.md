@@ -10,9 +10,12 @@ The inventory gives candidates, not proof that each expression matches one.
 Article/element containers fix scope; unsur ini can denote different elements.
 Punctuation may be absent and sentences may cross passage boundaries.
 
-1. Resolve dia/ia, referential -nya/nya, repeated noun phrases, names and aliases only
+1. APPLY supported substitutions, not merely inspect the text. Resolve dia/ia, referential -nya/nya, repeated noun phrases, names and aliases only
    when the selected text supports the SAME particular inventory entity.
 2. Leave uncertain or unlisted references unchanged and report them in issues.
+   An unchanged passage is appropriate only when no supported substitution is available.
+   If the text identifies the particular defendant, references to that defendant can
+   use the corresponding inventory ID; generic definitions of people remain generic.
    Do not choose the nearest name mechanically or merge a group with its members.
 3. Preserve the head around inner references: rumahnya can become rumah adi when nya
    denotes adi; membawanya can become membawa mobil_taksi. In mobil ... pemiliknya
@@ -24,6 +27,12 @@ Punctuation may be absent and sentences may cross passage boundaries.
    Do not force every phrase into an ID.
 
 # Preservation and output
+
+Example with inventory mobil_taksi identifying the previously introduced taxi:
+Original: terdakwa mengendarai mobil taksi tersebut dan membawanya
+Resolved: terdakwa mengendarai mobil_taksi dan membawa mobil_taksi
+Do not copy that original unchanged when both references are supported. This does not
+license guessing the antecedent of an unrelated rumahnya or an ambiguous dia.
 
 Copy every other character exactly: wording/order, repetitions, spelling, numbers,
 time, negation, modality, connectors, qualifications, headings and _unk_. No grammar
