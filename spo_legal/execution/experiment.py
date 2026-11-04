@@ -5,11 +5,13 @@ from __future__ import annotations
 import argparse
 import json
 from collections.abc import Callable
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
 from ..diagnostics import failure_hint
 from ..errors import InputError
+from ..storage import ArtifactIOError, atomic_json, storage_path
 from .batch import BatchResult, execute_batch
 from .configuration import PROJECT_ROOT, resolve_experiment
 
@@ -34,15 +36,41 @@ def execute_experiment(
     experiment = resolve_experiment(
         config_file, project_root=project_root, env_file=env_file
     )
-    if experiment.output_dir.exists():
+    output = storage_path(experiment.output_dir)
+    if output.exists():
         raise InputError("experiment_output_exists")
-    return execute_batch(
-        **experiment.batch_options,
-        output_dir=experiment.output_dir,
-        model_runtime=experiment.runtime,
-        experiment_record=experiment.record,
-        progress=progress,
-    )
+    try:
+        return execute_batch(
+            **experiment.batch_options,
+            output_dir=output,
+            model_runtime=experiment.runtime,
+            experiment_record=experiment.record,
+            progress=progress,
+        )
+    except (OSError, InputError) as error:
+        if isinstance(error, FileExistsError) and error.filename == str(output):
+            # A competing launcher may have created this root after our check.
+            raise
+        # Finalize a newly-created experiment even if initialization never reached
+        # a case. A permanently inaccessible disk may also prevent this report.
+        if output.exists():
+            try:
+                summary_file = output / "summary.json"
+                summary = read_json(summary_file) if summary_file.exists() else {"cases": []}
+                summary.update(status="failed",
+                               finished_at=datetime.now(timezone.utc).isoformat(), failure={
+                    "category": str(error) if isinstance(error, InputError) else "artifact_io_failure",
+                    **(error.details if isinstance(error, ArtifactIOError) else {
+                        "exception_type": type(error).__name__,
+                        "errno": getattr(error, "errno", None),
+                        "winerror": getattr(error, "winerror", None),
+                        "input_error": str(error) if isinstance(error, InputError) else None,
+                    }),
+                })
+                atomic_json(summary_file, summary)
+            except (OSError, InputError):
+                pass
+        raise
 
 
 def main(argv: list[str] | None = None) -> int:

@@ -6,6 +6,7 @@ import hashlib
 from collections.abc import Callable
 
 from ..errors import InputError
+from ..storage import atomic_write
 from ..models.contracts import (
     CompletionFailure,
     ModelRequest,
@@ -108,6 +109,19 @@ class RecordedCalls:
             self.runtime.configure()
             model_key = "evaluation_models" if stage == "evaluation_reconstruction" else "requested_models"
             self.recorder.metadata[model_key] = self.runtime.requested_models
+            # Durable submission intent: an unexpected recording/runtime failure
+            # must not erase a potentially billed call from usage accounting.
+            self.recorder.metadata["stages"][stage] = {
+                **self.recorder.metadata["prompts"][stage],
+                "provider": self.runtime.provider,
+                "model_called": True,
+                "request_state": "uncertain",
+                "submission_confirmed": False,
+            }
+            write_json(
+                self.recorder.artifact(stage, "metadata.json"),
+                self.recorder.metadata["stages"][stage],
+            )
             self.recorder.save()
             result = self.runtime.complete(
                 request,
@@ -125,9 +139,7 @@ class RecordedCalls:
                 self.recorder.metadata["stages"][stage],
             )
             if exc.text is not None:
-                self.recorder.artifact(stage, "response.txt").write_bytes(
-                    exc.text.encode("utf-8")
-                )
+                atomic_write(self.recorder.artifact(stage, "response.txt"), exc.text.encode("utf-8"))
             raise
         self.recorder.metadata["stages"][stage] = {
             **self.recorder.metadata["prompts"][stage],
@@ -137,13 +149,9 @@ class RecordedCalls:
             self.recorder.artifact(stage, "metadata.json"),
             self.recorder.metadata["stages"][stage],
         )
-        self.recorder.artifact(stage, "response.txt").write_bytes(
-            result.text.encode("utf-8")
-        )
+        atomic_write(self.recorder.artifact(stage, "response.txt"), result.text.encode("utf-8"))
         if result.reasoning is not None:
-            self.recorder.artifact(stage, "reasoning.txt").write_text(
-                result.reasoning, encoding="utf-8"
-            )
+            atomic_write(self.recorder.artifact(stage, "reasoning.txt"), result.reasoning.encode("utf-8"))
         return result.text
 
     def generate(

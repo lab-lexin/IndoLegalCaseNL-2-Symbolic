@@ -140,9 +140,13 @@ def execute_batch(
         for entry in manifest["entries"]
     ):
         raise InputError("invalid_experiment_packet_id")
-    output = output_dir.resolve()
+    from ..storage import preflight_storage, storage_path
+
+    output = storage_path(output_dir)
     output.mkdir(parents=True, exist_ok=False)
+    storage_report = preflight_storage(output)
     case_root = output / "cases" if experiment_record is not None else output
+    case_names = {identifier: f"c{index:04d}" for index, identifier in enumerate(packet_ids, 1)}
     if experiment_record is not None:
         write_json(output / "experiment.json", experiment_record)
         write_json(
@@ -157,6 +161,7 @@ def execute_batch(
                 "entries": [
                     {
                         **entry,
+                        "case_directory": case_names[entry["packet_id"]],
                         "packet_sha256": hashlib.sha256(
                             (project_root / entry["packet_path"]).read_bytes()
                         ).hexdigest(),
@@ -185,6 +190,8 @@ def execute_batch(
 
     summary = {
         "status": "running",
+        "storage_preflight": storage_report,
+        "case_directories": case_names,
         "started_at": datetime.now(timezone.utc).isoformat(),
         "split": manifest.get("split", "unspecified"),
         "selection_name": manifest.get("selection_name"),
@@ -246,7 +253,7 @@ def execute_batch(
             provider=provider,
             translation_system=translation_system,
             packet_file=project_root / entry["packet_path"],
-            output_dir=case_root / entry["packet_id"],
+            output_dir=case_root / case_names[entry["packet_id"]],
             env_file=env_file,
             translator_model=translator_model,
             verbalizer_model=verbalizer_model,
@@ -330,7 +337,7 @@ def execute_batch(
             }
             save_evaluations()
         # Keep unexpected worker failures auditable without leaking exception text.
-        saved = list((case_root / entry["packet_id"]).glob("*/run.json"))
+        saved = list((case_root / case_names[entry["packet_id"]]).glob("*/run.json"))
         run = read_json(saved[0]) if len(saved) == 1 else {}
         row = {
             "packet_id": entry["packet_id"],
@@ -342,6 +349,9 @@ def execute_batch(
             else None,
             "usage": run.get("usage") or summarize_usage(run.get("stages", {})),
         }
+        from ..storage import ArtifactIOError
+        if isinstance(error, ArtifactIOError):
+            row["storage"] = error.details
         summary["cases"].append(row)
         summary["cases"].sort(key=lambda item: order[item["packet_id"]])
         summary["active_packet_ids"].remove(entry["packet_id"])
@@ -372,7 +382,7 @@ def execute_batch(
                 summary.update(
                     status="interrupted", interrupted_packet_id=entry["packet_id"]
                 )
-                saved = list((case_root / entry["packet_id"]).glob("*/run.json"))
+                saved = list((case_root / case_names[entry["packet_id"]]).glob("*/run.json"))
                 if len(saved) == 1:
                     interrupted = read_json(saved[0])
                     if judge_configuration is not None:
@@ -399,6 +409,9 @@ def execute_batch(
                 summary["finished_at"] = datetime.now(timezone.utc).isoformat()
                 write_json(output / "summary.json", summary)
                 raise
+            except (OSError, InputError, ValueError, TypeError, RecursionError) as error:
+                failed_worker(entry, error)
+                break
             if finish_entry(entry, result):
                 break
 

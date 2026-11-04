@@ -29,6 +29,7 @@ from ..prompts.common import PROMPT_STYLES, CompiledPrompt
 from ..reconstruction.procedure import reconstruct
 from ..reconstruction.prompts import VERBALIZER_PROMPT_VERSION
 from ..representation.schema import read_json
+from ..storage import ArtifactIOError, atomic_write, preflight_storage, storage_path
 from ..translation.contracts import (
     TranslationServices,
     TranslationStageError,
@@ -126,13 +127,13 @@ def execute(
             request_timeout=request_timeout,
             connection_file=connection_file,
         )
-    run_id = (
-        datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "_" + uuid4().hex[:8]
-    )
-    directory = output_dir.resolve() / run_id
+    run_id = uuid4().hex[:8]
+    directory = storage_path(output_dir) / run_id
     directory.mkdir(parents=True, exist_ok=False)
+    storage_report = preflight_storage(directory)
     metadata: dict[str, Any] = {
         "run_id": run_id,
+        "storage_preflight": storage_report,
         "schema_version": None,
         "artifact_layout_version": ARTIFACT_LAYOUT_VERSION,
         "artifacts": {"review": "review.md"},
@@ -275,12 +276,10 @@ def execute(
                 calls=calls,
             )
         metadata["validation"]["accepted_representation"] = accepted_file
-        recorder.artifact("final", "representation.json").write_bytes(
-            (directory / accepted_file).read_bytes()
-        )
-        recorder.artifact("final", "validation.json").write_bytes(
-            (directory / accepted_file).with_name("validation.json").read_bytes()
-        )
+        atomic_write(recorder.artifact("final", "representation.json"),
+                     (directory / accepted_file).read_bytes())
+        atomic_write(recorder.artifact("final", "validation.json"),
+                     (directory / accepted_file).with_name("validation.json").read_bytes())
         metadata["artifacts"].update(
             {
                 "accepted_attempt": accepted_file,
@@ -336,6 +335,11 @@ def execute(
                 "category": "io_or_processing_failure",
                 "exception_type": type(exc).__name__,
             }
+            if isinstance(exc, ArtifactIOError):
+                diagnostic["storage"] = exc.details
+            pending = metadata["stages"].get(metadata["stage"], {})
+            if pending.get("request_state") == "uncertain":
+                diagnostic["completion_metadata"] = pending
         metadata["status"] = "failed"
         if judge_configuration is not None and metadata["evaluation"]["status"] == "not_run":
             metadata["evaluation"] = {"status": "skipped", "reason": "preceding_stage_failed"}

@@ -8,6 +8,7 @@
     "require_parameters": true
   },
   "idle_timeout_seconds": 180,
+  "retry": {"max_attempts": 3},
   "model_aliases": {
     "deepseek/deepseek-v4.1-flash-1017": [
       "deepseek/deepseek-v4.1-flash-20261017"

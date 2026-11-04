@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import re
 
-ARTIFACT_LAYOUT_VERSION = 5
+ARTIFACT_LAYOUT_VERSION = 6
 
 
 def stage_directory(stage: str) -> str:

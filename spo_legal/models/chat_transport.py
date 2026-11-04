@@ -13,11 +13,11 @@ from http.client import HTTPException
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import HTTPRedirectHandler, ProxyHandler, Request, build_opener
-from uuid import uuid4
 
 from .contracts import Completion, CompletionFailure, PreparedRequest
 from .retry import TRANSIENT_HTTP, retry_after_seconds, retry_policy
 from .transport import classify_transport
+from ..storage import ArtifactIOError, atomic_json
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -26,15 +26,16 @@ class NoRedirect(HTTPRedirectHandler):
 
 
 def write_status(path: Path, value: dict) -> None:
-    temporary = path.with_name(path.name + "." + uuid4().hex + ".tmp")
+    atomic_json(path, value)
+
+
+def save_progress(path: Path, value: dict, warnings: list[dict]) -> None:
+    """A failed status snapshot must not cancel or replay a generation."""
     try:
-        with temporary.open("xb") as handle:
-            handle.write((json.dumps(value, indent=2, allow_nan=False) + "\n").encode())
-            handle.flush()
-            os.fsync(handle.fileno())
-        os.replace(temporary, path)
-    finally:
-        temporary.unlink(missing_ok=True)
+        write_status(path, value)
+    except ArtifactIOError as error:
+        if error.details not in warnings:
+            warnings.append(error.details)
 
 
 def normalized_usage(usage: dict | None) -> dict:
@@ -110,6 +111,7 @@ class ChatClient:
             transport = artifact_dir / "transport"
             (transport / "attempts").mkdir(parents=True, exist_ok=False)
         attempts = []
+        recording_warnings = []
 
         def aggregate(metadata: dict) -> dict:
             submitted_attempts = [item for item in attempts if item.get("model_called")]
@@ -122,6 +124,10 @@ class ChatClient:
                 **metadata,
                 "model_called": any(item.get("model_called", False) for item in attempts),
                 "attempts": list(attempts),
+                "recording_warnings": [
+                    *recording_warnings,
+                    *(warning for item in attempts for warning in item.get("recording_warnings", [])),
+                ],
                 "normalized_usage": counters,
                 "usage_aggregation": "all_reported_attempts",
                 "usage_complete": all(
@@ -161,10 +167,10 @@ class ChatClient:
 
             def progress(state: dict) -> None:
                 if transport is not None:
-                    write_status(transport / "progress.json", {
+                    save_progress(transport / "progress.json", {
                         **state, "previous_attempts": list(attempts),
                         "retry_policy": policy,
-                    })
+                    }, recording_warnings)
             try:
                 result = self._complete_once(request, attempt_dir, number, progress)
             except CompletionFailure as error:
@@ -184,10 +190,10 @@ class ChatClient:
                 item["retry_delay_seconds"] = delay if retry else None
                 metadata = aggregate(error.metadata)
                 if transport is not None:
-                    write_status(transport / "progress.json", {
+                    save_progress(transport / "progress.json", {
                         **metadata, "status": "retry_wait" if retry else "failed",
                         "category": error.category, "automatic_retry": retry,
-                    })
+                    }, recording_warnings)
                 if not retry:
                     raise CompletionFailure(
                         error.category, list(attempts), text=error.text, metadata=metadata,
@@ -196,9 +202,9 @@ class ChatClient:
                     time.sleep(delay)
                 except KeyboardInterrupt:
                     if transport is not None:
-                        write_status(transport / "progress.json", {
+                        save_progress(transport / "progress.json", {
                             **metadata, "status": "interrupted", "automatic_retry": False,
-                        })
+                        }, recording_warnings)
                     raise
                 continue
             attempts.append({
@@ -207,9 +213,13 @@ class ChatClient:
             })
             metadata = aggregate(result.metadata)
             if transport is not None:
-                write_status(transport / "progress.json", {
+                save_progress(transport / "progress.json", {
                     **metadata, "status": "completed", "automatic_retry": number > 1,
-                })
+                }, recording_warnings)
+            metadata["recording_warnings"] = [
+                *recording_warnings,
+                *(warning for item in attempts for warning in item.get("recording_warnings", [])),
+            ]
             return Completion(result.text, metadata, result.reasoning)
 
     def _complete_once(
@@ -226,6 +236,9 @@ class ChatClient:
         provider_failed = False
         retryable = False
         retry_after = None
+        network_io = False
+        transport_error = None
+        recording_warnings = []
         upstream_provider = response_id = router_metadata = provider_error = None
         state = {"status": "preparing", "attempt": attempt, "automatic_retry": attempt > 1}
 
@@ -252,6 +265,8 @@ class ChatClient:
                 "provider_error": provider_error,
                 "retryable": retryable,
                 "retry_after_seconds": retry_after,
+                "transport_error": transport_error,
+                "recording_warnings": recording_warnings,
                 "finish_reason": finish,
                 "output_budget": {
                     "max_tokens": request.body["max_tokens"],
@@ -279,7 +294,7 @@ class ChatClient:
                 reasoning_characters=sum(map(len, reasoning)),
             )
             if transport is not None:
-                write_status(transport / "progress.json", state)
+                save_progress(transport / "progress.json", state, recording_warnings)
             progress(state)
 
         try:
@@ -306,10 +321,13 @@ class ChatClient:
                         body["chat_template_kwargs"] = request.body[
                             "chat_template_kwargs"
                         ]
+                    network_io = True
                     with self.open(
                         "/tokenize", json.dumps(body).encode(), min(self.timeout, 60)
                     ) as response:
-                        tokenization = json.loads(response.read(4 * 1024 * 1024))
+                        tokenization_body = response.read(4 * 1024 * 1024)
+                        network_io = False
+                        tokenization = json.loads(tokenization_body)
                     count = (
                         tokenization.get("count")
                         if isinstance(tokenization, dict)
@@ -336,9 +354,11 @@ class ChatClient:
                 last_saved = time.monotonic()
                 save("generating")
                 submitted = True
+                network_io = True
                 with self.open(
                     "/chat/completions", request.encoded_body, idle
                 ) as response:
+                    network_io = False
                     if "text/event-stream" not in response.headers.get(
                         "Content-Type", ""
                     ):
@@ -346,7 +366,9 @@ class ChatClient:
                     while True:
                         if time.monotonic() - started > self.timeout:
                             raise TimeoutError
+                        network_io = True
                         line = response.readline(4 * 1024 * 1024 + 1)
+                        network_io = False
                         if not line:
                             break
                         if raw is not None:
@@ -455,9 +477,15 @@ class ChatClient:
             elif isinstance(error, (TimeoutError, URLError, OSError, HTTPException)):
                 classified = classify_transport(error)
                 category = classified["category"]
+                transport_error = {
+                    **classified, "exception_type": type(error).__name__,
+                    "operation": "network" if network_io else "local",
+                }
                 # File-writing failures must never cause another paid request.
-                retryable = classified["retryable"] and isinstance(
-                    error, (TimeoutError, URLError, HTTPException, ConnectionError, socket.gaierror)
+                retryable = classified["retryable"] and (
+                    network_io or isinstance(
+                        error, (TimeoutError, URLError, HTTPException, ConnectionError, socket.gaierror)
+                    )
                 )
             elif (
                 isinstance(error, ValueError)

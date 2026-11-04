@@ -2,33 +2,18 @@
 
 from __future__ import annotations
 
-import json
-import os
 from pathlib import Path
 from typing import Any
-from uuid import uuid4
 
 from ..errors import InputError
 from ..representation.schema import parse_json, validate
+from ..storage import atomic_json
 from .layout import stage_file
 
 
 def write_json(path: Path, value: Any, *, allow_nan: bool = False) -> None:
     """Keep the previous complete record until its replacement is flushed."""
-    temporary = path.with_name(path.name + "." + uuid4().hex + ".tmp")
-    try:
-        with temporary.open("xb") as handle:
-            handle.write(
-                (
-                    json.dumps(value, ensure_ascii=False, indent=2, allow_nan=allow_nan)
-                    + "\n"
-                ).encode("utf-8")
-            )
-            handle.flush()
-            os.fsync(handle.fileno())
-        os.replace(temporary, path)
-    finally:
-        temporary.unlink(missing_ok=True)
+    atomic_json(path, value, allow_nan=allow_nan)
 
 
 REVIEW = """# Manual comparison (pending)

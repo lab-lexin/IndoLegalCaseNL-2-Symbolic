@@ -130,11 +130,15 @@ def execute_evaluation_experiment(
         prepared.append((
             item, _path(item["source_file"], root), _path(item["candidate_file"], root)
         ))
-    output = _path(config.get("output_root", "runs"), root) / purpose / identifier
+    from ..storage import preflight_storage, storage_path
+
+    output = storage_path(_path(config.get("output_root", "runs"), root) / purpose / identifier)
     output.mkdir(parents=True, exist_ok=False)
+    storage_report = preflight_storage(output)
     started = monotonic()
     write_json(output / "experiment.json", {
         "operation": "evaluate", "configuration_sha256": hashlib.sha256(raw).hexdigest(),
+        "storage_preflight": storage_report,
         "manifest_sha256": hashlib.sha256(manifest_raw).hexdigest(), "entries": manifest["entries"],
         "configuration_path": str(config_path), "manifest_path": str(manifest_path),
         "execution": {"stop_on_failure": stop, "concurrency": 1},
@@ -150,8 +154,8 @@ def execute_evaluation_experiment(
 
     save("running")
     for index, (item, source_path, candidate_path) in enumerate(prepared):
-        run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "_" + uuid4().hex[:8]
-        directory = output / "cases" / item["evaluation_id"] / run_id
+        run_id = uuid4().hex[:8]
+        directory = output / "cases" / f"c{index + 1:04d}" / run_id
         directory.mkdir(parents=True, exist_ok=False)
         metadata = {"status": "running", "stage": "input", "mode": "evaluate",
                     "started_at": datetime.now(timezone.utc).isoformat(),
