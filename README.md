@@ -5,6 +5,13 @@ explicit Indonesian judicial reasoning into a readable, reusable symbolic repres
 A separate model reconstructs Indonesian prose from the representation alone. Review
 compares the source, representation, and reconstruction to identify lost or changed meaning.
 
+The current verbalizer prompt is v0.7: reconstruct supplied wording and explicit
+relationships without adding connections, completing missing content or repairing
+the SR. Its five fictional examples illustrate these boundaries. Execution and SR
+validation are unchanged. This revision has source inspection only; verbalization
+and judge testing are deferred until the translation pipeline is ready. See the
+[reconstruction prompt guide](docs/PROMPTING.md#source-free-reconstruction-and-section-alignment).
+
 Run a configured experiment through `scripts/run_experiment.py`. Start any local model
 server independently, then select its existing connection and generation profiles in
 the experiment JSON. Gemini, hosted OpenRouter and Qwen examples live under `configs/experiments/`:

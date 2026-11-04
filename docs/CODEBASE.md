@@ -60,22 +60,85 @@ reconstruction. Source review found remaining location and graph-decomposition e
 This later execution evidence is distinct from the extraction's source-only review;
 batch, correction, reconstruction and frozen sectionizer loading remain unexercised.
 
+## Technical retries and output budgets
+
+The shared chat/SSE transport now wraps each request in a bounded retry loop.
+`models/retry.py` defines the policy; connection loaders validate optional
+`"retry": {"max_attempts": 3}`. OpenRouter defaults to three total attempts;
+chat_endpoint defaults to one. Set max_attempts to 1 to disable retries.
+Gemini retains its separate pre-existing policy. Translation schemas/prompts are unchanged.
+
+Retryable failures are HTTP 408/429/500/502/503/504, corresponding explicit streamed
+provider errors, temporary network failures and streams ending without a completion.
+Waits are 5 then 15 seconds. Retry-After can extend a wait up to 60 seconds; a larger
+server-requested wait stops automatic retry rather than retrying too early.
+Each attempt has its own configured request timeout. Credentials/configuration errors,
+local artifact errors, completed malformed JSON, invalid SR and output-limit exhaustion
+do not trigger this loop. No model/provider/key fallback or semantic correction is added.
+
+The same serialized request is resent for the failed stage. Completed earlier stages
+are retained. Evidence is organized as:
+
+```text
+<stage>/transport/
+  progress.json               # current attempt or final aggregate
+  attempts/
+    01/
+      progress.json
+      response.sse
+      response.partial.txt
+      reasoning.partial.txt
+    02/                       # only if retried
+      ...
+```
+
+Root metadata aggregates reported token counters over attempts; native_usage is the
+last attempt's provider report. reported_cost sums known costs; cost_complete and
+usage_complete identify missing reports. Per-attempt records preserve the original
+reports and response IDs. Do not sum root aggregates together with their child attempts.
+Partial generations are never concatenated or passed downstream. Failed attempts can
+still be charged. Explicit provider-failure events are distinguished from a silent
+disconnect; this does not certify remote cancellation or complete billing.
+After retries are exhausted, the existing batch stop policy still applies. An uncertain
+last request can stop the batch even with stop_on_failure false.
+
+finish_reason length is reported as output_limit_reached, including when the stream
+ends without a final DONE marker. output_budget records the requested maximum,
+reasoning settings and exhaustion flag. The available content/reasoning and usage are
+retained; even parseable truncated content is not accepted as a complete response.
+No automatic token increase, reasoning change or JSON continuation is performed.
+
+On most OpenRouter providers, max_tokens includes reasoning and visible answer tokens.
+Reserve room for both; lowering supported reasoning effort or setting a supported
+reasoning budget can leave more room for JSON. Larger allowances must still fit the
+model's output/context limits. If the task remains too large, split semantic work at
+the pipeline level with shared context/identities; this is deferred translation design.
+See [OpenRouter reasoning documentation](https://openrouter.ai/docs/guides/best-practices/reasoning-tokens)
+and [error handling](https://openrouter.ai/docs/api_reference/errors-and-debugging).
+The current adapter supports reasoning_effort, not a separate reasoning.max_tokens knob.
+
+This implementation received source inspection only: no automated tests, compilation,
+fixture execution or live model calls were performed for the retry changes.
+
 ## Responsibilities
 
-Staged v0.13 makes five separate model calls, then code-only assembly:
+Staged v0.15 makes five separate model calls, then code-only assembly:
 
 | File | Responsibility |
 | --- | --- |
-| `translation/staged/handoffs.py` | Check entity inventory, reference handoff, division, unpacking and encoding; derive each next input and inspection artifacts. |
+| `translation/staged/handoffs.py` | Derive each next input; preserve division descriptions; complete/check final graph at encoding; retain invalid candidates and all graph errors. |
+| `translation/staged/trees.py` | Inspect property-tree shape/root membership with precise paths; record pending names for encoding; declare explicitly wrapped literal values without guessing or merging identities. |
 | `translation/staged/references.py` | Check complete minimal rewrites and derive an inspection diff; no model coordinates or deterministic semantic repair. |
 | `translation/staged/decomposition.py` | Check recursive units, exact continuous spans, child containment, sibling order, record ownership, section membership and unknown-marker coverage. |
 | `translation/staged/graph.py` | Deterministically collect already-written SPOs/groups and derive mappings; no abstract-alias rewrite, generation or semantic extraction. |
 | `translation/staged/system.py` | Coordinate inventory, references, division, unpacking and encoding as separate calls, then deterministic assembly. |
-| `translation/staged/contracts.py`, `prompts.py`, `prompt_templates/` | Define/compile five focused schemas/templates and five connected fictional chains. No external CONTEXT block. |
+| `translation/staged/contracts.py`, `prompts.py`, `prompt_templates/` | Define five schemas/templates and five connected fictional chains; save task-relevant input snapshots. Flat dictionaries, no mandatory nested-source output. |
 
 Start at `system.py`, then read the five handlers in `handoffs.py` and their schemas/templates.
-`resolved.json`, `tree.json` and `mappings.json` expose the respective handoffs.
-No tests, compilation, fixtures or model calls accompanied the v0.13 increment.
+Use division's `descriptions.json`, unpacking's `output.json`/`inspection.json`,
+and encoding's `output.json`/`declarations.json` to inspect the handoffs.
+The next stage's `input.json` retains the resolved text; duplicate resolved/tree files
+are no longer generated. No tests, compilation, fixtures or model calls accompanied v0.15.
 `02_translation/06_assembly` contains code-produced mappings/validation, not a sixth
 model response. See the [current contracts](TRANSLATION_PIPELINE_REALIZATION.md#current-five-step-pipeline).
 Later sections describing two/three-call versions are retained historical notes.
@@ -100,7 +163,8 @@ adapter retains its network/identity policy: local endpoints bypass environment
 proxies and require exact model IDs; OpenRouter honors environment proxies and accepts
 only explicitly configured aliases for the same model snapshot. Gateway responses
 record the returned model, serving provider when reported, response ID and native
-usage/cost. No automatic retry, model fallback or output-mode downgrade is introduced.
+usage/cost. Technical retries follow the connection policy above; no model fallback
+or output-mode downgrade is introduced.
 The old chat_endpoint/client.py implementation was moved into this shared module.
 
 The serving/endpoint increment connects `models/adapters/chat_endpoint/` to

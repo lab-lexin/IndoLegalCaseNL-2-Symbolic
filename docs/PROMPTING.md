@@ -27,7 +27,25 @@ only; no tests, compilation, prompt execution or model calls accompanied it.
 
 ## Staged prompts
 
-Current staged prompts are v0.13. Five separate templates implement entities,
+Current staged prompts are v0.15. Division descriptions remain fixed, and unpacking
+breaks down their source excerpts into id/edges property trees, recursively when needed.
+Optional node note is a clarification, not a dictionary description. No sources output
+or per-child quotations are requested. Unknown intermediate names are pending declarations
+for encoding, which owns all new final object labels. Dictionaries are flat throughout.
+The reference template includes an explicit supported-substitution example. Five connected
+examples demonstrate these handoffs, including the two previously confusing failure cases.
+No tests, compilation, fixture/prompt execution or model calls accompanied this increment.
+See the [current contracts and inspection files](TRANSLATION_PIPELINE_REALIZATION.md#current-five-step-pipeline).
+
+Previous staged prompts were v0.14. Division identifies semantic descriptions, with
+examples splitting several activities inside one punctuation-free passage. Unpacking
+uses compact id/description/edges trees and a separate sources dictionary. Participants
+and qualifications share one edge representation. Encoding stays an LLM call; code
+declares explicit literal values and keeps raw missing IDs invalid. Four connected
+chains demonstrate the handoffs. No tests, fixtures, compilation or model calls were
+run for this change. See the [current contract](TRANSLATION_PIPELINE_REALIZATION.md#current-five-step-pipeline).
+
+Previous staged prompts were v0.13. Five separate templates implement entities,
 references, division, unpacking and encoding; final SR v0.2 and source-free verbalizer
 v0.6 remain. Each call has its own schema and five connected fictional examples.
 Inventory establishes explicit identities; reference resolution uses that fixed list;
