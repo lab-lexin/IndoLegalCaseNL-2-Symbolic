@@ -65,6 +65,23 @@ batch, correction, reconstruction and frozen sectionizer loading remain unexerci
 
 ## Technical retries and output budgets
 
+Storage now uses `storage.py`: normalized extended Windows paths, short temporary
+names and four local replace attempts (50/150/300 ms waits). New layout v6 uses
+`cases/c0001/<8-character-id>/`; full packet IDs and timestamps stay in metadata.
+Stage paths and all retained historical outputs are unchanged. Packet mappings are
+saved in summary.json and packets.json; standalone evaluation also uses compact cases.
+
+Batch/case startup performs a read/write/replace storage preflight before model calls,
+recording free space as a snapshot. Progress snapshots are noncritical; failed writes
+become recording_warnings. Essential response/core storage remains critical. Model
+submission intent is persisted before runtime execution, with unknown attempt/token
+counts until a response or failure supplies them. It is conservative evidence of a
+potentially billed request, not proof of submission. Unexpected failures therefore
+cannot silently yield complete usage for only the earlier stages.
+Initialization errors attempt a terminal summary; a permanently unwritable disk can
+also prevent failure logging. No model-call retry is triggered by a local storage error.
+This storage increment received source inspection only, without tests or live runs.
+
 The shared chat/SSE transport now wraps each request in a bounded retry loop.
 `models/retry.py` defines the policy; connection loaders validate optional
 `"retry": {"max_attempts": 3}`. OpenRouter defaults to three total attempts;

@@ -1,5 +1,13 @@
 # Read outputs by stage
 
+Current layout v6 uses `cases/c0001/<short-run-id>/` for new experiments. Full packet
+identities map to these folders in summary.json (case_directories) and packets.json;
+timestamps are metadata fields. Standalone case IDs are also short. Numbered stage
+folders remain unchanged. Older packet/timestamp examples below describe retained
+layouts. New execution uses centralized Windows extended paths and a storage preflight;
+short temporary filenames and local replacement retries reduce recording failures.
+Progress-write failures are warnings; essential responses remain mandatory artifacts.
+
 The config-driven launcher now writes new development/silver-generation experiments as:
 
 ```text
