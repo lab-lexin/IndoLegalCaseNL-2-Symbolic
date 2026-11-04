@@ -81,6 +81,7 @@ Project-level guides live in `docs/`. Run their command examples from the projec
 | [PLAN.md](docs/PLAN.md) | Objectives, research phases, current evidence, and the next development iteration |
 | [SFT experiment draft](docs/SFT_EXPERIMENT_DRAFT.md) | Rough silver-data/LoRA experiment structure, teacher/student boundaries, DGX pilot, validation and cost planning; implementation details remain provisional |
 | [Evaluation design](docs/EVALUATION_DESIGN.md) | Completeness/support dimensions, direct SR and reconstruction judging, illustrative verdicts, related research, and open implementation decisions |
+| [Evaluation execution](docs/EVALUATION_EXECUTION.md) | Standalone or post-reconstruction judging, independent model configuration, per-case records and aggregate results; source-inspected implementation, not yet run |
 | [Data preparation](docs/DATA_PREPARATION.md) | Audit, Luna selection, packet export, proportional selection and stratified split/subset CSVs |
 | [SYMBOLIC_REPRESENTATION.md](docs/SYMBOLIC_REPRESENTATION.md) | Phase 2 baseline, paper adaptation, general conventions, section organization, and open work |
 | [TRANSLATION_PIPELINE_DESIGN.md](docs/TRANSLATION_PIPELINE_DESIGN.md) | Prepared-packet-to-SR procedure and the first single-call realization |

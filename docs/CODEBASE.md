@@ -4,14 +4,17 @@ The runtime is a small standard-library Python package. Its path is prepared pac
 translator → structural validation → eligible reference repair → accepted semantic core →
 source-free verbalizer → saved reconstruction → researcher review.
 
-The separate `evaluation/` package currently owns prompt preparation only.
+The separate `evaluation/` package owns reconstruction judgment and aggregation.
 `evaluation/prompts.py` exposes `compile_reconstruction_judge(source_text=...,
 candidate_text=...)`, loading a versioned Markdown template into the existing
-`CompiledPrompt`. The caller supplies the full original selection and reconstruction;
-there is no packet projection, model invocation, response parser, score calculator,
-or evaluation stage in the run flow yet. Its direct-SR template is explicitly a
-draft with no compiler. See [EVALUATION_DESIGN.md](EVALUATION_DESIGN.md) for the current
-contract and boundaries. This increment has source inspection only, without tests,
+`CompiledPrompt`. `schema.py` validates the report and exact evidence; `procedure.py`
+uses shared recorded calls; `aggregation.py` counts verdicts and retains coverage,
+JSON/CSV reports and reaggregation. `execution/evaluation.py` supports standalone
+saved pairs and shared integration helpers; `evaluation_configuration.py` resolves
+a separate judge runtime. The regular case/batch execution calls that same evaluator
+when configured after reconstruction. Its direct-SR template remains a draft.
+See [EVALUATION_EXECUTION.md](EVALUATION_EXECUTION.md) for inputs and artifacts.
+This increment has source inspection only, without tests,
 compilation, prompt execution, fixtures, or model calls.
 
 The 28 October execution extraction gives that flow explicit owners:

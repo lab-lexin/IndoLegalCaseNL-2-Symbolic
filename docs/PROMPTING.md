@@ -4,14 +4,16 @@ Read [SYMBOLIC_REPRESENTATION.md](SYMBOLIC_REPRESENTATION.md) for the general ta
 This document explains the implemented prompting mechanism, section organization,
 and the boundary between instructions and evaluated model behavior.
 
-## Evaluation prompts: preparation only
+## Reconstruction evaluation prompts and execution
 
 `evaluation/prompts.py` compiles the v0.1
 [reconstruction judge](../spo_legal/evaluation/prompt_templates/reconstruction_judge.md)
 from the full original source text and an actual reconstructed candidate. It uses
 the shared `CompiledPrompt` and records template/input hashes, keeping instructions
-separate from the two text fields. It does not call the translator, verbalizer, or a
-model, and it does not render packets or parse judgments.
+separate from the two text fields. The compiler itself performs no model calls.
+`evaluation/procedure.py` now uses the compiled prompt through shared recorded calls
+with an independently configured judge. `evaluation/schema.py` provides native JSON
+constraints and local evidence/consistency checks; there is no semantic correction.
 
 The template asks the LLM to assess completeness/support directly and return binary
 verdicts with explicit abstention, brief reasons, evidenced findings, and uncertainty
@@ -21,9 +23,10 @@ expressions. The [direct SR prompt](../spo_legal/evaluation/prompt_templates/sr_
 is a draft only, with no callable compiler. Its graph interpretation must be refined
 alongside the evolving SR conventions before activation.
 
-See [EVALUATION_DESIGN.md](EVALUATION_DESIGN.md) for input boundaries, the response
-contract/example, and later execution work. Prompt preparation has source inspection
-only; no tests, compilation, prompt execution or model calls accompanied it.
+See [EVALUATION_DESIGN.md](EVALUATION_DESIGN.md) for the response contract/example,
+and [EVALUATION_EXECUTION.md](EVALUATION_EXECUTION.md) for standalone/integrated
+configuration, artifacts and summaries. The increment has source inspection only;
+no tests, compilation, prompt execution or model calls accompanied it.
 
 ## Staged prompts
 
