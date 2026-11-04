@@ -271,7 +271,7 @@ the new adapter and refactored serving increment have static inspection only.
 | [correction/edits.py](../spo_legal/correction/edits.py) | Define permitted repairs, check edit authority, and assemble an SR copy |
 | [correction/prompts.py](../spo_legal/correction/prompts.py) | Compile the v0.7 repair request and load its own template |
 | [correction/procedure.py](../spo_legal/correction/procedure.py) | Own eligibility, correction attempts, edit application and preservation checks |
-| [reconstruction/prompts.py](../spo_legal/reconstruction/prompts.py) | Compile the source-free v0.5 request and provide fixture rendering |
+| [reconstruction/prompts.py](../spo_legal/reconstruction/prompts.py) | Compile the source-free v0.7 request and provide fixture rendering |
 | [reconstruction/procedure.py](../spo_legal/reconstruction/procedure.py) | Reconstruct an SR using recorded calls and retain the resulting prose |
 | [models/contracts.py](../spo_legal/models/contracts.py) | Define neutral requests, prepared requests, completions, failures and the runtime interface |
 | [models/runtime.py](../spo_legal/models/runtime.py) | Construct the installed model adapter without loading credentials or calling it |
@@ -495,6 +495,15 @@ without rewriting the serialized core.
 `verbalizer_input()` exposes that core alone. `compile_verbalizer()` loads its separate
 instructions; `completion()` saves the raw prose in `04_verbalization/response.txt`
 and the completed reconstruction in `05_final/reconstruction.txt`.
+
+The v0.7 template reads explicit scope before composing prose, preserves supplied
+wording with minimal grammatical changes, and prohibits added connections, repairs
+or narrator diagnostics. Five fictional examples illustrate these boundaries.
+Template contents and the prompt version are recorded through the existing compiler;
+no new execution step or output format is introduced. Structural validation remains
+unchanged, including rejection of empty object labels. The existing literal `_unk_`
+presence check cannot establish full fidelity. This prompt revision has source
+inspection only; verbalization and judge runs are deferred until translation is ready.
 
 The accepted attempt stays in its original stage folder. `05_final/representation.json`
 and `05_final/validation.json` are byte copies of that accepted core and its validation,

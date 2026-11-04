@@ -224,7 +224,7 @@ Prepared passage IDs/text + marked context
 | [Translator](../spo_legal/translation/direct/prompt_templates/translator.md) | Direct SPO first, entity/relationship separation, shared referents, connected decomposition and role/source audit | 0.10 |
 | [Synthetic examples](../spo_legal/translation/direct/prompt_templates/examples.json) | Two fixed fictional input/output demonstrations | Simple carrying plus nested purposes; simple conceptual inclusions plus joint sale/evidence/conclusion |
 | [Reference correction](../spo_legal/correction/prompt_templates/reference_correction.md) | Proposed edits for flagged records and necessary additions; Python checks scope and assembles the SR | 0.7 |
-| [Verbalizer](../spo_legal/reconstruction/prompt_templates/verbalizer.md) | Follow event and claim links in the accepted core; preserve unknown participants and source scope | 0.5 |
+| [Verbalizer](../spo_legal/reconstruction/prompt_templates/verbalizer.md) | Reconstruct supplied wording and explicit links; preserve scope without completing or repairing the SR | 0.7 |
 
 Templates are package resources, not an explanatory copy. Each component's `prompts.py` loads
 their actual text and records versions and hashes. The 2026-10-14 development batch
@@ -443,16 +443,38 @@ under `04_verbalization`; accepted user-facing outputs live under `05_final`.
 It has no original source,
 translator examples, reviewer notes, or selection metadata.
 
-Version 0.5 reads both formats. For v0.2 it follows represented section order and gives
-each section its own paragraph, preserving combined elements and resolving cross-section
-references. The accepted core enters the request unchanged. V0.1 retains the earlier
-instructions for distinct discussions identifiable from flat represented content.
+Version 0.7 reads both formats. For v0.2 it follows represented headings and section
+order, keeping distinct unsur discussions in separate paragraphs; one section can
+use several paragraphs. Cross-section references retain their actual scope. V0.1
+uses only discussion boundaries identifiable from the flat content. The accepted
+core enters the request unchanged.
 
-The verbalizer follows event participants and reconstructs their combined meaning as
-ordinary prose. It retains intended or reported status and does not treat an event label
-alone as an occurrence. If the sold item is unlinked, it stays unspecified; a nearby
-phone label is not sufficient to supply that missing participant. Previously saved
-statement-based action links remain readable without completing their missing content.
+The prompt asks the model to read attribution, intention, negation, conditions and
+AND/OR scope before writing assertions. It combines explicit activity properties,
+while unconnected activities remain separate sentences. Sharing a person/item or
+appearing next to another record does not authorize a temporal or causal connection.
+An event label alone does not establish an occurrence. Descriptive labels still
+carry content, but unused dictionary entries are not narrated as extra facts.
+
+Use the supplied content words, with only necessary grammar and punctuation; no
+synonyms, summaries, legal explanations or repairs. An absent participant stays
+absent, without inventing a narrator's claim that it is unknown. Generic activity
+labels cannot be expanded from mnemonic IDs. Preserve literal `_unk_`, quantities,
+qualifications and content repeated across different sections. The model must not
+merge distinct events or append its own diagnosis of incomplete/ambiguous SR.
+
+Five compact fictional examples in the template demonstrate a direct SPO, an
+activity with an intended handover, an attributed negative claim, two unconnected
+activities and an unspecified activity. They teach interpretation without supplying
+any real case's source or corrected answer. They are part of the versioned, hashed
+template; no extra call or example-loading mechanism is introduced.
+
+This revision changes instructions and the recorded prompt version only. Accepted
+schemas, model configuration, execution and output recording remain unchanged;
+empty-label acceptance has not been added. The existing `_unk_` presence check is
+mechanical, not a semantic fidelity assessment. No tests, compilation, prompt
+execution or model calls accompanied v0.7. Verbalization and judge runs are deferred
+until the translation pipeline is ready; these instructions are not measured results.
 
 Five substantive inputs are prepared manually in
 [deprecated/data/selection_manifest_substantive.json](../deprecated/data/selection_manifest_substantive.json).
