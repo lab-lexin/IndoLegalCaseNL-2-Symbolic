@@ -47,7 +47,8 @@ class ChatEndpointRuntime:
         return {
             "request_timeout_seconds": self.timeout,
             "idle_timeout_seconds": self.connection["idle_timeout_seconds"],
-            "max_attempts": 1,
+            "max_attempts": self.connection["retry"]["max_attempts"],
+            "retry_policy": dict(self.connection["retry"]),
             "backend": self.connection["backend"],
             "connection_sha256": self.connection["configuration_sha256"],
             "endpoint": self.connection["base_url"],

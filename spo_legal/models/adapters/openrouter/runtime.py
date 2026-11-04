@@ -49,7 +49,9 @@ class OpenRouterRuntime:
         return {
             "request_timeout_seconds": self.timeout,
             "idle_timeout_seconds": self.connection["idle_timeout_seconds"],
-            "max_attempts": 1, "backend": "openrouter_chat_completions",
+            "max_attempts": self.connection["retry"]["max_attempts"],
+            "retry_policy": deepcopy(self.connection["retry"]),
+            "backend": "openrouter_chat_completions",
             "endpoint": self.connection["base_url"],
             "connection_sha256": self.connection["configuration_sha256"],
             "upstream_preferences": deepcopy(self.connection["provider"]),

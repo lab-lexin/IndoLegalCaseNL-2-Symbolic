@@ -69,15 +69,20 @@ def summarize_usage(stages: dict[str, Any]) -> dict[str, Any]:
             if attempt_count is not None
             else None
         )
+        aggregated_attempt_usage = completion.get("usage_aggregation") == "all_reported_attempts"
+        if aggregated_attempt_usage:
+            unreported = completion["unreported_attempts"]
         summaries[stage] = {
             "model_calls": 1,
             "request_attempts": attempt_count,
             "unreported_attempts": unreported,
             "reported_tokens": tokens,
-            "usage_complete": attempt_count == 1
-            and all(
-                tokens[name] is not None
-                for name in ("input_tokens", "output_tokens", "total_tokens")
+            "usage_complete": (
+                completion["usage_complete"] if aggregated_attempt_usage else
+                attempt_count == 1 and all(
+                    tokens[name] is not None
+                    for name in ("input_tokens", "output_tokens", "total_tokens")
+                )
             ),
         }
     return {**combine_usage(summaries.values()), "stages": summaries}

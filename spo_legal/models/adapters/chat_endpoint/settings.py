@@ -10,6 +10,7 @@ from urllib.parse import urlsplit
 
 from ....errors import InputError
 from ...generation import GENERATION_CONTROLS
+from ...retry import retry_policy
 
 
 def load_connection(path: Path) -> dict:
@@ -27,6 +28,7 @@ def load_connection(path: Path) -> dict:
         "context_capacity",
         "model_identity",
         "allow_insecure_http",
+        "retry",
     }
     if (
         not isinstance(value, dict)
@@ -140,6 +142,7 @@ def load_connection(path: Path) -> dict:
         or any(not isinstance(item, str) for item in identity.values())
     ):
         raise InputError("invalid_endpoint_model_identity")
+    value["retry"] = retry_policy(value.get("retry"), default_attempts=1)
     value["base_url"] = value["base_url"].rstrip("/")
     value["configuration_sha256"] = hashlib.sha256(payload).hexdigest()
     return value

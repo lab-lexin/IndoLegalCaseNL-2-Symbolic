@@ -10,6 +10,7 @@ from typing import Any
 
 from ....errors import InputError
 from ...generation import validate_generation_controls
+from ...retry import retry_policy
 
 CONTROLS = {
     "reasoning_effort", "top_p", "top_k", "min_p", "seed",
@@ -39,7 +40,7 @@ def load_connection(path: Path) -> dict:
         raise InputError("unreadable_connection_config") from None
     required = {"format_version", "base_url", "api_key_env", "provider"}
     if (not isinstance(value, dict) or not required <= value.keys()
-            or value.keys() - required - {"idle_timeout_seconds", "model_aliases"}):
+            or value.keys() - required - {"idle_timeout_seconds", "model_aliases", "retry"}):
         raise InputError("invalid_openrouter_connection")
     if type(value["format_version"]) is not int or value["format_version"] != 1:
         raise InputError("unsupported_connection_version")
@@ -74,6 +75,7 @@ def load_connection(path: Path) -> dict:
             raise InputError("invalid_openrouter_model_aliases")
         for identifier in accepted:
             model_name(identifier)
+    value["retry"] = retry_policy(value.get("retry"), default_attempts=3)
     value["configuration_sha256"] = hashlib.sha256(raw).hexdigest()
     # Shared transport skips vLLM-only tokenization for hosted gateway requests.
     value["capabilities"] = {

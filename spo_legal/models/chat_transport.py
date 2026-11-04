@@ -1,11 +1,14 @@
-"""Shared one-attempt chat/SSE transport with durable partial-response evidence."""
+"""Shared chat/SSE transport with bounded retries and durable attempt evidence."""
 
 from __future__ import annotations
 
 import contextlib
 import json
+import math
 import os
+import socket
 import time
+from collections.abc import Callable
 from http.client import HTTPException
 from pathlib import Path
 from urllib.error import HTTPError, URLError
@@ -13,6 +16,7 @@ from urllib.request import HTTPRedirectHandler, ProxyHandler, Request, build_ope
 from uuid import uuid4
 
 from .contracts import Completion, CompletionFailure, PreparedRequest
+from .retry import TRANSIENT_HTTP, retry_after_seconds, retry_policy
 from .transport import classify_transport
 
 
@@ -98,18 +102,132 @@ class ChatClient:
     def complete(
         self, request: PreparedRequest, artifact_dir: Path | None
     ) -> Completion:
+        """Retry transport failures only; never join partial responses or alter input."""
+        started = time.monotonic()
+        policy = self.connection.get("retry") or retry_policy(None, default_attempts=1)
+        transport = None
+        if artifact_dir is not None:
+            transport = artifact_dir / "transport"
+            (transport / "attempts").mkdir(parents=True, exist_ok=False)
+        attempts = []
+
+        def aggregate(metadata: dict) -> dict:
+            submitted_attempts = [item for item in attempts if item.get("model_called")]
+            counters = {}
+            for name in normalized_usage(None):
+                known = [item["normalized_usage"].get(name) for item in attempts]
+                available = [value for value in known if value is not None]
+                counters[name] = sum(available) if available else None
+            return {
+                **metadata,
+                "model_called": any(item.get("model_called", False) for item in attempts),
+                "attempts": list(attempts),
+                "normalized_usage": counters,
+                "usage_aggregation": "all_reported_attempts",
+                "usage_complete": all(
+                    all(item["normalized_usage"].get(name) is not None
+                        for name in ("input_tokens", "output_tokens", "total_tokens"))
+                    for item in submitted_attempts
+                ),
+                "unreported_attempts": sum(
+                    not any(value is not None for value in item["normalized_usage"].values())
+                    for item in submitted_attempts
+                ),
+                "native_usage_scope": "last_attempt",
+                "reported_cost": sum(
+                    cost for item in attempts
+                    for cost in [(item.get("native_usage") or {}).get("cost")]
+                    if type(cost) in (int, float) and math.isfinite(cost) and cost >= 0
+                ),
+                "cost_complete": all(
+                    type((item.get("native_usage") or {}).get("cost")) in (int, float)
+                    and math.isfinite(item["native_usage"]["cost"])
+                    and item["native_usage"]["cost"] >= 0
+                    for item in submitted_attempts
+                ),
+                "wall_seconds": round(time.monotonic() - started, 3),
+                "retry_policy": policy,
+                "prior_uncertain_attempts": [
+                    item["attempt"] for item in attempts[:-1]
+                    if item["request_state"] == "uncertain"
+                ],
+                "transport_artifacts": "transport/" if transport is not None else None,
+            }
+
+        for number in range(1, policy["max_attempts"] + 1):
+            attempt_dir = transport / "attempts" / f"{number:02d}" if transport else None
+            if attempt_dir is not None:
+                attempt_dir.mkdir(exist_ok=False)
+
+            def progress(state: dict) -> None:
+                if transport is not None:
+                    write_status(transport / "progress.json", {
+                        **state, "previous_attempts": list(attempts),
+                        "retry_policy": policy,
+                    })
+            try:
+                result = self._complete_once(request, attempt_dir, number, progress)
+            except CompletionFailure as error:
+                item = {
+                    **error.metadata, "attempt": number, "status": "failed",
+                    "category": error.category,
+                }
+                attempts.append(item)
+                delay = policy["backoff_seconds"][min(number - 1, 1)]
+                requested_wait = item.get("retry_after_seconds")
+                retry = item.get("retryable", False) and number < policy["max_attempts"]
+                if requested_wait is not None:
+                    # Do not retry sooner than requested, or block indefinitely.
+                    retry = retry and requested_wait <= policy["max_retry_after_seconds"]
+                    delay = max(delay, requested_wait)
+                item["will_retry"] = retry
+                item["retry_delay_seconds"] = delay if retry else None
+                metadata = aggregate(error.metadata)
+                if transport is not None:
+                    write_status(transport / "progress.json", {
+                        **metadata, "status": "retry_wait" if retry else "failed",
+                        "category": error.category, "automatic_retry": retry,
+                    })
+                if not retry:
+                    raise CompletionFailure(
+                        error.category, list(attempts), text=error.text, metadata=metadata,
+                    ) from None
+                try:
+                    time.sleep(delay)
+                except KeyboardInterrupt:
+                    if transport is not None:
+                        write_status(transport / "progress.json", {
+                            **metadata, "status": "interrupted", "automatic_retry": False,
+                        })
+                    raise
+                continue
+            attempts.append({
+                **result.metadata, "attempt": number, "status": "completed",
+                "retryable": False,
+            })
+            metadata = aggregate(result.metadata)
+            if transport is not None:
+                write_status(transport / "progress.json", {
+                    **metadata, "status": "completed", "automatic_retry": number > 1,
+                })
+            return Completion(result.text, metadata, result.reasoning)
+
+    def _complete_once(
+        self, request: PreparedRequest, transport: Path | None, attempt: int,
+        progress: Callable[[dict], None],
+    ) -> Completion:
+        """Perform one request and retain its own partial content and counters."""
         started = time.monotonic()
         text, reasoning = [], []
         usage, finish, returned_model, first_output = None, None, None, None
         done, events, prompt_check = False, 0, {"status": "not_supported_by_connection"}
         submitted = False
         rejected = False
+        provider_failed = False
+        retryable = False
+        retry_after = None
         upstream_provider = response_id = router_metadata = provider_error = None
-        transport = None
-        if artifact_dir is not None:
-            transport = artifact_dir / "transport"
-            transport.mkdir(exist_ok=False)
-        state = {"status": "preparing", "attempt": 1, "automatic_retry": False}
+        state = {"status": "preparing", "attempt": attempt, "automatic_retry": attempt > 1}
 
         def metadata():
             return {
@@ -120,6 +238,8 @@ class ChatClient:
                     if done and finish is not None
                     else "rejected"
                     if rejected
+                    else "provider_failed"
+                    if provider_failed
                     else "uncertain"
                     if submitted
                     else "not_submitted"
@@ -130,7 +250,14 @@ class ChatClient:
                 "response_id": response_id,
                 "router_metadata": router_metadata,
                 "provider_error": provider_error,
+                "retryable": retryable,
+                "retry_after_seconds": retry_after,
                 "finish_reason": finish,
+                "output_budget": {
+                    "max_tokens": request.body["max_tokens"],
+                    "reasoning": request.body.get("reasoning"),
+                    "exhausted": finish == "length",
+                },
                 "wall_seconds": round(time.monotonic() - started, 3),
                 "first_output_seconds": first_output,
                 "stream_events": events,
@@ -153,6 +280,7 @@ class ChatClient:
             )
             if transport is not None:
                 write_status(transport / "progress.json", state)
+            progress(state)
 
         try:
             with contextlib.ExitStack() as stack:
@@ -291,21 +419,18 @@ class ChatClient:
                     if handle is not None:
                         handle.flush()
                         os.fsync(handle.fileno())
+                if finish == "length":
+                    raise ValueError("output_limit_reached")
                 if not done or finish is None:
                     raise ValueError("stream_ended_without_completion")
                 if not self.model_matches(request.body["model"], returned_model):
                     raise ValueError("returned_model_identity_mismatch")
                 if finish != "stop" or not "".join(text).strip():
-                    category = (
-                        "output_limit_reached"
-                        if finish == "length"
-                        else "incomplete_model_response"
-                    )
-                    raise ValueError(category)
+                    raise ValueError("incomplete_model_response")
                 save("completed")
                 return Completion(
                     "".join(text),
-                    {**metadata(), "attempts": [{"attempt": 1, "status": "completed"}]},
+                    metadata(),
                     "".join(reasoning),
                 )
         except KeyboardInterrupt:
@@ -316,6 +441,10 @@ class ChatClient:
                 # Gateways can fail after the backend accepted generation work.
                 rejected = error.code < 500 and error.code != 408
                 category = "http_" + str(error.code)
+                retryable = error.code in TRANSIENT_HTTP
+                retry_after = retry_after_seconds(
+                    error.headers.get("Retry-After") if error.headers else None
+                )
                 try:
                     payload = json.loads(error.read(128 * 1024))
                     if isinstance(payload, dict):
@@ -324,7 +453,12 @@ class ChatClient:
                     pass
                 error.close()
             elif isinstance(error, (TimeoutError, URLError, OSError, HTTPException)):
-                category = classify_transport(error)["category"]
+                classified = classify_transport(error)
+                category = classified["category"]
+                # File-writing failures must never cause another paid request.
+                retryable = classified["retryable"] and isinstance(
+                    error, (TimeoutError, URLError, HTTPException, ConnectionError, socket.gaierror)
+                )
             elif (
                 isinstance(error, ValueError)
                 and error.args
@@ -350,13 +484,26 @@ class ChatClient:
                 category = error.args[0]
             else:
                 category = "endpoint_" + type(error).__name__
+            if finish == "length":
+                # A timeout/EOF after a known length finish must not replay the budget.
+                category, retryable = "output_limit_reached", False
+            elif category == "endpoint_stream_error" and provider_error:
+                code = provider_error.get("code")
+                retryable = code in TRANSIENT_HTTP or str(code) in {
+                    str(value) for value in TRANSIENT_HTTP
+                }
+                # The provider explicitly failed this response; billing/remote work
+                # can remain unknown, but this differs from a silent connection loss.
+                provider_failed = True
+            elif category == "stream_ended_without_completion":
+                retryable = True
             save(
                 "incomplete" if category == "output_limit_reached" else "failed",
                 category,
             )
             raise CompletionFailure(
                 category,
-                [{"attempt": 1, "category": category, "retryable": False}]
+                [{"attempt": attempt, "category": category, "retryable": retryable}]
                 if submitted
                 else [],
                 text="".join(text),
