@@ -119,18 +119,43 @@ was run. The preceding v0.9
 produced four structurally accepted SRs and an initial cycle rejection in Bale Bandung.
 Source review found substantial meaning errors; no test suite or reconstruction was run.
 Validation, bounded correction and reconstruction remain shared.
-The `staged` implementation is selectable. Its v0.13 flow makes five separate calls:
+OpenRouter now uses up to three attempts for temporary technical failures, with
+per-attempt evidence and usage accounting. Connection profiles can set
+`"retry": {"max_attempts": 1}` to disable retries. Output-limit exhaustion is retained
+as an incomplete response and is not automatically retried. See
+[retry and token-budget behavior](docs/CODEBASE.md#technical-retries-and-output-budgets).
+The [DeepInfra standard-route pilot](runs/development/v15t2di_none_r2/review.md)
+used a 131,072-token allowance: Sukoharjo completed structurally, while Bondowoso
+stopped during encoding with a local PermissionError. Retry recovery was not exercised.
+
+The `staged` implementation is selectable. Its v0.15 flow makes five separate calls:
 entity inventory -> reference resolution -> description division -> recursive unpacking
 -> SPO encoding. Code collects the result into the same v0.2 SR. Models receive selected
 reasoning under prepared article/element headings, without an external CONTEXT block.
 The initial entity dictionary can be incomplete. References uses its supported identities
-and leaves uncertain expressions unchanged. Division returns exact source descriptions;
-unpacking exposes their participants, qualifications and connections; encoding writes
-the actual SPOs/groups. Code checks handoffs and saves differences/source mappings,
-without certifying semantic faithfulness. Five connected fictional examples demonstrate
+and leaves uncertain expressions unchanged. Division identifies simpler activities,
+states and relationships with exact source support. Unpacking returns compact id/edges
+trees with optional notes, linked to unchanged division descriptions. It records new
+names as pending declarations rather than requiring labels or per-child quotations.
+Encoding writes SPOs/groups and completes their object dictionary; code declares
+explicit literal values. Final unresolved references are rejected with an inspectable
+candidate and precise errors. Entity dictionaries stay flat; identity grouping remains
+deferred. Five connected fictional examples demonstrate
 the stages. The [current I/O guide](docs/TRANSLATION_PIPELINE_REALIZATION.md#current-five-step-pipeline)
 explains each output and its owner.
 
+`configs/experiments/staged_v015_morph_none_two_theft.json` was attempted on 4 November.
+The [v0.15 run review](runs/development/v15t2morph_none_r1/review.md) records Bondowoso's
+three completed stages and Morph 502 interruption during unpacking; Sukoharjo was not run.
+No tests or model calls accompanied this implementation. Task input snapshots now
+omit accumulated runner state; division saves descriptions.json, and unpacking saves
+its result in output.json with pending declarations in inspection.json.
+The previous `configs/experiments/staged_v014_morph_none_two_theft.json` was used for the
+[v0.14 non-reasoning pilot](runs/development/v14t2morph_none/review.md). Eight calls
+completed through Morph. Both cases passed division but stopped at unpacking due to
+missing object declarations. Division became finer (65/25 descriptions), while reference
+resolution remained inconsistent. Neither reached encoding or final value declaration.
+No correction or separate test suite accompanied that run. The previous
 `configs/experiments/staged_v013_morph_none_two_theft.json` is the configuration for
 the [authorized non-reasoning pilot](runs/development/v13t2morph_none/review.md).
 Nine calls exercised all five stage types. Bondowoso failed unpacking order; Sukoharjo
