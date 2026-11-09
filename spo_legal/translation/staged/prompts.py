@@ -39,14 +39,18 @@ SCHEMAS = dict(zip(STAGES, (
 )))
 
 
-def passage_document(data: dict[str, Any]) -> str:
-    """Display unchanged text within the prepared article and element containers."""
+def passage_document(data: dict[str, Any], *, include_units: bool = False) -> str:
+    """Keep each element's source, divided units and accepted trees adjacent."""
     def display(identifier: str, text: str) -> str:
         return f"[{identifier}]\n{text}"
 
     sections = ["SELECTED REASONING"]
     passages = {item["id"]: item["text"] for item in data["passages"]}
     layout = {item["id"]: item for item in section_layout(data)}
+    divided = (
+        {item["id"]: item for item in data["division"]["sections"]}
+        if include_units else {}
+    )
     for analysis in data["analyses"]:
         sections.append(
             f"ANALYSIS {analysis['id']}\n"
@@ -62,6 +66,16 @@ def passage_document(data: dict[str, Any]) -> str:
             )
             for identifier in section["passage_ids"]:
                 sections.append(display(identifier, passages[identifier]))
+            if include_units:
+                units = divided[section["id"]]["units"]
+                sections.append("Description units in this element:\n" + json_block([
+                    {key: unit[key] for key in ("id", "description", "source_fragments")}
+                    for unit in units
+                ]))
+                if "unpacking" in data:
+                    sections.append("Accepted trees in this element:\n" + json_block({
+                        unit["id"]: data["unpacking"]["trees"][unit["id"]] for unit in units
+                    }))
     return "\n\n".join(sections)
 
 
@@ -71,21 +85,13 @@ def stage_input(stage: str, data: dict[str, Any]) -> str:
     result = (
         "## Entity inventory\n\n"
         + json_block(data["referents"])
-        + "\n\n## Selected text\n\n" + passage_document(data)
+        + "\n\n## Selected text\n\n" + passage_document(
+            data, include_units=stage in {"translation_unpacking", "translation_encoding"},
+        )
         + "\n\n## Unresolved issues\n\n" + json_block(data.get("issues", []))
     )
-    if stage in {"translation_unpacking", "translation_encoding"}:
-        descriptions = {"sections": [
-            {"id": section["id"], "descriptions": [
-                {key: unit[key] for key in ("id", "description", "source_fragments")}
-                for unit in section["units"]
-            ]}
-            for section in data["division"]["sections"]
-        ]}
-        result += "\n\n## Description roots and source trace\n\n" + json_block(descriptions)
     if stage == "translation_encoding":
-        result += "\n\n## Structure to encode\n\n" + json_block(data["unpacking"])
-        result += "\n\n## Object declarations to resolve here\n\n" + json_block(data["pending_objects"])
+        result += "\n\n## IDs requiring labels\n\n" + json_block(list(data["pending_objects"]))
     return result
 
 
@@ -102,7 +108,7 @@ def stage_snapshot(stage: str, data: dict[str, Any]) -> dict[str, Any]:
     if stage in {"translation_unpacking", "translation_encoding"}:
         snapshot["division"] = data["division"]
     if stage == "translation_encoding":
-        snapshot.update(unpacking=data["unpacking"], pending_objects=data["pending_objects"])
+        snapshot.update(unpacking=data["unpacking"], pending_objects=list(data["pending_objects"]))
     return snapshot
 
 
@@ -168,6 +174,6 @@ def compile_stage(
         response_schema=SCHEMAS[stage](),
         response_contract=(
             f"staged_{stage.removeprefix('translation_')}"
-            + "_v11"
+            + "_v16"
         ),
     )

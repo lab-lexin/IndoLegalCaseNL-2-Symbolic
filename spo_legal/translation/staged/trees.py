@@ -2,11 +2,12 @@
 
 from __future__ import annotations
 
+import math
 import re
 import unicodedata
 from typing import Any
 
-from .contracts import issues, readable_id, record, require, string
+from .contracts import issues, readable_id, record, require, requires_target, string
 from .decomposition import _locate_fragments, walk_units
 from .scopes import section_layout
 
@@ -26,7 +27,7 @@ def inspect_trees(output: Any, data: dict) -> dict:
             missing_ids=sorted(roots.keys() - output["trees"].keys()),
             extra_ids=sorted(output["trees"].keys() - roots.keys()))
     uses: dict[str, list[str]] = {}
-    root_nodes, root_locations = {}, {}
+    root_locations, content_references = {}, []
     sources = {item["id"]: item["text"] for item in data["passages"]}
     layout = {item["id"]: item for item in section_layout(data)}
 
@@ -37,8 +38,6 @@ def inspect_trees(output: Any, data: dict) -> dict:
         uses.setdefault(identifier, []).append(path)
 
     def target(value: Any, path: str) -> None:
-        if value is None:
-            return
         if isinstance(value, str):
             remember(value, path)
             return
@@ -69,7 +68,37 @@ def inspect_trees(output: Any, data: dict) -> dict:
             require(isinstance(edge, list) and len(edge) == 2,
                     "expected_relation_target_pair", edge_path, node_id=value["id"])
             string(edge[0], edge_path + "[0]")
-            target(edge[1], edge_path + "[1]")
+            if edge[1] is None:
+                require(not requires_target(edge[0]), "connector_requires_target",
+                        edge_path + "[1]", predicate=edge[0])
+            else:
+                target(edge[1], edge_path + "[1]")
+
+    def content(value: Any, path: str, owner: str, *, reference: bool = True) -> None:
+        """Conjoin complete node contents, never bare participants."""
+        require(isinstance(value, dict), "expected_content_expression", path)
+        if "id" in value:
+            node(value, path)
+            return
+        if "ref" in value:
+            require(reference, "bare_root_content_reference", path)
+            record(value, {"ref"}, set(), path)
+            identifier = value["ref"]
+            require(isinstance(identifier, str) and identifier in roots,
+                    "unknown_content_reference", path + ".ref")
+            require(roots[identifier][0] == roots[owner][0],
+                    "content_reference_in_other_section", path + ".ref")
+            require(output["trees"][identifier] is not None,
+                    "content_reference_to_heading", path + ".ref")
+            content_references.append({"from": owner, "to": identifier, "path": path + ".ref"})
+            return
+        operator = "and" if "and" in value else "or"
+        record(value, {operator}, set(), path)
+        members = value[operator]
+        require(isinstance(members, list) and len(members) >= 2,
+                "invalid_content_conjunction", path + "." + operator)
+        for index, member in enumerate(members):
+            content(member, f"{path}.{operator}[{index}]", owner)
 
     for identifier, (section_id, description) in roots.items():
         root_locations[identifier] = _locate_fragments(
@@ -78,18 +107,34 @@ def inspect_trees(output: Any, data: dict) -> dict:
         )
         tree = output["trees"][identifier]
         if tree is not None:
-            node(tree, f"$.trees.{identifier}")
-        root_nodes[identifier] = tree["id"] if tree is not None else None
+            content(tree, f"$.trees.{identifier}", identifier, reference=False)
+    dependencies = {identifier: [] for identifier in roots}
+    for link in content_references:
+        dependencies[link["from"]].append(link)
+    finished, active = set(), set()
+
+    def check_references(identifier: str) -> None:
+        if identifier in finished:
+            return
+        active.add(identifier)
+        for link in dependencies[identifier]:
+            require(link["to"] not in active, "cyclic_content_reference", link["path"])
+            check_references(link["to"])
+        active.remove(identifier)
+        finished.add(identifier)
+
+    for identifier in roots:
+        check_references(identifier)
     pending = {identifier: paths for identifier, paths in uses.items()
                if identifier not in data["referents"]}
     return {
-        "root_nodes": root_nodes, "source_locations": root_locations,
+        "source_locations": root_locations, "content_references": content_references,
         "pending_objects": pending, "meaning_assessed": False,
     }
 
 
 def declare_values(encoded: dict, reserved: set[str], record_paths: dict[str, str]) -> list[dict]:
-    """Promote only explicit {value: text} targets; never guess missing ID labels.
+    """Check staged endpoint syntax and promote only explicit {value: text} targets.
 
     Allocation does not merge entities or literals. Raw undeclared string IDs remain
     errors for the shared validator, rather than being silently blessed as objects.
@@ -101,10 +146,19 @@ def declare_values(encoded: dict, reserved: set[str], record_paths: dict[str, st
         for statement in statements:
             path = record_paths[statement["id"]]
             triple = statement["spo"]
-            require(isinstance(triple[0], str), "expected_subject_id", path + ".spo[0]",
-                    record_id=statement["id"])
+            readable_id(triple[0], path + ".spo[0]")
             string(triple[1], path + ".spo[1]")
             value = triple[2]
+            if value is None:
+                require(not requires_target(triple[1]), "connector_requires_target",
+                        path + ".spo[2]", record_id=statement["id"], predicate=triple[1])
+            elif isinstance(value, str):
+                readable_id(value, path + ".spo[2]")
+            elif not isinstance(value, dict):
+                require(type(value) in (int, float), "expected_id_number_value_or_null",
+                        path + ".spo[2]", record_id=statement["id"])
+                require(type(value) is int or math.isfinite(value), "nonfinite_number",
+                        path + ".spo[2]", record_id=statement["id"])
             if not isinstance(value, dict):
                 continue
             record(value, {"value"}, set(), path + ".spo[2]")

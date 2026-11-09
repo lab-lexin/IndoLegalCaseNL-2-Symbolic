@@ -6,10 +6,9 @@ import re
 from typing import Any
 
 from ...errors import InputError
-from ...representation.schema import SECTION_SCHEMA_VERSION, provider_schema
 from ..contracts import TranslationStageError
 
-STAGED_VERSION = "0.15"
+STAGED_VERSION = "0.18"
 StagedTranslationError = TranslationStageError
 STAGES = (
     "translation_entities",
@@ -20,7 +19,20 @@ STAGES = (
 )
 ASSEMBLY_STAGE = "translation_assembly"
 PROMPT_VERSIONS = dict.fromkeys(STAGES, STAGED_VERSION)
-READABLE_ID = re.compile(r"[a-z][a-z0-9]*(?:_[a-z0-9]+)*\Z")
+ID_PATTERN = r"^[a-z][a-z0-9]*(?:_[a-z0-9]+)*$"
+READABLE_ID = re.compile(ID_PATTERN)
+# These standalone links require an endpoint. This is not a complete Indonesian
+# connective inventory, nor a classifier of their meaning/attachment.
+LINK_WORDS = (
+    "untuk", "karena", "sebab", "sehingga", "lalu", "kemudian", "selanjutnya",
+    "sebelum", "sesudah", "setelah", "dan", "atau", "ke", "dari", "kepada",
+    "oleh", "berdasarkan", "sebagai", "terhadap", "mengenai", "di", "dengan",
+)
+LINK_PATTERN = r"^\s*(?:" + "|".join(
+    "".join(f"[{letter.lower()}{letter.upper()}]" for letter in word)
+    for word in LINK_WORDS
+) + r")\s*$"
+RELATIONAL_LINK = re.compile(LINK_PATTERN)
 
 
 class ContractError(InputError):
@@ -56,10 +68,14 @@ def readable_id(value: Any, path: str) -> None:
     require(bool(READABLE_ID.fullmatch(value)), "invalid_readable_id", path)
 
 
+def requires_target(predicate: str) -> bool:
+    return RELATIONAL_LINK.search(predicate) is not None
+
+
 def object_labels(value: Any, path: str = "$.objects") -> None:
     require(isinstance(value, dict), "expected_object_dictionary", path)
     for identifier, label in value.items():
-        string(identifier, path)
+        readable_id(identifier, f"{path}.{identifier}")
         string(label, f"{path}.{identifier}")
 
 
@@ -95,7 +111,11 @@ def array(items: dict[str, Any]) -> dict[str, Any]:
     return {"type": "array", "items": items}
 
 
-TEXT = {"type": "string"}
+# Keep the provider grammar portable. DeepInfra rejects propertyNames; negation
+# and uniqueness constraints also remain local instead of relying on its backend.
+# Local checks enforce dictionary IDs, blank text, duplicate members and link arity.
+TEXT = {"type": "string", "minLength": 1}
+IDENTIFIER = {"type": "string", "minLength": 1, "pattern": ID_PATTERN}
 LABELS = {"type": "object", "additionalProperties": TEXT}
 TEXT_LIST = array(TEXT)
 
@@ -122,40 +142,48 @@ def fragment_schema() -> dict[str, Any]:
 
 
 def division_schema() -> dict[str, Any]:
-    description = obj({"description": TEXT, "source_fragments": array(fragment_schema())},
+    fragments = {**array(fragment_schema()), "minItems": 1}
+    description = obj({"description": TEXT, "source_fragments": fragments},
                       ["description", "source_fragments"])
-    section = obj({"id": TEXT, "descriptions": array(description)}, ["id", "descriptions"])
-    return obj({"sections": array(section), "issues": TEXT_LIST}, ["sections"])
+    section = obj({"id": TEXT, "descriptions": {**array(description), "minItems": 1}},
+                  ["id", "descriptions"])
+    return obj({"sections": {**array(section), "minItems": 1}, "issues": TEXT_LIST}, ["sections"])
 
 
 def unpacking_schema() -> dict[str, Any]:
     target = {"$ref": "#/$defs/target"}
-    edge = {"type": "array", "minItems": 2, "maxItems": 2,
-            "prefixItems": [TEXT, target]}
-    node = obj({"id": TEXT, "note": TEXT, "edges": array(edge)}, ["id", "edges"])
+    # Null is structurally available for unary predicates; local validation rejects
+    # it for known relational connectors. Do not send unsupported schema negation.
+    edge = {"type": "array", "minItems": 2, "maxItems": 2, "prefixItems": [
+        TEXT, {"anyOf": [target, {"type": "null"}]},
+    ]}
+    node = obj({"id": IDENTIFIER, "note": TEXT, "edges": array(edge)}, ["id", "edges"])
+    content = {"$ref": "#/$defs/content"}
+    conjunctions = [
+        obj({operator: {"type": "array", "items": content, "minItems": 2}}, [operator])
+        for operator in ("and", "or")
+    ]
     schema = obj({
         "trees": {"type": "object", "additionalProperties": {
-            "anyOf": [{"$ref": "#/$defs/node"}, {"type": "null"}]}},
+            "anyOf": [{"$ref": "#/$defs/node"}, *conjunctions, {"type": "null"}]}},
         "issues": TEXT_LIST,
     }, ["trees"])
     schema["$defs"] = {
         "node": node,
-        "target": {"anyOf": [TEXT, {"type": "null"}, {"$ref": "#/$defs/node"},
+        "content": {"anyOf": [
+            {"$ref": "#/$defs/node"}, *conjunctions,
+            obj({"ref": IDENTIFIER}, ["ref"]),
+        ]},
+        "target": {"anyOf": [IDENTIFIER, {"$ref": "#/$defs/node"},
                              obj({"value": TEXT}, ["value"]),
-                             obj({"and": array(target)}, ["and"]),
-                             obj({"or": array(target)}, ["or"])]},
+                             obj({"and": {**array(target), "minItems": 2}}, ["and"]),
+                             obj({"or": {**array(target), "minItems": 2}}, ["or"])]},
     }
     return schema
 
 
 def encoding_schema() -> dict[str, Any]:
-    core = provider_schema(SECTION_SCHEMA_VERSION)["properties"]["sections"]["items"]
-    records = core["properties"]
-    target = records["statements"]["items"]["properties"]["spo"]["prefixItems"][2]
-    target["anyOf"].append(obj({"value": TEXT}, ["value"]))
-    placement = obj({"unit_id": TEXT, "statements": records["statements"],
-                     "groups": records["groups"]}, ["unit_id", "statements", "groups"])
-    return obj({"new_objects": LABELS, "placements": array(placement),
-                "issues": TEXT_LIST}, ["new_objects", "placements"])
+    """The model labels pending IDs; code owns all SPO/group serialization."""
+    return obj({"new_objects": LABELS, "issues": TEXT_LIST}, ["new_objects"])
 
 

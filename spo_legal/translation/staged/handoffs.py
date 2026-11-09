@@ -5,10 +5,12 @@ from __future__ import annotations
 from copy import deepcopy
 from typing import Any
 
-from .contracts import STAGES, issues, object_labels, readable_id, record, require, string
+from .compilation import compile_trees
+from .contracts import STAGES, issues, object_labels, record, require, string
 from .decomposition import inspect_decomposition, walk_units
 from .graph import assemble_graph
 from .references import resolve_references
+from .preservation import require_preservation
 from .scopes import section_layout
 from .trees import declare_values, inspect_trees
 
@@ -31,8 +33,6 @@ def _skeleton(sections: list[dict]) -> dict:
 def _inventory(output: Any, data: dict) -> tuple[dict, dict]:
     record(output, {"entities"}, {"issues"}, "$")
     object_labels(output["entities"], "$.entities")
-    for identifier in output["entities"]:
-        readable_id(identifier, f"$.entities.{identifier}")
     result = deepcopy(data)
     result["referents"] = deepcopy(output["entities"])
     result["issues"] = issues(output)
@@ -102,31 +102,25 @@ def _unpacking(output: Any, data: dict) -> tuple[dict, dict]:
 
 
 def _encoding(output: Any, data: dict) -> tuple[dict, dict]:
-    record(output, {"new_objects", "placements"}, {"issues"}, "$")
+    record(output, {"new_objects"}, {"issues"}, "$")
     encoded = _skeleton(data["division"]["sections"])
     object_labels(output["new_objects"], "$.new_objects")
     known_objects = set(data["referents"])
     require(not known_objects.intersection(output["new_objects"]), "redeclared_object")
+    pending = set(data["pending_objects"])
+    require(set(output["new_objects"]) == pending, "changed_pending_object_ids", "$.new_objects",
+            missing_ids=sorted(pending - output["new_objects"].keys()),
+            extra_ids=sorted(output["new_objects"].keys() - pending))
     encoded["new_objects"] = deepcopy(output["new_objects"])
     nodes = {unit["id"]: unit for section in encoded["sections"]
              for unit in walk_units(section["units"])}
-    require(isinstance(output["placements"], list), "expected_placements_array")
-    seen = set()
-    for index, placement in enumerate(output["placements"]):
-        path = f"$.placements[{index}]"
-        record(placement, {"unit_id", "statements", "groups"}, set(), path)
+    placements, record_sources = compile_trees(data)
+    for placement in placements:
         identifier = placement["unit_id"]
-        require(isinstance(identifier, str) and identifier in nodes,
-                "unknown_placement_unit", path + ".unit_id", unit_id=identifier)
-        require(identifier not in seen, "duplicate_placement_unit", path + ".unit_id", unit_id=identifier)
-        seen.add(identifier)
-        if data["unpacking"]["trees"][identifier] is None:
-            require(placement["statements"] == [] and placement["groups"] == [],
-                    "assertion_for_empty_tree", path, unit_id=identifier)
-        nodes[identifier]["statements"] = deepcopy(placement["statements"])
-        nodes[identifier]["groups"] = deepcopy(placement["groups"])
-    require(seen == set(nodes), "missing_placement_unit", "$.placements",
-            missing_ids=sorted(set(nodes) - seen))
+        # Share internal compiled records so literal allocation is reflected in
+        # compiled.json as well as the assembled candidate; model output is untouched.
+        nodes[identifier]["statements"] = placement["statements"]
+        nodes[identifier]["groups"] = placement["groups"]
     encoded["issues"] = [*data.get("issues", []), *issues(output)]
     # Check record shape before touching triples; the shared validator judges closure.
     inspection = inspect_decomposition(encoded, data)
@@ -134,13 +128,17 @@ def _encoding(output: Any, data: dict) -> tuple[dict, dict]:
     for unit in nodes.values():
         reserved.update(item["id"] for item in [*unit["statements"], *unit["groups"]])
     record_paths = {item["id"]: f"$.placements[{i}].statements[{j}]"
-                    for i, placement in enumerate(output["placements"])
+                    for i, placement in enumerate(placements)
                     for j, item in enumerate(placement["statements"])}
     declarations = declare_values(encoded, reserved, record_paths)
+    preservation = require_preservation(encoded, data)
     declaration_report = {"values": declarations, "identity_grouping": "deferred"}
     core, mappings = assemble_graph(encoded, data, inspection)
     report = deepcopy(mappings["final_structure"])
-    artifacts = {"declarations.json": declaration_report}
+    artifacts = {
+        "compiled.json": {"placements": placements, "record_sources": record_sources},
+        "declarations.json": declaration_report, "inspection.json": preservation,
+    }
     if not report["valid"]:
         report["errors"] = [{**error, "artifact": "candidate.json"} for error in report["errors"]]
         artifacts["candidate.json"] = core

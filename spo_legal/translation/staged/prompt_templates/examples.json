@@ -163,49 +163,7 @@
         "issues": []
       },
       "translation_encoding": {
-        "new_objects": {},
-        "placements": [
-          {
-            "unit_id": "d_a1_u1_1",
-            "statements": [],
-            "groups": []
-          },
-          {
-            "unit_id": "d_a1_u1_2",
-            "statements": [
-              {
-                "id": "s_nama",
-                "spo": [
-                  "adi",
-                  "bernama",
-                  {
-                    "value": "adi"
-                  }
-                ]
-              }
-            ],
-            "groups": []
-          },
-          {
-            "unit_id": "d_a1_u2_1",
-            "statements": [],
-            "groups": []
-          },
-          {
-            "unit_id": "d_a1_u2_2",
-            "statements": [
-              {
-                "id": "s_milik",
-                "spo": [
-                  "kamera",
-                  "milik",
-                  "budi"
-                ]
-              }
-            ],
-            "groups": []
-          }
-        ]
+        "new_objects": {}
       }
     }
   },
@@ -351,20 +309,19 @@
             ]
           },
           "d_a1_u1_2": {
-            "id": "mengendarai_mobil",
-            "edges": [
-              [
-                "pelaku",
-                "budi"
-              ],
-              [
-                "objek",
-                "mobil_taksi"
-              ],
-              [
-                "dan",
-                "membawa_mobil"
-              ]
+            "and": [
+              {
+                "id": "budi",
+                "edges": [
+                  [
+                    "mengendarai",
+                    "mobil_taksi"
+                  ]
+                ]
+              },
+              {
+                "ref": "d_a1_u1_3"
+              }
             ]
           },
           "d_a1_u1_3": {
@@ -423,205 +380,11 @@
       },
       "translation_encoding": {
         "new_objects": {
-          "meninggalkan_mobil": "kegiatan adi meninggalkan mobil taksi",
-          "makan_di_warung": "makan di warung yang disebut sebagai tujuan; pelaksanaan tidak dinyatakan",
-          "mengendarai_mobil": "kegiatan budi mengendarai mobil taksi",
-          "membawa_mobil": "kegiatan budi membawa mobil taksi ke kota",
-          "penyerahan_mobil": "penyerahan mobil kepada didik dan hengki sebagai tujuan, bukan pernyataan selesai"
-        },
-        "placements": [
-          {
-            "unit_id": "d_a1_u1_1",
-            "statements": [
-              {
-                "id": "s_tinggal_pelaku",
-                "spo": [
-                  "meninggalkan_mobil",
-                  "pelaku",
-                  "adi"
-                ]
-              },
-              {
-                "id": "s_tinggal_objek",
-                "spo": [
-                  "meninggalkan_mobil",
-                  "objek",
-                  "mobil_taksi"
-                ]
-              },
-              {
-                "id": "s_tinggal_untuk",
-                "spo": [
-                  "meninggalkan_mobil",
-                  "untuk",
-                  "makan_di_warung"
-                ]
-              },
-              {
-                "id": "s_makan_pelaku",
-                "spo": [
-                  "makan_di_warung",
-                  "pelaku",
-                  "adi"
-                ]
-              },
-              {
-                "id": "s_makan_di",
-                "spo": [
-                  "makan_di_warung",
-                  "di",
-                  "warung"
-                ]
-              }
-            ],
-            "groups": []
-          },
-          {
-            "unit_id": "d_a1_u1_2",
-            "statements": [
-              {
-                "id": "s_kendara_pelaku",
-                "spo": [
-                  "mengendarai_mobil",
-                  "pelaku",
-                  "budi"
-                ]
-              },
-              {
-                "id": "s_kendara_objek",
-                "spo": [
-                  "mengendarai_mobil",
-                  "objek",
-                  "mobil_taksi"
-                ]
-              }
-            ],
-            "groups": [
-              {
-                "id": "g_mengendarai",
-                "operator": "AND",
-                "members": [
-                  "s_kendara_pelaku",
-                  "s_kendara_objek"
-                ]
-              },
-              {
-                "id": "g_kegiatan_budi",
-                "operator": "AND",
-                "members": [
-                  "g_mengendarai",
-                  "g_membawa"
-                ]
-              }
-            ]
-          },
-          {
-            "unit_id": "d_a1_u1_3",
-            "statements": [
-              {
-                "id": "s_bawa_pelaku",
-                "spo": [
-                  "membawa_mobil",
-                  "pelaku",
-                  "budi"
-                ]
-              },
-              {
-                "id": "s_bawa_objek",
-                "spo": [
-                  "membawa_mobil",
-                  "objek",
-                  "mobil_taksi"
-                ]
-              },
-              {
-                "id": "s_bawa_ke",
-                "spo": [
-                  "membawa_mobil",
-                  "ke",
-                  "kota"
-                ]
-              },
-              {
-                "id": "s_bawa_untuk",
-                "spo": [
-                  "membawa_mobil",
-                  "untuk",
-                  "penyerahan_mobil"
-                ]
-              },
-              {
-                "id": "s_serah_objek",
-                "spo": [
-                  "penyerahan_mobil",
-                  "objek",
-                  "mobil_taksi"
-                ]
-              },
-              {
-                "id": "s_serah_didik",
-                "spo": [
-                  "penyerahan_mobil",
-                  "kepada",
-                  "didik"
-                ]
-              },
-              {
-                "id": "s_serah_hengki",
-                "spo": [
-                  "penyerahan_mobil",
-                  "kepada",
-                  "hengki"
-                ]
-              }
-            ],
-            "groups": [
-              {
-                "id": "g_penerima",
-                "operator": "AND",
-                "members": [
-                  "s_serah_didik",
-                  "s_serah_hengki"
-                ]
-              },
-              {
-                "id": "g_membawa",
-                "operator": "AND",
-                "members": [
-                  "s_bawa_pelaku",
-                  "s_bawa_objek",
-                  "s_bawa_ke",
-                  "s_bawa_untuk",
-                  "s_serah_objek",
-                  "s_serah_didik",
-                  "s_serah_hengki"
-                ]
-              }
-            ]
-          },
-          {
-            "unit_id": "d_a1_u1_4",
-            "statements": [
-              {
-                "id": "s_mesin_dari",
-                "spo": [
-                  "mesin_mobil",
-                  "mesin dari",
-                  "mobil_taksi"
-                ]
-              },
-              {
-                "id": "s_mesin_menyala",
-                "spo": [
-                  "mesin_mobil",
-                  "menyala",
-                  null
-                ]
-              }
-            ],
-            "groups": []
-          }
-        ]
+          "meninggalkan_mobil": "meninggalkan",
+          "makan_di_warung": "makan",
+          "membawa_mobil": "membawa",
+          "penyerahan_mobil": "diserahkan"
+        }
       }
     }
   },
@@ -773,53 +536,7 @@
       "translation_encoding": {
         "new_objects": {
           "dia_belum_jelas": "orang yang disebut dia dalam p2; adi atau budi belum dapat dipastikan"
-        },
-        "placements": [
-          {
-            "unit_id": "d_a1_u1_1",
-            "statements": [
-              {
-                "id": "s_teman",
-                "spo": [
-                  "adi",
-                  "teman",
-                  "budi"
-                ]
-              }
-            ],
-            "groups": []
-          },
-          {
-            "unit_id": "d_a1_u1_2",
-            "statements": [
-              {
-                "id": "s_belum_sempat",
-                "spo": [
-                  "dia_belum_jelas",
-                  "belum sempat menjual",
-                  "kamera"
-                ]
-              }
-            ],
-            "groups": []
-          },
-          {
-            "unit_id": "d_a1_u1_3",
-            "statements": [
-              {
-                "id": "s_nomor",
-                "spo": [
-                  "kamera",
-                  "nomor",
-                  {
-                    "value": "_unk_"
-                  }
-                ]
-              }
-            ],
-            "groups": []
-          }
-        ]
+        }
       }
     }
   },
@@ -950,63 +667,9 @@
       },
       "translation_encoding": {
         "new_objects": {
-          "membawa_kamera_p2": "kegiatan adi membawa kamera ke rumah adi dalam p2",
+          "membawa_kamera_p2": "membawa",
           "rumah_adi": "rumah yang disebut sebagai rumah adi; kepemilikan tidak ditegaskan"
-        },
-        "placements": [
-          {
-            "unit_id": "d_a1_u1_1",
-            "statements": [
-              {
-                "id": "s_membawa_p1",
-                "spo": [
-                  "adi",
-                  "membawa",
-                  "kamera"
-                ]
-              }
-            ],
-            "groups": []
-          },
-          {
-            "unit_id": "d_a1_u1_2",
-            "statements": [
-              {
-                "id": "s_bawa_pelaku",
-                "spo": [
-                  "membawa_kamera_p2",
-                  "pelaku",
-                  "adi"
-                ]
-              },
-              {
-                "id": "s_bawa_objek",
-                "spo": [
-                  "membawa_kamera_p2",
-                  "objek",
-                  "kamera"
-                ]
-              },
-              {
-                "id": "s_bawa_ke",
-                "spo": [
-                  "membawa_kamera_p2",
-                  "ke",
-                  "rumah_adi"
-                ]
-              },
-              {
-                "id": "s_rumah_dari",
-                "spo": [
-                  "rumah_adi",
-                  "rumah dari",
-                  "adi"
-                ]
-              }
-            ],
-            "groups": []
-          }
-        ]
+        }
       }
     }
   },
@@ -1021,6 +684,10 @@
         {
           "id": "p2",
           "text": "barang sesuatu tidak perlu mempunyai harga ekonomis"
+        },
+        {
+          "id": "p3",
+          "text": "penilaian berdasarkan keterangan saksi adi dan keterangan saksi budi"
         }
       ],
       "context": [],
@@ -1033,7 +700,8 @@
           "charge": "contoh fiktif",
           "passage_ids": [
             "p1",
-            "p2"
+            "p2",
+            "p3"
           ],
           "context_ids": [],
           "elements": [
@@ -1042,7 +710,8 @@
               "heading": "contoh pengertian",
               "passage_ids": [
                 "p1",
-                "p2"
+                "p2",
+                "p3"
               ]
             }
           ]
@@ -1052,7 +721,10 @@
     "outputs": {
       "translation_entities": {
         "entities": {
-          "unsur_barang_siapa": "konsep barang siapa yang didefinisikan dalam p1"
+          "unsur_barang_siapa": "konsep barang siapa yang didefinisikan dalam p1",
+          "penilaian": "penilaian yang dibahas dalam p3",
+          "adi": "saksi bernama adi",
+          "budi": "saksi bernama budi"
         }
       },
       "translation_references": {
@@ -1064,6 +736,10 @@
           {
             "id": "p2",
             "text": "barang sesuatu tidak perlu mempunyai harga ekonomis"
+          },
+          {
+            "id": "p3",
+            "text": "penilaian berdasarkan keterangan saksi adi dan keterangan saksi budi"
           }
         ]
       },
@@ -1073,7 +749,7 @@
             "id": "a1_u1",
             "descriptions": [
               {
-                "description": "definisi barang siapa menunjuk orang yang didakwa melakukan tindak pidana",
+                "description": "barang siapa adalah orang yang didakwa melakukan tindak pidana",
                 "source_fragments": [
                   {
                     "passage_id": "p1",
@@ -1089,6 +765,15 @@
                     "text": "barang sesuatu tidak perlu mempunyai harga ekonomis"
                   }
                 ]
+              },
+              {
+                "description": "dasar penilaian adalah keterangan dua saksi",
+                "source_fragments": [
+                  {
+                    "passage_id": "p3",
+                    "text": "penilaian berdasarkan keterangan saksi adi dan keterangan saksi budi"
+                  }
+                ]
               }
             ]
           }
@@ -1100,7 +785,7 @@
             "id": "unsur_barang_siapa",
             "edges": [
               [
-                "menunjuk",
+                "adalah",
                 {
                   "id": "orang_dalam_definisi",
                   "note": "orang dalam definisi; bukan penetapan bahwa terdakwa tertentu adalah pelaku",
@@ -1122,6 +807,20 @@
                 "harga_ekonomis"
               ]
             ]
+          },
+          "d_a1_u1_3": {
+            "id": "penilaian",
+            "edges": [
+              [
+                "berdasarkan",
+                {
+                  "and": [
+                    "keterangan_saksi_adi",
+                    "keterangan_saksi_budi"
+                  ]
+                }
+              ]
+            ]
           }
         }
       },
@@ -1130,46 +829,382 @@
           "orang_dalam_definisi": "orang yang dimaksud dalam definisi barang siapa pada p1",
           "tindak_pidana": "tindak pidana yang disebut sebagai isi dakwaan dalam definisi pada p1",
           "barang_sesuatu": "barang sesuatu yang dibahas dalam p2",
-          "harga_ekonomis": "harga ekonomis yang disebut tidak harus dimiliki barang dalam p2"
+          "harga_ekonomis": "harga ekonomis yang disebut tidak harus dimiliki barang dalam p2",
+          "keterangan_saksi_adi": "keterangan saksi adi",
+          "keterangan_saksi_budi": "keterangan saksi budi"
+        }
+      }
+    }
+  },
+  {
+    "id": "tujuan_dan_urutan_lintas_deskripsi",
+    "input": {
+      "passages": [
+        {
+          "id": "p1",
+          "text": "adi menggunakan uang untuk membeli obat dan membeli pakaian"
         },
-        "placements": [
+        {
+          "id": "p2",
+          "text": "selanjutnya adi ditangkap polisi"
+        }
+      ],
+      "context": [],
+      "analyses": [
+        {
+          "id": "a1",
+          "articles": [
+            "Pasal 362 KUHP"
+          ],
+          "charge": "contoh fiktif",
+          "passage_ids": [
+            "p1",
+            "p2"
+          ],
+          "context_ids": [],
+          "elements": [
+            {
+              "id": "a1_u1",
+              "heading": "uraian unsur",
+              "passage_ids": [
+                "p1",
+                "p2"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outputs": {
+      "translation_entities": {
+        "entities": {
+          "adi": "orang bernama adi",
+          "uang": "uang yang digunakan adi",
+          "polisi": "polisi yang menangkap adi"
+        }
+      },
+      "translation_references": {
+        "passages": [
           {
-            "unit_id": "d_a1_u1_1",
-            "statements": [
+            "id": "p1",
+            "text": "adi menggunakan uang untuk membeli obat dan membeli pakaian"
+          },
+          {
+            "id": "p2",
+            "text": "selanjutnya adi ditangkap polisi"
+          }
+        ]
+      },
+      "translation_division": {
+        "sections": [
+          {
+            "id": "a1_u1",
+            "descriptions": [
               {
-                "id": "s_definisi",
-                "spo": [
-                  "unsur_barang_siapa",
-                  "menunjuk",
-                  "orang_dalam_definisi"
+                "description": "adi menggunakan uang dengan dua tujuan pembelian",
+                "source_fragments": [
+                  {
+                    "passage_id": "p1",
+                    "text": "adi menggunakan uang untuk membeli obat dan membeli pakaian"
+                  }
                 ]
               },
               {
-                "id": "s_orang_didakwa",
-                "spo": [
-                  "orang_dalam_definisi",
-                  "didakwa melakukan",
-                  "tindak_pidana"
+                "description": "selanjutnya adi ditangkap polisi",
+                "source_fragments": [
+                  {
+                    "passage_id": "p2",
+                    "text": "selanjutnya adi ditangkap polisi"
+                  }
                 ]
               }
-            ],
-            "groups": []
-          },
-          {
-            "unit_id": "d_a1_u1_2",
-            "statements": [
-              {
-                "id": "s_harga_tidak_perlu",
-                "spo": [
-                  "barang_sesuatu",
-                  "tidak perlu mempunyai",
-                  "harga_ekonomis"
-                ]
-              }
-            ],
-            "groups": []
+            ]
           }
         ]
+      },
+      "translation_unpacking": {
+        "trees": {
+          "d_a1_u1_1": {
+            "id": "penggunaan_01",
+            "edges": [
+              [
+                "pelaku",
+                "adi"
+              ],
+              [
+                "objek",
+                "uang"
+              ],
+              [
+                "untuk",
+                {
+                  "and": [
+                    {
+                      "id": "membeli_obat_01",
+                      "edges": [
+                        [
+                          "objek",
+                          {
+                            "value": "obat"
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "id": "membeli_pakaian_01",
+                      "edges": [
+                        [
+                          "objek",
+                          {
+                            "value": "pakaian"
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ],
+              [
+                "selanjutnya",
+                "penangkapan_01"
+              ]
+            ]
+          },
+          "d_a1_u1_2": {
+            "id": "penangkapan_01",
+            "edges": [
+              [
+                "objek",
+                "adi"
+              ],
+              [
+                "oleh",
+                "polisi"
+              ]
+            ]
+          }
+        }
+      },
+      "translation_encoding": {
+        "new_objects": {
+          "penggunaan_01": "menggunakan",
+          "membeli_obat_01": "membeli",
+          "membeli_pakaian_01": "membeli",
+          "penangkapan_01": "ditangkap"
+        }
+      }
+    }
+  },
+  {
+    "id": "alternatif_proposisi_langsung",
+    "input": {
+      "passages": [
+        {
+          "id": "p1",
+          "text": "kamera dijual atau kamera disimpan"
+        }
+      ],
+      "context": [],
+      "analyses": [
+        {
+          "id": "a1",
+          "articles": [
+            "Pasal 362 KUHP"
+          ],
+          "charge": "contoh fiktif",
+          "passage_ids": [
+            "p1"
+          ],
+          "context_ids": [],
+          "elements": [
+            {
+              "id": "a1_u1",
+              "heading": "uraian unsur",
+              "passage_ids": [
+                "p1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outputs": {
+      "translation_entities": {
+        "entities": {
+          "kamera": "kamera yang dibahas"
+        }
+      },
+      "translation_references": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "kamera dijual atau kamera disimpan"
+          }
+        ]
+      },
+      "translation_division": {
+        "sections": [
+          {
+            "id": "a1_u1",
+            "descriptions": [
+              {
+                "description": "alternatif kamera dijual atau disimpan",
+                "source_fragments": [
+                  {
+                    "passage_id": "p1",
+                    "text": "kamera dijual atau kamera disimpan"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "translation_unpacking": {
+        "trees": {
+          "d_a1_u1_1": {
+            "or": [
+              {
+                "id": "kamera",
+                "edges": [
+                  [
+                    "dijual",
+                    null
+                  ]
+                ]
+              },
+              {
+                "id": "kamera",
+                "edges": [
+                  [
+                    "disimpan",
+                    null
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "translation_encoding": {
+        "new_objects": {}
+      }
+    }
+  },
+  {
+    "id": "kelanjutan_dependen_dalam_satu_deskripsi",
+    "input": {
+      "passages": [
+        {
+          "id": "p1",
+          "text": "adi menyerahkan kamera kepada budi yang selanjutnya menjual kamera tersebut kepada cici"
+        }
+      ],
+      "context": [],
+      "analyses": [
+        {
+          "id": "a1",
+          "articles": [
+            "Pasal 362 KUHP"
+          ],
+          "charge": "contoh fiktif",
+          "passage_ids": [
+            "p1"
+          ],
+          "context_ids": [],
+          "elements": [
+            {
+              "id": "a1_u1",
+              "heading": "uraian unsur",
+              "passage_ids": [
+                "p1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outputs": {
+      "translation_entities": {
+        "entities": {
+          "adi": "orang bernama adi",
+          "kamera": "kamera yang diserahkan adi",
+          "budi": "orang bernama budi",
+          "cici": "orang bernama cici"
+        }
+      },
+      "translation_references": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi menyerahkan kamera kepada budi yang selanjutnya menjual kamera kepada cici"
+          }
+        ]
+      },
+      "translation_division": {
+        "sections": [
+          {
+            "id": "a1_u1",
+            "descriptions": [
+              {
+                "description": "adi menyerahkan kamera kepada budi yang selanjutnya menjual kamera kepada cici",
+                "source_fragments": [
+                  {
+                    "passage_id": "p1",
+                    "text": "adi menyerahkan kamera kepada budi yang selanjutnya menjual kamera kepada cici"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "translation_unpacking": {
+        "trees": {
+          "d_a1_u1_1": {
+            "id": "penyerahan_kamera_01",
+            "edges": [
+              [
+                "pelaku",
+                "adi"
+              ],
+              [
+                "objek",
+                "kamera"
+              ],
+              [
+                "kepada",
+                "budi"
+              ],
+              [
+                "selanjutnya",
+                {
+                  "id": "penjualan_kamera_01",
+                  "edges": [
+                    [
+                      "pelaku",
+                      "budi"
+                    ],
+                    [
+                      "objek",
+                      "kamera"
+                    ],
+                    [
+                      "kepada",
+                      "cici"
+                    ]
+                  ]
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "translation_encoding": {
+        "new_objects": {
+          "penyerahan_kamera_01": "menyerahkan",
+          "penjualan_kamera_01": "menjual"
+        }
       }
     }
   }

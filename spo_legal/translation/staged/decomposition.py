@@ -80,8 +80,6 @@ def inspect_decomposition(output: Any, resolved: dict[str, Any]) -> dict[str, An
     """Check containment/order and record ownership, without scoring semantic choices."""
     record(output, {"new_objects", "sections"}, {"issues"}, "$")
     object_labels(output["new_objects"], "$.new_objects")
-    for identifier in output["new_objects"]:
-        readable_id(identifier, "$.new_objects")
     issues(output)
     expected = section_layout(resolved)
     sections = output["sections"]
@@ -136,6 +134,15 @@ def inspect_decomposition(output: Any, resolved: dict[str, Any]) -> dict[str, An
                                 "expected_spo_triple", item_path + ".spo", record_id=item["id"])
                         mappings[identifier].append(item["id"])
                     else:
+                        require(isinstance(item["operator"], str) and item["operator"] in ("AND", "OR"),
+                                "expected_AND_or_OR", item_path + ".operator")
+                        members = item["members"]
+                        require(isinstance(members, list) and bool(members),
+                                "expected_nonempty_members", item_path + ".members")
+                        for member_index, member in enumerate(members):
+                            readable_id(member, f"{item_path}.members[{member_index}]")
+                        require(len(members) == len(set(members)), "duplicate_member",
+                                item_path + ".members")
                         group_mappings[identifier].append(item["id"])
             visit(unit["parts"], section, identifier, unit_path + ".parts")
 

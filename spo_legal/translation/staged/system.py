@@ -1,4 +1,4 @@
-"""Five focused model calls followed by deterministic collection into SR v0.2."""
+"""Four interpretation calls, label completion and deterministic SPO compilation."""
 
 from __future__ import annotations
 
@@ -15,7 +15,7 @@ from .scopes import select_staged_input
 
 
 class StagedTranslationSystem:
-    """Inventory, resolve, divide, unpack and encode in separate recorded calls."""
+    """Inventory, resolve, divide, unpack and label; compile the accepted tree in code."""
 
     name = "staged"
     stages = STAGES

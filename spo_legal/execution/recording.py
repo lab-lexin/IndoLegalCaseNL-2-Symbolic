@@ -85,6 +85,7 @@ class RunRecorder:
             "descriptions.json",
             "inspection.json",
             "candidate.json",
+            "compiled.json",
         }:
             raise InputError("unknown_translation_artifact")
         write_json(
