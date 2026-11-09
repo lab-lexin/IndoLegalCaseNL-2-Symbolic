@@ -1,6 +1,34 @@
 # Research plan: faithful judicial-text translation
 
-Current implementation checkpoint: staged v0.15 retains five calls, with immutable
+Current implementation checkpoint: staged v0.18 keeps the whole element as unpacking
+context, makes division aware of dependent continuations, and compiles SPOs/groups
+deterministically from accepted trees. The fifth call supplies only pending object
+labels. Eight fictional chains are aligned. Final SR v0.2, packet preparation and
+provider/generation settings are unchanged. No tests, compilation, fixtures or model
+calls accompanied this update. The subsequent authorized v0.18 two-case run completed
+both cases with first-pass structural acceptance and retained tree edges/groups.
+See [the run review](../runs/development/v18t2di_none/review.md). Wrong actor roles,
+oversized predicates, unresolved referents and lost money-use/purpose structure remain.
+Source-faithful translation is not established; no independent judge/reconstruction ran.
+
+Previous implementation checkpoint: staged v0.17.1 keeps portable shape/scalar-ID
+constraints in the native schema and complete syntax checks locally; simplifies
+unpacking/encoding instructions; and
+accepts both valid property-AND grouping styles while retaining all tree edges. No
+new forms/calls are added. Seven authored chains remain, with two focused revisions.
+The first v0.17 DeepInfra attempt rejected propertyNames before generation. V0.17.1
+removes that backend requirement and leaves dictionary IDs, nonblank text, unique
+members and connector-target checks local. The two-case compatibility rerun is retained
+under runs/development/v17t2di_none_r2. No separate automated tests were run.
+
+Previous implementation checkpoint: staged v0.16 captures connectors during recursive
+unpacking, supports content conjunctions/references, and checks tree-edge/conjunction
+retention at encoding. Minimal activity labels avoid using descriptions as substitute
+facts. Seven fictional chains are aligned; the DeepInfra config is prepared, not run.
+No tests, fixtures, compilation, prompt execution or model calls accompanied this change.
+Source-to-tree faithfulness still requires semantic review.
+
+Previous implementation checkpoint: staged v0.15 retains five calls, with immutable
 division descriptions and property-tree unpacking of their source. Dictionaries are
 flat; optional notes replace compulsory node labels/child quotations. New intermediate
 names are pending until encoding completes and validates all final declarations.

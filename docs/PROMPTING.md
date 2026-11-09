@@ -30,7 +30,43 @@ no tests, compilation, prompt execution or model calls accompanied it.
 
 ## Staged prompts
 
-Current staged prompts are v0.15. Division descriptions remain fixed, and unpacking
+Current staged prompts are v0.18. Each element's source and description units are
+displayed together. Division prefers manageable dependent continuations with their
+antecedent; unpacking reads the whole element and can put a connector edge on another
+unit's event. Leading connectors require identifying both endpoints, not a unary cue.
+Participant/predicate roles and modifier attachment are illustrated directly.
+
+The final template encoding.md now requests only new_objects labels for exactly the
+pending IDs. It requests no SPOs, placements or groups. Code compiles those records
+from the accepted tree. Eight fictional chains have label-only final responses;
+they demonstrate both a leading selanjutnya in another unit and a dependent relative
+continuation kept together. These are authored examples, not evaluated model outputs.
+Prompt/schema versions are bumped. No tests, compilation, fixture/prompt execution or
+model calls accompanied implementation. The subsequent authorized
+[v0.18 run](../runs/development/v18t2di_none/review.md) structurally completed both cases.
+The previous empty selanjutnya endpoint is absent, but role/atomicity/purpose errors
+remain. There was no reconstruction or independent semantic evaluation.
+
+Previous staged prompts were v0.17.1. Shorter task instructions kept the same five calls
+and tree forms. ID/literal examples explicitly distinguish readable references from
+free text. Native schema handles basic shape/scalar-ID patterns; local checks additionally
+enforce dictionary IDs, nonblank text, unique members and known-link target rules.
+Property AND groups can cover connecting SPOs while nested details remain outside
+and are checked separately. Missing groups still fail. Two of seven chains target the
+observed format and grouping errors. Context/semantic constraints are distinguished
+from basic schema syntax. DeepInfra rejected v0.17's propertyNames before generation;
+v0.17.1 removes that provider requirement. No separate automated tests were run.
+
+Previous staged prompts were v0.16. Capture source connectors while constructing the
+connected tree, before recursively expanding targets. Source review afterwards checks
+existing links; it does not postpone their creation. Root content AND/OR and same-section
+content refs now complement participant-target conjunctions. Encoding must preserve
+tree predicates, endpoints and full conjunction contents; a deterministic retention
+check rejects omissions. Seven fictional chains include these forms and cross-root
+event sequence with an intended sale. New activity labels remain minimal source heads.
+No tests, compilation, fixtures or live calls accompanied this increment.
+
+Previous staged prompts were v0.15. Division descriptions remain fixed, and unpacking
 breaks down their source excerpts into id/edges property trees, recursively when needed.
 Optional node note is a clarification, not a dictionary description. No sources output
 or per-child quotations are requested. Unknown intermediate names are pending declarations

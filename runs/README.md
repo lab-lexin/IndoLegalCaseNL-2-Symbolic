@@ -1,5 +1,15 @@
 # Read outputs by stage
 
+Staged v0.18 keeps the existing stage folders. In 02_translation/05_encoding,
+output.json contains only the model's pending object labels. compiled.json contains
+code-produced SPO/group placements and record_sources paths into unpacking output.
+declarations.json audits literal IDs, inspection.json checks tree retention, and
+source_links.json maps source units to compiled records. Final SR files retain v0.2.
+Old runs keep their original model-written encoding outputs. The authorized
+[v0.18 pilot](development/v18t2di_none/review.md) completed both cases with first-pass
+structural acceptance, saving compiled outputs normally. Selected source inspection
+still finds semantic defects. No separate automated tests, reconstruction or judge ran.
+
 Current layout v6 uses `cases/c0001/<short-run-id>/` for new experiments. Full packet
 identities map to these folders in summary.json (case_directories) and packets.json;
 timestamps are metadata fields. Standalone case IDs are also short. Numbered stage

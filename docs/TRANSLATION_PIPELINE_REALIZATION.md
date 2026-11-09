@@ -10,7 +10,238 @@ specification, a task queue, or an automatically loaded model prompt.
 
 <a id="current-five-step-pipeline"></a>
 
-## Current implementation: source descriptions to property trees (v0.15)
+## Current implementation: context-aware unpacking and code encoding (v0.18)
+
+The five calls are inventory, references, division, unpacking and pending-object
+labels. The last call retains the internal name translation_encoding and existing
+05_encoding directory, but its response no longer contains statements or groups.
+Code compiles those records from the accepted tree, then collects final SR v0.2.
+No packet format, provider control, correction or reconstruction behavior is changed.
+
+### Context and division
+
+Each element is the context scope. Its resolved passages and divided units are
+displayed together, followed by its accepted trees when requesting labels. A divided
+unit is an output/source location, not an independent semantic context. Division
+keeps manageable dependent continuations together; larger connected accounts can
+still span units. Unpacking explicitly resolves a leading connector's two endpoints
+from the entire element, reusing semantic IDs across roots. It does not connect
+unrelated neighbours or infer chronology from order alone. Genuine ambiguity stays
+in issues for review; no endpoint is invented automatically.
+
+Eight fictional chains illustrate the policy. One keeps a relative continuation
+with its antecedent; another preserves selanjutnya across two description roots.
+The final responses in every chain contain only new_objects labels. Participant
+roles and modifier attachment are also clarified in the unpacking instructions.
+
+### Model output versus code output
+
+| Boundary | Result | Owner |
+| --- | --- | --- |
+| Division | Same description/source_fragments format | Model; source partition checks in code |
+| Unpacking | Same trees keyed by fixed description IDs | Model; structural checks in code |
+| Final call | new_objects: exact pending ID-to-label dictionary, optional issues | Model; missing/extra keys rejected |
+| Tree compilation | Placements of SPOs/groups, stable record IDs, record_sources paths | compilation.py |
+| Literal declarations / collection | Explicit value labels, unchanged final SR v0.2 | Existing code |
+
+For example, an accepted tree relationship:
+
+```text
+penilaian --berdasarkan--> AND(keterangan_saksi_adi, keterangan_saksi_budi)
+```
+
+becomes two berdasarkan SPOs and an AND group by code. The model does not choose
+whether to emit that group. Nested target properties remain part of the compiled
+contents. For OR, each complex alternative gets its own complete AND bundle so its
+individual properties are not offered as alternatives. This is serialization of
+the supplied operator structure, not inference of an unstated conjunction.
+
+Content refs reuse records in the referenced unit, including forward refs; headings
+and cyclic refs remain prohibited. Ordinary event-ID edges do not copy the other
+event's tree. Identical triples are reused within a unit, with all tree locations
+retained. IDs s_000001/g_000001 are allocated in deterministic traversal order while
+avoiding semantic/unit IDs. No identity merging, canonicalization or source-based
+relationship repair occurs in the compiler. Pending activity labels stay source
+heads; other labels retain enough supported context to identify their referents.
+
+### Inspection files and limits
+
+Under 05_encoding, output.json is the model's labels. compiled.json contains the
+code-produced placements after literal allocation, plus record_sources mapping each
+statement/group ID to its unpacking tree path(s). declarations.json audits literal
+values; inspection.json checks tree retention; source_links.json maps units to records.
+Shared graph checks and any invalid candidate remain unchanged. The recorder permits
+compiled.json explicitly; existing stage paths and old run artifacts are untouched.
+
+An absent AND group was a serialization-contract defect in v0.17.1, not by itself
+proof that both contents lost meaning. The compiler emits the agreed explicit groups
+consistently. It also preserves a semantically wrong tree: source-to-tree fidelity,
+correct connector attachments and label quality still require review. The existing
+retention checker is a structural guard, not a full Boolean-equivalence proof.
+
+The implementation initially received source inspection only. The later authorized
+[v0.18 run](../runs/development/v18t2di_none/review.md) used
+configs/experiments/staged_v018_deepinfra_none_two_theft.json: standard DeepInfra,
+reasoning none, correction/reconstruction off. Both cases reached first-pass structural
+acceptance. Bondowoso compiled 388 statements/45 groups; Sukoharjo 97 statements/9
+groups. All tree-retention checks passed. The recorder saved compiled.json normally.
+The live Bondowoso output includes OR; no content refs occur in either output, so
+reference compilation was not exercised by this run.
+
+Sukoharjo's bringing/handover/sale account is kept together and selanjutnya now links
+handover to sale. This shows a connected merged unit, not a live cross-unit success.
+Semantic defects remain: an activity node performs mengendarai, money-use/purpose
+structure is flattened away, and Bondowoso uses whole-clause predicates. Ten calls
+completed in 275.016 seconds, USD 0.01929474960 reported cost. No separate automated
+tests, extra reruns, reconstruction or judge followed. See the review for exact
+source passages, triples, counts and limits; source-faithful translation is not established.
+
+## Previous implementation: portable schema, full local checks (v0.17.1)
+
+The first authorized v0.17 run failed at inventory for both cases: DeepInfra returned
+`Grammar error: Unimplemented keys: ["propertyNames"]`. No model output was generated;
+neither case reached local result validation. Requests, errors and incomplete usage
+are retained under `runs/development/v17t2di_none`.
+
+V0.17.1 keeps the five calls, examples and SR unchanged. It removes the provider
+requirement for propertyNames, schema negation and uniqueItems. This is an explicit
+portable schema contract, not an automatic downgrade or fallback after an error.
+
+| Requirement | Provider grammar | Local validation |
+| --- | --- | --- |
+| Scalar IDs | Shared ID pattern | Full ID match and contextual membership |
+| Dictionary keys | Dynamic string keys | Full readable-ID match |
+| Text | String, minimum length 1 | Nonblank text |
+| Unary null | Allowed as a direct endpoint | Rejected for the known standalone links |
+| Conjunctions | At least two non-null tree members | Same arity plus contextual checks |
+| Group members | Readable IDs, nonempty array | Uniqueness, closure and tree retention |
+
+The instructions state these local requirements explicitly. All previous local
+checks remain active. No new model correction or retry on invalid output was added.
+The authorized compatibility rerun uses
+`configs/experiments/staged_v0171_deepinfra_none_two_theft.json` and is retained under
+`runs/development/v17t2di_none_r2`. It keeps standard DeepInfra FP8, no reasoning,
+131,072 output tokens, no correction and no reconstruction. No separate automated
+test suite was run. Structural success still requires separate source-meaning review.
+The [completed rerun review](../runs/development/v17t2di_none_r2/review.md) records nine
+complete calls without provider/storage errors. Bondowoso reached encoding, where two
+explicit AND groups were absent; Sukoharjo's unpacking still used selanjutnya -> null,
+now caught locally. No accepted final SR exists. Selected source review finds further
+semantic defects despite the structurally passing intermediate stages.
+
+## Previous implementation: aligned syntax and contextual checks (v0.17)
+
+The five calls, content/reference forms and final SR v0.2 are unchanged. V0.17
+addresses schema/validator drift without adding another extraction layer. Infrastructure
+and all retained run outputs stay unchanged.
+
+| Requirement | Provider schema and local syntax checks | Additional local context |
+| --- | --- | --- |
+| Semantic IDs/dictionary keys | Shared lowercase underscore pattern; no free-text string in an ID slot | Membership/declaration and collision checks |
+| Literal words | Explicit {value: nonblank text}; spaces are allowed inside the value | Code allocates an ID, preserving the label |
+| Edges / SPOs | Two / three items; nonblank predicates; shared null-target rule | All required tree relationships must survive encoding |
+| Standalone known links | Must have a non-null target, including untuk/selanjutnya | Correct meaning/attachment still requires semantic review |
+| Conjunctions | At least two non-null tree targets/content members | Group membership and content-reference scope/cycles |
+| Final groups | AND/OR, nonempty unique readable member IDs | Declared statement/group references and matching tree coverage |
+| Division | Nonempty sections, descriptions and source-fragment arrays | Fixed sections, exact excerpts/order/coverage |
+
+ID_PATTERN and the known-link pattern are shared definitions in contracts.py. They
+are used by native schemas and local checks. Source passage/section identifiers retain
+their supplied wording; semantic IDs have the stricter naming convention. The known
+link set is intentionally not a complete grammar or semantic connector classifier.
+Root/content-reference membership, cycles, source spans and tree-to-SR coverage need
+the actual input and remain contextual checks. Native schema validity cannot certify them.
+New native constraint support has not been verified by a model call in this increment.
+[DeepInfra documents JSON Schema mode](https://docs.deepinfra.com/chat/structured-outputs)
+but does not enumerate support for individual keywords on that page. In particular,
+the new `not` and `propertyNames` constraints still need backend verification. Local
+checks remain active; this update adds no silent schema downgrade or fallback call.
+
+For a property-target AND of two activities, either group layout is accepted:
+
+1. AND of the two connecting statements, with every nested detail still encoded.
+2. AND of the full property bundles.
+
+The first is preferred in the focused example. This removes an unnecessary hard
+requirement that all nested details belong to one particular AND group. An empty
+groups array still fails when the tree requires conjunction. Content-level conjunctions
+and OR over complex alternatives retain their full contents/bundles; the retention
+check is not a complete Boolean-scope equivalence proof.
+
+The unpacking prompt is reduced from 6,124 to 3,563 characters; encoding from 4,962
+to 3,110. These are character counts, not token/cost measurements. No new tree form
+or call was added. Two of seven authored chains now demonstrate evidence IDs/literals
+and intended purchases connected by AND, with their nested details outside that group.
+Definition wording in the example now uses source predicate adalah consistently.
+
+The v0.17 standard DeepInfra config keeps no reasoning, no correction/reconstruction,
+131,072 output tokens and the same two-case manifest. It is prepared, not executed.
+No tests, compilation, fixture/prompt execution or model calls accompanied this change.
+Better source fidelity is not established by this source-only inspection.
+
+## Previous implementation: retain connections during unpacking (v0.16)
+
+Five calls remain. Division retains source connectors and dependent scope. Unpacking
+attaches a connector as it encounters the connected content, then recursively unpacks
+its target without dropping the link. A final source scan verifies existing attachments;
+it is not a separate linking call. Literal cue presence alone never proves an attachment.
+
+Participant conjunctions remain property targets: `kepada -> {and: [didik, hengki]}`.
+Content conjunctions now work at a root, combining complete contents:
+
+```json
+{
+  "trees": {
+    "d_a1_u1_1": {
+      "and": [
+        {"id": "budi", "edges": [["mengendarai", "mobil_taksi"]]},
+        {"ref": "d_a1_u1_2"}
+      ]
+    },
+    "d_a1_u1_2": {
+      "id": "membawa_01",
+      "edges": [
+        ["pelaku", "budi"],
+        ["objek", "mobil_taksi"],
+        ["untuk", {"id": "diserahkan_01", "edges": [["objek", "mobil_taksi"]]}]
+      ]
+    }
+  }
+}
+```
+
+This is an authored shape illustration, not a run result. A content `ref` denotes
+another description's complete content for grouping. It is never a final SPO endpoint
+or object declaration. References must stay in the same section, cannot point to headings,
+and cannot form cycles. AND/OR content members are node expressions, nested conjunctions
+or references; bare entity IDs belong only in property targets. No artificial event
+wrapper is needed around the direct driving relation.
+
+An event link crossing descriptions stays an ordinary edge to the semantic event ID
+defined elsewhere, e.g. `membawa_01 --kemudian--> penangkapan_01`. No duplicate event
+is created just to attach the connector. dan does not imply time, and sequence does
+not imply cause or completed intention. Unclear scope is reported in issues.
+
+Encoding copies the tree predicates/endpoints and groups the full member contents.
+`preservation.py` checks every unpacked edge against its owning placement, including
+literal labels, nested targets and cross-description content references. It requires
+matching AND/OR group leaf coverage. Missing edges/groups reject the encoding handoff
+with tree paths and expected triples. Successful reports are saved as encoding's
+`inspection.json`. This is a structural retention check; it does not prove the
+tree itself is source-faithful or all nested logical scopes are semantically correct.
+It also does not reject unsupported extra assertions merely because all tree edges survive.
+
+New activity labels name the source activity, such as membawa or diserahkan, rather
+than paraphrasing participants/purpose/location. Those details belong in edges and
+cannot be recovered from labels as a substitute for missing structure.
+
+Seven connected fictional chains cover direct relations, content AND across roots,
+content OR within a coarse unit, participant conjunction, nested purpose, event sequence
+across descriptions, uncertainty, definitions and _unk_. The v0.16 DeepInfra config is
+prepared only. No tests, compilation, fixture/prompt execution or model calls were run.
+Final SR v0.2 and identity-grouping deferral are unchanged.
+
+## Previous implementation: source descriptions to property trees (v0.15)
 
 Five calls remain separate: entity inventory, reference resolution, division, unpacking
 and encoding. Division identifies manageable activities/states/relationships/propositions

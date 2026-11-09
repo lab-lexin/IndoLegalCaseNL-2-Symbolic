@@ -2,6 +2,27 @@
 
 ## Purpose and current status
 
+Translation v0.18 keeps element reasoning as context and description units as output
+locations. Explicit connections can cross units. The model decides the property tree;
+code writes its SPOs and AND/OR groups. Model-generated labels complete the pending
+objects without changing tree relationships. Final SR v0.2 and the meaning scope are
+unchanged. An absent explicit AND group can violate the serialization convention even
+when both contents survive; that alone does not prove semantic loss. Code now emits
+the agreed groups consistently. No tests/model calls verified this increment.
+
+Translation v0.17.1 uses portable native shape/scalar-ID constraints and complete local
+syntax checks, including dictionary IDs and connector targets. Property AND can group the
+connecting statements while nested properties are preserved separately; explicit
+grouping is still required. This is an encoding convention, not a new semantic construct.
+Known standalone connectors need non-null targets. Final SR v0.2 is unchanged.
+
+Translation v0.16 retains connectors during unpacking. Property conjunctions combine
+participants; content conjunctions combine propositions/property bundles, using
+description refs only as intermediate bookkeeping. Event-to-event connectors remain
+ordinary edges. Encoding checks retain tree relationships; no source semantics are
+inferred by the validator. Minimal activity labels cannot substitute for explicit edges.
+Final SR v0.2 is unchanged; identity grouping remains deferred.
+
 Translation v0.15 preserves division descriptions while unpacking their source into
 property trees. Intermediate readable names are not compulsory dictionary records;
 encoding owns final object declarations. An optional note clarifies a node without

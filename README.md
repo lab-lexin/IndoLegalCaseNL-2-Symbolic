@@ -128,21 +128,64 @@ The [DeepInfra standard-route pilot](runs/development/v15t2di_none_r2/review.md)
 used a 131,072-token allowance: Sukoharjo completed structurally, while Bondowoso
 stopped during encoding with a local PermissionError. Retry recovery was not exercised.
 
-The `staged` implementation is selectable. Its v0.15 flow makes five separate calls:
+The `staged` implementation is selectable. Its v0.18 flow makes five separate calls:
 entity inventory -> reference resolution -> description division -> recursive unpacking
--> SPO encoding. Code collects the result into the same v0.2 SR. Models receive selected
+-> pending-object labels. Code compiles the accepted tree into SPOs/groups, then collects
+the same v0.2 SR. Models receive selected
 reasoning under prepared article/element headings, without an external CONTEXT block.
 The initial entity dictionary can be incomplete. References uses its supported identities
 and leaves uncertain expressions unchanged. Division identifies simpler activities,
 states and relationships with exact source support. Unpacking returns compact id/edges
 trees with optional notes, linked to unchanged division descriptions. It records new
 names as pending declarations rather than requiring labels or per-child quotations.
-Encoding writes SPOs/groups and completes their object dictionary; code declares
-explicit literal values. Final unresolved references are rejected with an inspectable
+The final model call returns only labels for the exact pending IDs. Code assigns record
+IDs, writes every tree edge and AND/OR group, and declares explicit literal values.
+Complex OR alternatives keep their properties bundled; content references reuse the
+referenced unit's contents. Final unresolved references are rejected with an inspectable
 candidate and precise errors. Entity dictionaries stay flat; identity grouping remains
-deferred. Five connected fictional examples demonstrate
+deferred. Unpacking captures connector attachments while constructing each tree.
+Content-level AND/OR can combine full node contents or reference another description;
+participant-level AND/OR remains under its property. Each element's source and units
+are displayed together. Division keeps manageable dependent continuations together;
+unpacking can attach a connector across units using the same semantic IDs. Code does
+not choose antecedents or infer missing connections. Eight fictional examples demonstrate
 the stages. The [current I/O guide](docs/TRANSLATION_PIPELINE_REALIZATION.md#current-five-step-pipeline)
 explains each output and its owner.
+
+The last stage keeps the name `translation_encoding` and directory `05_encoding`.
+Its `output.json` is now the model's labels; `compiled.json` is the code-produced SPOs,
+groups and record-to-tree paths. The authorized
+[v0.18 two-case run](runs/development/v18t2di_none/review.md) completed Bondowoso and
+Sukoharjo with first-pass structural acceptance: code compilation retained 388/97
+edges and 45/9 conjunctions. The old empty selanjutnya endpoint is absent, but source
+review finds incorrect actor roles, oversized predicates and lost money-use/purpose
+structure. These are development candidates, not semantic acceptance. Ten calls used
+144,488 reported tokens and USD 0.01929474960 in 275.016 seconds. No correction,
+reconstruction, independent judge or separate automated test suite was run.
+Configuration: `configs/experiments/staged_v018_deepinfra_none_two_theft.json`.
+
+The preceding v0.17.1 kept scalar ID patterns and basic shape in the provider schema. Local checks
+also enforce dictionary-key IDs, nonblank text, unique group members and connector
+targets. DeepInfra rejected v0.17's propertyNames keyword before generation; schema
+negation/uniqueness keywords also stay local rather than requiring provider support. Known
+standalone connectors require a target in both unpacking and encoding. Property AND
+groups may cover the connecting statements while nested details are checked separately.
+The instructions are shorter; seven demonstrations retain the existing tree forms.
+Contextual checks (source membership, references and preservation) remain local checks,
+not claims of semantic correctness. The failed v0.17 attempt is retained under
+runs/development/v17t2di_none. The compatibility rerun uses
+`configs/experiments/staged_v0171_deepinfra_none_two_theft.json`.
+The [v0.17.1 run review](runs/development/v17t2di_none_r2/review.md) records nine complete
+calls without provider/storage errors. Bondowoso reached encoding but omitted two AND
+groups; Sukoharjo stopped at selanjutnya -> null in unpacking. Neither produced an
+accepted final SR. Source inspection also finds semantic errors beyond these checks.
+
+`configs/experiments/staged_v016_deepinfra_none_two_theft.json` was run:
+[v0.16 results](runs/development/v16t2di_none/review.md). Bondowoso stopped at an
+invalid readable ID in unpacking; Sukoharjo stopped at a missing encoding AND group.
+Nine calls completed without infrastructure errors; no final SR was accepted.
+The v0.16 schema/prompt/examples update received source inspection only; no tests,
+compilation, fixture/prompt execution or model calls accompanied it.
 
 `configs/experiments/staged_v015_morph_none_two_theft.json` was attempted on 4 November.
 The [v0.15 run review](runs/development/v15t2morph_none_r1/review.md) records Bondowoso's

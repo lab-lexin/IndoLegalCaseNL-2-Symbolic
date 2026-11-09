@@ -142,21 +142,59 @@ fixture execution or live model calls were performed for the retry changes.
 
 ## Responsibilities
 
-Staged v0.15 makes five separate model calls, then code-only assembly:
+Staged v0.18 makes four interpretation calls and one label-completion call, then
+compiles tree relationships and collects final SR v0.2 in code. Stage names and output
+directories remain compatible; translation_encoding is now labels plus compilation.
+prompts.py places each element's original resolved passages next to its divided units
+and, for labels, accepted trees. The whole element remains the context scope.
+
+compilation.py traverses accepted edges and explicit AND/OR. Statement/group IDs are
+assigned deterministically without colliding with semantic/unit IDs. Identical triples
+are reused within a unit. Complex OR branches get full AND bundles; content refs reuse
+the referenced root's records. No connector or predicate is inferred from text.
+The model supplies exactly the pending ID-to-label dictionary; changed keys are rejected.
+The existing preservation check guards the compiler's output before final graph checks.
+The implementation initially had source inspection only. The later authorized
+[v0.18 pilot](../runs/development/v18t2di_none/review.md) completed both cases through
+label completion, compiler persistence and first-pass graph checks, with no correction.
+No separate test suite or independent semantic evaluation was run. The accepted live
+trees contain AND/OR but no content refs; source-meaning defects remain.
+
+The preceding v0.17.1 made five separate model calls, including model-written SPOs:
+
+contracts.py supplies portable provider shape/scalar-ID constraints. Local checks also
+reject invalid dictionary IDs, blank text, duplicate group members and null standalone
+links. DeepInfra rejects propertyNames, so the provider schema does not require that
+keyword, schema negation or uniqueness support. trees.py/decomposition.py check primitive
+edge/record/member shapes before preservation. preservation.py accepts either a property
+AND group of connecting statements or full bundles, checking all nested edges separately.
+OR/content bundles stay explicit. Source membership/reference scope and retained-edge
+coverage remain contextual checks; source meaning remains a semantic-review task.
+The shorter prompts retain seven demonstrations. The authorized two-case compatibility
+rerun is retained under runs/development/v17t2di_none_r2; no separate test suite was run.
+
+`translation/staged/preservation.py` verifies that encoding retains the unpacked
+edges and AND/OR group leaf coverage. It does not assess source meaning or synthesize
+omitted links. `trees.py` now accepts root content conjunctions and checks same-section,
+non-heading, acyclic content refs. Participant conjunctions remain property targets.
+These forms preserve direct SPOs without turning a participant into an event.
+Eight connected chains demonstrate the current contract, with label-only final responses.
 
 | File | Responsibility |
 | --- | --- |
+| `translation/staged/compilation.py` | Compile tree edges, AND/OR and content refs into deterministic SPO/group records and retain their tree paths. No source interpretation. |
 | `translation/staged/handoffs.py` | Derive each next input; preserve division descriptions; complete/check final graph at encoding; retain invalid candidates and all graph errors. |
 | `translation/staged/trees.py` | Inspect property-tree shape/root membership with precise paths; record pending names for encoding; declare explicitly wrapped literal values without guessing or merging identities. |
 | `translation/staged/references.py` | Check complete minimal rewrites and derive an inspection diff; no model coordinates or deterministic semantic repair. |
 | `translation/staged/decomposition.py` | Check recursive units, exact continuous spans, child containment, sibling order, record ownership, section membership and unknown-marker coverage. |
 | `translation/staged/graph.py` | Deterministically collect already-written SPOs/groups and derive mappings; no abstract-alias rewrite, generation or semantic extraction. |
-| `translation/staged/system.py` | Coordinate inventory, references, division, unpacking and encoding as separate calls, then deterministic assembly. |
-| `translation/staged/contracts.py`, `prompts.py`, `prompt_templates/` | Define five schemas/templates and five connected fictional chains; save task-relevant input snapshots. Flat dictionaries, no mandatory nested-source output. |
+| `translation/staged/system.py` | Coordinate inventory, references, division, unpacking and label completion as separate calls, then deterministic compilation/assembly. |
+| `translation/staged/contracts.py`, `prompts.py`, `prompt_templates/` | Define five schemas/templates and eight fictional chains; keep each element's source and units adjacent. The last response contains only requested labels. |
 
 Start at `system.py`, then read the five handlers in `handoffs.py` and their schemas/templates.
 Use division's `descriptions.json`, unpacking's `output.json`/`inspection.json`,
-and encoding's `output.json`/`declarations.json` to inspect the handoffs.
+and encoding's `output.json` (model labels), `compiled.json` (code SPOs/groups with
+record_sources tree paths) and `declarations.json` (literal allocations) to inspect the handoffs.
 The next stage's `input.json` retains the resolved text; duplicate resolved/tree files
 are no longer generated. No tests, compilation, fixtures or model calls accompanied v0.15.
 `02_translation/06_assembly` contains code-produced mappings/validation, not a sixth

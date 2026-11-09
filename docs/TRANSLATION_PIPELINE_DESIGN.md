@@ -1,6 +1,18 @@
 # Translation pipeline design: prepared packet to final SR
 
-Status: design realigned on 3 November 2026. Staged v0.13 separates entity inventory,
+Status: design realigned on 5 November 2026 for staged v0.18. The model inventories
+entities, resolves references, divides descriptions, unpacks connected relationships,
+then completes pending labels. Code compiles the accepted property tree into SPOs
+and AND/OR groups. No second model interpretation of that tree is requested.
+
+The element is the meaning context; units organize source/output locations. Keep
+manageable dependent continuations together, and retain explicit cross-unit edges
+when a connected account spans units. Source and units are displayed together per
+element. Neither adjacency nor shared membership implies a new connection.
+Code preserves the selected relationships; semantic errors in unpacking still need
+review. This increment has source inspection only, with no tests or model calls.
+
+The previous design was realigned on 3 November 2026. Staged v0.13 separated entity inventory,
 reference resolution, description division, recursive unpacking and SPO encoding into
 five calls, followed by code assembly. See the
 [current I/O contracts](TRANSLATION_PIPELINE_REALIZATION.md#current-five-step-pipeline).

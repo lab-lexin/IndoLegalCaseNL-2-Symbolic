@@ -3,11 +3,30 @@
 This document records the system design as each part is discussed and agreed.
 It is a planning document, not a description of fully implemented behavior.
 
-Translation checkpoint, 3 November: staged v0.15 keeps five separate calls: inventory,
-references, division, unpacking and SPO encoding; code assembles final SR v0.2.
-Division descriptions/source excerpts stay fixed. Unpacking builds recursive property
-trees with readable IDs, edges and optional notes; encoding completes declarations.
-The v0.15 Morph/non-reasoning two-case configuration is prepared but unexecuted.
+Current translation checkpoint: staged v0.18 presents source and units together per
+element, retains dependent and cross-unit connections during division/unpacking,
+and moves tree-to-SPO/group serialization to code. The fifth model call completes
+only pending labels. No new pipeline stage or input packet format is introduced.
+Eight fictional chains are aligned. Implementation has source inspection only;
+no tests, compilation, fixtures or model calls. Meaning preservation remains unverified.
+
+Previous translation checkpoint: staged v0.17.1 distinguishes portable provider shape
+constraints from complete local syntax checks and clarifies
+property-AND grouping without adding forms or model calls. Unpacking and encoding
+instructions are shorter, seven demonstrations remain, and the same two-case DeepInfra
+configuration with 131,072 output tokens is used for the authorized two-case rerun.
+The first v0.17 request failed because DeepInfra does not support propertyNames;
+v0.17.1 keeps that naming rule local, along with nonblank text, unique group members
+and connector-target rules. No separate automated tests were run. Syntax validation
+does not establish source faithfulness.
+
+Previous translation checkpoint, 4 November: staged v0.16 retains connectors while
+unpacking and supports full-content conjunctions and same-section content refs.
+Encoding checks preservation of tree edges and conjunction coverage. Seven fictional
+chains are aligned, and the 131,072-token standard DeepInfra/non-reasoning config is
+prepared, not executed. No tests, compilation, fixtures, prompt execution or model calls
+accompanied this increment. Natural-language faithfulness still needs semantic review.
+
 The older v0.13/v0.14 pilots remain historical evidence, not v0.15 results. Versioned
 development packets include unsur 1 in all six cases. See the
 [current handoffs](TRANSLATION_PIPELINE_REALIZATION.md#current-five-step-pipeline).
