@@ -8,6 +8,9 @@ from threading import Event, current_thread, main_thread
 
 from spo_legal.errors import InputError
 
+# Both shared chat transports isolate streams and lock lazy client configuration.
+CONCURRENT_PROVIDERS = frozenset({"chat_endpoint", "openrouter"})
+
 
 def validate_concurrency(value: int) -> None:
     if type(value) is not int or not 1 <= value <= 64:

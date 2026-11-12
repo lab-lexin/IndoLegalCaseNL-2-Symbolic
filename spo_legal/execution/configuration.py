@@ -38,7 +38,7 @@ from spo_legal.models.runtime import MODEL_PROVIDERS, create_model_runtime
 from spo_legal.prompts.common import PROMPT_STYLES
 from spo_legal.translation.contracts import correction_limit, validate_validation_mode
 from spo_legal.translation.registry import TRANSLATION_SYSTEMS, get_translation_system
-from spo_legal.execution.scheduling import validate_concurrency
+from spo_legal.execution.scheduling import CONCURRENT_PROVIDERS, validate_concurrency
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
@@ -136,8 +136,8 @@ def resolve_experiment(
         },
     )
     provider = choose(model["provider"], MODEL_PROVIDERS)
-    if concurrency > 1 and provider != "chat_endpoint":
-        raise InputError("concurrent_cases_require_chat_endpoint")
+    if concurrency > 1 and provider not in CONCURRENT_PROVIDERS:
+        raise InputError("concurrent_cases_require_supported_provider")
     name = model.get("name")
     if name is not None and (not isinstance(name, str) or not name.strip()):
         raise InputError("invalid_model_name")
@@ -260,8 +260,8 @@ def resolve_experiment(
         from spo_legal.evaluation.configuration import resolve_judge
 
         judge = resolve_judge(config["evaluation"], root=root, env_file=environment)
-        if concurrency > 1 and judge.runtime.provider != "chat_endpoint":
-            raise InputError("concurrent_cases_require_chat_endpoint_judge")
+        if concurrency > 1 and judge.runtime.provider not in CONCURRENT_PROVIDERS:
+            raise InputError("concurrent_cases_require_supported_judge_provider")
         record["semantic_evaluation"] = judge.record
         judge_options["judge_configuration"] = judge
     return ResolvedExperiment(

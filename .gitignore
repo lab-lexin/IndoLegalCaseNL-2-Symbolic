@@ -26,4 +26,7 @@ deprecated/*
 # Runtime environments, weights, private credentials and serving records.
 /work/
 
+# Teacher run artifacts; selection manifests and batch configs remain trackable.
+/data/sft/*/silver_generation/
+
 AGENTS.md

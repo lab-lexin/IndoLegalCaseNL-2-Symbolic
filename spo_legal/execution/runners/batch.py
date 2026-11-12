@@ -35,6 +35,7 @@ from spo_legal.translation.registry import TRANSLATION_SYSTEMS, get_translation_
 from spo_legal.execution.runners.case import execute
 from spo_legal.artifacts.recorder import write_json
 from spo_legal.execution.scheduling import (
+    CONCURRENT_PROVIDERS,
     run_concurrent_cases,
     validate_concurrency,
 )
@@ -87,11 +88,11 @@ def execute_batch(
     if (
         concurrency > 1
         and judge_configuration is not None
-        and judge_configuration.runtime.provider != "chat_endpoint"
+        and judge_configuration.runtime.provider not in CONCURRENT_PROVIDERS
     ):
-        raise InputError("concurrent_cases_require_chat_endpoint_judge")
-    if concurrency > 1 and provider != "chat_endpoint":
-        raise InputError("concurrent_cases_require_chat_endpoint")
+        raise InputError("concurrent_cases_require_supported_judge_provider")
+    if concurrency > 1 and provider not in CONCURRENT_PROVIDERS:
+        raise InputError("concurrent_cases_require_supported_provider")
     system = get_translation_system(translation_system)
     if max_output_tokens is None:
         max_output_tokens = getattr(
