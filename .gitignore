@@ -19,8 +19,9 @@ runs/manual/bondowoso/*
 *.egg-info/
 .ruff_cache/
 
-# Deprecated artifacts are local-only and never tracked.
-/deprecated/
+# Generated preparation artifacts remain inspectable locally.
+deprecated/*
+!deprecated/small_lm/
 
 # Runtime environments, weights, private credentials and serving records.
 /work/

@@ -5,11 +5,20 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any
 
-from ....errors import InputError
-from ....representation.schema import LEGACY_SCHEMA_VERSION
-from ...contracts import MAX_ATTEMPTS, Completion, ModelRequest, PreparedRequest
-from .client import Gemini, build_request, encode_request
-from .settings import Settings, load_settings
+from spo_legal.errors import InputError
+from spo_legal.representation.schema import LEGACY_SCHEMA_VERSION
+from spo_legal.models.contracts import (
+    MAX_ATTEMPTS,
+    Completion,
+    ModelRequest,
+    PreparedRequest,
+)
+from spo_legal.models.adapters.gemini.client import (
+    Gemini,
+    build_request,
+    encode_request,
+)
+from spo_legal.models.adapters.gemini.settings import Settings, load_settings
 
 
 class GeminiRuntime:

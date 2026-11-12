@@ -4,11 +4,11 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from ..errors import InputError
-from .adapters.chat_endpoint import ChatEndpointRuntime
-from .adapters.gemini import GeminiRuntime
-from .adapters.openrouter import OpenRouterRuntime
-from .contracts import DEFAULT_REQUEST_TIMEOUT, ModelRuntime
+from spo_legal.errors import InputError
+from spo_legal.models.adapters.chat_endpoint import ChatEndpointRuntime
+from spo_legal.models.adapters.gemini import GeminiRuntime
+from spo_legal.models.adapters.openrouter import OpenRouterRuntime
+from spo_legal.models.contracts import DEFAULT_REQUEST_TIMEOUT, ModelRuntime
 
 MODEL_PROVIDERS = ("gemini", "chat_endpoint", "openrouter")
 
@@ -40,7 +40,7 @@ class JudgeRuntime:
         self.backend.configure()
 
     def complete(self, request, *, stage: str, artifact_dir: Path | None = None):
-        if stage != "evaluation_reconstruction":
+        if stage != "evaluation_reconstruction" and not stage.startswith("evaluation_reconstruction_"):
             raise InputError("unsupported_judge_stage")
         return self.backend.complete(request, stage="translator", artifact_dir=artifact_dir)
 

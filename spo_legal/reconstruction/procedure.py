@@ -4,12 +4,12 @@ from __future__ import annotations
 
 from typing import Any
 
-from ..errors import InputError
-from ..execution.calls import RecordedCalls
-from ..execution.layout import stage_file
-from ..execution.recording import RunRecorder, write_json
-from ..representation.schema import core_sections
-from .prompts import compile_verbalizer, fixture_rendering, verbalizer_input
+from spo_legal.errors import InputError
+from spo_legal.models.calls import RecordedCalls
+from spo_legal.artifacts.layout import stage_file
+from spo_legal.artifacts.recorder import RunRecorder, write_json
+from spo_legal.representation.schema import core_sections
+from spo_legal.reconstruction.prompts import compile_verbalizer, fixture_rendering, verbalizer_input
 
 
 def reconstruct(

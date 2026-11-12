@@ -7,15 +7,15 @@ import hashlib
 import json
 import re
 from collections.abc import Callable
-from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 from time import monotonic
 from typing import Any
 
-from ..correction.prompts import REFERENCE_CORRECTION_PROMPT_VERSION
-from ..errors import InputError
-from ..models.contracts import (
+from spo_legal.correction.prompts import REFERENCE_CORRECTION_PROMPT_VERSION
+from spo_legal.errors import InputError
+from spo_legal.execution.results import BatchResult
+from spo_legal.models.contracts import (
     DEFAULT_MAX_OUTPUT_TOKENS,
     DEFAULT_REQUEST_TIMEOUT,
     DEFAULT_TEMPERATURE,
@@ -23,31 +23,25 @@ from ..models.contracts import (
     validate_max_output_tokens,
     validate_temperature,
 )
-from ..models.generation import (
+from spo_legal.models.generation import (
     read_generation_controls, validate_generation_controls, validate_stage_generation_controls,
 )
-from ..models.runtime import MODEL_PROVIDERS, create_model_runtime
-from ..packets import check_manifest, read_manifest
-from ..reconstruction.prompts import VERBALIZER_PROMPT_VERSION
-from ..representation.schema import read_json
-from ..translation.contracts import correction_limit
-from ..translation.registry import TRANSLATION_SYSTEMS, get_translation_system
-from .case import execute
-from .recording import write_json
-from .scheduling import run_concurrent_cases, validate_concurrency
-from .usage import combine_usage, summarize_usage
+from spo_legal.models.runtime import MODEL_PROVIDERS, create_model_runtime
+from spo_legal.packets import check_manifest, read_manifest
+from spo_legal.reconstruction.prompts import VERBALIZER_PROMPT_VERSION
+from spo_legal.representation.schema import read_json
+from spo_legal.translation.contracts import correction_limit, validate_validation_mode
+from spo_legal.translation.registry import TRANSLATION_SYSTEMS, get_translation_system
+from spo_legal.execution.runners.case import execute
+from spo_legal.artifacts.recorder import write_json
+from spo_legal.execution.scheduling import (
+    run_concurrent_cases,
+    validate_concurrency,
+)
+from spo_legal.execution.reports.cases import case_summary_row
+from spo_legal.execution.reports.usage import combine_usage, summarize_usage
 
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
-
-
-@dataclass(frozen=True)
-class BatchResult:
-    """A saved batch record and its execution outcome."""
-
-    status: str
-    output_dir: Path
-    exit_code: int
-    summary: dict[str, Any] | None
+PROJECT_ROOT = Path(__file__).resolve().parents[3]
 
 
 def execute_batch(
@@ -57,12 +51,13 @@ def execute_batch(
     project_root: Path | None = None,
     provider: str = "gemini",
     translation_system: str = "direct",
+    validation_mode: str = "strict",
     env_file: Path | None = None,
     translator_model: str | None = None,
     verbalizer_model: str | None = None,
     translation_only: bool = False,
     temperature: float = DEFAULT_TEMPERATURE,
-    max_output_tokens: int | None = None,
+    max_output_tokens: int | str | None = None,
     prompt_style: str = "few-shot",
     reference_corrections: int | None = None,
     enable_correction: bool | None = None,
@@ -81,14 +76,19 @@ def execute_batch(
     """Run a checked selection without CLI parsing or implicit console output.
 
     Preflight/I/O errors propagate to the caller. Individual case failures are retained
-    and follow stop_on_failure; dependent stages never continue through invalid input.
+    and follow stop_on_failure. Staged observation can consume usable failed checks;
+    malformed/dependency failures still block the dependent stages.
     """
     started = monotonic()
     project_root = PROJECT_ROOT if project_root is None else project_root
     validate_concurrency(concurrency)
     if judge_configuration is not None and translation_only:
         raise InputError("reconstruction_required_for_evaluation")
-    if concurrency > 1 and judge_configuration is not None and judge_configuration.runtime.provider != "chat_endpoint":
+    if (
+        concurrency > 1
+        and judge_configuration is not None
+        and judge_configuration.runtime.provider != "chat_endpoint"
+    ):
         raise InputError("concurrent_cases_require_chat_endpoint_judge")
     if concurrency > 1 and provider != "chat_endpoint":
         raise InputError("concurrent_cases_require_chat_endpoint")
@@ -97,10 +97,11 @@ def execute_batch(
         max_output_tokens = getattr(
             system, "default_max_output_tokens", DEFAULT_MAX_OUTPUT_TOKENS
         )
-    validate_max_output_tokens(max_output_tokens)
+    validate_max_output_tokens(max_output_tokens, allow_remaining_context=provider == "chat_endpoint")
     repairs = correction_limit(
         translation_system, reference_corrections, enable_correction
     )
+    validate_validation_mode(validation_mode, translation_system, repairs)
     stop_on_failure = (
         translation_system == "staged" if stop_on_failure is None else stop_on_failure
     )
@@ -140,7 +141,7 @@ def execute_batch(
         for entry in manifest["entries"]
     ):
         raise InputError("invalid_experiment_packet_id")
-    from ..storage import preflight_storage, storage_path
+    from spo_legal.storage import preflight_storage, storage_path
 
     output = storage_path(output_dir)
     output.mkdir(parents=True, exist_ok=False)
@@ -203,6 +204,7 @@ def execute_batch(
         "settings": {
             "provider": provider,
             "translation_system": translation_system,
+            "validation_mode": validation_mode,
             "mode": "translate_only"
             if translation_only
             else "translate_then_verbalize",
@@ -239,7 +241,7 @@ def execute_batch(
 
     def save_evaluations():
         if judge_configuration is not None:
-            from ..evaluation.aggregation import save_evaluation_reports
+            from spo_legal.evaluation.aggregation import save_evaluation_reports
 
             save_evaluation_reports(output, evaluation_rows, protocol=judge_configuration.record)
             summary["evaluation_summary"] = "evaluation_summary.json"
@@ -248,10 +250,14 @@ def execute_batch(
     save_evaluations()
     write_json(output / "summary.json", summary)
 
+    if progress is not None:
+        progress({"event": "batch_started", "output_dir": str(output)})
+
     def run_entry(entry):
         return execute(
             provider=provider,
             translation_system=translation_system,
+            validation_mode=validation_mode,
             packet_file=project_root / entry["packet_path"],
             output_dir=case_root / case_names[entry["packet_id"]],
             env_file=env_file,
@@ -281,31 +287,13 @@ def execute_batch(
     def finish_entry(entry, result):
         run = read_json(result.output_dir / "run.json")
         if judge_configuration is not None:
-            from .evaluation import evaluation_row
+            from spo_legal.execution.runners.evaluation import evaluation_row
 
             evaluation_rows[order[entry["packet_id"]]] = evaluation_row(
                 entry["packet_id"], run, run_path=result.output_dir.relative_to(output).as_posix()
             )
             save_evaluations()
-        row = {
-            "packet_id": entry["packet_id"],
-            "case_label": entry.get("case_label")
-            or entry.get("case_id")
-            or entry["packet_id"],
-            "run_path": result.output_dir.relative_to(output).as_posix(),
-            "status": result.status,
-            "mode": run.get("mode"),
-            "translation_system": run.get("translation_system"),
-            "schema_version": run.get("schema_version"),
-            "translation_outcome": result.translation_outcome,
-            "reconstruction_outcome": run.get("reconstruction_outcome"),
-            "requested_models": run.get("requested_models"),
-            "failure_category": result.failure_category,
-            "corrections": run["corrections"],
-            "accepted_representation": run["validation"]["accepted_representation"],
-            "artifacts": run.get("artifacts", {}),
-            "usage": run.get("usage") or summarize_usage(run.get("stages", {})),
-        }
+        row = case_summary_row(entry, result, run, result.output_dir.relative_to(output).as_posix())
         summary["cases"].append(row)
         summary["active_packet_ids"].remove(entry["packet_id"])
         summary["cases"].sort(key=lambda item: order[item["packet_id"]])
@@ -349,7 +337,7 @@ def execute_batch(
             else None,
             "usage": run.get("usage") or summarize_usage(run.get("stages", {})),
         }
-        from ..storage import ArtifactIOError
+        from spo_legal.storage import ArtifactIOError
         if isinstance(error, ArtifactIOError):
             row["storage"] = error.details
         summary["cases"].append(row)
@@ -386,7 +374,7 @@ def execute_batch(
                 if len(saved) == 1:
                     interrupted = read_json(saved[0])
                     if judge_configuration is not None:
-                        from .evaluation import evaluation_row
+                        from spo_legal.execution.runners.evaluation import evaluation_row
 
                         evaluation_rows[order[entry["packet_id"]]] = evaluation_row(
                             entry["packet_id"], interrupted,
@@ -436,7 +424,7 @@ def execute_batch(
 def _print_progress(event: dict[str, Any]) -> None:
     if event["event"] == "case_started":
         print("START " + event["packet_id"], flush=True)
-    else:
+    elif event["event"] == "case_finished":
         print(json.dumps(event["case"], ensure_ascii=False), flush=True)
 
 
@@ -456,6 +444,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--connection-config", type=Path)
     parser.add_argument("--generation-config", type=Path)
     parser.add_argument("--output-mode", choices=("schema", "json"), default="schema")
+    parser.add_argument("--validation-mode", choices=("strict", "observe"), default="strict")
     parser.add_argument(
         "--request-timeout", type=float, default=DEFAULT_REQUEST_TIMEOUT
     )
@@ -498,6 +487,7 @@ def main(argv: list[str] | None = None) -> int:
             output_dir=args.output_dir,
             provider=args.provider,
             translation_system=args.translation_system,
+            validation_mode=args.validation_mode,
             env_file=args.env_file,
             translator_model=args.translator_model,
             verbalizer_model=args.verbalizer_model,

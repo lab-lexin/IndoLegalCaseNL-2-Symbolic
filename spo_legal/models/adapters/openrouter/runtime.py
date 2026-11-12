@@ -7,15 +7,15 @@ from copy import deepcopy
 from pathlib import Path
 from threading import Lock
 
-from ....errors import InputError
-from ....representation.schema import provider_schema
-from ...contracts import (
+from spo_legal.errors import InputError
+from spo_legal.representation.schema import provider_schema
+from spo_legal.models.contracts import (
     ModelRequest, PreparedRequest, validate_max_output_tokens,
     validate_request_timeout, validate_temperature,
 )
-from ...environment import explicit_environment
-from .client import OpenRouterClient
-from .settings import load_connection, model_name, validate_controls
+from spo_legal.models.environment import explicit_environment
+from spo_legal.models.adapters.openrouter.client import OpenRouterClient
+from spo_legal.models.adapters.openrouter.settings import load_connection, model_name, validate_controls
 
 
 class OpenRouterRuntime:

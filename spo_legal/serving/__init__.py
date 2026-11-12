@@ -1,1 +1,1 @@
-"""Checkpoint acquisition and supervised model endpoints; no translation procedures."""
+"""Pinned downloads and local server lifecycle; independent of research translation."""

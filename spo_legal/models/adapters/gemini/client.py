@@ -8,9 +8,9 @@ from typing import Any
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
-from ....errors import InputError
-from ....representation.schema import LEGACY_SCHEMA_VERSION, provider_schema
-from ...contracts import (
+from spo_legal.errors import InputError
+from spo_legal.representation.schema import LEGACY_SCHEMA_VERSION, provider_schema
+from spo_legal.models.contracts import (
     DEFAULT_MAX_OUTPUT_TOKENS,
     DEFAULT_REQUEST_TIMEOUT,
     DEFAULT_TEMPERATURE,
@@ -21,8 +21,12 @@ from ...contracts import (
     validate_request_timeout,
     validate_temperature,
 )
-from ...transport import classify_transport
-from .settings import Settings, model_name, validate_controls
+from spo_legal.models.transport import classify_transport
+from spo_legal.models.adapters.gemini.settings import (
+    Settings,
+    model_name,
+    validate_controls,
+)
 
 GEMINI_TOKEN_COUNTERS = {
     "input_tokens": "promptTokenCount",

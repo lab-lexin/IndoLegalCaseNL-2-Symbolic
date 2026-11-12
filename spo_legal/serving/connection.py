@@ -6,7 +6,13 @@ import os
 from pathlib import Path
 from uuid import uuid4
 
-from .records import EngineError, fingerprint, owned_identity, read_json, write_json
+from spo_legal.serving.records import (
+    EngineError,
+    fingerprint,
+    owned_identity,
+    read_json,
+    write_json,
+)
 
 
 def export_connection(run_dir: Path, output: Path) -> Path:
@@ -30,7 +36,7 @@ def export_connection(run_dir: Path, output: Path) -> Path:
         "model": endpoint["model"],
         "backend": "vllm",
         "api_key_file": endpoint["api_key_file"],
-        "idle_timeout_seconds": 180,
+        "idle_timeout_seconds": profile["server"].get("client_idle_timeout_seconds", 180),
         "context_capacity": profile["server"]["max_model_len"],
         "capabilities": {
             "output_modes": ["text", "json", "schema"],

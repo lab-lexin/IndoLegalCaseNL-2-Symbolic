@@ -2,9 +2,9 @@
 
 from __future__ import annotations
 
-from ..errors import InputError
-from ..prompts.common import CompiledPrompt, json_block, load_template
-from .schema import JUDGMENT_SCHEMA
+from spo_legal.errors import InputError
+from spo_legal.prompts.common import CompiledPrompt, json_block, load_template
+from spo_legal.evaluation.schema import JUDGMENT_SCHEMA
 
 RECONSTRUCTION_JUDGE_PROMPT_VERSION = "0.1"
 RECONSTRUCTION_JUDGE_RESPONSE_CONTRACT = "reconstruction_judgment_v0.1"

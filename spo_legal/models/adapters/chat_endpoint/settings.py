@@ -8,9 +8,9 @@ import re
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from ....errors import InputError
-from ...generation import GENERATION_CONTROLS
-from ...retry import retry_policy
+from spo_legal.errors import InputError
+from spo_legal.models.generation import GENERATION_CONTROLS
+from spo_legal.models.retry import retry_policy
 
 
 def load_connection(path: Path) -> dict:

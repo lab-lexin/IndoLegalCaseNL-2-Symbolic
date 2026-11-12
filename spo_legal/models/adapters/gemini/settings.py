@@ -8,9 +8,9 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
-from ....errors import InputError
-from ...environment import explicit_environment
-from ...generation import validate_generation_controls
+from spo_legal.errors import InputError
+from spo_legal.models.environment import explicit_environment
+from spo_legal.models.generation import validate_generation_controls
 
 
 def validate_controls(value: Any) -> dict[str, Any]:

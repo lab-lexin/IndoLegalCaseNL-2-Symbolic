@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
-from .records import EngineError, read_json
+from spo_legal.serving.records import EngineError, read_json
 
 _PACKAGE_PARENT = Path(__file__).resolve().parents[2]
 _SOURCE_CHECKOUT = (_PACKAGE_PARENT / "pyproject.toml").is_file()
@@ -86,7 +86,7 @@ def load_profile(path: Path) -> dict[str, Any]:
             "startup_timeout_seconds",
             "shutdown_grace_seconds",
         },
-        {"reasoning_parser"},
+        {"reasoning_parser", "client_idle_timeout_seconds"},
     )
     # Older Qwen v2 profiles omitted this field. Gemma profiles must select it explicitly.
     parser = server.setdefault("reasoning_parser", "qwen3")
@@ -96,6 +96,8 @@ def load_profile(path: Path) -> dict[str, Any]:
         raise EngineError("loopback_bind_required")
     if type(server["enforce_eager"]) is not bool:
         raise EngineError("invalid_eager_execution_setting")
+    if "client_idle_timeout_seconds" in server:
+        number(server["client_idle_timeout_seconds"], 1, 86400, integer=True)
     number(server["gpu_memory_utilization"], 0.01, 0.9)
     if server["cuda_home"] is not None and (
         not isinstance(server["cuda_home"], str)
@@ -135,9 +137,13 @@ def load_profile(path: Path) -> dict[str, Any]:
             "low_memory_samples_before_stop",
             "min_disk_free_gib",
         },
+        {"low_memory_action"},
     )
     for key in monitor:
-        number(monitor[key], 1, 1024, integer=True)
+        if key != "low_memory_action":
+            number(monitor[key], 1, 1024, integer=True)
+    if monitor.get("low_memory_action", "stop") not in ("stop", "warn"):
+        raise EngineError("invalid_low_memory_action")
     if (
         monitor["min_available_gib_while_running"]
         >= monitor["min_available_gib_before_start"]

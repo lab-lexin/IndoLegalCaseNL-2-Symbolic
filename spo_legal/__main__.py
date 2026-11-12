@@ -7,16 +7,16 @@ import json
 import sys
 from pathlib import Path
 
-from .diagnostics import failure_hint
-from .errors import InputError
-from .execution.case import execute
-from .models.contracts import DEFAULT_REQUEST_TIMEOUT, DEFAULT_TEMPERATURE
-from .models.generation import read_generation_controls
-from .models.runtime import MODEL_PROVIDERS
-from .packets import check_manifest, check_packet, read_manifest
-from .prompts.common import PROMPT_STYLES
-from .representation.schema import read_json, validate
-from .translation.registry import TRANSLATION_SYSTEMS
+from spo_legal.diagnostics import failure_hint
+from spo_legal.errors import InputError
+from spo_legal.execution.runners.case import execute
+from spo_legal.models.contracts import DEFAULT_REQUEST_TIMEOUT, DEFAULT_TEMPERATURE
+from spo_legal.models.generation import read_generation_controls
+from spo_legal.models.runtime import MODEL_PROVIDERS
+from spo_legal.packets import check_manifest, check_packet, read_manifest
+from spo_legal.prompts.common import PROMPT_STYLES
+from spo_legal.representation.schema import read_json, validate
+from spo_legal.translation.registry import TRANSLATION_SYSTEMS
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -57,13 +57,17 @@ def main(argv: list[str] | None = None) -> int:
             "--translation-system",
             choices=TRANSLATION_SYSTEMS,
             default="direct",
-            help="Translation procedure: direct or three-call staged generation",
+            help="Translation procedure: direct SR, direct_compiled trees, or five-call staged",
         )
         command.add_argument(
             "--prompt-style",
             choices=PROMPT_STYLES,
             default="few-shot",
             help="Translator demonstrations; default few-shot",
+        )
+        command.add_argument(
+            "--validation-mode", choices=("strict", "observe"), default="strict",
+            help="Staged inspection: retain usable validation failures and attempt final SR",
         )
         command.add_argument(
             "--output-mode",
@@ -76,7 +80,7 @@ def main(argv: list[str] | None = None) -> int:
             type=int,
             choices=(0, 1, 2),
             default=None,
-            help="Final-SR reference repair budget; defaults: direct 2, staged 0",
+            help="Final-SR reference repair budget; defaults: direct 2, direct_compiled/staged 0",
         )
         command.add_argument(
             "--correction",
@@ -177,6 +181,7 @@ def main(argv: list[str] | None = None) -> int:
             reference_corrections=getattr(args, "reference_corrections", 0),
             enable_correction=getattr(args, "enable_correction", None),
             translation_system=getattr(args, "translation_system", "direct"),
+            validation_mode=getattr(args, "validation_mode", "strict"),
             connection_file=args.connection_config,
             generation_controls=read_generation_controls(args.generation_config),
         )

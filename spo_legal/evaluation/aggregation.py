@@ -9,10 +9,10 @@ import os
 from pathlib import Path
 from uuid import uuid4
 
-from ..errors import InputError
-from ..execution.recording import write_json
-from ..execution.usage import combine_usage
-from .schema import overall_verdict
+from spo_legal.errors import InputError
+from spo_legal.artifacts.recorder import write_json
+from spo_legal.execution.reports.usage import combine_usage
+from spo_legal.evaluation.schema import overall_verdict
 
 
 def aggregate_evaluations(rows: list[dict]) -> dict:

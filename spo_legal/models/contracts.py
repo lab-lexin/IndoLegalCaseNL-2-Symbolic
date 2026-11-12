@@ -7,8 +7,8 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Protocol
 
-from ..diagnostics import failure_hint
-from ..errors import InputError
+from spo_legal.diagnostics import failure_hint
+from spo_legal.errors import InputError
 
 DEFAULT_REQUEST_TIMEOUT = 90
 DEFAULT_TEMPERATURE = 1.0
@@ -33,8 +33,10 @@ def validate_temperature(value: float) -> None:
         raise InputError("invalid_temperature")
 
 
-def validate_max_output_tokens(value: int) -> None:
+def validate_max_output_tokens(value: int | str, *, allow_remaining_context: bool = False) -> None:
     """Check the shared setting; individual providers enforce model-specific limits."""
+    if allow_remaining_context and value == "remaining_context":
+        return
     if type(value) is not int or value <= 0:
         raise InputError("invalid_max_output_tokens")
 
@@ -49,13 +51,17 @@ class ModelRequest:
     temperature: float = DEFAULT_TEMPERATURE
     schema_version: str | None = None
     response_schema: dict[str, Any] | None = None
-    max_output_tokens: int = DEFAULT_MAX_OUTPUT_TOKENS
+    max_output_tokens: int | str = DEFAULT_MAX_OUTPUT_TOKENS
     generation_controls: dict[str, Any] = field(default_factory=dict)
 
 
 @dataclass(frozen=True)
 class PreparedRequest:
-    """The credential-free wire body and exact bytes retained in the run artifacts."""
+    """Credential-free request bytes, before optional endpoint budget resolution.
+
+    Remaining-context requests have no wire max_tokens yet. Transport retains the
+    resolved integer and exact sent bytes separately after prompt tokenization.
+    """
 
     body: dict[str, Any]
     encoded_body: bytes

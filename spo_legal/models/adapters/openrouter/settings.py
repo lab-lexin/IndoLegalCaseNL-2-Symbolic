@@ -8,9 +8,9 @@ import re
 from pathlib import Path
 from typing import Any
 
-from ....errors import InputError
-from ...generation import validate_generation_controls
-from ...retry import retry_policy
+from spo_legal.errors import InputError
+from spo_legal.models.generation import validate_generation_controls
+from spo_legal.models.retry import retry_policy
 
 CONTROLS = {
     "reasoning_effort", "top_p", "top_k", "min_p", "seed",

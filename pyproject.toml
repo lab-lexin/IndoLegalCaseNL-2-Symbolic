@@ -18,6 +18,7 @@ include = [
     "data_preparation*",
     "spo_legal",
     "spo_legal.execution*",
+    "spo_legal.artifacts*",
     "spo_legal.representation*",
     "spo_legal.translation*",
     "spo_legal.models*",

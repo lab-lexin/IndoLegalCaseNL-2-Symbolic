@@ -10,8 +10,8 @@ from typing import Any
 
 from data_preparation.paths import resolve_project_path
 
-from .errors import InputError
-from .representation.schema import read_json
+from spo_legal.errors import InputError
+from spo_legal.representation.schema import read_json
 
 
 def read_manifest(path: Path, project_root: Path) -> dict[str, Any]:
@@ -54,7 +54,10 @@ def read_manifest(path: Path, project_root: Path) -> dict[str, Any]:
     if not entries:
         raise InputError("empty_packet_selection")
     name = path.stem
-    role = "train" if name == "train" or name.startswith(("train_", "remaining_after_")) else name
+    role = next((value for value in ("train", "validation", "test")
+                 if name == value or name.startswith(value + "_")), name)
+    if name.startswith("remaining_after_"):
+        role = "train"
     return {"version": "packet-selection-csv-v1", "split": role,
             "selection_name": name, "entries": entries}
 

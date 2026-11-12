@@ -6,9 +6,10 @@ import json
 from pathlib import Path
 from threading import Lock
 
-from ....errors import InputError
-from ....representation.schema import provider_schema
-from ...contracts import (
+from spo_legal.errors import InputError
+from spo_legal.representation.schema import provider_schema
+from spo_legal.models.chat_transport import ChatClient
+from spo_legal.models.contracts import (
     Completion,
     ModelRequest,
     PreparedRequest,
@@ -16,10 +17,9 @@ from ...contracts import (
     validate_request_timeout,
     validate_temperature,
 )
-from ...environment import explicit_environment
-from ...generation import validate_generation_controls
-from ...chat_transport import ChatClient
-from .settings import load_connection
+from spo_legal.models.environment import explicit_environment
+from spo_legal.models.generation import validate_generation_controls
+from spo_legal.models.adapters.chat_endpoint.settings import load_connection
 
 
 class ChatEndpointRuntime:
@@ -66,9 +66,12 @@ class ChatEndpointRuntime:
 
     def prepare(self, request: ModelRequest) -> PreparedRequest:
         validate_temperature(request.temperature)
-        validate_max_output_tokens(request.max_output_tokens)
+        validate_max_output_tokens(request.max_output_tokens, allow_remaining_context=True)
         options = validate_generation_controls(request.generation_controls)
         capabilities = self.connection["capabilities"]
+        remaining_context = request.max_output_tokens == "remaining_context"
+        if remaining_context and not capabilities["tokenize"]:
+            raise InputError("remaining_context_budget_requires_endpoint_tokenization")
         if options.keys() - set(capabilities["generation_controls"]):
             raise InputError("unsupported_generation_controls")
         if request.output_mode not in capabilities["output_modes"]:
@@ -85,6 +88,9 @@ class ChatEndpointRuntime:
             "stream_options": {"include_usage": True},
             **{name: value for name, value in options.items() if name != "thinking"},
         }
+        if remaining_context:
+            # The transport adds an integer after tokenizing these exact messages.
+            del body["max_tokens"]
         if "thinking" in options:
             body["chat_template_kwargs"] = {"enable_thinking": options["thinking"]}
         if request.output_mode == "json":
@@ -108,6 +114,8 @@ class ChatEndpointRuntime:
             if key not in {"messages", "model", "response_format"}
         }
         generation["output_mode"] = request.output_mode
+        if remaining_context:
+            generation["max_tokens"] = "remaining_context"
         return PreparedRequest(body, encoded, generation)
 
     def configure(self) -> None:

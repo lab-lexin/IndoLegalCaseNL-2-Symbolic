@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import contextlib
+import hashlib
 import json
 import math
 import os
@@ -14,10 +15,11 @@ from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import HTTPRedirectHandler, ProxyHandler, Request, build_opener
 
-from .contracts import Completion, CompletionFailure, PreparedRequest
-from .retry import TRANSIENT_HTTP, retry_after_seconds, retry_policy
-from .transport import classify_transport
-from ..storage import ArtifactIOError, atomic_json
+from spo_legal.storage import ArtifactIOError, atomic_json, atomic_write
+from spo_legal.models.contracts import Completion, CompletionFailure, PreparedRequest
+from spo_legal.models.streaming import choice_deltas, decode_event
+from spo_legal.models.retry import TRANSIENT_HTTP, retry_after_seconds, retry_policy
+from spo_legal.models.transport import classify_transport
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -241,6 +243,11 @@ class ChatClient:
         recording_warnings = []
         upstream_provider = response_id = router_metadata = provider_error = None
         state = {"status": "preparing", "attempt": attempt, "automatic_retry": attempt > 1}
+        remaining_context = request.generation_config.get("max_tokens") == "remaining_context"
+        max_tokens = request.body.get("max_tokens")
+        encoded_body = request.encoded_body
+        effective_request_sha256 = hashlib.sha256(encoded_body).hexdigest()
+        effective_request_file = None
 
         def metadata():
             return {
@@ -269,10 +276,13 @@ class ChatClient:
                 "recording_warnings": recording_warnings,
                 "finish_reason": finish,
                 "output_budget": {
-                    "max_tokens": request.body["max_tokens"],
+                    "max_tokens": max_tokens,
+                    "policy": "remaining_context" if remaining_context else "fixed",
                     "reasoning": request.body.get("reasoning"),
                     "exhausted": finish == "length",
                 },
+                "effective_request_sha256": effective_request_sha256,
+                "effective_request_file": effective_request_file,
                 "wall_seconds": round(time.monotonic() - started, 3),
                 "first_output_seconds": first_output,
                 "stream_events": events,
@@ -311,6 +321,8 @@ class ChatClient:
                         )
                     )
                 save("preparing")
+                if remaining_context and not self.connection["capabilities"]["tokenize"]:
+                    raise ValueError("remaining_context_budget_requires_endpoint_tokenization")
                 if self.connection["capabilities"]["tokenize"]:
                     body = {
                         "model": request.body["model"],
@@ -340,8 +352,20 @@ class ChatClient:
                         "prompt_tokens": count,
                         "context_capacity": self.connection["context_capacity"],
                     }
+                    if remaining_context:
+                        max_tokens = self.connection["context_capacity"] - count
+                        if max_tokens <= 0:
+                            raise ValueError("prompt_exceeds_context_no_truncation")
+                        body = {**request.body, "max_tokens": max_tokens}
+                        encoded_body = json.dumps(
+                            body, ensure_ascii=False, allow_nan=False, separators=(",", ":")
+                        ).encode("utf-8")
+                        effective_request_sha256 = hashlib.sha256(encoded_body).hexdigest()
+                        if transport is not None:
+                            atomic_write(transport / "request.json", encoded_body)
+                            effective_request_file = f"transport/attempts/{attempt:02d}/request.json"
                     if (
-                        count + request.body["max_tokens"]
+                        count + max_tokens
                         > self.connection["context_capacity"]
                     ):
                         raise ValueError(
@@ -356,7 +380,7 @@ class ChatClient:
                 submitted = True
                 network_io = True
                 with self.open(
-                    "/chat/completions", request.encoded_body, idle
+                    "/chat/completions", encoded_body, idle
                 ) as response:
                     network_io = False
                     if "text/event-stream" not in response.headers.get(
@@ -376,15 +400,12 @@ class ChatClient:
                             raw.flush()
                         if len(line) > 4 * 1024 * 1024:
                             raise ValueError("oversized_stream_event")
-                        if not line.startswith(b"data:"):
-                            continue
-                        data = line[5:].strip()
-                        if data == b"[DONE]":
+                        completed, chunk = decode_event(line)
+                        if completed:
                             done = True
                             break
-                        chunk = json.loads(data)
-                        if not isinstance(chunk, dict):
-                            raise ValueError("endpoint_stream_error")
+                        if chunk is None:
+                            continue
                         if "error" in chunk:
                             provider_error = self.safe_error(chunk)
                             raise ValueError("endpoint_stream_error")
@@ -400,28 +421,8 @@ class ChatClient:
                             if not isinstance(chunk["usage"], dict):
                                 raise ValueError("invalid_stream_usage")
                             usage = chunk["usage"]
-                        choices = chunk.get("choices", [])
-                        if not isinstance(choices, list):
-                            raise ValueError("invalid_stream_choices")
-                        for choice in choices:
-                            if (
-                                not isinstance(choice, dict)
-                                or choice.get("index", 0) != 0
-                            ):
-                                raise ValueError("unexpected_multiple_completions")
-                            delta = choice.get("delta") or {}
-                            if not isinstance(delta, dict):
-                                raise ValueError("invalid_stream_delta")
-                            content = delta.get("content") or ""
-                            thought = (
-                                delta.get("reasoning")
-                                or delta.get("reasoning_content")
-                                or ""
-                            )
-                            if not isinstance(content, str) or not isinstance(
-                                thought, str
-                            ):
-                                raise ValueError("unexpected_stream_content_type")
+                        for delta in choice_deltas(chunk):
+                            content, thought = delta.content, delta.reasoning
                             if content or thought:
                                 if first_output is None:
                                     first_output = round(time.monotonic() - started, 3)
@@ -432,8 +433,8 @@ class ChatClient:
                                     thoughts.write(thought)
                                     visible.flush()
                                     thoughts.flush()
-                            if choice.get("finish_reason") is not None:
-                                finish = choice["finish_reason"]
+                            if delta.finish_reason is not None:
+                                finish = delta.finish_reason
                         if time.monotonic() - last_saved >= 1:
                             save("generating")
                             last_saved = time.monotonic()
@@ -494,6 +495,8 @@ class ChatClient:
                 and error.args[0]
                 in {
                     "invalid_tokenization",
+                    "remaining_context_budget_requires_endpoint_tokenization",
+                    "prompt_exceeds_context_no_truncation",
                     "prompt_and_output_budget_exceed_context_no_truncation",
                     "expected_event_stream",
                     "oversized_stream_event",

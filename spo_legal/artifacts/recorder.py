@@ -2,13 +2,14 @@
 
 from __future__ import annotations
 
+import hashlib
 from pathlib import Path
 from typing import Any
 
-from ..errors import InputError
-from ..representation.schema import parse_json, validate
-from ..storage import atomic_json
-from .layout import stage_file
+from spo_legal.errors import InputError
+from spo_legal.representation.schema import parse_json, read_json, validate
+from spo_legal.storage import atomic_json, atomic_write, storage_path
+from spo_legal.artifacts.layout import stage_file
 
 
 def write_json(path: Path, value: Any, *, allow_nan: bool = False) -> None:
@@ -19,7 +20,7 @@ def write_json(path: Path, value: Any, *, allow_nan: bool = False) -> None:
 REVIEW = """# Manual comparison (pending)
 
 No human semantic review has been assigned. Structural validity is not semantic fidelity.
-Any automated judgment is retained separately under 06_evaluation/.
+Any automated judgment is retained separately under 04_evaluation/.
 Fixture stages use supplied data or deterministic notation; no model was called.
 
 Compare the packet (if present), representation, and reconstruction independently.
@@ -54,6 +55,44 @@ class RunRecorder:
         """Persist the current execution boundary without rewriting prior outputs."""
         write_json(self.directory / "run.json", self.metadata)
 
+    @classmethod
+    def open_existing(cls, directory: Path) -> RunRecorder:
+        """Attach to an explicitly selected bundle without recreating its review."""
+        recorder = cls.__new__(cls)
+        recorder.directory = storage_path(directory)
+        recorder.metadata = read_json(recorder.directory / "run.json")
+        return recorder
+
+    def retain_translation(self, source: Path, supplied_core: bytes) -> None:
+        """Copy original translation evidence, with provenance and no model-call claim."""
+        source = storage_path(source)
+        target = storage_path(self.directory / "02_translation")
+        if target.resolve().is_relative_to(source.resolve()):
+            raise InputError("translation_copy_destination_inside_origin")
+        if not source.is_dir() or not (source / "representation.json").is_file():
+            raise InputError("saved_translation_unavailable")
+        if (source / "representation.json").read_bytes() != supplied_core:
+            raise InputError("saved_translation_representation_mismatch")
+        files = []
+        for file in sorted(source.rglob("*")):
+            if not file.is_file():
+                continue
+            try:
+                file.resolve().relative_to(source.resolve())
+            except ValueError:
+                raise InputError("translation_source_outside_origin") from None
+            relative = file.relative_to(source)
+            content = file.read_bytes()
+            atomic_write(self.artifact("translator", relative.as_posix()), content)
+            files.append({"path": relative.as_posix(), "sha256": hashlib.sha256(content).hexdigest()})
+        provenance = {"source_directory": str(source), "model_calls_in_this_run": 0, "files": files}
+        write_json(self.artifact("input", "translation_origin.json"), provenance)
+        self.metadata["imported_translation"] = {
+            "directory": "02_translation", "file_count": len(files),
+            "provenance": "01_inputs/translation_origin.json", "model_calls_in_this_run": 0,
+        }
+        self.save()
+
     def artifact(self, stage: str, filename: str) -> Path:
         """Locate an artifact and create only the directory needed to write it."""
         path = self.directory / stage_file(stage, filename)
@@ -86,6 +125,7 @@ class RunRecorder:
             "inspection.json",
             "candidate.json",
             "compiled.json",
+            "identity_audit.json",
         }:
             raise InputError("unknown_translation_artifact")
         write_json(
@@ -96,7 +136,8 @@ class RunRecorder:
         )
         if filename == "validation.json":
             self.metadata["stage"] = stage + "_validation"
-            status = "passed_structure" if value["valid"] else "failed"
+            status = ("blocked" if value.get("blocked") else "passed_structure" if value["valid"]
+                      else "continued_with_errors" if value.get("can_continue") else "failed")
             if assembly:
                 self.metadata["translation_assembly"] = {
                     "status": status, "model_call": False,
@@ -139,6 +180,10 @@ class RunRecorder:
             )
             raise InputError("invalid_representation_json") from None
         report = validate(value, expected_version=expected_version)
+        if stage in self.metadata.get("translation_stage_statuses", {}):
+            self.metadata["translation_stage_statuses"][stage] = (
+                "passed_structure" if report["valid"] else "failed"
+            )
         self.metadata["schema_version"] = report["schema_version"]
         # Invalid numeric outputs are retained as parsed, never silently repaired.
         write_json(self.artifact(stage, "representation.json"), value, allow_nan=True)

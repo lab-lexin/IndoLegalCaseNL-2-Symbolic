@@ -27,7 +27,7 @@ from spo_legal.models.adapters.gemini.settings import (
 from spo_legal.models.transport import (
     classify_transport,
 )
-from spo_legal.execution.case import execute
+from spo_legal.execution.runners.case import execute
 
 SECRET = "NEVER_EXPOSE_SECRET"
 

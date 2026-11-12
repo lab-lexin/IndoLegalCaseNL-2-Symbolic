@@ -6,8 +6,8 @@ from collections.abc import Callable
 from dataclasses import dataclass
 from typing import Any, Protocol
 
-from ..errors import InputError
-from ..prompts.common import CompiledPrompt
+from spo_legal.errors import InputError
+from spo_legal.prompts.common import CompiledPrompt
 
 
 class TranslationStageError(InputError):
@@ -25,6 +25,7 @@ class TranslationServices:
     save_input: Callable[[str, dict[str, Any]], None]
     generate: Callable[[str, CompiledPrompt], str]
     save_artifact: Callable[[str, str, Any], None] | None = None
+    validation_mode: str = "strict"
 
 
 @dataclass(frozen=True)
@@ -34,6 +35,8 @@ class TranslationResult:
     raw_representation: str
     selected_input: dict[str, Any]
     schema_version: str | None
+    validation_errors: tuple[dict[str, Any], ...] = ()
+    skipped_checks: tuple[dict[str, Any], ...] = ()
 
 
 class TranslationSystem(Protocol):
@@ -69,3 +72,11 @@ def correction_limit(
     if requested is not None:
         return requested
     return 2 if enabled is True or system == "direct" else 0
+
+
+def validate_validation_mode(mode: str, system: str, repair_budget: int = 0) -> None:
+    """Observation retains candidates/check failures without model repair."""
+    if mode not in ("strict", "observe"):
+        raise InputError("invalid_translation_validation_mode")
+    if mode == "observe" and (system not in ("staged", "direct", "direct_compiled") or repair_budget):
+        raise InputError("observation_requires_translation_without_correction")

@@ -15,8 +15,8 @@ from spo_legal.models.contracts import (
 from spo_legal.models.adapters.gemini.settings import (
     Settings,
 )
-from spo_legal.execution.case import execute
-from spo_legal.execution.recording import write_json
+from spo_legal.execution.runners.case import execute
+from spo_legal.artifacts.recorder import write_json
 
 CORE = {
     "objects": {"o_book": "buku"},

@@ -5,18 +5,21 @@ from __future__ import annotations
 import hashlib
 from collections.abc import Callable
 
-from ..errors import InputError
-from ..storage import atomic_write
-from ..models.contracts import (
+from spo_legal.errors import InputError
+from spo_legal.storage import atomic_write
+from spo_legal.models.contracts import (
     CompletionFailure,
     ModelRequest,
     ModelRuntime,
     PreparedRequest,
 )
-from ..models.generation import validate_generation_controls, validate_stage_generation_controls
-from ..prompts.common import CompiledPrompt
-from .layout import stage_directory
-from .recording import RunRecorder, write_json
+from spo_legal.models.generation import (
+    validate_generation_controls,
+    validate_stage_generation_controls,
+)
+from spo_legal.prompts.common import CompiledPrompt
+from spo_legal.artifacts.layout import stage_directory
+from spo_legal.artifacts.recorder import RunRecorder, write_json
 
 
 class RecordedCalls:
@@ -28,7 +31,7 @@ class RecordedCalls:
         runtime: ModelRuntime | None,
         *,
         temperature: float,
-        max_output_tokens: int,
+        max_output_tokens: int | str,
         output_mode: str,
         generation_controls: dict | None = None,
         stage_generation_controls: dict | None = None,
@@ -48,7 +51,7 @@ class RecordedCalls:
     def save_prompt(
         self, stage: str, prompt: CompiledPrompt, mode: str
     ) -> PreparedRequest | None:
-        """Save exact roles and the credential-free serialized request before calling."""
+        """Save exact roles and request plan; transport records any resolved budget."""
         # Keep actual role text separately; the combined file is for human inspection.
         self.recorder.artifact(stage, "system.txt").write_bytes(
             prompt.instructions.encode("utf-8")
@@ -108,7 +111,11 @@ class RecordedCalls:
                 raise InputError("missing_model_runtime")
             self.runtime.configure()
             model_key = "evaluation_models" if stage == "evaluation_reconstruction" else "requested_models"
-            self.recorder.metadata[model_key] = self.runtime.requested_models
+            self.recorder.metadata[model_key] = {
+                **self.recorder.metadata.get(model_key, {}),
+                **{key: value for key, value in self.runtime.requested_models.items()
+                   if value is not None},
+            }
             # Durable submission intent: an unexpected recording/runtime failure
             # must not erase a potentially billed call from usage accounting.
             self.recorder.metadata["stages"][stage] = {

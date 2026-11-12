@@ -4,10 +4,10 @@ from __future__ import annotations
 
 import re
 
-ARTIFACT_LAYOUT_VERSION = 6
+ARTIFACT_LAYOUT_VERSION = 9
 
 
-def stage_directory(stage: str) -> str:
+def stage_directory(stage: str, *, layout_version: int = ARTIFACT_LAYOUT_VERSION) -> str:
     """Keep semantic stage names stable while organizing their files on disk."""
     fixed = {
         "input": "01_inputs",
@@ -17,19 +17,26 @@ def stage_directory(stage: str) -> str:
         "translation_division": "02_translation/03_division",
         "translation_unpacking": "02_translation/04_unpacking",
         "translation_encoding": "02_translation/05_encoding",
+        "translation_tree": "02_translation/01_decomposition",
+        "translation_identity": "02_translation/06_identity",
         "translation_decomposition": "02_translation/02_decomposition",
         "translation_graph": "02_translation/03_graph",  # Historical three-call runs.
-        "translation_assembly": "02_translation/06_assembly",
-        "verbalizer": "04_verbalization",
+        "translation_assembly": (
+            "02_translation/07_assembly" if layout_version == 8 else "02_translation/06_assembly"
+        ),
+        "verbalizer": "03_reconstruction" if layout_version >= 7 else "04_verbalization",
         "final": "05_final",
-        "evaluation_reconstruction": "06_evaluation/reconstruction",
+        "evaluation_reconstruction": (
+            "04_evaluation/reconstruction" if layout_version >= 7 else "06_evaluation/reconstruction"
+        ),
     }
     if stage in fixed:
         return fixed[stage]
     match = re.fullmatch(r"reference_correction(?:_([1-9][0-9]*))?", stage)
     if match:
         attempt = int(match.group(1) or 1)
-        return f"03_corrections/{attempt:02d}"
+        folder = "02_translation/corrections" if layout_version >= 7 else "03_corrections"
+        return f"{folder}/{attempt:02d}"
     raise ValueError("unknown_artifact_stage")
 
 

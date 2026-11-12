@@ -6,7 +6,7 @@ import math
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
-from ..errors import InputError
+from spo_legal.errors import InputError
 
 TRANSIENT_HTTP = {408, 429, 500, 502, 503, 504}
 BACKOFF_SECONDS = (5, 15)

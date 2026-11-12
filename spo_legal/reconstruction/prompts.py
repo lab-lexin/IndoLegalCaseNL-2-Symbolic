@@ -5,8 +5,8 @@ from __future__ import annotations
 import json
 from typing import Any
 
-from ..prompts.common import CompiledPrompt, json_block, load_template
-from ..representation.schema import core_sections, representation_version, semantic_core
+from spo_legal.prompts.common import CompiledPrompt, json_block, load_template
+from spo_legal.representation.schema import core_sections, representation_version, semantic_core
 
 VERBALIZER_PROMPT_VERSION = "0.7"
 

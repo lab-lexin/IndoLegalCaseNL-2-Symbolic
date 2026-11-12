@@ -10,16 +10,16 @@ from pathlib import Path
 from time import monotonic
 from uuid import uuid4
 
-from ..errors import InputError
-from ..evaluation.aggregation import save_evaluation_reports
-from ..evaluation.procedure import EVALUATION_STAGE, evaluate_reconstruction
-from ..models.contracts import CompletionFailure
-from ..packets import translator_input
-from .calls import RecordedCalls
-from .evaluation_configuration import JudgeConfiguration, resolve_judge
-from .layout import ARTIFACT_LAYOUT_VERSION
-from .recording import RunRecorder, write_json
-from .usage import summarize_usage
+from spo_legal.errors import InputError
+from spo_legal.evaluation.aggregation import save_evaluation_reports
+from spo_legal.evaluation.procedure import EVALUATION_STAGE, evaluate_reconstruction
+from spo_legal.models.contracts import CompletionFailure
+from spo_legal.packets import translator_input
+from spo_legal.models.calls import RecordedCalls
+from spo_legal.evaluation.configuration import JudgeConfiguration, resolve_judge
+from spo_legal.artifacts.layout import ARTIFACT_LAYOUT_VERSION
+from spo_legal.artifacts.recorder import RunRecorder, write_json
+from spo_legal.execution.reports.usage import summarize_usage
 
 
 def text_hash(text: str) -> str:
@@ -72,31 +72,31 @@ def execute_evaluation_experiment(
     progress=None,
 ):
     """Run explicit saved text pairs once, incrementally saving every selected row."""
-    from .batch import BatchResult
-    from .configuration import _object, _path, _unique_fields, _choice
+    from spo_legal.execution.results import BatchResult
+    from spo_legal.config_values import require_fields, project_path, unique_fields, choose
 
     root = project_root.resolve()
     config_path = (root / config_file).resolve()
     raw = config_path.read_bytes()
     try:
-        value = json.loads(raw.decode("utf-8-sig"), object_pairs_hook=_unique_fields)
+        value = json.loads(raw.decode("utf-8-sig"), object_pairs_hook=unique_fields)
     except (ValueError, UnicodeError):
         raise InputError("unreadable_experiment_config") from None
-    config = _object(
+    config = require_fields(
         value,
         required={"format_version", "operation", "experiment_id", "manifest", "evaluation"},
         optional={"purpose", "output_root", "execution"},
     )
     if type(config["format_version"]) is not int or config["format_version"] != 1:
         raise InputError("unsupported_experiment_config_version")
-    _choice(config["operation"], ("evaluate",))
-    purpose = _choice(config.get("purpose", "evaluation"), ("development", "evaluation"))
+    choose(config["operation"], ("evaluate",))
+    purpose = choose(config.get("purpose", "evaluation"), ("development", "evaluation"))
     identifier = config["experiment_id"]
     if not isinstance(identifier, str) or not re.fullmatch(
         r"[A-Za-z0-9][A-Za-z0-9_-]*", identifier
     ):
         raise InputError("invalid_experiment_id")
-    execution = _object(config.get("execution", {}), required=set(), optional={"stop_on_failure"})
+    execution = require_fields(config.get("execution", {}), required=set(), optional={"stop_on_failure"})
     stop = execution.get("stop_on_failure", False)
     if type(stop) is not bool:
         raise InputError("invalid_experiment_config_value")
@@ -104,19 +104,19 @@ def execute_evaluation_experiment(
     if environment is not None and not environment.is_file():
         raise InputError("experiment_env_file_unavailable")
     judge = resolve_judge(config["evaluation"], root=root, env_file=environment)
-    manifest_path = _path(config["manifest"], root)
+    manifest_path = project_path(config["manifest"], root)
     manifest_raw = manifest_path.read_bytes()
     try:
-        manifest = json.loads(manifest_raw.decode("utf-8-sig"), object_pairs_hook=_unique_fields)
+        manifest = json.loads(manifest_raw.decode("utf-8-sig"), object_pairs_hook=unique_fields)
     except (ValueError, UnicodeError):
         raise InputError("invalid_evaluation_manifest") from None
-    manifest = _object(manifest, required={"entries"}, optional=set())
+    manifest = require_fields(manifest, required={"entries"}, optional=set())
     if not isinstance(manifest["entries"], list) or not manifest["entries"]:
         raise InputError("empty_evaluation_manifest")
     prepared = []
     seen = set()
     for item in manifest["entries"]:
-        item = _object(
+        item = require_fields(
             item,
             required={"evaluation_id", "source_file", "candidate_file"},
             optional={"origin_run"},
@@ -128,11 +128,11 @@ def execute_evaluation_experiment(
             raise InputError("invalid_or_duplicate_evaluation_id")
         seen.add(key)
         prepared.append((
-            item, _path(item["source_file"], root), _path(item["candidate_file"], root)
+            item, project_path(item["source_file"], root), project_path(item["candidate_file"], root)
         ))
-    from ..storage import preflight_storage, storage_path
+    from spo_legal.storage import preflight_storage, storage_path
 
-    output = storage_path(_path(config.get("output_root", "runs"), root) / purpose / identifier)
+    output = storage_path(project_path(config.get("output_root", "runs"), root) / purpose / identifier)
     output.mkdir(parents=True, exist_ok=False)
     storage_report = preflight_storage(output)
     started = monotonic()

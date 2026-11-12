@@ -7,17 +7,17 @@ import json
 from dataclasses import dataclass
 from pathlib import Path
 
-from ..errors import InputError
-from ..models.contracts import (
+from spo_legal.errors import InputError
+from spo_legal.models.contracts import (
     ModelRuntime, validate_max_output_tokens, validate_temperature, validate_request_timeout,
 )
-from ..models.generation import read_generation_controls
-from ..models.runtime import MODEL_PROVIDERS, create_judge_runtime
-from ..models.adapters.gemini.settings import validate_controls as gemini_controls
-from ..models.adapters.openrouter.settings import validate_controls as openrouter_controls
-from ..evaluation.prompts import RECONSTRUCTION_JUDGE_PROMPT_VERSION
-from ..evaluation.schema import JUDGMENT_SCHEMA
-from ..prompts.common import load_template
+from spo_legal.models.generation import read_generation_controls
+from spo_legal.models.runtime import MODEL_PROVIDERS, create_judge_runtime
+from spo_legal.models.adapters.gemini.settings import validate_controls as gemini_controls
+from spo_legal.models.adapters.openrouter.settings import validate_controls as openrouter_controls
+from spo_legal.evaluation.prompts import RECONSTRUCTION_JUDGE_PROMPT_VERSION
+from spo_legal.evaluation.schema import JUDGMENT_SCHEMA
+from spo_legal.prompts.common import load_template
 
 
 @dataclass(frozen=True)
@@ -29,22 +29,22 @@ class JudgeConfiguration:
 
 def resolve_judge(value: dict, *, root: Path, env_file: Path | None) -> JudgeConfiguration:
     """Preflight a judge without prompting, reading keys, or contacting a model."""
-    from .configuration import _object, _path, _choice, _fingerprint
+    from spo_legal.config_values import require_fields, project_path, choose, fingerprint
 
-    value = _object(value, required={"method", "model"}, optional=set())
-    _choice(value["method"], ("reconstruction",))
-    model = _object(value["model"], required={"provider"}, optional={
+    value = require_fields(value, required={"method", "model"}, optional=set())
+    choose(value["method"], ("reconstruction",))
+    model = require_fields(value["model"], required={"provider"}, optional={
         "name", "connection_config", "generation_config", "temperature",
         "max_output_tokens", "request_timeout_seconds",
     })
-    provider = _choice(model["provider"], MODEL_PROVIDERS)
+    provider = choose(model["provider"], MODEL_PROVIDERS)
     name = model.get("name")
     if name is not None and (not isinstance(name, str) or not name.strip()):
         raise InputError("invalid_model_name")
     if provider in {"gemini", "openrouter"} and name is None:
         raise InputError("judge_model_name_required")
-    connection = _path(model["connection_config"], root) if "connection_config" in model else None
-    generation = _path(model["generation_config"], root) if "generation_config" in model else None
+    connection = project_path(model["connection_config"], root) if "connection_config" in model else None
+    generation = project_path(model["generation_config"], root) if "generation_config" in model else None
     controls = read_generation_controls(generation)
     temperature = model.get("temperature", 0.0)
     allowance = model.get("max_output_tokens", 8192)
@@ -74,8 +74,8 @@ def resolve_judge(value: dict, *, root: Path, env_file: Path | None) -> JudgeCon
         "response_schema_sha256": hashlib.sha256(
             json.dumps(JUDGMENT_SCHEMA, sort_keys=True).encode("utf-8")
         ).hexdigest(),
-        "connection": _fingerprint(connection) if connection else None,
-        "generation_profile": _fingerprint(generation) if generation else None,
+        "connection": fingerprint(connection) if connection else None,
+        "generation_profile": fingerprint(generation) if generation else None,
         "request_policy": policy, "temperature": temperature,
         "max_output_tokens": allowance, "generation_controls": controls,
     }

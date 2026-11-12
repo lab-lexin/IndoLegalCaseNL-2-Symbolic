@@ -4,12 +4,12 @@ from __future__ import annotations
 
 from time import monotonic
 
-from ..errors import InputError
-from ..execution.calls import RecordedCalls
-from ..execution.layout import stage_file
-from ..execution.recording import RunRecorder, write_json
-from .prompts import compile_reconstruction_judge
-from .schema import overall_verdict, parse_judgment
+from spo_legal.errors import InputError
+from spo_legal.models.calls import RecordedCalls
+from spo_legal.artifacts.layout import stage_file
+from spo_legal.artifacts.recorder import RunRecorder, write_json
+from spo_legal.evaluation.prompts import compile_reconstruction_judge
+from spo_legal.evaluation.schema import overall_verdict, parse_judgment
 
 EVALUATION_STAGE = "evaluation_reconstruction"
 
