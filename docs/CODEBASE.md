@@ -182,10 +182,22 @@ attachment, antecedent selection or complete source faithfulness.
 
 ## Reconstruct and judge
 
-The case runner calls reconstruction/procedure.py with the accepted SR only.
-evaluation/configuration.py selects an independent judge runtime. Evaluation
-procedures and aggregation remain owned by evaluation/. Structural checks do
-not establish source faithfulness or semantic equivalence.
+The case runner calls `reconstruction/procedure.py` with the accepted SR only.
+The verbalizer input contains shared object labels and ordered reasoning blocks;
+organizational headings/source passages are excluded. Its checks do not repair SR.
+`reconstruction/schema.py` validates ordered element IDs and sentence arrays. Code
+assigns sentence IDs and saves reconstruction.json alongside readable prose; the
+model's sentence segmentation and semantic fidelity are not proven by this check.
+
+`evaluation/configuration.py` selects the independent judge runtime and style:
+binary, partial or granular. `evaluation/inputs.py` reuses prepared source membership
+and aligns reconstruction by exact element IDs. `evaluation/procedure.py` makes one
+call per element; all styles receive passage/sentence inventories for that element
+only. `evaluation/contracts.py` owns active schemas, anchored evidence checks and
+local summaries; `evaluation/schema.py` retains the older report parser.
+Aggregation lives in `evaluation/aggregation.py`, with separate case/element/unit
+counts. No numeric partial weight is assigned. These checks cannot establish the
+semantic truth of findings. See [the current execution contract](EVALUATION_EXECUTION.md).
 
 ## Execute and retain the response
 

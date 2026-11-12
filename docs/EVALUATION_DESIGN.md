@@ -1,12 +1,45 @@
 # Semantic evaluation design: judicial NL to SR
 
-**Status:** Working design with reconstruction evaluation implementation v0.1,
-3 November 2026. Prompt compilation, recorded calls, response/evidence checks,
-standalone/integrated execution and aggregation are connected in source. This
-increment has not been executed or tested. Direct SR judging remains a draft.
+## Current element-scoped implementation, 12 November 2026
+
+Active judge v0.4 supports binary, whole-element partial and granular passage/sentence
+styles. Each call receives one element's source/candidate units only; no evidence
+comes from other elements. Verbalizer v0.12 saves element-owned sentence records plus
+readable prose. Contracts, verdict meanings and aggregation are described in
+[EVALUATION_EXECUTION.md](EVALUATION_EXECUTION.md).
+
+Partial is a demonstrable mixture, with no numeric half-credit weight. Uncertainty
+is distinct. Granular reports preserve counts of full, partial, failed, uncertain
+and purely organizational units. Quote/ID validation does not establish meaning.
+Source inspection only: no tests or model calls and no measured false-failure
+reduction. Direct SR/conformance judging remains deferred.
+
+The following sections retain the earlier whole-selection binary baseline and its
+rationale. New runs use the current element-scoped contract linked above wherever
+the earlier scope/response shape differs; historical reports remain unchanged.
+
+**Previous baseline:** Reasoning-only reconstruction judge prompt v0.3, evidence validation v0.2,
+verbalizer v0.11, 10 November 2026; the response JSON shape remains v0.1. Earlier live execution
+completed both verbalizations, rejected one capitalization-mismatched quote, and
+revealed both genuine errors and false-failure judgments. The current revision has
+source inspection only, without tests, compilation or model execution. Direct SR
+judging remains a draft.
 No evaluator is qualified and no metric is validated by this increment.
-The agreed early scoring baseline is binary pass/fail for each dimension, with
-uncertainty recorded separately from the binary decisions.
+The scoring baseline detects definite incompleteness and unsupported content, with
+pass/fail decisions and uncertainty. A pass means no defect was detected in that
+review, not proof of exhaustive completeness, full support or equivalence.
+
+Current instructions require a whole-input search for equivalent meaning before
+reporting a discrepancy. Paraphrases, explicit aliases, harmless repetition and
+relationship restructuring are accepted; lost status, negation, attribution and
+scope remain substantive. Fictional examples calibrate these distinctions.
+The judge reference contains only selected original passages, joined verbatim without
+an injected article/charge/element metadata block. Pure organizational headings,
+numbering and technical metadata are outside the rubric. Inline text is not cut
+with a regex: substantive legal references, definitions and conclusions remain in
+scope even when next to a heading. Evidence must match exactly or under NFC/case/whitespace normalization;
+normalized matches are audited and raw reports remain unchanged. This check does
+not validate a finding's interpretation or retroactively qualify earlier judgments.
 
 ## 1. Objective and terminology
 
@@ -40,8 +73,8 @@ documented in [TRANSLATION_PIPELINE_DESIGN.md](TRANSLATION_PIPELINE_DESIGN.md).
 
 | Dimension | Starting point | Question | Main failures |
 | --- | --- | --- | --- |
-| Completeness | Source | Does the candidate correctly preserve all explicit source meanings and stated relationships? | Missing or altered meaning |
-| Support | Candidate | Does the source support every meaning expressed by the candidate, under the same qualifications? | Unsupported, conflicting, or altered meaning |
+| Incompleteness (`completeness` field) | Source | Is a specific explicit source meaning or relationship detectably missing or changed? | Evidenced omission or alteration |
+| Unsupported content (`support` field) | Candidate | Is a specific candidate assertion unsupported under the source's participants, attribution and qualifications? | Evidenced unsupported, conflicting or stronger assertion |
 
 Completeness includes correctness of preservation, not merely the presence of
 similar words. Support includes correct attachment and scope, not merely plausible
@@ -55,8 +88,9 @@ added as though they were independent mistakes.
 
 ### Agreed early baseline: binary decisions per dimension
 
-For each selected source/candidate pair, assess completeness and support separately
-using pass/fail. There is no partial-credit or model-estimated percentage score for
+For each selected source/candidate pair, detect defects in the two directions separately
+using pass/fail. Existing JSON keys are retained for compatibility. There is no
+positive certification of complete preservation, and no partial-credit or model-estimated percentage score for
 an individual input. `uncertain` is an explicit abstention when a relevant
 interpretation cannot be resolved, not an intermediate quality grade.
 
@@ -64,7 +98,7 @@ interpretation cannot be resolved, not an intermediate quality grade.
 | --- | --- | --- |
 | `pass` | No missing or altered explicit source meaning is identified after comparison. | No unsupported or conflicting candidate meaning is identified after comparison. |
 | `fail` | At least one definite omission or alteration is identified. | At least one definite unsupported or conflicting meaning is identified. |
-| `uncertain` | The evaluator cannot confidently establish completeness because of ambiguity or interpretation difficulty. | The evaluator cannot confidently establish support because of ambiguity or interpretation difficulty. |
+| `uncertain` | An unresolved interpretation prevents deciding whether an omission/alteration occurred. | An unresolved interpretation prevents deciding whether content is unsupported. |
 
 A definite failure remains a failure even if another part is uncertain. A pass is
 an automated assessment, not proof of equivalence. Uncertainty should be explained;
@@ -217,7 +251,8 @@ absent. A definite finding supports every failed dimension. An uncertainty entry
 explains every abstaining dimension; local uncertainty may remain alongside a
 definite failure elsewhere. No overall score, confidence percentage, or partial
 credit is requested. Local response validation now checks these constraints and
-exact quotation presence; it does not verify semantic interpretations.
+quotation presence with audited NFC/case/whitespace tolerance; it does not verify
+semantic interpretations. Fuzzy word, punctuation or numerical substitutions remain invalid.
 
 ### Worked reconstruction example
 
@@ -276,9 +311,10 @@ must be assessed across relevant connected records, not inferred from one triple
 
 ## 6. From binary verdicts to quantitative results
 
-The early quantitative measures aggregate categorical decisions: completeness
-pass rate, support pass rate, and overall equivalence pass rate. Overall
-equivalence requires both dimensions to pass; a definite failure in either makes
+The quantitative measures aggregate no-defect-detected decisions: no incompleteness
+detected, no unsupported content detected, and neither defect detected. These use
+the existing completeness/support/overall pass fields. The combined pass requires
+both dimensions to pass; a definite failure in either makes
 the overall result fail. With no definite failure, unresolved uncertainty prevents
 overall acceptance.
 
@@ -291,19 +327,20 @@ For illustration, suppose ten selected inputs all receive valid judge responses:
 | fail | pass | 3 |
 | uncertain | uncertain | 1 |
 
-The confirmed pass rates over these ten inputs are:
+The no-defect-detected rates over these ten hypothetical inputs are:
 
 | Measure | Calculation | Result |
 | --- | --- | ---: |
-| Completeness pass rate | completeness passes / evaluated inputs = 6 / 10 | 60% |
-| Support pass rate | support passes / evaluated inputs = 8 / 10 | 80% |
-| Overall equivalence pass rate | both dimensions pass / evaluated inputs = 5 / 10 | 50% |
+| No incompleteness detected | completeness passes / evaluated inputs = 6 / 10 | 60% |
+| No unsupported content detected | support passes / evaluated inputs = 8 / 10 | 80% |
+| Neither defect detected | both dimensions pass / evaluated inputs = 5 / 10 | 50% |
 | Uncertain rate, for each dimension in this example | uncertain verdicts / evaluated inputs = 1 / 10 | 10% |
 
-This table is hypothetical, not an experimental result. An uncertain item receives
-no confirmed pass credit but remains distinguishable from a definite failure.
+This table is hypothetical, not an experimental result. An uncertain item does not
+count as a pass and remains distinguishable from a definite failure.
 
-These rates describe the fraction of evaluated inputs meeting the criterion. They
+These rates describe the fraction of evaluated inputs for which no defect was
+detected under the rubric, not the true fraction with fully preserved meaning. They
 do **not** mean that a particular percentage of all semantic content was preserved
 inside each input. Thus, "60% of inputs passed completeness" is justified by the
 example; "60% of the source information survived" is not.
@@ -385,10 +422,32 @@ judicial representation or its evaluator.
 
 ## 9. Prompt mechanism now present
 
+### Current scope and methodological justification
+
+The verbalizer receives only SR-derived objects and ordered reasoning records,
+without original NL, organizational headings or translator notes. It reads event
+properties, statement/group scope and full substantive labels before writing prose.
+The judge then compares that prose with the original reasoning, detecting evidenced
+omissions and unsupported content. Neither model is asked to prove equivalence.
+
+This adapts the omission/hallucination distinction in Dušek, Ondřej, and Zdeněk Kasner
+(2020), *Evaluating Semantic Accuracy of Data-to-Text Generation with Natural Language
+Inference*, INLG, pp. 131–137, [doi:10.18653/v1/2020.inlg-1.19](https://aclanthology.org/2020.inlg-1.19/).
+That work checks both directions using NLI and template-based textualization. Our
+custom SR verbalizer and LLM discrepancy detector are adaptations, not replications
+of its metric or its accuracy results. No study cited here establishes reliability
+for these Indonesian legal prompts; qualification against human judgments is pending.
+
+Versions/hashes remain in saved run metadata for reproducibility, not reconstructed
+prose. Historical headed reconstructions and judge findings remain untouched. A
+new no-defect-detected rate must not be described as proven semantic accuracy or
+silently pooled with earlier prompt protocols. Representation conformance remains
+a supplementary research question, not a new criterion in the active judge.
+
 | File under `spo_legal/evaluation/` | Responsibility |
 | --- | --- |
-| `prompt_templates/reconstruction_judge.md` | Source/NL̂ rubric, binary verdict rules, equivalence boundaries, evidence and JSON response instructions. Version 0.1. |
-| `prompts.py` | `compile_reconstruction_judge(source_text=..., candidate_text=...)` returns the existing shared `CompiledPrompt`, including version and resource/input hashes. |
+| `prompt_templates/reconstruction_judge.md` | Reasoning-only omission/unsupported-content detection, abstention, equivalence boundaries, evidence and existing JSON response instructions. Prompt v0.3. |
+| `prompts.py` | Active `compile_reconstruction_judge(pair=..., style=...)` composes the common/selected-style rubric with one element's passage/sentence inventories and records their hashes. |
 | `prompt_templates/sr_judge.draft.md` | Direct SR rubric and current graph interpretation notes; explicitly unfinished and not selected by the compiler. |
 | `schema.py` | Native response schema, strict parsing, evidence/consistency validation, and derived overall verdict. |
 | `procedure.py` | One reusable recorded reconstruction-judge call and accepted judgment persistence. |

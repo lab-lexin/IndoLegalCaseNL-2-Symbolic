@@ -1,5 +1,22 @@
 # How translation instructions become a run
 
+## Reconstruction and judge styles
+
+Verbalizer v0.12 sends element IDs with SR-derived reasoning and requests JSON blocks
+of sentence strings. Code retains ownership, numbers sentences and renders plain
+prose without headings. Source NL is never included. Fictional examples illustrate
+purposes, explicit chronology, attribution and missing participants, not case answers.
+
+Judge v0.4 composes shared element_rules.md with element_binary.md,
+element_partial.md or element_granular.md under evaluation/prompt_templates/.
+The shared rubric limits context to ONE element, accepts equivalents across its
+units and anchors findings to passage/sentence IDs. Binary/partial make element-level
+decisions; granular assesses every unit and code aggregates. Hashes cover both common
+and selected style text. Partial is categorical, not low confidence or a numeric half.
+The earlier reconstruction_judge.md is historical and no longer selected. Current
+contracts, files and unverified status: [EVALUATION_EXECUTION.md](EVALUATION_EXECUTION.md).
+No tests or model calls ran for this increment.
+
 ## Current example banks
 
 Demonstrations are independent input/output pairs, grouped by the general decision
@@ -93,7 +110,7 @@ and the boundary between instructions and evaluated model behavior.
 
 ## Reconstruction evaluation prompts and execution
 
-`evaluation/prompts.py` compiles the v0.1
+`evaluation/prompts.py` compiles the v0.3
 [reconstruction judge](../spo_legal/evaluation/prompt_templates/reconstruction_judge.md)
 from the full original source text and an actual reconstructed candidate. It uses
 the shared `CompiledPrompt` and records template/input hashes, keeping instructions
@@ -102,10 +119,15 @@ separate from the two text fields. The compiler itself performs no model calls.
 with an independently configured judge. `evaluation/schema.py` provides native JSON
 constraints and local evidence/consistency checks; there is no semantic correction.
 
-The template asks the LLM to assess completeness/support directly and return binary
-verdicts with explicit abstention, brief reasons, evidenced findings, and uncertainty
-notes. No per-example checklist, mandatory discrepancy taxonomy, or content-retention
-percentage is required. Evidence is quoted exactly; empty lists indicate absent
+The template asks the LLM to detect definite incompleteness and unsupported reasoning,
+with explicit abstention, brief reasons, evidenced findings, and uncertainty notes.
+The existing completeness/support fields remain: fail means a defect was detected;
+pass means none was detected, not proof that all meaning was verified. Headings,
+numbering and technical metadata are outside this rubric. Original selected passages
+are joined verbatim without an injected article/charge/element metadata block.
+No per-example checklist, mandatory discrepancy taxonomy, or content-retention
+percentage is required. The prompt asks for exact quotations; local validation
+audits case/NFC/whitespace-only matches without changing raw reports. Empty lists indicate absent
 expressions. The [direct SR prompt](../spo_legal/evaluation/prompt_templates/sr_judge.draft.md)
 is a draft only, with no callable compiler. Its graph interpretation must be refined
 alongside the evolving SR conventions before activation.
@@ -663,15 +685,16 @@ or fill omitted meaning. Report initial validity separately from validity after 
 
 The verbalizer receives only a valid semantic core. It resolves references and preserves
 qualifications, attribution, combinations, and stated grounds. Its input and request live
-under `04_verbalization`; accepted user-facing outputs live under `05_final`.
+under `03_reconstruction` in layout v7; accepted user-facing outputs live under `05_final`.
 It has no original source,
 translator examples, reviewer notes, or selection metadata.
 
-Version 0.7 reads both formats. For v0.2 it follows represented headings and section
-order, keeping distinct unsur discussions in separate paragraphs; one section can
-use several paragraphs. Cross-section references retain their actual scope. V0.1
-uses only discussion boundaries identifiable from the flat content. The accepted
-core enters the request unchanged.
+Version 0.11 first validates the supplied core, then projects it to shared objects
+and ordered reasoning blocks containing unchanged statements/groups. Section IDs
+and headings are not sent. Optional saved coreference_groups remain available.
+Flat saved cores become one reasoning block. References and record order are kept;
+the accepted SR itself is not rewritten. Output uses prose paragraphs without headings.
+Versions and hashes remain recording metadata, not model instructions or prose.
 
 The prompt asks the model to read attribution, intention, negation, conditions and
 AND/OR scope before writing assertions. It combines explicit activity properties,
@@ -687,18 +710,19 @@ labels cannot be expanded from mnemonic IDs. Preserve literal `_unk_`, quantitie
 qualifications and content repeated across different sections. The model must not
 merge distinct events or append its own diagnosis of incomplete/ambiguous SR.
 
-Five compact fictional examples in the template demonstrate a direct SPO, an
-activity with an intended handover, an attributed negative claim, two unconnected
-activities and an unspecified activity. They teach interpretation without supplying
-any real case's source or corrected answer. They are part of the versioned, hashed
-template; no extra call or example-loading mechanism is introduced.
+Fictional examples demonstrate direct SPOs, a connected purpose/arrest account,
+reported negative content, OR alternatives and a missing actor. The connected example
+uses the actual reasoning projection. It does not supply any real case's answer.
+Literal role-based wording preserves an unspecified activity without inventing one.
+The instructions distinguish technical source locators from substantive identifying
+wording; no regex strips label content. Both the verbalizer and judge record few-shot
+style because their templates contain fictional examples. No extra model call is introduced.
 
-This revision changes instructions and the recorded prompt version only. Accepted
-schemas, model configuration, execution and output recording remain unchanged;
-empty-label acceptance has not been added. The existing `_unk_` presence check is
-mechanical, not a semantic fidelity assessment. No tests, compilation, prompt
-execution or model calls accompanied v0.7. Verbalization and judge runs are deferred
-until the translation pipeline is ready; these instructions are not measured results.
+The verbalizer input.json now records this exact reasoning projection. Accepted SR
+schemas, model settings and saved SR bytes are unchanged. The `_unk_` presence guard
+uses referenced object labels and predicates, excluding headings and unused entries;
+it is mechanical, not a semantic fidelity assessment. No tests, compilation, prompt
+execution or model calls accompanied v0.11/judge v0.3. No quality gain is established.
 
 Five substantive inputs are prepared manually in
 [deprecated/data/selection_manifest_substantive.json](../deprecated/data/selection_manifest_substantive.json).

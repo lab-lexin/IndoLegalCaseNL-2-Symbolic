@@ -103,6 +103,12 @@ word-list rule claims to prove its meaning or argument count.
 
 ## Inspect outputs and research boundaries
 
+Reconstruction saves element-owned sentence records alongside plain prose. Judging
+runs separately for each element with binary, partial or granular styles. All styles
+see only that element's source passages and reconstructed sentences. See
+[evaluation configuration and artifacts](docs/EVALUATION_EXECUTION.md).
+This increment has source inspection only; no tests or model calls were run.
+
 Each case retains `01_inputs`, `02_translation`, `03_reconstruction`,
 `04_evaluation`, `05_final` and `run.json` as applicable.
 [The artifact guide](runs/README.md) explains each stage's files. Historical runs

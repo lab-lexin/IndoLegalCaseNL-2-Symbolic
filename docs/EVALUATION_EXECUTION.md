@@ -1,200 +1,268 @@
-# Run and inspect reconstruction evaluation
+# Run and inspect element-scoped reconstruction evaluation
 
-## Scope and verification status
+## Current boundary
 
-The evaluator compares a full original source selection with its reconstructed NL̂.
-It can run on saved text pairs or after translation and reconstruction in a configured
-experiment. The two paths use the same procedure, judge prompt and validation rules.
-Direct SR evaluation remains a draft and cannot be selected.
+Every judge style compares ONE element at a time. Its entire source context is that
+element's exact original passages, and its entire candidate context is that element's
+reconstructed sentences. No other element, original full judgment, SR or external
+knowledge is sent to that judge call.
 
-This increment received source inspection only. No tests, compilation, prompt calls,
-fixture execution, model runs or deployment were performed. The integration and its
-provider compatibility still require an explicitly authorized live verification.
-Mechanical response validation is not independent confirmation of semantic fidelity.
+Verbalizer v0.12 produces element-owned sentence lists in one source-free call.
+Judge v0.4 supports binary, partial and granular styles. This increment has source
+inspection only: no tests, compilation, fixture/prompt execution, model/server calls
+or commits. These changes have not established evaluator reliability.
 
-## Standalone: evaluate saved text pairs
+## Select a style
 
-Use the existing experiment launcher with an explicit evaluation operation. The
-examples under `configs/experiments/evaluation_reconstruction.example.json` and
-`evaluation_pairs.example.json` contain placeholders. Replace the judge model,
-source/candidate paths and experiment ID before requesting execution.
+Add style inside the existing evaluation object; binary is the default:
+
+```json
+{
+  "evaluation": {
+    "method": "reconstruction",
+    "style": "granular",
+    "model": {
+      "provider": "openrouter",
+      "name": "anthropic/claude-haiku-5.5",
+      "connection_config": "configs/connections/openrouter_anthropic.json",
+      "generation_config": "configs/generation/openrouter_none_reasoning.json",
+      "max_output_tokens": 16384,
+      "request_timeout_seconds": 600
+    }
+  }
+}
+```
+
+The model settings are independent of style. Changing style requires a fresh
+experiment/protocol; do not pool its scores with another style or earlier rubric.
+
+| Style | Model judgment | Reporting |
+| --- | --- | --- |
+| binary | Whole-element pass/fail/uncertain per dimension | Strict element verdicts and a strict case rollup |
+| partial | Whole-element pass/partial/fail/uncertain per dimension | Categorical mixtures, not a numerical half |
+| granular | One local verdict per original passage and reconstructed sentence | Unit counts/rates and code-derived element/case rollups |
+
+All three receive the SAME passage/sentence inventories. Binary/partial do not
+return local assessment arrays. Granular must assess every supplied unit once and
+in order. One judge call per element, not one call per line/sentence.
+
+Incompleteness starts from each source passage and searches all candidate sentences
+in that element. Support starts from a candidate sentence and searches all original
+passages in that element. No one-to-one alignment is required.
+
+Partial means a demonstrated mixture of retained/missing or supported/unsupported
+content. It is not uncertainty, low confidence or necessarily 50% of meaning. No
+numeric partial weight is assigned. An unresolved interpretation remains uncertain.
+Pass means no defect detected, not proof of exhaustive fidelity.
+
+## Reconstruction alignment
+
+Only the SR reaches reconstruction. Its reasoning blocks carry stable element_id
+values copied from the SR sections. The model returns:
+
+```json
+{
+  "blocks": [
+    {
+      "element_id": "a1_u2",
+      "sentences": [
+        "Rama membawa kamera.",
+        "Saksi Rani menyatakan bahwa Rama belum sempat menjual kamera."
+      ]
+    }
+  ]
+}
+```
+
+Code checks exact element IDs and order and assigns sentence IDs r0001, r0002, etc.
+It saves 05_final/reconstruction.json and readable 05_final/reconstruction.txt.
+The text has no technical headings or IDs. Sentence boundaries are model-supplied:
+shape/ownership checks do not prove linguistic segmentation or faithfulness.
+
+The source mapping reuses translation/shared/prepared.py and the packet's fixed
+passage membership. Shared reasoning outside element blocks remains a SEPARATE
+shared block; it is never injected into every element's judge context.
+
+Packet/SR section IDs must match before an integrated reconstruction/judge call.
+Do not infer alignment from headings, blank lines or similarity. Old plain
+reconstructions remain historical evidence, but cannot silently become aligned
+sentence lists. Reconstruct their saved SR into a fresh output, or explicitly
+prepare an aligned pair file. Do not rerun translation to do that.
+
+## Standalone evaluation of saved aligned pairs
+
+The evaluate operation now consumes explicit pair_file entries. Earlier manifests
+with source_file/candidate_file plain texts need explicit alignment; automatic
+whole-case fallback is intentionally absent.
+
+Manifest shape (configs/experiments/evaluation_pairs.example.json points to the
+packaged fictional pair; replace it with real reviewed inputs for an experiment):
+
+```json
+{
+  "entries": [
+    {
+      "evaluation_id": "case_001",
+      "pair_file": "path/to/element_pairs.json",
+      "origin_run": "optional original run identifier"
+    }
+  ]
+}
+```
+
+Each pair file contains one or more element-scoped pairs:
+
+```json
+{
+  "elements": [
+    {
+      "element_id": "a1_u2",
+      "source_passages": [
+        {"id": "p12", "text": "rama membawa kamera untuk diserahkan kepada rani"}
+      ],
+      "candidate_sentences": [
+        {"id": "r0001", "text": "Rama membawa kamera dan menyerahkannya kepada Rani."}
+      ]
+    }
+  ]
+}
+```
+
+configs/experiments/element_pairs.example.json contains this fictional example.
+Its sentence is deliberately imperfect calibration data, not a gold case answer.
+
+Use the ordinary configured evaluate operation:
 
 ```json
 {
   "format_version": 1,
   "operation": "evaluate",
-  "experiment_id": "review_saved_outputs",
   "purpose": "evaluation",
-  "manifest": "configs/experiments/my_evaluation_pairs.json",
+  "experiment_id": "new_element_judge_experiment",
+  "manifest": "configs/experiments/evaluation_pairs.example.json",
   "evaluation": {
     "method": "reconstruction",
+    "style": "binary",
     "model": {
-      "provider": "gemini",
-      "name": "YOUR_JUDGE_MODEL",
-      "temperature": 0.0,
-      "max_output_tokens": 8192,
-      "request_timeout_seconds": 120
+      "provider": "openrouter",
+      "name": "anthropic/claude-haiku-5.5",
+      "connection_config": "configs/connections/openrouter_anthropic.json"
     }
-  },
-  "execution": {"stop_on_failure": false}
+  }
 }
 ```
 
-The manifest has an `entries` list. Each entry requires a unique safe `evaluation_id`,
-`source_file` and `candidate_file`; `origin_run` is optional provenance. Files are
-UTF-8 text, resolved relative to the project root (absolute paths are accepted).
-The caller must supply the actual original selected reasoning and matching saved
-reconstruction. Pairing is explicit; the evaluator does not search earlier runs,
-generate a candidate, or automatically extract a source from the entire judgment.
+Choose actual input paths and an appropriate generation profile before an explicitly
+authorized run. Credentials remain in the explicitly supplied ignored env file.
+configs/experiments/evaluation_element_styles.example.json is the complete fictional
+configuration. Change only evaluation.style to select partial or granular, and use
+a fresh experiment_id for a different condition. It has not been executed.
 
-Example entry:
+## Integrated and saved-SR execution
 
-```json
-{
-  "evaluation_id": "bondowoso_candidate_a",
-  "source_file": "data/evaluation/original_reasoning.txt",
-  "candidate_file": "runs/development/earlier_run/05_final/reconstruction.txt",
-  "origin_run": "earlier_run"
-}
-```
+Case/batch workflows use the same evaluator after successful reconstruction when
+evaluation is configured. Translation-only execution still skips both stages.
+Error-bearing translation candidates remain unreconstructed and unjudged.
 
-After configuration is complete and execution is desired, the ordinary launcher is:
+operation reconstruct retains its separate-output behavior and optional target_run
+continuation. A continuation still requires a terminal translation-only case and
+refuses existing downstream artifacts; it is not a retry or migration of old judged
+cases. Original packets/SRs/translation evidence remain unchanged. Each new element
+call has its own recorded stage, so usage/failures cannot overwrite another element.
 
-```powershell
-python scripts/run_experiment.py --config configs/experiments/my_evaluation.json --env-file .env.local
-```
+## Evidence and response validation
 
-This command makes paid/model calls. The documentation example is not authorization
-to execute it. A fresh output root is required. Saved source/candidate bytes and
-file hashes are retained in each new run; originating runs are not modified.
-Empty candidate text can receive a judgment. A missing file is an input failure,
-not an invented empty candidate. Standalone execution is sequential for now.
+The shared rubric and style contract live in evaluation/prompt_templates/element_*.md.
+Every finding has affects, source_ids, candidate_ids, source_evidence,
+candidate_evidence and explanation. References must identify units inside this
+element. Quotes must occur in the CITED units, not merely somewhere in the case.
+Exact matching is preferred; NFC/case/whitespace-only matches remain audited.
 
-## Integrated: judge after reconstruction
+Incompleteness findings need source anchors; unsupported-content findings need
+candidate anchors. Every granular partial/fail needs a matching finding, uncertain
+needs a matching uncertainty, and pass/not_applicable cannot contradict such entries.
+The complete local ID lists are checked against input inventories. Pure organizational
+units can be not_applicable; a heading mixed with reasoning cannot be excluded.
 
-Existing translation configurations remain valid. To add evaluation, set
-`reconstruction` to `true` and add the same `evaluation` object shown above. The
-top-level `model` continues to configure translation/reconstruction; the nested
-`evaluation.model` configures an independent judge runtime.
+This rejects structural/anchoring inconsistencies, not semantic misinterpretations
+such as an explanation falsely claiming two phones became one. Calibration examples
+and whole-element equivalence instructions address that failure, but reliability
+must still be evaluated empirically. No semantic correction/reviewer call is added.
 
-```text
-Original packet -> translation -> validated SR -> reconstruction
-      |                                                |
-      +---------------- original source + candidate ---+
-                                      |
-                                      v
-                               evaluation procedure
-```
+An explicit reference requiring another element remains unresolved here. The judge
+must report uncertainty where interpretation requires excluded context, rather than
+silently importing it or treating unresolved identity as a definite contradiction.
 
-The source is a deterministic join of the original packet's target `passages` in
-order, separated by blank lines. Source headings already present in those passages
-are retained. No reference rewriting, external context, invented punctuation or
-whole-document lookup is applied. The candidate is the actual reconstruction returned
-by the verbalizer. The exact rendered pair is saved before the judge call.
-
-Evaluation with translation-only or verbalize-only case execution is rejected because
-the required source/candidate pair is unavailable. If a preceding stage fails,
-evaluation is skipped and the dependency failure remains visible. Existing translation
-and reconstruction outputs remain retained even if the subsequent judge fails.
-
-## Judge configuration and shared transport
-
-`execution/evaluation_configuration.py` resolves the judge separately. Supported
-backends are the existing Gemini, OpenRouter and compatible chat endpoint adapters.
-For OpenRouter/chat endpoints, supply the usual `connection_config`; optional
-`generation_config` uses existing generation profiles. Credentials remain in the
-explicit env file or existing connection credential references, never in the model
-name or saved experiment JSON. Unsupported settings fail rather than downgrade output.
-
-Defaults are temperature 0, 8,192 output tokens and a 90-second request timeout;
-all can be configured. The response uses the evaluator's native JSON schema and
-local semantic-report consistency checks. There is no automatic response correction
-or extra semantic retry. Existing provider transport-attempt policy is unchanged.
-An unconfirmed request termination stops further dispatch even when stop-on-failure
-is false, following existing batch policy.
-
-`models/runtime.py` supplies an explicit `JudgeRuntime` binding. For compatibility,
-installed adapters use their existing default completion slot internally, but the
-outer runtime records `judge` as the requested role. It owns a separate model
-configuration and never borrows the translation runtime. Judge model metadata is
-saved under `evaluation_models` without overwriting translation `requested_models`.
-Concurrent integrated cases require chat-endpoint runtimes for both roles; other
-judge providers stay sequential.
-
-## Files and outcome boundaries
-
-New runs use layout v5. Previous run files and layout versions are preserved.
+## Artifacts and aggregation
 
 ```text
-experiment/
-  experiment.json
-  summary.json
-  evaluation_records.json
-  evaluation_summary.json
-  evaluation_cases.csv
-  cases/<id>/<run_id>/
-    01_inputs/                       saved source files or original packet
-    06_evaluation/reconstruction/
-      input.json                     exact source/candidate model input
-      system.txt / user.txt          actual API role text
-      prompt.txt                     combined readable inspection copy
-      request.json                   credential-free provider request
-      response.txt                   unchanged model output, even if invalid
-      metadata.json                  provider details and available usage
-      validation.json                response/evidence/consistency checks
-      judgment.json                  accepted parsed report, only if valid
-    run.json                         execution outcome, verdicts, hashes, paths
-    failure.json                     if a technical failure occurs
+case/
+  03_reconstruction/
+    input.json, system.txt, user.txt, request.json, response.txt, metadata.json
+    output.json, validation.json, preservation.json
+  04_evaluation/reconstruction/
+    input.json                        all planned scoped pairs, for inspection
+    elements.json                     completed/failed/not-run element status
+    judgment.json                     completed case rollup
+    elements/0001/
+      input.json                      ONLY this element's pair
+      system.txt, user.txt, prompt.txt
+      request.json, response.txt, metadata.json, transport/
+      validation.json, judgment.json
+    elements/0002/ ...
+  05_final/
+    representation.json              unchanged accepted SR
+    reconstruction.json              element IDs and numbered sentence records
+    reconstruction.txt               readable reasoning only
 ```
 
-Existing transport files, partial responses and reasoning are retained when supplied
-by the adapter. A JSON/evidence failure retains raw output and validation errors;
-it is never silently rewritten to become an accepted judgment. Evidence checks verify
-that exact quotes occur in the appropriate text, not that their interpretation is true.
+Each element call retains raw output even on failure. A failed element stops later
+elements in that case; their not_run entries remain visible. Batch stop_on_failure
+still controls other cases. All completed calls/attempts, including failed elements,
+contribute to usage. Uncertain request termination still stops continuation dispatch.
 
-A valid judgment of `fail` is a completed evaluation and does not trigger technical
-stop-on-failure. `uncertain` is also a valid semantic result. A model/transport error,
-invalid JSON, mismatched evidence or inconsistent verdict is an execution failure
-and contributes no accepted semantic verdict. `run.json` records LLM assessment,
-not human verification. Source selection and evaluator qualification remain separate
-research responsibilities.
+Batch reports:
+- evaluation_records.json retains case rows and element results.
+- evaluation_summary.json reports case/element verdict counts, execution coverage,
+  granular unit counts and full-unit rates.
+- evaluation_cases.csv is the case table.
+- evaluation_elements.csv is the element table.
 
-## Aggregate results and regenerate them
+For binary case rollup, any failed element fails that direction; otherwise uncertainty
+prevents pass. For partial/granular rollup, all pass -> pass, all fail -> fail, a known
+mixture -> partial, and unresolved assessments -> uncertain. The combined two-direction
+diagnostic gives precedence to fail, then uncertain, then partial, then pass.
 
-The batch saves reports initially and after completed case workflows, including
-failed workflows. Standalone evaluation also records the active item. Selected order
-and not-run entries are retained. Duplicate IDs and mixed completed-judgment protocol
-fingerprints are rejected. A protocol records the judge settings, prompt/template,
-response schema and validation version; different experimental conditions should
-have separate output directories.
+Granular not_applicable units are excluded from the substantive-unit denominator;
+uncertain units remain in it and are reported separately. Failed/pending elements'
+planned unit counts stay visible. Partial has no numeric credit. Source-passage
+and candidate-sentence rates are separate; they are not percentages of semantic
+information and should not be directly compared as equivalent-sized units.
+An empty or entirely organizational side has no substantive unit rate (null), not
+100%. Its no-defect-detected direction can pass; an empty candidate against actual
+source reasoning still fails completeness through the source assessments.
 
-`evaluation_summary.json` reports:
+Earlier completed elements remain inspectable even if the case later fails.
+Case completion rates and conditional unit rates therefore have different denominators.
+Never hide failed/not-run cases or claim that a full-unit rate proves equivalence.
 
-- Selected inputs and completed/failed/skipped/not-run/running counts.
-- Pass/fail/uncertain counts for completeness, support and overall equivalence.
-- Confirmed pass rates over completed valid judgments; uncertainty stays in this denominator.
-- Uncertain rates, evaluation coverage over all selected inputs, and overall pass
-  acceptance over all selected inputs as a separately named operational measure.
-- Numerators and denominators alongside rates; no denominator produces `null`.
-- Evaluation-only usage through shared normalized counters. Missing provider usage
-  remains unknown. Native cost details, when supplied, remain in stage metadata.
-
-`evaluation_cases.csv` contains one row per selected pair, execution status, verdicts,
-failure category, run path, input text hashes and protocol hash. Detailed findings and
-uncertainty explanations remain in case judgments. SHA fields in these rows describe
-the decoded model input strings; standalone file-byte hashes are separately retained
-in `run.json`. `summary.json` continues to describe the batch execution and references
-the evaluation reports.
-
-The code-only reaggregation API reads retained `evaluation_records.json` and replaces
-the aggregate JSON/CSV files without contacting a model:
-
+Reaggregation reads retained records without calling a model:
 ```python
 from pathlib import Path
 from spo_legal.evaluation.aggregation import reaggregate_evaluation
 
-summary = reaggregate_evaluation(Path("runs/evaluation/review_saved_outputs"))
+reaggregate_evaluation(Path("runs/evaluation/your_experiment"))
 ```
 
-This recomputes from saved case records; it does not rerun the judge, reinterpret
-findings, or change accepted judgments.
+## Research boundary
+
+Hwanjun Song, Hang Su, Igor Shalyminov, Jason Cai and Saab Mansour (2024),
+*FineSurE: Fine-grained Summarization Evaluation using LLMs*, ACL, pp. 906–922,
+[paper](https://aclanthology.org/2024.acl-long.51/), motivates sentence checking and
+local coverage alignment. Sewon Min et al. (2023), *FActScore: Fine-grained Atomic
+Evaluation of Factual Precision in Long Form Text Generation*, EMNLP,
+[paper](https://aclanthology.org/2023.emnlp-main.741/), motivates distinguishing mixed support
+inside a sentence. This implementation does not reproduce either metric: source
+passages replace summary key-fact selection, every explicit meaning remains relevant,
+and no externally retrieved factual truth is used. The earlier v0.3 reports contain
+false failures; historical findings stay unchanged. This revision is unrun.
