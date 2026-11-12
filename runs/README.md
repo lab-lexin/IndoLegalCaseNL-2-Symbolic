@@ -1,5 +1,122 @@
 # Read outputs by stage
 
+SFT teacher-generation configs use output_root under data/sft/; the same batch/case
+layout documented here applies there. See
+[the SFT generation guide](../configs/experiments/sft-dataset-creation/README.md).
+Historical outputs under runs/ stay unchanged.
+
+The readability refactor preserves this layout and all historical files.
+artifacts/layout.py owns deterministic paths; artifacts/recorder.py writes them.
+Division's source_links.json is the original audit; later source_links/inspection
+artifacts reuse it and add current compilation mappings rather than relocating
+the same quotes again. Retained source errors remain failures, not a fresh pass.
+
+Observation checkpoint v0.25 retains usable source-audit failures until final
+candidate construction. In division/encoding source_links.json and unpacking
+inspection.json, unresolved links have status:unresolved and null start/end,
+with their errors and affected passage IDs. The raw model output is unchanged.
+coverage_check_complete and checked/unavailable passage lists distinguish completed
+checks from unavailable ones; source_spans_checked is false for incomplete alignment.
+
+Each validation.json now includes skipped_checks entries with check/path,
+status:not_checked and reason. The assembly report and final
+05_final/candidate_validation.json retain the stage-tagged list alongside errors.
+An error-bearing candidate remains a failed diagnostic result, without accepted
+representation.json or reconstruction/judge calls. Missing computational structure
+still blocks dependent stages. Historical outputs are untouched.
+
+## Single-call methods
+
+direct v0.11 keeps its input, request, raw response, output.json, inspection.json
+and final validation/representation under 02_translation/. Its inspection.json
+checks prepared section IDs/headings/order; shared validation.json checks final SR.
+
+direct_compiled v0.1 records its only model stage under
+02_translation/01_decomposition/:
+
+| File | Meaning |
+| --- | --- |
+| input.json, request/response files | The projected sections and the recorded single model request/response |
+| output.json | Model-produced complete object labels and section-owned trees |
+| compiled.json | Code-produced SPO/group placements and source tree paths |
+| declarations.json | Object declarations for explicit literal wrappers |
+| inspection.json | Tree structure and tree-to-SR retention; source_spans_checked:false |
+| mappings.json | Section/unit record ownership and final structural report |
+| validation.json | Combined structural/retained-error outcome |
+
+The model request/response names follow the existing recorder. The common checked
+representation remains at 02_translation/representation.json, with accepted SR at
+05_final/representation.json. Observation errors produce final candidate.json and
+candidate_validation.json instead. Compilation does not add a model call.
+Layout version 9 and the staged folders below are otherwise unchanged.
+
+Prepared destinations: development/dcomp1_retained5_low and
+development/direct11_retained5_low. Both reuse the same five saved packet snapshots;
+no historical output is edited and no new train/test role is assigned.
+
+Staged v0.23 may use translation.validation_mode:observe. Every continued failed
+check retains valid:false/can_continue:true in its stage validation.json; unusable
+handoffs mark downstream checks blocked with no model calls. A generated SR with
+any retained errors is saved as 05_final/candidate.json and
+candidate_validation.json, not accepted representation.json. run.json records
+pipeline_valid:false and candidate_with_validation_errors; the case remains failed.
+Batch rows include candidate_representation so completed generation with errors is
+distinguishable from failure before a candidate exists. Error-free outputs retain
+the accepted layout. Historical artifacts are not modified.
+
+Element-scoped reconstruction now saves 05_final/reconstruction.json with element IDs
+and numbered sentence records, alongside readable reconstruction.txt. Judge styles
+binary/partial/granular all receive only one element's original passage/sentence
+pair per call. Raw calls and checks live under
+04_evaluation/reconstruction/elements/0001, 0002, etc.; elements.json retains
+completed/failed/not-run status and judgment.json is the completed case rollup.
+Batch evaluation_elements.csv complements the case table. See
+[the current contracts and score meanings](../docs/EVALUATION_EXECUTION.md).
+This increment was source-inspected only, without tests or model calls.
+
+Reconstruction configs with target_run append 03_reconstruction and 04_evaluation
+to the selected original case folders, plus 05_final/reconstruction.txt. The same
+root receives refreshed summary/evaluation reports. continuations/<id>/ retains
+the supplied config/manifest and original batch/case metadata before extension;
+translation artifacts, packet text, review notes and final SRs are never overwritten.
+Prior downstream attempts are refused, not retried automatically.
+
+Current layout v9 keeps each new case in pipeline order. Staged v0.22 removes the
+identity-group call and uses 02_translation/06_assembly again. Top-level folders
+remain unchanged from v7. Recorded v8 paths retain 06_identity and 07_assembly;
+imported historical translation folders keep their exact original subpaths.
+
+```text
+02_translation/
+  01_entities/     initial flat entity registry
+  02_references/   minimally resolved passages using that registry
+  03_division/     source-supported description units
+  04_unpacking/    connected property trees, introducing only needed nodes
+  05_encoding/    pending labels, compiled SPOs/groups, allocated literals
+  06_assembly/    final source mappings and structural validation
+```
+
+The general case layout remains:
+
+```text
+cases/c0001/<short-run-id>/
+  01_inputs/                    source packet, supplied SR and reuse provenance
+  02_translation/               generated or retained original translation evidence
+    corrections/                only when enabled and attempted
+  03_reconstruction/            SR input, prompt, raw verbalization and checks
+  04_evaluation/reconstruction/ source/candidate pair, prompt, report and checks
+  05_final/                     available accepted SR and reconstructed text
+  run.json
+```
+
+Saved-SR manifests may supply translation_directory. Original translation files are
+copied unchanged into the fresh case after checking the SR matches; file hashes are
+recorded in 01_inputs/translation_origin.json. Reused outputs are provenance and do
+not add translation calls to the new experiment. Existing runs are not relocated.
+Readers/monitoring use their recorded layout version for older numbered folders.
+The current v0.9 verbalizer/v0.2 judge profile is prepared, not run; prior user-run
+v0.8/v0.1 evidence remains under development/v20t2_recon_ds_judge_haiku55.
+
 Staged v0.18 keeps the existing stage folders. In 02_translation/05_encoding,
 output.json contains only the model's pending object labels. compiled.json contains
 code-produced SPO/group placements and record_sources paths into unpacking output.
@@ -10,7 +127,16 @@ Old runs keep their original model-written encoding outputs. The authorized
 structural acceptance, saving compiled outputs normally. Selected source inspection
 still finds semantic defects. No separate automated tests, reconstruction or judge ran.
 
-Current layout v6 uses `cases/c0001/<short-run-id>/` for new experiments. Full packet
+Historical layout v5 added `06_evaluation/reconstruction/` for configured reconstruction judging.
+Standalone evaluation writes fresh `runs/evaluation/<experiment_id>/` experiments;
+integrated evaluation uses the same stage after reconstruction. Each experiment
+retains `evaluation_records.json`, `evaluation_summary.json` and `evaluation_cases.csv`.
+Semantic fail/uncertain verdicts are completed judgments; technical failures and
+unstarted cases stay separate. See [the evaluation guide](../docs/EVALUATION_EXECUTION.md).
+This integration has source inspection only, with no tests or model execution.
+Historical layouts and outputs are unchanged.
+
+Preceding layout v6 uses `cases/c0001/<short-run-id>/` for retained experiments. Full packet
 identities map to these folders in summary.json (case_directories) and packets.json;
 timestamps are metadata fields. Standalone case IDs are also short. Numbered stage
 folders remain unchanged. Older packet/timestamp examples below describe retained
@@ -31,8 +157,18 @@ runs/<purpose>/<experiment_id>/
 
 An existing experiment directory is refused; choose a new ID for an explicit rerun.
 There is no automatic resume. The original flag-based batch command keeps its existing
-directory layout. Historical artifacts have not been moved. Comparison conditions,
-independent saved-result evaluation and direct-call layout changes remain future work.
+directory layout. Historical artifacts have not been moved. Direct-call layout
+changes remain future work; saved-result reconstruction evaluation
+is now implemented as described above, pending live verification.
+
+The prepared `scripts/run_comparison.py` launcher groups direct/staged conditions under
+`runs/comparisons/<run_id>/`. `comparison.json`, `template.json`, `configs/` and
+`summary.json` record selection/settings and condition outcomes. Each condition keeps
+its ordinary experiment directory at `<purpose>/<system>/` below that root (the current
+template uses `evaluation/direct/` and `evaluation/staged/`). Case layouts are unchanged.
+This is translation execution organization, not a semantic comparison report. Existing
+run IDs are refused; a failed condition stops the launcher. No comparison was executed
+for this increment. See [the run log](../docs/EXPERIMENT_RUN_LOG.md) for commands.
 The authorized [two-case Gemini check](development/g2/review.md) completed the configured
 direct route: two calls/attempts, first-pass structural acceptance for both cases, and
 22,014 reported tokens. Source spot checks still found semantic issues. The longer-ID
@@ -40,7 +176,7 @@ zero-call path failure remains preserved alongside the successful run.
 
 Runs are organized by experiment and packet. Inside each timestamped run, numbered
 folders follow the pipeline. The folder layout is defined deterministically by the
-`spo_legal/execution/layout.py` path helper. Read `run.json` for status and `05_final`
+`spo_legal/artifacts/layout.py` path helper. Read `run.json` for status and `05_final`
 for available results. The 28 October execution extraction retains this layout v3;
 the revised experiment/condition and direct-call organization in the experiment system
 plan remains pending. No saved runs were moved or regenerated by that extraction.

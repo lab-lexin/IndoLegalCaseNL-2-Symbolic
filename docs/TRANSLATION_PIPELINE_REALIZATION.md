@@ -1,6 +1,83 @@
 # Translation realization: direct and staged systems
 
-Status: realization notes updated on 3 November 2026. This file connects the
+Current demonstration checkpoint: staged 0.26, direct 0.12, direct_compiled 0.2.
+Each stage/endpoint owns explicit principle-grouped examples. Staged demonstrations
+no longer derive later-stage inputs by executing earlier consumers. Direct adds a
+whole-selection coverage example; duplicated endpoint answers stay independently
+readable. See [the current example map](PROMPTING.md#current-example-banks).
+Workflow, handoff shapes, SR v0.2 and observation behavior are unchanged. No tests,
+compilation, prompt/example execution or model calls accompanied this update.
+Earlier checkpoint descriptions below retain their historical example counts.
+
+## Current code ownership after readability refactor
+
+The model procedure and prompt/example contents are unchanged. Both direct variants
+are in translation/direct; staged/stages.py has named response consumers. Shared
+tree compilation and assembly are translation/compiler.py and assembly.py. Checks
+live in translation/checks. See [the current code guide](CODEBASE.md) for the concise
+input/output and ownership map; earlier version sections below are historical.
+
+Division's exact-source audit runs once and is retained through later stages.
+Unpacking checks new tree structure; encoding checks tree-to-SR retention. No
+connector-word heuristic classifies argument counts. require blocks unusable
+structure, while explicit audit_check calls can retain consumable errors in observe.
+Unresolved source coordinates remain null and dependent checks remain not_checked.
+Final candidate/acceptance policy, five calls, SR format and artifact paths remain.
+
+Current staged checkpoint v0.25 broadens observation through source-audit failures.
+Unpacking/encoding are version 0.25; inventory/references/division remain 0.24.
+Five calls and SR v0.2 are retained. See the validation policy below. No tests,
+compilation, prompt/example execution or model calls accompanied this increment.
+
+## Current single-call realizations
+
+The one-call methods are implemented alongside five-call staged v0.25:
+
+```text
+prepared packet analyses/passages
+    -> fixed article/element sections with unchanged id/text passages
+    -> direct_compiled: one call -> complete labels + property trees
+                             -> code compiles SPOs/groups -> SR v0.2
+    -> direct: one call -> complete final SR v0.2
+```
+
+Each method sees the complete selected reasoning, including all prepared elements,
+without external context. Supported coreference, division and recursive unpacking
+are internal decisions in the one call. No separate reference rewrite is made.
+Both use the same general semantic instructions and paired fictional examples;
+only their final response contract differs. The prompts request no written
+reasoning trace. Both prepared development profiles use provider low reasoning.
+
+direct_compiled v0.1 returns objects plus an ordered sections array of id/trees.
+Each tree node has id/edges and optional note; direct relationships remain direct
+node edges, while needed event/state nodes collect occurrence-specific properties.
+AND/OR and same-section content refs use the existing tree convention. Labels are
+complete in the same call; there is no pending-label model call. Missing labels
+remain errors. The shared compiler allocates stable SPO/group IDs, preserves
+alternative bundles and declares explicitly wrapped literals. No source quotes or
+rewrite are fabricated: source_spans_checked is false.
+
+direct v0.11 returns only objects and ordered sections with fixed id/heading,
+statements and groups. The model allocates these records and their references.
+Code checks section ownership and the existing final SR contract. Correction remains
+an independently configured legacy facility; both prepared profiles disable it.
+
+Both methods preserve Indonesian relationship wording, qualification/scope,
+connectors/endpoints and _unk_, and exclude implicit legal inference. These are
+generation requirements, not certified semantic checks. Observation keeps usable
+error-bearing outputs as candidates and does not accept or verbalize them.
+
+The profiles direct_compiled_v001_retained_five.json and
+direct_v011_retained_five.json reuse c0001 through c0005 from saved v23 packet
+snapshots. They do not reinstate the reset train/test allocation. They request
+the same model/route, few-shot style, low reasoning and 262144 output cap, with
+correction/reconstruction/judge off. No tests, prompt/example execution, compilation
+or model requests have been made for this increment. Evaluation components and
+historical artifacts are unchanged.
+
+Older milestone descriptions below retain their original call counts.
+
+Status: realization notes updated on 10 November 2026. This file connects the
 [conceptual design](TRANSLATION_PIPELINE_DESIGN.md) to concrete intermediate outputs
 and the implementation boundary. It records decisions discussed in conversation; discussion
 continues there, and this document is updated accordingly. It is not an executable
@@ -10,7 +87,207 @@ specification, a task queue, or an automatically loaded model prompt.
 
 <a id="current-five-step-pipeline"></a>
 
-## Current implementation: context-aware unpacking and code encoding (v0.18)
+## Previous implementation: task-scoped prompt cleanup (v0.24)
+
+V0.24 keeps the v0.23 procedure and validation policy below. The five templates use
+English instructions, retaining Indonesian source/representation wording. Qualification
+definitions remain general; repeated inline narratives and validator implementation
+details are removed. Eleven fictional chains keep their coverage with source-supported
+labels and uncertainty in issues instead of provenance/inspection text in labels.
+Supplied trees are not called semantically accepted. The direct system, verbalizer,
+judge, providers and SR format are unchanged. Source inspection only; no tests,
+compilation, prompt/example execution, new run profile or model calls.
+
+The context remains the selected article/element reasoning. Five model calls share
+one flat registry:
+
+1. Inventory: flat entities only; no passage rewrite or identity clusters.
+2. References: minimally resolve occurrences against that fixed registry, preserving
+   meaningful naming variants; no independent extraction or preferred-name collapse.
+3. Division: organize main predications with dependent scope; registry is read-only.
+4. Unpacking: reuse known IDs and introduce only nodes needed to represent content.
+5. Labels: name exactly pending IDs. Code compiles SPOs/groups and declares literals.
+
+At the user's request, v0.21's identity grouping and final reconciliation call are
+removed. Keep the other improvements: supported ID reuse, minimal substitutions,
+preserved names/relationship assertions and inspection-only uncertainty. No independent
+entity re-extraction at each stage. Eleven fictional chains illustrate the five handoffs;
+the identity-group-specific chain is removed. Mechanical checks still do not establish
+semantic identity or faithfulness.
+
+Final SR v0.2 contains objects and sections with SPOs and logical AND/OR groups.
+Element containers and AND/OR are unchanged. The shared v0.3 readers, verbalizer
+v0.10 and correction v0.8 retain saved-output compatibility only. Direct also targets
+v0.2, with its separate prompt/procedure. Old artifacts are not migrated.
+
+Layout v9 uses 02_translation/06_assembly; recorded v8 paths still resolve to
+06_identity/07_assembly. Top-level reconstruction/evaluation remain phases 03 and 04.
+The retained v0.23 translation-only profile is staged_v023_train_random5_observe.json,
+destination v23_train5_observe. It reuses the same five training packets sampled
+with seed 20261110. Model/route, cap and low-only-unpacking policy are retained.
+Correction/reconstruction/judging are off. No tests, compilation, fixture/prompt
+execution, paid runs or commits accompanied this revision.
+
+V0.23 preserves qualification and scope in division descriptions and unpacked
+relations. A multiword qualified predicate remains one relationship when appropriate;
+seolah olah memiliki must not be reduced to memiliki. More complex qualified content
+stays attached to its governing relation. Labels retain source qualification in
+activity heads where needed; IDs/notes cannot carry otherwise missing meaning.
+The temporal predicate determines the endpoints before nesting: setelah A, B becomes
+B --setelah--> A, whereas A kemudian B becomes A --kemudian--> B. State clauses
+remain explicit states without inferred actions or causes. Two new fictional chains
+illustrate these general principles. Verbalizer v0.11 and judge v0.3 are unchanged.
+
+### Validation policy
+
+Set translation.validation_mode to strict (default) or observe. Observation is
+available for all three methods and requires correction:false. It adds no model calls or repair step.
+execution configuration passes the policy through batch/case/TranslationServices;
+checks/policy.py scopes a per-handoff collection to avoid shared worker state.
+
+
+Observation retains the earlier consumable failures and now handles source-audit
+errors independently of preparing semantic handoffs. Missing/malformed fragment
+metadata, wrong passage citations, invalid occurrence values and unlocatable quotes
+remain errors. Each unresolved link retains null start/end; no quote is repaired
+or matched approximately. Division descriptions and fixed section ownership stay
+available for unpacking, together with the full selected element text.
+
+For example, source black_berry and a generated quote black berry do not align.
+Observation retains source_quote_not_found, marks that description's source link
+unresolved, and continues unpacking/labels/compilation. Downstream requests explicitly
+identify unverified description IDs; the summary/quote is not treated as evidence.
+
+Independent checks keep running. Continuity, source order and overlap
+checks requiring unavailable offsets report status:not_checked with a reason.
+Coverage and unknown-marker coverage are unavailable for affected passages, rather
+than reported as passed or as proven gaps. Other passages still receive checks.
+The weaker final section-level unknown-marker presence check remains available.
+Stage validation.json, assembly validation and final candidate_validation.json
+carry errors and skipped_checks. Source-link artifacts identify unresolved units,
+links and checked/unavailable passages. coverage_check_complete:false and
+source_spans_checked:false do not claim coverage/alignment success.
+
+Malformed JSON/duplicate keys, missing computational fields or tree roots, unresolved
+content dependencies, ambiguous identity conflicts and cycles still block their
+consumers. The failed check remains recorded, and dependent stages get blocked:true,
+blocked_by and can_continue:false. No missing semantic structure is fabricated.
+Strict mode retains its rejection policy. This runtime change adds no repair call.
+
+When all handoffs are consumable, code assembles the candidate even if checks failed.
+Any recorded stage errors or final structural errors produce
+05_final/candidate.json + candidate_validation.json, with pipeline_valid:false,
+no accepted_representation, and translation_outcome:candidate_with_validation_errors.
+Assembly also retains its candidate and combined stage errors. Case status remains
+failed (exit 2); reconstruction/judging are not run on that unaccepted result.
+This is distinct from a case that never produced a candidate. Batch
+stop_on_failure:false allows the remaining cases to execute independently.
+Error-free outputs use the existing accepted representation/final-validation paths.
+Historical runs and strict-mode correction behavior are unchanged.
+
+## Previous implementation: connector endpoints across units (v0.20)
+
+The shared output side now uses verbalizer v0.9, reconstruction judge prompt/validation
+v0.2 and artifact layout v7. These changes apply to direct and staged SRs without
+changing translation or the SR schema. New case bundles place retained/generated
+translation in 02_translation, reconstruction in 03_reconstruction and judging in
+04_evaluation, with final artifacts in 05_final. See
+[the execution guide](EVALUATION_EXECUTION.md#reconstruct-saved-srs-then-judge).
+The fresh reconstruction_v020_deepseek_haiku_two_theft_v2.json profile is prepared
+only; no tests, prompt/fixture execution or live runs for this revision.
+
+Five model calls, intermediate JSON shapes, compiler, validators and final SR v0.2
+are unchanged. Unpacking now explicitly identifies connector endpoints across the
+whole element before writing roots. A leading selanjutnya can join an earlier
+nested event to the current event; it does not ask for a later event inside the
+current unit. Reuse the target's event ID and describe its properties at its own root.
+The previous relevant event is a candidate, not an automatic attachment rule.
+Discussion markers and ambiguous attachments must not create invented event links.
+
+The ninth fictional chain demonstrates a nested source event and forward event ID
+across two descriptions of one punctuation-free account. A final source scan checks
+boundary connectors and trailing details. These are model instructions, not a new
+semantic validator or a guarantee of complete content preservation.
+
+The prepared full-run profile is
+configs/experiments/staged_v020_deepinfra_high_unpacking_two_theft.json. It uses
+standard deepinfra/fp8, high reasoning only for unpacking, none elsewhere, a
+262,144-token output allowance and a 1,200-second request timeout. Correction,
+reconstruction and judging remain disabled. The allowance is a ceiling, not a
+request to consume that many tokens; actual reasoning/output usage is recorded.
+
+The authorized focused trial starts from the exact retained v0.19 unpacking inputs
+for Bondowoso and Sukoharjo, then runs unpacking, pending labels and compilation.
+It does not regenerate inventory, references or division. Its separate evidence
+directory is runs/development/v20u2di_high; the full-run profile's destination is
+different. Changed prompt/examples, reasoning and cap are tested together, so this
+trial cannot isolate which change causes a difference. Earlier run artifacts remain
+untouched. Only normal live-run validations are authorized; no separate tests.
+The [focused trial](../runs/development/v20u2di_high/review.md) is now terminal:
+Bondowoso's partial tree contains dropping -> selanjutnya -> transport across units,
+but generation emitted 406571 trailing whitespace characters inside incomplete JSON.
+The client was stopped; server cancellation and final usage/cost are unconfirmed.
+Sukoharjo was not started after that uncertain request. No labels, compilation,
+accepted SR, correction, reconstruction, judge or separate automated tests followed.
+The specific partial connection is encouraging; the high-reasoning setting is not
+validated for complete runs. The prepared full-run profile remains unexecuted.
+
+The user-run follow-up profile is
+configs/experiments/staged_v020_deepinfra_low_unpacking_two_theft.json. It runs all
+five stages afresh for both manifest cases, with low reasoning only for unpacking
+and none elsewhere. It retains cap 262144, timeout 1200, standard DeepInfra and
+disabled correction/reconstruction. Output: runs/development/v20t2di_lo_unpack.
+This profile has been prepared but not executed; the user will run and report it.
+It does not replay frozen upstream outputs or isolate reasoning from upstream variation.
+The user subsequently completed this full low-reasoning run: both cases passed
+first-pass structural checks, with ten calls/attempts and no unreported usage.
+Source faithfulness has not been independently assessed. The prepared saved-SR
+follow-up configuration is reconstruction_v020_deepseek_haiku_two_theft.json:
+DeepSeek V4.1 Flash 1017 verbalization, then a separate Haiku 5.5 reconstruction
+judge, without rerunning translation. See the
+[execution guide](EVALUATION_EXECUTION.md#reconstruct-saved-srs-then-judge).
+
+## Previous implementation: stricter unpacking conventions (v0.19)
+
+This is a focused prompt/naming revision on top of v0.18. Five calls, intermediate
+JSON shapes, compiler, validators, stage folders and final SR v0.2 are unchanged.
+No event-type field or new semantic-validation rejection rule is added.
+
+Unpacking explicitly inspects the subject/node, predicate, target, and wording that
+would become a value or label. A hidden additional predication is separated into
+connected relationships, retaining dependent purpose/condition/attribution scope.
+Stop when each edge expresses one relationship/property. Do not shorten valid
+multiword phrases such as belum sempat menjual or split actual identifying details
+and quotations unnecessarily. Event nodes remain legitimate subjects of event properties.
+
+New particular-event references use ev_ plus a descriptive body: ev_membawa_kamera_01,
+ev_penyerahan_mobil_01. Ordinary entities/concepts/claims do not automatically get
+that prefix. Existing inventory IDs remain unchanged, and legacy names still pass the
+same validators. Prefix classification is model-directed, not mechanically verified.
+An ev_ reference does not establish occurrence/completion. The label-completion prompt
+preserves it exactly. All eight fictional chains are aligned through node IDs, target
+references and pending-label keys; their source text/division excerpts are unchanged.
+
+Verbalizer v0.8 receives the same symbolic core and treats ev_ only as a structural
+hint. Labels and explicit relationships still supply all substantive content. It does
+not infer an action from the remainder of the ID or require older events to be renamed.
+No source text, metadata or new field is passed to the verbalizer.
+
+The implementation initially had source inspection only. The later authorized
+[v0.19 run](../runs/development/v19t2di_none/review.md) used
+configs/experiments/staged_v019_deepinfra_none_two_theft.json with standard DeepInfra,
+reasoning none, correction/reconstruction off. Bondowoso's unpacking was rejected for
+selanjutnya -> null in a unit beginning with that connector, despite whole-element
+context. Sukoharjo passed through label completion/compilation: 62 objects, 94 SPOs,
+8 groups, 4 sections, with 23 ev_-prefixed IDs. Its money-use/daily-needs/purchase
+relationships are omitted from the tree even though its source excerpt retains them.
+Some inspected long predicates are separated; source faithfulness is not established.
+Nine complete calls/attempts, 201.281 seconds, USD 0.01705356016 complete reported cost;
+no provider/storage errors, retries or truncation. No additional automated tests,
+corrections, reruns or independent judging. Verbalizer v0.8 was not executed and remains
+unverified. Different stochastic upstream outputs prevent an unpacking-only comparison.
+
+## Previous implementation: context-aware unpacking and code encoding (v0.18)
 
 The five calls are inventory, references, division, unpacking and pending-object
 labels. The last call retains the internal name translation_encoding and existing
@@ -1323,9 +1600,9 @@ prompt utilities live in `prompts/common.py`; correction and reconstruction each
 their compiler/template. The root Gemini/network/prompt/correction implementations
 have been relocated, with active imports and package resources updated. Shared SR
 rules and genuinely shared preparation should not drift into duplicated versions.
-The batch script is a thin entry point into `execution/batch.py`. Its reusable
+The batch script is a thin entry point into `execution/runners/batch.py`. Its reusable
 `execute_batch()` function owns selection checks, iteration, progress and aggregate
-records; `main()` only handles CLI options/output. `execution/case.py` coordinates the
+records; `main()` only handles CLI options/output. `execution/runners/case.py` coordinates the
 selected translation and calls `correction/procedure.py` or
 `reconstruction/procedure.py` when requested. Internal method stages are declared in
 the translation contract rather than imported from staged code by the shared runner.

@@ -1,5 +1,92 @@
 # How translation instructions become a run
 
+## Current example banks
+
+Demonstrations are independent input/output pairs, grouped by the general decision
+they illustrate. Each JSON file is an ordered list of principle/guidance/examples
+groups. principle names the decision; guidance explains it in English; each example
+has id, input and output. Indonesian wording is retained in source and representation.
+
+| Route/stage | Resource | Examples | Coverage |
+| --- | --- | --- | --- |
+| Direct SR | [examples_sr.json](../spo_legal/translation/direct/prompt_templates/examples_sr.json) | 4 | Direct/qualified predicates; dependent event details; bundled alternatives; whole-selection coverage |
+| Direct compiled | [examples_trees.json](../spo_legal/translation/direct/prompt_templates/examples_trees.json) | 4 | The same general decisions in this endpoint's own complete tree format |
+| Entities | [examples_entities.json](../spo_legal/translation/staged/prompt_templates/examples_entities.json) | 3 | Supported identity; identifying specifications/distinct entities; uncertainty |
+| References | [examples_references.json](../spo_legal/translation/staged/prompt_templates/examples_references.json) | 3 | Attached object/possessor references; inner reference versus whole phrase; ambiguity |
+| Division | [examples_division.json](../spo_legal/translation/staged/prompt_templates/examples_division.json) | 4 | Qualification; several predications in one passage; cross-passage descriptions; all elements through the conclusion |
+| Unpacking | [examples_unpacking.json](../spo_legal/translation/staged/prompt_templates/examples_unpacking.json) | 4 | Direct relationships; recursive event properties/time/purpose; complete OR alternatives; unresolved wording/literals |
+| Pending labels | [examples_encoding.json](../spo_legal/translation/staged/prompt_templates/examples_encoding.json) | 3 | Qualified activity heads; unresolved references; empty pending set |
+
+The shared loader/renderer is [prompts/examples.py](../spo_legal/prompts/examples.py).
+It displays each principle once, then visibly separates each example's input and
+required response. Example hashes include principle/guidance as well as the pair.
+Selection is fixed per file; there is no retrieval or additional model call.
+
+Staged [prompts.py](../spo_legal/translation/staged/prompts.py) maps each stage
+explicitly to its file. Downstream example inputs contain their own full stage
+context; compiling a demonstration no longer runs preceding stage consumers.
+Duplication is intentional for inspection. No monolithic five-output chain is loaded.
+
+Direct [prompts.py](../spo_legal/translation/direct/prompts.py) selects only the
+requested endpoint's bank. Each input already shows the actual sections/passages
+shape. It does not load or convert the other endpoint's answer. The whole-selection
+example retains quantities/specifications, source/destination, intended recipients,
+later non-completion, temporal direction, ownership, literal _unk_ and the qualified
+element conclusion. The example does not invent a causal link to that conclusion.
+
+Versions: direct 0.12, direct_compiled 0.2, all staged calls 0.26. Task response
+shapes, five staged calls, provider settings, correction and downstream prompts
+are unchanged. Existing historical runs retain their original prompt snapshots.
+Only source/resource inspection accompanied this update; no tests, compilation,
+prompt/example execution or model calls. Better demonstrations are a design
+improvement, not measured evidence of improved translation.
+
+The following version sections document earlier prompt checkpoints; their example
+counts and shared-bank descriptions are historical.
+
+## Single-call translation
+
+direct v0.11 and direct_compiled v0.1 share
+[direct/prompts.py](../spo_legal/translation/direct/prompts.py).
+The input is a sections array, each containing its fixed id, heading and ordered
+passages as id/text pairs. Article/element membership comes from packet analyses;
+the translator does not rediscover it. Both methods require that prepared index.
+
+The shared [instructions](../spo_legal/translation/direct/prompt_templates/instructions.md)
+guide internal decisions in order: supported referents, dependent predications,
+recursive atomic relationships, qualification/connectors, then declaration/review.
+They apply the current staged principles without requesting separate rewritten
+passages or a written reasoning trace. English instructions retain Indonesian
+source predicates/labels. Few-shot displays three fictional examples; zero-shot
+displays none. Actual provider reasoning is controlled by generation profiles,
+independently of this decision guidance.
+
+| Method | Response contract | Local work |
+| --- | --- | --- |
+| direct_compiled | [Complete labels and section-owned trees](../spo_legal/translation/direct/prompt_templates/response_trees.md) | Validate roots/IDs/references, compile every represented edge/group, declare explicit literal values, check retention and final structure |
+| direct | [Final SR v0.2](../spo_legal/translation/direct/prompt_templates/response_sr.md) | Check prepared section IDs/headings/order and final SR structure |
+
+The [paired examples](../spo_legal/translation/direct/prompt_templates/examples_sr.json)
+cover ordinary direct SPOs and qualified predicates; nested states/purposes,
+participant AND, temporal links and two elements; and bundled complex OR alternatives.
+Only the selected endpoint's response is supplied to the model. No real reviewed
+case output is loaded as a demonstration. Versions, combined instruction hashes,
+example IDs and hashes, selected payload and native response contract are recorded.
+
+direct_compiled omits division excerpts and rewritten text. Its roots are
+bookkeeping locations; semantic nodes still use object IDs. All labels are returned
+in the same response. The compiler does not infer missing meanings or supply
+missing labels. Its source_spans_checked:false is explicit: tree-to-SR retention
+does not establish source coverage. A per-section _unk_ guard checks presence
+among referenced content, not complete preservation or exact unknown counts.
+
+With correction off, observe can retain consumable errors for either variant.
+Malformed/unusable tree handoffs still block; any emitted error-bearing core is a
+candidate, not an accepted SR. Structural success and fluent reconstruction do not
+prove faithfulness. Both current profiles are unrun. Verbalizer/judge are unchanged.
+
+The older direct resource descriptions and examples below are historical.
+
 Read [SYMBOLIC_REPRESENTATION.md](SYMBOLIC_REPRESENTATION.md) for the general target.
 This document explains the implemented prompting mechanism, section organization,
 and the boundary between instructions and evaluated model behavior.
@@ -30,7 +117,110 @@ no tests, compilation, prompt execution or model calls accompanied it.
 
 ## Staged prompts
 
-Current staged prompts are v0.18. Each element's source and description units are
+The staged checkpoint is v0.25; entities/references/division prompts remain 0.24 and unpacking/encoding are 0.25. The inventory returns only flat entities; references
+uses that fixed registry for minimally resolved passages. Division/unpacking reuse
+known IDs; missing nodes needed for representation are labeled at encoding. Code
+compiles SPOs/logical groups and declares literals. The resulting core is SR v0.2.
+Identity grouping and the final translation_identity call are removed.
+
+The remaining v0.21 improvements stay: source-supported reuse, preservation of names
+and relationship assertions, no independent re-extraction at every step, and uncertainty
+in issues rather than invented case predicates/labels. Eleven fictional chains use
+the five-stage contract; the identity-group-specific tenth chain is removed. General
+decision rules remain in instructions and examples illustrate them. No tests,
+compilation, example/prompt execution or model calls accompanied this revision.
+
+The v0.24 cleanup keeps each template focused on its own task, decisions and output.
+Instructions, including the general qualification definition, are English; source
+examples/predicates/labels remain Indonesian. Repeated inline connector examples and
+provider-validator implementation details are removed. The existing eleven chains
+retain coverage with concise source-supported labels instead of passage locators,
+hidden assertions or inspection commentary. Ambiguous dia remains the label dia;
+uncertainty stays in issues. Supplied trees are not described as semantically accepted.
+No runtime policy, direct prompt, verbalizer or judge change; no prompt execution.
+
+Division descriptions and exact excerpts preserve qualifications and what they
+modify. Unpacking keeps qualified relations multiword when needed (seolah olah
+memiliki is not memiliki); an ID/inspection note is not a semantic substitute.
+The rule applies to unfamiliar qualification wording rather than a closed list.
+Pending labels retain qualification in the activity head when appropriate and do
+not repair missing tree relations. Temporal direction is resolved before nesting:
+setelah A, B and B setelah A both encode B --setelah--> A. A kemudian B encodes
+A --kemudian--> B. Explicit states remain states without inferred actions/causes.
+Two new fictional chains illustrate comparison and after-state direction.
+
+Validation mode is a controller policy, not an extra model prompt or correction
+stage. Observe records eligible failed checks while handing the unchanged output
+forward; strict preserves stop-on-contract-failure behavior. In both modes a
+malformed or unresolved computational dependency blocks later stages. The judge
+and verbalizer prompts are unchanged by this translation revision.
+
+Previous staged prompts were v0.20. Unpacking identifies explicit connector endpoints
+across the whole element before writing roots. A leading connector in the later
+unit may require an edge on a nested event in the preceding unit, pointing to the
+current event's ID. An earlier tree may reference that ID before its root definition.
+Unit order alone is not a temporal/causal link. The ninth fictional chain illustrates
+this exact shape without using development-case text. Existing known-link checks
+still reject null targets; they do not prove the chosen endpoints are faithful.
+A final source scan asks the model to retain trailing explicit details as well.
+
+The focused reasoning profile selects high only for translation_unpacking through
+the existing stage_generation_configs mechanism. Other calls retain none; no
+provider code or semantic repair is added. See the current
+[realization notes](TRANSLATION_PIPELINE_REALIZATION.md#current-five-step-pipeline)
+for the full-run profile and frozen-upstream development-trial distinction.
+That [trial](../runs/development/v20u2di_high/review.md) was locally interrupted after
+Bondowoso's incomplete JSON devolved into whitespace generation. Its partial tree
+has the expected cross-unit connector, but no complete output was accepted, no
+label/compile call followed, and Sukoharjo was not started. Usage/cost are unreported;
+high reasoning has not been validated as a working default.
+
+Previous staged prompts were v0.19. The change was instruction/naming only. Recursion
+checks every slot, including the predicate itself, for another hidden predication.
+The stopping rule is one relationship/property per edge, not a word-count limit:
+negation, auxiliaries and modality can remain in a multiword relation. Independent
+and dependent predications are represented while preserving purpose/condition/
+attribution scope. Physical identifying phrases and actual quotations may stay intact.
+Event nodes are valid subjects for their event properties; not every subject must
+be a person. The inline relative-clause example separates two predications.
+
+New event IDs use ev_ plus a distinguishing name. Existing inventory IDs are unchanged;
+ordinary entities, concepts and claim content are not automatically events. The prefix
+does not assert that an event occurred. All eight authored chains use the convention
+in unpacking/label responses. Native schemas and local validators are unchanged and
+continue accepting legacy IDs; event classification is a prompt convention, not a
+new deterministic semantic check. The implementation initially had source inspection
+only. The later [v0.19 pilot](../runs/development/v19t2di_none/review.md) has one structural
+rejection (Bondowoso selanjutnya -> null) and one structural acceptance (Sukoharjo,
+with omitted money-use/purchase relationships). Naming is visible and selected long
+predicates are separated, but no overall semantic improvement is established.
+No additional automated tests, model reruns, correction or independent judge followed.
+
+The verbalizer is v0.11. Its model receives objects and ordered reasoning blocks,
+not section IDs/headings or schema-version explanations. Direct SPOs, event properties,
+cross-block connections, claim scope and AND/OR are interpreted together. Output is
+reasoning prose only. Optional identity groups in saved inputs still establish one
+referent; no new identity mechanism is introduced. The older v0.10 template included
+identity/version explanations and headed prose; retained runs keep their actual inputs.
+Reference correction v0.8 reads v0.3 but freezes its identity groups and labels.
+
+The preceding verbalizer was v0.9. It walks statement/group scope, all connected properties and
+full referenced labels section by section, then silently reviews coverage in both
+directions. First mentions preserve substantive aliases/status/specifications;
+later short references must not erase details never expressed in that section.
+A connected v0.2 JSON example shows participant AND, intended handover, witness
+attribution and preserved labels. It still receives only the SR and must preserve
+encoded mistakes. This is a prompt improvement, not mechanically certified coverage.
+The judge adds whole-input equivalence checks and three calibration examples. Original
+passages stay verbatim, with supplied scope metadata separately marked in its reference.
+Current revisions and layout v7 have source inspection only; no tests or model runs.
+
+The preceding verbalizer was v0.8. It reads ev_ only as a structural hint and still takes all
+content from supplied labels/relationships. The remaining ID text supplies no facts.
+Legacy event IDs remain supported. Its activity/purpose example now illustrates ev_;
+the five examples and source-free information boundary are otherwise retained.
+
+Previous staged prompts were v0.18. Each element's source and description units are
 displayed together. Division prefers manageable dependent continuations with their
 antecedent; unpacking reads the whole element and can put a connector edge on another
 unit's event. Leading connectors require identifying both endpoints, not a unary cue.
@@ -260,10 +450,10 @@ Prepared passage IDs/text + marked context
 
 | Resource | Responsibility | Current version |
 | --- | --- | --- |
-| [Translator](../spo_legal/translation/direct/prompt_templates/translator.md) | Direct SPO first, entity/relationship separation, shared referents, connected decomposition and role/source audit | 0.10 |
-| [Synthetic examples](../spo_legal/translation/direct/prompt_templates/examples.json) | Two fixed fictional input/output demonstrations | Simple carrying plus nested purposes; simple conceptual inclusions plus joint sale/evidence/conclusion |
+| [Single-call instructions](../spo_legal/translation/direct/prompt_templates/instructions.md) | Shared source-faithful decisions, composed with a method-specific response contract | direct 0.11 / direct_compiled 0.1 |
+| [Synthetic examples](../spo_legal/translation/direct/prompt_templates/examples_sr.json) | Three paired fictional inputs with endpoint-specific responses | Direct relations/qualification; nesting/connectors/two elements; bundled OR |
 | [Reference correction](../spo_legal/correction/prompt_templates/reference_correction.md) | Proposed edits for flagged records and necessary additions; Python checks scope and assembles the SR | 0.7 |
-| [Verbalizer](../spo_legal/reconstruction/prompt_templates/verbalizer.md) | Reconstruct supplied wording and explicit links; preserve scope without completing or repairing the SR | 0.7 |
+| [Verbalizer](../spo_legal/reconstruction/prompt_templates/verbalizer.md) | Reconstruct reasoning records without headings; preserve explicit scope, labels and attachments | 0.11 |
 
 Templates are package resources, not an explanatory copy. Each component's `prompts.py` loads
 their actual text and records versions and hashes. The 2026-10-14 development batch
@@ -414,17 +604,12 @@ Neither pair supplies a general legal sufficiency rule.
 
 ### How development references stay outside the request
 
-`load_examples()` reads only the packaged
-`translation/direct/prompt_templates/examples.json` resource. The direct-system
-extraction initially relocated this file and `translator.md` without rewriting their
-bytes. The subsequent v0.9 revision changes both resources and records new example IDs
-and hashes; historical requests retain their original content. Correction and reconstruction
-own their compilers and templates under `correction/` and `reconstruction/`. Shared
-`prompts/common.py` owns only reusable prompt records, loading and formatting helpers.
-The loader does not discover examples in `deprecated/data/examples` or read the corrected five-case drafts,
-their manifest, review notes or saved model answers. `translator_input()` independently
-projects the current packet to passage/context IDs and text; reference annotations
-attached to packet metadata are excluded in both prompt styles.
+`single_call.prompts.load_examples(target)` reads only the packaged
+translation/direct/prompt_templates/examples.json. It selects the requested
+trees or sr response for each of three fictional inputs. It does not discover
+development drafts, reviewed real-case representations or saved outputs. Shared
+prepared-input selection keeps only the explicit article/element index and
+passage id/text pairs; optional packet annotations are not examples.
 
 The demonstrations use fictional people, items and amounts. They teach general patterns
 identified during development without supplying the five real cases' answers. Those
