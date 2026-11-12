@@ -1,35 +1,27 @@
-"""Stage-specific instructions and connected fictional demonstrations."""
+"""Stage-specific instructions and independent, principle-grouped demonstrations."""
 
 from __future__ import annotations
 
-import hashlib
-import json
 from typing import Any
 
-from ...errors import InputError
-from ...prompts.common import (
+from spo_legal.errors import InputError
+from spo_legal.prompts.common import (
     PROMPT_STYLES,
     CompiledPrompt,
-    digest,
     json_block,
     load_template,
-    read_resource,
 )
-from ...representation.schema import parse_json
-from .contracts import (
+from spo_legal.prompts.examples import load_example_pairs, render_examples
+from spo_legal.translation.staged.contracts import (
     PROMPT_VERSIONS,
     STAGES,
     division_schema,
     encoding_schema,
     entity_schema,
-    record,
     reference_schema,
     unpacking_schema,
-    require,
-    string,
 )
-from .handoffs import advance
-from .scopes import section_layout, select_staged_input
+from spo_legal.translation.shared.prepared import section_layout
 
 TEMPLATES = dict(zip(STAGES, (
     "entities.md", "references.md", "division.md", "unpacking.md", "encoding.md",
@@ -37,10 +29,17 @@ TEMPLATES = dict(zip(STAGES, (
 SCHEMAS = dict(zip(STAGES, (
     entity_schema, reference_schema, division_schema, unpacking_schema, encoding_schema,
 )))
+EXAMPLE_FILES = {
+    "translation_entities": "examples_entities.json",
+    "translation_references": "examples_references.json",
+    "translation_division": "examples_division.json",
+    "translation_unpacking": "examples_unpacking.json",
+    "translation_encoding": "examples_encoding.json",
+}
 
 
 def passage_document(data: dict[str, Any], *, include_units: bool = False) -> str:
-    """Keep each element's source, divided units and accepted trees adjacent."""
+    """Keep each element's source, divided units and supplied trees adjacent."""
     def display(identifier: str, text: str) -> str:
         return f"[{identifier}]\n{text}"
 
@@ -72,8 +71,14 @@ def passage_document(data: dict[str, Any], *, include_units: bool = False) -> st
                     {key: unit[key] for key in ("id", "description", "source_fragments")}
                     for unit in units
                 ]))
+                unverified = [unit["id"] for unit in units
+                              if unit["id"] in data.get("unresolved_source_units", [])]
+                if unverified:
+                    sections.append("Unverified source links for description IDs:\n"
+                                    + json_block(unverified)
+                                    + "\nUse the full element text above as source; these excerpts are unverified.")
                 if "unpacking" in data:
-                    sections.append("Accepted trees in this element:\n" + json_block({
+                    sections.append("Supplied trees in this element:\n" + json_block({
                         unit["id"]: data["unpacking"]["trees"][unit["id"]] for unit in units
                     }))
     return "\n\n".join(sections)
@@ -107,6 +112,8 @@ def stage_snapshot(stage: str, data: dict[str, Any]) -> dict[str, Any]:
         snapshot.update(referents=data["referents"], issues=data.get("issues", []))
     if stage in {"translation_unpacking", "translation_encoding"}:
         snapshot["division"] = data["division"]
+        if data.get("unresolved_source_units"):
+            snapshot["unresolved_source_units"] = data["unresolved_source_units"]
     if stage == "translation_encoding":
         snapshot.update(unpacking=data["unpacking"], pending_objects=list(data["pending_objects"]))
     return snapshot
@@ -115,7 +122,7 @@ def stage_snapshot(stage: str, data: dict[str, Any]) -> dict[str, Any]:
 def compile_stage(
     stage: str, data: dict[str, Any], *, style: str = "few-shot"
 ) -> CompiledPrompt:
-    """Compile exactly one stage contract; downstream examples use upstream outputs."""
+    """Compile one task with its own explicit, principle-grouped demonstrations."""
     if stage not in STAGES:
         raise InputError("unknown_translation_stage")
     if style not in PROMPT_STYLES:
@@ -126,41 +133,12 @@ def compile_stage(
     example_hashes = []
     examples_hash = None
     if style == "few-shot":
-        raw = read_resource(__package__, "examples.json")
-        examples = parse_json(raw.decode("utf-8-sig"))
-        if not isinstance(examples, list) or not examples:
-            raise InputError("invalid_staged_examples")
-        examples_hash = hashlib.sha256(raw).hexdigest()
-        for example in examples:
-            record(
-                example,
-                {"id", "input", "outputs"},
-                set(),
-                "$examples[]",
-            )
-            string(example["id"], "$examples[].id")
-            require(example["id"] not in example_ids, "duplicate_example_id")
-            selected = select_staged_input(example["input"])
-            example_input = selected
-            for previous_stage in STAGES:
-                if previous_stage == stage:
-                    break
-                example_input, _ = advance(
-                    previous_stage, example["outputs"][previous_stage], example_input,
-                )
-            output = example["outputs"][stage]
-            identifier = example["id"]
-            example_ids.append(identifier)
-            canonical = json.dumps(
-                {"input": stage_snapshot(stage, example_input), "output": output},
-                ensure_ascii=False, sort_keys=True, allow_nan=False,
-            )
-            example_hashes.append((identifier, digest(canonical)))
-            blocks.append(
-                f"# Fictional example: {identifier}\n\n"
-                + stage_input(stage, example_input)
-                + "\n\n## Required response\n\n" + json_block(output)
-            )
+        pairs, examples_hash, hashes = load_example_pairs(
+            __package__, EXAMPLE_FILES[stage],
+        )
+        example_ids = [pair["id"] for pair in pairs]
+        example_hashes = list(hashes.items())
+        blocks.append(render_examples(pairs, lambda data: stage_input(stage, data)))
     blocks.append("# Actual input\n\n" + stage_input(stage, data))
     return CompiledPrompt(
         instructions=instructions,
@@ -174,6 +152,6 @@ def compile_stage(
         response_schema=SCHEMAS[stage](),
         response_contract=(
             f"staged_{stage.removeprefix('translation_')}"
-            + "_v16"
+            + "_v" + PROMPT_VERSIONS[stage].split(".")[1]
         ),
     )

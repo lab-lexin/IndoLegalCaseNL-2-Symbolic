@@ -1,4 +1,4 @@
-"""Structural checks for flat v0.1 and section-based v0.2; no meaning assessment."""
+"""Structural checks for flat/sectioned cores and v0.3 identity clusters."""
 
 from __future__ import annotations
 
@@ -8,10 +8,13 @@ import math
 from pathlib import Path
 from typing import Any
 
-from ..errors import InputError
+from spo_legal.errors import InputError
+from spo_legal.representation.identity import coreference_errors, coreference_schema
 
 LEGACY_SCHEMA_VERSION = "0.1"
 SECTION_SCHEMA_VERSION = "0.2"
+COREFERENCE_SCHEMA_VERSION = "0.3"
+SECTION_SCHEMA_VERSIONS = (SECTION_SCHEMA_VERSION, COREFERENCE_SCHEMA_VERSION)
 
 
 def _unique_pairs(pairs: list[tuple[str, Any]]) -> dict[str, Any]:
@@ -48,7 +51,7 @@ def representation_version(value: Any) -> str | None:
     if not isinstance(value, dict):
         return None
     if "sections" in value:
-        return SECTION_SCHEMA_VERSION
+        return COREFERENCE_SCHEMA_VERSION if "coreference_groups" in value else SECTION_SCHEMA_VERSION
     if "statements" in value or "groups" in value:
         return LEGACY_SCHEMA_VERSION
     return None
@@ -65,7 +68,7 @@ def core_records(value: dict[str, Any], container: str) -> list[dict[str, Any]]:
 
 
 def validate(value: Any, *, expected_version: str | None = None) -> dict[str, Any]:
-    """Check either format and its judgment-wide references, not source meaning."""
+    """Check supported formats and judgment-wide references, not source meaning."""
     errors: list[dict[str, Any]] = []
     version = representation_version(value)
 
@@ -75,12 +78,14 @@ def validate(value: Any, *, expected_version: str | None = None) -> dict[str, An
     if not isinstance(value, dict):
         fail("$", "expected_object")
         return {"valid": False, "schema_version": version, "errors": errors}
-    section_based = version == SECTION_SCHEMA_VERSION
+    section_based = version in SECTION_SCHEMA_VERSIONS
     fields = (
         {"objects", "sections"}
         if section_based
         else {"objects", "statements", "groups"}
     )
+    if version == COREFERENCE_SCHEMA_VERSION:
+        fields.add("coreference_groups")
     if set(value) != fields:
         fail("$", "expected_exact_core_fields")
     if expected_version is not None and version != expected_version:
@@ -94,6 +99,7 @@ def validate(value: Any, *, expected_version: str | None = None) -> dict[str, An
 
     collections = [("$", value)]
     section_count = 0
+    section_ids: set[str] = set()
     if section_based:
         collections = []
         sections = value.get("sections")
@@ -101,7 +107,6 @@ def validate(value: Any, *, expected_version: str | None = None) -> dict[str, An
             fail("$.sections", "expected_nonempty_array")
         if isinstance(sections, list):
             section_count = len(sections)
-            section_ids: set[str] = set()
             for index, section in enumerate(sections):
                 path = f"$.sections[{index}]"
                 if not isinstance(section, dict):
@@ -198,6 +203,11 @@ def validate(value: Any, *, expected_version: str | None = None) -> dict[str, An
         elif len(set(members)) != len(members):
             fail(path + ".members", "duplicate_member")
 
+    if version == COREFERENCE_SCHEMA_VERSION:
+        errors.extend(coreference_errors(
+            value.get("coreference_groups"), objects, reserved_ids=ids | section_ids,
+        ))
+
     for path, record in statements:
         if not isinstance(record, dict):
             continue
@@ -268,6 +278,9 @@ def validate(value: Any, *, expected_version: str | None = None) -> dict[str, An
     }
     if section_based:
         counts["sections"] = section_count
+    if version == COREFERENCE_SCHEMA_VERSION:
+        clusters = value.get("coreference_groups")
+        counts["coreference_groups"] = len(clusters) if isinstance(clusters, dict) else 0
     return {
         "valid": not errors,
         "schema_version": version,
@@ -286,7 +299,7 @@ def semantic_core(value: Any) -> dict[str, Any]:
 
 def provider_schema(version: str = LEGACY_SCHEMA_VERSION) -> dict[str, Any]:
     """JSON Schema for constrained generation; references/cycles stay local checks."""
-    if version not in (LEGACY_SCHEMA_VERSION, SECTION_SCHEMA_VERSION):
+    if version not in (LEGACY_SCHEMA_VERSION, *SECTION_SCHEMA_VERSIONS):
         raise InputError("unsupported_schema_version")
     schema = {
         "type": "object",
@@ -340,7 +353,7 @@ def provider_schema(version: str = LEGACY_SCHEMA_VERSION) -> dict[str, Any]:
             },
         },
     }
-    if version == SECTION_SCHEMA_VERSION:
+    if version in SECTION_SCHEMA_VERSIONS:
         properties = schema["properties"]
         section_properties = {
             "id": {"type": "string", "minLength": 1},
@@ -359,4 +372,7 @@ def provider_schema(version: str = LEGACY_SCHEMA_VERSION) -> dict[str, Any]:
                 "properties": section_properties,
             },
         }
+    if version == COREFERENCE_SCHEMA_VERSION:
+        schema["required"].append("coreference_groups")
+        schema["properties"]["coreference_groups"] = coreference_schema()
     return schema

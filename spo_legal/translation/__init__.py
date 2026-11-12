@@ -1,1 +1,1 @@
-"""Selectable translation procedures; validation and model execution stay shared."""
+"""Select direct or staged translation; compile trees and check structure separately."""

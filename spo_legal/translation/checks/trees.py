@@ -1,18 +1,25 @@
-"""Inspect semantic property trees; object declarations belong to encoding."""
+"""Inspect semantic property trees; literal declarations belong to the compiler."""
 
 from __future__ import annotations
 
-import math
-import re
-import unicodedata
 from typing import Any
 
-from .contracts import issues, readable_id, record, require, requires_target, string
-from .decomposition import _locate_fragments, walk_units
-from .scopes import section_layout
+from spo_legal.translation.checks.structure import (
+    issues,
+    readable_id,
+    record,
+    require,
+    string,
+)
 
 
-def inspect_trees(output: Any, data: dict) -> dict:
+def inspect_trees(
+    output: Any,
+    *,
+    root_sections: dict[str, str],
+    objects: dict,
+    source_audit: dict | None = None,
+) -> dict:
     """Check shape and root membership; collect pending identities without guessing.
 
     A node's readable ID is its name. An optional note adds source-supported context;
@@ -20,16 +27,14 @@ def inspect_trees(output: Any, data: dict) -> dict:
     """
     record(output, {"trees"}, {"issues"}, "$")
     issues(output)
-    roots = {unit["id"]: (section["id"], unit)
-             for section in data["division"]["sections"] for unit in section["units"]}
+    roots = root_sections
     require(isinstance(output["trees"], dict), "expected_tree_dictionary", "$.trees")
     require(output["trees"].keys() == roots.keys(), "changed_description_roots", "$.trees",
             missing_ids=sorted(roots.keys() - output["trees"].keys()),
             extra_ids=sorted(output["trees"].keys() - roots.keys()))
     uses: dict[str, list[str]] = {}
-    root_locations, content_references = {}, []
-    sources = {item["id"]: item["text"] for item in data["passages"]}
-    layout = {item["id"]: item for item in section_layout(data)}
+    content_references = []
+    root_locations = source_audit["source_locations"] if source_audit is not None else {}
 
     def remember(identifier: str, path: str) -> None:
         readable_id(identifier, path)
@@ -68,10 +73,7 @@ def inspect_trees(output: Any, data: dict) -> dict:
             require(isinstance(edge, list) and len(edge) == 2,
                     "expected_relation_target_pair", edge_path, node_id=value["id"])
             string(edge[0], edge_path + "[0]")
-            if edge[1] is None:
-                require(not requires_target(edge[0]), "connector_requires_target",
-                        edge_path + "[1]", predicate=edge[0])
-            else:
+            if edge[1] is not None:
                 target(edge[1], edge_path + "[1]")
 
     def content(value: Any, path: str, owner: str, *, reference: bool = True) -> None:
@@ -86,7 +88,7 @@ def inspect_trees(output: Any, data: dict) -> dict:
             identifier = value["ref"]
             require(isinstance(identifier, str) and identifier in roots,
                     "unknown_content_reference", path + ".ref")
-            require(roots[identifier][0] == roots[owner][0],
+            require(roots[identifier] == roots[owner],
                     "content_reference_in_other_section", path + ".ref")
             require(output["trees"][identifier] is not None,
                     "content_reference_to_heading", path + ".ref")
@@ -100,11 +102,7 @@ def inspect_trees(output: Any, data: dict) -> dict:
         for index, member in enumerate(members):
             content(member, f"{path}.{operator}[{index}]", owner)
 
-    for identifier, (section_id, description) in roots.items():
-        root_locations[identifier] = _locate_fragments(
-            description["source_fragments"], sources, layout[section_id]["passage_ids"],
-            f"$.division.{identifier}",
-        )
+    for identifier in roots:
         tree = output["trees"][identifier]
         if tree is not None:
             content(tree, f"$.trees.{identifier}", identifier, reference=False)
@@ -126,54 +124,13 @@ def inspect_trees(output: Any, data: dict) -> dict:
     for identifier in roots:
         check_references(identifier)
     pending = {identifier: paths for identifier, paths in uses.items()
-               if identifier not in data["referents"]}
+               if identifier not in objects}
     return {
         "source_locations": root_locations, "content_references": content_references,
         "pending_objects": pending, "meaning_assessed": False,
+        "source_spans_checked": source_audit is not None and source_audit["source_alignment_complete"],
+        "source_alignment_reused": source_audit is not None,
+        **({key: source_audit[key] for key in (
+            "source_alignment_complete", "unresolved_source_units", "unresolved_source_links",
+        )} if source_audit is not None else {}),
     }
-
-
-def declare_values(encoded: dict, reserved: set[str], record_paths: dict[str, str]) -> list[dict]:
-    """Check staged endpoint syntax and promote only explicit {value: text} targets.
-
-    Allocation does not merge entities or literals. Raw undeclared string IDs remain
-    errors for the shared validator, rather than being silently blessed as objects.
-    """
-    audit = []
-    for section in encoded["sections"]:
-        statements = (item for unit in walk_units(section["units"])
-                      for item in unit["statements"])
-        for statement in statements:
-            path = record_paths[statement["id"]]
-            triple = statement["spo"]
-            readable_id(triple[0], path + ".spo[0]")
-            string(triple[1], path + ".spo[1]")
-            value = triple[2]
-            if value is None:
-                require(not requires_target(triple[1]), "connector_requires_target",
-                        path + ".spo[2]", record_id=statement["id"], predicate=triple[1])
-            elif isinstance(value, str):
-                readable_id(value, path + ".spo[2]")
-            elif not isinstance(value, dict):
-                require(type(value) in (int, float), "expected_id_number_value_or_null",
-                        path + ".spo[2]", record_id=statement["id"])
-                require(type(value) is int or math.isfinite(value), "nonfinite_number",
-                        path + ".spo[2]", record_id=statement["id"])
-            if not isinstance(value, dict):
-                continue
-            record(value, {"value"}, set(), path + ".spo[2]")
-            string(value["value"], path + ".spo[2].value")
-            label = value["value"]
-            ascii_text = unicodedata.normalize("NFKD", label).encode("ascii", "ignore").decode()
-            slug = re.sub(r"[^a-z0-9]+", "_", ascii_text.lower()).strip("_")[:48].rstrip("_")
-            base = "value_" + (slug or "unknown")
-            identifier, suffix = base, 2
-            while identifier in reserved:
-                identifier = f"{base}_{suffix}"
-                suffix += 1
-            reserved.add(identifier)
-            encoded["new_objects"][identifier] = label
-            triple[2] = identifier
-            audit.append({"statement_id": statement["id"], "object_id": identifier,
-                          "value": label})
-    return audit

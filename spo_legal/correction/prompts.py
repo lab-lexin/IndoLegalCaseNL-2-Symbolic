@@ -4,20 +4,24 @@ from __future__ import annotations
 
 from typing import Any
 
-from ..errors import InputError
-from ..packets import translator_input
-from ..prompts.common import CompiledPrompt, json_block, load_template
-from ..representation.schema import (
+from spo_legal.errors import InputError
+from spo_legal.packets import translator_input
+from spo_legal.prompts.common import CompiledPrompt, json_block, load_template
+from spo_legal.representation.schema import (
     LEGACY_SCHEMA_VERSION,
-    SECTION_SCHEMA_VERSION,
+    SECTION_SCHEMA_VERSIONS,
     core_records,
     core_sections,
     parse_json,
     representation_version,
 )
-from .edits import REFERENCE_EDIT_FORMAT, reference_edit_schema, reference_edit_scope
+from spo_legal.correction.edits import (
+    REFERENCE_EDIT_FORMAT,
+    reference_edit_schema,
+    reference_edit_scope,
+)
 
-REFERENCE_CORRECTION_PROMPT_VERSION = "0.7"
+REFERENCE_CORRECTION_PROMPT_VERSION = "0.8"
 
 
 def compile_reference_correction(
@@ -27,11 +31,12 @@ def compile_reference_correction(
     selected = translator_input(packet)
     current = parse_json(original_raw)
     version = representation_version(current)
-    if version not in (LEGACY_SCHEMA_VERSION, SECTION_SCHEMA_VERSION):
+    if version not in (LEGACY_SCHEMA_VERSION, *SECTION_SCHEMA_VERSIONS):
         raise InputError("invalid_representation")
     inventory = {
         "schema_version": version,
         "objects": current.get("objects", {}),
+        "coreference_groups": current.get("coreference_groups", {}),
         "statement_ids": [item["id"] for item in core_records(current, "statements")],
         "group_ids": [item["id"] for item in core_records(current, "groups")],
         "editable_statement_or_group_ids": sorted(
@@ -39,7 +44,7 @@ def compile_reference_correction(
         ),
         **reference_edit_scope(current, report),
     }
-    if version == SECTION_SCHEMA_VERSION:
+    if version in SECTION_SCHEMA_VERSIONS:
         inventory["sections"] = [
             {
                 "id": section["id"],

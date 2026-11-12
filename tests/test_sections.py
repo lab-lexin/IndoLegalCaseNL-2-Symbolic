@@ -21,8 +21,8 @@ from spo_legal.correction.procedure import (
     correction_preservation,
     reference_only,
 )
-from spo_legal.execution.case import execute
-from spo_legal.execution.recording import write_json
+from spo_legal.execution.runners.case import execute
+from spo_legal.artifacts.recorder import write_json
 from spo_legal.correction.prompts import (
     compile_reference_correction,
 )
@@ -178,9 +178,13 @@ class SectionStructure(unittest.TestCase):
         self.assertEqual(
             provider_schema()["required"], ["objects", "statements", "groups"]
         )
-        prompt = compile_translator({"passages": [{"id": "p1", "text": "TARGET_ONLY"}]})
+        prompt = compile_translator({
+            "passages": [{"id": "p1", "text": "TARGET_ONLY"}],
+            "analyses": [{"id": "a1", "articles": [], "charge": None,
+                          "passage_ids": ["p1"], "elements": []}],
+        })
         self.assertEqual(prompt.schema_version, "0.2")
-        self.assertEqual(prompt.version, "0.10")
+        self.assertEqual(prompt.version, "0.12")
         self.assertTrue(
             all(
                 validate(item["output"])["schema_version"] == "0.2"

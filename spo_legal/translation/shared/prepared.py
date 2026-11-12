@@ -4,8 +4,8 @@ from __future__ import annotations
 
 from typing import Any
 
-from ...packets import translator_input
-from .contracts import require, string
+from spo_legal.packets import translator_input
+from spo_legal.translation.checks.structure import require, string
 
 
 def _ids(value: Any, allowed: set[str], path: str) -> list[str]:
@@ -17,7 +17,7 @@ def _ids(value: Any, allowed: set[str], path: str) -> list[str]:
     return list(value)
 
 
-def select_staged_input(packet: dict[str, Any]) -> dict[str, Any]:
+def select_prepared_input(packet: dict[str, Any]) -> dict[str, Any]:
     """Project the prepared hierarchy alongside the unchanged passage/context text."""
     selected = translator_input(packet)
     analyses = packet.get("analyses")
@@ -130,3 +130,34 @@ def section_layout(selected: dict[str, Any]) -> list[dict[str, Any]]:
             current["passage_ids"].append(passage_id)
             previous_element = element
     return result
+
+
+def model_input(selected: dict[str, Any]) -> dict[str, Any]:
+    """Present the same fixed article/element sections to both single-call variants."""
+    passages = {item["id"]: item for item in selected["passages"]}
+    return {"sections": [
+        {"id": section["id"], "heading": section["heading"],
+         "passages": [dict(passages[key]) for key in section["passage_ids"]]}
+        for section in section_layout(selected)
+    ]}
+
+
+def section_errors(value: Any, selected: dict[str, Any]) -> list[dict]:
+    """Check fixed SR containers; the shared SR validator checks malformed shapes."""
+    if not isinstance(value, dict) or not isinstance(value.get("sections"), list):
+        return []
+    expected = section_layout(selected)
+    sections = value["sections"]
+    errors = []
+    if len(sections) != len(expected):
+        errors.append({"path": "$.sections", "code": "changed_section_count",
+                       "expected": len(expected), "actual": len(sections)})
+    for index, (section, fixed) in enumerate(zip(sections, expected)):
+        if not isinstance(section, dict):
+            continue
+        for field in ("id", "heading"):
+            if section.get(field) != fixed[field]:
+                errors.append({"path": f"$.sections[{index}].{field}",
+                               "code": "changed_prepared_section_" + field,
+                               "expected": fixed[field], "actual": section.get(field)})
+    return errors

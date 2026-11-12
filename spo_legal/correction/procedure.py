@@ -5,18 +5,22 @@ from __future__ import annotations
 import json
 from typing import Any
 
-from ..errors import InputError
-from ..execution.calls import RecordedCalls
-from ..execution.layout import stage_directory, stage_file
-from ..execution.recording import RunRecorder, write_json
-from ..representation.schema import (
-    SECTION_SCHEMA_VERSION,
+from spo_legal.errors import InputError
+from spo_legal.models.calls import RecordedCalls
+from spo_legal.artifacts.layout import stage_directory, stage_file
+from spo_legal.artifacts.recorder import RunRecorder, write_json
+from spo_legal.representation.schema import (
+    SECTION_SCHEMA_VERSIONS,
     core_sections,
     parse_json,
     representation_version,
 )
-from .edits import REFERENCE_EDIT_FORMAT, REFERENCE_ERRORS, apply_reference_edits
-from .prompts import compile_reference_correction
+from spo_legal.correction.edits import (
+    REFERENCE_EDIT_FORMAT,
+    REFERENCE_ERRORS,
+    apply_reference_edits,
+)
+from spo_legal.correction.prompts import compile_reference_correction
 
 
 def reference_only(report: dict[str, Any]) -> bool:
@@ -42,7 +46,7 @@ def correction_preservation(
             "errors": [{"code": "changed_core_format"}],
             "meaning_assessed": False,
         }
-    if version == SECTION_SCHEMA_VERSION:
+    if version in SECTION_SCHEMA_VERSIONS:
         before_sections = core_sections(previous)
         after_sections = core_sections(corrected)
         if [item["id"] for item in before_sections] != [
@@ -63,6 +67,8 @@ def correction_preservation(
             errors.append(
                 {"code": "removed_or_changed_object", "record_id": identifier}
             )
+    if previous.get("coreference_groups") != corrected.get("coreference_groups"):
+        errors.append({"code": "changed_coreference_groups"})
     for container in ("statements", "groups"):
         new_records = {
             record["id"]: (record, section.get("id"))

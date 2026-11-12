@@ -1,0 +1,675 @@
+[
+  {
+    "principle": "Use direct SPOs and preserve qualified assertions",
+    "guidance": "Use a direct relationship when sufficient. Qualification changes the assertion; neither negation nor comparison may disappear.",
+    "examples": [
+      {
+        "id": "hubungan_langsung_dan_predikat_berkualifikasi",
+        "input": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "heading": "Pasal 362 KUHP / contoh fiktif / uraian perbuatan",
+              "passages": [
+                {
+                  "id": "p1",
+                  "text": "ad 1 uraian perbuatan"
+                },
+                {
+                  "id": "p2",
+                  "text": "adi membawa kamera hitam"
+                },
+                {
+                  "id": "p3",
+                  "text": "adi seolah olah memiliki kamera itu"
+                },
+                {
+                  "id": "p4",
+                  "text": "kamera itu sebenarnya milik budi"
+                },
+                {
+                  "id": "p5",
+                  "text": "adi belum sempat menjual kamera"
+                }
+              ]
+            }
+          ]
+        },
+        "output": {
+          "objects": {
+            "adi": "adi",
+            "kamera": "kamera hitam",
+            "budi": "budi"
+          },
+          "sections": [
+            {
+              "id": "a1_u1",
+              "heading": "Pasal 362 KUHP / contoh fiktif / uraian perbuatan",
+              "statements": [
+                {
+                  "id": "s_000001",
+                  "spo": [
+                    "adi",
+                    "membawa",
+                    "kamera"
+                  ]
+                },
+                {
+                  "id": "s_000002",
+                  "spo": [
+                    "adi",
+                    "seolah olah memiliki",
+                    "kamera"
+                  ]
+                },
+                {
+                  "id": "s_000003",
+                  "spo": [
+                    "kamera",
+                    "sebenarnya milik",
+                    "budi"
+                  ]
+                },
+                {
+                  "id": "s_000004",
+                  "spo": [
+                    "adi",
+                    "belum sempat menjual",
+                    "kamera"
+                  ]
+                }
+              ],
+              "groups": []
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "principle": "Retain dependent details and links across the complete selection",
+    "guidance": "An event is a shared endpoint for its stated roles and circumstances. Keep purpose under its governing activity, preserve connector direction, and retain every element conclusion.",
+    "examples": [
+      {
+        "id": "keadaan_tujuan_koordinasi_dan_dua_unsur",
+        "input": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "heading": "Pasal 362 KUHP / contoh fiktif / uraian tindakan",
+              "passages": [
+                {
+                  "id": "p1",
+                  "text": "setelah gudang dalam keadaan terbuka adi membawa kamera ke rumah budi untuk diserahkan kepada rina dan sari"
+                },
+                {
+                  "id": "p2",
+                  "text": "selanjutnya adi ditangkap polisi"
+                }
+              ]
+            },
+            {
+              "id": "a1_u2",
+              "heading": "Pasal 362 KUHP / contoh fiktif / pengertian dan kesimpulan",
+              "passages": [
+                {
+                  "id": "p3",
+                  "text": "barang meliputi benda berwujud atau benda tidak berwujud"
+                },
+                {
+                  "id": "p4",
+                  "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+                }
+              ]
+            }
+          ]
+        },
+        "output": {
+          "objects": {
+            "adi": "adi",
+            "kamera": "kamera",
+            "gudang": "gudang",
+            "rumah_budi": "rumah budi",
+            "budi": "budi",
+            "rina": "rina",
+            "sari": "sari",
+            "polisi": "polisi",
+            "ev_membawa_kamera_01": "membawa",
+            "ev_gudang_terbuka_01": "dalam keadaan terbuka",
+            "ev_penyerahan_kamera_01": "diserahkan",
+            "ev_penangkapan_01": "ditangkap",
+            "barang": "barang",
+            "benda_berwujud": "benda berwujud",
+            "benda_tidak_berwujud": "benda tidak berwujud",
+            "unsur_mengambil": "unsur mengambil"
+          },
+          "sections": [
+            {
+              "id": "a1_u1",
+              "heading": "Pasal 362 KUHP / contoh fiktif / uraian tindakan",
+              "statements": [
+                {
+                  "id": "s_000001",
+                  "spo": [
+                    "ev_membawa_kamera_01",
+                    "pelaku",
+                    "adi"
+                  ]
+                },
+                {
+                  "id": "s_000002",
+                  "spo": [
+                    "ev_membawa_kamera_01",
+                    "objek",
+                    "kamera"
+                  ]
+                },
+                {
+                  "id": "s_000003",
+                  "spo": [
+                    "ev_membawa_kamera_01",
+                    "setelah",
+                    "ev_gudang_terbuka_01"
+                  ]
+                },
+                {
+                  "id": "s_000004",
+                  "spo": [
+                    "ev_gudang_terbuka_01",
+                    "objek",
+                    "gudang"
+                  ]
+                },
+                {
+                  "id": "s_000005",
+                  "spo": [
+                    "ev_membawa_kamera_01",
+                    "ke",
+                    "rumah_budi"
+                  ]
+                },
+                {
+                  "id": "s_000006",
+                  "spo": [
+                    "rumah_budi",
+                    "rumah dari",
+                    "budi"
+                  ]
+                },
+                {
+                  "id": "s_000007",
+                  "spo": [
+                    "ev_membawa_kamera_01",
+                    "untuk",
+                    "ev_penyerahan_kamera_01"
+                  ]
+                },
+                {
+                  "id": "s_000008",
+                  "spo": [
+                    "ev_penyerahan_kamera_01",
+                    "objek",
+                    "kamera"
+                  ]
+                },
+                {
+                  "id": "s_000009",
+                  "spo": [
+                    "ev_penyerahan_kamera_01",
+                    "kepada",
+                    "rina"
+                  ]
+                },
+                {
+                  "id": "s_000010",
+                  "spo": [
+                    "ev_penyerahan_kamera_01",
+                    "kepada",
+                    "sari"
+                  ]
+                },
+                {
+                  "id": "s_000011",
+                  "spo": [
+                    "ev_membawa_kamera_01",
+                    "selanjutnya",
+                    "ev_penangkapan_01"
+                  ]
+                },
+                {
+                  "id": "s_000012",
+                  "spo": [
+                    "ev_penangkapan_01",
+                    "objek",
+                    "adi"
+                  ]
+                },
+                {
+                  "id": "s_000013",
+                  "spo": [
+                    "ev_penangkapan_01",
+                    "oleh",
+                    "polisi"
+                  ]
+                }
+              ],
+              "groups": [
+                {
+                  "id": "g_000001",
+                  "operator": "AND",
+                  "members": [
+                    "s_000009",
+                    "s_000010"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "a1_u2",
+              "heading": "Pasal 362 KUHP / contoh fiktif / pengertian dan kesimpulan",
+              "statements": [
+                {
+                  "id": "s_000014",
+                  "spo": [
+                    "barang",
+                    "meliputi",
+                    "benda_berwujud"
+                  ]
+                },
+                {
+                  "id": "s_000015",
+                  "spo": [
+                    "barang",
+                    "meliputi",
+                    "benda_tidak_berwujud"
+                  ]
+                },
+                {
+                  "id": "s_000016",
+                  "spo": [
+                    "unsur_mengambil",
+                    "telah terpenuhi secara sah dan meyakinkan",
+                    null
+                  ]
+                }
+              ],
+              "groups": [
+                {
+                  "id": "g_000002",
+                  "operator": "OR",
+                  "members": [
+                    "s_000014",
+                    "s_000015"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "principle": "Keep each alternative together with all of its properties",
+    "guidance": "An OR selects complete alternatives. Locations and participants stay with the alternative they describe rather than becoming independent choices.",
+    "examples": [
+      {
+        "id": "alternatif_dengan_rincian_yang_tetap_satu_paket",
+        "input": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "heading": "Pasal 362 KUHP / contoh fiktif / alternatif tindakan",
+              "passages": [
+                {
+                  "id": "p1",
+                  "text": "adi membawa kamera ke rumah atau adi membawa tas ke gudang"
+                }
+              ]
+            }
+          ]
+        },
+        "output": {
+          "objects": {
+            "adi": "adi",
+            "kamera": "kamera",
+            "rumah": "rumah",
+            "tas": "tas",
+            "gudang": "gudang",
+            "ev_membawa_kamera_01": "membawa",
+            "ev_membawa_tas_01": "membawa"
+          },
+          "sections": [
+            {
+              "id": "a1_u1",
+              "heading": "Pasal 362 KUHP / contoh fiktif / alternatif tindakan",
+              "statements": [
+                {
+                  "id": "s_000001",
+                  "spo": [
+                    "ev_membawa_kamera_01",
+                    "pelaku",
+                    "adi"
+                  ]
+                },
+                {
+                  "id": "s_000002",
+                  "spo": [
+                    "ev_membawa_kamera_01",
+                    "objek",
+                    "kamera"
+                  ]
+                },
+                {
+                  "id": "s_000003",
+                  "spo": [
+                    "ev_membawa_kamera_01",
+                    "ke",
+                    "rumah"
+                  ]
+                },
+                {
+                  "id": "s_000004",
+                  "spo": [
+                    "ev_membawa_tas_01",
+                    "pelaku",
+                    "adi"
+                  ]
+                },
+                {
+                  "id": "s_000005",
+                  "spo": [
+                    "ev_membawa_tas_01",
+                    "objek",
+                    "tas"
+                  ]
+                },
+                {
+                  "id": "s_000006",
+                  "spo": [
+                    "ev_membawa_tas_01",
+                    "ke",
+                    "gudang"
+                  ]
+                }
+              ],
+              "groups": [
+                {
+                  "id": "g_000001",
+                  "operator": "AND",
+                  "members": [
+                    "s_000001",
+                    "s_000002",
+                    "s_000003"
+                  ]
+                },
+                {
+                  "id": "g_000002",
+                  "operator": "AND",
+                  "members": [
+                    "s_000004",
+                    "s_000005",
+                    "s_000006"
+                  ]
+                },
+                {
+                  "id": "g_000003",
+                  "operator": "OR",
+                  "members": [
+                    "g_000001",
+                    "g_000002"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "principle": "Account for every explicit detail through the end of every element",
+    "guidance": "Cover the entire input, not only its main action. Preserve identifying quantity/specifications, origin/destination, intended recipients, later non-completion, time links, ownership, literal _unk_ and the qualified element conclusion. A purpose is not proof of completion. Do not add a because/therefore link merely because the conclusion follows in the text.",
+    "examples": [
+      {
+        "id": "cakupan_lengkap_rincian_hingga_kesimpulan",
+        "input": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "heading": "Pasal 362 KUHP / contoh fiktif / uraian tindakan",
+              "passages": [
+                {
+                  "id": "p1",
+                  "text": "adi membawa dua buah kamera hitam dari gudang ke rumah budi untuk diserahkan kepada rina dan sari"
+                },
+                {
+                  "id": "p2",
+                  "text": "setelah tiba di rumah budi adi belum sempat menyerahkan dua buah kamera hitam tersebut"
+                },
+                {
+                  "id": "p3",
+                  "text": "selanjutnya adi ditangkap polisi"
+                }
+              ]
+            },
+            {
+              "id": "a1_u2",
+              "heading": "Pasal 362 KUHP / contoh fiktif / kepemilikan dan kesimpulan",
+              "passages": [
+                {
+                  "id": "p4",
+                  "text": "kamera tersebut milik budi"
+                },
+                {
+                  "id": "p5",
+                  "text": "nomor kamera adalah _unk_"
+                },
+                {
+                  "id": "p6",
+                  "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+                }
+              ]
+            }
+          ]
+        },
+        "output": {
+          "objects": {
+            "adi": "adi",
+            "kamera": "dua buah kamera hitam",
+            "gudang": "gudang",
+            "rumah_budi": "rumah budi",
+            "budi": "budi",
+            "rina": "rina",
+            "sari": "sari",
+            "polisi": "polisi",
+            "unsur_mengambil": "unsur mengambil",
+            "ev_membawa_kamera_01": "membawa",
+            "ev_penyerahan_kamera_01": "diserahkan",
+            "ev_tiba_di_rumah_01": "tiba",
+            "ev_belum_menyerahkan_kamera_01": "belum sempat menyerahkan",
+            "ev_penangkapan_01": "ditangkap",
+            "value_unk": "_unk_"
+          },
+          "sections": [
+            {
+              "id": "a1_u1",
+              "heading": "Pasal 362 KUHP / contoh fiktif / uraian tindakan",
+              "statements": [
+                {
+                  "id": "s_000001",
+                  "spo": [
+                    "ev_membawa_kamera_01",
+                    "pelaku",
+                    "adi"
+                  ]
+                },
+                {
+                  "id": "s_000002",
+                  "spo": [
+                    "ev_membawa_kamera_01",
+                    "objek",
+                    "kamera"
+                  ]
+                },
+                {
+                  "id": "s_000003",
+                  "spo": [
+                    "ev_membawa_kamera_01",
+                    "dari",
+                    "gudang"
+                  ]
+                },
+                {
+                  "id": "s_000004",
+                  "spo": [
+                    "ev_membawa_kamera_01",
+                    "ke",
+                    "rumah_budi"
+                  ]
+                },
+                {
+                  "id": "s_000005",
+                  "spo": [
+                    "ev_membawa_kamera_01",
+                    "untuk",
+                    "ev_penyerahan_kamera_01"
+                  ]
+                },
+                {
+                  "id": "s_000006",
+                  "spo": [
+                    "ev_penyerahan_kamera_01",
+                    "objek",
+                    "kamera"
+                  ]
+                },
+                {
+                  "id": "s_000007",
+                  "spo": [
+                    "ev_penyerahan_kamera_01",
+                    "kepada",
+                    "rina"
+                  ]
+                },
+                {
+                  "id": "s_000008",
+                  "spo": [
+                    "ev_penyerahan_kamera_01",
+                    "kepada",
+                    "sari"
+                  ]
+                },
+                {
+                  "id": "s_000009",
+                  "spo": [
+                    "ev_belum_menyerahkan_kamera_01",
+                    "pelaku",
+                    "adi"
+                  ]
+                },
+                {
+                  "id": "s_000010",
+                  "spo": [
+                    "ev_belum_menyerahkan_kamera_01",
+                    "objek",
+                    "kamera"
+                  ]
+                },
+                {
+                  "id": "s_000011",
+                  "spo": [
+                    "ev_belum_menyerahkan_kamera_01",
+                    "setelah",
+                    "ev_tiba_di_rumah_01"
+                  ]
+                },
+                {
+                  "id": "s_000012",
+                  "spo": [
+                    "ev_tiba_di_rumah_01",
+                    "pelaku",
+                    "adi"
+                  ]
+                },
+                {
+                  "id": "s_000013",
+                  "spo": [
+                    "ev_tiba_di_rumah_01",
+                    "di",
+                    "rumah_budi"
+                  ]
+                },
+                {
+                  "id": "s_000014",
+                  "spo": [
+                    "ev_belum_menyerahkan_kamera_01",
+                    "selanjutnya",
+                    "ev_penangkapan_01"
+                  ]
+                },
+                {
+                  "id": "s_000015",
+                  "spo": [
+                    "ev_penangkapan_01",
+                    "objek",
+                    "adi"
+                  ]
+                },
+                {
+                  "id": "s_000016",
+                  "spo": [
+                    "ev_penangkapan_01",
+                    "oleh",
+                    "polisi"
+                  ]
+                }
+              ],
+              "groups": [
+                {
+                  "id": "g_000001",
+                  "operator": "AND",
+                  "members": [
+                    "s_000007",
+                    "s_000008"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "a1_u2",
+              "heading": "Pasal 362 KUHP / contoh fiktif / kepemilikan dan kesimpulan",
+              "statements": [
+                {
+                  "id": "s_000017",
+                  "spo": [
+                    "kamera",
+                    "milik",
+                    "budi"
+                  ]
+                },
+                {
+                  "id": "s_000018",
+                  "spo": [
+                    "kamera",
+                    "nomor adalah",
+                    "value_unk"
+                  ]
+                },
+                {
+                  "id": "s_000019",
+                  "spo": [
+                    "unsur_mengambil",
+                    "telah terpenuhi secara sah dan meyakinkan",
+                    null
+                  ]
+                }
+              ],
+              "groups": []
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

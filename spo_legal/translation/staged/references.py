@@ -1,4 +1,4 @@
-"""Check minimally rewritten passages and derive source/output diffs for inspection."""
+"""Consume model-resolved passages and audit preserved structure and text changes."""
 
 from __future__ import annotations
 
@@ -8,7 +8,15 @@ from difflib import SequenceMatcher
 from itertools import accumulate
 from typing import Any
 
-from .contracts import issues, object_labels, readable_id, record, require, string
+from spo_legal.translation.checks.structure import (
+    audit_check,
+    issues,
+    object_labels,
+    readable_id,
+    record,
+    require,
+    string,
+)
 
 
 def _registry(value: Any) -> None:
@@ -50,7 +58,7 @@ def _changes(original: str, rewritten: str) -> list[dict]:
     return changes
 
 
-def resolve_references(output: Any, selected: dict[str, Any]) -> tuple[dict, dict]:
+def consume_resolved_passages(output: Any, selected: dict[str, Any]) -> tuple[dict, dict]:
     """Retain the model's full rewrite after structural checks, with an explicit audit.
 
     A valid shape, preserved line breaks and unknown markers do not establish that
@@ -72,11 +80,11 @@ def resolve_references(output: Any, selected: dict[str, Any]) -> tuple[dict, dic
             require(item["id"] == original["id"], "changed_passage_order_or_id", path)
             string(item["text"], path + ".text")
             before, after = original["text"], item["text"]
-            require(
+            audit_check(
                 re.findall(r"\r\n|\r|\n", before) == re.findall(r"\r\n|\r|\n", after),
                 "changed_passage_line_breaks", path,
             )
-            require(before.count("_unk_") == after.count("_unk_"),
+            audit_check(before.count("_unk_") == after.count("_unk_"),
                     "changed_unknown_marker_count", path)
             resolved[area][index]["text"] = after
             records.append({

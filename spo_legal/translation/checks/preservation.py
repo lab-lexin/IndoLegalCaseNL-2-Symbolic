@@ -2,19 +2,17 @@
 
 from __future__ import annotations
 
-from .contracts import require
+from spo_legal.translation.checks.structure import audit_check
 
 
-def inspect_encoding(encoded: dict, data: dict) -> dict:
+def inspect_encoding(placements: list[dict], trees: dict, labels: dict) -> dict:
     """Match relations within their source placement and conjunction leaf coverage.
 
     This checks tree-to-SR preservation, not correct antecedents, scope interpretation,
     or completeness against natural language. No missing relationship is synthesized.
     """
-    units = {unit["id"]: unit for section in encoded["sections"] for unit in section["units"]}
+    units = {unit["unit_id"]: unit for unit in placements}
     groups = {group["id"]: group for unit in units.values() for group in unit["groups"]}
-    labels = {**data["referents"], **encoded["new_objects"]}
-    trees = data["unpacking"]["trees"]
     errors, checked_edges, checked_groups = [], 0, 0
     equivalents, first = {}, {}
     for unit, records in units.items():
@@ -131,8 +129,8 @@ def inspect_encoding(encoded: dict, data: dict) -> dict:
             "checked_conjunctions": checked_groups, "meaning_assessed": False}
 
 
-def require_preservation(encoded: dict, data: dict) -> dict:
-    report = inspect_encoding(encoded, data)
-    require(report["valid"], "unpacking_content_not_preserved", "$.placements",
+def require_preservation(placements: list[dict], trees: dict, labels: dict) -> dict:
+    report = inspect_encoding(placements, trees, labels)
+    audit_check(report["valid"], "unpacking_content_not_preserved", "$.placements",
             tree_errors=report["errors"])
     return report

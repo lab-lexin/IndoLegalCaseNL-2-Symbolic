@@ -1,97 +1,139 @@
-"""Direct translator compiler and fixed synthetic demonstrations."""
+"""Compose common semantic instructions with one explicit response endpoint."""
 
 from __future__ import annotations
 
-import hashlib
-import json
-from typing import Any
-
-from ...errors import InputError
-from ...packets import translator_input
-from ...prompts.common import (
+from spo_legal.errors import InputError
+from spo_legal.prompts.common import (
     PROMPT_STYLES,
     CompiledPrompt,
     digest,
     json_block,
     load_template,
-    read_resource,
 )
-from ...representation.schema import (
+from spo_legal.prompts.examples import load_example_pairs, render_examples
+from spo_legal.representation.schema import (
     SECTION_SCHEMA_VERSION,
-    parse_json,
-    representation_version,
+    provider_schema,
     semantic_core,
 )
+from spo_legal.translation.checks.structure import (
+    issues,
+    object_labels,
+    readable_id,
+    record,
+    require,
+    string,
+)
+from spo_legal.translation.checks.trees import inspect_trees
+from spo_legal.translation.shared.prepared import (
+    model_input,
+    select_prepared_input,
+)
 
-TRANSLATOR_PROMPT_VERSION = "0.10"
+
+def _check_example(pair: dict, target: str) -> None:
+    """Check the endpoint's own input/output contract without running another route."""
+    record(pair["input"], {"sections"}, set(), "$example.input")
+    sections = pair["input"]["sections"]
+    require(isinstance(sections, list) and bool(sections), "invalid_example_sections")
+    section_ids, passage_ids = set(), set()
+    for section in sections:
+        record(section, {"id", "heading", "passages"}, set(), "$example.input.sections[]")
+        for field in ("id", "heading"):
+            string(section[field], "$example.input.sections[]." + field)
+        require(section["id"] not in section_ids, "duplicate_example_section")
+        section_ids.add(section["id"])
+        require(isinstance(section["passages"], list) and bool(section["passages"]),
+                "invalid_example_passages")
+        for passage in section["passages"]:
+            record(passage, {"id", "text"}, set(), "$example.input.passages[]")
+            string(passage["id"], "$example.input.passages[].id")
+            string(passage["text"], "$example.input.passages[].text")
+            require(passage["id"] not in passage_ids, "duplicate_example_passage")
+            passage_ids.add(passage["id"])
+
+    output = pair["output"]
+    if target == "sr":
+        semantic_core(output)
+    else:
+        record(output, {"objects", "sections"}, {"issues"}, "$example.output")
+        object_labels(output["objects"])
+        issues(output)
+    require(
+        isinstance(output["sections"], list)
+        and len(output["sections"]) == len(sections),
+        "changed_example_sections",
+    )
+    trees, owners = {}, {}
+    for source, result in zip(sections, output["sections"]):
+        require(isinstance(result, dict) and result.get("id") == source["id"],
+                "changed_example_sections")
+        if target == "sr":
+            require(result["heading"] == source["heading"], "changed_example_sections")
+        else:
+            record(result, {"id", "trees"}, set(), "$example.output.sections[]")
+            require(isinstance(result["trees"], dict) and bool(result["trees"]),
+                    "invalid_example_trees")
+            for identifier, tree in result["trees"].items():
+                require(identifier not in trees, "duplicate_example_root")
+                require(identifier not in output["objects"], "unit_id_is_semantic_id")
+                readable_id(identifier, "$example.output.sections[].trees")
+                trees[identifier], owners[identifier] = tree, source["id"]
+    if target == "trees":
+        report = inspect_trees(
+            {"trees": trees}, root_sections=owners, objects=output["objects"],
+        )
+        require(not report["pending_objects"], "missing_example_object_labels")
+
+
+def load_examples(target: str = "sr") -> tuple[list[dict], str, dict[str, str]]:
+    """Each direct endpoint owns independently readable input/output examples."""
+    if target not in {"sr", "trees"}:
+        raise InputError("invalid_single_call_prompt_options")
+    pairs, file_hash, hashes = load_example_pairs(
+        __package__, f"examples_{target}.json",
+    )
+    for pair in pairs:
+        _check_example(pair, target)
+    return pairs, file_hash, hashes
+
+
+def compile_single_call(
+    packet, *, target: str, style: str, version: str,
+) -> CompiledPrompt:
+    """One coherent procedure, one target schema, and no exposed reasoning trace."""
+    if target not in {"trees", "sr"} or style not in PROMPT_STYLES:
+        raise InputError("invalid_single_call_prompt_options")
+    selected = select_prepared_input(packet)
+    instructions, _ = load_template(__package__, "instructions.md")
+    contract, _ = load_template(__package__, f"response_{target}.md")
+    instructions += "\n\n" + contract
+    blocks, pairs, hashes, examples_hash = [], [], {}, None
+    if style == "few-shot":
+        pairs, examples_hash, hashes = load_examples(target)
+        blocks.append(render_examples(pairs))
+    blocks.append("# Actual input\n\n" + json_block(model_input(selected)))
+    if target == "trees":
+        from spo_legal.translation.direct.compile_response import response_schema
+
+        schema, schema_version = response_schema(), None
+    else:
+        schema = provider_schema(SECTION_SCHEMA_VERSION)
+        schema_version = SECTION_SCHEMA_VERSION
+    return CompiledPrompt(
+        instructions=instructions, user_payload="\n\n".join(blocks) + "\n",
+        version=version, template_sha256=digest(instructions), style=style,
+        example_ids=tuple(pair["id"] for pair in pairs), examples_sha256=examples_hash,
+        example_hashes=tuple(hashes.items()), schema_version=schema_version,
+        response_schema=schema, response_contract=f"single_call_{target}_v1",
+    )
+
+
+TRANSLATOR_PROMPT_VERSION = "0.12"
 TRANSLATOR_SCHEMA_VERSION = SECTION_SCHEMA_VERSION
 
 
-def load_examples() -> tuple[list[dict[str, Any]], str, dict[str, str]]:
-    """Reject malformed fixed demonstrations rather than repairing them at runtime."""
-    raw = read_resource(__package__, "examples.json")
-    try:
-        examples = parse_json(raw.decode("utf-8-sig"))
-    except UnicodeError:
-        raise InputError("invalid_examples_resource") from None
-    if not isinstance(examples, list) or not examples:
-        raise InputError("invalid_examples_resource")
-    hashes: dict[str, str] = {}
-    for example in examples:
-        if not isinstance(example, dict) or set(example) != {"id", "input", "output"}:
-            raise InputError("invalid_examples_resource")
-        identifier = example["id"]
-        if (
-            not isinstance(identifier, str)
-            or not identifier.strip()
-            or identifier in hashes
-        ):
-            raise InputError("invalid_example_id")
-        if translator_input(example["input"]) != example["input"]:
-            raise InputError("invalid_example_input")
-        semantic_core(example["output"])
-        if representation_version(example["output"]) != TRANSLATOR_SCHEMA_VERSION:
-            raise InputError("example_schema_version_mismatch")
-        canonical = json.dumps(
-            example,
-            ensure_ascii=False,
-            sort_keys=True,
-            separators=(",", ":"),
-            allow_nan=False,
-        )
-        hashes[identifier] = digest(canonical)
-    return examples, hashlib.sha256(raw).hexdigest(), hashes
-
-
-def compile_translator(packet: Any, *, style: str = "few-shot") -> CompiledPrompt:
-    """Compile a selected target packet, optionally preceded by fixed synthetic pairs."""
-    if style not in PROMPT_STYLES:
-        raise InputError("invalid_prompt_style")
-    selected = translator_input(packet)
-    instructions, template_hash = load_template(__package__, "translator.md")
-    sections = []
-    examples: list[dict[str, Any]] = []
-    examples_hash = None
-    hashes: dict[str, str] = {}
-    if style == "few-shot":
-        examples, examples_hash, hashes = load_examples()
-        sections.append("# Synthetic demonstrations")
-        for number, example in enumerate(examples, start=1):
-            sections.append(
-                f"## Example {number}: {example['id']}\n\n### Input\n\n"
-                + json_block(example["input"])
-                + "\n\n### Output\n\n"
-                + json_block(example["output"])
-            )
-    sections.append("# Target packet\n\n" + json_block(selected))
-    return CompiledPrompt(
-        instructions,
-        "\n\n".join(sections) + "\n",
-        TRANSLATOR_PROMPT_VERSION,
-        template_hash,
-        style,
-        tuple(example["id"] for example in examples),
-        examples_hash,
-        tuple(hashes.items()),
-        schema_version=TRANSLATOR_SCHEMA_VERSION,
+def compile_translator(packet, *, style: str = "few-shot") -> CompiledPrompt:
+    return compile_single_call(
+        packet, target="sr", style=style, version=TRANSLATOR_PROMPT_VERSION,
     )

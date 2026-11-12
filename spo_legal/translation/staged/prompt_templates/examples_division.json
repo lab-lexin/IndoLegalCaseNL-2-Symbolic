@@ -1,0 +1,404 @@
+[
+  {
+    "principle": "A description preserves a predication and its qualification",
+    "guidance": "A concise description must not strengthen a comparison or erase a qualified assertion. Exact source excerpts preserve the same qualification.",
+    "examples": [
+      {
+        "id": "kualifikasi_tetap_dalam_deskripsi",
+        "input": {
+          "passages": [
+            {
+              "id": "p1",
+              "text": "budi seolah olah memiliki kamera"
+            },
+            {
+              "id": "p2",
+              "text": "kamera sebenarnya milik sari"
+            }
+          ],
+          "analyses": [
+            {
+              "id": "a1",
+              "articles": [
+                "Pasal 362 KUHP"
+              ],
+              "charge": "contoh fiktif",
+              "passage_ids": [
+                "p1",
+                "p2"
+              ],
+              "elements": [
+                {
+                  "id": "a1_u1",
+                  "heading": "uraian unsur",
+                  "passage_ids": [
+                    "p1",
+                    "p2"
+                  ]
+                }
+              ]
+            }
+          ],
+          "referents": {
+            "budi": "budi",
+            "kamera": "kamera",
+            "sari": "sari"
+          },
+          "issues": []
+        },
+        "output": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "descriptions": [
+                {
+                  "description": "budi seolah olah memiliki kamera",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "budi seolah olah memiliki kamera"
+                    }
+                  ]
+                },
+                {
+                  "description": "kamera sebenarnya milik sari",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p2",
+                      "text": "kamera sebenarnya milik sari"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "principle": "Boundaries follow predications without discarding explicit links",
+    "guidance": "Several predications can share a punctuation-free passage. Keep each connector in an exact fragment; division does not decide its endpoints from adjacency alone.",
+    "examples": [
+      {
+        "id": "beberapa_predikasi_dalam_satu_passage",
+        "input": {
+          "passages": [
+            {
+              "id": "p1",
+              "text": "adi membuka gudang kemudian mengeluarkan peti selanjutnya peti diangkut rina menggunakan mobil"
+            }
+          ],
+          "analyses": [
+            {
+              "id": "a1",
+              "articles": [
+                "Pasal 362 KUHP"
+              ],
+              "charge": "contoh fiktif",
+              "passage_ids": [
+                "p1"
+              ],
+              "elements": [
+                {
+                  "id": "a1_u1",
+                  "heading": "uraian unsur",
+                  "passage_ids": [
+                    "p1"
+                  ]
+                }
+              ]
+            }
+          ],
+          "referents": {
+            "adi": "adi",
+            "gudang": "gudang",
+            "peti": "peti",
+            "rina": "rina",
+            "mobil": "mobil"
+          },
+          "issues": []
+        },
+        "output": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "descriptions": [
+                {
+                  "description": "adi membuka gudang",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "adi membuka gudang"
+                    }
+                  ]
+                },
+                {
+                  "description": "kemudian mengeluarkan peti",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "kemudian mengeluarkan peti"
+                    }
+                  ]
+                },
+                {
+                  "description": "selanjutnya peti diangkut rina menggunakan mobil",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "selanjutnya peti diangkut rina menggunakan mobil"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "principle": "A dependent description can continue across passage boundaries",
+    "guidance": "A line ending is not a meaning boundary. Finish the first fragment and continue into the next when a destination/purpose completes the same description.",
+    "examples": [
+      {
+        "id": "deskripsi_melintasi_dua_passage",
+        "input": {
+          "passages": [
+            {
+              "id": "p1",
+              "text": "adi membawa kamera ke"
+            },
+            {
+              "id": "p2",
+              "text": "rumah_budi untuk diserahkan kepada rina"
+            },
+            {
+              "id": "p3",
+              "text": "selanjutnya adi ditangkap polisi"
+            }
+          ],
+          "analyses": [
+            {
+              "id": "a1",
+              "articles": [
+                "Pasal 362 KUHP"
+              ],
+              "charge": "contoh fiktif",
+              "passage_ids": [
+                "p1",
+                "p2",
+                "p3"
+              ],
+              "elements": [
+                {
+                  "id": "a1_u1",
+                  "heading": "uraian unsur",
+                  "passage_ids": [
+                    "p1",
+                    "p2",
+                    "p3"
+                  ]
+                }
+              ]
+            }
+          ],
+          "referents": {
+            "adi": "adi",
+            "kamera": "kamera",
+            "rumah_budi": "rumah budi",
+            "rina": "rina",
+            "polisi": "polisi"
+          },
+          "issues": []
+        },
+        "output": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "descriptions": [
+                {
+                  "description": "adi membawa kamera ke rumah_budi untuk diserahkan kepada rina",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "adi membawa kamera ke"
+                    },
+                    {
+                      "passage_id": "p2",
+                      "text": "rumah_budi untuk diserahkan kepada rina"
+                    }
+                  ]
+                },
+                {
+                  "description": "selanjutnya adi ditangkap polisi",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p3",
+                      "text": "selanjutnya adi ditangkap polisi"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "principle": "Cover every element through its final explicit conclusion",
+    "guidance": "Retain all source text, including later non-completion, damaged literals and conclusions. Element membership is organizational; it does not invent logical links.",
+    "examples": [
+      {
+        "id": "semua_unsur_sampai_kesimpulan",
+        "input": {
+          "passages": [
+            {
+              "id": "p1",
+              "text": "adi membawa kamera dari gudang ke rumah_budi untuk diserahkan kepada rina dan sari"
+            },
+            {
+              "id": "p2",
+              "text": "setelah tiba di rumah_budi adi belum sempat menyerahkan kamera"
+            },
+            {
+              "id": "p3",
+              "text": "selanjutnya adi ditangkap polisi"
+            },
+            {
+              "id": "p4",
+              "text": "kamera milik budi"
+            },
+            {
+              "id": "p5",
+              "text": "nomor kamera adalah _unk_"
+            },
+            {
+              "id": "p6",
+              "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+            }
+          ],
+          "analyses": [
+            {
+              "id": "a1",
+              "articles": [
+                "Pasal 362 KUHP"
+              ],
+              "charge": "contoh fiktif",
+              "passage_ids": [
+                "p1",
+                "p2",
+                "p3",
+                "p4",
+                "p5",
+                "p6"
+              ],
+              "elements": [
+                {
+                  "id": "a1_u1",
+                  "heading": "uraian tindakan",
+                  "passage_ids": [
+                    "p1",
+                    "p2",
+                    "p3"
+                  ]
+                },
+                {
+                  "id": "a1_u2",
+                  "heading": "kepemilikan dan kesimpulan",
+                  "passage_ids": [
+                    "p4",
+                    "p5",
+                    "p6"
+                  ]
+                }
+              ]
+            }
+          ],
+          "referents": {
+            "adi": "adi",
+            "kamera": "dua buah kamera hitam",
+            "gudang": "gudang",
+            "rumah_budi": "rumah budi",
+            "budi": "budi",
+            "rina": "rina",
+            "sari": "sari",
+            "polisi": "polisi",
+            "unsur_mengambil": "unsur mengambil"
+          },
+          "issues": []
+        },
+        "output": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "descriptions": [
+                {
+                  "description": "adi membawa kamera dari gudang ke rumah_budi untuk diserahkan kepada rina dan sari",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "adi membawa kamera dari gudang ke rumah_budi untuk diserahkan kepada rina dan sari"
+                    }
+                  ]
+                },
+                {
+                  "description": "setelah tiba di rumah_budi adi belum sempat menyerahkan kamera",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p2",
+                      "text": "setelah tiba di rumah_budi adi belum sempat menyerahkan kamera"
+                    }
+                  ]
+                },
+                {
+                  "description": "selanjutnya adi ditangkap polisi",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p3",
+                      "text": "selanjutnya adi ditangkap polisi"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "a1_u2",
+              "descriptions": [
+                {
+                  "description": "kamera milik budi",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p4",
+                      "text": "kamera milik budi"
+                    }
+                  ]
+                },
+                {
+                  "description": "nomor kamera adalah _unk_",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p5",
+                      "text": "nomor kamera adalah _unk_"
+                    }
+                  ]
+                },
+                {
+                  "description": "unsur mengambil telah terpenuhi secara sah dan meyakinkan",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p6",
+                      "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

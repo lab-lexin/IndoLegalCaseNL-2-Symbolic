@@ -5,7 +5,7 @@ from __future__ import annotations
 from copy import deepcopy
 from typing import Any
 
-from ..representation.schema import core_sections, provider_schema, validate
+from spo_legal.representation.schema import core_sections, provider_schema, validate
 
 REFERENCE_EDIT_FORMAT = "reference_edits_v1"
 REFERENCE_ERRORS = {"undeclared_reference", "expected_statement_or_group_reference"}
@@ -116,7 +116,7 @@ def apply_reference_edits(
         return result()
 
     scope = reference_edit_scope(previous, current_report)
-    existing_ids = set(previous["objects"])
+    existing_ids = set(previous["objects"]) | set(previous.get("coreference_groups", {}))
     for section in core_sections(previous):
         for container in ("statements", "groups"):
             existing_ids.update(record["id"] for record in section[container])

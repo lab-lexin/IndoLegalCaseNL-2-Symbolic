@@ -19,7 +19,7 @@ from unittest.mock import patch
 from urllib.error import HTTPError
 
 from spo_legal.__main__ import main
-from spo_legal.execution.layout import stage_file
+from spo_legal.artifacts.layout import stage_file
 from spo_legal.models.contracts import (
     CompletionFailure,
 )
@@ -30,7 +30,7 @@ from spo_legal.models.adapters.gemini.client import (
 from spo_legal.models.adapters.gemini.settings import (
     Settings,
 )
-from spo_legal.execution.case import execute
+from spo_legal.execution.runners.case import execute
 from spo_legal.translation.direct.prompts import (
     compile_translator,
     load_examples,
@@ -85,11 +85,15 @@ class FakeResponse:
 class PromptBoundaries(unittest.TestCase):
     def test_fixed_examples_are_valid_and_only_few_shot_compiles_them(self):
         examples, file_hash, hashes = load_examples()
-        self.assertEqual(len(examples), 2)
+        self.assertEqual(len(examples), 4)
         for example in examples:
             self.assertTrue(validate(example["output"])["valid"])
             self.assertEqual(len(hashes[example["id"]]), 64)
-        packet = {"passages": [{"id": "target", "text": "TARGET_ONLY"}], "context": []}
+        packet = {
+            "passages": [{"id": "target", "text": "TARGET_ONLY"}],
+            "analyses": [{"id": "a1", "articles": [], "charge": None,
+                          "passage_ids": ["target"], "elements": []}],
+        }
         few = compile_translator(packet)
         zero = compile_translator(packet, style="zero-shot")
         self.assertEqual(few.example_ids, tuple(example["id"] for example in examples))
@@ -97,27 +101,31 @@ class PromptBoundaries(unittest.TestCase):
         self.assertEqual(zero.example_ids, ())
         self.assertIsNone(zero.examples_sha256)
         for example in examples:
-            self.assertIn(example["input"]["passages"][0]["text"], few.user_payload)
-            self.assertNotIn(example["input"]["passages"][0]["text"], zero.user_payload)
+            text = example["input"]["sections"][0]["passages"][0]["text"]
+            self.assertIn(text, few.user_payload)
+            self.assertNotIn(text, zero.user_payload)
         self.assertIn("TARGET_ONLY", zero.user_payload)
         self.assertNotIn("TARGET_ONLY", few.instructions)
 
     def test_bad_fixed_examples_fail_instead_of_being_repaired(self):
         examples, _, _ = load_examples()
-        malformed = copy.deepcopy(examples)
-        malformed[0]["output"]["sections"][0]["statements"][0]["spo"][2] = "missing"
+        pair = {key: copy.deepcopy(examples[0][key]) for key in ("id", "input", "output")}
+        malformed = [{"principle": examples[0]["principle"],
+                      "guidance": examples[0]["guidance"], "examples": [pair]}]
+        pair["output"]["sections"][0]["statements"][0]["spo"][2] = "missing"
         with patch(
-            "spo_legal.translation.direct.prompts.read_resource",
+            "spo_legal.prompts.examples.read_resource",
             return_value=json.dumps(malformed).encode(),
         ):
             with self.assertRaisesRegex(InputError, "invalid_representation"):
                 load_examples()
-        malformed = [examples[0], examples[0]]
+        pair = {key: examples[0][key] for key in ("id", "input", "output")}
+        malformed[0]["examples"] = [pair, pair]
         with patch(
-            "spo_legal.translation.direct.prompts.read_resource",
+            "spo_legal.prompts.examples.read_resource",
             return_value=json.dumps(malformed).encode(),
         ):
-            with self.assertRaisesRegex(InputError, "invalid_example_id"):
+            with self.assertRaisesRegex(InputError, "duplicate_example_id"):
                 load_examples()
 
     def test_verbalizer_payload_is_core_only_with_no_synthetic_examples(self):
@@ -354,7 +362,8 @@ class PackageResources(unittest.TestCase):
                 "from spo_legal.translation.direct.prompts import compile_translator",
                 "from spo_legal.reconstruction.prompts import compile_verbalizer",
                 "from spo_legal.correction.prompts import compile_reference_correction",
-                "packet = {'passages': [{'id': 'p', 'text': 'test'}]}",
+                "packet = {'passages': [{'id': 'p', 'text': 'test'}], 'analyses': "
+                "[{'id': 'a1', 'articles': [], 'charge': None, 'passage_ids': ['p'], 'elements': []}]}",
                 "core = {'objects': {}, 'statements': [], 'groups': []}",
                 "p = compile_translator(packet)",
                 "v = compile_verbalizer(core)",
@@ -371,7 +380,7 @@ class PackageResources(unittest.TestCase):
             timeout=30,
         )
         self.assertEqual(smoke.returncode, 0, smoke.stdout + smoke.stderr)
-        self.assertEqual(smoke.stdout.strip(), "0.10 0.5 2 0.7")
+        self.assertEqual(smoke.stdout.strip(), "0.12 0.11 4 0.8")
 
     @unittest.skipUnless(
         importlib.util.find_spec("setuptools")
@@ -417,10 +426,13 @@ class PackageResources(unittest.TestCase):
             (wheel,) = wheels.glob("*.whl")
             with zipfile.ZipFile(wheel) as archive:
                 for resource_path in (
-                    "spo_legal/translation/direct/prompt_templates/translator.md",
+                    "spo_legal/translation/direct/prompt_templates/instructions.md",
+                    "spo_legal/translation/direct/prompt_templates/response_trees.md",
+                    "spo_legal/translation/direct/prompt_templates/response_sr.md",
                     "spo_legal/reconstruction/prompt_templates/verbalizer.md",
                     "spo_legal/correction/prompt_templates/reference_correction.md",
-                    "spo_legal/translation/direct/prompt_templates/examples.json",
+                    "spo_legal/translation/direct/prompt_templates/examples_sr.json",
+                    "spo_legal/translation/direct/prompt_templates/examples_trees.json",
                 ):
                     self.assertIn(resource_path, archive.namelist())
             self.assert_resource_import(wheel, root)
