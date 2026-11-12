@@ -220,11 +220,12 @@ def _run_downstream(
     """Reconstruct from SR alone; only the judge receives the original text."""
     if not translation_only:
         if judge_configuration is not None:
-            from spo_legal.execution.runners.evaluation import judge_pair, original_source_text
+            from spo_legal.execution.runners.evaluation import judge_pair
+            from spo_legal.evaluation.inputs import source_elements
 
             # Validate the original selection before spending on reconstruction.
             # Only the judge receives this text; reconstruct() receives the SR alone.
-            evaluation_source = original_source_text(packet)
+            evaluation_source = source_elements(packet, representation)
         reconstruction = reconstruct(representation, recorder=recorder, calls=calls)
         if judge_configuration is not None:
             judge_pair(evaluation_source, reconstruction,

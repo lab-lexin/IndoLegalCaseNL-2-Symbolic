@@ -27,25 +27,48 @@ def text_hash(text: str) -> str:
 
 
 def original_source_text(packet: dict) -> str:
-    """Render only original target passages, in order; do not inject context."""
-    return "\n\n".join(p["text"] for p in translator_input(packet)["passages"])
+    """Join original selected reasoning verbatim, without injecting scope metadata."""
+    passages = translator_input(packet)["passages"]
+    return "\n\n".join(item["text"] for item in passages)
 
 
-def judge_pair(source_text: str, candidate_text: str, *, judge: JudgeConfiguration,
-               recorder: RunRecorder) -> dict:
-    """Use a dedicated runtime with the same recorder as standalone or inline execution."""
+def judge_pair(source: list[dict], candidate_text: str | None = None, *,
+               judge: JudgeConfiguration, recorder: RunRecorder) -> dict:
+    """Judge explicit element pairs, or align a newly saved reconstruction sidecar."""
+    from spo_legal.evaluation.inputs import align_reconstruction, validate_pairs
+    from spo_legal.representation.schema import read_json
+
+    if candidate_text is not None:
+        reconstruction = read_json(recorder.directory / "05_final/reconstruction.json")
+        rendered = "\n\n".join("\n".join(unit["text"] for unit in block["sentences"])
+                               for block in reconstruction["blocks"])
+        if rendered != candidate_text:
+            raise InputError("evaluation_candidate_sidecar_mismatch")
+        pairs = align_reconstruction(source, reconstruction)
+    else:
+        pairs = validate_pairs(source)
     started = monotonic()
     recorder.metadata["evaluation_protocol"] = judge.record
     recorder.metadata["evaluation_inputs"] = {
-        "source_sha256": text_hash(source_text), "candidate_sha256": text_hash(candidate_text),
+        "source_sha256": text_hash(json.dumps(
+            [{"element_id": pair["element_id"], "source_passages": pair["source_passages"]} for pair in pairs],
+            ensure_ascii=False, sort_keys=True,
+        )),
+        "candidate_sha256": text_hash(json.dumps(
+            [{"element_id": pair["element_id"], "candidate_sentences": pair["candidate_sentences"]} for pair in pairs],
+            ensure_ascii=False, sort_keys=True,
+        )),
     }
     calls = RecordedCalls(recorder, judge.runtime, **judge.call_options)
     try:
-        return evaluate_reconstruction(source_text=source_text, candidate_text=candidate_text,
-                                       recorder=recorder, calls=calls,
-                                       expected_template_sha256=judge.record["template_sha256"])
+        return evaluate_reconstruction(
+            pairs=pairs, recorder=recorder, calls=calls,
+            style=judge.record.get("style", "binary"),
+            expected_template_sha256=judge.record["template_sha256"],
+        )
     except (Exception, KeyboardInterrupt):
         recorder.metadata["evaluation"] = {
+            **recorder.metadata.get("evaluation", {}),
             "status": "failed", "method": "reconstruction",
             "elapsed_seconds": round(monotonic() - started, 3),
         }
@@ -56,8 +79,8 @@ def judge_pair(source_text: str, candidate_text: str, *, judge: JudgeConfigurati
 def evaluation_row(identifier: str, run: dict, *, run_path: str) -> dict:
     """Keep missing dependencies and technical failures outside semantic verdict counts."""
     value = run.get("evaluation", {"status": "skipped", "reason": "candidate_unavailable"})
-    usage = summarize_usage({EVALUATION_STAGE: run["stages"][EVALUATION_STAGE]}
-                            if EVALUATION_STAGE in run.get("stages", {}) else {})
+    usage = summarize_usage({name: value for name, value in run.get("stages", {}).items()
+                             if name.startswith(EVALUATION_STAGE)})
     return {"evaluation_id": identifier, **value, "run_path": run_path,
             "protocol_sha256": run.get("evaluation_protocol", {}).get("protocol_sha256"),
             **run.get("evaluation_inputs", {}), "usage": usage,
@@ -118,7 +141,7 @@ def execute_evaluation_experiment(
     for item in manifest["entries"]:
         item = require_fields(
             item,
-            required={"evaluation_id", "source_file", "candidate_file"},
+            required={"evaluation_id", "pair_file"},
             optional={"origin_run"},
         )
         key = item["evaluation_id"]
@@ -128,7 +151,7 @@ def execute_evaluation_experiment(
             raise InputError("invalid_or_duplicate_evaluation_id")
         seen.add(key)
         prepared.append((
-            item, project_path(item["source_file"], root), project_path(item["candidate_file"], root)
+            item, project_path(item["pair_file"], root)
         ))
     from spo_legal.storage import preflight_storage, storage_path
 
@@ -144,7 +167,7 @@ def execute_evaluation_experiment(
         "execution": {"stop_on_failure": stop, "concurrency": 1},
         "evaluation": judge.record,
     })
-    rows = [{"evaluation_id": item["evaluation_id"], "status": "not_run"} for item, _, _ in prepared]
+    rows = [{"evaluation_id": item["evaluation_id"], "status": "not_run"} for item, _ in prepared]
 
     def save(status):
         aggregate = save_evaluation_reports(output, rows, protocol=judge.record)
@@ -153,7 +176,7 @@ def execute_evaluation_experiment(
                    "elapsed_seconds": round(monotonic() - started, 3)})
 
     save("running")
-    for index, (item, source_path, candidate_path) in enumerate(prepared):
+    for index, (item, pair_path) in enumerate(prepared):
         run_id = uuid4().hex[:8]
         directory = output / "cases" / f"c{index + 1:04d}" / run_id
         directory.mkdir(parents=True, exist_ok=False)
@@ -170,15 +193,18 @@ def execute_evaluation_experiment(
             progress({"event": "evaluation_started", "evaluation_id": item["evaluation_id"]})
         interrupted = False
         try:
-            source_raw, candidate_raw = source_path.read_bytes(), candidate_path.read_bytes()
-            for name, content in (("source.txt", source_raw), ("candidate.txt", candidate_raw)):
-                recorder.artifact("input", name).write_bytes(content)
+            from spo_legal.evaluation.inputs import validate_pairs
+
+            pair_raw = pair_path.read_bytes()
+            recorder.artifact("input", "element_pairs.json").write_bytes(pair_raw)
+            pair_document = json.loads(pair_raw.decode("utf-8-sig"), object_pairs_hook=unique_fields)
+            if not isinstance(pair_document, dict) or set(pair_document) != {"elements"}:
+                raise InputError("element_pair_file_required")
+            pairs = validate_pairs(pair_document["elements"])
             metadata["input_files"] = {
-                "source": {"path": str(source_path), "sha256": hashlib.sha256(source_raw).hexdigest()},
-                "candidate": {"path": str(candidate_path), "sha256": hashlib.sha256(candidate_raw).hexdigest()},
+                "element_pairs": {"path": str(pair_path), "sha256": hashlib.sha256(pair_raw).hexdigest()},
             }
-            judge_pair(source_raw.decode("utf-8-sig"), candidate_raw.decode("utf-8-sig"),
-                       judge=judge, recorder=recorder)
+            judge_pair(pairs, judge=judge, recorder=recorder)
             metadata["status"] = "completed"
         except (
             InputError, CompletionFailure, OSError, UnicodeError,

@@ -32,6 +32,9 @@ def stage_directory(stage: str, *, layout_version: int = ARTIFACT_LAYOUT_VERSION
     }
     if stage in fixed:
         return fixed[stage]
+    element_judge = re.fullmatch(r"evaluation_reconstruction_([0-9]{4,})", stage)
+    if element_judge:
+        return fixed["evaluation_reconstruction"] + "/elements/" + element_judge.group(1)
     match = re.fullmatch(r"reference_correction(?:_([1-9][0-9]*))?", stage)
     if match:
         attempt = int(match.group(1) or 1)

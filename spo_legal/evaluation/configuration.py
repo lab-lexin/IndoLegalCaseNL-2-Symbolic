@@ -13,11 +13,14 @@ from spo_legal.models.contracts import (
 )
 from spo_legal.models.generation import read_generation_controls
 from spo_legal.models.runtime import MODEL_PROVIDERS, create_judge_runtime
-from spo_legal.models.adapters.gemini.settings import validate_controls as gemini_controls
-from spo_legal.models.adapters.openrouter.settings import validate_controls as openrouter_controls
-from spo_legal.evaluation.prompts import RECONSTRUCTION_JUDGE_PROMPT_VERSION
-from spo_legal.evaluation.schema import JUDGMENT_SCHEMA
-from spo_legal.prompts.common import load_template
+from spo_legal.models.adapters.gemini.settings import (
+    validate_controls as gemini_controls,
+)
+from spo_legal.models.adapters.openrouter.settings import (
+    validate_controls as openrouter_controls,
+)
+from spo_legal.evaluation.prompts import RECONSTRUCTION_JUDGE_PROMPT_VERSION, judge_instructions
+from spo_legal.evaluation.contracts import JUDGE_STYLES, VALIDATION_VERSION, response_schema
 
 
 @dataclass(frozen=True)
@@ -31,8 +34,9 @@ def resolve_judge(value: dict, *, root: Path, env_file: Path | None) -> JudgeCon
     """Preflight a judge without prompting, reading keys, or contacting a model."""
     from spo_legal.config_values import require_fields, project_path, choose, fingerprint
 
-    value = require_fields(value, required={"method", "model"}, optional=set())
+    value = require_fields(value, required={"method", "model"}, optional={"style"})
     choose(value["method"], ("reconstruction",))
+    style = choose(value.get("style", "binary"), JUDGE_STYLES)
     model = require_fields(value["model"], required={"provider"}, optional={
         "name", "connection_config", "generation_config", "temperature",
         "max_output_tokens", "request_timeout_seconds",
@@ -65,18 +69,21 @@ def resolve_judge(value: dict, *, root: Path, env_file: Path | None) -> JudgeCon
         caps = policy["capabilities"]
         if "schema" not in caps["output_modes"] or controls.keys() - set(caps["generation_controls"]):
             raise InputError("unsupported_judge_controls")
-    _, template_hash = load_template("spo_legal.evaluation", "reconstruction_judge.md")
+    _, template_hash = judge_instructions(style)
     record = {
         "method": "reconstruction", "prompt_version": RECONSTRUCTION_JUDGE_PROMPT_VERSION,
+        "assessment_scope": "element_only", "assessment_mode": "defect_detection",
+        "style": style, "input_contract": "element_passages_sentences_v1",
         "template_sha256": template_hash, "provider": provider,
         "model": name or runtime.requested_models["judge"],
-        "validation_version": "0.1",
+        "validation_version": VALIDATION_VERSION,
         "response_schema_sha256": hashlib.sha256(
-            json.dumps(JUDGMENT_SCHEMA, sort_keys=True).encode("utf-8")
+            json.dumps(response_schema(style), sort_keys=True).encode("utf-8")
         ).hexdigest(),
         "connection": fingerprint(connection) if connection else None,
         "generation_profile": fingerprint(generation) if generation else None,
-        "request_policy": policy, "temperature": temperature,
+        "request_policy": policy,
+        "temperature": temperature if policy.get("send_temperature", True) else None,
         "max_output_tokens": allowance, "generation_controls": controls,
     }
     record["protocol_sha256"] = hashlib.sha256(

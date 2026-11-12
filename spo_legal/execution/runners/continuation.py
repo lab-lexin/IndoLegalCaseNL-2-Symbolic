@@ -18,8 +18,8 @@ from spo_legal.models.calls import RecordedCalls
 from spo_legal.execution.runners.evaluation import (
     evaluation_row,
     judge_pair,
-    original_source_text,
 )
+from spo_legal.evaluation.inputs import source_elements
 from spo_legal.artifacts.layout import stage_directory
 from spo_legal.artifacts.recorder import RunRecorder, write_json
 from spo_legal.execution.reports.usage import combine_usage, summarize_usage
@@ -106,7 +106,7 @@ def _continue_locked(
         if (directory / "05_final/reconstruction.txt").exists():
             raise InputError("continuation_reconstruction_exists")
         core = semantic_core(read_json(paths["representation_file"]))
-        source = original_source_text(read_json(paths["packet_file"])) if judge else None
+        source = source_elements(read_json(paths["packet_file"]), core) if judge else None
         prepared.append((key, recorder, core, source))
     if judge and any((output / name).exists() for name in (
         "evaluation_summary.json", "evaluation_records.json", "evaluation_cases.csv",

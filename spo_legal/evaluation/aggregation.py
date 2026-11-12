@@ -23,6 +23,9 @@ def aggregate_evaluations(rows: list[dict]) -> dict:
     statuses = {name: 0 for name in ("completed", "failed", "skipped", "not_run", "running")}
     counts = {name: {v: 0 for v in ("pass", "fail", "uncertain")}
               for name in ("completeness", "support", "overall")}
+    if any(row.get("style") in {"partial", "granular"} for row in rows):
+        for values in counts.values():
+            values["partial"] = 0
     usages = []
     for row in rows:
         status = row["status"]
@@ -45,11 +48,42 @@ def aggregate_evaluations(rows: list[dict]) -> dict:
                 "rate": numerator / denominator if denominator else None}
 
     valid = statuses["completed"]
+    element_rows = [element for row in rows for element in row.get("elements", [])]
+    if any(not isinstance(item.get("status"), str) or item["status"] not in statuses for item in element_rows):
+        raise InputError("invalid_element_evaluation_status")
+    element_counts = {dimension: {value: 0 for value in ("pass", "partial", "fail", "uncertain")}
+                      for dimension in ("completeness", "support", "overall")}
+    element_statuses = {name: sum(item["status"] == name for item in element_rows) for name in statuses}
+    granular_units = {}
+    for side in ("source", "candidate"):
+        totals = {value: 0 for value in ("pass", "partial", "fail", "uncertain", "not_applicable")}
+        for element in element_rows:
+            summary = element.get("unit_summary", {}).get(side)
+            if summary:
+                for value in totals:
+                    totals[value] += summary["counts"][value]
+        assessed = sum(totals.values()) - totals["not_applicable"]
+        granular_units[side] = {
+            "available": any("unit_summary" in item for item in element_rows),
+            "counts": totals, "assessed_substantive_units": assessed,
+            "planned_units": sum(item.get(side + "_unit_count", 0) for item in element_rows),
+            "fully_preserved_or_supported_rate": rate(totals["pass"], assessed),
+            "partial_weight": None,
+        }
+    for element in element_rows:
+        if element["status"] == "completed":
+            for dimension in element_counts:
+                element_counts[dimension][element[dimension]] += 1
     return {
         "selected": len(rows), "execution_counts": statuses, "verdict_counts": counts,
         "coverage": rate(valid, len(rows)),
         "pass_rates": {name: rate(values["pass"], valid) for name, values in counts.items()},
         "uncertain_rates": {name: rate(values["uncertain"], valid) for name, values in counts.items()},
+        "partial_rates": {name: rate(values.get("partial", 0), valid) for name, values in counts.items()},
+        "elements": {"execution_counts": element_statuses, "verdict_counts": element_counts,
+                     "pass_rates": {key: rate(values["pass"], element_statuses["completed"])
+                                    for key, values in element_counts.items()}},
+        "granular_units": granular_units,
         "selected_input_acceptance": rate(counts["overall"]["pass"], len(rows)),
         "usage": combine_usage(usages),
         "interpretation_verified": False,
@@ -58,25 +92,39 @@ def aggregate_evaluations(rows: list[dict]) -> dict:
 
 def save_evaluation_reports(directory: Path, rows: list[dict], *, protocol: dict) -> dict:
     """Regenerate reports from ordered case rows within one frozen protocol."""
-    if any(row["status"] == "completed"
+    if any((row["status"] == "completed" or any(
+               item.get("status") == "completed" for item in row.get("elements", [])
+           ))
            and row.get("protocol_sha256") != protocol["protocol_sha256"] for row in rows):
         raise InputError("mixed_evaluation_protocols")
+    if any(row.get("style") is not None and row["style"] != protocol.get("style", "binary") for row in rows):
+        raise InputError("mixed_evaluation_styles")
     summary = {"protocol": protocol, **aggregate_evaluations(rows)}
     write_json(directory / "evaluation_records.json", {"protocol": protocol, "cases": rows})
     write_json(directory / "evaluation_summary.json", summary)
-    fields = ["evaluation_id", "status", "completeness", "support", "overall",
+    element_table = [
+        {"evaluation_id": row["evaluation_id"], "style": row.get("style"), **element}
+        for row in rows for element in row.get("elements", [])
+    ]
+    fields = ["evaluation_id", "status", "style", "completeness", "support", "overall",
               "failure_category", "run_path", "source_sha256", "candidate_sha256", "protocol_sha256"]
-    output = io.StringIO(newline="")
-    writer = csv.DictWriter(output, fieldnames=fields, extrasaction="ignore")
-    writer.writeheader()
-    writer.writerows(rows)
-    path = directory / "evaluation_cases.csv"
-    temporary = path.with_name(path.name + "." + uuid4().hex + ".tmp")
-    try:
-        temporary.write_text(output.getvalue(), encoding="utf-8", newline="")
-        os.replace(temporary, path)
-    finally:
-        temporary.unlink(missing_ok=True)
+    tables = [
+        ("evaluation_cases.csv", fields, rows),
+        ("evaluation_elements.csv", ["evaluation_id", "element_id", "style", "status",
+          "completeness", "support", "overall", "source_unit_count", "candidate_unit_count", "judgment"], element_table),
+    ]
+    for filename, columns, records in tables:
+        output = io.StringIO(newline="")
+        writer = csv.DictWriter(output, fieldnames=columns, extrasaction="ignore")
+        writer.writeheader()
+        writer.writerows(records)
+        path = directory / filename
+        temporary = path.with_name(path.name + "." + uuid4().hex + ".tmp")
+        try:
+            temporary.write_text(output.getvalue(), encoding="utf-8", newline="")
+            os.replace(temporary, path)
+        finally:
+            temporary.unlink(missing_ok=True)
     return summary
 
 

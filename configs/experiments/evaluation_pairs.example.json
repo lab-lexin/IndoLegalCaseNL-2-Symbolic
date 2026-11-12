@@ -1,10 +1,8 @@
 {
   "entries": [
     {
-      "evaluation_id": "case_001",
-      "source_file": "path/to/original_selected_reasoning.txt",
-      "candidate_file": "path/to/saved_reconstruction.txt",
-      "origin_run": "optional originating experiment/run identifier"
+      "evaluation_id": "fictional_purpose_example",
+      "pair_file": "configs/experiments/element_pairs.example.json"
     }
   ]
 }
