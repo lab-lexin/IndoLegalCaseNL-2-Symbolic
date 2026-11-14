@@ -35,7 +35,8 @@ namespaces = false
 "spo_legal.translation.staged" = ["prompt_templates/*.md", "prompt_templates/*.json"]
 "spo_legal.correction" = ["prompt_templates/*.md"]
 "spo_legal.reconstruction" = ["prompt_templates/*.md"]
-"spo_legal.evaluation" = ["prompt_templates/*.md"]
+"spo_legal.evaluation.llm" = ["prompt_templates/*.md"]
+"spo_legal.evaluation.jev" = ["prompt_templates/*.md", "prompt_templates/*.json"]
 
 [tool.ruff]
 target-version = "py310"

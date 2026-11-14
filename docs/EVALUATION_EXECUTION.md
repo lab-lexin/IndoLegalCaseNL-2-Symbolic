@@ -2,17 +2,23 @@
 
 ## Current boundary
 
-Every judge style compares ONE element at a time. Its entire source context is that
-element's exact original passages, and its entire candidate context is that element's
-reconstructed sentences. No other element, original full judgment, SR or external
-knowledge is sent to that judge call.
+Every judge style uses ONE call per case. The full selected source reasoning and
+full reconstruction are sent together, organized as ordered element pairs. ONE
+response contains the separate results for every element. Evaluation and evidence
+stay within each matching element. The full judgment outside the selected reasoning,
+SR and external knowledge are not judge inputs.
 
 Verbalizer v0.12 produces element-owned sentence lists in one source-free call.
-Judge v0.4 supports binary, partial and granular styles. This increment has source
+Judge v0.6 supports binary, partial and granular styles. This increment has source
 inspection only: no tests, compilation, fixture/prompt execution, model/server calls
 or commits. These changes have not established evaluator reliability.
 
 ## Select a style
+
+The backend is selected independently from the comparison method. Omitted
+`evaluation.backend` defaults to `llm`, preserving existing configuration behavior.
+The `llm` backend supports all three styles below; `jev` initially supports granular
+only. Both receive exactly the same prepared source/reconstruction pair contract.
 
 Add style inside the existing evaluation object; binary is the default:
 
@@ -26,7 +32,7 @@ Add style inside the existing evaluation object; binary is the default:
       "name": "anthropic/claude-haiku-5.5",
       "connection_config": "configs/connections/openrouter_anthropic.json",
       "generation_config": "configs/generation/openrouter_none_reasoning.json",
-      "max_output_tokens": 16384,
+      "max_output_tokens": 32768,
       "request_timeout_seconds": 600
     }
   }
@@ -44,7 +50,15 @@ experiment/protocol; do not pool its scores with another style or earlier rubric
 
 All three receive the SAME passage/sentence inventories. Binary/partial do not
 return local assessment arrays. Granular must assess every supplied unit once and
-in order. One judge call per element, not one call per line/sentence.
+in order. One judge call per case, not per element, passage or sentence. The model
+returns {"elements": [<element result>, ...]} in the supplied element order. Code
+checks the full inventory and the required verdict/reason fields.
+
+Granular element results contain only element_id, source_assessments and
+candidate_assessments. Each assessment has exactly id, verdict and reason. Missing
+meaning, unsupported content and unresolved interpretations are explained directly
+in that unit's reason. Binary/partial results contain element_id, completeness,
+support and reasons. No style returns a separate findings or uncertainties list.
 
 Incompleteness starts from each source passage and searches all candidate sentences
 in that element. Support starts from a candidate sentence and searches all original
@@ -167,24 +181,80 @@ Error-bearing translation candidates remain unreconstructed and unjudged.
 operation reconstruct retains its separate-output behavior and optional target_run
 continuation. A continuation still requires a terminal translation-only case and
 refuses existing downstream artifacts; it is not a retry or migration of old judged
-cases. Original packets/SRs/translation evidence remain unchanged. Each new element
-call has its own recorded stage, so usage/failures cannot overwrite another element.
+cases. Original packets/SRs/translation evidence remain unchanged. The one document
+call has its own recorded stage; element files are extracted reports, not calls.
 
-## Evidence and response validation
+## Jev through OpenRouter Decisions
 
-The shared rubric and style contract live in evaluation/prompt_templates/element_*.md.
-Every finding has affects, source_ids, candidate_ids, source_evidence,
-candidate_evidence and explanation. References must identify units inside this
-element. Quotes must occur in the CITED units, not merely somewhere in the case.
-Exact matching is preferred; NFC/case/whitespace-only matches remain audited.
+Jev uses the Decisions API rather than chat completions:
 
-Incompleteness findings need source anchors; unsupported-content findings need
-candidate anchors. Every granular partial/fail needs a matching finding, uncertain
-needs a matching uncertainty, and pass/not_applicable cannot contradict such entries.
-The complete local ID lists are checked against input inventories. Pure organizational
-units can be not_applicable; a heading mixed with reasoning cannot be excluded.
+```json
+{
+  "evaluation": {
+    "method": "reconstruction",
+    "backend": "jev",
+    "style": "granular",
+    "model": {
+      "provider": "openrouter",
+      "name": "typesafe/jev-1.14",
+      "connection_config": "configs/connections/openrouter_jev.json",
+      "request_timeout_seconds": 600
+    }
+  }
+}
+```
 
-This rejects structural/anchoring inconsistencies, not semantic misinterpretations
+`jev/questions.py` creates a Choice for each existing source passage and candidate
+sentence. Every question explicitly names its target element/unit and compares it
+against all opposite-side units in that element. All questions share the full case
+state in ONE request. The editable rubric and source/candidate option definitions
+live in `evaluation/jev/prompt_templates/`. No additional decomposition is generated.
+
+Jev returns choices, full probability distributions and confidence. Code restores
+unit ownership from question_mapping.json, validates complete answer coverage,
+finite probabilities summing to one within rounding tolerance, allowed choices,
+highest-probability selection and confidence bounds. Reasons are null because the
+model cannot generate them. It does not use LLM's required-reason validator.
+Confidence is recorded only: no threshold, numerical partial credit, automatic
+relabeling or fallback judge. This does not establish semantic correctness.
+
+`openrouter_jev.json` uses the same OPENROUTER_API_KEY environment reference, a
+separate /api/alpha base URL, TypeSafe-only routing, a documented snapshot alias
+and one attempt. Timeout/uncertain network termination is never automatically
+resubmitted. Native responses and available usage survive interpretation failure.
+The code has source inspection only; no live call, tests or compilation ran.
+
+The prepared profile reuses the four completed reconstructions from the v0.6 pilot:
+
+```powershell
+python -B -X utf8 scripts/run_experiment.py --config configs/experiments/evaluation_jev_saved4_20261113.json --env-file .env.local
+```
+
+This command is for a future explicitly authorized run, not an executed result.
+It makes four judge requests with 46, 165, 67 and 56 questions, respectively; no
+translation or verbalization is repeated. The earlier marker-blocked case is
+excluded without changing that retained run. Output will be under
+`runs/development/jev_granular_saved4_20261113/`. A rerun needs a fresh experiment ID.
+
+Reference interfaces: [OpenRouter Jev guide](https://openrouter.ai/docs/guides/community/jev),
+[Decisions API](https://openrouter.ai/docs/api/api-reference/alphadecisions/submit-a-decisions-request),
+[Choice semantics](https://docs.typesafe.ai/primitives/choice).
+
+## LLM reasons and response validation
+
+The LLM rubric and style contract live in evaluation/llm/prompt_templates/element_*.md.
+Every unit record has its verdict and explanation together. For partial, the reason
+identifies what is retained/supported and what is missing/unsupported. For uncertain,
+it explains the unresolved interpretation. For pass, it briefly states what matches.
+Unit IDs can be mentioned in reasons for inspection; there is no second evidence list.
+
+Code checks JSON fields, allowed verdicts, nonempty reasons and the complete ordered
+element/unit inventories. It no longer requires partial/fail/uncertain to be repeated
+in separate findings/uncertainties or validates quotations against duplicated lists.
+Pure organizational units can be not_applicable; a heading mixed with reasoning
+cannot be excluded under the rubric, though code cannot verify that interpretation.
+
+This rejects structural inconsistencies, not semantic misinterpretations
 such as an explanation falsely claiming two phones became one. Calibration examples
 and whole-element equivalence instructions address that failure, but reliability
 must still be evaluated empirically. No semantic correction/reviewer call is added.
@@ -201,14 +271,14 @@ case/
     input.json, system.txt, user.txt, request.json, response.txt, metadata.json
     output.json, validation.json, preservation.json
   04_evaluation/reconstruction/
-    input.json                        all planned scoped pairs, for inspection
-    elements.json                     completed/failed/not-run element status
+    input.json                        all ordered element pairs in the ONE request
+    system.txt, user.txt, prompt.txt
+    request.json, response.txt, metadata.json, transport/
+    validation.json                   fields, verdicts, reasons and ID inventories
+    elements.json                     element status/counts
     judgment.json                     completed case rollup
     elements/0001/
-      input.json                      ONLY this element's pair
-      system.txt, user.txt, prompt.txt
-      request.json, response.txt, metadata.json, transport/
-      validation.json, judgment.json
+      judgment.json                   code-extracted result; no separate call
     elements/0002/ ...
   05_final/
     representation.json              unchanged accepted SR
@@ -216,9 +286,10 @@ case/
     reconstruction.txt               readable reasoning only
 ```
 
-Each element call retains raw output even on failure. A failed element stops later
-elements in that case; their not_run entries remain visible. Batch stop_on_failure
-still controls other cases. All completed calls/attempts, including failed elements,
+The one case call retains raw output even on failure. A malformed, truncated,
+incomplete or reordered document response fails evaluation; code does not silently
+accept a subset of element judgments. A semantic fail is still a completed assessment.
+Batch stop_on_failure controls other cases. All calls/attempts, including failures,
 contribute to usage. Uncertain request termination still stops continuation dispatch.
 
 Batch reports:
@@ -227,6 +298,17 @@ Batch reports:
   granular unit counts and full-unit rates.
 - evaluation_cases.csv is the case table.
 - evaluation_elements.csv is the element table.
+
+Case/element CSVs identify the backend. Protocol hashes prevent silently combining
+backends or rubrics. Provider-reported fees are retained as reported_cost_usd with
+cost_reporting_complete, and summarized under cost. Missing fees are not estimated;
+retry costs without complete reporting remain marked incomplete. Raw usage and
+timing metadata remain available even when evaluation validation fails.
+
+For Jev, the same evaluation directory additionally contains questions.json,
+question_mapping.json, rubric.txt and native response.json, plus transport attempts.
+The normalized per-element judgments contain null reasons and returned probability/
+confidence fields. There are no system/user chat prompts for this backend.
 
 For binary case rollup, any failed element fails that direction; otherwise uncertainty
 prevents pass. For partial/granular rollup, all pass -> pass, all fail -> fail, a known
@@ -242,8 +324,8 @@ An empty or entirely organizational side has no substantive unit rate (null), no
 100%. Its no-defect-detected direction can pass; an empty candidate against actual
 source reasoning still fails completeness through the source assessments.
 
-Earlier completed elements remain inspectable even if the case later fails.
-Case completion rates and conditional unit rates therefore have different denominators.
+Case completion rates and conditional unit rates have different denominators.
+Valid element reports already persisted remain inspectable if later artifact writing fails.
 Never hide failed/not-run cases or claim that a full-unit rate proves equivalence.
 
 Reaggregation reads retained records without calling a model:
@@ -265,4 +347,6 @@ Evaluation of Factual Precision in Long Form Text Generation*, EMNLP,
 inside a sentence. This implementation does not reproduce either metric: source
 passages replace summary key-fact selection, every explicit meaning remains relevant,
 and no externally retrieved factual truth is used. The earlier v0.3 reports contain
-false failures; historical findings stay unchanged. This revision is unrun.
+false failures; historical findings stay unchanged. The v0.5 five-output pilot
+had four judge-response rejections and one earlier unknown-marker rejection.
+This simpler v0.6 response contract is unrun; it does not establish judge reliability.

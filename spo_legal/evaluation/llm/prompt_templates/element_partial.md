@@ -1,8 +1,10 @@
 # Whole-element judgment allowing partial preservation/support
 
-Return exactly element_id, completeness, support, reasons, findings, uncertainties.
+For EACH entry of the outer elements array, return exactly element_id, completeness,
+support and reasons.
 Copy element_id unchanged. reasons has exactly completeness and support, with short
-Indonesian explanations grounded in the final findings.
+Indonesian explanations of the respective verdicts. No separate findings,
+uncertainties or evidence lists.
 
 Completeness:
 - pass: no explicit source meaning was found missing/changed.
@@ -21,12 +23,20 @@ Support:
 
 Partial means a demonstrated mixture, not uncertainty, a small mistake, low confidence
 or exactly half the meaning. Explain both what survives/is supported and the specific
-defect. Every partial/fail needs an anchored finding; uncertain needs an anchored
-uncertainty. A pass must not have a definite finding or unresolved uncertainty in that
-dimension. No numerical weight is assigned to partial. Do not return unit assessments.
+defect directly in that dimension's reason. For uncertain, explain the unresolved
+interpretation there. The verdict and its reason must agree. No numerical weight
+is assigned to partial. Do not return unit assessments.
 
-For the shared carrying/claimed-handover example with element_id u1:
+Example of ONE element entry inside the required outer elements array:
 
 ```json
-{"element_id":"u1","completeness":"partial","support":"partial","reasons":{"completeness":"Membawa kamera dipertahankan, tetapi lingkup tujuan penyerahan berubah.","support":"Membawa kamera didukung; penyerahan yang dinyatakan terjadi tidak didukung."},"findings":[{"affects":["completeness","support"],"source_ids":["p1"],"candidate_ids":["r0001"],"source_evidence":["untuk diserahkan kepada rani"],"candidate_evidence":["dan menyerahkannya kepada Rani"],"explanation":"Terdapat makna yang bertahan sekaligus perubahan tujuan menjadi tindakan yang terjadi."}],"uncertainties":[]}
+{
+  "element_id": "u1",
+  "completeness": "partial",
+  "support": "partial",
+  "reasons": {
+    "completeness": "Membawa kamera pada p1 dipertahankan di r0001, tetapi lingkup tujuan penyerahan berubah.",
+    "support": "Membawa kamera pada r0001 didukung p1; penyerahan yang dinyatakan sudah terjadi tidak didukung."
+  }
+}
 ```

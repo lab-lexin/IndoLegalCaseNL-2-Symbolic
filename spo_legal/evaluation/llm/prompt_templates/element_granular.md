@@ -1,7 +1,8 @@
 # Passage/sentence assessment inside this element
 
-Return exactly element_id, source_assessments, candidate_assessments, findings and
-uncertainties. Copy element_id unchanged. Do not assign whole-element verdicts or
+For EACH entry of the outer elements array, return exactly element_id,
+source_assessments and candidate_assessments.
+Copy element_id unchanged. Do not assign whole-element verdicts or
 scores: code derives those from your local assessments.
 
 source_assessments must contain exactly one entry for EVERY source passage ID in
@@ -28,15 +29,36 @@ each unit. The two-phones calibration example passes even when items are distrib
 across sentences. The carrying/claimed-handover example is partial in both directions.
 Do not let a supported subclaim excuse another unsupported subclaim in the sentence.
 
-Every partial/fail needs a finding anchored to that passage/sentence ID and its
-affected dimension. Every uncertain assessment needs an anchored uncertainty.
-An assessment cannot pass/be not_applicable while findings flag that same unit/direction.
-Use a short reason per unit; report substantive details in the anchored findings.
+Each assessment has only id, verdict and reason. Put the specific omission,
+unsupported assertion or unresolved interpretation directly in that unit's reason.
+For partial, explain both what survives/is supported and what does not. No separate
+findings, uncertainties, evidence lists or duplicated explanations.
 Empty candidate_sentences means candidate_assessments: []; evaluate source losses.
 Do not drop inconvenient units, use outside elements, or give uncertainty half credit.
 
-For the shared carrying/claimed-handover example with element_id u1:
+Example of ONE element entry inside the required outer elements array:
 
 ```json
-{"element_id":"u1","source_assessments":[{"id":"p1","verdict":"partial","reason":"Membawa dipertahankan, tetapi tujuan penyerahan berubah."}],"candidate_assessments":[{"id":"r0001","verdict":"partial","reason":"Membawa didukung, tetapi penyerahan yang dinyatakan terjadi tidak didukung."}],"findings":[{"affects":["completeness","support"],"source_ids":["p1"],"candidate_ids":["r0001"],"source_evidence":["untuk diserahkan kepada rani"],"candidate_evidence":["dan menyerahkannya kepada Rani"],"explanation":"Kedua unit memiliki bagian yang sejalan dan perubahan lingkup penyerahan."}],"uncertainties":[]}
+{
+  "element_id": "u1",
+  "source_assessments": [
+    {
+      "id": "p1",
+      "verdict": "partial",
+      "reason": "Membawa kamera dipertahankan pada r0001, tetapi tujuan penyerahan berubah menjadi tindakan yang sudah terjadi."
+    }
+  ],
+  "candidate_assessments": [
+    {
+      "id": "r0001",
+      "verdict": "partial",
+      "reason": "Membawa kamera didukung p1, tetapi penyerahan yang dinyatakan sudah terjadi tidak didukung."
+    }
+  ]
+}
 ```
+
+For source p1 "terdakwa membuang plat nomor di bawah pohon pisang" and candidate
+r0001 "Terdakwa membuang plat nomor di bawah pohon pisang.", both assessments pass.
+The reasons can simply say "Pembuangan plat dan lokasinya dipertahankan pada r0001"
+and "Pembuangan plat dan lokasinya didukung p1". Matching content needs no defect entry.

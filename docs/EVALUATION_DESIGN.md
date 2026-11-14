@@ -1,16 +1,28 @@
 # Semantic evaluation design: judicial NL to SR
 
-## Current element-scoped implementation, 12 November 2026
+## Current element-scoped implementation, 13 November 2026
 
-Active judge v0.4 supports binary, whole-element partial and granular passage/sentence
-styles. Each call receives one element's source/candidate units only; no evidence
-comes from other elements. Verbalizer v0.12 saves element-owned sentence records plus
+Evaluation has independent llm and jev backends. The default llm keeps the v0.6
+rubric described here. Jev asks one Choice per source passage/candidate sentence,
+all sharing the case in one OpenRouter Decisions call. It returns probabilities
+and confidence without written reasons. Both use the same input boundaries and
+deterministic rollups; neither uses confidence thresholds or automatic escalation.
+The Jev implementation/profile is unrun. See the execution guide for configuration.
+
+Active judge v0.6 supports binary, whole-element partial and granular passage/sentence
+styles. ONE call receives the full selected reasoning/reconstruction organized by
+element. ONE response returns all element judgments; evidence for an element must
+come from its matching source/candidate units. Verbalizer v0.12 saves element-owned sentence records plus
 readable prose. Contracts, verdict meanings and aggregation are described in
 [EVALUATION_EXECUTION.md](EVALUATION_EXECUTION.md).
 
 Partial is a demonstrable mixture, with no numeric half-credit weight. Uncertainty
 is distinct. Granular reports preserve counts of full, partial, failed, uncertain
-and purely organizational units. Quote/ID validation does not establish meaning.
+and purely organizational units. Each granular unit has only id, verdict and reason.
+Missing/unsupported meaning and uncertainty are explained there; no duplicate
+findings/uncertainties lists are returned. Binary/partial keep dimension verdicts
+and reasons only. Code checks structure, inventories and nonempty reasons, not
+quotations or the semantic truth of explanations.
 Source inspection only: no tests or model calls and no measured false-failure
 reduction. Direct SR/conformance judging remains deferred.
 
@@ -446,10 +458,12 @@ a supplementary research question, not a new criterion in the active judge.
 
 | File under `spo_legal/evaluation/` | Responsibility |
 | --- | --- |
-| `prompt_templates/reconstruction_judge.md` | Reasoning-only omission/unsupported-content detection, abstention, equivalence boundaries, evidence and existing JSON response instructions. Prompt v0.3. |
-| `prompts.py` | Active `compile_reconstruction_judge(pair=..., style=...)` composes the common/selected-style rubric with one element's passage/sentence inventories and records their hashes. |
-| `prompt_templates/sr_judge.draft.md` | Direct SR rubric and current graph interpretation notes; explicitly unfinished and not selected by the compiler. |
-| `schema.py` | Native response schema, strict parsing, evidence/consistency validation, and derived overall verdict. |
+| `llm/prompt_templates/reconstruction_judge.md` | Historical v0.3 rubric. |
+| `llm/prompts.py` | Active `compile_reconstruction_judge(pairs=..., style=...)` composes the common/selected-style rubric with all ordered element inventories in one request and records their hashes. |
+| `llm/prompt_templates/sr_judge.draft.md` | Deferred direct SR rubric, not selected by either backend. |
+| `llm/contracts.py`, `llm/legacy_schema.py` | Current generative response validation and historical parser. |
+| `jev/questions.py`, `jev/contracts.py`, `jev/backend.py` | Typed questions, native answer validation, recording and normalization. |
+| `results.py` | Shared categorical rollups and unit counts. |
 | `procedure.py` | One reusable recorded reconstruction-judge call and accepted judgment persistence. |
 | `aggregation.py` | Pure counts/rates, JSON/CSV reports, and code-only reaggregation. |
 

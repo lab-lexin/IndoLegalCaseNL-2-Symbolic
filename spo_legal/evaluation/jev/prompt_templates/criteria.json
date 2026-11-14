@@ -1,0 +1,16 @@
+{
+  "source": {
+    "pass": "No explicit meaning of the target passage is missing or changed across this element's reconstructed sentences.",
+    "partial": "Some substantive meaning of the target passage is preserved, but a specific part is missing or changed.",
+    "fail": "None of the target passage's substantive meaning is preserved in this element's reconstruction.",
+    "uncertain": "An unresolved textual interpretation prevents deciding preservation from this element alone; this is not merely partial preservation.",
+    "not_applicable": "The entire target passage is a pure heading or organizational metadata, with no substantive reasoning. A mixed passage is not in this category."
+  },
+  "candidate": {
+    "pass": "No unsupported explicit meaning is detected in the target sentence against all source passages of this element.",
+    "partial": "The target sentence mixes supported and unsupported substantive assertions or qualifications.",
+    "fail": "None of the target sentence's substantive assertions is supported by this element's source reasoning.",
+    "uncertain": "An unresolved textual interpretation prevents deciding support from this element alone; this is not merely partial support.",
+    "not_applicable": "The entire target sentence is organizational formatting with no substantive assertion."
+  }
+}

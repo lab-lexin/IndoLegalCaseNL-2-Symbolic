@@ -12,7 +12,7 @@ from uuid import uuid4
 from spo_legal.errors import InputError
 from spo_legal.artifacts.recorder import write_json
 from spo_legal.execution.reports.usage import combine_usage
-from spo_legal.evaluation.schema import overall_verdict
+from spo_legal.evaluation.results import overall as overall_verdict
 
 
 def aggregate_evaluations(rows: list[dict]) -> dict:
@@ -74,6 +74,8 @@ def aggregate_evaluations(rows: list[dict]) -> dict:
         if element["status"] == "completed":
             for dimension in element_counts:
                 element_counts[dimension][element[dimension]] += 1
+    costs = [row["reported_cost_usd"] for row in rows if row.get("reported_cost_usd") is not None]
+    called = [row for row in rows if (row.get("usage") or {}).get("model_calls", 0)]
     return {
         "selected": len(rows), "execution_counts": statuses, "verdict_counts": counts,
         "coverage": rate(valid, len(rows)),
@@ -86,6 +88,9 @@ def aggregate_evaluations(rows: list[dict]) -> dict:
         "granular_units": granular_units,
         "selected_input_acceptance": rate(counts["overall"]["pass"], len(rows)),
         "usage": combine_usage(usages),
+        "cost": {"reported_usd": sum(costs) if costs else None,
+                 "cases_with_reported_cost": len(costs), "cases_with_judge_calls": len(called),
+                 "reporting_complete": bool(called) and all(row.get("cost_reporting_complete", False) for row in called)},
         "interpretation_verified": False,
     }
 
@@ -99,18 +104,21 @@ def save_evaluation_reports(directory: Path, rows: list[dict], *, protocol: dict
         raise InputError("mixed_evaluation_protocols")
     if any(row.get("style") is not None and row["style"] != protocol.get("style", "binary") for row in rows):
         raise InputError("mixed_evaluation_styles")
+    if any(row.get("backend") is not None and row["backend"] != protocol.get("backend", "llm") for row in rows):
+        raise InputError("mixed_evaluation_backends")
     summary = {"protocol": protocol, **aggregate_evaluations(rows)}
     write_json(directory / "evaluation_records.json", {"protocol": protocol, "cases": rows})
     write_json(directory / "evaluation_summary.json", summary)
     element_table = [
-        {"evaluation_id": row["evaluation_id"], "style": row.get("style"), **element}
+        {"evaluation_id": row["evaluation_id"], "style": row.get("style"), "backend": row.get("backend"), **element}
         for row in rows for element in row.get("elements", [])
     ]
-    fields = ["evaluation_id", "status", "style", "completeness", "support", "overall",
-              "failure_category", "run_path", "source_sha256", "candidate_sha256", "protocol_sha256"]
+    fields = ["evaluation_id", "status", "backend", "style", "completeness", "support", "overall",
+              "failure_category", "run_path", "source_sha256", "candidate_sha256", "protocol_sha256",
+              "reported_cost_usd", "cost_reporting_complete"]
     tables = [
         ("evaluation_cases.csv", fields, rows),
-        ("evaluation_elements.csv", ["evaluation_id", "element_id", "style", "status",
+        ("evaluation_elements.csv", ["evaluation_id", "element_id", "backend", "style", "status",
           "completeness", "support", "overall", "source_unit_count", "candidate_unit_count", "judgment"], element_table),
     ]
     for filename, columns, records in tables:

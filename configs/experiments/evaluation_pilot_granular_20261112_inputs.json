@@ -1,0 +1,39 @@
+{
+  "entries": [
+    {
+      "packet_id": "staged_c0001",
+      "case_label": "staged / 7f6e51c24daacf19d3532e415c598854.xml",
+      "representation_file": "data/sft/theft_v026/silver_generation/train_001/cases/c0001/dd6437bb/05_final/representation.json",
+      "packet_file": "data/sft/theft_v026/silver_generation/train_001/cases/c0001/dd6437bb/01_inputs/packet.json",
+      "origin_run": "data/sft/theft_v026/silver_generation/train_001/cases/c0001/dd6437bb"
+    },
+    {
+      "packet_id": "staged_c0002",
+      "case_label": "staged / 5d81de4b057528836322a639a763cd87.xml",
+      "representation_file": "data/sft/theft_v026/silver_generation/train_001/cases/c0002/4504eb9d/05_final/representation.json",
+      "packet_file": "data/sft/theft_v026/silver_generation/train_001/cases/c0002/4504eb9d/01_inputs/packet.json",
+      "origin_run": "data/sft/theft_v026/silver_generation/train_001/cases/c0002/4504eb9d"
+    },
+    {
+      "packet_id": "direct_c0002",
+      "case_label": "direct / 258e00d0b3c708b52f70559fe8aed44c.xml",
+      "representation_file": "runs/development/direct12_retained5_low/cases/c0002/088ca460/05_final/representation.json",
+      "packet_file": "runs/development/direct12_retained5_low/cases/c0002/088ca460/01_inputs/packet.json",
+      "origin_run": "runs/development/direct12_retained5_low/cases/c0002/088ca460"
+    },
+    {
+      "packet_id": "direct_c0004",
+      "case_label": "direct / caa0853fde67c25eaaa4aac2febfd622.xml",
+      "representation_file": "runs/development/direct12_retained5_low/cases/c0004/a077d16f/05_final/representation.json",
+      "packet_file": "runs/development/direct12_retained5_low/cases/c0004/a077d16f/01_inputs/packet.json",
+      "origin_run": "runs/development/direct12_retained5_low/cases/c0004/a077d16f"
+    },
+    {
+      "packet_id": "direct_compiled_c0004",
+      "case_label": "direct_compiled / caa0853fde67c25eaaa4aac2febfd622.xml",
+      "representation_file": "runs/development/dcomp2_retained5_low/cases/c0004/8c5e930a/05_final/representation.json",
+      "packet_file": "runs/development/dcomp2_retained5_low/cases/c0004/8c5e930a/01_inputs/packet.json",
+      "origin_run": "runs/development/dcomp2_retained5_low/cases/c0004/8c5e930a"
+    }
+  ]
+}

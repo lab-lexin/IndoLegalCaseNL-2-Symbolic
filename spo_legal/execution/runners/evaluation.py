@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import math
 import re
 from datetime import datetime, timezone
 from pathlib import Path
@@ -15,7 +16,6 @@ from spo_legal.evaluation.aggregation import save_evaluation_reports
 from spo_legal.evaluation.procedure import EVALUATION_STAGE, evaluate_reconstruction
 from spo_legal.models.contracts import CompletionFailure
 from spo_legal.packets import translator_input
-from spo_legal.models.calls import RecordedCalls
 from spo_legal.evaluation.configuration import JudgeConfiguration, resolve_judge
 from spo_legal.artifacts.layout import ARTIFACT_LAYOUT_VERSION
 from spo_legal.artifacts.recorder import RunRecorder, write_json
@@ -59,12 +59,9 @@ def judge_pair(source: list[dict], candidate_text: str | None = None, *,
             ensure_ascii=False, sort_keys=True,
         )),
     }
-    calls = RecordedCalls(recorder, judge.runtime, **judge.call_options)
     try:
         return evaluate_reconstruction(
-            pairs=pairs, recorder=recorder, calls=calls,
-            style=judge.record.get("style", "binary"),
-            expected_template_sha256=judge.record["template_sha256"],
+            pairs=pairs, recorder=recorder, judge=judge,
         )
     except (Exception, KeyboardInterrupt):
         recorder.metadata["evaluation"] = {
@@ -81,9 +78,22 @@ def evaluation_row(identifier: str, run: dict, *, run_path: str) -> dict:
     value = run.get("evaluation", {"status": "skipped", "reason": "candidate_unavailable"})
     usage = summarize_usage({name: value for name, value in run.get("stages", {}).items()
                              if name.startswith(EVALUATION_STAGE)})
+    stages = [metadata.get("completion_metadata", metadata)
+              for name, metadata in run.get("stages", {}).items() if name.startswith(EVALUATION_STAGE)]
+    costs = [
+        item["usage"].get("cost") if isinstance(item.get("usage"), dict) else None
+        for item in stages
+    ]
+    known_costs = [
+        cost for cost in costs
+        if type(cost) in (int, float) and math.isfinite(cost) and cost >= 0
+    ]
     return {"evaluation_id": identifier, **value, "run_path": run_path,
             "protocol_sha256": run.get("evaluation_protocol", {}).get("protocol_sha256"),
             **run.get("evaluation_inputs", {}), "usage": usage,
+            "reported_cost_usd": sum(known_costs) if known_costs else None,
+            "cost_reporting_complete": bool(stages) and len(known_costs) == len(stages)
+            and usage["request_attempts"] == len(stages),
             "failure_category": run.get("failure", {}).get("category")}
 
 
