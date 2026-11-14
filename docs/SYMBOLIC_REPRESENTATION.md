@@ -1,6 +1,73 @@
 # Phase 2: the working symbolic representation
 
+Current translation implementations target this same format: direct v0.11 generates
+the final SR in one call; direct_compiled v0.1 generates all labels and property trees
+in one call, then uses the staged compiler; staged v0.24 keeps five calls. No new SR
+field or identity groups are introduced. All three require prepared article/element
+membership. Tree compilation checks represented content retention, not source
+faithfulness. These single-call revisions have not been run.
+
 ## Purpose and current status
+
+The current staged target is SR v0.2: shared objects and ordered sections containing
+SPOs and logical AND/OR groups. Identity/coreference clusters are deferred.
+
+```json
+{
+  "objects": {"adi": "Adi", "rumah_adi": "rumah Adi"},
+  "sections": [
+    {"id": "u1", "heading": "Uraian unsur", "statements": [], "groups": []}
+  ]
+}
+```
+
+Reuse an existing object ID when the text clearly identifies the same referent.
+Keep ambiguous references unresolved and preserve explicit identifying wording and
+relationship assertions. Possessions/parts/associated items remain distinct.
+Different labels are not automatically merged. These decisions remain source-conditioned;
+structural validation does not establish semantic faithfulness.
+
+Staged v0.24 uses five calls: initial flat entity inventory, minimal reference
+resolution, division, unpacking and pending labels. Code compiles the final SPOs,
+logical groups and literal declarations. The v0.21 identity-group field and sixth
+call are removed at the user's request; other prompt improvements remain.
+
+Qualification belongs to the expressed meaning: a source-qualified relation must
+not become a stronger unqualified assertion. Preserve qualifying wording within
+its predicate, or keep its attachment when the qualified content needs decomposition.
+An ID containing a qualifier does not preserve it by itself. Temporal direction
+follows the relation, independently of text order or tree nesting. These conventions
+use the existing format; they do not add a schema field or downstream inference.
+
+Observation-mode candidates with failed checks remain separate from accepted SRs,
+even when their final JSON satisfies structural validation. The mode does not
+certify semantic preservation or repair source/graph content.
+
+The direct translator also targets v0.2. Shared readers, verbalizer v0.11 and
+reference correction v0.8 retain v0.3 compatibility for saved grouped outputs only.
+No historical artifacts are migrated. This revision has source inspection only:
+no tests, compilation, prompt/example execution or model calls.
+
+Translation v0.20 leaves SR v0.2 unchanged. Its unpacking instructions explicitly
+bind connectors across units, including a nested earlier event and the current
+event. Connectors use ordinary edges and shared event IDs; no temporal relation
+is inferred from source order alone. Reasoning/cap choices are experiment settings,
+not new representation constructs. See the [realization notes](TRANSLATION_PIPELINE_REALIZATION.md#current-five-step-pipeline).
+
+Translation v0.19 introduced a naming convention for new event references: ev_ plus
+a distinguishing name, e.g. ev_membawa_kamera_01. They remain ordinary entries in the
+shared objects dictionary. No kind field, event container or core-schema change is
+introduced. People/items/concepts/claim content are not automatically event references.
+An intended or negated event may have this prefix; it does not assert completion.
+Existing IDs remain valid and are not renamed. Verbalizer v0.8 reads the prefix as a
+type hint, using labels/edges for meaning; it continues reading older event IDs.
+Unpacking now explicitly checks every slot for hidden predications, with one relation
+per edge as its stopping rule. Multiword predicates and identifying phrases can remain
+intact. This is a prompt convention, not mechanically certified semantic typing or
+atomicity. The subsequent v0.19 translation pilot structurally accepted Sukoharjo and
+rejected Bondowoso's missing connector endpoint. Event naming is visible, but source
+omissions remain; there was no reconstruction/independent semantic evaluation or
+separate automated test suite. Final SR remains v0.2.
 
 Translation v0.18 keeps element reasoning as context and description units as output
 locations. Explicit connections can cross units. The model decides the property tree;

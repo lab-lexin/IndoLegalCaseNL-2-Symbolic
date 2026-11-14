@@ -104,9 +104,15 @@ word-list rule claims to prove its meaning or argument count.
 ## Inspect outputs and research boundaries
 
 Reconstruction saves element-owned sentence records alongside plain prose. Judging
-runs separately for each element with binary, partial or granular styles. All styles
-see only that element's source passages and reconstructed sentences. See
+uses one call per case with binary, partial or granular styles. The full selected
+reasoning/reconstruction is supplied together; one response contains separate
+results for every element, with evidence restricted to the matching element. See
 [evaluation configuration and artifacts](docs/EVALUATION_EXECUTION.md).
+
+Evaluation backends are separate: `llm` retains the generative judge and is the
+default; `jev` uses OpenRouter Decisions for granular labels and probabilities
+without written reasons. Both reuse the same element-scoped inputs and rollups.
+The saved-four-case Jev profile is prepared but unrun; see the evaluation guide.
 This increment has source inspection only; no tests or model calls were run.
 
 Each case retains `01_inputs`, `02_translation`, `03_reconstruction`,

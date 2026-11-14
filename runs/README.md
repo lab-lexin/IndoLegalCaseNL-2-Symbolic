@@ -66,9 +66,10 @@ the accepted layout. Historical artifacts are not modified.
 
 Element-scoped reconstruction now saves 05_final/reconstruction.json with element IDs
 and numbered sentence records, alongside readable reconstruction.txt. Judge styles
-binary/partial/granular all receive only one element's original passage/sentence
-pair per call. Raw calls and checks live under
-04_evaluation/reconstruction/elements/0001, 0002, etc.; elements.json retains
+binary/partial/granular all receive the full selected reasoning and reconstruction
+in one call per case, returning separate element results in one response.
+The raw call and validation live under 04_evaluation/reconstruction/.
+elements/0001, 0002, etc. contains extracted judgments, not extra calls; elements.json retains
 completed/failed/not-run status and judgment.json is the completed case rollup.
 Batch evaluation_elements.csv complements the case table. See
 [the current contracts and score meanings](../docs/EVALUATION_EXECUTION.md).

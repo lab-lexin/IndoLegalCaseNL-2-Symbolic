@@ -1,6 +1,71 @@
 # Research plan: faithful judicial-text translation
 
-Current implementation checkpoint: staged v0.18 keeps the whole element as unpacking
+Observation continuation checkpoint v0.25: separate source-location auditing from
+consumable staged handoffs, retain unresolved links, mark dependent checks unavailable,
+and continue through final diagnostic SR construction. Required computational
+structure remains blocking. Errors and skipped checks reach final candidate reports.
+Five calls, SR v0.2 and the existing data/configs remain; unpacking/encoding request
+versions advance to 0.25. No tests, compilation, prompt/example execution or model
+runs accompanied this implementation.
+
+Data preparation checkpoint, 10 November: screening now reuses actual input validators
+and retains 2,070 of 2,208 theft candidates. Excluded null-heading packets are kept
+separately. The new seed-42 80/10/10 allocation is 1,656 / 207 / 207, with 100 selected
+and 107 remaining in each held-out role. Prior allocation and heuristic reports are
+archived. No sectionizer rerun, packet text repair, model calls or separate automated
+tests. Input compatibility is not semantic acceptance. See [the preparation record](EXPERIMENT_RUN_LOG.md).
+
+Current implementation checkpoint: direct v0.11 returns final SR in one call;
+direct_compiled v0.1 returns complete labels/property trees in one call and reuses
+the shared compiler. Both build on staged v0.24's source-faithful principles with
+English instructions and independent, principle-grouped endpoint examples (four each). Five-call staged,
+SR v0.2 and evaluation components remain. Shared generic helpers are extracted.
+Matching unrun profiles reuse the saved v23 five-case development inputs without
+new data allocation. No tests, compilation, prompt/example execution, model calls
+or commits. Next: explicitly authorized comparative runs, then inspect meaning,
+structural failures and usage before choosing later experiment conditions.
+
+Preceding implementation checkpoint: staged v0.23 preserves qualified predicates and
+scope, determines temporal direction before nesting, and adds staged strict/observe
+validation policy. Observe continues through explicitly supported usable failures;
+unusable handoffs still block. Error-bearing final cores remain candidates, never
+accepted outputs. Eleven fictional chains and the same-five-train observation config
+are prepared. SR v0.2 and five calls remain; verbalizer/judge unchanged. No tests,
+compilation, fixture/prompt execution or model runs accompanied this increment.
+
+Preceding implementation checkpoint: staged v0.22 removes identity groups and the
+final identity-only call at the user's request, returning to five calls and SR v0.2.
+Other v0.21 improvements remain: shared flat registry reuse, minimal reference-only
+rewrites, preserved naming/relationship wording and uncertainty in inspection issues.
+Logical AND/OR groups and element sections remain. Verbalizer v0.11 projects only
+reasoning for reconstruction; correction v0.8 and shared readers retain saved v0.3
+compatibility. Judge v0.3 detects reasoning omissions/unsupported content, with no
+claim of exhaustive completeness. Its source excludes injected scope metadata.
+The v022 train-random5 config uses the same seed-20261110 selection and a fresh output
+directory. This revision has source inspection only: no tests, compilation,
+fixture/prompt execution, model calls or commits.
+
+Previous implementation checkpoint: staged v0.20 strengthens connector endpoint selection
+across unit boundaries, including nested earlier events. Nine fictional chains show the
+unchanged tree contract. The focused high-reasoning trial reuses v0.19 upstream inputs;
+the separate full-run profile is staged_v020_deepinfra_high_unpacking_two_theft.json.
+High applies only to unpacking; cap 262144, standard DeepInfra, no correction or
+reconstruction. See the [current I/O notes](TRANSLATION_PIPELINE_REALIZATION.md#current-five-step-pipeline).
+The focused trial stopped on incomplete Bondowoso generation after a long whitespace
+suffix. Its partial connector is correctly attached, but no accepted SR exists;
+Sukoharjo was not run and final usage/cost are unknown. No overall gain is established.
+
+Previous implementation checkpoint: staged v0.19 tightens unpacking's all-slot stopping
+rule and uses ev_ for new event references, with aligned examples and label instructions.
+Verbalizer v0.8 accepts the hint without requiring legacy IDs to change. The five-call
+flow, compiler, validators and SR v0.2 shape remain unchanged. No tests, compilation,
+fixtures or model calls accompanied implementation. The later authorized
+[v0.19 pilot](../runs/development/v19t2di_none/review.md) rejected Bondowoso's unary
+selanjutnya and structurally accepted Sukoharjo, which omits source money-use/purpose
+content. Some long predicates are separated, but overall improvement is not established.
+No further fixes, paid reruns, separate test suite, reconstruction or judge followed.
+
+Previous implementation checkpoint: staged v0.18 keeps the whole element as unpacking
 context, makes division aware of dependent continuations, and compiles SPOs/groups
 deterministically from accepted trees. The fifth call supplies only pending object
 labels. Eight fictional chains are aligned. Final SR v0.2, packet preparation and
@@ -281,7 +346,7 @@ Make the existing flow controllable before comparing more expensive variants:
 - Let the batch runner choose the operation and retain enough status to evaluate
   an existing SR later. Separate translation completion from reconstruction completion.
 
-Implementation files: `spo_legal/execution/case.py`, `spo_legal/__main__.py`,
+Implementation files: `spo_legal/execution/runners/case.py`, `spo_legal/__main__.py`,
 `scripts/run_batch.py`, and the existing artifact/documentation contracts. Keep the
 stage folders and raw evidence. This package changes execution control and reporting;
 it introduces no new model call, evaluator, or SR field.

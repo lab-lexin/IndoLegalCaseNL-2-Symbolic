@@ -47,7 +47,10 @@ Ctrl-C stops dispatch and drains active cases through their remaining stages.
 | `runners/reconstruction.py` | Configured reconstruction from saved SRs |
 | `runners/evaluation.py` | Standalone judging and shared judge integration |
 | `runners/continuation.py` | Attach reconstruction/judging to original terminal run folders |
+| `resume.py` | Claim one batch, fingerprint its setup and recover unfinished cases |
+| `models/checkpoints.py` | Commit complete responses and replay them without another call |
 | `runners/comparison.py` | Launch configured method comparisons |
+| `runners/plan.py`, `plan_config.py` | Check explicit model groups, run their experiments, and stop owned servers before changing models |
 | `scheduling.py` | Shared bounded case scheduling and supported concurrent providers |
 | `results.py` | Case/batch result types, without runner dependencies |
 | `progress/display.py` | CLI rendering and watch lifecycle |
@@ -189,15 +192,26 @@ organizational headings/source passages are excluded. Its checks do not repair S
 assigns sentence IDs and saves reconstruction.json alongside readable prose; the
 model's sentence segmentation and semantic fidelity are not proven by this check.
 
-`evaluation/configuration.py` selects the independent judge runtime and style:
-binary, partial or granular. `evaluation/inputs.py` reuses prepared source membership
+`evaluation/configuration.py` selects backend `llm` (default) or `jev`.
+`evaluation/inputs.py` reuses prepared source membership
 and aligns reconstruction by exact element IDs. `evaluation/procedure.py` makes one
-call per element; all styles receive passage/sentence inventories for that element
-only. `evaluation/contracts.py` owns active schemas, anchored evidence checks and
-local summaries; `evaluation/schema.py` retains the older report parser.
+call per case containing all element passage/sentence inventories. One response
+contains ordered element results. `evaluation/llm/` owns generative prompts,
+configuration, backend and contracts; `llm/legacy_schema.py` retains the older
+parser. `evaluation/jev/questions.py` builds native Choice questions from existing
+units; `jev/contracts.py` checks question coverage and probability/choice shape.
+`jev/backend.py` records and normalizes the native answers. Jev records null reasons,
+probabilities and confidence; LLM retains written reasons. Shared `results.py`
+derives identical counts/rollups. Neither backend has duplicate findings lists.
 Aggregation lives in `evaluation/aggregation.py`, with separate case/element/unit
 counts. No numeric partial weight is assigned. These checks cannot establish the
-semantic truth of findings. See [the current execution contract](EVALUATION_EXECUTION.md).
+semantic truth of the explanations. See [the current execution contract](EVALUATION_EXECUTION.md).
+
+`models/adapters/openrouter/decisions.py` owns the non-streaming Decisions HTTP
+protocol. It reuses connection/environment/retry/storage utilities while the
+existing OpenRouter chat runtime remains dedicated to completions. No chat sampling
+or output-token controls are silently sent to Jev. Native request/response/usage
+records stay separate from normalized evaluation results.
 
 ## Execute and retain the response
 
@@ -209,6 +223,16 @@ stay in `models/adapters/`. Shared chat SSE decoding lives in `models/streaming.
 `artifacts/layout.py` maps every stage to its existing deterministic output path.
 Read [the artifact guide](../runs/README.md) for files. The refactor preserves
 layout version 9, config names, CLI/scripts and historical evidence.
+
+The shared chat transport also applies models/stream_guard.py to visible output
+and reasoning separately. Its default limits are 256 consecutive whitespace
+characters, or a short exact pattern repeated at least 32 times across at least
+256 non-whitespace characters. JSON whitespace inside strings is exempt from the
+whitespace rule. Repetition is a configurable heuristic, not semantic validation.
+The guard preserves partial evidence, closes the stream and stops the case without
+a technical retry. Recorded policy/failure details retain channel and trigger counts;
+cancellation confirmation and unavailable final usage are not invented. This covers
+OpenRouter and chat_endpoint streams, not the separate Gemini REST adapter.
 
 ## Technical retries and output budgets
 
@@ -224,10 +248,37 @@ commands own network fetching and lifecycle records.
 
 ## Live experiment progress and ETA
 
-`progress/snapshot.py` reads recorded state; `display.py` displays it.
-`estimates.py` derives estimates from comparable historical cases, when available.
-Watching a run makes no model calls. Missing/comparability-limited evidence is not
-a reliable ETA. See README for launch/watch commands.
+The read-only observer uses estimates.py for timing history, snapshot.py for
+current state and worker forecasting, and display.py for the terminal view. No
+model or tokenization calls are made. Source sizes are cached; case timing records
+are reread on metadata changes. Forecasts refresh about every ten seconds or at
+case boundaries; stream speed uses a bounded recent thirty-second counter window.
+
+History includes completed requests from candidates/failed cases and passed stages
+of active cases. It excludes unfinished/aborted requests as successful timing samples.
+Model, prompts, concurrency, timeout, routing and guard settings restrict comparable
+history. Source length scales a stage only when its observed log-length/time
+relationship supports doing so, with small-history shrinkage.
+
+An active-stage forecast conditions on its still running. Exceeding history uses a
+labelled long-tail fallback rather than removing the batch forecast or claiming
+zero remaining time. Recent output-plus-reasoning character speed contributes only
+a modest adjustment: total future output length is unknown. Input characters are
+a workload descriptor, never a known remaining generated-token budget.
+
+Forty-eight stable duration scenarios run through the actual worker queue. Their
+empirical 10th/90th percentiles give a rough finish range, not a calibrated
+confidence interval. A bounded smoothed central estimate reduces display jitter;
+tail/limited-history warnings remain visible. Missing stage coverage falls back to
+observed overall/recent case throughput once at least three cases have finished,
+explicitly labelled as a fallback. No extrapolation appears before adequate evidence.
+
+The display leads with batch remaining time and a local finish-time window,
+then finished cases/hour and selected/unfinished-case source characters. Case rows
+use c0001-style names, stage/attempt, separate JSON/reasoning counters and recent
+character speed. Throughput includes failed terminal outcomes and does not predict
+how many faithful or structurally accepted SRs will result. Watching submits no
+requests; an existing experiment does not hot-reload the new observer.
 
 ## Read completion and verify changes
 

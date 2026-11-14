@@ -7,15 +7,25 @@ of sentence strings. Code retains ownership, numbers sentences and renders plain
 prose without headings. Source NL is never included. Fictional examples illustrate
 purposes, explicit chronology, attribution and missing participants, not case answers.
 
-Judge v0.4 composes shared element_rules.md with element_binary.md,
-element_partial.md or element_granular.md under evaluation/prompt_templates/.
-The shared rubric limits context to ONE element, accepts equivalents across its
-units and anchors findings to passage/sentence IDs. Binary/partial make element-level
+Judge v0.6 composes shared element_rules.md with element_binary.md,
+element_partial.md or element_granular.md under evaluation/llm/prompt_templates/.
+The shared rubric sends the full selected document in ONE call and requires ONE
+response with ordered element results. Each unit's verdict and reason express the
+judgment together, using its matching element's units and accepting equivalents
+across them. There are no separate findings, uncertainties or evidence lists.
+Binary/partial make element-level
 decisions; granular assesses every unit and code aggregates. Hashes cover both common
 and selected style text. Partial is categorical, not low confidence or a numeric half.
 The earlier reconstruction_judge.md is historical and no longer selected. Current
 contracts, files and unverified status: [EVALUATION_EXECUTION.md](EVALUATION_EXECUTION.md).
 No tests or model calls ran for this increment.
+
+Jev is a separate backend under evaluation/jev. Its rubric.md and criteria.json
+produce one native Choice per existing passage/sentence, sharing the full case
+state. Choices explicitly name the target element/unit. Returned probabilities
+and confidence are retained; reasons are null, and no confidence threshold or
+generated explanation is applied. See the evaluation execution guide for the
+prepared, unrun OpenRouter profile. LLM prompt wording remains unchanged by the move.
 
 ## Current example banks
 
@@ -110,13 +120,13 @@ and the boundary between instructions and evaluated model behavior.
 
 ## Reconstruction evaluation prompts and execution
 
-`evaluation/prompts.py` compiles the v0.3
-[reconstruction judge](../spo_legal/evaluation/prompt_templates/reconstruction_judge.md)
+The previous v0.3 compiler used the historical
+[reconstruction judge](../spo_legal/evaluation/llm/prompt_templates/reconstruction_judge.md)
 from the full original source text and an actual reconstructed candidate. It uses
 the shared `CompiledPrompt` and records template/input hashes, keeping instructions
 separate from the two text fields. The compiler itself performs no model calls.
 `evaluation/procedure.py` now uses the compiled prompt through shared recorded calls
-with an independently configured judge. `evaluation/schema.py` provides native JSON
+with an independently configured judge. `evaluation/llm/legacy_schema.py` retains those JSON
 constraints and local evidence/consistency checks; there is no semantic correction.
 
 The template asks the LLM to detect definite incompleteness and unsupported reasoning,
@@ -128,7 +138,7 @@ are joined verbatim without an injected article/charge/element metadata block.
 No per-example checklist, mandatory discrepancy taxonomy, or content-retention
 percentage is required. The prompt asks for exact quotations; local validation
 audits case/NFC/whitespace-only matches without changing raw reports. Empty lists indicate absent
-expressions. The [direct SR prompt](../spo_legal/evaluation/prompt_templates/sr_judge.draft.md)
+expressions. The [direct SR prompt](../spo_legal/evaluation/llm/prompt_templates/sr_judge.draft.md)
 is a draft only, with no callable compiler. Its graph interpretation must be refined
 alongside the evolving SR conventions before activation.
 

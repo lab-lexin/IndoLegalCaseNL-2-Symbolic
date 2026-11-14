@@ -3,7 +3,87 @@
 This document records the system design as each part is discussed and agreed.
 It is a planning document, not a description of fully implemented behavior.
 
-Current translation checkpoint: staged v0.18 presents source and units together per
+Current SLM configuration checkpoint, 12 November: four default-weight models each
+have exactly three selected-test100 configs under configs/experiments/slm-default/:
+staged.json, direct_compiled.json (direct trees compiled in code), and direct.json
+(direct final SR). All use observe, eight concurrent cases and remaining-context
+output. Each model also has one configs/experiment_plans/slm-default/<model>.json
+plan that loads only that model, checks/runs its three methods, shuts down and
+finishes. Four engine profiles remain in configs/serving/slm-default/. Earlier
+train5/pilot/split50/test100 configs and the two-model remaining plan were archived
+under deprecated/configs/slm-default-before-three-methods-20261112T134641Z/ with
+original-path/hash mapping. Historical outputs/data/environment/cache are unchanged.
+The earlier plan checkpoint below is superseded. No model calls or tests.
+
+SLM plan checkpoint, 12 November: scripts/run_experiment_plan.py adds optional
+explicit sequential model groups. It preflights selected inputs/destinations,
+starts an owned server, validates all that model's experiment configs against its
+ready connection, reuses the ordinary runner, and verifies shutdown before the
+next model. Single-experiment execution is unchanged. The prepared plan selects
+Qwen 4B then Gemma E4B, each staged v0.26/observe on the screened test100 with eight
+concurrent cases and remaining-context output allowance. Current default serving
+profiles and direct/staged templates now allow eight; historical completed-run
+configs remain unchanged. See configs/experiment_plans/README.md for ownership,
+failure handling and recording. Source/config checks only; no model run or tests.
+
+Current data checkpoint, 10 November: screening v2 calls the actual source/basic/
+prepared-input validators and excludes failures. Of 2,208 theft candidates, 2,070
+passed and 138 failed `expected_string` for null headings. The new seed-42 80/10/10
+allocation is 1,656 train / 207 validation / 207 test, with 100 selected and 107
+remainder cases per held-out role. Rejected packets are preserved in `packets/excluded/`
+outside experiment lists. Packet contents and validators are unchanged. Earlier
+allocation and heuristic reports are archived; no model calls or separate tests.
+Passing means current input compatibility, not semantic acceptance. Prior allocation
+details below are historical. See [the run record](EXPERIMENT_RUN_LOG.md).
+
+Data checkpoint, 9 November: the active recipe `configs/data_preparation/theft_export.json`
+selects all ten completed theft batches and exports mechanically valid, source-linked
+candidates into `data/nl_packets/theft/v1/`, with review status still pending. The actual
+export completed with 2,208 included out of 2,398 assigned cases; exclusions are recorded
+in its selection table. No model calls or separate automated tests were performed. The older
+mixed preparation-check collection is retired. Other categories will have separate
+collections. The authorized 80/10/10 split completed with metadata at `theft/v1/splits/` and
+1,766 train / 221 validation / 221 test cases, seed 42, whole-judgment allocation and
+no small subset files. Packets are stored once under `packets/train/`,
+`packets/validation/` and `packets/test/`; the old `main/` layer was removed while
+preserving case membership. Small or incremental selections belong to experiment
+configuration, whose subset/reuse interface remains to be implemented.
+
+The remaining end-to-end interface work is: support configured experiment
+selection and continuation; review/select silver targets and format SFT pairs; implement
+training separately; serve chosen checkpoints; run comparative translation; reconstruct
+selected saved outputs and evaluate/compare them. Existing translation configuration
+and reconstruction judging do not yet implement that entire workflow. See
+[current data preparation](DATA_PREPARATION.md#current-theft-collection).
+
+Holdout checkpoint, 10 November: `scripts/select_holdouts.py` with
+`configs/data_preparation/theft_holdouts.json` selected 100 active validation and 100
+active test cases using seed 42. Each original 221-case role now has selected/remainder
+packet folders (100/121), without copies or reassignment. Training remains 1,766 cases.
+Full split CSVs are retained alongside `validation_100.csv`, `test_100.csv` and remainder
+lists. The comparison template selects `test_100.csv`. See the run log for the actual
+command. This is preparation execution, not model evaluation.
+
+Comparison checkpoint, 9 November: `scripts/run_comparison.py` selects `direct`,
+`staged` or both using `configs/comparisons/theft_translation.json` and one shared
+experiment template. Model settings remain in that template. Concrete conditions
+reuse the normal runner and are saved under `runs/comparisons/<run_id>/` with an
+execution summary. This launcher has source inspection only; model connection
+selection, experiment-time subsets, continuation and semantic comparison remain
+pending. [EXPERIMENT_RUN_LOG.md](EXPERIMENT_RUN_LOG.md) separates actual preparation
+commands from future comparison commands.
+
+Current translation checkpoint: staged v0.19 is a focused instruction/naming revision:
+inspect every unpacking slot for hidden predications, retain scope, and prefix new
+event references ev_. Verbalizer v0.8 reads that hint without deriving content from IDs.
+Existing IDs, five calls, intermediate shapes, compiler and final SR v0.2 are unchanged.
+No new type taxonomy, validation module or correction mechanism. Implementation initially
+received source inspection only. The subsequent authorized v0.19 pilot structurally
+accepted Sukoharjo and rejected Bondowoso's selanjutnya -> null. The inspected output
+still omits substantive source content. No further fixes, reruns, separate tests,
+reconstruction or judge followed. See runs/development/v19t2di_none/review.md for limits.
+
+Previous translation checkpoint: staged v0.18 presents source and units together per
 element, retains dependent and cross-unit connections during division/unpacking,
 and moves tree-to-SPO/group serialization to code. The fifth model call completes
 only pending labels. No new pipeline stage or input packet format is introduced.
@@ -27,6 +107,12 @@ chains are aligned, and the 131,072-token standard DeepInfra/non-reasoning confi
 prepared, not executed. No tests, compilation, fixtures, prompt execution or model calls
 accompanied this increment. Natural-language faithfulness still needs semantic review.
 
+Previous translation checkpoint: staged v0.15 keeps five separate calls: inventory,
+references, division, unpacking and SPO encoding; code assembles final SR v0.2.
+Division descriptions/source excerpts stay fixed. Unpacking builds recursive property
+trees with readable IDs, edges and optional notes; encoding completes declarations.
+Its later Morph and DeepInfra pilots remain retained development evidence;
+see their run reviews for partial failures, structural completion and accounting limits.
 The older v0.13/v0.14 pilots remain historical evidence, not v0.15 results. Versioned
 development packets include unsur 1 in all six cases. See the
 [current handoffs](TRANSLATION_PIPELINE_REALIZATION.md#current-five-step-pipeline).
@@ -434,8 +520,8 @@ Explicit reruns receive new run IDs and retain earlier attempts.
 
 ### Individual executions and later evaluation
 
-Retain the existing progression from inputs through translation, corrections,
-verbalization, and final outputs. Only reached stages produce artifact folders:
+Layout v7 retains inputs, translation (with optional corrections), reconstruction,
+evaluation and final outputs in order. Only reached stages produce artifact folders:
 
 ```text
 <run_id>/
@@ -443,8 +529,9 @@ verbalization, and final outputs. Only reached stages produce artifact folders:
 ├─ failure.json                  when execution fails
 ├─ 01_inputs/
 ├─ 02_translation/
-├─ 03_corrections/               when enabled and attempted
-├─ 04_verbalization/             when requested and reached
+│  └─ corrections/               when enabled and attempted
+├─ 03_reconstruction/            when requested and reached
+├─ 04_evaluation/                when requested and reached
 └─ 05_final/                     available accepted results
 ```
 
@@ -499,7 +586,7 @@ cleanup, training run or model call was performed by this documentation update.
 
 Scripts and CLI commands are entry points for research tasks. Reusable processing
 belongs in the relevant modules so that different commands can call the same
-capability. The existing `scripts/run_batch.py`, which delegates to `spo_legal.execution.batch`,
+capability. The existing `scripts/run_batch.py`, which delegates to `spo_legal.execution.runners.batch`,
 already follows this pattern.
 
 The required operations are:
@@ -660,7 +747,7 @@ spo_legal/
 │  ├─ experiment.py              launch one configured experiment
 │  ├─ case.py                    coordinate one packet or supplied SR
 │  ├─ batch.py                   execute a packet list and aggregate outcomes
-│  ├─ comparison.py              later: execute experimental conditions
+│  ├─ comparison.py              execute direct/staged conditions from a shared template
 │  ├─ calls.py                   select stage models and record generation
 │  ├─ recording.py               artifact writing and execution metadata
 │  ├─ layout.py                  deterministic output paths
@@ -712,8 +799,8 @@ A failed intermediate dependency stops that packet. Whether execution proceeds t
 next packet is a separate batch policy. Initial staged execution keeps correction off;
 this refactor does not add intermediate correction, a judge or a direct fallback.
 
-Extract existing `artifacts.py` into `execution/layout.py`, `usage.py` into
-`execution/usage.py`, the reusable batch loop into `execution/batch.py`, and SR parsing
+Extract existing `artifacts.py` into `artifacts/layout.py`, `usage.py` into
+`execution/reports/usage.py`, the reusable batch loop into `execution/runners/batch.py`, and SR parsing
 and validation from `schema.py` into `representation/schema.py`. Update active imports
 and entry points together. Compatibility shims are warranted only for actual callers;
 preserved historical requests, code snapshots and run outputs are not rewritten.
@@ -780,13 +867,13 @@ separately requested operations.
 
 The first increment is implemented with source inspection only:
 
-- `execution/case.py` coordinates one packet or supplied SR using the existing
+- `execution/runners/case.py` coordinates one packet or supplied SR using the existing
   selection, generation, acceptance and failure boundaries.
-- `execution/calls.py` supplies recorded model generation through the current injected
+- `models/calls.py` supplies recorded model generation through the current injected
   `ModelRuntime`; `recording.py` retains artifacts, metadata and structural reports.
-- `execution/layout.py` and `usage.py` contain the existing deterministic layout and
+- `artifacts/layout.py` and `usage.py` contain the existing deterministic layout and
   normalized usage aggregation.
-- `execution/batch.py` exposes a reusable `execute_batch()` returning `BatchResult`,
+- `execution/runners/batch.py` exposes a reusable `execute_batch()` returning `BatchResult`,
   plus a CLI wrapper. It accepts an explicit project root and optional progress callback,
   preserving current JSON/CSV selection provenance, stop policy and unstarted inputs.
 - `correction/procedure.py` owns bounded reference repair and preservation checks;
@@ -807,7 +894,7 @@ execution or model calls were run; existing test changes only update imports/moc
 
 Next: implement experiment/connection configuration and effective settings, then new-run
 routing and stage model selection against the shared execution foundation. The separate
-SLM session can use `models/contracts.py` and `execution/calls.py` to see the current
+SLM session can use `models/contracts.py` and `models/calls.py` to see the current
 boundary; configurable routing and additional generation controls remain pending.
 
 ### Implemented root cleanup, 28 October 2026
@@ -933,7 +1020,8 @@ with numeric and batched-token consistency checks. The original single-sequence
 profiles are unchanged. `qwen35_4b_bf16_concurrent.json` is an experimental alternative
 with two sequences and a 4 GiB explicit KV pool; checkpoint, BF16 precision, context
 32,768 and batched-token budget 1,024 remain unchanged. This is not a measured capacity
-or speed claim. Resource guards and the workspace-wide single-engine lock remain.
+or speed claim. Resource guards remain. The 4 November extension replaces the
+lifetime workspace lock with per-port ownership and serialized model startup.
 The same downloaded weights/environment are reused, including the existing DGX
 `work/serving` alias; no remote files or services were changed for this increment.
 
@@ -1051,8 +1139,8 @@ New `gemma4_e4b_bf16.json` and `sea_lion45_e2b_bf16.json` serving profiles, shar
 `gemma4_thinking.json` / `gemma4_non_thinking.json` generation controls and three
 matching direct experiment examples cover the remaining models. The 9B profile now
 uses two sequences and a 4 GiB KV pool; the new Gemma profiles use the same capacity.
-All retain 32K context and eager execution. Profiles are alternate launches under
-the existing single-engine workspace lock, not multi-instance support. See the
+All retain 32K context and eager execution. These baseline profiles share a port and
+are alternate launches. The 4 November dual-model profiles use separate ports. See the
 [serving model table and commands](../spo_legal/serving/README.md#select-a-comparison-model).
 
 Backend, environment, precision, cache/context, device, and host paths remain serving settings;
@@ -1102,14 +1190,15 @@ weights. The serving session retains ownership of its component configs and adap
 scripts/run_experiment.py --config <experiment.json>
   -> execution/configuration.py       resolve and validate settings
   -> existing ModelRuntime adapter    selected once; credentials read on execution
-  -> execution/batch.py               input checks, case dispatch and aggregate records
+  -> execution/runners/batch.py               input checks, case dispatch and aggregate records
       -> execution/scheduling.py      bounded concurrent endpoint cases
-  -> execution/case.py                direct/staged, optional repair/reconstruction
+  -> execution/runners/case.py                direct/staged, optional repair/reconstruction
 ```
 
 The loader lives under `execution/`, rather than adding a new package-root module.
 Examples are `configs/experiments/gemini_direct.example.json` and
-`qwen_direct.example.json`. Both select the existing structured development manifest;
+`deprecated/configs/slm-default-before-three-methods-20261112T134641Z/experiments/qwen35_4b/pilots/qwen_direct.example.json`.
+Both select the existing structured development manifest;
 that manifest is not an experimental train/test allocation. Copy/edit a config before
 a deliberate run. The Qwen example references a manual connection example; replace it
 with the exported connection for the actual running endpoint when appropriate.
@@ -1121,7 +1210,7 @@ Example generation settings are editable choices, not validated optimal settings
 | `experiment_id` | Required fresh directory name using letters, digits, underscores or hyphens; starts with a letter/digit. |
 | `purpose` | `development` (default) or `silver_generation`. This controls output organization, not input split membership or label acceptance. |
 | `manifest` | Required existing JSON manifest or single-split CSV packet list. |
-| `translation.system` | Required `direct` or `staged`; staged requires prepared `analyses`. |
+| `translation.system` | Required `direct`, `direct_compiled` or `staged`; all current methods require prepared `analyses`. |
 | `translation.prompt_style` / `output_mode` | Defaults `few-shot` / `schema`. |
 | `translation.correction` | Defaults false for configured experiments, including direct. Optional `reference_corrections` is 1 or 2 when enabled; the default enabled budget is 2. Contradictory settings are rejected. |
 | `model.provider` | Required `gemini`, `chat_endpoint` or `openrouter`. |
@@ -1130,7 +1219,7 @@ Example generation settings are editable choices, not validated optimal settings
 | `model.generation_config` | Optional thinking/sampling profile. Gemini maps thinking_level to thinkingConfig.thinkingLevel; OpenRouter maps reasoning_effort to reasoning.effort; endpoint controls remain capability-checked. Unsupported controls are rejected. |
 | `model.stage_generation_configs` | Optional map from known stage names to generation-profile paths. Each profile overrides the global controls only for that stage; effective values and profile fingerprints are saved. |
 | `model.temperature` | Defaults 1.0. Sampling profile files currently contain other controls, so temperature is specified here. |
-| `model.max_output_tokens` | Defaults direct 8,192 / staged 24,576 per call. |
+| `model.max_output_tokens` | Defaults direct/direct_compiled 65,536 / staged 24,576 per call. A tokenizing chat_endpoint may instead use `"remaining_context"`: count the exact prompt and assign remaining context to output. Other providers require integers. |
 | `model.request_timeout_seconds` | Defaults 90; existing adapter-specific limits apply. |
 | `reconstruction` | Defaults false. True adds reconstruction using the same selected model. |
 | `execution.concurrency` | Integer 1 to 64, default 1. Values above 1 currently require chat_endpoint; Gemini/OpenRouter remain at 1. This range is validation, not a hardware capacity recommendation. |
@@ -1188,9 +1277,10 @@ CSV selections without `case_label` use the supplied case ID in summaries; no di
 label is required to record a completed translation. On Windows, a shorter `output_root`
 can help keep deeply nested stage/transport artifact paths within host path limits.
 
-This implements the single-model configuration/launcher foundation. Remaining work:
-per-stage model/generation selection, comparison conditions,
-independent saved-result evaluation, and silver selection/export. Selecting the
+This implements the single-model configuration/launcher foundation. Subsequent work
+added saved-pair reconstruction evaluation and the direct/staged comparison launcher.
+Remaining work includes per-stage model routing, general model grids, saved-run input
+selection and silver selection/export. Selecting the
 silver-generation purpose only records candidate-generation execution. It does not
 create an accepted label pool or train a model. The proposed normalized direct-call
 subdirectory layout remains deferred.
@@ -1210,8 +1300,12 @@ ID avoided the Windows temporary-file path limit. No implementation fix, automat
 suite, staged/endpoint execution or additional paid retry accompanied this check.
 
 The current launcher selects one config with `--config`. A shell script can execute
-an explicit ordered list using that command. Built-in suite or directory-wide
-selection has not been implemented.
+an explicit ordered list using that command. The additional `scripts/run_comparison.py`
+selects direct, staged or both from one shared experiment template. It snapshots concrete
+configs, resolves every selected condition before model calls, and stops on a failed or
+interrupted condition. Directory-wide/arbitrary suites, subset selection and automatic
+resume remain unimplemented. See [the run log](EXPERIMENT_RUN_LOG.md) for command examples
+and current execution status; this launcher has source inspection only.
 
 ### Concurrent endpoint cases: handover, 28 October 2026
 
@@ -1236,7 +1330,7 @@ It does not cancel server generation or forcibly terminate threads. This can tak
 until request deadlines. SIGTERM/host loss and batch resume are separate concerns;
 partial files and the last active/unstarted membership remain inspection evidence.
 
-The prepared experiment `configs/experiments/qwen_two_case_concurrent.json` uses
+The prepared experiment `deprecated/configs/slm-default-before-three-methods-20261112T134641Z/experiments/qwen35_4b/pilots/qwen_two_case_concurrent.json` uses
 Wonosari and Bale Bandung, direct few-shot translation, native schema output,
 non-thinking generation, temperature 0.7, 16,384 output tokens, a 7,200-second deadline,
 no correction/reconstruction, and concurrency 2. It selects the exported connection
