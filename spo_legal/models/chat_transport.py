@@ -18,6 +18,7 @@ from urllib.request import HTTPRedirectHandler, ProxyHandler, Request, build_ope
 from spo_legal.storage import ArtifactIOError, atomic_json, atomic_write
 from spo_legal.models.contracts import Completion, CompletionFailure, PreparedRequest
 from spo_legal.models.streaming import choice_deltas, decode_event
+from spo_legal.models.stream_guard import StreamGuard, StreamGuardError, stream_guard_policy
 from spo_legal.models.retry import TRANSIENT_HTTP, retry_after_seconds, retry_policy
 from spo_legal.models.transport import classify_transport
 
@@ -67,6 +68,7 @@ class ChatClient:
 
     def __init__(self, connection: dict, token: str | None, timeout: float):
         self.connection, self.token, self.timeout = connection, token, timeout
+        self.guard_policy = stream_guard_policy(connection.get("stream_guard"))
 
     def model_matches(self, requested: str, returned: str | None) -> bool:
         return returned == requested
@@ -240,6 +242,11 @@ class ChatClient:
         retry_after = None
         network_io = False
         transport_error = None
+        guard_failure = None
+        content_guard = StreamGuard(
+            self.guard_policy, "content", json_mode="response_format" in request.body,
+        )
+        reasoning_guard = StreamGuard(self.guard_policy, "reasoning")
         recording_warnings = []
         upstream_provider = response_id = router_metadata = provider_error = None
         state = {"status": "preparing", "attempt": attempt, "automatic_retry": attempt > 1}
@@ -260,6 +267,8 @@ class ChatClient:
                     if rejected
                     else "provider_failed"
                     if provider_failed
+                    else "client_aborted"
+                    if guard_failure is not None
                     else "uncertain"
                     if submitted
                     else "not_submitted"
@@ -273,6 +282,8 @@ class ChatClient:
                 "retryable": retryable,
                 "retry_after_seconds": retry_after,
                 "transport_error": transport_error,
+                "stream_guard": dict(self.guard_policy),
+                "stream_guard_failure": guard_failure,
                 "recording_warnings": recording_warnings,
                 "finish_reason": finish,
                 "output_budget": {
@@ -433,6 +444,8 @@ class ChatClient:
                                     thoughts.write(thought)
                                     visible.flush()
                                     thoughts.flush()
+                                content_guard.feed(content)
+                                reasoning_guard.feed(thought)
                             if delta.finish_reason is not None:
                                 finish = delta.finish_reason
                         if time.monotonic() - last_saved >= 1:
@@ -460,7 +473,14 @@ class ChatClient:
             save("interrupted", "interrupted")
             raise
         except Exception as error:
-            if isinstance(error, HTTPError):
+            if isinstance(error, StreamGuardError):
+                category, retryable = error.code, False
+                guard_failure = {
+                    **error.details,
+                    "stream_closed": True,
+                    "provider_cancellation_confirmed": False,
+                }
+            elif isinstance(error, HTTPError):
                 # Gateways can fail after the backend accepted generation work.
                 rejected = error.code < 500 and error.code != 408
                 category = "http_" + str(error.code)

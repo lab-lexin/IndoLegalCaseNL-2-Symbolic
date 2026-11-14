@@ -11,6 +11,7 @@ from urllib.parse import urlsplit
 from spo_legal.errors import InputError
 from spo_legal.models.generation import GENERATION_CONTROLS
 from spo_legal.models.retry import retry_policy
+from spo_legal.models.stream_guard import stream_guard_policy
 
 
 def load_connection(path: Path) -> dict:
@@ -29,6 +30,7 @@ def load_connection(path: Path) -> dict:
         "model_identity",
         "allow_insecure_http",
         "retry",
+        "stream_guard",
     }
     if (
         not isinstance(value, dict)
@@ -135,6 +137,7 @@ def load_connection(path: Path) -> dict:
         "reasoning_parser",
         "profile_sha256",
         "server_id",
+        "server_run",
     }
     if (
         not isinstance(identity, dict)
@@ -143,6 +146,7 @@ def load_connection(path: Path) -> dict:
     ):
         raise InputError("invalid_endpoint_model_identity")
     value["retry"] = retry_policy(value.get("retry"), default_attempts=1)
+    value["stream_guard"] = stream_guard_policy(value.get("stream_guard"))
     value["base_url"] = value["base_url"].rstrip("/")
     value["configuration_sha256"] = hashlib.sha256(payload).hexdigest()
     return value

@@ -15,7 +15,11 @@ from spo_legal.models.contracts import (
 )
 from spo_legal.models.environment import explicit_environment
 from spo_legal.models.adapters.openrouter.client import OpenRouterClient
-from spo_legal.models.adapters.openrouter.settings import load_connection, model_name, validate_controls
+from spo_legal.models.adapters.openrouter.settings import (
+    load_connection,
+    model_name,
+    validate_controls,
+)
 
 
 class OpenRouterRuntime:
@@ -51,6 +55,7 @@ class OpenRouterRuntime:
             "idle_timeout_seconds": self.connection["idle_timeout_seconds"],
             "max_attempts": self.connection["retry"]["max_attempts"],
             "retry_policy": deepcopy(self.connection["retry"]),
+            "stream_guard": dict(self.connection["stream_guard"]),
             "backend": "openrouter_chat_completions",
             "endpoint": self.connection["base_url"],
             "connection_sha256": self.connection["configuration_sha256"],
@@ -58,6 +63,7 @@ class OpenRouterRuntime:
             "accepted_model_aliases": deepcopy(self.connection["model_aliases"]),
             "capabilities": self.connection["capabilities"],
             "capabilities_source": "request_requirements_not_provider_guarantees",
+            "send_temperature": self.connection["send_temperature"],
         }
 
     def prepare(self, request: ModelRequest) -> PreparedRequest:
@@ -73,6 +79,10 @@ class OpenRouterRuntime:
             "provider": deepcopy(self.connection["provider"]),
             **{key: value for key, value in options.items() if key != "reasoning_effort"},
         }
+        if not self.connection["send_temperature"]:
+            # Some model routes reject sampling temperature. Omission is explicit
+            # connection policy and remains visible in the exact recorded request.
+            body.pop("temperature")
         # The neutral request has no stage; initial routing uses one configured model
         # for every enabled stage and refuses unequal stage model overrides above.
         body["model"] = self.models["translator"] or self.models["verbalizer"]
