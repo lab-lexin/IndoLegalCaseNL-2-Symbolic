@@ -20,8 +20,7 @@ runs/manual/bondowoso/*
 .ruff_cache/
 
 # Generated preparation artifacts remain inspectable locally.
-deprecated/*
-!deprecated/small_lm/
+/deprecated/
 
 # Runtime environments, weights, private credentials and serving records.
 /work/
