@@ -61,6 +61,7 @@ def export_connection(run_dir: Path, output: Path) -> Path:
             "reasoning_parser": profile["server"].get("reasoning_parser", "qwen3"),
             "profile_sha256": record["profile_sha256"],
             "server_id": record["server_id"],
+            "server_run": str(run_dir.resolve()),
         },
     }
     if output.exists() or output.is_symlink():

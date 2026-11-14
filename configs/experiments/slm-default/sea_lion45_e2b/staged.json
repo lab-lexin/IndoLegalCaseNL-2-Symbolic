@@ -1,0 +1,29 @@
+{
+  "format_version": 1,
+  "experiment_id": "slm-sea_lion45_e2b-staged-test100-20261112-001",
+  "purpose": "evaluation",
+  "manifest": "data/nl_packets/theft/v1/splits/test_100.csv",
+  "reconstruction": false,
+  "translation": {
+    "system": "staged",
+    "prompt_style": "few-shot",
+    "output_mode": "schema",
+    "correction": false,
+    "validation_mode": "observe"
+  },
+  "model": {
+    "provider": "chat_endpoint",
+    "name": "spo-sea-lion45-e2b",
+    "connection_config": "work/serving/connections/slm-default/sea_lion45_e2b-test100-c8-20261112-001.json",
+    "generation_config": "configs/generation/gemma4_non_thinking.json",
+    "temperature": 1.0,
+    "max_output_tokens": "remaining_context",
+    "request_timeout_seconds": 86400
+  },
+  "execution": {
+    "concurrency": 8,
+    "stop_on_failure": false,
+    "continuable": true
+  },
+  "output_root": "runs"
+}

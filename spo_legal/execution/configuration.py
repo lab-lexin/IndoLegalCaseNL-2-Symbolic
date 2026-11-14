@@ -115,13 +115,16 @@ def resolve_experiment(
     execution = require_fields(
         config.get("execution", {}),
         required=set(),
-        optional={"concurrency", "stop_on_failure"},
+        optional={"concurrency", "stop_on_failure", "continuable"},
     )
     concurrency = execution.get("concurrency", 1)
     validate_concurrency(concurrency)
     stop_on_failure = boolean(
         execution.get("stop_on_failure", system_name == "staged")
     )
+    continuable = boolean(execution.get("continuable", False))
+    if continuable and (reconstruction or repairs):
+        raise InputError("continuable_requires_translation_only_correction_off")
     model = require_fields(
         config["model"],
         required={"provider"},
@@ -249,7 +252,8 @@ def resolve_experiment(
             "request_policy": policy,
         },
         "settings": settings,
-        "execution": {"concurrency": concurrency, "stop_on_failure": stop_on_failure},
+        "execution": {"concurrency": concurrency, "stop_on_failure": stop_on_failure,
+                      "continuable": continuable},
         "translation_prompt_versions": system.prompt_versions,
         "semantic_evaluation": "not_requested",
     }
@@ -260,7 +264,7 @@ def resolve_experiment(
         from spo_legal.evaluation.configuration import resolve_judge
 
         judge = resolve_judge(config["evaluation"], root=root, env_file=environment)
-        if concurrency > 1 and judge.runtime.provider not in CONCURRENT_PROVIDERS:
+        if concurrency > 1 and judge.record["provider"] not in CONCURRENT_PROVIDERS:
             raise InputError("concurrent_cases_require_supported_judge_provider")
         record["semantic_evaluation"] = judge.record
         judge_options["judge_configuration"] = judge
@@ -272,6 +276,7 @@ def resolve_experiment(
             **judge_options,
             **settings,
             "concurrency": concurrency,
+            "continuable": continuable,
             "manifest_file": manifest,
             "project_root": root,
             "env_file": environment,

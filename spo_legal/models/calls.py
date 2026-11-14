@@ -4,9 +4,12 @@ from __future__ import annotations
 
 import hashlib
 from collections.abc import Callable
+from pathlib import Path
 
+from spo_legal.artifacts.layout import stage_directory
+from spo_legal.artifacts.recorder import RunRecorder, write_json
 from spo_legal.errors import InputError
-from spo_legal.storage import atomic_write
+from spo_legal.models.checkpoints import Replay, commit
 from spo_legal.models.contracts import (
     CompletionFailure,
     ModelRequest,
@@ -18,8 +21,7 @@ from spo_legal.models.generation import (
     validate_stage_generation_controls,
 )
 from spo_legal.prompts.common import CompiledPrompt
-from spo_legal.artifacts.layout import stage_directory
-from spo_legal.artifacts.recorder import RunRecorder, write_json
+from spo_legal.storage import atomic_write
 
 
 class RecordedCalls:
@@ -35,12 +37,14 @@ class RecordedCalls:
         output_mode: str,
         generation_controls: dict | None = None,
         stage_generation_controls: dict | None = None,
+        resume_source: Path | None = None,
     ):
         self.recorder = recorder
         self.runtime = runtime
         self.temperature = temperature
         self.max_output_tokens = max_output_tokens
         self.output_mode = output_mode
+        self.replay = Replay(resume_source)
         self.generation_controls = validate_generation_controls(
             generation_controls or {}
         )
@@ -159,6 +163,7 @@ class RecordedCalls:
         atomic_write(self.recorder.artifact(stage, "response.txt"), result.text.encode("utf-8"))
         if result.reasoning is not None:
             atomic_write(self.recorder.artifact(stage, "reasoning.txt"), result.reasoning.encode("utf-8"))
+        commit(self.recorder, stage)
         return result.text
 
     def generate(
@@ -172,6 +177,17 @@ class RecordedCalls:
     ) -> str:
         """Record a normal call, or explicitly supplied offline fixture content."""
         request = self.save_prompt(stage, prompt, output_mode or self.output_mode)
+        reused = self.replay.response(self.recorder, stage)
+        if reused is not None:
+            if self.runtime is not None:
+                self.recorder.metadata["requested_models"] = {
+                    **self.recorder.metadata.get("requested_models", {}),
+                    **{key: value for key, value in self.runtime.requested_models.items()
+                       if value is not None},
+                }
+            self.recorder.metadata["model_translation"] = True
+            self.recorder.save()
+            return reused
         if self.runtime is not None:
             return self.complete(stage, request)
         if fixture is None:

@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "name": "gemma4_e4b: selected test100, staged and direct SR",
+  "workspace": "work/serving",
+  "models": [
+    {
+      "id": "gemma4_e4b",
+      "serving_config": "configs/serving/slm-default/gemma4_e4b.json",
+      "experiments": [
+        "configs/experiments/slm-default/gemma4_e4b/staged.json",
+        "configs/experiments/slm-default/gemma4_e4b/direct.json"
+      ]
+    }
+  ],
+  "continuable": true
+}

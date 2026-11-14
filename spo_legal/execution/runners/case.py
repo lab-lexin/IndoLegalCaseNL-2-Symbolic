@@ -2,17 +2,21 @@
 
 from __future__ import annotations
 
-from datetime import datetime, timezone
 import hashlib
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 from uuid import uuid4
 
+from spo_legal.artifacts.layout import ARTIFACT_LAYOUT_VERSION, stage_file
+from spo_legal.artifacts.recorder import RunRecorder, write_json
 from spo_legal.correction.procedure import correct_references
 from spo_legal.correction.prompts import REFERENCE_CORRECTION_PROMPT_VERSION
 from spo_legal.diagnostics import failure_hint
 from spo_legal.errors import InputError
+from spo_legal.execution.reports.usage import summarize_usage
 from spo_legal.execution.results import RunResult
+from spo_legal.models.calls import RecordedCalls
 from spo_legal.models.contracts import (
     DEFAULT_MAX_OUTPUT_TOKENS,
     DEFAULT_REQUEST_TIMEOUT,
@@ -46,10 +50,6 @@ from spo_legal.translation.contracts import (
     validate_validation_mode,
 )
 from spo_legal.translation.registry import get_translation_system
-from spo_legal.models.calls import RecordedCalls
-from spo_legal.artifacts.layout import ARTIFACT_LAYOUT_VERSION, stage_file
-from spo_legal.artifacts.recorder import RunRecorder, write_json
-from spo_legal.execution.reports.usage import summarize_usage
 
 
 def _load_case_input(
@@ -220,8 +220,8 @@ def _run_downstream(
     """Reconstruct from SR alone; only the judge receives the original text."""
     if not translation_only:
         if judge_configuration is not None:
-            from spo_legal.execution.runners.evaluation import judge_pair
             from spo_legal.evaluation.inputs import source_elements
+            from spo_legal.execution.runners.evaluation import judge_pair
 
             # Validate the original selection before spending on reconstruction.
             # Only the judge receives this text; reconstruct() receives the SR alone.
@@ -258,6 +258,7 @@ def execute(
     stage_generation_controls: dict[str, dict[str, Any]] | None = None,
     judge_configuration=None,
     origin_translation_dir: Path | None = None,
+    resume_source: Path | None = None,
 ) -> RunResult:
     """Process one packet/core, optionally stopping at SR, and retain each boundary."""
     if verbalize_only and translation_only:
@@ -314,11 +315,16 @@ def execute(
             connection_file=connection_file,
         )
     run_id = uuid4().hex[:8]
+    from spo_legal.execution.resume import attempts
+    previous_attempts = attempts(storage_path(output_dir)) if resume_source else []
     directory = storage_path(output_dir) / run_id
     directory.mkdir(parents=True, exist_ok=False)
     storage_report = preflight_storage(directory)
     metadata: dict[str, Any] = {
         "run_id": run_id,
+        "attempt_number": len(previous_attempts) + 1,
+        "resume_source": str(resume_source) if resume_source else None,
+        "resume_terminal": False,
         "storage_preflight": storage_report,
         "schema_version": None,
         "artifact_layout_version": ARTIFACT_LAYOUT_VERSION,
@@ -396,6 +402,7 @@ def execute(
         output_mode=output_mode,
         generation_controls=generation_controls,
         stage_generation_controls=stage_generation_controls,
+        resume_source=resume_source,
     )
 
     try:
@@ -417,6 +424,7 @@ def execute(
             "completed_fixture" if provider == "fixture" else "completed"
         )
         metadata["stage"] = "complete"
+        metadata["resume_terminal"] = True
         exit_code = 0
     except KeyboardInterrupt:
         metadata["status"] = "interrupted"
@@ -461,6 +469,22 @@ def execute(
             if pending.get("request_state") == "uncertain":
                 diagnostic["completion_metadata"] = pending
         metadata["status"] = "failed"
+        # Invalid model output is a terminal experimental outcome. Infrastructure
+        # failures/interruption remain unfinished; resuming never silently retries
+        # a diagnostic candidate or truncation to obtain a better answer.
+        metadata["resume_terminal"] = (
+            isinstance(exc, InputError) and not str(exc).startswith("resume_")
+            and str(exc) not in {
+                "missing_api_key", "invalid_endpoint_credential_file",
+                "endpoint_credential_file_unavailable",
+            }
+        ) or (isinstance(exc, CompletionFailure) and exc.category in {
+            "output_limit_reached", "incomplete_model_response",
+            "degenerate_whitespace", "degenerate_repetition",
+            "degenerate_spo_repetition", "degenerate_reference_pattern",
+            "prompt_exceeds_context_no_truncation",
+            "prompt_and_output_budget_exceed_context_no_truncation",
+        })
         if judge_configuration is not None and metadata["evaluation"]["status"] == "not_run":
             metadata["evaluation"] = {"status": "skipped", "reason": "preceding_stage_failed"}
         for stage in metadata.get("translation_stage_statuses", {}):

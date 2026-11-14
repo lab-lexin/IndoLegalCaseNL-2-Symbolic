@@ -12,9 +12,27 @@ from pathlib import Path
 from time import monotonic
 from typing import Any
 
+from spo_legal.artifacts.recorder import write_json
 from spo_legal.correction.prompts import REFERENCE_CORRECTION_PROMPT_VERSION
 from spo_legal.errors import InputError
+from spo_legal.execution.reports.cases import case_summary_row
+from spo_legal.execution.reports.usage import combine_usage, summarize_usage
 from spo_legal.execution.results import BatchResult
+from spo_legal.execution.resume import (
+    attempt_usage,
+    attempts,
+    claim,
+    queue_entries,
+    setup_contract,
+    terminal,
+    verify_contract,
+)
+from spo_legal.execution.runners.case import execute
+from spo_legal.execution.scheduling import (
+    CONCURRENT_PROVIDERS,
+    run_concurrent_cases,
+    validate_concurrency,
+)
 from spo_legal.models.contracts import (
     DEFAULT_MAX_OUTPUT_TOKENS,
     DEFAULT_REQUEST_TIMEOUT,
@@ -24,7 +42,9 @@ from spo_legal.models.contracts import (
     validate_temperature,
 )
 from spo_legal.models.generation import (
-    read_generation_controls, validate_generation_controls, validate_stage_generation_controls,
+    read_generation_controls,
+    validate_generation_controls,
+    validate_stage_generation_controls,
 )
 from spo_legal.models.runtime import MODEL_PROVIDERS, create_model_runtime
 from spo_legal.packets import check_manifest, read_manifest
@@ -32,20 +52,20 @@ from spo_legal.reconstruction.prompts import VERBALIZER_PROMPT_VERSION
 from spo_legal.representation.schema import read_json
 from spo_legal.translation.contracts import correction_limit, validate_validation_mode
 from spo_legal.translation.registry import TRANSLATION_SYSTEMS, get_translation_system
-from spo_legal.execution.runners.case import execute
-from spo_legal.artifacts.recorder import write_json
-from spo_legal.execution.scheduling import (
-    CONCURRENT_PROVIDERS,
-    run_concurrent_cases,
-    validate_concurrency,
-)
-from spo_legal.execution.reports.cases import case_summary_row
-from spo_legal.execution.reports.usage import combine_usage, summarize_usage
 
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 
 
-def execute_batch(
+def execute_batch(*, output_dir: Path, continuable: bool = False, **options) -> BatchResult:
+    """Exclusively own the batch; compatibility is checked before changing records."""
+    from spo_legal.storage import storage_path
+
+    output = storage_path(output_dir)
+    with claim(output):
+        return _execute_batch(output_dir=output, continuable=continuable, **options)
+
+
+def _execute_batch(
     *,
     manifest_file: Path,
     output_dir: Path,
@@ -73,6 +93,7 @@ def execute_batch(
     experiment_record: dict[str, Any] | None = None,
     concurrency: int = 1,
     judge_configuration=None,
+    continuable: bool = False,
 ) -> BatchResult:
     """Run a checked selection without CLI parsing or implicit console output.
 
@@ -145,11 +166,27 @@ def execute_batch(
     from spo_legal.storage import preflight_storage, storage_path
 
     output = storage_path(output_dir)
-    output.mkdir(parents=True, exist_ok=False)
+    resuming = output.exists()
+    contract = None
+    if continuable:
+        if experiment_record is None or not translation_only or repairs:
+            raise InputError("continuable_requires_configured_translation_only_correction_off")
+        if not provenance["valid"]:
+            raise InputError("resume_packet_selection_invalid")
+        contract = setup_contract(project_root, experiment_record, manifest,
+                                  runtime.request_policy if runtime is not None else {})
+    if resuming:
+        if not continuable:
+            raise InputError("experiment_output_exists")
+        verify_contract(output / "resume_contract.json", contract)
+    else:
+        output.mkdir(parents=True, exist_ok=False)
     storage_report = preflight_storage(output)
     case_root = output / "cases" if experiment_record is not None else output
     case_names = {identifier: f"c{index:04d}" for index, identifier in enumerate(packet_ids, 1)}
-    if experiment_record is not None:
+    if experiment_record is not None and not resuming:
+        if contract is not None:
+            write_json(output / "resume_contract.json", contract)
         write_json(output / "experiment.json", experiment_record)
         write_json(
             output / "packets.json",
@@ -235,6 +272,37 @@ def execute_batch(
         "not_run_packet_ids": [entry["packet_id"] for entry in manifest["entries"]],
         "active_packet_ids": [],
     }
+    entries = manifest["entries"]
+    resume_sources = {}
+    prior_elapsed = 0.0
+    if resuming:
+        previous = read_json(output / "summary.json") if (output / "summary.json").exists() else {}
+        done, entries, resume_sources = queue_entries(entries, case_root, case_names)
+        from spo_legal.execution.results import RunResult
+
+        for entry, directory, run in done:
+            result = RunResult(run["status"], directory, 0 if run["status"] == "completed" else 2,
+                               run.get("failure", {}).get("category"), None,
+                               run.get("translation_outcome"), run.get("usage"))
+            row = case_summary_row(entry, result, run, directory.relative_to(output).as_posix())
+            row["usage"] = attempt_usage(directory.parent)
+            row["resume_terminal"] = True
+            summary["cases"].append(row)
+        summary["not_run_packet_ids"] = [e["packet_id"] for e in entries]
+        prior_elapsed = previous.get("elapsed_seconds", 0) or 0
+        summary["started_at"] = previous.get("started_at", summary["started_at"])
+        # Preserve each coordinator session, including its queue/failure evidence.
+        from uuid import uuid4
+        sessions = output / "sessions"
+        sessions.mkdir(parents=True, exist_ok=True)
+        write_json(sessions / (uuid4().hex + ".json"), previous)
+        summary["resume_count"] = previous.get("resume_count", 0) + 1
+        summary["resumed_at"] = datetime.now(timezone.utc).isoformat()
+    summary["continuable"] = continuable
+    summary["session_started_at"] = datetime.now(timezone.utc).isoformat()
+    summary["elapsed_before_session"] = prior_elapsed
+    summary["usage"] = (combine_usage(attempt_usage(case_root / case_names[key]) for key in packet_ids)
+                        if continuable else combine_usage(case["usage"] for case in summary["cases"]))
     write_json(output / "summary.json", summary)
 
     order = {identifier: index for index, identifier in enumerate(packet_ids)}
@@ -276,6 +344,7 @@ def execute_batch(
             stage_generation_controls=stage_generation_controls,
             request_timeout=request_timeout,
             output_mode=output_mode,
+            resume_source=resume_sources.get(entry["packet_id"]),
         )
 
     def start_entry(entry):
@@ -295,11 +364,19 @@ def execute_batch(
             )
             save_evaluations()
         row = case_summary_row(entry, result, run, result.output_dir.relative_to(output).as_posix())
+        row["resume_terminal"] = terminal(run)
+        if continuable:
+            row["usage"] = attempt_usage(result.output_dir.parent)
+            row["attempt_paths"] = [p.relative_to(output).as_posix()
+                                    for p, _ in attempts(result.output_dir.parent)]
         summary["cases"].append(row)
         summary["active_packet_ids"].remove(entry["packet_id"])
         summary["cases"].sort(key=lambda item: order[item["packet_id"]])
         summary["usage"] = combine_usage(case["usage"] for case in summary["cases"])
-        summary["elapsed_seconds"] = round(monotonic() - started, 3)
+        summary["elapsed_seconds"] = round(prior_elapsed + monotonic() - started, 3)
+        if continuable:
+            summary["usage"] = combine_usage(attempt_usage(case_root / case_names[key])
+                                             for key in packet_ids)
         completion = run.get("failure", {}).get("completion_metadata", {})
         uncertain = completion.get("request_state") == "uncertain"
         stopped = uncertain or (stop_on_failure and result.exit_code != 0)
@@ -327,16 +404,19 @@ def execute_batch(
             save_evaluations()
         # Keep unexpected worker failures auditable without leaking exception text.
         saved = list((case_root / case_names[entry["packet_id"]]).glob("*/run.json"))
-        run = read_json(saved[0]) if len(saved) == 1 else {}
+        saved = sorted(saved, key=lambda p: p.stat().st_mtime_ns)
+        run = read_json(saved[-1]) if saved else {}
         row = {
             "packet_id": entry["packet_id"],
             "status": "failed",
             "failure_category": "case_worker_failed",
             "exception_type": type(error).__name__,
-            "run_path": saved[0].parent.relative_to(output).as_posix()
-            if len(saved) == 1
+            "run_path": saved[-1].parent.relative_to(output).as_posix()
+            if saved
             else None,
-            "usage": run.get("usage") or summarize_usage(run.get("stages", {})),
+            "usage": attempt_usage(case_root / case_names[entry["packet_id"]])
+            if continuable else run.get("usage") or summarize_usage(run.get("stages", {})),
+            "resume_terminal": False,
         }
         from spo_legal.storage import ArtifactIOError
         if isinstance(error, ArtifactIOError):
@@ -354,7 +434,7 @@ def execute_batch(
     interrupted = False
     if concurrency > 1:
         interrupted = run_concurrent_cases(
-            manifest["entries"],
+            entries,
             concurrency=concurrency,
             worker=run_entry,
             on_start=start_entry,
@@ -363,7 +443,7 @@ def execute_batch(
             on_interrupt=interrupt_batch,
         )
     else:
-        for entry in manifest["entries"]:
+        for entry in entries:
             start_entry(entry)
             try:
                 result = run_entry(entry)
@@ -372,27 +452,30 @@ def execute_batch(
                     status="interrupted", interrupted_packet_id=entry["packet_id"]
                 )
                 saved = list((case_root / case_names[entry["packet_id"]]).glob("*/run.json"))
-                if len(saved) == 1:
-                    interrupted = read_json(saved[0])
+                saved = sorted(saved, key=lambda p: p.stat().st_mtime_ns)
+                if saved:
+                    interrupted_run = read_json(saved[-1])
                     if judge_configuration is not None:
-                        from spo_legal.execution.runners.evaluation import evaluation_row
+                        from spo_legal.execution.runners.evaluation import (
+                            evaluation_row,
+                        )
 
                         evaluation_rows[order[entry["packet_id"]]] = evaluation_row(
-                            entry["packet_id"], interrupted,
-                            run_path=saved[0].parent.relative_to(output).as_posix(),
+                            entry["packet_id"], interrupted_run,
+                            run_path=saved[-1].parent.relative_to(output).as_posix(),
                         )
                         save_evaluations()
                     summary["interrupted_case"] = {
                         "packet_id": entry["packet_id"],
-                        "run_path": saved[0].parent.relative_to(output).as_posix(),
-                        "status": interrupted["status"],
-                        "usage": interrupted.get("usage"),
+                        "run_path": saved[-1].parent.relative_to(output).as_posix(),
+                        "status": interrupted_run["status"],
+                        "usage": attempt_usage(saved[-1].parent.parent),
                     }
                     summary["active_packet_ids"].remove(entry["packet_id"])
                     summary["usage"] = combine_usage(
                         [
                             *[row["usage"] for row in summary["cases"]],
-                            interrupted.get("usage") or combine_usage([]),
+                            attempt_usage(saved[-1].parent.parent),
                         ]
                     )
                 summary["finished_at"] = datetime.now(timezone.utc).isoformat()
@@ -410,7 +493,13 @@ def execute_batch(
         and not summary["not_run_packet_ids"]
         and all(row["status"] == "completed" for row in summary["cases"])
     )
-    summary["elapsed_seconds"] = round(monotonic() - started, 3)
+    summary["elapsed_seconds"] = round(prior_elapsed + monotonic() - started, 3)
+    if continuable:
+        summary["unfinished_packet_ids"] = [identifier for identifier in packet_ids
+            if not (rows := attempts(case_root / case_names[identifier]))
+            or not terminal(rows[-1][1])]
+        summary["usage"] = combine_usage(attempt_usage(case_root / case_names[key])
+                                         for key in packet_ids)
     summary["status"] = (
         "interrupted" if interrupted else "completed" if complete else "failed"
     )

@@ -46,7 +46,8 @@ def execute_experiment(
         config_file, project_root=project_root, env_file=env_file
     )
     output = storage_path(experiment.output_dir)
-    if output.exists():
+    existing = output.exists()
+    if existing and not experiment.batch_options["continuable"]:
         raise InputError("experiment_output_exists")
     try:
         return execute_batch(
@@ -57,12 +58,19 @@ def execute_experiment(
             progress=progress,
         )
     except (OSError, InputError) as error:
+        if isinstance(error, InputError) and (
+            str(error) in {"experiment_already_running", "experiment_output_exists"}
+            or str(error).startswith("resume_")
+        ):
+            # A refused claim/setup check must not finalize another coordinator's
+            # live output, including a directory created after our initial check.
+            raise
         if isinstance(error, FileExistsError) and error.filename == str(output):
             # A competing launcher may have created this root after our check.
             raise
         # Finalize a newly-created experiment even if initialization never reached
         # a case. A permanently inaccessible disk may also prevent this report.
-        if output.exists():
+        if output.exists() and not existing:
             try:
                 summary_file = output / "summary.json"
                 summary = read_json(summary_file) if summary_file.exists() else {"cases": []}
