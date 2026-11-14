@@ -1,0 +1,416 @@
+{
+  "packet_id": "42971f22e285cd0c83fd62a586b23233",
+  "case_id": "42971f22e285cd0c83fd62a586b23233",
+  "case_label": "42971f22e285cd0c83fd62a586b23233.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/42971f22e285cd0c83fd62a586b23233.xml",
+    "sha256": "7e8809ee36ac215bf507799f1c31648288e00b86be06d904cd7c725a8747bfe3",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 288,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p288"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksudkan dengan unsur barang siapa adalah subyek hukum baik perorangan naturlijk person maupun badan hukum personen recht",
+      "line": 289,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 145,
+      "id": "p289"
+    },
+    {
+      "text": "bahwa dalam perkara ini subyek hukumyang didakwa adalah terdakwa yang merupakan subyek hukum perorangan yaitu seorang yang bernama wiwin dwi susanti binti seno",
+      "line": 290,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 159,
+      "id": "p290"
+    },
+    {
+      "text": "menimbang bahwa dalam persidangan telah diperiksa identitas lengkap terdakwa dan benar bahwa terdakwa adalah wiwin dwi susanti binti seno dan seluruh identitas terdakwa telah sesuai dengan surat dakwaan oleh karena itu tidak mungkin terjadi salah mendakwa orang error in persona",
+      "line": 291,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 278,
+      "id": "p291"
+    },
+    {
+      "text": "selain itu selama proses pemeriksaan di persidangan terdakwa dalam keadaan sehat baik jasmani maupun rohani sehingga pemeriksaan terhadap terdakwa dipersidangan telah sesuai dan sah menurut hokum",
+      "line": 292,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 195,
+      "id": "p292"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian yuridis tersebut di atas maka unsur barangsiapa telah terbukti dan terpenuhi secara sah dan meyakinkan menurut hukum",
+      "line": 293,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 151,
+      "id": "p293"
+    },
+    {
+      "text": "ad 2 mengambil barang sesuatu yang seluruhnya atau sebagaian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 294,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "p294"
+    },
+    {
+      "text": "menimbang bahwa perbuatan mengambil berarti perbuatan yang mengakibatkan barang dibawah kekuasaan yang melakukan atau yang mengakibatkan barang berada diluar kekuasaan pemiliknya",
+      "line": 295,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 178,
+      "id": "p295"
+    },
+    {
+      "text": "menimbang bahwa hoge raad dalam berbagai arrestnya antara lain arrestnya tanggal 12 nopember 1894 w",
+      "line": 296,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 99,
+      "id": "p296"
+    },
+    {
+      "text": "6578 dan dalam arrestnya tanggal 4 maret 1935 halaman 681 w 12932 antara lain telah memutuskan perbuatan mengambil itu telah selesai jika benda tersebut telah berada ditangan pelaku walaupun benar bahwa ia kemudian telah melepaskan kembali benda yang bersangkutan karena ketahuan oleh orang lain",
+      "line": 297,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 295,
+      "id": "p297"
+    },
+    {
+      "text": "menimbang bahwa unsur ini berkait dengan barang dimana barang adalah bagian dari harta benda seseorang dengan demikian harus ditafsirkan sesuatu yang mempunyai nilai di dalam kehidupan ekonomi seseorang",
+      "line": 298,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 202,
+      "id": "p298"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi saksi keterangan terdakwa serta barang bukti yang diajukan di depan persidangan telah diperoleh fakta fakta hukum sebagai berikut pada hari kamis tanggal 27 oktober 2016 sekitar pukul 17 00 wib di komp lek rumah sakit dr",
+      "line": 299,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 258,
+      "id": "p299"
+    },
+    {
+      "text": "asmir dkt kelurahan kutowinangun kecamatan tingkir kota salatiga terdakwa telah mengambil tanpa ijin pemiliknya 2 dua tas warna biru donker dan warna pink yang diletakkan di atas kursi di dekat lapangan bola volly ketika terjadi pertandingan volly di komplek rumah sakit dr",
+      "line": 300,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 273,
+      "id": "p300"
+    },
+    {
+      "text": "asmir dkt kelurahan kutowinangun kecamatan tingkir kota salatiga",
+      "line": 301,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 64,
+      "id": "p301"
+    },
+    {
+      "text": "bahwa 2 dua tas tersebut adalah milik saksi titin prasetyawati binti warsito dan milik saksi ali agus diara binti kasno yang di dalamnya berisi barang barang yang berupa handphone serta dompet yang berisi uang kartu kartu atm dan kartu pelajar milik saksi saksi korban nurul aisyiah titin prasetyawati eli agus diara dwi pujiana dan kartika andriyana yang pada waktu kejadian tersebut dititipkan kepada saksi eka fitriya tiwik binti trimo untuk dijaga sementara saksi saksi korban bermain bola voli",
+      "line": 302,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 498,
+      "id": "p302"
+    },
+    {
+      "text": "bahwa barang barang tersebut masing masing adalah sebagai berikut",
+      "line": 303,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "p303"
+    },
+    {
+      "text": "yang berada di dalam tas biru dongker milik saksi titin prasetyawati 1 satu buah dompet warna coklat milik saksi dwi pujiana 1 satu buah dompet warna merah marun milik saksi titin prasetyawati",
+      "line": 304,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 192,
+      "id": "p304"
+    },
+    {
+      "text": "1 satu buah dompet warna merah tua milik saksi nurul aisyiah 1 satu buah dompet warna hitam milik saksi kartika andriyani 1 satu buah kartu atm bank mandiri milik saksi titin prasetyawati 3 tiga buah kartu atm bank bri milik saksi titin prasetyawati dan milik saksi dwi pujiana",
+      "line": 305,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 277,
+      "id": "p305"
+    },
+    {
+      "text": "1 satu buah kartu atm bank bpd jateng milik saksi nurul aisyiah 1 satu buah kartu pelajar atas nama kartika andriyani milik saksi kartika andriyani",
+      "line": 306,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 147,
+      "id": "p306"
+    },
+    {
+      "text": "1 satu buah handphone merk venera warna casing hitam garis biru dengan nomor imei 354718067441823 milik saksi kartika andriyani",
+      "line": 307,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "p307"
+    },
+    {
+      "text": "1 satu buah handphone merk htc warna casing hitam dengan nomor imei 356871040803805 milik saksi dwi pujiana",
+      "line": 308,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 107,
+      "id": "p308"
+    },
+    {
+      "text": "1 satu buah power bank merk advance warna biru milik saksi kartika andriyani",
+      "line": 309,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 76,
+      "id": "p309"
+    },
+    {
+      "text": "1 satu buah handphone merk samsung j warna casing putih dengan nomor imei 354921 07 20 207634 1 dan 354922 07207634 9 milik saksi nurul aisyiah",
+      "line": 310,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 143,
+      "id": "p310"
+    },
+    {
+      "text": "1 satu buah handphone merk nokia warna casing hitam dengan nomor imei 359986 294866 5 milik saksi dwi pujiana",
+      "line": 311,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 109,
+      "id": "p311"
+    },
+    {
+      "text": "1 satu buah handphone samsung ac 3 warna casing hitam dengan nomor imei 1651 06 551760 3 milik saksi dwi pujiana",
+      "line": 312,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 112,
+      "id": "p312"
+    },
+    {
+      "text": "1 satu buah handphone advan warna casing hitam dengan nomor imei 352433070111163 dan 352433070111171 milik saksi titin prasetyawati",
+      "line": 313,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "p313"
+    },
+    {
+      "text": "uang tunai sebesar rp 380 000 tiga ratus ribu rupiah milik saksi nurul aisyiah",
+      "line": 314,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 78,
+      "id": "p314"
+    },
+    {
+      "text": "uang tunai sebesar rp 400 000 empat ratus ribu rupiah milik saksi dwi pujiana yang berada di dalam tas warna pink milik saksi eli agus diara adalah 1 satu buah handphone merk lenovo warna casing hitam dengan nomor imei 867804025020170 dan 867804025020188 milik saksi eli agus diara",
+      "line": 315,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 281,
+      "id": "p315"
+    },
+    {
+      "text": "menimbang bahwa dari uang uang tersebut terdakwa menggunakan rp 280 000 dua ratus delapan puluh ribu rupiah untuk upah membuka pasword di counter karena ada beberapa handphone yang menggunakan password kemudian yang rp 45 000 empat puluh lima ribu rupiah terdakwa gunakan untuk beli casing dan yang selebihnya sudah habis dipakai terdakwa untuk menutupi kebutuhan sehari hari kemudian dari handphone handphone tersebut yang 1 satu unit handphone merk samsung j 1 satu unit handphone merk nokia dan 1 satu unit handphone merk lenovo terdakwa berikan kepada anak terdakwa yaitu saksi widi wicaksono sedangkan 1 satu unit handphone merk advan dan 1 satu unit handphone merk samsung ac 3 terdakwa pinjamkan kepada keponakan terdakwa yaitu saksi wisnu yuda nugroho sedangkan 1 satu unit handphone merk venera 1 satu unit handphone merk htc 1 satu buah power bank merk advance kartu kartu atm kartu pelajar dan dompet dompet terdakwa simpan di rumah",
+      "line": 316,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 943,
+      "id": "p316"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum tersebut maka unsur ke 2 menjadi terpenuhi",
+      "line": 317,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 81,
+      "id": "p317"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut di atas terdakwa dapat dinyatakan terbukti secara sah dan meyakinkan bersalah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 283,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 237,
+      "id": "c283"
+    },
+    {
+      "text": "menimbang bahwa terdakwa oleh penuntut umum telah didakwa dengan dakwaan tunggal yaitu melakukan tindak pidana sebagaimana diatur dan diancam pidana dalam pasal 362 kuhp yang unsur unsur pasalnya adalah sebagai berikut",
+      "line": 284,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "c284"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 285,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c285"
+    },
+    {
+      "text": "2 mengambil barang sesuatu yang seluruhnya atau sebagaian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 286,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 128,
+      "id": "c286"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 287,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c287"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 362 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 284,
+        "start_column": 0,
+        "end_line": 317,
+        "end_column": 81
+      },
+      "passage_ids": [
+        "p288",
+        "p289",
+        "p290",
+        "p291",
+        "p292",
+        "p293",
+        "p294",
+        "p295",
+        "p296",
+        "p297",
+        "p298",
+        "p299",
+        "p300",
+        "p301",
+        "p302",
+        "p303",
+        "p304",
+        "p305",
+        "p306",
+        "p307",
+        "p308",
+        "p309",
+        "p310",
+        "p311",
+        "p312",
+        "p313",
+        "p314",
+        "p315",
+        "p316",
+        "p317"
+      ],
+      "context_ids": [
+        "c284",
+        "c285",
+        "c286",
+        "c287"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 288,
+            "start_column": 0,
+            "end_line": 293,
+            "end_column": 151
+          },
+          "passage_ids": [
+            "p288",
+            "p289",
+            "p290",
+            "p291",
+            "p292",
+            "p293"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil barang sesuatu yang seluruhnya atau sebagaian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 294,
+            "start_column": 0,
+            "end_line": 317,
+            "end_column": 81
+          },
+          "passage_ids": [
+            "p294",
+            "p295",
+            "p296",
+            "p297",
+            "p298",
+            "p299",
+            "p300",
+            "p301",
+            "p302",
+            "p303",
+            "p304",
+            "p305",
+            "p306",
+            "p307",
+            "p308",
+            "p309",
+            "p310",
+            "p311",
+            "p312",
+            "p313",
+            "p314",
+            "p315",
+            "p316",
+            "p317"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 283,
+    "end_line": 317,
+    "source_span": {
+      "start_line": 283,
+      "start_column": 0,
+      "end_line": 317,
+      "end_column": 81
+    },
+    "notes": []
+  }
+}

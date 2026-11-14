@@ -1,0 +1,617 @@
+{
+  "packet_id": "51c43268c8abc2b85e6bd740945f3ca0",
+  "case_id": "51c43268c8abc2b85e6bd740945f3ca0",
+  "case_label": "51c43268c8abc2b85e6bd740945f3ca0.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/51c43268c8abc2b85e6bd740945f3ca0.xml",
+    "sha256": "c0c77a1ff42a95b3989716a33f58975558e02403773fb4931d2bfe2370f514cd",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa untuk menyatakan seseorang telah melakukan suatu tindak pidana maka perbuatan orang tersebut haruslah memenuhi seluruh unsur dari pasal yang didakwakan kepadanya",
+      "line": 202,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 177,
+      "id": "p202"
+    },
+    {
+      "text": "menimbang bahwa oleh karena terdakwa telah didakwa secara alternatif oleh penuntut umum maka majelis hakim diberi kebebasan untuk memilih mempertimbangkan unsur unsur pasal dalam dakwaan penuntut umum dengan menghubungkan pada fakta fakta dipersidangan",
+      "line": 203,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 252,
+      "id": "p203"
+    },
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 210,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p210"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barangsiapa adalah subjek hukum yang didakwa melakukan suatu tindak pidana dan dalam perkara ini ditujukan kepada terdakwa bernama aldi candra gumilar alias gugum bin ujang supendi dimana setelah identitasnya dicocokkan di persidangan ternyata sama dengan identitas terdakwa yang terurai dalam dakwaan penuntut umum dan tidak terbantahkan kebenarannya oleh para saksi dan terdakwa sehingga menurut majelis hakim unsur barangsiapa telah terpenuhi",
+      "line": 211,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 488,
+      "id": "p211"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian milik orang lain",
+      "line": 212,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "p212"
+    },
+    {
+      "text": "menimbang bahwa kaidah hukum putusan hoge raad tanggal 12 nopember 1894 menyatakan pengambilan telah selesai jika barang berada pada pelaku sekalipun ia kemudian melepaskan karena diketahui",
+      "line": 213,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 189,
+      "id": "p213"
+    },
+    {
+      "text": "menimbang bahwa saksi udin lesmana bin wawan saksi irfan alasan alias irfan bin sugiyanto saksi arif sugiyanto bin sudirman dan saksi santoso bin urip sutedjo kesemuanya menerangkan pada pokoknya ada uang milik pt sharon bakery sejumlah rp 18 200 000 00 delapan belas juta dua ratus ribu rupiah yang disimpan ditumpukan keranjang roti didalam mobil box yang dikendarai korban yanto",
+      "line": 214,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 381,
+      "id": "p214"
+    },
+    {
+      "text": "menimbang bahwa terdakwa menerangkan sdr andri rahmat mengambil uang perusahaan sejumlah rp 18 200 000 00 delapan belas juta dua ratus ribu rupiah yang disimpan ditumpukan keranjang roti didalam mobil box yang dikendarai korban yanto dan terdakwa mendapatkan bagian uang tersebut sejumlah rp 2 800 000 00 dua juta delapan ratus ribu rupiah",
+      "line": 215,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 339,
+      "id": "p215"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi dan terdakwa tersebut diatas telah terungkap fakta fakta atau keadaan yakni sdr andri rahmat mengambil uang perusahaan pt sharon bakery sejumlah rp 18 200 000 00 delapan belas juta dua ratus ribu rupiah yang disimpan ditumpukan keranjang roti didalam mobil box yang dikendarai korban yanto dan terdakwa mendapatkan bagian uang tersebut sejumlah rp 2 800 000 00 dua juta delapan ratus ribu rupiah",
+      "line": 216,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 445,
+      "id": "p216"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta tersebut di atas yang majelis hakim berpendapat terdakwa bersama teman temannya telah mengambil uang yang seluruhnya milik pt sharon bakery sehingga unsur mengambil barang sesuatu yang seluruhnya atau sebagian milik orang lain telah terpenuhi",
+      "line": 217,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 282,
+      "id": "p217"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 218,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p218"
+    },
+    {
+      "text": "menimbang bahwa kaidah hukum putusan hoge raad tanggal 25 juli 1930 menyatakan syarat adanya maksud untuk dimiliki secara melawan hukum adalah menguasai barang yang diambilnya seolah olah sebagai miliknya sendiri",
+      "line": 219,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 212,
+      "id": "p219"
+    },
+    {
+      "text": "menimbang bahwa saksi santoso bin urip sutedjo menerangkan bahwa perusahaan pt sharon bakery tidak memberikan ijin kepada terdakwa dan teman temannya untuk mengambil uang perusahaan sejumlah rp 18 200 000 00 delapan belas juta dua ratus ribu rupiah yang disimpan ditumpukan keranjang roti dalam mobil box yang dikendarai korban yanto sehingga akibat perbuatan terdakwa dan teman temannya perusahaan pt sharon bakery menderita kerugian rp 18 200 000 00 delapan belas juta dua ratus ribu rupiah",
+      "line": 220,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 492,
+      "id": "p220"
+    },
+    {
+      "text": "menimbang bahwa terdakwa menerangkan sdr andri rahmat mengambil uang perusahaan sejumlah rp 18 200 000 00 delapan belas juta dua ratus ribu rupiah yang disimpan ditumpukan keranjang roti dalam mobil box yang dikendarai korban yanto dan terdakwa mendapatkan bagian uang tersebut sejumlah rp 2 800 000 00 dua juta delapan ratus ribu rupiah yang kemudian oleh terdakwa dipergunakan untuk memenuhi kebutuhannya dan beli susu untuk anaknya",
+      "line": 221,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 434,
+      "id": "p221"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi dan terdakwa tersebut diatas telah terungkap fakta fakta atau keadaan yakni tanpa ijin dari pt sharon bakery sdr andri rahmat mengambil uang perusahaan pt sharon bakery sejumlah rp 18 200 000 00 delapan belas juta dua ratus ribu rupiah yang disimpan ditumpukan keranjang roti dalam mobil box yang dikendarai korban yanto dan terdakwa mendapatkan bagian uang tersebut sejumlah rp 2 800 000 00 dua juta delapan ratus ribu rupiah yang kemudian oleh terdakwa dipergunakan untuk memenuhi kebutuhannya dan beli susu untuk anaknya sehingga akibat perbuatan terdakwa dan sdr andri rahmat serta teman temannya tersebut pt sharon bakery",
+      "line": 222,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 676,
+      "id": "p222"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta tersebut di atas yang dihubungkan dengan kaidah putusan hoge raad tanggal tanggal 25 juli 1930 maka majelis hakim berpendapat pengambilan uang sejumlah rp 18 200 000 00 delapan belas juta dua ratus ribu rupiah milik pt sharon bakery dan penggunaan sebagian uang tersebut sebesar rp 2 800 000 00 dua juta delapan ratus ribu rupiah oleh terdakwa tanpa ijin pt sharon bakery sehingga pt sharon bakery menderita kerugian merupakan bentuk perbuatan seolah olah terdakwa dan teman temannya pemilik dari uang tersebut padahal secara fakta uang tersebut milik pt sharon bakery dan selain itu ada kerugian yang diderita pt sharon bakery maka oleh karena itu unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 223,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 760,
+      "id": "p223_1"
+    },
+    {
+      "text": "ad 4 unsur pada waktu malam hari di jalan umum menimbang bahwa yang dimaksud malam hari berdasarkan pasal 98 kuhp adalah waktu antara matahari terbenam sampai dengan matahari terbit",
+      "line": 223,
+      "section": "fakta",
+      "column_start": 761,
+      "column_end": 942,
+      "id": "p223_2"
+    },
+    {
+      "text": "menimbang bahwa saksi udin lesmana bin wawan saksi irfan alasan alias irfan bin sugiyanto saksi arif sugiyanto bin sudirman dan saksi santoso bin urip sutedjo kesemuanya menerangkan kalau korban yanto berangkat dari gudang stock poin cirebon pada hari sabtu tanggal 31 oktober 2015 jam 20 30 wib dengan mengendarai mobil box mitsubishi no pol d 8759 vm kearah majalengka sambil membawa uang sejumlah rp 18 200 000 00 delapan belas juta dua ratus ribu rupiah",
+      "line": 224,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 457,
+      "id": "p224"
+    },
+    {
+      "text": "menimbang bahwa saksi udin lesmana bin wawan saksi sept rahayu bin sunarto saksi boyo wahyudin bin atma saksi eme sutarma bin enda saksi adi sumarto s h dan saksi muhamad mubin kesemuanya menerangkan kalau korban yanto diketemukan pada hari minggu tanggal 1 nopember 2015 jam 01 00 wib dalam keadaan meninggal dunia di jalan raya cikamurang jangga desa cikawung kecamatan terisi kabupaten indramayu",
+      "line": 225,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 398,
+      "id": "p225"
+    },
+    {
+      "text": "menimbang bahwa terdakwa menerangkan sdr andri rahmat mengambil uang perusahaan sejumlah rp 18 200 000 00 delapan belas juta dua ratus ribu rupiah yang disimpan ditumpukan keranjang roti didalam mobil box yang dikendarai korban yanto",
+      "line": 226,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 233,
+      "id": "p226"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi dan terdakwa berangkat dari gudang stock point cirebon pada jam 20 30 wib atau malam hari terdakwa dan teman temannya melakukan pengambilan uang rp 18 200 000 00 delapan belas juta dua ratus ribu rupiah yang disimpan ditumpukan keranjang roti dalam mobil box yang dikendarai korban yanto yang sebelumnya disertai kekerasan terhadap korban yanto sehingga pada jam 01 00 wib dini hari korban yanto diketemukan dalam kondisi meninggal dunia di jalan raya cikamurang jangga desa cikawung kecamatan terisi kabupaten indramayu",
+      "line": 227,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 570,
+      "id": "p227"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta dan definisi malam hari tersebut diatas maka majelis hakim berpendapat perbuatan terdakwa dan teman temannya tersebut dilakukan pada malam hari dijalan umum karena perbuatan tersebut dilakukan diantara jeda waktu dari jam 20 30 wib sampai dengan jam 01 00 wib di jalan raya cikamurang jangga desa cikawung kecamatan terisi kabupaten indramayu sehingga oleh karena itu unsur pada waktu malam hari di jalan umum telah terpenuhi",
+      "line": 228,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 465,
+      "id": "p228"
+    },
+    {
+      "text": "ad 5 unsur yang masuk ke tempat melakukan kejahatan dengan merusak menimbang bahwa saksi udin lesmana bin wawan saksi irfan alasan alias irfan bin sugiyanto saksi arif sugiyanto bin sudirman dan saksi santoso bin urip sutedjo kesemuanya menerangkan pada pokoknya ada uang milik pt sharon bakery sejumlah rp 18 200 000 00 delapan belas juta dua ratus ribu rupiah yang disimpan ditumpukan keranjang roti dalam mobil box yang dikendarai korban yanto",
+      "line": 229,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 446,
+      "id": "p229"
+    },
+    {
+      "text": "menimbang bahwa saksi udin lesmana bin wawan saksi sept rahayu bin sunarto saksi boyo wahyudin bin atma saksi eme sutarma bin enda saksi adi sumarto s h dan saksi muhamad mubin kesemuanya menerangkan kalau kondisi mobil box mitsubishi no pol d 8759 vm terdapat gembok pintu belakang yang rusak dan kaca samping pintu mobil box sebelah kiri terbuka setengah dan didekat mayat korban yanto ada linggis",
+      "line": 230,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 399,
+      "id": "p230"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi dan terdakwa tersebut diatas telah terungkap fakta fakta atau keadaan yakni sebelum masuk ke dalam mobil box untuk mengambil uang maka sdr andri rahmat merusak terlebih dahulu kunci gembok pintu belakang box mitsubishi no pol d 8759 vm yang",
+      "line": 231,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 290,
+      "id": "p231"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta tersebut diatas maka majelis hakim berpendapat rusaknya kunci gembok telah menunjukan adanya perbuatan merusak yang dilakukan terlebih dahulu oleh pelaku menggunakan linggis sebelum masuk kedalam mobil box untuk mengambil uang tersebut sehingga oleh karena itu unsur yang masuk ke tempat melakukan kejahatan dengan merusak telah terpenuhi",
+      "line": 232,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 378,
+      "id": "p232"
+    },
+    {
+      "text": "ad 6 unsur yang disertai dengan kekerasan atau ancaman kekerasan terhadap orang supaya mempermudah pencurian",
+      "line": 233,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 108,
+      "id": "p233"
+    },
+    {
+      "text": "menimbang bahwa saksi udin lesmana bin wawan saksi sept rahayu bin sunarto saksi boyo wahyudin bin atma saksi eme sutarma bin enda saksi adi sumarto s h dan saksi muhamad mubin kesemuanya menerangkan kalau korban yanto diketemukan pada hari minggu tanggal 1 nopember 2015 jam 01 00 wib dalam keadaan meninggal dunia dengan kondisi posisi telungkup dan kedua tangan terikat ke belakang dengan seutas tali plastik keduanya terikat oleh ikat pinggang dan pada bagian lehernya terikat oleh sebuah handuk dan pada tubuhnya terdapat bekas luka luka memar disamping kepala serta badan memar hingga membiru",
+      "line": 234,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 598,
+      "id": "p234"
+    },
+    {
+      "text": "menimbang bahwa terdakwa menerangkan kalau selama diperjalanan terdakwa mengikat tangan sdr yanto dengan menggunakan tali plastik rapiah warna hitam dan ikat pinggang sedangkan sdr sam mengikat kaki sdr yanto dengan tali tas pinggang dan mengikat mulut korban dengan handuk dan menutup kepala korban dengan menggunakan plastik kresek warna hitam karena sdr yanto berontak maka terdakwa dan sdr sam memukul secara bergantian ke bagian perut dan kepala yang mana sdr sam memukul bagian kepala sdr yanto dengan besi kunci pengaman stir sampai tubuhnya diam tidak bergerak dan tujuan terdakwa memukul korban yanto adalah untuk melumpuhkan korban bukan untuk membunuh karena korban selalu berontak sehingga dapat ketahuan oleh orang lain kalau terdakwa dan teman temanya akan mengambil uang perusahaan yang dibawa oleh korban yanto",
+      "line": 235,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 826,
+      "id": "p235"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi dan terdakwa tersebut diatas telah terungkap fakta fakta atau keadaan yakni terdakwa mengikat tangan sdr yanto dengan menggunakan tali plastik rapiah warna hitam dan ikat pinggang sedangkan sdr sam mengikat kaki sdr yanto dengan tali tas pinggang menggunakan plastik kresek warna hitam karena sdr yanto berontak maka terdakwa dan sdr sam memukul secara bergantian ke bagian perut dan kepala yang mana sdr sam memukul bagian kepala sdr yanto dengan besi kunci pengaman stir sampai tubuhnya diam tidak bergerak dengan kondisi posisi telungkup dan kedua tangan terikat ke belakang dengan seutas tali plastik keduanya terikat oleh ikat pinggang dan pada bagian lehernya terikat oleh sebuah handuk dan pada tubuhnya terdapat bekas luka luka memar disamping kepala serta badan memar hingga membiru kemudian fakta lainnya adalah tujuan terdakwa memukul korban yanto adalah untuk melumpuhkan korban bukan untuk membunuh karena korban selalu berontak sehingga dapat ketahuan oleh orang lain kalau terdakwa dan teman temanya akan mengambil uang perusahaan yang dibawa oleh korban yanto",
+      "line": 236,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1125,
+      "id": "p236"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta tersebut diatas maka majelis hakim berpendapat adanya perbuatan terdakwa dan teman temanya berupa mengikat tangan dan kaki korban yanto dengan tali kemudian memukulnya sampai korban yanto mengalami luka luka sudah mencerminkan adanya bentuk kekerasan dan tujuan terdakwa untuk melumpuhkan korban yanto agar perbuatan mencurinya tidak diketahui oleh orang lain menunjukan maksud melakukan kekerasan agar mempermudah terjadinya pencurian sehingga oleh karena itu unsur yang disertai dengan kekerasan atau ancaman kekerasan supaya terhadap orang mempermudah pencurian telah terpenuhi",
+      "line": 237,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 620,
+      "id": "p237"
+    },
+    {
+      "text": "ad 7 unsur yang mengakibatkan orang tersebut mati menimbang bahwa saksi udin lesmana bin wawan saksi sept rahayu bin sunarto saksi boyo wahyudin bin atma saksi eme sutarma bin enda saksi adi sumarto s h dan saksi muhamad mubin kesemuanya menerangkan kalau korban yanto diketemukan pada hari minggu tanggal 1 nopember 2015 jam 01 00 wib dalam keadaan meninggal dunia dengan kondisi posisi telungkup dan kedua tangan terikat ke belakang dengan seutas tali plastik keduanya terikat oleh ikat pinggang dan pada bagian lehernya terikat oleh sebuah handuk dan pada tubuhnya terdapat bekas luka luka memar disamping kepala serta badan memar hingga membiru",
+      "line": 238,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 648,
+      "id": "p238"
+    },
+    {
+      "text": "menimbang bahwa visum et repertum nomor ver 43 xi 2015 dokpol dari rumah sakit bhayangkara indramayu diperoleh hasil pemeriksaan bedah mayat kesimpulan ditemukan patahnya tulang hidung luka terbuka pada pelipis dan bibir luka luka lecet pada wajah dada dan keempat anggota gerak memar pada hidung bibir kulit kepala bagian dalam otot pelipis kanan kedua otot leher dan otot otot dada serta jejas tanda tertekan berupa daerah yang tampak lebih pucat pada leher dan kedua anggota gerak atas akibat kekerasan tumpul",
+      "line": 239,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 512,
+      "id": "p239"
+    },
+    {
+      "text": "menimbang bahwa terdakwa menerangkan kalau selama diperjalanan terdakwa mengikat tangan sdr yanto dengan menggunakan tali plastik rapiah warna hitam dan ikat pinggang sedangkan sdr sam mengikat kaki sdr yanto dengan tali tas pinggang dan mengikat mulut korban dengan handuk dan menutup kepala korban dengan menggunakan plastik kresek warna hitam karena sdr yanto berontak maka terdakwa dan sdr sam memukul secara bergantian ke bagian perut dan kepala yang mana sdr sam memukul bagian kepala sdr yanto dengan besi kunci pengaman stir sampai tubuhnya diam tidak bergerak",
+      "line": 240,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 568,
+      "id": "p240"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi visum et repertum dan terdakwa tersebut diatas telah terungkap fakta fakta atau keadaan yakni setelah korban yanto diikat tangan dan kakinya yang kemudian selama diperjalanan mendapatkan pukulan dari terdakwa dan sdr sam maka pada jam 01 00 wib korban yanto diketemukan tidak bernyawa dengan luka luka yakni patahnya tulang hidung luka terbuka pada pelipis dan bibir luka luka lecet pada wajah dada dan keempat anggota gerak memar pada hidung bibir kulit kepala bagian dalam otot pelipis kanan kedua otot leher dan otot otot dada serta jejas tanda tertekan berupa daerah yang tampak lebih pucat pada leher dan kedua anggota gerak atas",
+      "line": 241,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 684,
+      "id": "p241"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta tersebut diatas majelis hakim berpendapat perbuatan terdakwa dan teman temannya memukul dan menyeret korban yanto dan membiarkan dalam keadaan terikat tangan dan kaki dengan luka luka sebagaimana dimaksud diatas jelas telah menyebabkan kematian pada korban yanto sehingga oleh karena itu unsur mengakibatkan orang tersebut mati telah terpenuhi",
+      "line": 242,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 383,
+      "id": "p242"
+    },
+    {
+      "text": "ad 8 unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 243,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 63,
+      "id": "p243"
+    },
+    {
+      "text": "menimbang bahwa saksi dadang bin oyib menerangkan kalau pada hari jumat tanggal 30 oktober 2015 sdr andri rahmat menyewa mobil daihatsu xenia",
+      "line": 244,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 141,
+      "id": "p244"
+    },
+    {
+      "text": "menimbang bahwa terdakwa menerangkan yaitu pada hari sabtu tanggal 31 oktober 2015 terdakwa mulyadi andri rahmat sam dan wandi menuju cirebon dengan mengendarai mobil xenia hitam no pol d 1267 oo yang disewa sdr andri rahmat dari saksi dadang bin oyib bahwa selama di perjalanan sdr andri rahmat sering menelpon saudara yanto dengan tujuan supaya mengetahui posisi sdr yanto bahwa sesampainya di daerah ciwaringin cirebon mobil yang ditumpangi terdakwa berpapasan dengan mobil box yang dikendarai oleh sdr yanto dan seketika itu sdr andri rahmat mengambil alih kemudi dari sdr mulyadi dan semua yang didalam mobil xenia langsung menggunakan penutup wajah bahwa setelah berhasil menyalip mobil box korban yanto maka sdr mulyadi dan sdr wandi memberikan isyarat agar mobil box berhenti dan menyuruh korban yanto turun dari mobil bahwa setelah sdr yanto turun maka sdr sam langsung memukul kepala belakang sdr yanto dan setelah terjatuh terdakwa menarik tubuh sdr yanto sedangkan sdr mulyadi dan sdr sam langsung memegang kedua kaki sdr yanto dan menyeretnya ke dalam mobil xenia dan ditempatkan dibawah jok tengah bahwa selanjutnya sdr andri rahmat mengemudikan mobil box ke arah tol sumber jaya majalengka sedangkan sdr mulyadi mengemudikan mobil xenia mengikuti ke arah tersebut bahwa selama diperjalanan terdakwa mengikat tangan sdr yanto dengan menggunakan tali plastik rapiah warna hitam dan ikat pinggang sedangkan sdr sam mengikat kaki sdr yanto dengan tali tas pinggang dan mengikat mulut korban dengan handuk dan menutup kepala korban dengan menggunakan plastik kresek warna hitam karena sdr yanto berontak maka terdakwa dan sdr sam memukul secara bergantian ke bagian perut dan kepala yang mana sdr sam memukul bagian kepala sdr yanto dengan besi kunci pengaman stir sampai tubuhnya diam tidak bergerak bahwa selama diperjalanan saksi mendengar sdr andri rahmat menelpon sdr mulyadi untuk menanyakan sudah beres belum lalu sdr mulyadi menjawab sdr yanto sudah tidak bergerak dan kemungkinan meninggal xenia segera keluar di pintu tol cikedung untuk membuang mayat korban yanto",
+      "line": 245,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 2084,
+      "id": "p245"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi dadang bin oyib dan terdakwa telah terungkap fakta fakta atau keadaan yakni sewaktu terjadinya pengambilan dan kekerasan terhadap korban yanto serta pengambilan uang milik pt sharon bakery di dalam mobil box yang dikendarai korban yanto oleh terdakwa dan teman temannya maka terdakwa bertugas untuk ikut menyeret korban yanto dengan memegang badannya dan memukul korban yanto sebanyak 3 tiga kali pada bagian kepala dan badan",
+      "line": 246,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 470,
+      "id": "p246"
+    },
+    {
+      "text": "menimbang berdasarkan fakta fakta tersebut di atas majelis hakim berpendapat dalam perbuatan terdakwa dan teman temannya terdapat suatu kerjasama antara satu dengan yang lainnya sesuai dengan perannya masing masing sebagaimana terurai dalam fakta fakta tersebut diatas sehingga oleh karena itu unsur dilakukan oleh dua orang atau lebih secara bersekutu telah terpenuhi",
+      "line": 247,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 368,
+      "id": "p247"
+    }
+  ],
+  "context": [
+    {
+      "text": "oleh karena itu majelis akan mempertimbangkan unsur unsur pasal 365 ayat 4 kuhp idana dalam dakwaan kedua yakni",
+      "line": 203,
+      "section": "fakta",
+      "column_start": 253,
+      "column_end": 364,
+      "id": "c203"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 204,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c204"
+    },
+    {
+      "text": "2 mengambil barang sesuatu yang seluruhnya atau sebagian milik orang lain",
+      "line": 205,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 73,
+      "id": "c205"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 206,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c206"
+    },
+    {
+      "text": "4 pada waktu malam hari di jalan umum",
+      "line": 207,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 37,
+      "id": "c207"
+    },
+    {
+      "text": "5 yang masuk ke tempat melakukan kejahatan dengan merusak atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu 6 yang disertai dengan kekerasan atau ancaman kekerasan terhadap orang supaya mempermudah pencurian",
+      "line": 208,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 250,
+      "id": "c208"
+    },
+    {
+      "text": "7 yang mengakibatkan orang tersebut mati",
+      "line": 209,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 40,
+      "id": "c209"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 365 ayat 4 kuhp idana"
+      ],
+      "charge": "dakwaan kedua",
+      "source_span": {
+        "start_line": 202,
+        "start_column": 0,
+        "end_line": 247,
+        "end_column": 368
+      },
+      "passage_ids": [
+        "p202",
+        "p203",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223_1",
+        "p223_2",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238",
+        "p239",
+        "p240",
+        "p241",
+        "p242",
+        "p243",
+        "p244",
+        "p245",
+        "p246",
+        "p247"
+      ],
+      "context_ids": [
+        "c203",
+        "c204",
+        "c205",
+        "c206",
+        "c207",
+        "c208",
+        "c209"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 210,
+            "start_column": 0,
+            "end_line": 211,
+            "end_column": 488
+          },
+          "passage_ids": [
+            "p210",
+            "p211"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian milik orang lain",
+          "source_span": {
+            "start_line": 212,
+            "start_column": 0,
+            "end_line": 217,
+            "end_column": 282
+          },
+          "passage_ids": [
+            "p212",
+            "p213",
+            "p214",
+            "p215",
+            "p216",
+            "p217"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 218,
+            "start_column": 0,
+            "end_line": 223,
+            "end_column": 761
+          },
+          "passage_ids": [
+            "p218",
+            "p219",
+            "p220",
+            "p221",
+            "p222",
+            "p223_1"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 unsur pada waktu malam hari di jalan umum",
+          "source_span": {
+            "start_line": 223,
+            "start_column": 761,
+            "end_line": 228,
+            "end_column": 465
+          },
+          "passage_ids": [
+            "p223_2",
+            "p224",
+            "p225",
+            "p226",
+            "p227",
+            "p228"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "ad 5 unsur yang masuk ke tempat melakukan kejahatan dengan merusak",
+          "source_span": {
+            "start_line": 229,
+            "start_column": 0,
+            "end_line": 232,
+            "end_column": 378
+          },
+          "passage_ids": [
+            "p229",
+            "p230",
+            "p231",
+            "p232"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "ad 6 unsur yang disertai dengan kekerasan atau ancaman kekerasan terhadap orang supaya mempermudah pencurian",
+          "source_span": {
+            "start_line": 233,
+            "start_column": 0,
+            "end_line": 237,
+            "end_column": 620
+          },
+          "passage_ids": [
+            "p233",
+            "p234",
+            "p235",
+            "p236",
+            "p237"
+          ]
+        },
+        {
+          "id": "a1_u7",
+          "heading": "ad 7 unsur yang mengakibatkan orang tersebut mati",
+          "source_span": {
+            "start_line": 238,
+            "start_column": 0,
+            "end_line": 242,
+            "end_column": 383
+          },
+          "passage_ids": [
+            "p238",
+            "p239",
+            "p240",
+            "p241",
+            "p242"
+          ]
+        },
+        {
+          "id": "a1_u8",
+          "heading": "ad 8 unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 243,
+            "start_column": 0,
+            "end_line": 247,
+            "end_column": 368
+          },
+          "passage_ids": [
+            "p243",
+            "p244",
+            "p245",
+            "p246",
+            "p247"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 202,
+    "end_line": 247,
+    "source_span": {
+      "start_line": 202,
+      "start_column": 0,
+      "end_line": 247,
+      "end_column": 368
+    },
+    "notes": [
+      "The source has incomplete reasoning sentences at lines 222 and 231; their boundaries are clear and the original wording is retained."
+    ]
+  }
+}

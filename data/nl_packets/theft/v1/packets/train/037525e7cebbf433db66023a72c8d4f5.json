@@ -1,0 +1,510 @@
+{
+  "packet_id": "037525e7cebbf433db66023a72c8d4f5",
+  "case_id": "037525e7cebbf433db66023a72c8d4f5",
+  "case_label": "037525e7cebbf433db66023a72c8d4f5.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/037525e7cebbf433db66023a72c8d4f5.xml",
+    "sha256": "50c8d638532e4296fc163114af835d90c1ee198189abbac847b9d9f77f389dc6",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 165,
+      "section": "pertimbangan_hukum",
+      "column_start": 93,
+      "column_end": 116,
+      "id": "p165"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah setiap orang atau badan hukum yang menjadi subjek hukum yang kepadanya dapat dimintai pertanggung jawaban menurut hukum atas perbuatan yang dilakukannya",
+      "line": 166,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 209,
+      "id": "p166"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara ini telah dihadapkan seorang yang bernama hermanto alias alex alias menggreng bin ngadenan berdasarkan hasil pemeriksaan di depan persidangan terdakwa membenarkan identitasnya sebagaimana tercantum dalam surat dakwaan yang identitasnya juga telah dibenarkan oleh saksi saksi dalam persidangan sehingga tidak terjadi error in persona kekeliruan terhadap orang yang diajukan dipersidangan dalam perkara ini",
+      "line": 167,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 434,
+      "id": "p167"
+    },
+    {
+      "text": "menimbang bahwa terdakwa menyatakan dalam keadaan sehat jasmani dan rohani sehingga dapat dimintai pertanggungjawabannya atas segala perbuatan yang dilakukannya menurut hukum serta tidak terdapat adanya pengecualian sebagaimana yang dimaksud dalam pasal 44 kuhp",
+      "line": 168,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 261,
+      "id": "p168"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat unsur barang siapa telah terpenuhi",
+      "line": 169,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "p169"
+    },
+    {
+      "text": "ad 2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 170,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "p170"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta terbukti bahwa pada hari rabu tanggal 11 april 2018 sekira pukul 03 00 wib di rumah sdr nani dibyo wiyoto yang beralamat di dk plosowangi wetan rt 01 rw 05 ds plosowangi kec cawas kab klaten telah mengambil",
+      "line": 171,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 246,
+      "id": "p171"
+    },
+    {
+      "text": "1 satu buah dompet yang berisi uang tunai sejumlah rp a",
+      "line": 172,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "p172"
+    },
+    {
+      "text": "1 satu unit sepeda motor honda beat warna putih biru no pol ad 5795 sq nomor rangka _unk_ nomor mesin _unk_ beserta stnk atas nama pemilik nani dibyo wiyoto alamat dk plosowangi wetan rt 01 rw 05 ds plosowangi kec cawas kab klaten dan kunci kontaknya b",
+      "line": 173,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 252,
+      "id": "p173"
+    },
+    {
+      "text": "3 800 000 tiga juta delapan ratus ribu rupiah c",
+      "line": 174,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 47,
+      "id": "p174"
+    },
+    {
+      "text": "1 satu buah handphone merk nokia type 216 model rm 1187 warna hitam dengan nomor imei 354858080283560 imei 2 354858080283578 yang didalamnya terpasang simcard indosat m dengan nomor 085725799770 d",
+      "line": 175,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 196,
+      "id": "p175"
+    },
+    {
+      "text": "1 satu buah handphone merk nokia model 105 type rm 908 warna biru hitam dengan nomor imei 357136064678510 yang didalamnya terpasang simcard indosat mentari dengan nomor 081578021733",
+      "line": 176,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 181,
+      "id": "p176"
+    },
+    {
+      "text": "1 satu buah doshbook handphone merk nokia model 105 menimbang bahwa berdasarkan barang bukti berupa a",
+      "line": 177,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 101,
+      "id": "p177"
+    },
+    {
+      "text": "1 satu buah bpkb sepeda motor honda beat warna putih biru no pol ad 5795 sq nomor rangka _unk_ nomor mesin jfm _unk_ dengan nomor bpkb l 11430514 atas nama nani dibyo wiyoto alamat dk plosowangi wetan rt 01 rw 05 ds plosowangi kec cawas kab klaten 1 satu buah doshbook handphone merk nokia type 216 b model rm 1187 dengan nomor imei 1 354858080283560 imei 2 354858080283578 c type rm 908 dengan nomor imei 357136064678510 d",
+      "line": 178,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 423,
+      "id": "p178"
+    },
+    {
+      "text": "1 satu lembar struk pembelian handphone nokia 216 black imei 354858080283560 dengan nomor struk _unk_ atas nama pelanggan enggar alamat klaten",
+      "line": 179,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 142,
+      "id": "p179"
+    },
+    {
+      "text": "1 satu lembar nota pembelian handphone nokia 105 tanggal e",
+      "line": 180,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "p180"
+    },
+    {
+      "text": "20 07 2015 yang dikeluarkan oleh pedan phone market kesemuanya menunjukan bahwa barang barang yang diambil adalah milik korban sdr nani dibyo wiyoto",
+      "line": 181,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 148,
+      "id": "p181"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut maka terbukti bahwa terdakwa telah mengambil barang yang seluruhnya atau sebagian kepunyaan orang lain yaitu sdr nani dibyo wiyoto",
+      "line": 182,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 180,
+      "id": "p182"
+    },
+    {
+      "text": "menimbang bahwa terdakwa dan iska dpo memperoleh barang barang tersebut dengan cara memasuki pekarangan rumah korban dengan merusak gembok gerbang dan masuk melalui pintu depan yang tidak terkunci dan mengambil motor yang berada di garasi 2 dua buah handphone yang terletak diatas meja ruang tamu uang tunai rp 3 800 000 yang berada didalam dompet dan stnk serta kunci kontak sepeda motor honda beat terletak diatas meja yang berada di ruang keluarga",
+      "line": 183,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 450,
+      "id": "p183"
+    },
+    {
+      "text": "menimbang bahwa barang barang yang dicuri kemudian dijual dan terdakwa mendapatkan kurang lebih rp 3 000 000 tiga juta rupiah yang dipergunakan oleh terdakwa untuk keperluan sehari hari",
+      "line": 184,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 185,
+      "id": "p184"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut maka terbukti bahwa terdakwa telah mengambil barang barang tersebut tanpa izin dari pemiliknya",
+      "line": 185,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 144,
+      "id": "p185"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 186,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 205,
+      "id": "p186"
+    },
+    {
+      "text": "ad 3 di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang adanya disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 187,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 182,
+      "id": "p187"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan malam menurut ketentuan pasal 98 kuhp adalah masa diantara matahari terbenam dan matahari terbit sedangkan yang dimaksud dengan rumah atau pekarangan yang tertutup adalah tempat atau bangunan yang digunakan untuk berdiam dan berlindung atau area tanah yang berdekatan dan menjadi bagian tak terpisahkan dengan suatu bangunan atau terkait dalam suatu persil",
+      "line": 188,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 393,
+      "id": "p188"
+    },
+    {
+      "text": "menimbang bahwa terdakwa melakukan perbuatannya bersama dengan iska dpo pada hari rabu tanggal 11 april 2018 sekira pukul 03 00 wib di rumah sdr nani dibyo wiyoto yang beralamat di dk plosowangi wetan rt 01 rw 05 ds plosowangi kec cawas kab klaten",
+      "line": 189,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 247,
+      "id": "p189"
+    },
+    {
+      "text": "menimbang bahwa terdakwa dan iska dpo masuk kedalam rumah saksi korban nani dibyo wiyoto binti siswo diyono dengan caramembuka paksa gembok pintu gerbang dan masuk ke dalam rumah yang saat itu tidak dalam keadaan terkunci",
+      "line": 190,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 221,
+      "id": "p190"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi korban diketahui bahwa saksi korban tidak mengenal terdakwa dan tidak memberi ijin terdakwa untuk masuk kerumah",
+      "line": 191,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 149,
+      "id": "p191"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas terdakwa melakukan perbuatannya pada malam hari yaitu pukul 03 00 wib di pekarangan tertutup yang ada rumahnya yaitu rumah milik sdr nani dibyo wiyoto dan keberadaan terdakwa di rumah tersebut tidak diketahui dan tidak kehendaki oleh pemilik rumah karena terdakwa dan iska dpo masuk tanpa seizing pemilik rumah",
+      "line": 192,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 367,
+      "id": "p192"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat unsur di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang adanya disitu tidak diketahui atau tidak dikehendaki oleh yang berhak telah terpenuhi",
+      "line": 193,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 257,
+      "id": "p193"
+    },
+    {
+      "text": "ad 4 yang dilakukan oleh dua orang atau lebih secara bersekutu",
+      "line": 194,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 62,
+      "id": "p194"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur ini adalah perbuatan dilakukan lebih dari satu orang secara bersama sama",
+      "line": 195,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 115,
+      "id": "p195"
+    },
+    {
+      "text": "menimbang bahwa terdakwa melakukan perbuatannya bersama dengan iska dpo dimana terdakwa berperan menunggu iska dpo yang masuk kerumah dan mengambil barang barang sedangkan terdakwa memastikan keadaan sekitar aman serta menjual barang hasil curian",
+      "line": 196,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 246,
+      "id": "p196"
+    },
+    {
+      "text": "menimbang bahwa terdakwa mendapat bagian dari hasil penjualan barang tersebut sebesar kurang lebih rp 3 000 000 tiga juta rupiah yang dipergunakan untuk keperluan sehari hari sedangkan iska",
+      "line": 197,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 189,
+      "id": "p197"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut terbukti bahwa perbuatan dilakukan lebih dari satu orang yaitu oleh terdakwa bersama sama dengan iska dpo dengan perannya masing masing",
+      "line": 198,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 185,
+      "id": "p198"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat unsur yang dilakukan oleh dua orang atau lebih secara bersekutu telah terpenuhi",
+      "line": 199,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 137,
+      "id": "p199"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang majelis bahwa selanjutnya hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 159,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c159"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal 363 ayat 1 ke 3 dan ke 4 kuhp idana yang unsur unsurnya adalah sebagai berikut",
+      "line": 160,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 190,
+      "id": "c160"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 161,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c161"
+    },
+    {
+      "text": "2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 162,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "c162"
+    },
+    {
+      "text": "3 di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang adanya disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 163,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 179,
+      "id": "c163"
+    },
+    {
+      "text": "4 yang dilakukan oleh dua orang atau lebih secara bersekutu",
+      "line": 164,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "c164"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 165,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c165"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-3 dan ke-4 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 160,
+        "start_column": 0,
+        "end_line": 199,
+        "end_column": 137
+      },
+      "passage_ids": [
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199"
+      ],
+      "context_ids": [
+        "c160",
+        "c161",
+        "c162",
+        "c163",
+        "c164",
+        "c165"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 165,
+            "start_column": 93,
+            "end_line": 169,
+            "end_column": 92
+          },
+          "passage_ids": [
+            "p165",
+            "p166",
+            "p167",
+            "p168",
+            "p169"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 170,
+            "start_column": 0,
+            "end_line": 186,
+            "end_column": 205
+          },
+          "passage_ids": [
+            "p170",
+            "p171",
+            "p172",
+            "p173",
+            "p174",
+            "p175",
+            "p176",
+            "p177",
+            "p178",
+            "p179",
+            "p180",
+            "p181",
+            "p182",
+            "p183",
+            "p184",
+            "p185",
+            "p186"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang adanya disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+          "source_span": {
+            "start_line": 187,
+            "start_column": 0,
+            "end_line": 193,
+            "end_column": 257
+          },
+          "passage_ids": [
+            "p187",
+            "p188",
+            "p189",
+            "p190",
+            "p191",
+            "p192",
+            "p193"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 yang dilakukan oleh dua orang atau lebih secara bersekutu",
+          "source_span": {
+            "start_line": 194,
+            "start_column": 0,
+            "end_line": 199,
+            "end_column": 137
+          },
+          "passage_ids": [
+            "p194",
+            "p195",
+            "p196",
+            "p197",
+            "p198",
+            "p199"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 159,
+    "end_line": 199,
+    "source_span": {
+      "start_line": 159,
+      "start_column": 0,
+      "end_line": 199,
+      "end_column": 137
+    },
+    "notes": [
+      "Dalam unsur Ad 2 dan Ad 4, bagian terdakwa disebut sekitar Rp 3.000.000; uraian keterangan terdakwa sebelumnya menyebut Rp 1.500.000 dan uraian dakwaan menyebut Rp 1.600.000. Angka sumber dipertahankan tanpa rekonsiliasi."
+    ]
+  }
+}

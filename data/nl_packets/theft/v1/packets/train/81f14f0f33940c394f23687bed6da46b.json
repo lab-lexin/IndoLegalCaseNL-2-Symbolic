@@ -1,0 +1,607 @@
+{
+  "packet_id": "81f14f0f33940c394f23687bed6da46b",
+  "case_id": "81f14f0f33940c394f23687bed6da46b",
+  "case_label": "81f14f0f33940c394f23687bed6da46b.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/81f14f0f33940c394f23687bed6da46b.xml",
+    "sha256": "3634d29883d8b18429fed8aa33ac7f36df1d835447b253888b3dfee5a67df123",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim akan mempertimbangkannya sebagai berikut ad 1 unsur barang siapa",
+      "line": 217,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 124,
+      "id": "p217"
+    },
+    {
+      "text": "menimbang bahwa unsur ini adalah ditujukan kepada setiap subyek hukum dalam arti manusia sebagai pendukung hak dan kewajiban yang dihadapkan dan didakwa didepan persidangan karena diduga telah melakukan suatu perbuatan pidana",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 225,
+      "id": "p218"
+    },
+    {
+      "text": "menimbang bahwa di depan persidangan telah didakwa terdakwa suradiyanto bin senen alm yang ternyata setelah identitasnya diperiksa pada awal persidangan adalah sesuai dengan apa yang telah diuraikan penuntut umum dalam dakwaannya sehingga tidak terjadi error in persona terhadap orang yang telah dihadapkan dimuka persidangan oleh jaksa penuntut umum dalam perkara ini",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 368,
+      "id": "p219"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka majelis hakim berpendapat unsur barang siapa dalam hal ini telah terpenuhi",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 136,
+      "id": "p220_1"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang yang sama sekali atau sebagian milik orang lain",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 137,
+      "column_end": 212,
+      "id": "p220_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang adalah semua benda yang berujud seperti uang baju perhiasan serta benda tidak berujud seperti aliran listrik dan benda benda lain yang bernilai ekonomis",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 196,
+      "id": "p221"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan dihubungkan dengan keterangan saksi saksi keterangan terdakwa serta barang bukti dapatlah diketahui bahwa terdakwa telah hitam handphone dan dompet berisi uang rp 50 000 lima puluh ribu ktp sim",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 262,
+      "id": "p222"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka majelis hakim berpendapat unsur mengambil barang yang sama sekali atau sebagian milik orang lain dalam hal ini telah terpenuhi",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 188,
+      "id": "p223_1"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud untuk memiliki barang itu dengan melawan hukum",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 189,
+      "column_end": 260,
+      "id": "p223_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan melawan hukum adalah perbuatan mengambil barang tersebut dilakukan tanpa izin dari pemiliknya",
+      "line": 224,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "p224"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan dihubungkan dengan keterangan saksi saksi keterangan terdakwa serta barang bukti dapatlah diketahui terdakwa mengambil sepeda motor suzuki shogun r warna merah hitam handphone dan dompet berisi uang rp 50 000 lima puluh ribu ktp sim dengan maksud untuk dimiliki adalah tanpa seizin dari pemiliknya yang sah yaitu saksi budoyono",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 396,
+      "id": "p225"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka majelis hakim berpendapat unsur dengan maksud untuk memiliki barang itu dengan melawan hukum dalam hal ini telah terpenuhi",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 184,
+      "id": "p226_1"
+    },
+    {
+      "text": "ad 4 unsur didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk menyediakan atau mempermudah pencurian itu atau jika tertangkap tangan supaya ada kesempatan bagi diri sendiri atau bagi yang turut serrta melakukan kejahatan untuk melarikan diri atau untuk tetap menguasai barang yang dicurinya berakibat ada orang mati",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 185,
+      "column_end": 556,
+      "id": "p226_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan dihubungkan dengan keterangan saksi saksi keterangan terdakwa serta barang bukti dapatlah diketahui",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 168,
+      "id": "p227"
+    },
+    {
+      "text": "bahwa benar saksi arif widodo kenal dengan terdakwa dengan nama panggilan surat",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 79,
+      "id": "p228"
+    },
+    {
+      "text": "menimbang bahwa saksi arif widodo pernah ditawari sepeda motor merk suzuki shogun warna merah hitam oleh terdakwa dengan harga rp 1 800 000 satu juta delapan ratus ribu rupiah tanpa surat surat hanya stnk dan terdakwa mengatakan bpkb hilang terdakwa menawarkan sepeda motor melalu sms kepada saksi arif widodo butuh motor ora koncoku arep adol motor shogun sekira tahun 2014 tetapi tanggal dan bulan lupa saksi arif widodo membalas sms tersebut yang intinya pengen ketemu dengan yang hari kemudian dibalas terdakwa dengan mengatakan tidak jadi dijual mau dipakai oleh istri terdakwa",
+      "line": 229,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 582,
+      "id": "p229"
+    },
+    {
+      "text": "menimbang bahwa terdakwa pernah menitipkan sepeda motor suzuki shogun warna merah hitam tanpa surat surat sebelum idul adha tahun 2014 selama 2 dua minggu tetapi saksi slamet lestari tidak pernah memakai sepeda motor tersebut terdakwa mengatakan kalau sepeda motor tersebut milik orang klaten kemudian terdakwa datang bersama temannya mengambil sepeda motor yang dititipkan tersebut sepeda motor tersebut ada yang dilepas yaitu bagian dek yang diletakkan di samping kamar mandi rumah saksi slamet lestari",
+      "line": 230,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 504,
+      "id": "p230"
+    },
+    {
+      "text": "menimbang bahwa saksi tri masih pernah melihat sepeda motor suzuki shogun dibawa pulang ke rumah oleh terdakwa pada tanggal 23 september 2014 sebanyak 2 kali dibawa pulang terdakwa mengatakan sepeda motor tersebut milik temannya untuk dijualkan kemudian terdakwa menutupi angka 8 pada plat nomornya sehingga terlihat menjadi angka 3",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 332,
+      "id": "p231"
+    },
+    {
+      "text": "menimbang bahwa saksi tri masih menikah dengan terdakwa sudah sekira 6 enam tahun dan pekerjaan terdakwa sebagai tukang dan pulang ke rumah 1 satu minggu sekali pada waktu ada acara syukuran kelahiran anak saksi tri masih dan menyuruh terdakwa untuk pulang",
+      "line": 232,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 256,
+      "id": "p232"
+    },
+    {
+      "text": "menimbang bahwa sekira pukul 06 wib ketika saksi lasimin akan mencari ikan di sungai oya dan melihat barang seperti orang tau pelepah pisang saksi fahri akan bekerja menarik getek penyebrangan di sungai oya dari bantul ke gunung kidul mulai pukul 06 00 wib sampai dengan pukul 18 00 wib",
+      "line": 233,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 286,
+      "id": "p233"
+    },
+    {
+      "text": "menimbang bahwa saksi fahri melihat ada mayat laki laki sekira bulan september 2014 di dalam air di pinggir sungai oya masih berpakaian lengkap sepatu hanya satu yang terpakai kemudian saksi fahri melapor ke pak dukuh kemudian melapor ke polisi selanjutnya polisi datang ke sungai oya",
+      "line": 234,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 284,
+      "id": "p234"
+    },
+    {
+      "text": "menimbang bahwa posisi mayat tersebut telungkup di air dengan kedalaman air sekira 30 cm",
+      "line": 235,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 88,
+      "id": "p235"
+    },
+    {
+      "text": "menimbang bahwa seingat saksi suminem ada dua orang salah satunya memakai rompi ojek mampir ke warung saksi suminem dan memesan mie yang makan hanya tukang ojeknya sedangkan temannya hanya minum",
+      "line": 236,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 194,
+      "id": "p236"
+    },
+    {
+      "text": "menimbang bahwa terdakwa ditangkap pada tanggal 14 oktober 2014 di perempatan kentungan sleman oleh ada 7 tujuh personel 4 empat dari polsek dlingo dan 3 tiga dari polda diy yang pada waktu itu terdakwa mengaku orang gunung kidul kemudian berubah mengaku orang magelang",
+      "line": 237,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 269,
+      "id": "p237"
+    },
+    {
+      "text": "menimbang bahwa korban ditemukan bulan september 2014 dengan menggunakan kaos warna hijau rompi warna krem celana panjang handphone dan helm agak jauh dari korban di tubuh korban ada luka di belakang telinga kakan kiri",
+      "line": 238,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "p238"
+    },
+    {
+      "text": "menimbang bahwa saksi djatmiko melihat ada tulisan persatuan ojek kentungan kemudian polisi menghubungi rekan rekan korban dan membuat laporan di polsek dlingo",
+      "line": 239,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 159,
+      "id": "p239"
+    },
+    {
+      "text": "menimbang bahwa pada saat saksi djatmiko mengantar ibunya ke banguntapan kemudian saksi djatmiko pergi ke pak agus di imogiri ambil burung di jalan sepintas melihat orang naik sepeda motor suzuki shogun warna merah hitam sebagaimana ciri ciri persis yang dilaporkan saksi djatmiko langsung curiga dan menambah curiga ada selotip yang menutupi angka di plat nomor kendaraan terdakwa menutupi plat tersebut supaya aman kemudian saksi djatmiko mengikutinya sampai rumahnya di gunung kidul 2 dua hari kemudian baru ditangkap",
+      "line": 240,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 520,
+      "id": "p240"
+    },
+    {
+      "text": "menimbang bahwa terdakwa di polda mengaku mengaku membunuh dan sepeda motor ada di rumah",
+      "line": 241,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 88,
+      "id": "p241"
+    },
+    {
+      "text": "menimbang bahwa menurut pengakuan terdakwa pertama dicekik terus terjatuh kemudian berkelahi kemudian korban dibenamkan di sungai hingga meninggal",
+      "line": 242,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "p242"
+    },
+    {
+      "text": "menimbang bahwa terdakwa ditangkap polisi pada bulan oktober di keuntungan jalan kaliurang di halte bus trans jogja pada saat itu terdakwa turun dari bus di daerah keuntungan baru datang dari gunung kidul akan berangkat kerja di proyek daerah malioboro dengan mengambil sepeda motor milik terdakwa ditempat bos terdakwa",
+      "line": 243,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 319,
+      "id": "p243"
+    },
+    {
+      "text": "menimbang bahwa terdakwa bertemu dengan korban di daerah gondolayu pada hari selasa bulan september 2014 pukul 16 wib karena sebelumnya terdakwa mengirim sms ke korban akan naik ojek korban pulang ke gunung kidul korban adalah tukang ojek dan terdakwa sudah 3 tiga kali menggunakan jasa ojek korban",
+      "line": 244,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 298,
+      "id": "p244"
+    },
+    {
+      "text": "menimbang bahwa sepeda motor korban merk suzuki shogun danterdakwa dan korban berangkat dari gondolayu ke arah timur melewati stadion kridosono kemudian jembatan layang lempuyangan terus ke arah selatan terminal giwangan menuju arah wonosari melewati daerah jejeran pleret belok kiri lurus ke arah dlingo",
+      "line": 245,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 304,
+      "id": "p245"
+    },
+    {
+      "text": "menimbang bahwa sesampainya di daerah dlingo terdakwa dan korban mampir di sebuah warung sekira 30 menit untuk makan dan minum korban makan mie sedangkan terdakwa minum teh setelah selesai kemudian melanjutkan perjalanan kesepakatan terdakwa dengan korban ongkos ojeknya rp 100 000 seratus ribu rupiah sesampainya di daerah dlingo korban minta tambah ongkos korban marah marah karena sepeda motor tidak boleh dirampas sehingga kemudian berkelahi",
+      "line": 246,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 445,
+      "id": "p246"
+    },
+    {
+      "text": "menimbang bahwa terdakwa berkelahi dengan korban karena terdakwa ingin merampas sepeda motor milik korban untuk memenuhi kebutuhan ekonomi terdakwa terdakwa mengambil sepeda motor handphone dan dompet kemudian handphone dijual laku rp 50 000 lima puluh ribu dompet korban berisi uang rp 50 000 lima puluh ribu ktp sim uang tersebut terdakwa gunakan untuk membeli makanan dan sepeda motor milik korban oleh terdakwa dipreteli ditempat slamet dan dititipkan di tempat slamet selama 2 minggu dan ditawarkan kepada widodo dengan harga rp 1 800 000 satu juta delapan ratus ribu rupiah",
+      "line": 247,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 579,
+      "id": "p247"
+    },
+    {
+      "text": "menimbang bahwa setelah terdakwa mengambil sepeda motor dibawa ke rumah dengan mengatakan kepada istri terdakwa sepeda motor tersebut milik kantor dan istri terdakwa mengetahui kalau terdakwa berselingkuh dan selingkuhan terdakwa juga sedang hamil pendapatan terdakwa sebagai mandor bangungan sebesar rp 75 000 tujuh puluh lima ribu rupiah sehingga tidak cukup untuk membiayai dua orang istri",
+      "line": 248,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 392,
+      "id": "p248"
+    },
+    {
+      "text": "menimbang bahwa akibat perbuatan terdakwa mengakibatkan budiyono meninggal dunia dan terdapat luka luka lecet tekan pada bibir dagu leher dan luka memar otot leher bagian dalam akibat kekerasan tumpul kematian korban karena kekerasan tumpul pada kepala yang menghambat saluran nafas yang mengaibatkan mati lemas sesuai dengan visum et repertum nomor 104 2014 dikeluarkan rsup dr sardjito yang dibuat dan ditanda tangani oleh dr hendro widagdo sp f pada tanggal 30 oktober 2014",
+      "line": 249,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 476,
+      "id": "p249"
+    },
+    {
+      "text": "menimbang bahwa dalam uraian pledoi penasehat hukum terdakwa yang menyatakan bahwa dakwaan penuntut umum tidak memenuhi syarat sehingga berdasarkan pasal 143 ayat 3 kuhap harus dinyatakan batal demi hukum",
+      "line": 250,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 204,
+      "id": "p250"
+    },
+    {
+      "text": "menimbang bahwa pasal 143 ayat 2 undang undang ri no 8 tahun 1981 tentang hukum acara pidana menjelaskan penuntut umum membuat surat dakwaan yang di beri tanggal dan ditandatangani serta berisi uraian secara cermat jelas dan lengkap mengenai tindak pidana yang didakwakan dengan menyebutkan waktu dan tempat tindak pidana itu dilakukan",
+      "line": 251,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 335,
+      "id": "p251"
+    },
+    {
+      "text": "menimbang bahwa undang undang ri no 8 tahun 1981 tidak menjelaskan apa yang dimaksud secara cermat jelas dan lengkap tersebut yahya harahap sh dalam bukunya pembahasan permasalahan dan penerapan kuhap edisi kedua mengemukakan bahwa yang dimaksud surat dakwaan disusun secara cermat jelas dan lengkap adalah a semua unsur delik yang dirumuskan dalam pasal pidana yang didakwakan harus cermat disebut satu per satu kecuali terhadap unsur yang bersifat alternative tidak mutlak untuk menyebut secara keseluruhan bisa satu saja asal jelas oleh karena sekiranya penuntut umum lalai tentang hal itu tidak berakibat surat dakwaan menjadi kabur atau menyesatkan terdakwa b menyebut secara cermat jelas dan lengkap cara tindak pidana dilakukan pengertian tindak pidana harus diartikan bukan saja terbatas pada unsur delik tetapi juga meliputi cara tindak pidana dilakukan oleh terdakwa surat dakwaan yang tidak mencantumkan cara tindak pidana dilakukan oleh terdakwa dianggap sangat merugikan kepentingan terdakwa membela diri c menyebutkan keadaan keadaan circumstances yang melekat pada tindak pidana penyebutan ini didasarkan pada pengertian mengenai tindak pidana yang didakwakan kepada terdakwa keadaan keadaan yang melekat pada tindak pidana terutama keadaan khusus adalah bagian yang tidak terpisah dari tindak pidana yang terjadi d menyebut secara jelas locus delicti dan tempus delicti",
+      "line": 252,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1385,
+      "id": "p252"
+    },
+    {
+      "text": "menimbang bahwa setelah majelis hakim mencermati dan menelaah surat dakwaan jaksa penuntut umum serta dihubungkan dengan teori teori hukum diatas majelis hakim berkesimpulan bahwa jaksa penuntut umum telah disyaratkan dalam pasal 143 ayat 2 undang undang ri no 8 tahun 1981 tentang hukum acara pidana hal ini dapat dilihat secara nyata sebagai berikut",
+      "line": 253,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 351,
+      "id": "p253"
+    },
+    {
+      "text": "1 bahwa dakwaan jaksa penuntut umum telah memuat tanggal dan ditandatangani oleh jaksa penuntut umum",
+      "line": 254,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 100,
+      "id": "p254"
+    },
+    {
+      "text": "2 bahwa dakwaan jaksa penuntu umum telah memuat identitas terdakwa secara lengkap sebagaimana diatur dalam pasal 143 ayat 2 huruf a kuhap",
+      "line": 255,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 137,
+      "id": "p255"
+    },
+    {
+      "text": "3 bahwa dalam dakwaannya jaksa penuntut umum telah menguraikan dan merumuskan unsur unsur dari tindak pidana yang didakwakan cara terdakwa melakukan tindak pidana yang didakwakan serta pula telah menyebut secara jelas locus delicti dan tempus delicti",
+      "line": 256,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 250,
+      "id": "p256"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan pertimbangan tersebut diatas maka pledoi penasehat hukum terdakwa tidak beralasan menurut hukum oleh karenanya pledoi penasehat hukum terdakwa haruslah dikesampingkan maka majelis hakim berpendapat unsur pencurian berakibat ada orang mati dalam hal ini telah terpenuhi",
+      "line": 257,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 309,
+      "id": "p257"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 209,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 192,
+      "id": "c209"
+    },
+    {
+      "text": "menimbang bahwa untuk menyatakan seseorang telah melakukan suatu tindak pidana maka perbuatan orang tersebut haruslah memenuhi seluruh unsur unsur dari tindak pidana yang didakwakan kepadanya yaitu dakwaan kesatu pasal 339 kuhp atau dakwaan kedua pasal 365 ayat 3 kuhp",
+      "line": 210,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 268,
+      "id": "c210"
+    },
+    {
+      "text": "menimbang bahwa terdakwa didakwa dengan dakwaan alternatif maka dengan demikian majelis hakim mempunyai kebebasan untuk menentukan dakwaan mana yang akan diperiksa dan dibuktikan terlebih dahulu dipersidangan dan apabila telah terbukti maka dakwaan selebihnya tidak perlu dibuktikan lagi",
+      "line": 211,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 287,
+      "id": "c211"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan maka majelis hakim menentukan untuk memeriksa terlebih dahulu dakwaan kedua yaitu pasal 365 ayat 3 kuhp dimana unsur pokok yang terdapat di dalam pasal 362 kuhp ditambah dengan unsur pemberat yang terdapat di dalam pasal 365 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 341,
+      "id": "c212"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c213"
+    },
+    {
+      "text": "2 mengambil barang yang sama sekali atau sebagian dengan maksud untuk memiliki barang itu dengan melawan hukum",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 110,
+      "id": "c214"
+    },
+    {
+      "text": "unsur pemberat meliputi",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "c215"
+    },
+    {
+      "text": "4 didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk menyediakan atau mempermudah pencurian itu atau jika tertangkap tangan supaya ada kesempatan bagi diri sendiri atau bagi yang turut serrta melakukan kejahatan untuk melarikan diri atau untuk tetap menguasai barang yang dicurinya berakibat ada orang mati",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 362,
+      "id": "c216"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat 3 KUHP"
+      ],
+      "charge": "dakwaan kedua (alternatif)",
+      "source_span": {
+        "start_line": 212,
+        "start_column": 0,
+        "end_line": 257,
+        "end_column": 309
+      },
+      "passage_ids": [
+        "p217",
+        "p218",
+        "p219",
+        "p220_1",
+        "p220_2",
+        "p221",
+        "p222",
+        "p223_1",
+        "p223_2",
+        "p224",
+        "p225",
+        "p226_1",
+        "p226_2",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238",
+        "p239",
+        "p240",
+        "p241",
+        "p242",
+        "p243",
+        "p244",
+        "p245",
+        "p246",
+        "p247",
+        "p248",
+        "p249",
+        "p250",
+        "p251",
+        "p252",
+        "p253",
+        "p254",
+        "p255",
+        "p256",
+        "p257"
+      ],
+      "context_ids": [
+        "c212",
+        "c213",
+        "c214",
+        "c215",
+        "c216"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 217,
+            "start_column": 0,
+            "end_line": 220,
+            "end_column": 137
+          },
+          "passage_ids": [
+            "p217",
+            "p218",
+            "p219",
+            "p220_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil barang yang sama sekali atau sebagian milik orang lain",
+          "source_span": {
+            "start_line": 220,
+            "start_column": 137,
+            "end_line": 223,
+            "end_column": 189
+          },
+          "passage_ids": [
+            "p220_2",
+            "p221",
+            "p222",
+            "p223_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur dengan maksud untuk memiliki barang itu dengan melawan hukum",
+          "source_span": {
+            "start_line": 223,
+            "start_column": 189,
+            "end_line": 226,
+            "end_column": 185
+          },
+          "passage_ids": [
+            "p223_2",
+            "p224",
+            "p225",
+            "p226_1"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur didahului disertai atau diikuti dengan kekerasan ... berakibat ada orang mati",
+          "source_span": {
+            "start_line": 226,
+            "start_column": 185,
+            "end_line": 257,
+            "end_column": 309
+          },
+          "passage_ids": [
+            "p226_2",
+            "p227",
+            "p228",
+            "p229",
+            "p230",
+            "p231",
+            "p232",
+            "p233",
+            "p234",
+            "p235",
+            "p236",
+            "p237",
+            "p238",
+            "p239",
+            "p240",
+            "p241",
+            "p242",
+            "p243",
+            "p244",
+            "p245",
+            "p246",
+            "p247",
+            "p248",
+            "p249",
+            "p250",
+            "p251",
+            "p252",
+            "p253",
+            "p254",
+            "p255",
+            "p256",
+            "p257"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 209,
+    "end_line": 257,
+    "source_span": {
+      "start_line": 209,
+      "start_column": 0,
+      "end_line": 257,
+      "end_column": 309
+    },
+    "notes": [
+      "The court chooses the second alternative charge for examination. The opening element inventory jumps from items 1 and 2 to an aggravated clause labeled 4; the discussion itself proceeds through Ad 1 to Ad 4."
+    ]
+  }
+}

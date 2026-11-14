@@ -1,0 +1,653 @@
+{
+  "packet_id": "77ff4cda41f8dcd90268fe4afdb450fb",
+  "case_id": "77ff4cda41f8dcd90268fe4afdb450fb",
+  "case_label": "77ff4cda41f8dcd90268fe4afdb450fb.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/77ff4cda41f8dcd90268fe4afdb450fb.xml",
+    "sha256": "0d18362e0c05b8e278e7a2a487fb899012e3454c70772f27169fad57c77ecbc3",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 217,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p217"
+    },
+    {
+      "text": "menimbang unsur pertama barangsiapa yang dimaksud barang siapa adalah menunjuk pada subyek pelaku perbuatan pidana yang didakwakan yakni setiap orang sebagai subjek hukum pendukung hak dan kewajiban yang terhadapnya dapat dipertanggungjawabkan atas segala perbuatannya dengan demikian penekanan unsur ini adalah adanya kehadiran orang tersebut tentang apakah ia terbukti atau tidak melakukan perbuatan pidana itu akan dibuktikan dalam pertimbangan unsur materil dakwaan",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 469,
+      "id": "p218"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya untuk menentukan apakah unsur barang siapa tersebut telah terpenuhi atau tidak maka tergantung kepada perbuatan terdakwa apakah memenuhi rumusan perbuatan pidana didalam pasal 363 ayat 1 ke 3 kuhp dan selanjutnya apakah terdakwa mampu bertanggung jawab atas perbuatannya oleh karenanya majelis hakim berpendapat terhadap terdakwa tersebut dapat dimintakan pertanggung jawaban pidana sepanjang unsur lain dalam pasal yang didakwakan kepadanya terbukti dan terpenuhi oleh perbuatan terdakwa",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 516,
+      "id": "p219"
+    },
+    {
+      "text": "di persidangan subyek ini telah terpenuhi dengan hadirnya terdakwa dimana atas subyek yang dimaksud dalam dakwaan telah diakui sebagai subyek yang dimaksud dalam surat dakwaan yang identitas lengkapnya sebagaimana termuat dalam muka putusan yakni terdakwa muh arifin bin m amir aras sehingga tidak terjadi error in persona dengan demikian unsur ini telah terpenuhi",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 364,
+      "id": "p220_1"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang sesuatu",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 365,
+      "column_end": 400,
+      "id": "p220_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur ini adalah perbuatan seseorang yang memindahkan atau mengalihkan suatu barang sehingga beralih penguasaan barang tersebut kepadanya baik secara keseluruhan maupun sebahagian yang merupakan kepunyaan orang lain",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 252,
+      "id": "p221"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan keterangan terdakwa jika dihubungkan dengan barang bukti maka terungkaplah fakta fakta di persidangan terdakwa telah mengambil dokumen dokumen milik cv kendal kusuma mandiri pada hari jumat tanggal 12 desember 2014 di kantor cv kendal kusuma mandiri ikut ds tambakrejo kec patebon kab kendal adapun dokumen yang telah terdakwa ambil berupa siup surat ijin usaha perdagangan tanda dasar perusahaan cv kendal kusuma mandiri akta pendirian cv kendal kusuma mandiri ijin prinsip cv kendal kusuma mandiri spio surat persetujuan ijin operasi cv kendal kusuma mandiri ijin gangguan ho cv kendal kusuma mandiri dan kartu npwp cv kendal kusuma mandiri sedangkan cara terdakwa mengambil dokumen dokumen tersebut dengan cara mengambil dari dalam almari kantor selanjutnya dibawa oleh terdakwa kemudian terdakwa pergi ke jawa timur dengan demikian unsur ini telah terpenuhi",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 916,
+      "id": "p222"
+    },
+    {
+      "text": "ad 3 unsur yang seluruhnya atau sebahagian milik orang lain",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "p223"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur ini adalah sesuatu barang yang diambil atau mengalihkannya ke dalam penguasaannya yang bukan miliknya dan diketahui yang seluruhnya atau sebahagian milik orang lain",
+      "line": 224,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 207,
+      "id": "p224"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan keterangan terdakwa jika dihubungkan dengan barang bukti maka terungkaplah fakta fakta di persidangan terdakwa telah mengambil dokumen dokumen milik cv kendal kusuma mandiri pada hari jumat tanggal 12 desember 2014 di kantor cv kendal kusuma terdakwa ambil berupa siup surat ijin usaha perdagangan tanda dasar perusahaan cv kendal kusuma mandiri akta pendirian cv kendal kusuma mandiri ijin prinsip cv kendal kusuma mandiri spio surat persetujuan ijin operasi cv kendal kusuma mandiri ijin gangguan ho cv kendal kusuma mandiri dan kartu npwp cv kendal kusuma mandiri sedangkan cara terdakwa mengambil dokumen dokumen tersebut dengan cara mengambil dari dalam almari kantor",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 727,
+      "id": "p225"
+    },
+    {
+      "text": "menimbang bahwa barang barang yang terdakwa ambil tersebut bukan miliknya terdakwa sendiri tetapi seluruhnya milik orang lain yakni milik cv kendal kusuma mandiri dengan demikian unsur ini telah terpenuhi",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 204,
+      "id": "p226"
+    },
+    {
+      "text": "ad 4 unsur dengan maksud untuk memiliki secara melawan hukum",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p227"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur ini adalah dalam memperoleh atau memiliki suatu barang dengan sengaja tanpa seizin atau tanpa sepengetahuan atau bukan atas perintah pemiliknya serta dengan cara yang berlawanan dengan undang undang",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 241,
+      "id": "p228"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan keterangan terdakwa jika dihubungkan dengan barang bukti maka terungkaplah fakta fakta di persidangan terdakwa telah mengambil dokumen dokumen milik cv kendal kusuma mandiri pada hari jumat tanggal 12 desember 2014 di kantor cv kendal kusuma mandiri ikut ds tambakrejo kec patebon kab kendal adapun dokumen yang telah terdakwa ambil berupa siup surat ijin usaha perdagangan tanda dasar perusahaan cv kendal kusuma mandiri akta pendirian cv kendal kusuma mandiri ijin prinsip cv kendal kusuma mandiri spio surat persetujuan ijin operasi cv kendal kusuma mandiri ijin gangguan ho cv kendal kusuma mandiri dan kartu npwp cv kendal kusuma mandiri sedangkan cara terdakwa mengambil dokumen dokumen tersebut dengan cara mengambil dari dalam almari kantor",
+      "line": 229,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 803,
+      "id": "p229"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum dari keterangan saksi saksi keterangan terdakwa serta diperkuat dengan bukti berupa surat pengangkatan karyawan surat perjanjian kerjasama pengurusan perijinan dan akta notaris tentang pendirian cv kendal kusuma mandiri menerangkan terdakwa ikut sebagai pendiri dan selanjutnya mereka bertiga mengadakan pembagian tugas yusuf kusuma bin masduki sebagai direktur dan windi t akbar hadi sebagai wakil direktur sedangkan muh arifin terdakwa sebagai manager operasional yang berdasarkan pasal 6 akta pendirian cv kendal kusuma mandiri menyebutkan",
+      "line": 230,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 582,
+      "id": "p230"
+    },
+    {
+      "text": "tuan muh arifin adalah pesero komanditer atau wakilnya berhak sewaktu waktu masuk kedalam gedung gedung dan pekarangan pekarangan yang dipakai perseroan memeriksa segala buku buku surat surat memeriksa persediaan barang barang dan mencocokkan dengan uang kas perseroan",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 268,
+      "id": "p231"
+    },
+    {
+      "text": "direktur dan wakilnya wajib memberikan dan atau menunjukkan segala keterangan keterangan dan atau buku buku yang dimintanya",
+      "line": 232,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 123,
+      "id": "p232"
+    },
+    {
+      "text": "menimbang bahwa kemudian terdakwa bekerja di kantor sejak bulan juni 2013 sebagai manager operasional serta berperan aktif dalam pengurusan perijinan maupun pengelolaan dan operasional sehari hari di kantor cv kendal kusuma mandiri",
+      "line": 233,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 231,
+      "id": "p233"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian tindakan terdakwa yang mengambil selanjutnya membawa dokumen dokumen milik cv kendal kusuma mandiri dengan tidak dapat cara mengambil dari dalam almari kantor secara kontekstual dikualifikasikan sebagai hal untuk memiliki secara melawan hukum dikarenakan terdakwa tidak memperoleh suatu barang dengan sengaja tanpa seizin atau tanpa sepengetahuan atau bukan atas perintah pemiliknya serta dengan cara yang berlawanan dengan undang undang hal ini sesuai dengan tugas dan peran terdakwa sebagai manager operasional tersebut yang memberikan wewenang dalam kaitannya dengan dokumen dokumen tersebut bahkan direktur dan wakilnya wajib memberikan dan atau menunjukkan segala keterangan keterangan dan atau buku buku yang dimintanya maka terdakwa seharusnya ia tidak dapat dipersalahkan",
+      "line": 234,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 811,
+      "id": "p234"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum tersebut diatas majelis hakim tidak sependapat dengan pembuktian penuntut umum sebab unsur dengan maksud untuk memiliki secara melawan hukum tidak terpenuhi",
+      "line": 235,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 202,
+      "id": "p235"
+    },
+    {
+      "text": "menimbang bahwa oleh karena salah satu unsur dakwaan ini tidak terpenuhi maka majelis hakim tidak perlu membuktikan unsur lainnya dengan tidak terbuktinya salah satu unsur dakwaan kesatu ini maka terdakwa harus dinyatakan tidak terbukti secara sah dan meyakinkan melakukan perbuatan sebagaimana didakwa dalam dakwaan kesatu untuk itu terdakwa harus dibebaskan dari dakwaan ini",
+      "line": 236,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 376,
+      "id": "p236"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan semua pertimbangan tersebut diatas majelis hakim sependapat dengan pembelaan penasihat hukum terdakwa yang pada pokoknya berpendapat",
+      "line": 237,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 160,
+      "id": "p237"
+    },
+    {
+      "text": "menyatakan terdakwa muh arifin bin m amir aras tidakm enimbang bahwa meskipun terdakwa telah dinyatakan tidak terbukti dan dibebaskan dari dakwaan kesatu tetapi karena dakwaan penuntut umum disusun secara kumulatif maka majelis hakim wajib membuktikan dakwaan selanjutnya",
+      "line": 238,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 271,
+      "id": "p238"
+    },
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 244,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p244"
+    },
+    {
+      "text": "menimbang bahwa unsur barangsiapa telah dipertimbangkan di atas dalam pertimbangan dakwaan kesatu sehingga dalam mempertimbangkan dakwaan kedua majelis hakim akan mengambil alih semua pertimbangan dalam dakwaan kesatu atas unsur unsur yang sama tersebut",
+      "line": 245,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 253,
+      "id": "p245"
+    },
+    {
+      "text": "menimbang bahwa dalam pembuktian dakwaan kesatu di atas unsur barangsiapa telah terpenuhi sehingga majelis hakim menilai adalah cukup beralasan untuk menyatakan bahwa unsur pertama dalam dakwaan kedua penuntut umum telah terpenuhi secara sah dan meyakinkan",
+      "line": 246,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 256,
+      "id": "p246"
+    },
+    {
+      "text": "ad 2 unsur dengan sengaja dan melawan hukum memiliki barang sesuatu yang seluruhnya atau sebagian adalah kepunyaan orang lain",
+      "line": 247,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 125,
+      "id": "p247"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan sengaja adalah suatu perbuatan yang dilakukan oleh pelaku dengan penuh kesadaran dan perbuatan tersebut diketahui dan dikehendaki oleh si pembuatnya sedangkan yang dimaksud dengan melawan hukum adalah perbuatan tersebut dilakukan oleh si pembuatnya bertentangan dengan peraturan perundang undangan yang berlaku dan bertentangan dengan hak orang lain atau bertentangan dengan kewajiban dari si pembuat itu sendiri atau tanpa dikehendakioleh orang yang berhak sedangkan pengertian memiliki adalah menjadikan sesuatu barang baik bergerak maupun tidak bergerak berada dalam kekuasaannya",
+      "line": 248,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 619,
+      "id": "p248"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan baik dari keterangan saksi saksi barang bukti maupun keterangan terdakwa sendiri terungkap bahwa terdakwa selaku manager operasional cv kendal kusuma mandiri yang bertugas mengawasi operasional taksi dan mengawasi sopir taksi tidak menyetorkan uang titipan hermanto bin supaat yang hendak berinvestasi mobil di cv kendal kusuma mandiri pada hari jumat tanggal 16 mei 2014 sejumlah rp 20 000 000 dua puluh juta rupiah selanjutnya terdakwa juga menguasai barang secara melawan hukum berupa mobil toyota avanza hal ini berkaitan dengan investasi dimana terdapat saksi hermin setiyaningsih yang ikut meng investasi di cv terdakwa sejumlah kendal kusuma mandiri telah menyerahkan uang kepada rp 100 000 000 pada bulan nopember 2014 untuk dibelikan 1 unit mobil mobil avanza warna putih dengan nopol h 9174 xx tahun 2014 noka",
+      "line": 249,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 888,
+      "id": "p249"
+    },
+    {
+      "text": "_unk_ nosin k _unk_ dan mobil tersebut atas nama milik cv kendal kusuma mandiri selanjutnya terdakwa justru menyewakan mobil avansa tersebut kepada seseorang di jogjakarta per bulannya rp 4 000 000 empat juta rupiah",
+      "line": 250,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 215,
+      "id": "p250"
+    },
+    {
+      "text": "menimbang bahwa mobil toyota avanza tersebut berada dalam kekuasaan terdakwa yang oleh terdakwa tidak dipergunakan untuk kepentingan meng investasi di cv kendal kusuma mandiri dengan demikian unsur dengan sengaja dan melawan hukum memiliki barang sesuatu yang seluruhnya atau sebagian adalah kepunyaan orang lain telah pula terpenuhi",
+      "line": 251,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 333,
+      "id": "p251"
+    },
+    {
+      "text": "ad 3 unsur barang itu dalam tangannya yang ada dalam kekuasaannya bukan karena kejahatan",
+      "line": 252,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 88,
+      "id": "p252"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur ini adalah barang yang berada di dalam kekuasaan si pelaku yang didapatnya sepengetahuan dari pemilik barang tersebut dan bukan karena kejahatan terbukti terdakwa sebagai manager operasional cv kendal kusuma mandiri yang bertugas mengawasi operasional taksi dan mengawasi sopir taksi tidak menyetorkan uang titipan hermanto bin supaat yang hendak berinvestasi mobil di cv kendal kusuma mandiri pada hari jumat tanggal 16 mei 2014 sejumlah rp 20 000 000 dua puluh juta rupiah selanjutnya terdakwa juga menguasai barang secara melawan hukum berupa mobil toyota avanza hal ini berkaitan dengan investasi dimana terdapat saksi hermin setiyaningsih yang ikut meng investasi di cv kendal kusuma mandiri telah menyerahkan uang sejumlah rp 100 000 000 kepada terdakwa pada bulan nopember 2014 untuk dibelikan 1 unit mobil mobil avanza warna putih dengan nopol h 9174 xx tahun 2014 noka _unk_ nosin k _unk_ dan mobil tersebut atas nama milik cv kendal kusuma mandiri selanjutnya terdakwa justru menyewakan mobil avansa tersebut kepada seseorang di jogjakarta per bulannya rp 4 000 000 empat juta rupiah",
+      "line": 253,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1136,
+      "id": "p253"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian penguasaan uang maupun mobil toyota avanza yang dilakukan oleh terdakwa tersebut tidak dengan kejahatan namun hal tersebut dikarenakan peranan terdakwa sebagai manager operasional cv kendal kusuma mandiri dengan demikian unsur barang itu dalam tangannya yang ada dalam kekuasaannya bukan karena kejahatan telah terpenuhi secara sah dan meyakinkan",
+      "line": 254,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 378,
+      "id": "p254"
+    },
+    {
+      "text": "ad 4 unsur dilakukan oleh orang yang memegang barang itu berhubungan dengan pekerjaannya atau karena mendapat upah uang",
+      "line": 255,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 119,
+      "id": "p255"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur ini adalah pelaku untuk menguasai sesuatu barang yang berada dalam penguasaannya didapatkan karena jabatannya atau karena pekerjaannya atau karena mendapat upah dari seseorang",
+      "line": 256,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "p256"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan baik dari keterangan saksi saksi dihubungkan dengan barang bukti maupun keterangan terdakwa sendiri terbukti terdakwa sebagai manager operasional cv kendal kusuma mandiri yang bertugas mengawasi operasional taksi dan mengawasi sopir taksi tidak menyetorkan uang titipan hermanto bin supaat yang hendak berinvestasi mobil di cv kendal kusuma mandiri pada hari jumat tanggal 16 mei 2014 sejumlah rp 20 000 000 dua puluh juta rupiah selanjutnya terdakwa juga menguasai barang secara melawan hukum berupa mobil toyota avanza hal ini berkaitan dengan investasi dimana terdapat saksi hermin setiyaningsih yang ikut meng investasi di cv kendal kusuma mandiri telah menyerahkan uang sejumlah rp 100 000 000 kepada terdakwa pada bulan nopember 2014 untuk dibelikan 1 unit mobil mobil avanza warna putih dengan nopol h 9174 xx tahun 2014 noka _unk_ nosin",
+      "line": 257,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 913,
+      "id": "p257"
+    },
+    {
+      "text": "k _unk_ dan mobil tersebut atas nama milik cv kendal kusuma mandiri selanjutnya terdakwa justru menyewakan mobil avansa tersebut kepada seseorang di jogjakarta per bulannya rp 4 000 000 empat juta rupiah",
+      "line": 258,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "p258"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian penguasaan uang maupun mobil toyota avanza yang dilakukan oleh terdakwa tersebut didapatkan karena jabatannya atau karena pekerjaannya dalam hal ini terdakwa sebagai manager operasional cv kendal kusuma mandiri dengan demikian unsur dilakukan oleh orang yang memegang barang itu berhubungan dengan pekerjaannya atau karena mendapat upah uang telah pula terpenuhi secara sah dan meyakinkan",
+      "line": 259,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 420,
+      "id": "p259"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah",
+      "line": 209,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 148,
+      "id": "c209"
+    },
+    {
+      "text": "menimbang bahwa untuk menyatakan seseorang telah melakukan suatu tindak pidana maka perbuatan orang tersebut haruslah memenuhi seluruh unsur unsur dari tindak pidana yang didakwakan kepadanya",
+      "line": 210,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "c210"
+    },
+    {
+      "text": "menimbang bahwa terdakwa diajukan ke persidangan oleh penuntut umum dengan dakwaan yang disusun secara kumulatif sebagaimana tersebut diatas yakni kesatu melanggar pasal 363 ayat 1 ke 3 kuhp dan kedua melanggar pasal 374 kuhp sehingga untuk menyatakan terbukti tidaknya dakwaan penuntut umum dilakukan oleh terdakwa maka semua dakwaan haruslah dipertimbangkan terbukti tidaknya selanjutnya majelis hakim akan membuktikan kedua dakwaan tersebut adapun dakwaan kesatu yaitu melanggar pasal 363 ayat 1 ke 3 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 211,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 551,
+      "id": "c211"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c212"
+    },
+    {
+      "text": "2 mengambil barang sesuatu",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "c213"
+    },
+    {
+      "text": "3 yang seluruhnya atau sebahagian milik orang lain",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 50,
+      "id": "c214"
+    },
+    {
+      "text": "4 dengan maksud untuk memiliki secara melawan hukum",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c215"
+    },
+    {
+      "text": "5 di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang adanya disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 179,
+      "id": "c216"
+    },
+    {
+      "text": "menimbang bahwa dalam dakwaan kedua terdakwa didakwa melanggar pasal 374 kuhp yang unsur unsurnya sebagai berikut",
+      "line": 239,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 113,
+      "id": "c239"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 240,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c240"
+    },
+    {
+      "text": "2 dengan sengaja dan melawan hukum memiliki barang sesuatu yang seluruhnya atau sebagian adalah kepunyaan orang lain",
+      "line": 241,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 116,
+      "id": "c241"
+    },
+    {
+      "text": "3 barang itu dalam tangannya yang ada dalam kekuasaannya bukan karena kejahatan",
+      "line": 242,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 79,
+      "id": "c242"
+    },
+    {
+      "text": "4 dilakukan oleh orang yang memegang barang itu berhubungan dengan pekerjaannya atau karena mendapat upah uang",
+      "line": 243,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 110,
+      "id": "c243"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke 3 KUHP"
+      ],
+      "charge": "dakwaan kesatu",
+      "source_span": {
+        "start_line": 211,
+        "start_column": 0,
+        "end_line": 238,
+        "end_column": 271
+      },
+      "passage_ids": [
+        "p217",
+        "p218",
+        "p219",
+        "p220_1",
+        "p220_2",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238"
+      ],
+      "context_ids": [
+        "c211",
+        "c212",
+        "c213",
+        "c214",
+        "c215",
+        "c216"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 217,
+            "start_column": 0,
+            "end_line": 220,
+            "end_column": 365
+          },
+          "passage_ids": [
+            "p217",
+            "p218",
+            "p219",
+            "p220_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil barang sesuatu",
+          "source_span": {
+            "start_line": 220,
+            "start_column": 365,
+            "end_line": 222,
+            "end_column": 916
+          },
+          "passage_ids": [
+            "p220_2",
+            "p221",
+            "p222"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur yang seluruhnya atau sebahagian milik orang lain",
+          "source_span": {
+            "start_line": 223,
+            "start_column": 0,
+            "end_line": 226,
+            "end_column": 204
+          },
+          "passage_ids": [
+            "p223",
+            "p224",
+            "p225",
+            "p226"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur dengan maksud untuk memiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 227,
+            "start_column": 0,
+            "end_line": 235,
+            "end_column": 202
+          },
+          "passage_ids": [
+            "p227",
+            "p228",
+            "p229",
+            "p230",
+            "p231",
+            "p232",
+            "p233",
+            "p234",
+            "p235"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "articles": [
+        "Pasal 374 KUHP"
+      ],
+      "charge": "dakwaan kedua",
+      "source_span": {
+        "start_line": 239,
+        "start_column": 0,
+        "end_line": 259,
+        "end_column": 420
+      },
+      "passage_ids": [
+        "p244",
+        "p245",
+        "p246",
+        "p247",
+        "p248",
+        "p249",
+        "p250",
+        "p251",
+        "p252",
+        "p253",
+        "p254",
+        "p255",
+        "p256",
+        "p257",
+        "p258",
+        "p259"
+      ],
+      "context_ids": [
+        "c239",
+        "c240",
+        "c241",
+        "c242",
+        "c243"
+      ],
+      "elements": [
+        {
+          "id": "a2_u1",
+          "heading": "Ad 2 unsur dengan sengaja dan melawan hukum memiliki barang sesuatu yang seluruhnya atau sebagian adalah kepunyaan orang lain",
+          "source_span": {
+            "start_line": 247,
+            "start_column": 0,
+            "end_line": 251,
+            "end_column": 333
+          },
+          "passage_ids": [
+            "p247",
+            "p248",
+            "p249",
+            "p250",
+            "p251"
+          ]
+        },
+        {
+          "id": "a2_u2",
+          "heading": "Ad 3 unsur barang itu dalam tangannya yang ada dalam kekuasaannya bukan karena kejahatan",
+          "source_span": {
+            "start_line": 252,
+            "start_column": 0,
+            "end_line": 254,
+            "end_column": 378
+          },
+          "passage_ids": [
+            "p252",
+            "p253",
+            "p254"
+          ]
+        },
+        {
+          "id": "a2_u3",
+          "heading": "Ad 4 unsur dilakukan oleh orang yang memegang barang itu berhubungan dengan pekerjaannya atau karena mendapat upah uang",
+          "source_span": {
+            "start_line": 255,
+            "start_column": 0,
+            "end_line": 259,
+            "end_column": 420
+          },
+          "passage_ids": [
+            "p255",
+            "p256",
+            "p257",
+            "p258",
+            "p259"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 209,
+    "end_line": 259,
+    "source_span": {
+      "start_line": 209,
+      "start_column": 0,
+      "end_line": 259,
+      "end_column": 420
+    },
+    "notes": [
+      "Source text is damaged at line 225 (the CV name is truncated), line 234 (the clause about taking the documents is malformed), and line 238 (the acquittal transition is merged with corrupted text); boundaries remain readable.",
+      "The first charge is rejected at element 4; the court proceeds to the second charge because the indictment is cumulative. The second charge adopts the shared first-element finding from the first analysis."
+    ]
+  }
+}

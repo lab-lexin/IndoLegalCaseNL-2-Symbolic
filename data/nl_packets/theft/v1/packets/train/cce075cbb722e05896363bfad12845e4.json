@@ -1,0 +1,56 @@
+{
+  "packet_id": "cce075cbb722e05896363bfad12845e4",
+  "case_id": "cce075cbb722e05896363bfad12845e4",
+  "case_label": "cce075cbb722e05896363bfad12845e4.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/cce075cbb722e05896363bfad12845e4.xml",
+    "sha256": "e266d3ac773dfcec28b1d036404e64dbf460d9608abd8584a49a566cebd15754",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan keterangan terdakwa majelis hakim berpendapat dengan tuntutan penuntut umum bahwa terdakwa telah melakukan perbuatan yang memenuhi semua unsur dari pasal 363 ayat 1 ke 4 kuhp",
+      "line": 41,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 229,
+      "id": "p41"
+    }
+  ],
+  "context": [],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 363 ayat 1 ke 4 kuhp"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 41,
+        "start_column": 0,
+        "end_line": 41,
+        "end_column": 229
+      },
+      "passage_ids": [
+        "p41"
+      ],
+      "context_ids": [],
+      "elements": []
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 41,
+    "end_line": 41,
+    "source_span": {
+      "start_line": 41,
+      "start_column": 0,
+      "end_line": 41,
+      "end_column": 229
+    },
+    "notes": [
+      "Only summary-level reasoning appears: the court asserts that the evidence satisfies all elements but gives no element-by-element discussions. The following sentence is the overall guilty conclusion and is excluded."
+    ]
+  }
+}

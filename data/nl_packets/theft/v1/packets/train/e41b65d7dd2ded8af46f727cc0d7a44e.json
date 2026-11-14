@@ -1,0 +1,613 @@
+{
+  "packet_id": "e41b65d7dd2ded8af46f727cc0d7a44e",
+  "case_id": "e41b65d7dd2ded8af46f727cc0d7a44e",
+  "case_label": "e41b65d7dd2ded8af46f727cc0d7a44e.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/e41b65d7dd2ded8af46f727cc0d7a44e.xml",
+    "sha256": "eae3ba2e2c60e0223f25b01ec81d0730baa0561207e0ba396964e91f4700ab20",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 160,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p160"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barangsiapa dalam rumusan delik ini orientasinya adalah menunjuk pada seseorang atau pribadi pribadi sebagai subyek hukum yang dapat dipertanggung jawabkan secara pidana atas segala perbuatannya karena didakwa telah melakukan suatu tindak pidana",
+      "line": 161,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 288,
+      "id": "p161"
+    },
+    {
+      "text": "menimbang bahwa di persidangan subyek ini telah terpenuhi dengan hadirnya terdakwa yang identitasnya setelah diperiksa oleh majelis hakim yang mengadili perkara ini ternyata sesuai dengan identitas terdakwa yang tercantum dalam surat dakwaan jaksa penuntut umum demikian pula berdasarkan keterangan saksi saksi maupun keterangan terdakwa sendiri di persidangan telah menerangkan bahwa terdakwa tersebut adalah subyek hukum sebagaimana dimaksud dalam surat dakwaan jaksa penuntut umum tersebut",
+      "line": 162,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 492,
+      "id": "p162"
+    },
+    {
+      "text": "menimbang bahwa dengan diajukannya terdakwa rindi wicaksono alias endok bin amad sukadis ke persidangan oleh jaksa penuntut umum yang juga telah membenarkan sebagai subyek yang dimaksud dan berdasarkan fakta yang terungkap di persidangan terdakwa mempunyai kondisi kesehatan baik fisik maupun mental yang sehat terbukti terdakwa mampu menjawab seluruh pertanyaan yang diajukan oleh majelis hakim dan jaksa penuntut umum dengan baik dan lancar oleh karena itu terdakwa dapat dipertanggungjawabkan atas perbuatannya maka dengan demikian unsur kesatu ini telah terpenuhi",
+      "line": 163,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 567,
+      "id": "p163"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang sesuatu",
+      "line": 164,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 35,
+      "id": "p164"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil di sini adalah memindahkan sesuatu barang dari suatu tempat ke tempat lain dengan maksud untuk dimiliki dimana perbuatan tersebut dianggap telah selesai apabila benda tersebut telah berpindah tempatnya dari tempat semula",
+      "line": 165,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 267,
+      "id": "p165"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan sesuatu barang disini dapat berarti benda berwujud yang mempunyai nilai ekonomis dan bukan milik terdakwa sendiri ataupun teman terdakwa",
+      "line": 166,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 173,
+      "id": "p166"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum tersebut di atas telah ternyata jika bahwa pada hari senin tanggal 22 april sekira pukul 03 00 wibdidalam sebuah rumah di dk juwono rt 04 rw 02 desa wonosari kec karanganyar kab pekalongan terdakwatelah mengambil barang milik saksi novi murtono bin sari murwadi dan saksi lestari handayani bin heru sutarjo saat mengambil barang milik orang lain tersebut waktu itu terdakwa bersama dengan saksi rifki sahrul bahtiar als kempung dan sdr zaidin alias didon",
+      "line": 167,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 500,
+      "id": "p167"
+    },
+    {
+      "text": "menimbang bahwa barang barang yang terdakwa ambil antara lain",
+      "line": 168,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "p168"
+    },
+    {
+      "text": "1 satu unit spm honda beat tahun 2017 warna putih beserta stnk nya yang berada di bawah jok dan kunci kontak aslinya",
+      "line": 169,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 116,
+      "id": "p169"
+    },
+    {
+      "text": "1 satu buah handphone merk samsung s warna hitam",
+      "line": 170,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 48,
+      "id": "p170"
+    },
+    {
+      "text": "1 satu buah handphone merk oppo warna hitam uang tunai sejumlah rp 225 000 dua ratus dua puluh lima ribu rupiah tas cangklong samping warna hitam yang berisi kk akta kelahiran an",
+      "line": 171,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 178,
+      "id": "p171"
+    },
+    {
+      "text": "noval aria lokeswara 3 tiga buah flaskdisk kaca mata plus dan buku tabungan bri an novi murtono",
+      "line": 172,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "p172"
+    },
+    {
+      "text": "1 satu buah helm merk fog warna putih",
+      "line": 173,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 37,
+      "id": "p173"
+    },
+    {
+      "text": "menimbang bahwa sebelum terdakwa ambil barang barang tersebut berada di 1 satu unit spm honda beat tahun 2017 warna putih beserta stnk nya berada di ruang tamu dengan posisi standard samping",
+      "line": 174,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 190,
+      "id": "p174"
+    },
+    {
+      "text": "1 satu buah handphone merk samsung s warna hitam berada di ruang tamu diatas kursi tamu karena sedang dicas",
+      "line": 175,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 107,
+      "id": "p175"
+    },
+    {
+      "text": "1 satu buah handphone merk oppo warna hitam berada di atas tempat tidur bagian depan di atas kasur",
+      "line": 176,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 98,
+      "id": "p176"
+    },
+    {
+      "text": "uang tunai sejumlah rp 225 000 dua ratus dua puluh lima ribu rupiah berada di dalam dompet yang disimpan di dalam kamar tidur bagian depan tas cangklong samping warna hitam yang berisi kk akta kelahiran an",
+      "line": 177,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 205,
+      "id": "p177"
+    },
+    {
+      "text": "noval aria lokeswara 3 tiga buah flaskdisk kaca mata plus dan buku tabungan bri an novi murtono berada di lantai depan televisi ruang tengah",
+      "line": 178,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 140,
+      "id": "p178"
+    },
+    {
+      "text": "1 satu buah helm merk fog warna putih berada di atas spion sebelah kanan spm honda beat tersebut",
+      "line": 179,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 96,
+      "id": "p179"
+    },
+    {
+      "text": "menimbang bahwa pencurian tersebut terdakwa lakukan dengan cara memanjat jendela depan sebelah kanan yang sebelumnya tidak terkunci dan terdakwa buka terebih dahulu menggunakan kedua tangan untuk masuk ke dalam rumah setelah berhasil masuk kemudian mengambil barang barang berharga yang ada di dalamnya setelah itu keluar melalui pintu depan sebelah kiri dan pergi membawa barang barang hasil curian tersebut",
+      "line": 180,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 408,
+      "id": "p180"
+    },
+    {
+      "text": "menimbang bahwa terdakwa tidak menggunakan alat apapun hanya tangan biasa untuk mengambil sepeda tersebut dan sarana yang digunakan adalah sepeda motor honda vario warna putih milik didon yang digunakan untuk mengantarkan terdakwa ke lokasi",
+      "line": 181,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 240,
+      "id": "p181"
+    },
+    {
+      "text": "menimbang bahwa kronologi kejadian pengambilan spm honda beat yang terdakwa didon dan rifki lakukan yaitu awalnya pada hari minggu tanggal 21 april 2019 sekira pukul 21 00 wib pada saat terdakwa kondangan bertemu dengan sdr rifki als kempung dan didon selanjutnya minum minum di gerbang desa ketitang kidul kec bojong kab pekalongan selanjutnya pada pukul 23 00 wib kami bertiga dengan menaiki s honda vario warna putih milik sdr didon dengan posisi sdr didon sebagai pengemudi sedangkan terdakwa dan saksi rifki als kempung membonceng di belakang menuju lokalisasi kebunsuwung di karanganyar kab pekalongan kemudian sekira pukul 01 30 wib masuk hari senin sdr didon mengajak pergi lagi menuju desa wonosari untuk ke sasaran lokasi pencurian yang sudah ditentukan oleh sdr didon sampai di desa wonosari kec karanganyar kab pekalongan saya dit urunan di pinggir jalan di depan rumah korban setelah itu terdakwa langsung menuju rumah korban sedangkan saksi rifki dan sdr didon pergi menuju desa ketitang kidul kec bojong kab pekalongan menunggu terdakwa pada pukul 04 00 wib terdakwa datang menemui saksi rifki dan sdr didon dengan mengendarai 1 satu unit spm honda beat nopol g 2800 rk setelah itu sepeda motor tersebut terdakwa serahkan kepada didon sedangkan terdakwamelarikan diri ke jakarta untuk menjual handphone sampai akhirnya terdakwa mengetahui jika saksi rifki tertangkap polisi",
+      "line": 182,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1388,
+      "id": "p182"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keseluruhan pertimbangan tersebut maka majelis hakim berpendapat bahwa unsur kedua telah terpenuhi",
+      "line": 183,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 126,
+      "id": "p183"
+    },
+    {
+      "text": "ad 3 unsur yang sebagian atau seluruhnya milik orang lain",
+      "line": 184,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p184"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum tersebut di atas dapat diketahui jika",
+      "line": 185,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 83,
+      "id": "p185"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum tersebut di atas telah ternyata jika bahwa pada hari senin tanggal 22 april sekira pukul 03 00 wib didalam sebuah rumah di dk juwono rt 04 rw 02 desa wonosari kec karanganyar kab pekalongan terdakwa telah mengambil barang milik saksi novi murtono bin sari murwadi dan saksi lestari handayani bin heru sutarjo saat mengambil barang milik orang lain tersebut waktu itu terdakwa bersama dengan saksi rifki sahrul bahtiar als kempung dan sdr zaidin alias didon",
+      "line": 186,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 502,
+      "id": "p186"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keseluruhan pertimbangan tersebut maka majelis hakim berpendapat bahwa unsur ketiga telah terpenuhi",
+      "line": 187,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "p187"
+    },
+    {
+      "text": "ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 188,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p188"
+    },
+    {
+      "text": "menimbang bahwa barang berupa",
+      "line": 189,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 29,
+      "id": "p189"
+    },
+    {
+      "text": "1 satu unit spm honda beat tahun 2017 warna putih beserta stnk nya yang berada di bawah jok dan kunci kontak aslinya",
+      "line": 190,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 116,
+      "id": "p190"
+    },
+    {
+      "text": "1 satu buah handphone merk samsung s warna hitam 1 satu buah handphone merk oppo warna hitam uang tunai sejumlah rp 225 000 dua ratus dua puluh lima ribu rupiah tas cangklong samping warna hitam yang berisi kk akta kelahiran an noval aria lokeswara 3 tiga buah flaskdisk kaca mata plus dan buku tabungan bri an novi murtono",
+      "line": 191,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 323,
+      "id": "p191"
+    },
+    {
+      "text": "1 satu buah helm merk fog warna putih diambil oleh terdakwa tanpa ada ijin dan tanpa sepengetahuan pemiliknya dan selanjutnya akan dijual dan uangnya akan digunakan untuk kepentingan pribadi",
+      "line": 192,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 190,
+      "id": "p192"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut maka majelis hakim berpendapat bahwa unsur keempat telah terpenuhi",
+      "line": 193,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 116,
+      "id": "p193"
+    },
+    {
+      "text": "ad 5 unsur yang dilakukan di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan olehorang yang ada disitu tidak diketahui atau tidak dikehendaki oleh orang yang berhak",
+      "line": 194,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 205,
+      "id": "p194"
+    },
+    {
+      "text": "menimbang bahwa unsur ini mengandung pengertian bahwa perbuatan tersebut dilakukan pada waktu malam hari yaitu pada saat matahari terbenam sampai dengan matahari terbit atau dilakukan pada saat orang orang sedang tidur malam dan menghentikan aktifitas kegiatannya sehari hari",
+      "line": 195,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 275,
+      "id": "p195"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum tersebut di atas telah ternyata jika perbuatan terdakwa dilakukanpada hari senin tanggal 22 april sekira pukul 03 00 wibdidalam sebuah rumah di dk juwono rt 04 rw 02 desa wonosari kec karanganyar kab pekalongan",
+      "line": 196,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 256,
+      "id": "p196"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut maka majelis hakim berpendapat bahwa unsur kelima telah terpenuhi",
+      "line": 197,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 115,
+      "id": "p197"
+    },
+    {
+      "text": "ad 6 unsur untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambilnya dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 198,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 225,
+      "id": "p198"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta persidangan terungkap bahwa terdakwa dan dengan kedua tangannya membuka jendela depan rumah sebelah kanan yang saat itu tidak terkunci serta langsung memanjat masuk ke dalam rumah",
+      "line": 199,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 213,
+      "id": "p199"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut maka majelis hakim berpendapat bahwa unsur keenam telah terpenuhi",
+      "line": 200,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 115,
+      "id": "p200"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 151,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c151"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan subsideritas maka majelis hakim terlebih dahulu mempertimbangkan dakwaan tunggal sebagaimana diatur dalam pasal ayat 1 ke 3 5 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 152,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 246,
+      "id": "c152"
+    },
+    {
+      "text": "1 unsur barang siapa",
+      "line": 153,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "c153"
+    },
+    {
+      "text": "2 unsur mengambil barang sesuatu",
+      "line": 154,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 32,
+      "id": "c154"
+    },
+    {
+      "text": "3 unsur yang sebagian atau seluruhnya milik orang lain",
+      "line": 155,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "c155"
+    },
+    {
+      "text": "4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 156,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "c156"
+    },
+    {
+      "text": "5 unsur yang dilakukan di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh orang yang berhak",
+      "line": 157,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "c157"
+    },
+    {
+      "text": "6 unsur untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambilnya dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 158,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 222,
+      "id": "c158"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 159,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c159"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-3 dan ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 152,
+        "start_column": 0,
+        "end_line": 200,
+        "end_column": 115
+      },
+      "passage_ids": [
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200"
+      ],
+      "context_ids": [
+        "c152",
+        "c153",
+        "c154",
+        "c155",
+        "c156",
+        "c157",
+        "c158",
+        "c159"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 160,
+            "start_column": 0,
+            "end_line": 163,
+            "end_column": 567
+          },
+          "passage_ids": [
+            "p160",
+            "p161",
+            "p162",
+            "p163"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil barang sesuatu",
+          "source_span": {
+            "start_line": 164,
+            "start_column": 0,
+            "end_line": 183,
+            "end_column": 126
+          },
+          "passage_ids": [
+            "p164",
+            "p165",
+            "p166",
+            "p167",
+            "p168",
+            "p169",
+            "p170",
+            "p171",
+            "p172",
+            "p173",
+            "p174",
+            "p175",
+            "p176",
+            "p177",
+            "p178",
+            "p179",
+            "p180",
+            "p181",
+            "p182",
+            "p183"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur yang sebagian atau seluruhnya milik orang lain",
+          "source_span": {
+            "start_line": 184,
+            "start_column": 0,
+            "end_line": 187,
+            "end_column": 127
+          },
+          "passage_ids": [
+            "p184",
+            "p185",
+            "p186",
+            "p187"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 188,
+            "start_column": 0,
+            "end_line": 193,
+            "end_column": 116
+          },
+          "passage_ids": [
+            "p188",
+            "p189",
+            "p190",
+            "p191",
+            "p192",
+            "p193"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur yang dilakukan di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh orang yang berhak",
+          "source_span": {
+            "start_line": 194,
+            "start_column": 0,
+            "end_line": 197,
+            "end_column": 115
+          },
+          "passage_ids": [
+            "p194",
+            "p195",
+            "p196",
+            "p197"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6 unsur untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambilnya dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 198,
+            "start_column": 0,
+            "end_line": 200,
+            "end_column": 115
+          },
+          "passage_ids": [
+            "p198",
+            "p199",
+            "p200"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 151,
+    "end_line": 200,
+    "source_span": {
+      "start_line": 151,
+      "start_column": 0,
+      "end_line": 200,
+      "end_column": 115
+    },
+    "notes": [
+      "Pembuka menyebut dakwaan subsideritas tetapi menyebut yang dipertimbangkan sebagai dakwaan tunggal; pertimbangan akhir juga menyebut dakwaan tunggal.",
+      "Nomor pasal hilang dari inventaris awal unsur, tetapi dakwaan dan simpulan menyebut Pasal 363 ayat (1) ke-3 dan ke-5 KUHP."
+    ]
+  }
+}

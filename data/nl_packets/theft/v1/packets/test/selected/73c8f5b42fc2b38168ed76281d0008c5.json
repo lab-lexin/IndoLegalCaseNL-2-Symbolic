@@ -1,0 +1,472 @@
+{
+  "packet_id": "73c8f5b42fc2b38168ed76281d0008c5",
+  "case_id": "73c8f5b42fc2b38168ed76281d0008c5",
+  "case_label": "73c8f5b42fc2b38168ed76281d0008c5.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/73c8f5b42fc2b38168ed76281d0008c5.xml",
+    "sha256": "f3aebd854642f18e888dcf4af28fd06c5acbcf5921ece7ef626bd6692295ee52",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 150,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p150"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud unsur barangsiapa dalammelakukan tindak pidana dimaksud yang dapat dilakukan oleh siapa saja maka dengan adanya terdakwa herianto bin mardianto yang diajukan tindak pidana seperti dalam dakwaan diatas yang dalam perkara ini dan telah didakwa oleh penuntut umum melakukan suatu identitas lengkapnya seperti telah disebutkan diatas dibenarkan pula oleh saksi saksi dan telah diakui kebenarannya oleh terdakwa sebagai dirinya sendiri",
+      "line": 151,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 460,
+      "id": "p151"
+    },
+    {
+      "text": "menimbang bahwa selama pemeriksaan perkaranya majelis hakim menilai terdakwa sehat jasmani dan rohani oleh karena itu terdakwa dinilai mampu bertanggung jawab atas segala perbuatannya tersebut dan terdakwa berkewarganegaraan indonesia serta tindak pidana yang dilakukan oleh terdakwa bertempat di kabupaten purwakarta di mana daerah tersebut merupakan bagian wilayah hukum negara republik indonesia dan oleh karenanya hukum positif indonesia dapat diterapkan terhadap terdakwa",
+      "line": 152,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 476,
+      "id": "p152"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut di atas majelis hakim menilai bahwa unsur barangsiapa dalam pasal ini secara hukum telah terpenuhi namun apakah terdakwa dapat dinyatakan bersalah atau tidak masih diperlukan pembuktian unsur unsur selanjutnya",
+      "line": 153,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 259,
+      "id": "p153_1"
+    },
+    {
+      "text": "ad 2 unsur melakukan pencurian yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri atau peserta lainnya atau untuk tetap menguasai barang yang dicurinya",
+      "line": 153,
+      "section": "riwayat_dakwaan",
+      "column_start": 260,
+      "column_end": 580,
+      "id": "p153_2"
+    },
+    {
+      "text": "menimbang bahwa sesuai dengan fakta yang telah terungkap dipersidangan terdakwa bersama temannya yang bernama martanto telah memaksa korban yosi untuk menyerahkan kunci mobil kepada mereka",
+      "line": 154,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 188,
+      "id": "p154"
+    },
+    {
+      "text": "menimbang bahwa terdakwa dan temannya memaksa korban dengan cara menodongkan pistol kepada anak korban dan juga pisau cuter kepada korban dengan maksud agar korban menyerah dan menyerahkan kunci mobilnya",
+      "line": 155,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "p155"
+    },
+    {
+      "text": "menimbang bahwa selain itu terdakwa juga sempat mendorong atau menekan pipi korban",
+      "line": 156,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "p156"
+    },
+    {
+      "text": "menimbang bahwa kemudian anak korban berhasil melarikan diri dan meminta bantuan orang sekitar",
+      "line": 157,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 94,
+      "id": "p157"
+    },
+    {
+      "text": "menimbang bahwa dengan pertimbangan pertimbangan tersebut maka majelis hakim menilai terhadap unsur ke 2 dalam pasal ini pun telah terpenuhi",
+      "line": 158,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 140,
+      "id": "p158"
+    },
+    {
+      "text": "ad 3 unsur yang dilakukan pada malam hari dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya atau di jalan umum",
+      "line": 159,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 122,
+      "id": "p159"
+    },
+    {
+      "text": "menimbang bahwa unsur ketiga ini terdiri dari beberapa sub unsur yang bersifat alternatif artinya bahwa salah satu dari sub unsur ini harus terpenuhi dan apabila salah satu dari sub unsur ini terpenuhi maka unsur dari pasal ini dinyatakan telah terbukti dan sub unsur lain tidak perlu dibuktikan lagi",
+      "line": 160,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 300,
+      "id": "p160"
+    },
+    {
+      "text": "menimbang bahwa sesuai dengan fakta yang telah terungkap dipersidangan bahwa terdakwa dalam usahanya untuk mengambil mobil milik korban yosi adalah di jalan jendral sudirman purwakarta dan dilakukan sekitar pukul 20 15 wib",
+      "line": 161,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 222,
+      "id": "p161"
+    },
+    {
+      "text": "menimbang bahwa jalan jendral sudirman adalah jalan besar yang terletak di purwakarta dan merupakan jalan umum",
+      "line": 162,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 110,
+      "id": "p162"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian terhadap unsur ke 3 dalam pasal ini majelis menilai telah terpenuhi oleh perbuatan terdakwa",
+      "line": 163,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 123,
+      "id": "p163"
+    },
+    {
+      "text": "ad 4 unsur yang dilakukan oleh 2 dua orang atau lebih dengan bersekutu",
+      "line": 164,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 70,
+      "id": "p164"
+    },
+    {
+      "text": "menimbang bahwa maksud dari dilakukan oleh dua orang atau lebih adalah bahwa perbuatan yang terdakwa lakukan adalah tidak sendiri melainkan dibantu oleh temannya dengan kata lain dilakukan oleh lebih dari satu orang",
+      "line": 165,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 215,
+      "id": "p165"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang telah terungkap dipersidangan dikaitkan dengan keterangan saksi saksi juga keterangan terdakwa sendiri dalam usahanya mengambil mobil seperti tersebut diatas terdakwa tidaklah sendiri melainkan dibantu oleh temannya yang bernama martanto",
+      "line": 166,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 276,
+      "id": "p166"
+    },
+    {
+      "text": "menimbang bahwa awalnya tugas terdakwa adalah membawa mobil rentalan pergi dari tempat itu apabila temannya yang bernama martanto berhasil membawa lari mobil dari calon korbannya akan tetapi kejadian dilapangan berbeda dengan yang direncanakan akhirnya terdakwa harus turun dari mobilnya dan masuk ke mobil korban untuk temannya yang kesulitan karena korban melakukan membantu perlawanan",
+      "line": 167,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 387,
+      "id": "p167"
+    },
+    {
+      "text": "menimbang bahwa dengan adanya perencanaan serta pembagian tugas dari masing masing yaitu terdakwa dan temannya maka jelaslah dalam melakukan aksi untuk mengambil mobil tersebut dilakukan dengan bersekutu atau dengan kata lainnya yaitu bekerjasama",
+      "line": 168,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 246,
+      "id": "p168"
+    },
+    {
+      "text": "menimbang bahwa maka dengan demikian terhadap unsur ke 4 dalam pasal inipun majelis menilai telah terpenuhi oleh perbuatan terdakwa",
+      "line": 169,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "p169"
+    },
+    {
+      "text": "ad 5 unsur mencoba melakukan kejahatan pidana jika niat untuk itu telah ternyata dari adanya bukti permulaan pelaksanaan dan tidak selesainya bukan semata mata karena kehendaknya sendiri",
+      "line": 170,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 186,
+      "id": "p170"
+    },
+    {
+      "text": "menimbang bahwa sesuai dengan fakta yang telah terungkap dipersidangan terdakwa bersama temannya yang bernama martanto telah memaksa korban yosi untuk menyerahkan kunci mobil kepada mereka",
+      "line": 171,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 188,
+      "id": "p171"
+    },
+    {
+      "text": "menimbang bahwa maksud dari terdakwa memaksa korban yosi menyerahkan kunci mobilnya adalah untuk mengambil mobil milik korban",
+      "line": 172,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 125,
+      "id": "p172"
+    },
+    {
+      "text": "menimbang bahwa terdakwa dan temannya memaksa korban dengan cara menodongkan pistol kepada anak korban dan juga pisau cuter kepada korban dengan maksud agar korban menyerah dan menyerahkan kunci mobilnya",
+      "line": 173,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "p173"
+    },
+    {
+      "text": "menimbang bahwa ternyata korban melawan dan berusaha menarik perhatian orang orang diluar dengan menekan klakson dan menyalakan lampu serta membuat konsentrasi terdakwa dan temannya lengah agar anaknya bisa melarikan diri",
+      "line": 174,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 221,
+      "id": "p174"
+    },
+    {
+      "text": "menimbang bahwa kemudian anak korban berhasil melarikan diri dan meminta bantuan orang sekitar",
+      "line": 175,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 94,
+      "id": "p175"
+    },
+    {
+      "text": "menimbang bahwa oleh karena anak korban berhasil melarikan diri dan meminta bantuan kemudian sudah ramai orang disekitar hal ini membuat terdakwa dan temannya takut dan melarikan diri sehingga mereka tidak berhasil mengambil mobil milik korban yosi bahwa dengan seperti",
+      "line": 176,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 269,
+      "id": "p176"
+    },
+    {
+      "text": "menimbang pertimbangan telah dipertimbangkan diatas majelis menilai terhadap unsur ke 5 dalam pasal inipun telah terpenuhi",
+      "line": 177,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 122,
+      "id": "p177"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa terdakwa dihadapkan dalam persidangan karena didakwa oleh penuntut umum dalam dakwaan yang disusun tunggal yaitu melanggar pasal 365 ayat 2 ke 1 dan ke 2 kuhp jo pasal 53 ayat 1 kuhp",
+      "line": 142,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c142"
+    },
+    {
+      "text": "menimbang bahwa terdakwa untuk dapat dinyatakan bersalah maka perbuatan terdakwa haruslah memenuhi seluruh unsur unsur delik dari pasal yang didakwakan oleh penuntut umum kepada terdakwa",
+      "line": 143,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 186,
+      "id": "c143"
+    },
+    {
+      "text": "menimbang bahwa unsur unsur delik dari pasal yang didakwakan dalam dakwaan penuntut umum yaitu pasal pasal 365 ayat 2 ke 1 dan ke 2 kuhp jo pasal 53 ayat 1 kuhp tersebut adalah sebagai berikut",
+      "line": 144,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 192,
+      "id": "c144"
+    },
+    {
+      "text": "1 unsur barang siapa",
+      "line": 145,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "c145"
+    },
+    {
+      "text": "2 unsur melakukan pencurian yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri atau peserta lainnya atau untuk tetap menguasai barang yang dicurinya",
+      "line": 146,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 317,
+      "id": "c146"
+    },
+    {
+      "text": "3 unsur yang dilakukan pada malam hari dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya atau di jalan umum",
+      "line": 147,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 119,
+      "id": "c147"
+    },
+    {
+      "text": "4 unsur yang dilakukan oleh 2 dua orang atau lebih dengan bersekutu",
+      "line": 148,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 67,
+      "id": "c148"
+    },
+    {
+      "text": "5 unsur mencoba melakukan kejahatan pidana jika niat untuk itu telah ternyata dari adanya bukti permulaan pelaksanaan dan tidak selesainya bukan semata mata karena kehendaknya sendiri",
+      "line": 149,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 183,
+      "id": "c149"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat 2 ke 1 dan ke 2 KUHP jo Pasal 53 ayat 1 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 142,
+        "start_column": 0,
+        "end_line": 177,
+        "end_column": 122
+      },
+      "passage_ids": [
+        "p150",
+        "p151",
+        "p152",
+        "p153_1",
+        "p153_2",
+        "p154",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177"
+      ],
+      "context_ids": [
+        "c142",
+        "c143",
+        "c144",
+        "c145",
+        "c146",
+        "c147",
+        "c148",
+        "c149"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 150,
+            "start_column": 0,
+            "end_line": 153,
+            "end_column": 259
+          },
+          "passage_ids": [
+            "p150",
+            "p151",
+            "p152",
+            "p153_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 unsur melakukan pencurian yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri atau peserta lainnya atau untuk tetap menguasai barang yang dicurinya",
+          "source_span": {
+            "start_line": 153,
+            "start_column": 260,
+            "end_line": 158,
+            "end_column": 140
+          },
+          "passage_ids": [
+            "p153_2",
+            "p154",
+            "p155",
+            "p156",
+            "p157",
+            "p158"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 unsur yang dilakukan pada malam hari dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya atau di jalan umum",
+          "source_span": {
+            "start_line": 159,
+            "start_column": 0,
+            "end_line": 163,
+            "end_column": 123
+          },
+          "passage_ids": [
+            "p159",
+            "p160",
+            "p161",
+            "p162",
+            "p163"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 unsur yang dilakukan oleh 2 dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 164,
+            "start_column": 0,
+            "end_line": 169,
+            "end_column": 131
+          },
+          "passage_ids": [
+            "p164",
+            "p165",
+            "p166",
+            "p167",
+            "p168",
+            "p169"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "ad 5 unsur mencoba melakukan kejahatan pidana jika niat untuk itu telah ternyata dari adanya bukti permulaan pelaksanaan dan tidak selesainya bukan semata mata karena kehendaknya sendiri",
+          "source_span": {
+            "start_line": 170,
+            "start_column": 0,
+            "end_line": 177,
+            "end_column": 122
+          },
+          "passage_ids": [
+            "p170",
+            "p171",
+            "p172",
+            "p173",
+            "p174",
+            "p175",
+            "p176",
+            "p177"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 142,
+    "end_line": 177,
+    "source_span": {
+      "start_line": 142,
+      "start_column": 0,
+      "end_line": 177,
+      "end_column": 122
+    },
+    "notes": [
+      "Line 176 ends with incomplete phrase bahwa dengan seperti; line 177 continues with damaged wording. Source text is preserved."
+    ]
+  }
+}

@@ -1,0 +1,444 @@
+{
+  "packet_id": "075036839a518d9a38bccdba94065088",
+  "case_id": "075036839a518d9a38bccdba94065088",
+  "case_label": "075036839a518d9a38bccdba94065088.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/075036839a518d9a38bccdba94065088.xml",
+    "sha256": "ea58510c2f8335f2841427fea6802d0e82e6487924e91cd9268a06cf1c56de5d",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 160,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p160"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur ini adalah menunjuk sebagai kata ganti orang sebagai subjek hukum yang didakwa melakukan tindak pidana",
+      "line": 161,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 145,
+      "id": "p161"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barangsiapa dalam perkara ini adalah terdakwa carman alias maman alias patok bin timan yang telah didakwa oleh penuntut umum didalam persidangan serta terdakwa tersebut telah membenarkan identitasnya sebag almana dalam dakwaan",
+      "line": 162,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 256,
+      "id": "p162"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan terdakwa carman alias maman alias patok bin timan adalah orang yang didakwa oleh penuntut umum dengan demikian unsur ini terpenuhi bagi diri terdakwa",
+      "line": 163,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "p163"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang",
+      "line": 164,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 35,
+      "id": "p164"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah mengambil untuk dikuasainya sebelum pelaku mengambil barang barang tersebut belum ada dalam kekuasaannya dan perbuatan mengambil dikatakan selesai apabila barang tersebut sudah berpindah tempat",
+      "line": 165,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 247,
+      "id": "p165"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud sesuatu barang adalah segala sesuatu yang berwujud termasuk binatang tetapi tidak termasuk manusia dan yang tidak berwujud seperti arus listrik",
+      "line": 166,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 173,
+      "id": "p166"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan alat bukti berupa keterangan saksi saksi dan keterangan terdakwa yang pada pokoknya menerangkan bahwa terdakwa telah mengambil sesuatu barang berupa uang tunai sebesar rp 2 000 000 00 dua juta rupiah 16 enam belas bungkus rokok surya 10 sepuluh bungkus rokok apace filter 8 delapan bungkus rokok apace kretek 2 dua bungkus rokok wayang 1 satu bungkus rokok super dan 7 tujuh bungkus rokok fred filter milik saksi kasan pada hari rabu tanggal 06 januari 2016 sekira jam 09 00 wib bertempat di dalam rumah di wilayah desa cibereng blok 4 kecamatan terisi kabupaten indramayu tanpa ijin sepengetahuan dari pemiliknya",
+      "line": 167,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 641,
+      "id": "p167"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud sesuatu barang dalam unsur ini adalah barang yang mempunyai nilai jual berharga yaitu",
+      "line": 168,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 115,
+      "id": "p168"
+    },
+    {
+      "text": "16 enam belas bungkus rokok surya 10 sepuluh bungkus rokok apace filter 8 delapan bungkus rokok apace kretek 2 dua bungkus rokok wayang 1 satu bungkus rokok super dan 7 tujuh bungkus rokok fred filter yang terdakwa ambil merupakan barang yang mempunyai nilai jual dan uang tunai sebesar rp 2 000 000 00 dua juta rupiah sehingga dengan perbuatan terdakwa saksi kasan mengalami kerugian sebesar rp 2 528 000 00 dua juta lima ratus dua puluh delapan ribu rupiah dengan demikian unsur ini terpenuhi bagi diri terdakwa",
+      "line": 169,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 513,
+      "id": "p169"
+    },
+    {
+      "text": "ad 3 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 170,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "p170"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud unsur ini adalah barang yang diambil oleh pelaku dalam hal ini terdakwa bukan milik atau kepunyaannya sendiri baik sebagian ataupun seluruhnya melainkan milik orang lain",
+      "line": 171,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "p171"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan alat bukti berupa keterangan saksi saksi yang dibawah sumpah dimana keterangan saksi saksi tersebut dibenarkan terdakwa dan juga keterangan terdakwa sendiri di persidangan yang menerangkan bahwa uang tunai sebesar rp 2 000 000 00 dua juta rupiah 16 enam belas bungkus rokok surya 10 sepuluh bungkus rokok apace filter 8 delapan bungkus rokok apace kretek 2 dua bungkus rokok wayang 1 satu bungkus rokok super dan 7 tujuh bungkus rokok fred filter yang terdakwa ambil tanpa seijin sepengetahuan dari pemiliknya adalah milik saksi kasan bukan milik terdakwa dengan demikian unsur tersebut telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 172,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 669,
+      "id": "p172"
+    },
+    {
+      "text": "ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 173,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p173"
+    },
+    {
+      "text": "menimbang yang dimaksud dengan unsur ini adalah menekankan pada niat atau maksud dari si pelaku atau terdakwa baik pada saat akan atau sebelum melakukan perbuatan maupun sesudah melakukan perbuatan dalam perkara ini yang dimaksud niat atau maksud pelaku adalah mengambil sesuatu barang untuk dimiliki secara melawan hukum",
+      "line": 174,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 321,
+      "id": "p174"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan alat bukti berupa keterangan saksi saksi yang dibawah sumpah dimana keterangan saksi saksi tersebut dibenarkan terdakwa dan juga keterangan terdakwa sendiri di persidangan yang menerangkan bahwa terdakwa mengambil uang tunai sebesar rp 2 000 000 00 dua juta rupiah 16 enam belas bungkus rokok surya 10 sepuluh bungkus rokok apace filter 8 delapan bungkus rokok apace kretek 2 dua bungkus rokok wayang 1 satu bungkus rokok super dan 7 tujuh bungkus rokok fred filter milik saksi kasan tersebut tanpa seijin sepengetahuan dari pemiliknya dan dengan maksud untuk dimiliki dijual dan mendapatkan uang untuk memenuhikebutuhan hidup dan terdakwa tahu bahwa perbuatan tersebut adalah melanggar dan tidak dibenarkan menurut hukum dengan demikian unsur tersebut telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 175,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 835,
+      "id": "p175"
+    },
+    {
+      "text": "ad 5 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 176,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p176"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud unsur ini adalah pelakunya berjumlah dua orang atau lebih dengan cara bersekutu artinya semua sebagai pembuat atau turut melakukan",
+      "line": 177,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 160,
+      "id": "p177"
+    },
+    {
+      "text": "menimbang berdasarkan alat bukti berupa keterangan saksi saksi yang dibawah sumpah dimana keterangan saksi saksi tersebut dibenarkan terdakwa dan juga keterangan terdakwa sendiri di persidangan yang menerangkan bahwa pada hari rabu tanggal 06 januari 2016 sekira jam 09 00 wib bertempat di dalam rumah di wilayah desa cibereng blok 4 kecamatan terisi kabupaten indramayu adalah saksi nuryati bersama sama terdakwa bekerjasama dengan tugas dan peranan masing masing yaitu saksi nuryati alias nur yang masuk ke dalam rumah dengan cara merusak pintu jendela dengan menggunakan besi kecil panjang sekira 20 cm sehingga kaca jendela pecah lalu masuk ke dalam kamar membuka kunci lemari kayu dengan kunci lemarinya yang ada di atas lemari setelah lemari terbuka kemudian saksi nuryati alias nur mengambil uang tunai sebesar rp 2 000 000 00 dua juta rupiah kemudian masuk ke dalam toko mengambil 16 enam belas bungkus rokok surya 10 sepuluh bungkus rokok apace filter 8 delapan bungkus rokok apace kretek 2 dua bungkus rokok wayang 1 satu bungkus rokok super dan 7 tujuh bungkus rokok fred filter yang berada di buffet toko dan kemudian saksi nuryati alias nur keluar lewat jendela kembali sedangkan terdakwa bertugas mengawasi situasi disekitar tempat kejadian dan yang mengemudikan sepeda motor dari rumahnya ke tempat kejadian serta merencanakan pencurian tersebut dengan demikian unsur ini terpenuhi bagi diri terdakwa",
+      "line": 178,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1415,
+      "id": "p178"
+    },
+    {
+      "text": "ad 6 unsur yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 179,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 227,
+      "id": "p179"
+    },
+    {
+      "text": "menimbang bahwa unsur ini bersifat alternatif sehingga tidak perlu dibuktikan seluruhnya cukup apabila salah satu sub unsur telah dapat dibuktikan maka unsur ini telah terbukti",
+      "line": 180,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 176,
+      "id": "p180"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan alat bukti berupa keterangan saksi saksi yang dibawah sumpah dimana keterangan saksi saksi tersebut dibenarkan terdakwa dan juga keterangan terdakwa sendiri di persidangan yang menerangkan bahwa berawal dari pada hari rabu tanggal 06 januari 2016 sekira jam 07 00 wib terdakwa mengajak untuk melakukan pencurian lalu saksi nuryati alias nur dan terdakwa berangkat dari rumahnya desa loyang mengendarai sepeda motor honda revo nomor polisi b 3045 fdp berboncengan dengan keliling keliling menuju wilayah kecamatan terisi untuk mencari kesempatan masuk ke dalam rumah orang lain yang di tinggal oleh pemiliknya pergi ke sawah sesampainya desa cibereng blok iv kecamatan terisi kabupaten indramayu saksi nuryati alias nur berdua melewati sebuah rumah milik saksi korban kasan yang ada tokonya lalu pada saat saksi nuryati alias nur berdua lewat tersebut saksi nuryati alias nur melihat saksi korban kasan masih berada di depan tokonya sehingga terdakwa berdua hanya lewat saja selanjutnya terdakwa berdua balik arah menuju ke jalan semula dan melewati di depan tokonya saksi korban kasan yang sekarang sudah tutup kemudian timbul dalam pikiran saksi nuryati alias nur bahwa pemilik toko tersebut sudah tidak ada di tempat lalu saksi nuryati alias nur meminta suaminya yaitu terdakwa untuk berhenti mengendarai sepeda motor yang dikendarainya lalu saksi nuryati alias nur meminta terdakwa untuk mengawasi lingkungan di sekitar toko tersebut sedangkan saksi nuryati alias nur turun dari kendaraan sepeda motor kemudian menemukan sebuah besi yang panjangnya 20 cm lalu saksi nuryati alias nur berjalan menuju ke teras rumah milik saksi korban kasan akan tetapi pada saat itu rumah tersebut dalam keadaan terkunci sehingga saksi nuryati alias nur langsung memecahkan kaca jendela rumah saksi korban kasan dengan menggunakan sebuah besi tersebut",
+      "line": 181,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1865,
+      "id": "p181"
+    },
+    {
+      "text": "menimbang bahwa setelah itu terdakwa membuka jendela tersebut yang pada saat itu jendelanya masih digerendel selanjutnya terdakwa masuk ke dalam rumah saksi korban kasan dan setelah berhasil mengambil barang barang tersebut kemudian saksi nuryati alias nur keluar melalui jendela rumah semula kemudian saksi nuryati alias nur menghampiri terdakwa lalu saksi nuryati alias nur mengatakan kepadanya bahwa saksi nuryati alias nur berhasil",
+      "line": 182,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 435,
+      "id": "p182"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya terdakwa bersama dengan saksi nuryati alias nur pergi meninggalkan rumahnya saksi korban kasan dengan mengendarai sepeda motor dan dalam perjalanannya saksi nuryati alias nur membuang sebuah potongan besi tersebut ke sawah di daerah desa cibereng dan setelah terdakwa bersama terdakwa carman alias maman alias patok sampai di rumah kemudian menghitung uang tersebut berjumlah rp 2 000 000 00 dua juta rupiah dan rokok berbagai merk sebanyak 44 empat puluh empat bungkus namun uang beserta rokok rokok tersebut telah habis dipergunakan untuk menghidupi kebutuhan rumah tangganya",
+      "line": 183,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 605,
+      "id": "p183"
+    },
+    {
+      "text": "menimbang bahwa pada saat dilakukan pemeriksaan saksi nuryati alias nur dan terdakwa mengakui perbuatannya tanpa seijin pemiliknya telah mengambil uang sebesar rp 2 000 000 00 dua juta rupiah dengan rokok berbagai merk sebanyak 44 empat puluh empat bungkus milik saksi korban kasan yang berada di dalam rumah dan tokonya dengan cara merusak jendela dengan menggunakan sebuah besi panjangnya 20 dua puluh cm dengan demikian unsur ini terpenuhi bagi diri terdakwa",
+      "line": 184,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 461,
+      "id": "p184"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa apakah kesalahan terdakwa telah memenuhi unsur unsur dari pasal yang didakwakan oleh jaksa penuntut umum tersebut majelis akan mempertimbangkan sebagai berikut",
+      "line": 152,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 175,
+      "id": "c152"
+    },
+    {
+      "text": "menimbang bahwa terdakwa didakwa oleh jaksa penuntut umum dengan dakwaan pasal 363 ayat 1 ke 4 dan ke 5 kuhp yang unsur unsurnya sebagai berikut",
+      "line": 153,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 144,
+      "id": "c153"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 154,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c154"
+    },
+    {
+      "text": "2 unsur mengambil barang sesuatu",
+      "line": 155,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 32,
+      "id": "c155"
+    },
+    {
+      "text": "3 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 156,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "c156"
+    },
+    {
+      "text": "4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 157,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "c157"
+    },
+    {
+      "text": "5 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 158,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "c158"
+    },
+    {
+      "text": "6 unsur yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotongatau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 159,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 223,
+      "id": "c159"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke 4 dan ke 5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 153,
+        "start_column": 0,
+        "end_line": 184,
+        "end_column": 461
+      },
+      "passage_ids": [
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184"
+      ],
+      "context_ids": [
+        "c153",
+        "c154",
+        "c155",
+        "c156",
+        "c157",
+        "c158",
+        "c159"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 160,
+            "start_column": 0,
+            "end_line": 163,
+            "end_column": 218
+          },
+          "passage_ids": [
+            "p160",
+            "p161",
+            "p162",
+            "p163"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 unsur mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 164,
+            "start_column": 0,
+            "end_line": 169,
+            "end_column": 513
+          },
+          "passage_ids": [
+            "p164",
+            "p165",
+            "p166",
+            "p167",
+            "p168",
+            "p169"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 170,
+            "start_column": 0,
+            "end_line": 172,
+            "end_column": 669
+          },
+          "passage_ids": [
+            "p170",
+            "p171",
+            "p172"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 173,
+            "start_column": 0,
+            "end_line": 175,
+            "end_column": 835
+          },
+          "passage_ids": [
+            "p173",
+            "p174",
+            "p175"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "ad 5 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 176,
+            "start_column": 0,
+            "end_line": 178,
+            "end_column": 1415
+          },
+          "passage_ids": [
+            "p176",
+            "p177",
+            "p178"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "ad 6 unsur yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 179,
+            "start_column": 0,
+            "end_line": 184,
+            "end_column": 461
+          },
+          "passage_ids": [
+            "p179",
+            "p180",
+            "p181",
+            "p182",
+            "p183",
+            "p184"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 152,
+    "end_line": 184,
+    "source_span": {
+      "start_line": 152,
+      "start_column": 0,
+      "end_line": 184,
+      "end_column": 461
+    },
+    "notes": [
+      "Ad 6 memuat atribusi pelaku yang tidak konsisten: baris 182 menyebut terdakwa membuka jendela dan masuk, lalu menyebut Nuryati keluar; baris 183 memuat frasa terdakwa bersama terdakwa Carman. Teks sumber dipertahankan.",
+      "Inventaris unsur pada baris 159 memuat ejaan rapat memotongatau; teks sumber dipertahankan."
+    ]
+  }
+}

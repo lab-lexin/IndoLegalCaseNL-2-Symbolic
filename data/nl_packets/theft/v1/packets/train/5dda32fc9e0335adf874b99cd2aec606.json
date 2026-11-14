@@ -1,0 +1,451 @@
+{
+  "packet_id": "5dda32fc9e0335adf874b99cd2aec606",
+  "case_id": "5dda32fc9e0335adf874b99cd2aec606",
+  "case_label": "5dda32fc9e0335adf874b99cd2aec606.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/5dda32fc9e0335adf874b99cd2aec606.xml",
+    "sha256": "a5be110936e89b8b1c903f59573fb924575000d0fc449513bc2478fc55f82327",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa majelis hakim akan mempertimbangkan apakah perbuatan terdakwa memenuhi unsur unsur dari tindak pidana yang didakwakan oleh penuntut umum",
+      "line": 180,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 152,
+      "id": "p180"
+    },
+    {
+      "text": "menimbang bahwa untuk mempersalahkan seseorang telah melakukan tindak pidana maka semua unsur unsur dari tindak pidana yang didakwakan haruslah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 181,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 192,
+      "id": "p181"
+    },
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 189,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p189"
+    },
+    {
+      "text": "menimbang bahwa menurut doktrin hukum pidana unsur barang siapa ditujukan kepada siapa saja yakni subyek hukum pendukung hak dan kewajibanyang akan dimintai pertanggung jawaban terhadap perbuatan perbuatan pidana yang didakwakan oleh penuntut umum walaupun setiap orang yang dirumuskan dalam rumusan perbuatan pidana dalam peraturan perundang undangan bukan merupakan unsur melainkan subyek suatu tindakan pidana tetapi penting dibuktikan untuk menghindari kesalahan orang error in persona dalam suatu peradilan pidana",
+      "line": 190,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 518,
+      "id": "p190"
+    },
+    {
+      "text": "menimbang bahwa penuntut umum telah menghadapkan kepersidangan orang yang bernama tulam sebagai terdakwa dalam perkara ini yang bersangkutan membenarkan identitasnya sebagaimana diuraikan dalam surat dakwaan penuntut umum dengan demikian menurut hukum terdakwa masuk dalam pengertian kelompok orang perorangan pribadi yang secara lahiriah mempunyai hak dan kewajiban untuk melakukan sesuatu atau tidak melakukan sesuatu bagi dirinya maupun orang lain serta sehat jasmani dan rohaninya maka terdakwa adalah subyek hukum",
+      "line": 191,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 518,
+      "id": "p191"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan hal hal tersebut diatas maka dalam hal ini tidak terjadi kesalahan kekeliruan tentang orang error in persona dalam arti terdakwa yang dihadapkan dalam persidangan ini adalah orang atau pelaku tindak pidana yang dimaksudkan oleh jaksa penuntut umum dalam surat dakwaannya maka oleh karena itu majelis berkesimpulan unsur barang siapa telah terpenuhi dan terbukti menurut hukum",
+      "line": 192,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 403,
+      "id": "p192"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 193,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 136,
+      "id": "p193"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi terdakwa tulam pada hari hari kamis tanggal 23 nopember 2017 sekira pukul 01 10 wib di jalan tuang desa pejarakan kec jabon kab sidoarjo bersama ach fauzi alias unyil telah mengambil berupa satu buah tas kain warna biru muda yang berisikan uang tunai sebesar rp 90 000 000 sembilan puluh juta rupiah yang mana uang tersebut adalah uang arisan pedagang pasar baru porong satu hp merk lg dan satu hp merk leagoo adalah milik seorang perempuan pedagang ayam potong di pasar porong yang bernama hj istining",
+      "line": 194,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 552,
+      "id": "p194"
+    },
+    {
+      "text": "menimbang bahwa cara terdakwa tulam melakukan perbuatan mengambil tas milik perempuan tersebut adalah pada waktu berangkat dari rumah menuju pasar porong dengan berboncengan sepeda motor terdakwa ikuti bersama terdakwa tulam dan setelah sampai di tempat kejadian sepeda motor yang dikendarai oleh korban terdakwa pepet dan terdakwa seng gol kan setir sepeda motor terdakwa kearah setir sepeda motor korban sehingga terjatuh",
+      "line": 195,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 423,
+      "id": "p195"
+    },
+    {
+      "text": "kemudian terdakwa tulam turun dari sepeda motor dan hendak mengambil tas yang dibawa oleh perempuan tersebut namun suaminya bangun dan kemudian memukul terdakwa tulam dengan menggunakan helm yang dipakai oleh korban sebanyak dua kali selanjutnya tulam mengeluarkan celurit dan dibacokkan ke suami perempuan tersebut sebanyak dua kali yang mengakibatkan suami perempuan tersebut terjatuh dan selanjutnya terdakwa dengan tulam dengan membawa tas tersebut meninggalkan lokasi tersebut menuju tempat kost tulam di depan puskesmas porong",
+      "line": 196,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 532,
+      "id": "p196"
+    },
+    {
+      "text": "menimbang bahwa terdakwa dalam mengambil barang barang tersebut tanpa seijin saksi korban hj istining",
+      "line": 197,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 101,
+      "id": "p197"
+    },
+    {
+      "text": "dengan demikian unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum telah terbukti dan terpenuhi",
+      "line": 198,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 176,
+      "id": "p198"
+    },
+    {
+      "text": "ad 3 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 199,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 305,
+      "id": "p199"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta dipersidangan awalnya terdakwa bersama dengan saksi ahmad fauzi alias unyil terdakwa dalam berkas perkara terpisah telah merencanakan untuk mengambil barang milik saksi hj",
+      "line": 200,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 205,
+      "id": "p200"
+    },
+    {
+      "text": "istining dengan tanpa izin pemiliknya",
+      "line": 201,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 37,
+      "id": "p201"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah mengetahui jika saksi hj istining setiap kali ke pasar porong selalu membawa uang karena saksi hj istining yang mengelola uang arisan para pedagang di pasar porong yang ikut arisan kepadanya dan termasuk terdakwa juga ikut arisan kepada saksi hj istining",
+      "line": 202,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 285,
+      "id": "p202"
+    },
+    {
+      "text": "menimbang bahwa setelah dilakukan perencanaan tersebut lalu terdakwa bersama dengan saksi ahmad fauzi alias unyil terdakwa dalam berkas perkara terpisah dengan berboncengan sepeda motor honda beat warna putih nomor polisi n 2669 ug dengan posisi saksi ahmad fauzi alias unyil terdakwa dalam berkas perkara terpisah yang berada di depan sedang terdakwa yang dibonceng berada di belakang mengikuti saksi hj istining bersama suaminya didik murtadlho yang berboncengan sepeda motor berangkat dari rumah menuju pasar porong dan kemudian ketika berada di jalan tuang desa pejarakan kecamatan jabon kabupaten sidoarjo dengan kondisi malam dan di lokasi gelap karena tidak ada lampu penerangan jalan lalu terdakwa bersama dengan saksi ahmad fauzi alias unyil terdakwa dalam berkas perkara terpisah mendekati saksi hj istining bersama suaminya dan kemudian saksi ahmad fauzi alias unyil langsung menendang sepeda motor yang digunakan oleh saksi hj istining bersama suaminya hingga terjatuh dan kepala saksi hj istining membentur aspal lalu terdakwa yang dibonceng oleh saksi ahmad fauzi alias unyil terdakwa dalam berkas perkara terpisah turun dari sepeda motor hendak mengambil tas yang dibawa oleh saksi hj istining namun suaminya didik murtadlho bangun berusaha melakukan perlawanan dan kemudian terdakwa dengan maksud untuk mempermudah melakukan tindak pidana pencurian ataupun melarikan diri lalu mengeluarkan senjata tajam berupa celurit yang telah dipersiapkannya dan dengan didahului disertai atau diikuti dengan kekerasan terdakwa lalu membacokkan celurit tersebut kepada didik murtadlho sebanyak 2 dua kali yang mengenai punggungnya hingga mengeluarkan darah selanjutnya terdakwa mengambil tas yang dibawa saksi hj",
+      "line": 203,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 1715,
+      "id": "p203"
+    },
+    {
+      "text": "istining dan pergi menuju tempat kos terdakwa di depan puskesmas porong lalu ditempat kos tersebut tas dibuka dan isinya dibagi bagi",
+      "line": 204,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 132,
+      "id": "p204"
+    },
+    {
+      "text": "menimbang berdasarkan uraian tersebut maka unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri ini telah terbukti",
+      "line": 205,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 362,
+      "id": "p205"
+    },
+    {
+      "text": "ad 4 unsur jika perbuatan dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang berjalan yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 206,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 239,
+      "id": "p206"
+    },
+    {
+      "text": "menimbang bahwa terdakwa tulam bersama dengan saksi ahmad fauzi alias unyil terdakwa dalam berkas perkara terpisah pada hari kamis tanggal 23 november 2017 sekitar pukul 01 10 wib telah melakukan tindak pidana pencurian dengan kekerasan yang dilakukan di jalan tuang desa pejarakan kecamatan jabon kabupaten sidoarjo",
+      "line": 207,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 316,
+      "id": "p207"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa tulam bersama dengan saksi ahmad fauzi alias unyil terdakwa dalam berkas perkara terpisah dilakukan pada malam hari sekitar pukul 01 10 wib dan hal ini sesuai dengan pasal kuhp yang disebut waktu malam yaitu waktu antara matahari terbenam dan matahari terbit",
+      "line": 208,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 293,
+      "id": "p208"
+    },
+    {
+      "text": "menibang bahwa perbuatan terdakwa tulam bersama dengan saksi ahmad fauzi alias unyil terdakwa dalam berkas perkara terpisah dilakukan di jalan tuang desa pejarakan kecamatan jabon kabupaten sidoarjo yang merupakan jalan umum bukan jalan yang tertutup untuk umum melainkan jalan tersebut merupakan jalan umum yang biasa dilewati oleh masyarakat lainnya juga",
+      "line": 209,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 356,
+      "id": "p209"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian tersebut maka unsur jika perbuatan dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang berjalan ini telah terbukti",
+      "line": 210,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 244,
+      "id": "p210"
+    },
+    {
+      "text": "ad 5 unsur jika perbuatan mengakibatkan kematian",
+      "line": 211,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 48,
+      "id": "p211"
+    },
+    {
+      "text": "menimbang bahwa terdakwa tulam bersama dengan saksi ahmad fauzi alias unyil terdakwa dalam berkas perkara terpisah pada hari kamis tanggal 23 november 2017 sekitar pukul 01 10 wib telah melakukan tindak pidana pencurian dengan kekerasan yang dilakukan di jalan tuang desa pejarakan kecamatan jabon kabupaten sidoarjo terhadap saksi hj istining dan suaminya didik murtadlo kemudian akibat perbuatan saksi ahmad fauzi alias unyil terdakwa dalam berkas perkara terpisah yang awalnya menendang sepeda motor yang dinaiki oleh saksi hj istining bersama suaminya didik murtadlo hingga akhirnya terjatuh dan dilanjutkan terdakwa dengan membacok didik murtadlo sebanyak 2 dua kali yang mengenai bagian punggungnya hingga mengeluarkan darah dengan menggunakan celurit yang telah disiapkan oleh terdakwa dan selanjutnya mengakibatkan didik murtadlo yang merupakan suami dari saksi hj istining meninggal dunia karena setelah kejadian tersebut didik murtadlo langsung dibawa ke rumah sakit namun telah dinyatakan meninggal dunia",
+      "line": 212,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 1015,
+      "id": "p212"
+    },
+    {
+      "text": "menimbang bahwa sesuai dengan hasil pemeriksaan visum et repertum yang dikeluarkan oleh dokter rs bhayangkara pusdik sabhara porong nomor b 322 xi 2017 rsb pusdik sabhara tanggal 28 nopember 2017 atas nama didik murtadlo dengan kesimpulan pada pemeriksaan mayat seorang laki laki yang berumur antara empat puluh lima tahun hingga lima puluh lima tahun ini ditemukan dua buah luka terbuka pada punggung akibat kekerasan tajam selanjutnya ditemukan luka lecet geser pada pelipis kiri pipi kiri punggung tangan kanan dan kedua lutut akibat kekerasan tumpul",
+      "line": 213,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 553,
+      "id": "p213"
+    },
+    {
+      "text": "berdasarkan uraian tersebut maka unsur jika perbuatan mengakibatkan kematian ini telah terbukti",
+      "line": 214,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "p214"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal yaitu melanggal pasal 365 ayat 2 ke 1 ke 2 kuhp dan ayat 3 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 182,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 187,
+      "id": "c182"
+    },
+    {
+      "text": "1 unsur barang siapa",
+      "line": 183,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "c183"
+    },
+    {
+      "text": "2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 184,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 133,
+      "id": "c184"
+    },
+    {
+      "text": "3 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 185,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 302,
+      "id": "c185"
+    },
+    {
+      "text": "4 unsur jika perbuatan dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang berjalan yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 186,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 236,
+      "id": "c186"
+    },
+    {
+      "text": "5 unsur jika perbuatan mengakibatkan kematian",
+      "line": 187,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 45,
+      "id": "c187"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 188,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c188"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat 2 ke 1 ke 2 KUHP dan ayat 3 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 180,
+        "start_column": 0,
+        "end_line": 214,
+        "end_column": 95
+      },
+      "passage_ids": [
+        "p180",
+        "p181",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204",
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214"
+      ],
+      "context_ids": [
+        "c182",
+        "c183",
+        "c184",
+        "c185",
+        "c186",
+        "c187",
+        "c188"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 189,
+            "start_column": 0,
+            "end_line": 192,
+            "end_column": 403
+          },
+          "passage_ids": [
+            "p189",
+            "p190",
+            "p191",
+            "p192"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 193,
+            "start_column": 0,
+            "end_line": 198,
+            "end_column": 176
+          },
+          "passage_ids": [
+            "p193",
+            "p194",
+            "p195",
+            "p196",
+            "p197",
+            "p198"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+          "source_span": {
+            "start_line": 199,
+            "start_column": 0,
+            "end_line": 205,
+            "end_column": 362
+          },
+          "passage_ids": [
+            "p199",
+            "p200",
+            "p201",
+            "p202",
+            "p203",
+            "p204",
+            "p205"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur jika perbuatan dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang berjalan yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 206,
+            "start_column": 0,
+            "end_line": 210,
+            "end_column": 244
+          },
+          "passage_ids": [
+            "p206",
+            "p207",
+            "p208",
+            "p209",
+            "p210"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur jika perbuatan mengakibatkan kematian",
+          "source_span": {
+            "start_line": 211,
+            "start_column": 0,
+            "end_line": 214,
+            "end_column": 95
+          },
+          "passage_ids": [
+            "p211",
+            "p212",
+            "p213",
+            "p214"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 180,
+    "end_line": 214,
+    "source_span": {
+      "start_line": 180,
+      "start_column": 0,
+      "end_line": 214,
+      "end_column": 95
+    },
+    "notes": [
+      "The article introduction spells melanggal and the fourth-element discussion spells menibang; both are preserved as written."
+    ]
+  }
+}

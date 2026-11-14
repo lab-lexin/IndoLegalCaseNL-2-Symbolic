@@ -1,0 +1,520 @@
+{
+  "packet_id": "075ce12cc84ea19ef410fe2986ae8347",
+  "case_id": "075ce12cc84ea19ef410fe2986ae8347",
+  "case_label": "075ce12cc84ea19ef410fe2986ae8347.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/075ce12cc84ea19ef410fe2986ae8347.xml",
+    "sha256": "463f558aec16a969266d75caca5c43e6839b85bcee5acf6bb56692baca23a6ba",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 175,
+      "section": "pertimbangan_hukum",
+      "column_start": 93,
+      "column_end": 110,
+      "id": "p175"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah siapa pelaku tindak pidana sebagai subjek hukum yang telah melakukan tindak pidana tersebut dan memiliki kemampuan mempertanggung jawabkan perbuatannya itu",
+      "line": 176,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 212,
+      "id": "p176"
+    },
+    {
+      "text": "menimbang bahwa subjek hukum yang memiliki kemampuan bertanggung jawab adalah didasarkan kepada keadaan dan kemampuan jiwanya _unk_ yang dalam doktrin hukum pidana ditafsirkan sebagai dalam keadaan sadar",
+      "line": 177,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "p177"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara ini penuntut umum telah mengajukan terdakwa pradana setyawan als kancil als pelo bin ngatnan yaitu yang identitasnya telah dicocokan dengan identitas terdakwa sebagaimana diuraikan penuntut umum dalam surat dakwaannya beserta berkas perkara atas nama terdakwa dan dikuatkan dengan keterangan saksi saksi dan keterangan terdakwa di persidangan yang pada pokoknya menerangkan bahwa terdakwa yang hadir dan diperiksa di muka persidanganperkara ini adalah terdakwa yang identitasnya sesuai dengan yang termuat dalam surat dakwaan penuntut umum tersebut sehingga dalam perkara ini tidak terdapat kesalahan orang error in persona yang diajukan ke muka persidangan perkara ini",
+      "line": 178,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 699,
+      "id": "p178"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis berkeyakinan unsur barang siapa telah terpenuhi",
+      "line": 179,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 87,
+      "id": "p179_1"
+    },
+    {
+      "text": "ad 2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 179,
+      "section": "pertimbangan_hukum",
+      "column_start": 88,
+      "column_end": 168,
+      "id": "p179_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud mengambil sesuatu barang dalam perkara ini adalah memindahkan suatu barang dari tempat atau kekuasaan orang lain ke tempat yang lain dalam kekuasaan nyata si pelaku sedangkan suatu barang ditafsirkan sebagai sesuatu yang mempunyai nilai didalam kehidupan seseorang berdasarkan fakta yang terungkap di persidangan",
+      "line": 180,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 342,
+      "id": "p180"
+    },
+    {
+      "text": "bahwa benar pada hari jumat tanggal 02 nopember 2018 sekitar jam 11 00 wib bertempat di dk kedungsari rt 002 rw 009 ds lawu kec nguter kab sukoharjo telah terjadi diduga kehilangan barang milik saksi ega kharisma yang berupa 1 unit laptop merk samsung 14 inc warna merah 1 unit hp merk oppo _unk_ warna hitam nomor imei 1",
+      "line": 181,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 321,
+      "id": "p181"
+    },
+    {
+      "text": "865642030427432 nomor imei 2",
+      "line": 182,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 28,
+      "id": "p182"
+    },
+    {
+      "text": "865642030427424 1 hp nokia 150 warna putih dengan imei 1",
+      "line": 183,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 56,
+      "id": "p183"
+    },
+    {
+      "text": "354864087071065 imei 2",
+      "line": 184,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p184"
+    },
+    {
+      "text": "354864087471067 2 buah tabung gas elpigi warna hijau ukuran 3 kg",
+      "line": 185,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 64,
+      "id": "p185"
+    },
+    {
+      "text": "bahwa benar saksi purwanti menghubungi saksi ega kharisma yang merupakan anak saksi purwanti memberitahukan perihal diduga pencurian yang terjadi dirumahnya",
+      "line": 186,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 156,
+      "id": "p186"
+    },
+    {
+      "text": "bahwa benar terdakwa masuk ke dalam rumah saksi purwanti dengan cara memanjat tumpukan kayu yang berada tepat dibawah dinding rumah yang terbuat dari anyaman bambu dan sudah dalam keadaan berlobang lalu terdakwa memperlebar lobang dinding dengan cara mematahkan dan merusak anyaman bambu tersebut hingga terdakwa bisa masuk ke dalam dapur kemudian terdakwa mengambil linggis yang ada di samping pintu keluar dapur untuk merusak dan membongkar pintu kamar saksi ega yang sebelumnya dalam keadaan terkunci terdakwa masuk ke dalam kamar dimana lap top merk samsung diletakkan diatas meja dalam keadaan di charge dan hp oppo _unk_ diletakkan diatas kasur sedangkan hp nokia berada di dalam",
+      "line": 187,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 685,
+      "id": "p187"
+    },
+    {
+      "text": "bahwa benar akibat dari kejadian tersebut saksi ega mengalami tas kecil yang digantung di tiang rumah selain itu tabung gas elpigi berada di dapur",
+      "line": 188,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "p188"
+    },
+    {
+      "text": "kerugian sekitar rp 7 400 000 tujuh juta empat ratus ribu rupiah",
+      "line": 189,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 64,
+      "id": "p189"
+    },
+    {
+      "text": "bahwa benar awalnya saksi candra mendapat laporan dari polsek nguter bahwa pada hari jumat tanggal 2 nopember 2018 ada pencurian di rumah saksi ega yang beralamat di dk kedungsari rt 002 rw 009 ds lawu kec nguter kab sukoharjo",
+      "line": 190,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 226,
+      "id": "p190"
+    },
+    {
+      "text": "bahwa benar saksi candra melakukan penyelidikan dan pada hari senin tanggal 19 nopember 2018 sekitar jam 18 00 wib dan petugas kepolisian berhasil menangkap terdakwa dan menemukan hp merk oppo _unk_ warna hitam nomor imei 1",
+      "line": 191,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 223,
+      "id": "p191"
+    },
+    {
+      "text": "865642030427432 dan nomor imei 2",
+      "line": 192,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 32,
+      "id": "p192"
+    },
+    {
+      "text": "865642030427424 yang dipakai oleh terdakwa untuk komunikasi sehari hari",
+      "line": 193,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 71,
+      "id": "p193"
+    },
+    {
+      "text": "bahwa benar setelah terdakwa diinterograsi mengakui bahwa ia telah melakukan pencurian di rumah saksi ega dan menerangkan bahwa 1 unit lap top merk samsung 14 inc 1 unit hp merk nokia 150 warna putih dengan imei 1",
+      "line": 194,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 213,
+      "id": "p194"
+    },
+    {
+      "text": "354864087071065 imei 2",
+      "line": 195,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p195"
+    },
+    {
+      "text": "354864087471067 2 buah tabung gas elpigi warna hijau ukuran 3 kg yang sudah dijual kepada orang yang tidak dikenal",
+      "line": 196,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 114,
+      "id": "p196"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan fakta fakta hukum tersebut unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain telah terpenuhi",
+      "line": 197,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 165,
+      "id": "p197_1"
+    },
+    {
+      "text": "ad 3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 197,
+      "section": "pertimbangan_hukum",
+      "column_start": 166,
+      "column_end": 220,
+      "id": "p197_2"
+    },
+    {
+      "text": "menimbang bahwa sub unsur yang dengan maksud berkaitan dengan niat batin dari si pelaku sebagai kesengajaan untuk memiliki sesuatu barang dan dapat melakukan apa saja terhadap barang seperti halnya pemilik barang tersebut apakah akan dijual atau dipakai sendiri semata mata tergantung kepada kemauannya dengan tanpa hak dan melawan hukum",
+      "line": 198,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 337,
+      "id": "p198"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan terdakwa serta keterangan saksi saksi di persidangan telah mengambil barang milik saksi ega kharisma yang berupa 1 unit laptop merk samsung 14 inc warna merah 1 unit hp merk oppo _unk_ warna hitam nomor imei 1",
+      "line": 199,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 248,
+      "id": "p199"
+    },
+    {
+      "text": "865642030427432 nomor imei 2",
+      "line": 200,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 28,
+      "id": "p200"
+    },
+    {
+      "text": "865642030427424 1 hp nokia 150 warna putih dengan imei 1",
+      "line": 201,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 56,
+      "id": "p201"
+    },
+    {
+      "text": "354864087071065 imei 2",
+      "line": 202,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p202"
+    },
+    {
+      "text": "354864087471067 2 buah tabung gas elpigi warna hijau ukuran 3 kg",
+      "line": 203,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 64,
+      "id": "p203"
+    },
+    {
+      "text": "menimbang bahwa dalam melakukan pengambilan barang barang tersebut terdakwa melakukannya untuk memiliki dan menguasainya sendiri dan sebagian lainnya dijual untuk mendapatkan keuntungan kepada terdakwa sendiri dengan tanpa hak dan melawan hukum bahwa menguasai barang tersebut tanpa izin dan tanpa sepengetahuan dari pemilik sah barang barang tersebut",
+      "line": 204,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 351,
+      "id": "p204"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 121,
+      "id": "p205_1"
+    },
+    {
+      "text": "ad 4 yang untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 122,
+      "column_end": 342,
+      "id": "p205_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum di persidangan terdakwa dalam mengambil barang barang milik saksi ega kharisma yang beralamat di dk kedungsari rt 002 rw 009 ds lawu kec nguter kab sukoharjo adalah dengan cara memanjat tumpukan kayu yang berada tepat dibawah dinding rumah yang terbuat dari anyaman bambu dan sudah dalam keadaan berlobang lalu terdakwa memperlebar lobang dinding dengan cara mematahkan dan merusak anyaman bambu tersebut hingga terdakwa bisa masuk ke dalam dapur kemudian terdakwa mengambil linggis yang ada di samping pintu keluar dapur untuk merusak dan membongkar pintu kamar saksi ega kharisma yang sebelumnya dalam keadaan terkunci terdakwa masuk ke dalam kamar dimana lap top merk samsung diletakkan diatas meja dalam keadaan di charge dan hp oppo _unk_ diletakkan diatas kasur sedangkan hp nokia berada di dalam tas kecil yang digantung di tiang rumah selain itu tabung gas elpigi berada di dapur",
+      "line": 206,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 933,
+      "id": "p206"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan dari fakta hukum tersebut unsur yang untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu telah terpenuhi",
+      "line": 207,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 304,
+      "id": "p207"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang majelis hakim bahwa selanjutnya akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 169,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c169"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan subsideritas maka majelis hakim terlebih dahulu mempertimbangkan dakwaan primer sebagaimana diatur dalam pasal 363 ayat 1 ke 5 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 170,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 247,
+      "id": "c170"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 171,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c171"
+    },
+    {
+      "text": "2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 172,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "c172"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 173,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c173"
+    },
+    {
+      "text": "4 yang untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 174,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 217,
+      "id": "c174"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 175,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c175"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 363 ayat 1 ke 5 kuhp"
+      ],
+      "charge": "dakwaan primer",
+      "source_span": {
+        "start_line": 170,
+        "start_column": 0,
+        "end_line": 207,
+        "end_column": 304
+      },
+      "passage_ids": [
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179_1",
+        "p179_2",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197_1",
+        "p197_2",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204",
+        "p205_1",
+        "p205_2",
+        "p206",
+        "p207"
+      ],
+      "context_ids": [
+        "c170",
+        "c171",
+        "c172",
+        "c173",
+        "c174",
+        "c175"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 barang siapa",
+          "source_span": {
+            "start_line": 175,
+            "start_column": 93,
+            "end_line": 179,
+            "end_column": 88
+          },
+          "passage_ids": [
+            "p175",
+            "p176",
+            "p177",
+            "p178",
+            "p179_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 179,
+            "start_column": 88,
+            "end_line": 197,
+            "end_column": 166
+          },
+          "passage_ids": [
+            "p179_2",
+            "p180",
+            "p181",
+            "p182",
+            "p183",
+            "p184",
+            "p185",
+            "p186",
+            "p187",
+            "p188",
+            "p189",
+            "p190",
+            "p191",
+            "p192",
+            "p193",
+            "p194",
+            "p195",
+            "p196",
+            "p197_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 197,
+            "start_column": 166,
+            "end_line": 205,
+            "end_column": 122
+          },
+          "passage_ids": [
+            "p197_2",
+            "p198",
+            "p199",
+            "p200",
+            "p201",
+            "p202",
+            "p203",
+            "p204",
+            "p205_1"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 yang untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 205,
+            "start_column": 122,
+            "end_line": 207,
+            "end_column": 304
+          },
+          "passage_ids": [
+            "p205_2",
+            "p206",
+            "p207"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 169,
+    "end_line": 207,
+    "source_span": {
+      "start_line": 169,
+      "start_column": 0,
+      "end_line": 207,
+      "end_column": 304
+    },
+    "notes": [
+      "The four element headings appear inline after the preceding text; each span starts at its heading and ends before the next heading. The last element conclusion is included through line 207, before the overall finding on line 208."
+    ]
+  }
+}

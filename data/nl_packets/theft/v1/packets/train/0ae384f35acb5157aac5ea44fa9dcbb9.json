@@ -1,0 +1,524 @@
+{
+  "packet_id": "0ae384f35acb5157aac5ea44fa9dcbb9",
+  "case_id": "0ae384f35acb5157aac5ea44fa9dcbb9",
+  "case_label": "0ae384f35acb5157aac5ea44fa9dcbb9.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/0ae384f35acb5157aac5ea44fa9dcbb9.xml",
+    "sha256": "811914ce37198f91f5ede63e9cfd0ce94c88028c57cbb44d40c2373b45483d33",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 151,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p151"
+    },
+    {
+      "text": "menimbang bahwa yang dimakud barang siapa adalah orang perorangan atau suatu badan hukum yang merupakan subyek hukum pelaku tindak pidana dan orang tersebut haruslah orang yang sehat akal dan pikirannya cakap menurut hukum serta mampu mempertanggungjawabkan perbuatannya",
+      "line": 152,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 270,
+      "id": "p152"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap di persidangan baik dari sejak proses penyidikan penuntutan hingga proses pemeriksaan perkara ini di persidangan telah diajukan seorang terdakwa yang bernama munir bin bai yang identitasnya sesuai dengan surat dakwaan penuntut umum no reg perkara pdm ii 107 ciamis 10 2013 tertanggal 07 oktober 2013 dan identitas terdakwa tersebut dibenarkan oleh saksi saksi serta terdakwa membenarkan identitas dirinya sehingga tidak terdapat adanya kekeliruan orang dalam perkara ini dan pada saat diperiksa terdakwa dalam keadaan sehat jasmani maupun rohani serta mampu menjawab setiap pertanyaan yang diajukan padanya sehingga majelis hakim berkeyakinan bahwa terdakwa tersebut mampu bertanggung jawab atas segala perbuatannya sebagai subyek hukum pidana dengan demikian unsur yang kesatu ini telah terbukti secara sah dan meyakinkan",
+      "line": 153,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 883,
+      "id": "p153"
+    },
+    {
+      "text": "ad 2 mengambil sesuatu barang",
+      "line": 154,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 29,
+      "id": "p154"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil dalam unsur ini adalah membawa atau memindahkan sesuatu benda atau barang dibawah kekuasannya secara mutlak dan nyata dan itu berarti bahwa benda atau barang tersebut telah berpindah tempat yang tidak lagi berada ditempatnya semula sedangkan yang dimaksud sesuatu barang disini adalah segala sesuatu yang berwujud baik yang bernilai ekonomis maupun yang tidak bernilai ekonomis",
+      "line": 155,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 424,
+      "id": "p155"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap di persidangan yaitu berdasarkan keterangan saksi korban yoyo mulyana dan saksi nuryani yang saling berkesesuaian dengan keterangan terdakwa dapatlah diketahui bahwa pada hari sabtu tanggal 10 agustus 2013 sekira jam 22 30 wib bertempat di rumah saksi korban yoyo mulyana yang beralamat di dusun cikawung rt 002 rw 016 desa bojongmengger kecamatan cijeungjing kabupaten ciamis terdakwa telah mengambil 1 satu buah laptop merk dell warna hitam beserta cargernya 1 satu buah tabung gas 3 tiga kilogram warna hijau 1 satu buah tas gendong warnahitam merk vixenzo 3 tiga potong celana panjang 4 empat potong kemeja dan 1 satu potong handuk warna putih milik saksi korban yoyo mulyana",
+      "line": 156,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 740,
+      "id": "p156"
+    },
+    {
+      "text": "menimbang bahwa fakta di persidangan menunjukan cara terdakwa mengambil 1 satu buah laptop merk dell warna hitam beserta cargernya 1 satu buah tabung gas 3 tiga kilogram warna hijau 1 satu buah tas gendong warna hitam merk vixenzo 3 tiga potong celana panjang 4 empat potong kemeja dan 1 satu potong handuk warna putih milik saksi korban yoyo mulyana yang mana kejadian ini bermula pada malam hari pada hari sabtu tanggal 10 agustus 2013 sekira jam 22 30 wib terdakwa sedang berjalan di rel kereta api kemudian terdakwa melihat sebuah rumah yang lampu penerangannya dalam keadaan mati sehingga terdakwa menduga rumah tersebut sedang ditinggal pergi oleh pemiliknya melihat keadaan tersebut kemudian timbulah niat terdakwa untuk masuk ke dalam rumah tersebut mengambil barang barang berharga yang dapat dijual",
+      "line": 157,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 808,
+      "id": "p157"
+    },
+    {
+      "text": "bahwa selanjutnya setelah melihat sekitar rumah dalam keadaan sepi kemudian terdakwa masuk ke dalam rumah tersebut dengan cara merusak lis kaca yang sudah lapuk kemudian membuka kacanya setelah itu terdakwa naik dengan cara memanjat dinding ke dalam kamar mandi setelah itu terdakwa pergi ke dapur namun ternyata pintu ke arah ruang tengah dalam keadaan terkunci dari dalam kemudian terdakwa menemukan sebilah pisau di dapur dan pisau tersebut digunakan oleh terdakwa untuk melubangi bilik dan setelah bilik berhasil dilubangi selanjutnya terdakwa membuka slot pintu dengan menggunakan tangan dan masuk ke ruangan tengah",
+      "line": 158,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 620,
+      "id": "p158"
+    },
+    {
+      "text": "bahwa kemudian terdakwa masuk ke kamar belakang dan mengambil 4 empat potong kemeja dan 3 tiga potong celana panjang selanjutnya terdakwa masuk ke kamar kedua dan mengambil 1 satu buah laptop beserta cargernya serta mengambil 1 satu potong handuk warna putih dan 1 satu buah tas gendong setelah itu terdakwa memasukan laptop beserta cargernya 4 empat potong kemeja 3 tiga potong celana panjang dan 1 satu potong handuk warna putih ke dalam tas gendong",
+      "line": 159,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 451,
+      "id": "p159"
+    },
+    {
+      "text": "bahwa ketika akan keluar melalui lis kamar mandi terdakwa melihat tabung gas ukuran 3 tiga kilogram lalu tabung gas tersbeut terdakwa ambil dengan terlebih dahulu dibungkus dengan tas plastik warna hitam yang terdakwa temukan di dapur kemudian terdakwa keluar melalui jalan yang sama ketika terdakwa pertama kali masuk setelah terdakwa berhasil mengambil barang barang tersebut kemudian terdakwa berjalan menyusuri rel kereta api kemudian belok ke jalan yang tembus ke arah jalan raya di daerah warung jeruk karena tidak ada bis yang menuju ke arah banjar selanjutnya terdakwa berjalan kaki lagi ke arah sumur bandung di daerah sumur bandung terdakwa berhenti lagi di dekat bis yang sedang mogok",
+      "line": 160,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 695,
+      "id": "p160"
+    },
+    {
+      "text": "bahwa tidak lama kemudian datang 2 dua orang laki laki kemudian diseberang jalan ada 2 dua sepeda motor datang menghampiri terdakwa selanjutnya pak edi abdulah menghampiri sopir bis dan bertanya sambil menunjuk ke arah terdakwa apakah terdakwa merupakan penumpang bis atau bukan setelah sopir bis menjawab bukan selanjutnya pak edi abdulah menghampiri terdakwa dan langsung menanyakan ktp dan saksi korban yoyo mulyana langsung melihat tas dan membuka tas yang dibawa oleh terdakwa",
+      "line": 161,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 481,
+      "id": "p161"
+    },
+    {
+      "text": "bahwa saksi korban yoyo mulyana saat itu mengatakan bahwa tas beserta barang barang yang ada didalam tas merupakan miliknya dan saat itu terdakwa langsung mengakui bahwa barang barang itu didapat dari hasil mencuri di sebuah rumah yang berada di daerah cikawung kemudian beberapa orang warga membawa terdakwa ke warung jeruk namun ternyata di situ sudah banyak warga masyarakat berkumpul dan beberapa orang sempat menghakimi terdakwa namun tidak lama kemudian datang petugas kepolisian dan mengamankan terdakwa beserta barang bukti ke polsek cijeungjing",
+      "line": 162,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 553,
+      "id": "p162"
+    },
+    {
+      "text": "bahwa menurut keterangan terdakwa rencananya barang berupa",
+      "line": 163,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "p163"
+    },
+    {
+      "text": "1 satu buah laptop merk dell beserta cargernya akan terdakwa jual ke banjar dan uangnya akan terdakwa gunakan untuk keperluan sehari hari sedangkan barang berupa kemeja celana panjang dan tas gendong akan terdakwa gunakan sendiri",
+      "line": 164,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 229,
+      "id": "p164"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian dan analisa terhadap fakta fakta hukum sebagaimana tersebut diatas majelis hakim berkeyakinan bahwa unsur mengambil barang ini telah terbukti pada diri dan perbuatan terdakwa",
+      "line": 165,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 209,
+      "id": "p165"
+    },
+    {
+      "text": "ad 3 yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 166,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "p166"
+    },
+    {
+      "text": "menimbang bahwa fakta fakta dipersidangan menunjukan bahwa barang yang diambil oleh terdakwa berupa 1 satu buah laptop merk dell warna hitam beserta cargernya 1 satu buah tabung gas 3 tiga kilogram warna hijau 1 satu buah tas gendong warna hitam merk vixenzo 3 tiga potong celana panjang 4 empat potong kemeja dan 1 satu potong handuk warna putih yang mana barang barang tersebut merupakan milik atau kepunyaan dari saksi korban yoyo mulyana kemudian barang barang tersebut nyatanya juga bukanlah milik atau kepunyaan dari terdakwa sendiri dengan demikian unsur ini telah terbukti pada diri dan perbuatan terdakwa",
+      "line": 167,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 613,
+      "id": "p167"
+    },
+    {
+      "text": "ad 4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 168,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "p168"
+    },
+    {
+      "text": "menimbang bahwa maksud dalam unsur ini adalah perbuatan tersebut terwujud dalam bentuk kehendak keinginan atau tujuan dari sipelaku untuk memiliki barang milik orang lain tanpa ada izin atau sepengetahuan dari si pemilik barang tersebut",
+      "line": 169,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 236,
+      "id": "p169"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa dengan cara mengambil 1 satu buah laptop merk dell warna hitam beserta cargernya 1 satu buah tabung gas 3 tiga kilogram warna hijau 1 satu buah tas gendong warna hitam merk vixenzo 3 tiga potong celana panjang 4 empat potong kemeja dan 1 satu potong handuk warna putih perbuatan mana dilakukan oleh terdakwa dengan maksud supaya barang barang tersebut dimiliki bagi terdakwa sendiri dan tanpa dikehendaki oleh pemiliknya dalam hal ini saksi korban yoyo mulyana hal ini dapat diketahui dari adanya suatu fakta hukum dimana saksi koban yoyo mulyana baru mengetahui adanya pencurian tersebut pada hari sabtu tanggal 10 agustus 2013 sekira jam 22 30 wib sepulang bersilaturahmi dari garut saksi korban tidak langsung pulang ke rumah sedangkan istri dan anak saksi korban langsung pulang ke rumah karena harus mengantarkan mobil rental ketika sedang di tempat pemilik mobil masih didaerah cikawung saksi korban ditelepon oleh istrinya yaitu saksi nuryani yang memberikan kabar jika rumah saksi korban telah dimasuki pencuri setelah mendengar kabar tersebut saksi korban segera pulang ke rumah setelah sampai dirumah saksi korban melihat keadaan rumah sudah berantakan",
+      "line": 170,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1197,
+      "id": "p170"
+    },
+    {
+      "text": "menimbang bahwa fakta dipersidangan juga menunjukan niat terdakwa mengambil barang barang milik saksi koban yoyo mulyana untuk dimiliki bagi dirinya sendiri dimana 1 satu buah laptop merk dell beserta cargernya akan terdakwa jual ke banjar dan uangnya akan terdakwa gunakan untuk keperluan sehari hari sedangkan barang berupa kemeja celana panjang dan tas gendong akan terdakwa pakai dan gunakan sendiri",
+      "line": 171,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 403,
+      "id": "p171"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian dan analisa terhadap fakta fakta hukum sebagaimana tersebut diatas majelis hakim berkeyakinan bahwa unsur dengan maksud untuk dimiliki secara melawan hukum ini telah terbukti pada diri dan perbuatan terdakwa",
+      "line": 172,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 242,
+      "id": "p172"
+    },
+    {
+      "text": "ad 5 dilakukan di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya dan dilakukan oleh orang yang adanya di situ tidak diketahui atau tidak dikehendaki oleh orang yang berhak",
+      "line": 173,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "p173"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dalam unsur ini adalah perbuatan tersebut dilakukan oleh terdakwa diantara pada waktu matahari terbenam dan matahari terbit disuatu tempat tinggal atau kediaman seseorang",
+      "line": 174,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 200,
+      "id": "p174"
+    },
+    {
+      "text": "menimbang berdasarkan fakta fakta hukum yang terungkap di persidangan bahwa perbuatan terdakwa mengambil",
+      "line": 175,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 104,
+      "id": "p175"
+    },
+    {
+      "text": "1 satu buah laptop merk dell warna hitam beserta cargernya 1 satu buah tabung gas 3 tiga kilogram warna hijau 1 satu buah tas gendong warna hitam merk vixenzo 3 tiga potong celana panjang 4 empat potong kemeja dan 1 satu potong handuk warna putih milik saksi koban yoyo mulyana dilakukan pada suatu malam yaitu sekitar jam 22 30 wib bertempat di rumah saksi korban yoyo mulyana yang beralamat di dusun cikawung rt 002 rw 016 desa bojongmengger kecamatan cijeungjing kabupaten ciamis kemudian fakta dipersidangan juga menunjukan bahwa perbuatan terdakwa mengambil barang milik saksi koban yoyo mulyana tersebut nyata nyata tidak diketahui dan dikehendaki oleh si pemilik barang barang tersebut yaitu saksi korban saksi koban yoyo mulyana dengan demikian majelis hakim berkesimpulan bahwa unsur ini telah terbukti pada diri dan perbuatan terdakwa",
+      "line": 176,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 844,
+      "id": "p176"
+    },
+    {
+      "text": "ad 6 dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian palsu",
+      "line": 177,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 123,
+      "id": "p177"
+    },
+    {
+      "text": "menimbang bahwa oleh karena unsur ini bersifat alternatif dengan demikian apabila salah satu sub unsur ini telah terbukti maka terpenuhilah apa yang dikehendaki oleh unsur ini",
+      "line": 178,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 175,
+      "id": "p178"
+    },
+    {
+      "text": "menimbang berdasarkan fakta fakta di persidangan terungkap suatu fakta bahwa perbuatan mengambil barang barang milik saksi koban yoyo mulyana berupa",
+      "line": 179,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 148,
+      "id": "p179"
+    },
+    {
+      "text": "1 satu buah laptop merk dell warna hitam beserta cargernya 1 satu buah tabung gas 3 tiga kilogram warna hijau 1 satu buah tas gendong warna hitam merk vixenzo 3 tiga potong celana panjang 4 empat potong kemeja dan 1 satu potong handuk warna putih perbuatan mana dilakukan oleh terdakwa dengan masuk ke dalam rumah saksi korban yoyo mulyana dengan cara merusak lis kaca yang sudah lapuk kemudian membuka kacanya setelah itu terdakwa naik dengan cara memanjat dinding ke dalam kamar mandi setelah itu terdakwa pergi ke dapur namun ternyata pintu ke arah ruang tengah dalam keadaan terkunci dari dalam kemudian terdakwa menemukan sebilah pisau di dapur dan pisau tersebut digunakan oleh terdakwa untuk melubangi bilik dan setelah bilik berhasil dilubangi selanjutnya terdakwa membuka slot pintu dengan menggunakan tangan dan masuk ke ruangan tengah",
+      "line": 180,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 845,
+      "id": "p180"
+    },
+    {
+      "text": "bahwa kemudian terdakwa masuk ke kamar belakang dan mengambil 4 empat potong kemeja dan 3 tiga potong celana panjang selanjutnya terdakwa masuk ke kamar kedua dan mengambil 1 satu buah laptop beserta cargernya serta mengambil 1 satu potong handuk warna putih dan 1 satu buah tas gendong setelah itu terdakwa memasukan laptop beserta cargernya 4 empat potong kemeja 3 tiga potong celana panjang dan 1 satu potong handuk warna putih ke dalam tas gendong",
+      "line": 181,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 451,
+      "id": "p181"
+    },
+    {
+      "text": "bahwa ketika akan keluar melalui lis kamar mandi terdakwa melihat tabung gas ukuran 3 tiga kilogram lalu tabung gas tersbeut terdakwa ambil dengan terlebih dahulu dibungkus dengan tas plastik warna hitam yang terdakwa temukan di dapur kemudian terdakwa keluar melalui jalan yang sama ketika terdakwa pertama kali masuk",
+      "line": 182,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 318,
+      "id": "p182"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian fakta fakta hukum sebagaimana tersebut di atas dapatlah dibuktikan bahwa unsur dilakukan dengan cara merusak dan memanjat telah terbukti pada diri dan perbuatan terdakwa",
+      "line": 183,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 204,
+      "id": "p183"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 143,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c143"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal 363 ayat 1 ke 3 dan ke 5 kuhp idana yang unsur unsurnya adalah sebagai berikut",
+      "line": 144,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 190,
+      "id": "c144"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 145,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c145"
+    },
+    {
+      "text": "2 mengambil sesuatu barang",
+      "line": 146,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "c146"
+    },
+    {
+      "text": "3 yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 147,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "c147"
+    },
+    {
+      "text": "4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 148,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c148"
+    },
+    {
+      "text": "5 dilakukan di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya dan dilakukan oleh orang yang adanya di situ tidak diketahui atau tidak dikehendaki oleh orang yang berhak",
+      "line": 149,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 195,
+      "id": "c149"
+    },
+    {
+      "text": "6 dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian palsu",
+      "line": 150,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 120,
+      "id": "c150"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke 3 dan ke 5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 143,
+        "start_column": 0,
+        "end_line": 183,
+        "end_column": 204
+      },
+      "passage_ids": [
+        "p151",
+        "p152",
+        "p153",
+        "p154",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183"
+      ],
+      "context_ids": [
+        "c143",
+        "c144",
+        "c145",
+        "c146",
+        "c147",
+        "c148",
+        "c149",
+        "c150"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barang siapa",
+          "source_span": {
+            "start_line": 151,
+            "start_column": 0,
+            "end_line": 153,
+            "end_column": 883
+          },
+          "passage_ids": [
+            "p151",
+            "p152",
+            "p153"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 154,
+            "start_column": 0,
+            "end_line": 165,
+            "end_column": 209
+          },
+          "passage_ids": [
+            "p154",
+            "p155",
+            "p156",
+            "p157",
+            "p158",
+            "p159",
+            "p160",
+            "p161",
+            "p162",
+            "p163",
+            "p164",
+            "p165"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 166,
+            "start_column": 0,
+            "end_line": 167,
+            "end_column": 613
+          },
+          "passage_ids": [
+            "p166",
+            "p167"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 168,
+            "start_column": 0,
+            "end_line": 172,
+            "end_column": 242
+          },
+          "passage_ids": [
+            "p168",
+            "p169",
+            "p170",
+            "p171",
+            "p172"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 dilakukan di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya dan dilakukan oleh orang yang adanya di situ tidak diketahui atau tidak dikehendaki oleh orang yang berhak",
+          "source_span": {
+            "start_line": 173,
+            "start_column": 0,
+            "end_line": 176,
+            "end_column": 844
+          },
+          "passage_ids": [
+            "p173",
+            "p174",
+            "p175",
+            "p176"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6 dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian palsu",
+          "source_span": {
+            "start_line": 177,
+            "start_column": 0,
+            "end_line": 183,
+            "end_column": 204
+          },
+          "passage_ids": [
+            "p177",
+            "p178",
+            "p179",
+            "p180",
+            "p181",
+            "p182",
+            "p183"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 143,
+    "end_line": 183,
+    "source_span": {
+      "start_line": 143,
+      "start_column": 0,
+      "end_line": 183,
+      "end_column": 204
+    },
+    "notes": [
+      "Source spelling and joined words in selected reasoning (dimakud, warnahitam, tersbeut, koban) are retained unchanged."
+    ]
+  }
+}

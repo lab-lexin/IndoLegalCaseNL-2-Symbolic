@@ -1,0 +1,592 @@
+{
+  "packet_id": "1e3a5e38d8d96fd727168b916abd943f",
+  "case_id": "1e3a5e38d8d96fd727168b916abd943f",
+  "case_label": "1e3a5e38d8d96fd727168b916abd943f.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/1e3a5e38d8d96fd727168b916abd943f.xml",
+    "sha256": "8db714e080c546a4f1b2b08648cd1f068d3ae137be60d7c1ec6c6908fea2d729",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barangsiapa",
+      "line": 235,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 16,
+      "id": "p235"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barangsiapa dalam rumusan delik ini orientasinya adalah menunjuk pada seseorang atau pribadi pribadi sebagai subyek hukum yang dapat dipertanggungjawabkan secara pidana atas segala perbuatannya karena didakwa telah melakukan suatu tindak pidana",
+      "line": 236,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 287,
+      "id": "p236"
+    },
+    {
+      "text": "menimbang bahwa di persidangan subyek ini telah terpenuhi dengan hadirnya terdakwa yang identitasnya setelah diperiksa oleh majelis hakim yang mengadili perkara ini ternyata sesuai dengan identitas terdakwa yang tercantum dalam surat dakwaan jaksa penuntut umum demikian pula berdasarkan keterangan saksi saksi maupun keterangan terdakwa sendiri di persidangan telah menerangkan bahwa terdakwa tersebut adalah subyek hukum sebagaimana dimaksud dalam surat dakwaan jaksa penuntut umum tersebut",
+      "line": 237,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 492,
+      "id": "p237"
+    },
+    {
+      "text": "menimbang bahwa dengan diajukannya terdakwa suwandi al jebul bin jasmin ke persidangan oleh jaksa penuntut umum yang juga telah membenarkan sebagai subyek yang dimaksud dan berdasarkan fakta yang terungkap di persidangan terdakwa mempunyai kondisi kesehatan baik fisik maupun mental yang sehat terbukti terdakwa mampu menjawab seluruh pertanyaan yang diajukan oleh majelis hakim dan jaksa penuntut umum dengan baik dan lancar oleh karena itu terdakwa tidak termasuk pada golongan orang sebagaimana dimaksud dalam pasal 44 kuhp maka dengan demikian unsur barangsiapa ini telah terpenuhi",
+      "line": 238,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 585,
+      "id": "p238"
+    },
+    {
+      "text": "ad 2 mengambil barang sesuatu yang sebagian atau seluruhnya milik orang lain",
+      "line": 239,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 76,
+      "id": "p239"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil di sini adalah memindahkan sesuatu barang dari suatu tempat ke tempat lain dengan maksud untuk dimiliki dimana perbuatan tersebut dianggap telah selesai apabila benda tersebut telah berpindah tempatnya dari tempat semula",
+      "line": 240,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 267,
+      "id": "p240"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan sesuatu barang disini dapat berarti benda berwujud yang mempunyai nilai ekonomis dan bukan milik terdakwa sendiri ataupun teman terdakwa",
+      "line": 241,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 173,
+      "id": "p241"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta yang terungkap di persidangan telah ternyata pada hari kamis tanggal 16 juli 2015 sekira pukul 01 00 wib di rumah yohanes suryo bawono saksi korban retno iriantiningsih di desa karangjambu kecamatan sruweng kabupaten kebumen terdakwa bersama sama dengan saksi agung setyono al paijo saksi affan wahyu hidayat dan saksi dwi agung setyoputro ketiganya masing masing diperiksa dalam perkara terpisah telah mengambil barang barang berupa 1 satu buah tas merk burbery warna cokelat motif kotak 1 satu buah cincin emas seberat 2 gram 1 satu buah suweng anting emas seberat 2 gram 2 dua buah handphone masing masing merk samsung galaxy v warna hitam dan merk samsung keyston 2 warna putih 1 satu buah bpkb mobil merk toyota vios no pol aa 8053 bd 3 tiga buah bpkb sepeda motor masing masing merk honda no pol aa 6453 gw merk yamaha no pol aa 5293 ww merk yamaha no pol aa 6973 dw 3 tiga slop rokok dan 2 dua bungkus rokok merk dji sam soe dan seluruh barang barang tersebut ditaksir seharga rp 6 000 000 enam juta rupiah",
+      "line": 242,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1046,
+      "id": "p242"
+    },
+    {
+      "text": "menimbang bahwa cara terdakwa bersama sama dengan saksi agung setyono al paijo saksi affan wahyu hidayat dan saksi dwi agung setyoputro berhasil mengambil seluruh barang barang tersebut awalnya pada hari rabu tanggal 15 juli 2015 sekira pukul 20 00 wib terdakwa main ke tempat kost kostan milik saksi affan wahyu hidayat di gang mangga kelurahan kecamatan kabupaten kebumen saat itu di tempat kost kostan milik saksi affan wahyu hidayat sudah ada saksi agung setyono al paijo dan saksi dwi agung setyoputro selanjutnya terdakwa mengajak saksi agung setyono al paijo saksi affan wahyu hidayat dan saksi dwi agung setyoputro untuk mengambil barang barang di rumah yohanes suryo bawono saksi korban retno iriantiningsih di desa karangjambu kecamatan sruweng kabupaten kebumen dan bila nanti berhasil mengambilnya maka barang barangnya akan dijual dan hasilnya akan dibagi rata berempat saksi agung setyono al paijo saksi affan wahyu hidayat dan saksi dwi agung setyoputro menyepakatinya",
+      "line": 243,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 983,
+      "id": "p243"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya terdakwa menyuruh saksi affan wahyu hidayat untuk menyewa kendaraan bermotor selanjutnya saksi affan wahyu hidayat berangkat sementara terdakwa saksi agung setyono al paijo dan saksi dwi agung setyoputro tetap di tempat kost kostan saksi affan wahyu hidayat selanjutnya sekira pukul 21 00",
+      "line": 244,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 316,
+      "id": "p244"
+    },
+    {
+      "text": "wib saksi affan wahyu hidayat kembali dengan mengendarai kendaraan bermotor toyota rush warna silver milik nur cholis alamat desa karangsari kecamatan kabupaten kebumen yang saksi affan wahyu hidayat sewa sebesar rp 350 000 tiga ratus lima puluh ribu rupiah per hari yang dibayar bareng bareng secara patungan dengan membawa 1 satu buah obeng besar yang diletakkan di bawah jok bagian belakang",
+      "line": 245,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 393,
+      "id": "p245"
+    },
+    {
+      "text": "menimbang bahwa tidak lama kemudian lalu terdakwa bersama sama dengan saksi agung setyono al paijo saksi affan wahyu hidayat dan saksi dwi agung setyoputro berangkat menuju rumah yohanes suryo bawono saksi korban retno iriantiningsih saksi affan wahyu hidayat yang mengemudikan kendaraannya terdakwa dan saksi agung setyono al paijo duduk di tengah dan saksi dwi agung setyoputro duduk di belakang",
+      "line": 246,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 397,
+      "id": "p246"
+    },
+    {
+      "text": "menimbang bahwa sesampai di lokasi rumah yohanes suryo bawono saksi korban retno iriantiningsih yaitu pada hari kamis tanggal 16 juli 2015 sekira pukul 01 00 wib terdakwa bersama sama dengan saksi agung setyono al paijo saksi affan wahyu hidayat dan saksi dwi agung setyoputro tidak langsung berhenti dan melakukan survey terlebih dahulu dengan cara melewati rumah yohanes suryo bawono saksi korban retno iriantiningsih untuk mengamati situasi rumah yohanes suryo bawono saksi korban retno iriantiningsih dan keadaan sekitar setelah dirasa aman kemudian berbalik arah dan berhenti kurang lebih 300 meter dari rumah yohanes suryo bawono saksi korban retno iriantiningsih selanjutnya terdakwa saksi agung setyono al paijo dan saksi affan wahyu hidayat turun dari kendaraan sedangkan saksi dwi agung setyoputro tetap berada di dalam kendaraan menggantikan posisi saksi affan wahyu hidayat sebagai pengemudi sambil mengawasi situasi sekitar rumah yohanes suryo bawono saksi korban retno iriantiningsih",
+      "line": 247,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 997,
+      "id": "p247"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya terdakwa saksi agung setyono al paijo dan saksi affan wahyu hidayat masuk ke halaman rumah yohanes suryo bawono saksi korban retno iriantiningsih selanjutnya terdakwa mematikan lampu teras rumah yohanes suryo bawono saksi korban retno iriantiningsih agar tidak terlihat orang selanjutnya terdakwa memanjat dinding samping rumah yohanes suryo bawono saksi korban retno iriantiningsih yang tidak tertutup lalu turun ke dalam ruang samping rumah selanjutnya terdakwa membuka pintu samping rumah dengan cara membuka selotnya setelah pintu samping rumah terbuka kemudian saksi agung setyono al paijo dan saksi affan wahyu hidayat menyusulnya masuk ke ruang samping rumah selanjutnya terdakwa saksi agung setyono al paijo dan saksi affan wahyu hidayat mengambil pakaian yang ada di jemuran yang kemudian terdakwa pakai untuk menutup wajah masing masing selanjutnya saksi affan wahyu hidayat membuka pintu yang menghubungkan ruang samping rumah dengan ruangan dalam rumah dengan cara membuka selotnya melalui celah pintu setelah pintunya berhasil terbuka kemudian terdakwa saksi agung setyono al paijo dan saksi affan wahyu hidayat masuk ke dalam rumah yohanes suryo bawono saksi korban retno iriantiningsih setelah di dalam rumah kemudian saksi affan wahyu hidayat dengan membawa obeng besar yang sebelumnya sudah dipersiapkan membuka pintu kamar rumah yohanes suryo bawono saksi korban retno iriantiningsih dan terus masuk ke dalam kamar saksi korban retno iriantiningsih terdakwa dan saksi agung setyono al paijo mengikutinya di belakang saat itu saksi korban retno iriantiningsih dan anaknya yang sedang tidur lalu terbangun selanjutnya dengan tangan kanannya saksi affan wahyu hidayat membekap mulut saksi korban retno iriantiningsih sambil tangan kirinya mengacung acungkan obeng besar sambil mengancam dengan kata kata kalau tidak bisa diam saya perkosa kamu mau tidak selanjutnya terdakwa menyuruh saksi agung setyono al paijo dan saksi affan wahyu hidayat untuk mengikat tangan dan kaki saksi korban retno iriantiningsih kemudian saksi agung setyono al paijo dan saksi affan wahyu hidayat membentangkan tangan saksi korban retno iriantiningsih lalu mengikat tangannya pada besi tempat tidur menggunakan celana yang ada di dalam kamar serta mengikat kakinya dengan kain kerudung selanjutnya saksi affan wahyu hidayat terus mengambil 1 satu buah handphone yang terletak di kamar tidur bersamaan dengan itu terdakwa membuka lemari dan terus mengambil 4 empat buah bpkb serta mengambil tas merk burberry yang tergantung di samping lemari selanjutnya terdakwa keluar dari kamar dan terus mengambil 1 satu buah handphone yang terletak di ruang tamu serta mengambil beberapa bungkus rokok yang ada di warung di samping rumah selanjutnya saksi agung setyono al paijo melepas cincin emas yang dikenakan saksi korban retno iriantiningsih dan menyuruhnya untuk melepaskan suweng anting emas yang dikenakannya setelah suweng anting emas dilepas kemudian diserahkan kepada saksi agung setyono al paijo dan terus dimasukkan ke dalam saku celananya setelah berhasil mengambil barang barang tersebut kemudian terdakwa saksi agung setyono al paijo dan saksi affan wahyu hidayat keluar dari rumah tersebut melalui pintu yang sebelumnya terdakwa lewati untuk masuk dan terus menuju ke tempat saksi dwi agung setyoputro menunggu bersama kendaraannya selanjutnya terdakwa saksi agung setyono al paijo saksi affan wahyu hidayat dan saksi dwi agung setyoputro terus pergi meninggalkan lokasi dan kembali ke tempat kost kostan milik saksi affan wahyu hidayat",
+      "line": 248,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 3564,
+      "id": "p248"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa bersama sama dengan saksi agung setyono al paijo saksi affan wahyu hidayat dan saksi dwi agung setyoputro tersebut dapat dikategorikan sebagai perbuatan membuat harta kekayaan orang lain yaitu yohanes suryo bawono saksi korban retno iriantiningsih berupa 1 satu buah tas merk burbery warna cokelat motif kotak 1 satu buah cincin emas seberat 2 gram 1 satu buah suweng anting emas seberat 2 gram 2 dua buah handphone masing masing merk samsung galaxy v warna hitam dan merk samsung keyston 2 warna putih 1 satu buah bpkb mobil merk toyota vios no pol aa 8053 bd 3 tiga buah bpkb sepeda motor masing masing merk honda no pol aa 6453 gw merk yamaha no pol aa 5293 ww merk yamaha no pol aa 6973 dw 3 tiga slop rokok merk dan 2 dua bungkus rokok merk dji sam soe menjadi berada dalam penguasaan terdakwa saksi agung setyono al paijo saksi affan wahyu hidayat dan saksi dwi agung setyoputro",
+      "line": 249,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 919,
+      "id": "p249"
+    },
+    {
+      "text": "menimbang bahwa seluruh barang barang tersebut berdasar fakta di persidangan seluruhnya adalah milik yohanes suryo bawono saksi korban retno iriantiningsih bukanlah milik terdakwa maupun saksi agung setyono al paijo saksi affan wahyu hidayat dan saksi dwi agung setyoputro ataupun orang lain dengan demikian majelis hakim berpendapat unsur kedua ini telah terpenuhi",
+      "line": 250,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 365,
+      "id": "p250"
+    },
+    {
+      "text": "ad 3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 251,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "p251"
+    },
+    {
+      "text": "menimbang bahwa hoge raad dalam arrestnya mengatakan bahwa menguasai benda secara melawan hukum zich toeetgenen berarti penguasaan secara sepihak oleh pemegang sebuah benda seolah olah ia adalah pemiliknya bertentangan dengan hak yang membuat benda tersebut berada padanya",
+      "line": 252,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 272,
+      "id": "p252"
+    },
+    {
+      "text": "menimbang bahwa hal itu berarti karena pelaku bukan merupakan pemilik dari benda yang diambilnya dari orang lain dengan sendirinya ia tidak berhak untuk melakukan perbuatan perbuatan tertentu yang berkenaan dengan benda tersebut seolah olah ia adalah pemiliknya",
+      "line": 253,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 261,
+      "id": "p253"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta yang terungkap di persidangan telah ternyata pada hari kamis tanggal 16 juli 2015 sekira pukul 01 00 wib di rumah yohanes suryo bawono saksi korban retno iriantiningsih di desa karangjambu kecamatan sruweng kabupaten kebumen terdakwa bersama sama dengan saksi agung setyono al paijo saksi affan wahyu hidayat dan saksi dwi agung setyoputro ketiganya masing masing diperiksa dalam perkara terpisah telah mengambil barang barang berupa 1 satu buah tas merk burbery warna cokelat motif kotak 1 satu buah cincin emas seberat 2 gram 1 satu buah suweng anting emas seberat 2 gram 2 dua buah handphone masing masing merk samsung galaxy v warna hitam dan merk samsung keyston 2 warna putih 1 satu buah bpkb mobil merk toyota vios no pol aa 8053 bd 3 tiga buah bpkb sepeda motor masing masing merk honda no pol aa 6453 gw merk yamaha no pol aa 5293 ww merk yamaha no pol aa 6973 dw 3 tiga slop rokok dan 2 dua bungkus rokok merk dji sam soe",
+      "line": 254,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 964,
+      "id": "p254"
+    },
+    {
+      "text": "menimbang bahwa seluruh barang barang itu asalnya ada di dalam rumah yohanes suryo bawono saksi korban retno iriantiningsih di desa karangjambu kecamatan sruweng kabupaten kebumen lalu diambil oleh terdakwa bersama sama dengan saksi agung setyono al paijo saksi affan wahyu hidayat dan saksi dwi agung setyoputro seluruh barang barang tersebut milik yohanes suryo bawono saksi korban retno iriantiningsih yang ada di dalam rumahnya dan terdakwa bersama sama dengan saksi agung setyono al paijo saksi affan wahyu hidayat dan saksi dwi agung setyoputro tidak ada izin dari yohanes suryo bawono saksi korban retno iriantiningsih untuk mengambil seluruh barang barang tersebut",
+      "line": 255,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 672,
+      "id": "p255"
+    },
+    {
+      "text": "menimbang bahwa terdakwa mengetahui dan menyadari seluruh barang barang itu adalah bukan milik terdakwa",
+      "line": 256,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 103,
+      "id": "p256"
+    },
+    {
+      "text": "menimbang bahwa yohanes suryo bawono saksi korban retno iriantiningsih selaku pemilik seluruh barang barang tersebut saat itu tidak pernah mengijinkan terdakwa maupun saksi agung setyono al paijo saksi affan wahyu hidayat dan saksi dwi agung setyoputro untuk mengambil seluruh barang barang yang ada di dalam rumahnya tersebut",
+      "line": 257,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 326,
+      "id": "p257"
+    },
+    {
+      "text": "menimbang bahwa dari seluruh barang barang tersebut kemudian cincin emas dan suweng anting emasnya oleh saksi agung setyono al paijo dijual di pasar kartosuro surakarta laku rp 1 000 000 satu juta rupiah dan 2 dua buah handphonenya oleh saksi dwi agung setyoputro dijual di tetangga kostnya di solo laku rp 600 000 enam ratus ribu rupiah yang kemudian uangnya diserahkan kepada terdakwa untuk dibagi bagi dan dari hasil penjualan cincin emas suweng anting emas dan 2 dua buah handphone tersebut yang rp 700 000 tujuh ratus ribu rupiah dipergunakan untuk membeli bensin dan makan makan terdakwa saksi agung setyono al paijo dan saksi dwi agung setyoputro di perjalanan sedangkan sisanya yang rp 900 000 sembilan ratus ribu rupiah dibagi tiga yaitu terdakwa saksi agung setyono al paijo dan saksi dwi agung setyoputro masing masing rp 300 000 tiga ratus ribu rupiah sedangkan untuk bpkb mobilnya saksi affan wahyu hidayat titipkan pada saksi teguh margianto sebagai jaminan karena affan wahyu hidayat punya hutang pada saksi teguh margianto sebesar rp 1 000 000 satu juta rupiah dan 3 tiga bpkb sepeda motornya saksi affan wahyu hidayat titipkan di rumah saksi wahyu adi wibowo akan tetapi tasnya dibawa siapa terdakwa maupun saksi agung setyono al paijo saksi affan wahyu hidayat dan saksi dwi agung setyoputro tidak tahu",
+      "line": 258,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1320,
+      "id": "p258"
+    },
+    {
+      "text": "menimbang bahwa uang bagian terdakwa saksi agung setyono al paijo dan saksi dwi agung setyoputro semuanya sudah habis untuk kebutuhan sehari hari rokoknya juga sudah habis dihisap sehari hari oleh saksi affan wahyu hidayat",
+      "line": 259,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 222,
+      "id": "p259"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian perbuatan terdakwa tersebut telah memenuhi unsur dengan maksud untuk dimiliki secara melawan hukum dengan demikian majelis hakim berpendapat unsur ketiga ini telah terpenuhi",
+      "line": 260,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 205,
+      "id": "p260"
+    },
+    {
+      "text": "ad 4 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiap atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicurinya",
+      "line": 261,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 299,
+      "id": "p261"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta yang terungkap di persidangan telah ternyata sebelum terdakwa bersama sama dengan saksi agung setyono al paijo saksi affan wahyu hidayat dan saksi dwi agung setyoputro mengambil seluruh barang barang milik yohanes suryo bawono saksi korban retno iriantiningsih terlebih dahulu dilakukan dengan cara setelah terdakwa saksi agung setyono al paijo dan saksi affan wahyu hidayat telah berhasil masuk ke dalam rumah yohanes suryo bawono saksi korban retno iriantiningsih selanjutnya saksi affan wahyu hidayat dengan membawa obeng besar yang sebelumnya sudah dipersiapkan membuka pintu kamar rumah yohanes suryo bawono saksi korban retno iriantiningsih dan terus masuk ke dalam kamar saksi korban retno iriantiningsih terdakwa dan saksi agung setyono al paijo mengikutinya di belakang saat itu saksi korban retno iriantiningsih dan anaknya yang sedang tidur lalu terbangun selanjutnya dengan tangan kanannya saksi affan wahyu hidayat membekap mulut saksi korban retno iriantiningsih sambil tangan kirinya mengacung acungkan obeng besar sambil mengancam dengan kata kata kalau tidak bisa diam saya perkosa kamu mau tidak selanjutnya terdakwa menyuruh saksi agung setyono al paijo dan saksi affan wahyu hidayat untuk mengikat tangan dan kaki saksi korban retno iriantiningsih kemudian saksi agung setyono al paijo dan saksi affan wahyu hidayat membentangkan tangan saksi korban retno iriantiningsih lalu mengikat tangannya pada besi tempat tidur menggunakan celana yang ada di dalam kamar serta mengikat kakinya dengan kain kerudung selanjutnya saksi affan wahyu hidayat terus mengambil 1 satu buah handphone yang terletak di kamar tidur bersamaan dengan itu terdakwa membuka lemari dan terus mengambil 4 empat buah bpkb serta mengambil tas merk burberry yang tergantung di samping lemari selanjutnya terdakwa keluar dari kamar dan terus mengambil 1 satu buah handphone yang terletak di ruang tamu serta mengambil beberapa bungkus rokok yang ada di warung di samping rumah selanjutnya saksi agung setyono al paijo melepas cincin emas yang dikenakan saksi korban retno iriantiningsih dan menyuruhnya untuk melepaskan suweng anting emas yang dikenakannya setelah suweng anting emas dilepas kemudian diserahkan kepada saksi agung setyono al paijo dan terus dimasukkan ke dalam saku celananya setelah berhasil mengambil barang barang tersebut kemudian terdakwa saksi agung setyono al paijo dan saksi affan wahyu hidayat keluar dari rumah tersebut melalui pintu yang sebelumnya terdakwa lewati untuk masuk dan terus menuju ke tempat saksi dwi agung setyoputro menunggu bersama kendaraannya selanjutnya terdakwa saksi agung setyono al paijo saksi affan wahyu hidayat dan saksi dwi agung setyoputro terus pergi meninggalkan lokasi dan kembali ke tempat kost kostan milik saksi affan wahyu hidayat sehingga perbuatan terdakwa menurut majelis hakim termasuk dalam perbuatan dengan kekerasan atau ancaman kekerasan",
+      "line": 262,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 2929,
+      "id": "p262"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian perbuatan terdakwa tersebut telah memenuhi unsur dilakukan dengan kekerasan atau ancaman kekerasan dengan demikian majelis hakim berpendapat unsur keempat ini telah terpenuhi",
+      "line": 263,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 206,
+      "id": "p263"
+    },
+    {
+      "text": "ad 5 pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang berjalan",
+      "line": 264,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 150,
+      "id": "p264"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta yang terungkap di persidangan telah ternyata pada hari kamis tanggal 16 juli 2015 sekira pukul 01 00 wib di rumah yohanes suryo bawono saksi korban retno iriantiningsih di desa karangjambu kecamatan sruweng kabupaten kebumen terdakwa bersama sama dengan saksi agung setyono al paijo saksi affan wahyu hidayat dan saksi dwi agung setyoputro ketiganya masing masing diperiksa dalam perkara terpisah telah mengambil barang barang berupa 1 satu buah tas merk burbery warna cokelat motif kotak 1 satu buah cincin emas seberat 2 gram 1 satu buah suweng anting emas seberat 2 gram 2 dua buah handphone masing masing merk samsung galaxy v warna hitam dan merk samsung keyston 2 warna putih 1 satu buah bpkb mobil merk toyota vios no pol aa 8053 bd 3 tiga buah bpkb sepeda motor masing masing merk honda no pol aa 6453 gw merk yamaha no pol aa 5293 ww merk yamaha no pol aa 6973 dw 3 tiga slop rokok dan 2 dua bungkus rokok merk dji sam soe",
+      "line": 265,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 964,
+      "id": "p265"
+    },
+    {
+      "text": "menimbang bahwa terdakwa menerangkan seluruh barang barang milik yohanes suryo bawono saksi korban retno iriantiningsih yang diambil oleh terdakwa bersama sama dengan saksi agung setyono al paijo saksi affan wahyu hidayat dan saksi dwi agung setyo putro dari kekuasaan saksi korban retno iriantiningsih adalah pada malam hari atau dini hari di rumah saksi korban retno iriantiningsih di desa karangjambu kecamatan sruweng kabupaten kebumen juga saat pengambilan seluruh barang barang itu tidak dikehendaki oleh saksi korban retno iriantiningsih selaku pemilik seluruh barang barang tersebut dengan demikian menurut pendapat majelis hakim termasuk dalam perbuatan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya",
+      "line": 266,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 741,
+      "id": "p266"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian perbuatan terdakwa tersebut telah memenuhi unsur dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya dengan demikian majelis hakim berpendapat unsur kelima ini telah terpenuhi",
+      "line": 267,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 244,
+      "id": "p267"
+    },
+    {
+      "text": "ad 6 yang dlakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 268,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "p268"
+    },
+    {
+      "text": "menimbang bahwa pengertian unsur dilakukan oleh dua orang atau lebih dengan bersekutu adalah bahwa pada saat tindakan itu dilakukan ada saling pengertian diantara mereka kendati pengertian itu tidak harus terperinci lalu terjadi kerjasama dengan suatu gerakan berupa isyarat tertentu saja kerjasama itu dapat terjadi s r sianturi sh tindak pidana di kuhp berikut uraiannya hal",
+      "line": 269,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 376,
+      "id": "p269"
+    },
+    {
+      "text": "604",
+      "line": 270,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 3,
+      "id": "p270"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta yang terungkap di persidangan telah ternyata pada hari kamis tanggal 16 juli 2015 sekira pukul 01 00 wib di rumah yohanes suryo bawono saksi korban retno iriantiningsih di desa karangjambu kecamatan sruweng kabupaten kebumen terdakwa bersama sama dengan saksi agung setyono al paijo saksi affan wahyu hidayat dan saksi dwi agung setyoputro ketiganya masing masing diperiksa dalam perkara terpisah telah mengambil barang barang berupa 1 satu buah tas merk burbery warna cokelat motif kotak 1 satu buah cincin emas seberat 2 gram 1 satu buah suweng anting emas seberat 2 gram 2 dua buah handphone masing masing merk samsung galaxy v warna hitam dan merk samsung keyston 2 warna putih 1 satu buah bpkb mobil merk toyota vios no pol aa 8053 bd 3 tiga buah bpkb sepeda motor masing masing merk honda no pol aa 6453 gw merk yamaha no pol aa 5293 ww merk yamaha no pol aa 6973 dw 3 tiga slop rokok dan 2 dua bungkus rokok merk dji sam soe",
+      "line": 271,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 964,
+      "id": "p271"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah menerangkan dan mengakui pada saat mengambil seluruh barang barang dari rumah yohanes suryo bawono saksi korban retno iriantiningsih tersebut dilakukan oleh 4 empat orang yaitu terdakwa saksi agung setyono al paijo saksi affan wahyu hidayat dan saksi dwi agung setyoputro ketiganya masing masing diperiksa dalam perkara terpisah dengan pembagian tugas masing masing sebagaimana diterangkan di atas",
+      "line": 272,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 428,
+      "id": "p272"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian perbuatan terdakwa tersebut telah memenuhi unsur dilakukan oleh dua orang atau lebih secara bersama sama dengan demikian majelis hakim berpendapat unsur keenam inipun telah terpenuhi",
+      "line": 273,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 214,
+      "id": "p273"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c226"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal 365 ayat 2 ke 1 dan 2 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 181,
+      "id": "c227"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c228"
+    },
+    {
+      "text": "2 mengambil barang sesuatu yang sebagian atau seluruhnya milik orang lain",
+      "line": 229,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 73,
+      "id": "c229"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 230,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c230"
+    },
+    {
+      "text": "4 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiap atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicurinya",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 296,
+      "id": "c231"
+    },
+    {
+      "text": "5 pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang berjalan",
+      "line": 232,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 147,
+      "id": "c232"
+    },
+    {
+      "text": "6 yang dlakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 233,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "c233"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 234,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c234"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat 2 ke-1 dan ke-2 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 227,
+        "start_column": 0,
+        "end_line": 273,
+        "end_column": 214
+      },
+      "passage_ids": [
+        "p235",
+        "p236",
+        "p237",
+        "p238",
+        "p239",
+        "p240",
+        "p241",
+        "p242",
+        "p243",
+        "p244",
+        "p245",
+        "p246",
+        "p247",
+        "p248",
+        "p249",
+        "p250",
+        "p251",
+        "p252",
+        "p253",
+        "p254",
+        "p255",
+        "p256",
+        "p257",
+        "p258",
+        "p259",
+        "p260",
+        "p261",
+        "p262",
+        "p263",
+        "p264",
+        "p265",
+        "p266",
+        "p267",
+        "p268",
+        "p269",
+        "p270",
+        "p271",
+        "p272",
+        "p273"
+      ],
+      "context_ids": [
+        "c227",
+        "c228",
+        "c229",
+        "c230",
+        "c231",
+        "c232",
+        "c233",
+        "c234"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barangsiapa",
+          "source_span": {
+            "start_line": 235,
+            "start_column": 0,
+            "end_line": 238,
+            "end_column": 585
+          },
+          "passage_ids": [
+            "p235",
+            "p236",
+            "p237",
+            "p238"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil barang sesuatu yang sebagian atau seluruhnya milik orang lain",
+          "source_span": {
+            "start_line": 239,
+            "start_column": 0,
+            "end_line": 250,
+            "end_column": 365
+          },
+          "passage_ids": [
+            "p239",
+            "p240",
+            "p241",
+            "p242",
+            "p243",
+            "p244",
+            "p245",
+            "p246",
+            "p247",
+            "p248",
+            "p249",
+            "p250"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 251,
+            "start_column": 0,
+            "end_line": 260,
+            "end_column": 205
+          },
+          "passage_ids": [
+            "p251",
+            "p252",
+            "p253",
+            "p254",
+            "p255",
+            "p256",
+            "p257",
+            "p258",
+            "p259",
+            "p260"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiap atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicurinya",
+          "source_span": {
+            "start_line": 261,
+            "start_column": 0,
+            "end_line": 263,
+            "end_column": 206
+          },
+          "passage_ids": [
+            "p261",
+            "p262",
+            "p263"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang berjalan",
+          "source_span": {
+            "start_line": 264,
+            "start_column": 0,
+            "end_line": 267,
+            "end_column": 244
+          },
+          "passage_ids": [
+            "p264",
+            "p265",
+            "p266",
+            "p267"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6 yang dlakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 268,
+            "start_column": 0,
+            "end_line": 273,
+            "end_column": 214
+          },
+          "passage_ids": [
+            "p268",
+            "p269",
+            "p270",
+            "p271",
+            "p272",
+            "p273"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 226,
+    "end_line": 273,
+    "source_span": {
+      "start_line": 226,
+      "start_column": 0,
+      "end_line": 273,
+      "end_column": 214
+    },
+    "notes": [
+      "The source spells the Ad 6 heading as dlakukan and the Ad 4 text as mempersiap; both are preserved in the selected source."
+    ]
+  }
+}

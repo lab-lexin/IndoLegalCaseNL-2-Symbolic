@@ -1,0 +1,520 @@
+{
+  "packet_id": "bbdc733dad131615a188475c54fa1494",
+  "case_id": "bbdc733dad131615a188475c54fa1494",
+  "case_label": "bbdc733dad131615a188475c54fa1494.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/bbdc733dad131615a188475c54fa1494.xml",
+    "sha256": "ff6195cef626f81f127230c8a12e908279e782bb6b7c33332bd11474ba3b2967",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 110,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p110"
+    },
+    {
+      "text": "menimbang bahwa unsur barangsiapa dimaksudkan disini adalah orang atau manusia yang dianggap cakap dan mampu sebagai subjek hukum",
+      "line": 111,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 129,
+      "id": "p111"
+    },
+    {
+      "text": "menimbang bahwa dalam kaitan ini orang sebagai subyek hukum sebagaimana layaknya haruslah memenuhi kriteria kemampuan dan kecakapan bertanggung jawab secara hukum atau yang disebut sebagai syarat subyektif dan syarat obyektif",
+      "line": 112,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 225,
+      "id": "p112"
+    },
+    {
+      "text": "menimbang bahwa secara obyektif orang yang disangka atau didakwa melakukan tindak pidana haruslah sudah dewasa secara hukum serta cakap dan mampu dalam arti tidak terganggu akal pikirannya serta dapat memahami dan menyadari sepenuhnya akan apa yang diperbuat hingga akibat yang bakal ditimbulkan dari perbuatannya itu",
+      "line": 113,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 317,
+      "id": "p113"
+    },
+    {
+      "text": "menimbang bahwa sebagai kalimat yang menyatakan kata ganti orang sebagai subyek hukum pidana yang akan mempertanggungjawabkan secara pidana dalam perkara ini yaitu yang identitasnya telah dicocokan dengan identitas sebagaimana diuraikan penuntut umum dalam surat dakwaan nya beserta berkas perkara atas nama terdakwa yanto bin wasjud ternyata cocok antara satu dan lainnya sehingga dalam perkara ini tidak terdapat kesalahan orang error in persona yang diajukan kemuka persidangan",
+      "line": 114,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 480,
+      "id": "p114"
+    },
+    {
+      "text": "menimbang bahwa terdakwa dengan identitasnya di atas dan diakui oleh terdakwa sebagai dirinya yang diajukan dalam perkara ini sehat jasmani dan rohani serta mampu mempertanggungjawabkan semua perbuatannya",
+      "line": 115,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 204,
+      "id": "p115"
+    },
+    {
+      "text": "menimbang bahwa di persidangan saksi saksi telah memberikan keterangan dibawah sumpah dan terdakwa sendiri telah mengakui bahwa terdakwa yang hadir dan diperiksa di persidangan adalah terdakwa yang identitasnya sesuai dengan yang termuat dalam surat dakwaan penuntut umum",
+      "line": 116,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 271,
+      "id": "p116"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis berkeyakinan unsur barangsiapa telah terpenuhi",
+      "line": 117,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "p117"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 118,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "p118"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil dapat diartikan sebagai memindahkan suatu barang dari tempatnya jadi dengan berpindahnya barang barang tersebut dari tempat semula sudah dapat dikatergorikan mengambil",
+      "line": 119,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 214,
+      "id": "p119"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan sesuatu barang adalah segala sesuatu yang berwujud maupun tidak berwujud termasuk pula binatang yang mempunyai nilai ekonomis dimana barang tersebut belum dalam penguasaan terdakwa kemudian menjadi dalam penguasaan terdakwa karena perbuatannya",
+      "line": 120,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 280,
+      "id": "p120"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur yang seluruhnya atau sebagian kepunyaan orang lain adalah barang tersebut baik sebagian atau seluruhnya adalah milik orang lain dan bukan milik terdakwa",
+      "line": 121,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 195,
+      "id": "p121"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap selama di persidangan bahwa pada hari senin tanggal 10 september 2018 sekira pukul 02 30 wib terdakwa yanto bin wasjud yang mempunyai niat untuk mengambil barang milik orang lain tanpa ijin kemudian berjalan kaki menuju ke rumah di desa pende kec banjarharjo kab brebes milik saksi saepudin bin santajaya dan saat itu situasi sangat sepi karena tengah malam kemudian sambil mengawasi situasi sekitar terdakwa yanto bin wasjud membuka daun jendela samping belakang sebelah barat rumah saksi syaepudin bin santajaya dengan mencongkel menggunakan sebuah obeng min yang sudah dipersiapkan terdakwa sebelumnya hingga daun jendela tersebut terbuka selanjutnya terdakwa yanto bin wasjud masuk kedalam rumah milik saksi syaepudin bin santajaya tanpa seijin pemiliknya dengan cara memanjat tembok samping rumah melalui lubang jendela tersebut setelah berada didalam rumah milik saksi syaepudin bin santajaya kemudian terdakwa yanto bin wasjud langsung mematikan lampu ruang belakang dan sambil berjalan menuju pintu tengah dalam rumah selanjutnya terdakwa membuka daun pintu dengan dengan menggunakan obeng min dan setelah pintu terbuka kemudian terdakwa yanto bin wasjud masuk untuk mencari barang barang berharga yang terdapat didalam rumah dimana selanjutnya terdakwa yanto bin wasjud berjalan menuju kekamar tengah sebelah timur dalam rumah tersebut dan selanjutnya terdakwa yanto bin wasjud menemukan 1 satu buah handphone merk oppo _unk_ warna gold yang berada diatas kaleng roti yang berada disamping almari plastik milik saksi muhammad rifai bin rojali selanjutnya terdakwa dengan tanpa ijin pemiliknya langsung mengambil 1 satu buah handphone merk oppo _unk_ warna gold tersebut kemudian terdakwa yanto bin wasjud segera membawa keluar 1 satu buah handphone merk oppo _unk_ warna gold milik saksi muhammad rifai bin rojali tersebut dan meletakannya disamping rumah kemudian terdakwa yanto bin wasjud kembali masuk kedalam kamar tersebut lewat jalan semula dengan tujuan untuk mencari barang barang berharga lainnya dan selanjutnya terdakwa menemukan 1 satu buah tas kain warna coklat polos dimana kemudian terdakwa mengambil 1 satu buah tas kain warna coklat polos tersebut lalu terdakwa membawa tas tersebut ke ruang dapur dan saat dibawa diruang dapur ternyata tas tersebut kosong sehingga terdakwa yanto bin wasjud meletakan tas kosong tersebut dilantai ruang dapur kemudian terdakwa yanto bin wasjud kembali masuk kedalam kamar guna mengambil 1 satu buah tas kulit sintetis warna coklat milik saksi siti fatunah binti saefudin dan langsung dibawa keluar lewat jalan semula setelah sampai diluar samping rumah sebelah barat tersebut terdakwa yanto bin wasjud membuka tas milik saksi siti fatunah binti saefudin dan selanjutnya mengambil 1 satu untai gelang emas tangan model chenel kemudian meletakan 1 satu buah tas tersebut diluar rumah selanjutnya terdakwa yanto bin wasjud menyimpan 1 satu untai gelang emas tangan model chenel milik saksi siti fatunah binti saefudin dan 1 satu buah handphone merk oppo _unk_ warna gold milik saksi muhammad rifai bin rojali tersebut disaku celana terdakwa yanto bin wasjud dan selanjutnya terdakwa yanto bin wasjud segera pergi meninggalkan rumah milik saksi syaepudin bin santajaya tersebut dengan cara berjalan kaki menuju pinggir sawah untuk mengambil sepeda kayuh yang sebelumnya terdakwa yanto bin wasjud gunakan sebagai sarana dan disembunyikan sepeda kayuh tersebut dipinggir sawah",
+      "line": 122,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 3485,
+      "id": "p122"
+    },
+    {
+      "text": "menimbang bahwa setelah terdakwa memiliki barang barang milik saksi siti fatunah binti saefudin tersebut kemudian terdakwa segera pulang kerumah sambil menaiki sepeda kayuh tersebut membawa 1 satu buah handphone merk oppo type _unk_ milik saksi muhammad rifai bin rojali dan 1 satu untai gelang emas tangan model chenel tangan milik saksi siti fatunah binti saefudin yang terdakwa ambil tanpa seijin pemiliknya kemudian selang 1 satu minggu pada hari dan pada waktu yang tidak dapat ditentukan secara pasti namun sekira bulan september 2018 sekira pukul 16 00 wib terdakwa menjual 1 satu untai gelang emas tangan model chenel tersebut kepada seorang pedagang emas keliling yang tidak dikenal namanya didaerah kec pabuaran kab cirebon dan saat terdakwa menjual gelang emas tersebut setelah ditimbang seberat 67 gr enam puluh enam gram dan terdakwa menjualnya seharga rp 26 400 000 dua puluh enam juta empat ratus ribu rupiah kemudian untuk 1 satu buah handphone merk oppo _unk_ warna gold milik saksi muhammad rifai bin rojali tersebut dipergunaka sendiri oleh terdakwa dirumah sehari hari",
+      "line": 123,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1088,
+      "id": "p123"
+    },
+    {
+      "text": "menimbang bahwa akibat dari perbuatan terdakwa yanto bin wasjud tersebut diatas maka saksi siti fatunah binti saepudin mengalami kerugian sekitar rp 62 400 000 enam puluh dua juta empat ratus ribu rupiah dan saksi muhammad rifai bin rojali mengalami kerugian sekitar rp 3 900 000 tiga juta sembilan ratus ribu rupiah atau seluruhnya sebesar rp 66 300 000 enam puluh enam juta tiga ratus ribu rupiah",
+      "line": 124,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 398,
+      "id": "p124"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis berkeyakinan unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain telah terpenuhi",
+      "line": 125,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 150,
+      "id": "p125"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 126,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p126"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur ini adalah seseorang dalam hal ini terdakwa seolah olah sebagai pemilik dan perbuatan yang dilakukan oleh terdakwa tersebut tidak ada ijin atau wewenang yang diberikan kepadanya oleh pemilik barang",
+      "line": 127,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 240,
+      "id": "p127"
+    },
+    {
+      "text": "menimbang bahwa terdakwa mengambil barang barang tersebut tanpa ijin dari pemiliknya atau tanpa sepengetahuan dan seijin pemiliknya dan terdakwa tidak ada hak untuk itu sehingga perbuatan terdakwa tersebut adalah perbuatan melawan hukum kemudian barang tersebut akan dijual dan uang penjualannya tersebut akan digunakan untuk memenuhi kebutuhan sehari hari terdakwa",
+      "line": 128,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 365,
+      "id": "p128"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis berkeyakinan unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 129,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 124,
+      "id": "p129"
+    },
+    {
+      "text": "ad 4 unsur yang dilakukan di waktu malam dalam sebuah rumah atau perkarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 130,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 201,
+      "id": "p130"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur ini adalah perbuatan tersebut dilakukan pada waktu antara matahari terbenam dan matahari terbit ditempat kediaman orang atau dimana orang bertempat tinggal atau dalam sebidang tanah yang mempunyai tanda tanda beratas nyata tanda tanda mana menunjukkan bahwa tanah dapat dibedakan dari bidang bidang tanah sekelilingnya",
+      "line": 131,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 361,
+      "id": "p131"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dalam rumah disini adalah bangunan yang dipergunakan sebagai tempat tinggal siang dan malam gudang dan tokoyang tidak didiami pada waktu siang dan malam tidak termasuk dalam pengertian rumah sebaliknya gubug gerbong gerbong kereta api dan petak petak kamar didalam perahu apabila didiami siang dan malam termasuk dalam pengertian rumah r sugandhi kitab undang undang hukum pidana usaha nasional",
+      "line": 132,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 424,
+      "id": "p132"
+    },
+    {
+      "text": "1980 hal",
+      "line": 133,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 8,
+      "id": "p133"
+    },
+    {
+      "text": "379 menimbang bahwa yang dimaksud dengan pekarangan tertutup adalah dataran tanah yang pada sekelilingnya ada pagarnya tembok bambu pagar tumbuh tumbuhan yang hidup dan tanda tanda lain yang dapat dianggap sebagai batas untuk dapat dituntut dengan pasal ini si pelaku pada waktu melakukan pencurian itu harus masuk kedalam rumah atau pekarangan tersebut apabila hanya menggaet saja dari jendela tidak dapat digolongkan dengan pencurian dimaksud r sugandhi op cit hal",
+      "line": 134,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 466,
+      "id": "p134"
+    },
+    {
+      "text": "379 menimbang bahwa terdakwa melakukan pencurian tersebut dimalam hari atau setidaknya antara matahari terbenam dan matahari terbit yaitu pada hari senin tanggal 10 september 2018 sekira pukul 02 30 wib terdakwa yanto bin wasjud yang mempunyai niat untuk mengambil barang milik orang lain tanpa ijin dirumah milik saksi saepudin bin santajaya yang dihuni oleh saksi setiap harinya",
+      "line": 135,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 380,
+      "id": "p135"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis berkeyakinan unsur yang dilakukan di waktu malam dalam sebuah rumah atau perkarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak telah terpenuhi",
+      "line": 136,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 265,
+      "id": "p136"
+    },
+    {
+      "text": "ad 5 unsur yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 137,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 227,
+      "id": "p137"
+    },
+    {
+      "text": "menimbang bahwa oleh karena unsure ini bersifat alternatif maka apabila salah satu unsur telah terpenuhi maka telah pula terbukti pada diri terdakwa",
+      "line": 138,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 148,
+      "id": "p138"
+    },
+    {
+      "text": "menimbang bahwa pada pasal 363 ayat 1 ke 5 keadaan yang memberatkan itu dikaitkan dengan cara si pelaku memasuki tempat kejahatan i c pencurian atau cara sipelaku untuk sampai pada barang yang diambil dengan cara membongkar merusak atau memanjat ataupun dengan memakai anak kunci palsu atau perintah palsu atau pakaian seragam atau kostum palsu apabila tempat kejahatan itu atau tempat barang yang diambil itu adalah sebuah rumah ruangan atau pekarangan tertutup yang dipakai oleh orang lain maka sebenarnya telah terjadi dua tindak pidana yaitu masuk rumah dengan paksa pasal 167 ayat 1 jo ayat 2 kuhp dan pencurian pasal 362 kuhp apabila kejadian tersebut dipandang sebagai satu tindakan yang menghasilkan 2 dua tindak pidana maka diterapkan ketentuan pasal 63 ayat 1 kuhp sedangkan jika dipandang dua tindakan yang berdiri sendiri yang menghasilkan dua tindak pidana maka diterapkan ketentuan pasal 65 kuhp",
+      "line": 139,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 909,
+      "id": "p139"
+    },
+    {
+      "text": "menimbang bahwa perbedaan antara membongkar dan merusak hanya terletak pada kualitas dari tindakan itu yaitu dikatakan membongkar jika melakukan perusakan yang berat dan menggangsir dan lain sebagainya sedangkan jika sipelaku hanya memecahkan jendela kaca untuk masuk kedalam dapat dikatakan merusak sr sianturi sh tindak pidana di kuhp dan uraiannya",
+      "line": 140,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 350,
+      "id": "p140"
+    },
+    {
+      "text": "1983 alumni ahm pthm jakarta hal",
+      "line": 141,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 32,
+      "id": "p141"
+    },
+    {
+      "text": "605 menimbang bahwa pada hari senin tanggal 10 september 2018 sekira pukul 02 30 wib terdakwa yanto bin wasjud yang mempunyai niat untuk mengambil barang milik orang lain tanpa ijin kemudian berjalan kaki menuju ke rumah di desa pende kec banjarharjo kab brebes milik saksi saepudin bin santajaya dan saat itu situasi sangat sepi karena tengah malam kemudian sambil mengawasi situasi sekitar terdakwa yanto bin wasjud membuka daun jendela samping belakang sebelah barat rumah saksi syaepudin bin santajaya dengan mencongkel menggunakan sebuah obeng min yang sudah dipersiapkan terdakwa sebelumnya hingga daun jendela tersebut terbuka selanjutnya terdakwa yanto bin wasjud masuk kedalam rumah milik saksi syaepudin bin santajaya tanpa seijin pemiliknya dengan cara memanjat tembok samping rumah melalui lubang jendela tersebut setelah berada didalam rumah milik saksi syaepudin bin santajaya kemudian terdakwa yanto bin wasjud langsung mematikan lampu ruang belakang dan sambil berjalan menuju pintu tengah dalam rumah selanjutnya terdakwa membuka daun pintu dengan dengan menggunakan obeng min dan setelah pintu terbuka kemudian terdakwa yanto bin wasjud masuk untuk mencari barang barang berharga yang terdapat didalam rumah dan terdakwa melakukan pencurian yang mana kesemua daun jendela yang dicongkel terdakwa dengan menggunakan obeng min milik terdakwa tersebut menjadi rusak sehingga terdakwa bisa memasuki rumah milik saksi saepudin bin santajaya tersebut",
+      "line": 142,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1462,
+      "id": "p142"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berkeyakinan unsur yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak",
+      "line": 143,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 179,
+      "id": "p143"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah dengan adanya fakta fakta yang terungkap di atas terdakwa dapatdinyatakan bersalah atau tidak bersalah melakukan perbuatan seperti yang didakwakan oleh penuntut umum kepadanya",
+      "line": 102,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 246,
+      "id": "c102"
+    },
+    {
+      "text": "menimbang bahwa untuk menentukan terdakwa terbukti bersalah atau tidak maka selanjutnya majelis akan mempertimbangkan kesesuaian antara unsur unsur dalam dakwaan penuntut umum dengan perbuatan terdakwa maupun alat alat bukti lain sebagaimana yang telah ditentukan dalam pasal 184 ayat 1 huruf d kuhap jo pasal 188 ayat 1 dan 2 kuhap sebagaimana yang di dapat dalam pemeriksaan selama persidangan sebagai berikut",
+      "line": 103,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 411,
+      "id": "c103"
+    },
+    {
+      "text": "menimbang bahwa terdakwa dihadapkan ke muka sidang pengadilan negeri brebes dengan surat dakwaan penuntut umum surat dakwaan yang bersifat tunggal dimana perbuatan terdakwa melanggar pasal 363 ayat 1 ke 3 dan ke 5 kuhp yang unsur unsurnya sebagai berikut",
+      "line": 104,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 254,
+      "id": "c104"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 105,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c105"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 106,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "c106"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 107,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c107"
+    },
+    {
+      "text": "4 yang dilakukan di waktu malam dalam sebuah rumah atau perkarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 108,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 192,
+      "id": "c108"
+    },
+    {
+      "text": "5 yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 109,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "c109"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 363 ayat 1 ke 3 dan ke 5 kuhp"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 104,
+        "start_column": 0,
+        "end_line": 143,
+        "end_column": 179
+      },
+      "passage_ids": [
+        "p110",
+        "p111",
+        "p112",
+        "p113",
+        "p114",
+        "p115",
+        "p116",
+        "p117",
+        "p118",
+        "p119",
+        "p120",
+        "p121",
+        "p122",
+        "p123",
+        "p124",
+        "p125",
+        "p126",
+        "p127",
+        "p128",
+        "p129",
+        "p130",
+        "p131",
+        "p132",
+        "p133",
+        "p134",
+        "p135",
+        "p136",
+        "p137",
+        "p138",
+        "p139",
+        "p140",
+        "p141",
+        "p142",
+        "p143"
+      ],
+      "context_ids": [
+        "c104",
+        "c105",
+        "c106",
+        "c107",
+        "c108",
+        "c109"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 110,
+            "start_column": 0,
+            "end_line": 117,
+            "end_column": 86
+          },
+          "passage_ids": [
+            "p110",
+            "p111",
+            "p112",
+            "p113",
+            "p114",
+            "p115",
+            "p116",
+            "p117"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 118,
+            "start_column": 0,
+            "end_line": 125,
+            "end_column": 150
+          },
+          "passage_ids": [
+            "p118",
+            "p119",
+            "p120",
+            "p121",
+            "p122",
+            "p123",
+            "p124",
+            "p125"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 126,
+            "start_column": 0,
+            "end_line": 129,
+            "end_column": 124
+          },
+          "passage_ids": [
+            "p126",
+            "p127",
+            "p128",
+            "p129"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 unsur yang dilakukan di waktu malam dalam sebuah rumah atau perkarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+          "source_span": {
+            "start_line": 130,
+            "start_column": 0,
+            "end_line": 136,
+            "end_column": 265
+          },
+          "passage_ids": [
+            "p130",
+            "p131",
+            "p132",
+            "p133",
+            "p134",
+            "p135",
+            "p136"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "ad 5 unsur yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 137,
+            "start_column": 0,
+            "end_line": 143,
+            "end_column": 179
+          },
+          "passage_ids": [
+            "p137",
+            "p138",
+            "p139",
+            "p140",
+            "p141",
+            "p142",
+            "p143"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 102,
+    "end_line": 143,
+    "source_span": {
+      "start_line": 102,
+      "start_column": 0,
+      "end_line": 143,
+      "end_column": 179
+    },
+    "notes": [
+      "Element 5 ends with the finding on line 143; line 144 is the overall offense conclusion and is excluded."
+    ]
+  }
+}

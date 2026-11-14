@@ -1,0 +1,533 @@
+{
+  "packet_id": "f24835174e9dace5435f36683ccdabc1",
+  "case_id": "f24835174e9dace5435f36683ccdabc1",
+  "case_label": "f24835174e9dace5435f36683ccdabc1.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/f24835174e9dace5435f36683ccdabc1.xml",
+    "sha256": "27e141f2ff4f6f1a0ef4ab8c57af9ebdf88147e040e015d857356c23b1e53aac",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 184,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p184"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah setiap orang atau siapa saja selaku subjek hukum pemangku hak dan kewajiban menimbang bahwa dipersidangan penuntut umum telah menghadapkan para terdakwa yaitu terdakwa i suradi alias kecel alias buntung bin hartoyo alm terdakwa ii azi turkamun alias tur bin maful dan terdakwa iii suyadi alias adi alias bagong alias wawan bin sutiyo alm yang telah diperiksa ternyata identitasnya adalah sesuai dengan apa yang diuraikan dalam dakwaan penuntut umum",
+      "line": 185,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 505,
+      "id": "p185"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut majelis hakim berpendapat bahwa unsur barang siapa telah terpenuhi",
+      "line": 186,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 116,
+      "id": "p186"
+    },
+    {
+      "text": "ad 2 unsur",
+      "line": 187,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 10,
+      "id": "p187"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian milik orang lain",
+      "line": 188,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "p188"
+    },
+    {
+      "text": "menimbang bahwa sesuatu barang dalam hal ini adalah segala sesuatu yang berwujud tanpa perlu memandang apakah segala sesuatu yang berwujud tersebut mempunyai nilai ekonomis atau tidak",
+      "line": 189,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 183,
+      "id": "p189"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud mengambil adalah memindahkan suatu barang dari suatu tempat ke suatu tempat lain",
+      "line": 190,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 110,
+      "id": "p190"
+    },
+    {
+      "text": "menimbang bahwa sesuai dengan fakta yang terungkap di persidangan para terdakwa telah memindahkan tempat sebuah truk mitsubishi nopol ad 1341 md warna kuning tahun pembuatan 2002 dengan nomor rangka _unk_ dan monor mesin",
+      "line": 191,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 220,
+      "id": "p191"
+    },
+    {
+      "text": "_unk_",
+      "line": 192,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 5,
+      "id": "p192"
+    },
+    {
+      "text": "menimbang bahwa sebuah truk mitsubishi nopol ad 1341 md warna kuning tahun pembuatan 2002 dengan nomor rangka _unk_ dan monor mesin",
+      "line": 193,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "p193"
+    },
+    {
+      "text": "_unk_ adalah merupakan suatu barang",
+      "line": 194,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 35,
+      "id": "p194"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian pertimbangan di atas maka unsur ini telah terpenuhi",
+      "line": 195,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "p195"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 196,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p196"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud secara melawan hukum adalahdengan kewajiban hukum si pelaku atau bertentangan dengan hak hak orang lain",
+      "line": 197,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 133,
+      "id": "p197"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi rahmanto dan saksi kamti yang bersesuaian dengan keterangan para terdakwa sebelum pada saat atau sesudah mengambil sebuah truk mitsubishi nopol ad 1341 md warna kuning tahun pembuatan 2002 dengan nomor rangka _unk_ dan monor mesin",
+      "line": 198,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 268,
+      "id": "p198"
+    },
+    {
+      "text": "_unk_ para terdakwa tidak meminta ijin dari pemilik barang tersebut",
+      "line": 199,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 67,
+      "id": "p199"
+    },
+    {
+      "text": "menimbang bahwa maksud dari para terdakwa mengambil sebuah truk mitsubishi nopol ad 1341 md warna kuning tahun pembuatan 2002 dengan nomor rangka _unk_ dan monor mesin",
+      "line": 200,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 167,
+      "id": "p200"
+    },
+    {
+      "text": "_unk_ adalah untuk untuk dijual dan hasil penjualan uangnya akan digunakan untuk keperluan para terdakwa sendiri",
+      "line": 201,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 112,
+      "id": "p201"
+    },
+    {
+      "text": "menimbang bahwa dengan maksud untuk dimiliki adalah memperlakukan suatu barang seolah olah adalah miliknya sehingga tindakan akan menjual dan uang hasil penjualan akan digunakan oleh para terdakwa sendiri majelis hakim berpendapat jika tindakan ini adalah dengan maksud untuk dimiliki",
+      "line": 202,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 284,
+      "id": "p202"
+    },
+    {
+      "text": "menimbang bahwa tanpa adanya ijin dari pemilik sah suatu barang adalah suatu perbuatan yang melawan hukum karena melanggar hak orang lain",
+      "line": 203,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 137,
+      "id": "p203"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan hukum di atas maka majelis hakim berpendapat jika unsur ini telah terpenuhi",
+      "line": 204,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 116,
+      "id": "p204"
+    },
+    {
+      "text": "ad 4 dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 205,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "p205"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan waktu malam adalah waktu antara matahari tenggelam hingga matahari terbit dan berdasarkan fakta sekitar jam 21 30 wib dimana waktu tersebut dihubungkan dengan pengertian waktu malam masih merupakan rentang waktu tersebut sehingga perbuatan yang dilakukan para terdakwa dilakukan pada waktu malam",
+      "line": 206,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 332,
+      "id": "p206"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi yang bersesuaian dengan keterangan para terdakwa tempat para terdakwa melakukan perbuatan mengambil sebuah truk mitsubishi nopol ad 1341 md adalah dipekarangan rumah saksi kamti yang merupakan sebuah pekarangan tertutup yang ada rumahnya dimana keberadaan para terdakwa dipekarangan rumah saksi kamti tanpa sepengetahuan saksi kamti",
+      "line": 207,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 383,
+      "id": "p207"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan pertimbangan di atas maka majelis hakim berpendapat jika unsure ini telah terpenuhi",
+      "line": 208,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 124,
+      "id": "p208"
+    },
+    {
+      "text": "ad 5 dilakukan dua orang atau lebih dengan bersekutu",
+      "line": 209,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "p209"
+    },
+    {
+      "text": "menimbang bahwa dipersidangan diperoleh fakta sebagai berikut jika yang yang mengambil barang berupa sebuah truk mitsubishi nopol ad 1341 md adalah terdakwa i terdakwa iii dan sdr nobol sedangkan terdakwa ii mengawasi keadaan sekitar",
+      "line": 210,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 233,
+      "id": "p210"
+    },
+    {
+      "text": "menimbang bahwa setelah melihat fakta di atas majelis berpendapat jika perbuatan mengambil truk mitsubishi nopol ad 1341 md dilakukan oleh 4 empat orang yaitu terdakwa i terdakwa ii terdakwa iii dan sdr nobol dimana mereka melakukan tindakan masing masing untuk mencapai satu tujuan sehingga hal ini harus dipandang sebagai suatu tindakan bersekutu",
+      "line": 211,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 348,
+      "id": "p211"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan di atas majelis berpendapat unsur ini telah pula terpenuhi",
+      "line": 212,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 99,
+      "id": "p212"
+    },
+    {
+      "text": "ad 6 yang untuk masuk ketempat melakukan kejahatan atau sampai pada barang yang diambilnya dilakukan dengan cara merusak memotong atau memanjat atau memakai anak kunci palsu atau pakaian jabatan palsu",
+      "line": 213,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 200,
+      "id": "p213"
+    },
+    {
+      "text": "menimbang bahwa elemen unsur merusak memotong atau bersifat alternative sehingga dengan terpenuhinya salah satu frasa maka elemen ini harus dinyatakan telah terpenuhi",
+      "line": 214,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 166,
+      "id": "p214"
+    },
+    {
+      "text": "menimbang bahwa sesuai dengan fakta yang terungkap dipersidangan untuk mengambil truk mitsubishi nopol ad 1341 md para terdakwa menggunakan sebuah kunci leter t",
+      "line": 215,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 160,
+      "id": "p215"
+    },
+    {
+      "text": "menimbang bahwa kunci leter t adalah sebuah alat yang dim iri pakan dengan sebuah anak kunci yang dibuat dengan tujuan untuk membuka suatu kunci dimana kunci leter t bukanlah sebuah kunci asli dalam perkara a quo bukanlah kunci truk mitsubishi nopol ad 1341 md sehingga majelis hakim berpendapat jika kunci leter t yang digunakan oleh para terdakwa untuk samapai pada barang yang diambil adalah sebuah kunci palsu",
+      "line": 216,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 413,
+      "id": "p216"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan di atas maka unsur ini haruslah pula dinyatakan telah terpenuhi",
+      "line": 217,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 104,
+      "id": "p217"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah para terdakwa dapat dipersalahkan telah melakukan tindak pidana sebagaimana sebagaimana yang telah didakwakan kepadanya oleh penuntut umum dalam surat dakwaan nya",
+      "line": 176,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 233,
+      "id": "c176"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa didakwa melanggar pasal 363 ayat 1 ke 3 4 dan 5 kuhp yang mempunyai unsur unsur sebagai berikut",
+      "line": 177,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 125,
+      "id": "c177"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 178,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c178"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang seluruhnya atau sebagian milik orang lain",
+      "line": 179,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 73,
+      "id": "c179"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 180,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c180"
+    },
+    {
+      "text": "4 dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 181,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 188,
+      "id": "c181"
+    },
+    {
+      "text": "5 dilakukan dua orang atau lebih dengan bersekutu",
+      "line": 182,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 49,
+      "id": "c182"
+    },
+    {
+      "text": "6 yang untuk masuk ketempat melakukan kejahatan atau sampai pada barang yang diambilnya dilakukan dengan cara merusak memotong atau memanjat atau memakai anak kunci palsu atau pakaian jabatan palsu",
+      "line": 183,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 197,
+      "id": "c183"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-3, ke-4 dan ke-5 KUHP"
+      ],
+      "charge": null,
+      "source_span": {
+        "start_line": 177,
+        "start_column": 0,
+        "end_line": 217,
+        "end_column": 104
+      },
+      "passage_ids": [
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204",
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217"
+      ],
+      "context_ids": [
+        "c177",
+        "c178",
+        "c179",
+        "c180",
+        "c181",
+        "c182",
+        "c183"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 184,
+            "start_column": 0,
+            "end_line": 186,
+            "end_column": 116
+          },
+          "passage_ids": [
+            "p184",
+            "p185",
+            "p186"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian milik orang lain",
+          "source_span": {
+            "start_line": 187,
+            "start_column": 0,
+            "end_line": 195,
+            "end_column": 86
+          },
+          "passage_ids": [
+            "p187",
+            "p188",
+            "p189",
+            "p190",
+            "p191",
+            "p192",
+            "p193",
+            "p194",
+            "p195"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 196,
+            "start_column": 0,
+            "end_line": 204,
+            "end_column": 116
+          },
+          "passage_ids": [
+            "p196",
+            "p197",
+            "p198",
+            "p199",
+            "p200",
+            "p201",
+            "p202",
+            "p203",
+            "p204"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+          "source_span": {
+            "start_line": 205,
+            "start_column": 0,
+            "end_line": 208,
+            "end_column": 124
+          },
+          "passage_ids": [
+            "p205",
+            "p206",
+            "p207",
+            "p208"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 dilakukan dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 209,
+            "start_column": 0,
+            "end_line": 212,
+            "end_column": 99
+          },
+          "passage_ids": [
+            "p209",
+            "p210",
+            "p211",
+            "p212"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6 yang untuk masuk ketempat melakukan kejahatan atau sampai pada barang yang diambilnya dilakukan dengan cara merusak memotong atau memanjat atau memakai anak kunci palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 213,
+            "start_column": 0,
+            "end_line": 217,
+            "end_column": 104
+          },
+          "passage_ids": [
+            "p213",
+            "p214",
+            "p215",
+            "p216",
+            "p217"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 176,
+    "end_line": 217,
+    "source_span": {
+      "start_line": 176,
+      "start_column": 0,
+      "end_line": 217,
+      "end_column": 104
+    },
+    "notes": [
+      "Line 187 contains a repeated partial Ad 2 heading immediately before the complete heading on line 188; both are retained in the Ad 2 discussion."
+    ]
+  }
+}

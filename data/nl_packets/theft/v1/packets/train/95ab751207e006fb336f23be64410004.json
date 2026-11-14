@@ -1,0 +1,660 @@
+{
+  "packet_id": "95ab751207e006fb336f23be64410004",
+  "case_id": "95ab751207e006fb336f23be64410004",
+  "case_label": "95ab751207e006fb336f23be64410004.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/95ab751207e006fb336f23be64410004.xml",
+    "sha256": "7652724da8bda640b00c619fc71b381f78a546dd761e4c01eb8af6bf39bf97a4",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barangsiapa",
+      "line": 135,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 16,
+      "id": "p135"
+    },
+    {
+      "text": "menimbang bahwa unsur barangsiapa adalah menunjuk pada subyek hukum yaitu sesuatu yang memiliki hak dan kewajiban yang memiliki kemampuan bertanggung jawab yang didakwa sebagai pelaku dari tindak pidana yang didakwakan",
+      "line": 136,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "p136"
+    },
+    {
+      "text": "menimbang bahwa menurut keterangan terdakwa dan saksi saksi terdakwa adalah benar bernama joko santoso bin supriyanto yang identitasnya adalah benar sebagaimana tersebut dalam surat dakwaan sehingga terdakwa yang dihadirkan di persidangan adalah benar subyek hukum yang dimaksud dalam surat dakwaan penuntut umum",
+      "line": 137,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 312,
+      "id": "p137"
+    },
+    {
+      "text": "menimbang bahwa terdakwa dapat mengikuti keseluruhan proses persidangan dengan baik dan terdakwa dapat menjawab semua pertanyaan yang diajukan kepadanya dengan baik pula serta selama persidangan tidak ada hal yang menunjukkan bahwa terdakwa dalam keadaan terganggu akal maupun kejiwaannya sehingga majelis hakim berkesimpulan terdakwa memiliki kemampuan bertanggung jawab",
+      "line": 138,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 371,
+      "id": "p138"
+    },
+    {
+      "text": "menimbang bahwa oleh karena terdakwa yang dihadirkan di persidangan adalah benar terdakwa yang dimaksudkan dalam surat dakwaan terdakwa adalah juga sebagai sesuatu yang memiliki hak dan kewajiban dan terdakwa memiliki kemampuan bertanggung jawab maka unsur barangsiapa ini telah terpenuhi",
+      "line": 139,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 288,
+      "id": "p139"
+    },
+    {
+      "text": "ad 2 mengambil suatu barang yang sebagian atau seluruhnya kepunyaan orang lain",
+      "line": 140,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 78,
+      "id": "p140"
+    },
+    {
+      "text": "menimbang bahwa pengertian mengambil adalah perbuatan menempatkan barang dalam kekuasaannya dengan sesuatu cara untuk memutuskan ikatan antara orang lain dengan barang kekayaannya itu artinya dengan cara apapun ketika perbuatan seseorang itu telah membuat putus ikatan antara orang lain dengan harta kekayaannya dan menempatkan barang tersebut ke dalam kekuasaan pelaku maka perbuatan tersebut dapat dikatakan sebagai perbuatan mengambil",
+      "line": 141,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 437,
+      "id": "p141"
+    },
+    {
+      "text": "menimbang bahwa pengertian unsur suatu barang sebagai tiap barang baik berwujud maupun tidak berwujud yang dapat dikuasai oleh manusia dan dapat menjadi obyek hukum yang dapat dipindahkan yang memiliki nilai ekonomis atau secara subyektif diperlukan oleh pemiliknya",
+      "line": 142,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 265,
+      "id": "p142"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan seluruhnya kepunyaan orang lain adalah pada barang tersebut sama sekali tidak ada hak milik dari pelaku atas barang tersebut sedangkan yang dimaksud dengan yang sebagian adalah kepunyaan orang lain adalah dalam suatu barang tersebut terdapat hak kebendaan lebih dari satu orang yang diantaranya adalah hak milik terdakwa sendiri tetapi karena didalamnya juga terdapat hak milik orang lain maka terdakwa tidak berhak secara sepihak atau tanpa izin pemilik lainnya melakukan suatu tindakan hukum apapun terhadap suatu barang tersebut",
+      "line": 143,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 568,
+      "id": "p143"
+    },
+    {
+      "text": "menimbang bahwa pada hari kamis tanggal 21 mei 2015 saat saksi darni alias sariyem sedang membantu di tempat acara arisan warga terdakwa masuk ke rumah saksi darni alias dariyem yang dalam keadaan terbuka dan tidak ada orang dari dalam rumah tersebut terdakwa mengambil 1 satu buah gelang emas seharga rp 640 000 00 enam ratus empat puluh ribu rupiah 2 dua buah cincin emas seharga rp 332 500 00 tiga ratus tiga puluh dua ribu lima ratus rupiah dan uang sebesar rp 16 000 00 enam belas ribu rupiah yang ada di bawah televisi kemudian terdakwa menjual perhiasan tersebut di depan pasar matesih dan terdakwa menggunakan uangnya untuk membeli klakson dan aki sepeda motor serta untuk manambah modal dagang sayur keliling sehingga terdakwa telah membuat putus ikatan antara saksi darni alias sariyem dengan harta kekayaannya itu dan menempatkan barang tersebut ke dalam kekuasaan terdakwa",
+      "line": 144,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 884,
+      "id": "p144"
+    },
+    {
+      "text": "menimbang bahwa perhiasan emas dan uang tersebut adalah merupakan benda berwujud yang dapat dikuasai oleh manusia dan dapat menjadi obyek hukum yang dapat dipindahkan yang memiliki nilai ekonomis milik saksi darni alias sariyem dan terdakwa telah mengambil barang tersebut sehingga unsur ini telah terpenuhi",
+      "line": 145,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 307,
+      "id": "p145"
+    },
+    {
+      "text": "ad 3 dengan maksud untuk memilikinya secara melawan hukum",
+      "line": 146,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p146"
+    },
+    {
+      "text": "menimbang bahwa unsur ini dapat diartikan bahwa tujuan pelaku melakukan perbuatan mengambil sesuatu barang yang sebagian atau seluruhnya kepunyaan orang lain itu adalah untuk menguasai suatu barang itu seolah olah ia sebagai pemiliknya yang dilakukan tanpa adanya izin dari pemilik yang berhak pemilik yang sah",
+      "line": 147,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 310,
+      "id": "p147"
+    },
+    {
+      "text": "menimbang bahwa terdakwa mengambil membawa pergi dan menjual barang barang tersebut tanpa sepengetahuan dan seijin saksi darni alias sariyem sehingga terdakwa telah menguasai barang barang tersebut seolah olah ia sebagai pemiliknya tanpa adanya izin dari pemilik yang berhak karenanya unsur ini telah terpenuhi",
+      "line": 148,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 310,
+      "id": "p148"
+    },
+    {
+      "text": "ad 4 dilakukan di sebuah rumah atau pekarangan tertutup yang ada rumahnya",
+      "line": 149,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 73,
+      "id": "p149"
+    },
+    {
+      "text": "menimbang bahwa rumah atau tempat kediaman merupakan setiap bangunan kardus yang dihuni para tuna wisma sedangkan tentang pekarangan tertutup adalah pekarangan yang ada batasnya yang nyata misalnya pagar selokan dan sebagainya",
+      "line": 150,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 226,
+      "id": "p150"
+    },
+    {
+      "text": "suatu pekarangan yang dilingkari selokan tidak akan kehilangan sifat tertutupnya sekalipun di atasnya ada jembatan kecil untuk keluar masuk demikian pula suatu pekarangan yang dilingkari pagar sekalipun sebagian pagar itu terbuka untuk keluar masuk pekarangan tertutup tersebut haruslah pekarangan yang di atasnya terdapat rumah atau tempat kediaman disyaratkan dalam unsur ini bahwa pencuri tersebut harus betul betul masuk ke dalam rumah atau pekarangan yang tertutup tadi jadi tidak cukup apabila dia berada di luar rumah atau pekarangan sedang barang yang dicuri itu diambilnya dari luar dengan menggunakan tangan atau alat lain",
+      "line": 151,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 632,
+      "id": "p151"
+    },
+    {
+      "text": "menimbang bahwa cincin gelang dan uang saksi darni alias sariyem tersebut diambil oleh terdakwa dari dalam rumah saksi darni alias sariyem yang beralamat di jalan geri rt 02 rw 10 desa bejo kecamatan ngargoyoso kabupaten karanganyar yang semula diletakkan di bawah televisi rumah tersebut adalah rumah yang sehari hari menjadi tempat tinggal saksi darni alias sariyem sehingga dengan demikian unsur ini telah terpenuhi",
+      "line": 152,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 418,
+      "id": "p152"
+    },
+    {
+      "text": "menimbang bahwa oleh karena seluruh unsur dari pasal yang didakwakan dalam dakwaan kesatu ini telah terpenuhi maka terdakwa haruslah dinyatakan secara sah dan meyakinkan bersalah melakukan tindak pidana sebagaimana diatur dalam pasal 363 ayat 1 ke 3 kuhp",
+      "line": 153,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 254,
+      "id": "p153"
+    },
+    {
+      "text": "menimbang bahwa unsur ini telah dipertimbangkan dan dinilai telah terpenuhi dalam pertimbangan terhadap dakwaan kesatu di atas karenanya majelis hakim mengambil alih pertimbangan tersebut dalam pertimbangan terhadap unsur dakwaan kedua ini",
+      "line": 162,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 239,
+      "id": "p162_1"
+    },
+    {
+      "text": "ad",
+      "line": 162,
+      "section": "fakta_hukum",
+      "column_start": 240,
+      "column_end": 242,
+      "id": "p162_2"
+    },
+    {
+      "text": "2 unsur adanya maksud dari orang yang hendak melakukan kejahatan",
+      "line": 163,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 64,
+      "id": "p163"
+    },
+    {
+      "text": "menimbang bahwa kata maksud di sini menunjukkan unsur sengaja opzet sebagai salah satu bentuk kesalahan dimana kesengajaan mengandung arti bahwa pelaku mengetahui dan menghendaki dilakukannya kejahatan tersebut",
+      "line": 164,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 210,
+      "id": "p164"
+    },
+    {
+      "text": "menimbang bahwa terdakwa mengetahui saksi darni alias sariyem sedang sholat tarawih ber jam aan di masjid sehingga rumahnya dalam keadaan kosong dan terdakwa teringat bahwa pada saat kejadian sebelumnya terdakwa mengetahui masih ada kalung emas yang ditaruh di bawah televisi bersama dengan barang barang lain yang telah diambilnya dulu sehingga terdakwa memiliki niat untuk mengambil kalung emas tersebut",
+      "line": 165,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 405,
+      "id": "p165"
+    },
+    {
+      "text": "menimbang bahwa terdakwa mengetahui kalau barang yang hendak diambilnya tersebut adalah milik saksi darni alias sariyem dan tidak ada hak terdakwa dalam barang juga menghendaki dilakukannya perbuatan tersebut terdakwa mengambil barang tersebut karena ingin mendapatkan keuntungan sehingga dengan demikian unsur ini telah terpenuhi",
+      "line": 166,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 330,
+      "id": "p166"
+    },
+    {
+      "text": "ad 3 permulaan pelaksanaan kejahatan sudah nyata",
+      "line": 167,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 48,
+      "id": "p167"
+    },
+    {
+      "text": "menimbang bahwa dalam hal ini telah dimulai pelaksanaan suatu perbuatan yang dapat dipandang sebagai salah satu unsur dari norma pidana",
+      "line": 168,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 135,
+      "id": "p168"
+    },
+    {
+      "text": "menimbang bahwa terdakwa sudah masuk ke dalam rumah saksi darni alias sembunyi di bawah tempat tidur setelah saksi darni alias sariyem tidur terdakwa keluar dari kolong tempat tidur untuk mengambil kalung emas yang dikiranya ada di bawah televisi namun kemudian saksi darni alias sariyem terbangun dan mengetahui perbuatan terdakwa hingga terdakwa mencekik dan membekap saksi darni alias sariyem dengan menggunakan bantal agar ia tidak teriak meskipun akhirnya saksi darni alias sariyem dapat menendang terdakwa hingga jatuh dan kemudian terdakwa melarikan diri",
+      "line": 169,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 561,
+      "id": "p169"
+    },
+    {
+      "text": "menimbang bahwa dengan telah masuknya terdakwa ke dalam tempat dimana ia akan melakukan kejahatan adalah merupakan permulaan pelaksanaan kejahatan yang sudah nyata sehingga unsur ini telah terpenuhi",
+      "line": 170,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "p170"
+    },
+    {
+      "text": "ad 4 pelaksanaan tersebut tidak selesai karena keadaan keadaan yang tidak tergantung pada kehendak pelaku",
+      "line": 171,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 105,
+      "id": "p171"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dalam unsur ini adalah tidak selesainya pelaku melakukan kejahatan bukan karena pelaku sendiri membatalkan niat atau kehendaknya tetapi pelaku tidak meneruskan perbuatannya karena ada rintangan atau hambatan di luar kehendak si pelaku",
+      "line": 172,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 264,
+      "id": "p172"
+    },
+    {
+      "text": "menimbang bahwa terdakwa tidak jadi mengambil kalung saksi darni alias sariyem karena saksi darni alias sariyem keburu pulang dan setelah saksi darni alias sariyem tidur terdakwa juga gagal mengambil kalung emas saksi darni alias sariyem karena saksi darni alias dariyem terbangun dan teriak nama terdakwa sehingga pelaksanaan kejahatan tersebut tidak selesai karena keadaan yang tidak tergantung pada kehendak pelaku karenanya unsur ini telah terpenuhi",
+      "line": 173,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 453,
+      "id": "p173"
+    },
+    {
+      "text": "ad 5 permulaan pelaksanaan tersebut ditujukan pada perbuatan mengambil suatu barang yang sebagian atau seluruhnya adalah kepunyaan orang lain dengan maksud untuk memilikinya secara melawan hukum yang dilakukan di dalam rumah atau pekarangan tertutup yang ada rumahnya yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicurinya",
+      "line": 174,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 565,
+      "id": "p174"
+    },
+    {
+      "text": "menimbang bahwa permulaan pelaksanaan tersebut ditujukan untuk mengambil kalung emas milik saksi darni alias sariyem dengan maksud agar terdakwa dapat memilikinya secara melawan hukum yang dilakukan di dalam rumah saksi darni alias sariyem",
+      "line": 175,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 239,
+      "id": "p175"
+    },
+    {
+      "text": "menimbang bahwa saat dipergoki hendak mengambil kalung tersebut terdakwa naik ke atas tempat tidur dan mencekik saksi darni alias sariyem dengan satu tangan sementara tangan lainnya membekap saksi darni alias sariyem dengan menggunakan bantal agar saksi darni alias sariyem tidak berteriak",
+      "line": 176,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 289,
+      "id": "p176"
+    },
+    {
+      "text": "menimbang bahwa akibat perbuatan tersebut saksi darni alias sariyem mengalami dua buah luka pada lehernya dan memar pada kakinya hal mana sesuai pula dengan visum et repertum yang menerangkan bahwa pada diri saksi darni alias sariyem terdapat luka pada leher dan kaki kanan disebabkan karena kekerasan benda tumpul termasuk luka derajat 1 yang menunjukkan bahwa terdakwa telah melakukan kekerasan terhadap saksi darni alias sariyem",
+      "line": 177,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 431,
+      "id": "p177"
+    },
+    {
+      "text": "menimbang bahwa kekerasan yang dilakukan oleh terdakwa tersebut adalah kekerasan yang mengikuti perbuatan percobaan pencurian yang dilakukan agar terdakwa dapat melarikan diri saat tertangkap tangan sehingga unsur ini telah terpenuhi",
+      "line": 178,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 233,
+      "id": "p178"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan kumulatif dimana dakwaan kesatu sebagaimana diatur dan diancam pidana dalam pasal 363 ayat 1 ke 3 kuhp yang merupakan pemberatan dari pasal 362 kuhp dengan unsur unsur pokok berikut unsur pemberatannya sebagai berikut",
+      "line": 129,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 290,
+      "id": "c129"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 130,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c130"
+    },
+    {
+      "text": "2 mengambil suatu barang yang sebagian atau seluruhnya kepunyaan orang lain",
+      "line": 131,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 75,
+      "id": "c131"
+    },
+    {
+      "text": "3 dengan maksud untuk memilikinya secara melawan hukum",
+      "line": 132,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "c132"
+    },
+    {
+      "text": "4 dilakukan di sebuah rumah atau pekarangan tertutup yang ada rumahnya",
+      "line": 133,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 70,
+      "id": "c133"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 134,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c134"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya dalam dakwaan kedua terdakwa didakwa melakukan tindak pidana sebagaimana diatur dan diancam pidana dalam pasal 365 ayat 2 ke 1 kuhp jo pasal 53 ayat 1 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 154,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 226,
+      "id": "c154"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 155,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c155"
+    },
+    {
+      "text": "2 adanya maksud dari orang yang hendak melakukan kejahatan",
+      "line": 156,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "c156"
+    },
+    {
+      "text": "3 permulaan pelaksanaan kejahatan sudah nyata",
+      "line": 157,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 45,
+      "id": "c157"
+    },
+    {
+      "text": "4 pelaksanaan tersebut tidak selesai karena keadaan keadaan yang tidak tergantung pada kehendak pelaku",
+      "line": 158,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 102,
+      "id": "c158"
+    },
+    {
+      "text": "5 permulaan pelaksanaan tersebut ditujukan pada perbuatan mengambil suatu barang yang sebagian atau seluruhnya adalah kepunyaan orang lain dengan maksud untuk memilikinya secara melawan hukum yang dilakukan di dalam rumah atau pekarangan tertutup yang ada rumahnya yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam haltertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicurinya",
+      "line": 159,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 561,
+      "id": "c159"
+    },
+    {
+      "text": "menimbang bahwa majelis hakim mempertimbangkan unsur unsur tersebut satu persatu sebagai berikut ad",
+      "line": 160,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 99,
+      "id": "c160"
+    },
+    {
+      "text": "1 unsur barangsiapa",
+      "line": 161,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "c161"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 363 ayat 1 ke 3 kuhp"
+      ],
+      "charge": "dakwaan kesatu",
+      "source_span": {
+        "start_line": 129,
+        "start_column": 0,
+        "end_line": 153,
+        "end_column": 254
+      },
+      "passage_ids": [
+        "p135",
+        "p136",
+        "p137",
+        "p138",
+        "p139",
+        "p140",
+        "p141",
+        "p142",
+        "p143",
+        "p144",
+        "p145",
+        "p146",
+        "p147",
+        "p148",
+        "p149",
+        "p150",
+        "p151",
+        "p152",
+        "p153"
+      ],
+      "context_ids": [
+        "c129",
+        "c130",
+        "c131",
+        "c132",
+        "c133",
+        "c134"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barangsiapa",
+          "source_span": {
+            "start_line": 135,
+            "start_column": 0,
+            "end_line": 139,
+            "end_column": 288
+          },
+          "passage_ids": [
+            "p135",
+            "p136",
+            "p137",
+            "p138",
+            "p139"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil suatu barang yang sebagian atau seluruhnya kepunyaan orang lain",
+          "source_span": {
+            "start_line": 140,
+            "start_column": 0,
+            "end_line": 145,
+            "end_column": 307
+          },
+          "passage_ids": [
+            "p140",
+            "p141",
+            "p142",
+            "p143",
+            "p144",
+            "p145"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 dengan maksud untuk memilikinya secara melawan hukum",
+          "source_span": {
+            "start_line": 146,
+            "start_column": 0,
+            "end_line": 148,
+            "end_column": 310
+          },
+          "passage_ids": [
+            "p146",
+            "p147",
+            "p148"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 dilakukan di sebuah rumah atau pekarangan tertutup yang ada rumahnya",
+          "source_span": {
+            "start_line": 149,
+            "start_column": 0,
+            "end_line": 152,
+            "end_column": 418
+          },
+          "passage_ids": [
+            "p149",
+            "p150",
+            "p151",
+            "p152"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "articles": [
+        "pasal 365 ayat 2 ke 1 kuhp jo pasal 53 ayat 1 kuhp"
+      ],
+      "charge": "dakwaan kedua",
+      "source_span": {
+        "start_line": 154,
+        "start_column": 0,
+        "end_line": 178,
+        "end_column": 233
+      },
+      "passage_ids": [
+        "p162_1",
+        "p162_2",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178"
+      ],
+      "context_ids": [
+        "c154",
+        "c155",
+        "c156",
+        "c157",
+        "c158",
+        "c159",
+        "c160",
+        "c161"
+      ],
+      "elements": [
+        {
+          "id": "a2_u1",
+          "heading": "Ad 2 unsur adanya maksud dari orang yang hendak melakukan kejahatan",
+          "source_span": {
+            "start_line": 162,
+            "start_column": 240,
+            "end_line": 166,
+            "end_column": 330
+          },
+          "passage_ids": [
+            "p162_2",
+            "p163",
+            "p164",
+            "p165",
+            "p166"
+          ]
+        },
+        {
+          "id": "a2_u2",
+          "heading": "Ad 3 permulaan pelaksanaan kejahatan sudah nyata",
+          "source_span": {
+            "start_line": 167,
+            "start_column": 0,
+            "end_line": 170,
+            "end_column": 198
+          },
+          "passage_ids": [
+            "p167",
+            "p168",
+            "p169",
+            "p170"
+          ]
+        },
+        {
+          "id": "a2_u3",
+          "heading": "Ad 4 pelaksanaan tersebut tidak selesai karena keadaan keadaan yang tidak tergantung pada kehendak pelaku",
+          "source_span": {
+            "start_line": 171,
+            "start_column": 0,
+            "end_line": 173,
+            "end_column": 453
+          },
+          "passage_ids": [
+            "p171",
+            "p172",
+            "p173"
+          ]
+        },
+        {
+          "id": "a2_u4",
+          "heading": "Ad 5 permulaan pelaksanaan tersebut ditujukan pada perbuatan mengambil barang dengan maksud melawan hukum dan kekerasan",
+          "source_span": {
+            "start_line": 174,
+            "start_column": 0,
+            "end_line": 178,
+            "end_column": 233
+          },
+          "passage_ids": [
+            "p174",
+            "p175",
+            "p176",
+            "p177",
+            "p178"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 129,
+    "end_line": 178,
+    "source_span": {
+      "start_line": 129,
+      "start_column": 0,
+      "end_line": 178,
+      "end_column": 233
+    },
+    "notes": [
+      "Line 150 defines the residence as a bangunan kardus; retained as printed.",
+      "The following excluded charge conclusion at line 179 cites pasal 365 ayat 2 without ke 1, unlike the analysis introduction."
+    ]
+  }
+}

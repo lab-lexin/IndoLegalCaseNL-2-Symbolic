@@ -1,0 +1,462 @@
+{
+  "packet_id": "a4c031bcac264ca4bbabb8f16032024d",
+  "case_id": "a4c031bcac264ca4bbabb8f16032024d",
+  "case_label": "a4c031bcac264ca4bbabb8f16032024d.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/a4c031bcac264ca4bbabb8f16032024d.xml",
+    "sha256": "74875ca6f68861f793558deb05078e8f4ae96125508e3ebd0b5f99a8b919ba0d",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "1 unsur barang siapa",
+      "line": 130,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "p130"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barang siapa adalah manusia atau badan hukum yang dapat dimintakan pertanggungjawaban atas",
+      "line": 131,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 133,
+      "id": "p131"
+    },
+    {
+      "text": "menimbang bahwa didepan persidangan telah dihadapkan yang bernama sutikno anjasmoro alias gesper bin kasiono sesuai dengan surat dakwaan penuntut umum yang pada awal persidangan telah ditanyakan identitas para terdakwa ternyata sama dan sesuai sebagaimana identitas yang terdapat dalam surat dakwaan penuntut umum serta hal tersebut juga dibenarkan oleh keterangan saksi saksi dan oleh keterangan terdakwa sehingga dengan demikian tidak terjadi kekeliruan orang yang dihadapkan didepan persidangan sebagaimana yang dimaksud dalam unsur pasal ini",
+      "line": 132,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 545,
+      "id": "p132"
+    },
+    {
+      "text": "menimbang bahwa dengan demkian majelis hakim berpendapat unsur dalam pasal ini telah terpenuhi",
+      "line": 133,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 94,
+      "id": "p133_1"
+    },
+    {
+      "text": "2 unsur mengambil sesuatu barang",
+      "line": 133,
+      "section": "fakta",
+      "column_start": 95,
+      "column_end": 127,
+      "id": "p133_2"
+    },
+    {
+      "text": "menimbang bahwa sebelumnya patut dikemukakan yang dimaksud mengambil sesuatu barang adalah memindahkan sesuatu barang dari tempat semula dan kemudian berada dalam penguasaan pelaku",
+      "line": 134,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 180,
+      "id": "p134"
+    },
+    {
+      "text": "menimbang sebagaimana fakta hukum bahwa pada hari kamis tanggal 18 desember 2014 sekira pukul 03 00 wib bertempat di sekolah smu sejahtera di kelurahan prigen kecamatan prigen kabupaten pasuruan terdakwa bersama saksi ii dan saksi iii telah melakukan pencurian",
+      "line": 135,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 260,
+      "id": "p135"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana fakta hukum",
+      "line": 136,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 39,
+      "id": "p136"
+    },
+    {
+      "text": "bahwa kejadian berawal saat terdakwa di sms oleh saksi iii mengajak terdakwa mengambil barang barang yang terletak di sekolah smu sejahtera di kelurahan prigen kecamatan prigen kabupaten pasuruan dan terdakwa menyanggupi permintaan saksi iii",
+      "line": 137,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 241,
+      "id": "p137"
+    },
+    {
+      "text": "menimbang sebagaimana fakta hukum bahwa saksi iii pernah bersekolah smp di sekolah smu sejahtera tersebut sehingga saksi iii mengetahui letak barang barang di sekolah smu sejahtera tersebut dan selanjutnya setelah disepakati lalu terdakwa bersama saksi ii dan saksi iii pergi menuju sekolah smu sejahtera tersebut",
+      "line": 138,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 313,
+      "id": "p138"
+    },
+    {
+      "text": "menimbang sebagaimana fakta hukum kemudian terdakwa bersama saksi ii dan saksi iii masuk ke gedung sekolah smu sejahtera dengan cara melompati pagar tembok dan terdakwa bertugas mencongkel pintu ruangan kepala sekolah dengan menggunakan obeng dan terdakwa mengambil laptop proyektor gitar dan handphone dan setelah terdakwa dan saksi ii serta saksi iii berhasil mengambil barang barang tersebut lalu terdakwa dan saksi ii serta saksi iii pergi meninggalkan",
+      "line": 139,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 456,
+      "id": "p139_1"
+    },
+    {
+      "text": "unsur yang seluruhnya atau sebahagian milik orang lain",
+      "line": 139,
+      "section": "fakta",
+      "column_start": 457,
+      "column_end": 511,
+      "id": "p139_2"
+    },
+    {
+      "text": "menimbang sebelumnya patut dikemukakan bahwa unsur ini bersifat alternatif yang artinya apabila salah satu sub unsur terpenuhi maka unsur lainnya terpenuhi pula",
+      "line": 140,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 160,
+      "id": "p140"
+    },
+    {
+      "text": "menimbang sebagaimana fakta hukum bahwa barang barang yang di ambil oleh terdakwa tersebut adalah milik sekolah smu sejahtera di kelurahan prigen kecamatan prigen kabupaten pasuruan",
+      "line": 141,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 181,
+      "id": "p141"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat unsur dalam pasal ini telah terpenuhi",
+      "line": 142,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "p142"
+    },
+    {
+      "text": "4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 143,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p143"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana fakta hukum adalah perbuatan tersebut tidak ada izin dan bertentangan dengan hukum serta melanggar undang undang",
+      "line": 144,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 140,
+      "id": "p144"
+    },
+    {
+      "text": "menimbang bahwa saat terdakwa mengambil barang barang tersebut sepenuhnya adalah untuk dimiliki oleh terdakwa dan berada dalam penguasaan terdakwa dan terdakwa tidak ada izin mengambil barang barang tersebut serta terdakwa menjual hasil barang yang diambilnya sehingga sekolah smu sejahtera di kelurahan prigen kecamatan prigen kabupaten pasuruan mengalami kerugian sekitar rp 3 000 000 tiga juta rupiah",
+      "line": 145,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 403,
+      "id": "p145"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat unsur dalam pasal ini telah terpenuhi",
+      "line": 146,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "p146"
+    },
+    {
+      "text": "5 unsur perbuatan perbuatan dilakukan oleh dua orang atau lebih",
+      "line": 147,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 63,
+      "id": "p147"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana fakta hukum bahwa terdakwa megambil barang barang di gedung sekolah smu sejahtera tersebut dilakukan bersama sama dengan saksi ii dan saksi iii",
+      "line": 148,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 171,
+      "id": "p148"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat unsur dalam pasal ini telah terpenuhi",
+      "line": 149,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "p149"
+    },
+    {
+      "text": "6 unsur untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambilnya dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau dengan pakaian jabatan palsu",
+      "line": 150,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 219,
+      "id": "p150"
+    },
+    {
+      "text": "menimbang sebagaimana fakta hukum bahwa terdakwa bersama sama cara memanjat tembok lalu terdakwa masuk ke ruangan kepala sekolah smu sejahtera dengan cara mencongkel pintu ruangan kepala sekolah sehingga rusak dan terdakwa bersama sama dengan saksi ii dan saksi iii dengan leluasa megambil barang barang yang dikehendaki oleh terdakwa",
+      "line": 151,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 334,
+      "id": "p151"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat unsur dalam pasal ini telah terpenuhi",
+      "line": 152,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "p152"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa berdasarkan faktafakta yang terungkap dipersidangan tersebut majelis hakim akan mempertimbangkan apakah perbuatan terdakwa tersebut dapat digolongkan sebagai perbuatan melanggar hukum sebagaimana yang didakwakan oleh penuntut umum",
+      "line": 120,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 246,
+      "id": "c120"
+    },
+    {
+      "text": "menimbang bahwa terdakwa didepan persidangan didakwa oleh penuntut umum dengan dakwaan tunggal sebagai berikut",
+      "line": 121,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 110,
+      "id": "c121"
+    },
+    {
+      "text": "perbuatan terdakwa sebagaimana diatur dan diancam pidana dalam pasal 363 ayat 1 ke 4 dan 5 kuhp",
+      "line": 122,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "c122"
+    },
+    {
+      "text": "menimbang bahwa oleh karena dakwaan penuntut umum berbentuk tunggal maka majelis hakim akan mempertimbangkan dakwaan tersebut yang mengandung unsur unsur sebagai berikut",
+      "line": 123,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 169,
+      "id": "c123"
+    },
+    {
+      "text": "1 unsur barang siapa",
+      "line": 124,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "c124"
+    },
+    {
+      "text": "2 unsur mengambil sesuatu barang",
+      "line": 125,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 32,
+      "id": "c125"
+    },
+    {
+      "text": "3 unsur yang seluruhnya atau sebahagian milik orang lain",
+      "line": 126,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 56,
+      "id": "c126"
+    },
+    {
+      "text": "4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 127,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "c127"
+    },
+    {
+      "text": "5 unsur perbuatan tersebut dilakukan oleh dua orang atau lebih",
+      "line": 128,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 62,
+      "id": "c128"
+    },
+    {
+      "text": "6 unsur untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambilnya dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau dengan pakaian jabatan palsu",
+      "line": 129,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 219,
+      "id": "c129"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke 4 dan 5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 121,
+        "start_column": 0,
+        "end_line": 152,
+        "end_column": 95
+      },
+      "passage_ids": [
+        "p130",
+        "p131",
+        "p132",
+        "p133_1",
+        "p133_2",
+        "p134",
+        "p135",
+        "p136",
+        "p137",
+        "p138",
+        "p139_1",
+        "p139_2",
+        "p140",
+        "p141",
+        "p142",
+        "p143",
+        "p144",
+        "p145",
+        "p146",
+        "p147",
+        "p148",
+        "p149",
+        "p150",
+        "p151",
+        "p152"
+      ],
+      "context_ids": [
+        "c121",
+        "c122",
+        "c123",
+        "c124",
+        "c125",
+        "c126",
+        "c127",
+        "c128",
+        "c129"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "1 unsur barang siapa",
+          "source_span": {
+            "start_line": 130,
+            "start_column": 0,
+            "end_line": 133,
+            "end_column": 95
+          },
+          "passage_ids": [
+            "p130",
+            "p131",
+            "p132",
+            "p133_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "2 unsur mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 133,
+            "start_column": 95,
+            "end_line": 139,
+            "end_column": 457
+          },
+          "passage_ids": [
+            "p133_2",
+            "p134",
+            "p135",
+            "p136",
+            "p137",
+            "p138",
+            "p139_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "3 unsur yang seluruhnya atau sebahagian milik orang lain",
+          "source_span": {
+            "start_line": 139,
+            "start_column": 457,
+            "end_line": 142,
+            "end_column": 95
+          },
+          "passage_ids": [
+            "p139_2",
+            "p140",
+            "p141",
+            "p142"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 143,
+            "start_column": 0,
+            "end_line": 146,
+            "end_column": 95
+          },
+          "passage_ids": [
+            "p143",
+            "p144",
+            "p145",
+            "p146"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "5 unsur perbuatan perbuatan dilakukan oleh dua orang atau lebih",
+          "source_span": {
+            "start_line": 147,
+            "start_column": 0,
+            "end_line": 149,
+            "end_column": 95
+          },
+          "passage_ids": [
+            "p147",
+            "p148",
+            "p149"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "6 unsur untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambilnya dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau dengan pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 150,
+            "start_column": 0,
+            "end_line": 152,
+            "end_column": 95
+          },
+          "passage_ids": [
+            "p150",
+            "p151",
+            "p152"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 120,
+    "end_line": 152,
+    "source_span": {
+      "start_line": 120,
+      "start_column": 0,
+      "end_line": 152,
+      "end_column": 95
+    },
+    "notes": [
+      "The source joins the first element conclusion to the next heading on line 133; the span splits before the numbered heading.",
+      "Line 139 joins element 2 text ending pergi meninggalkan directly to the unnumbered wording of element 3; the boundary follows the element inventory and preserves the source text."
+    ]
+  }
+}

@@ -1,0 +1,435 @@
+{
+  "packet_id": "b799b8ba43de826b523d0f840d086574",
+  "case_id": "b799b8ba43de826b523d0f840d086574",
+  "case_label": "b799b8ba43de826b523d0f840d086574.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/b799b8ba43de826b523d0f840d086574.xml",
+    "sha256": "60145599c912a382ae50367ea4cc32ae346aad98272a0e60e2b821f83211915c",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 184,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p184"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barang siapa adalah siapa saja sebagai pendukung hak dan kewajiban yang identitasnya jelas diajukan ke persidangan karena didakwa melakukan tindak pidana dan perbuatannya dapat dipertanggung jawabkan kepadanya",
+      "line": 185,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 239,
+      "id": "p185"
+    },
+    {
+      "text": "menimbang bahwa penuntut umum telah menghadapkan terdakwa muhamad hilmi firdaus alias deden bin suprapto yang membenarkan identitasnya seperti dalam surat dakwaan penuntut umum dan setelah mendengar keterangan saksi saksi serta keterangan terdakwa dipersidangan didapat fakta bahwa tidak ada kekeliruan orang error in persona yang disangka telah melakukan tindak pidana tersebut adalah benar terdakwa tersebut",
+      "line": 186,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 409,
+      "id": "p186"
+    },
+    {
+      "text": "menimbang bahwa unsur barang siapa hanya merupakan kata ganti orang dimana unsur ini baru mempunyai makna jika dikaitkan dengan unsur unsur pidana lainnya oleh karenanya haruslah dibuktikan secara bersamaan dengan unsur unsur lain dari perbuatan yang didakwakan",
+      "line": 187,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 261,
+      "id": "p187"
+    },
+    {
+      "text": "ad 2 dengan kekerasan atau ancaman kekerasan dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 188,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 247,
+      "id": "p188"
+    },
+    {
+      "text": "menimbang bahwa apa yang dimaksud dengan unsur ini adalah perbuatan yang berdaya takut atau tidak mampu membela diri dengan tujuan agar pencurian menjadi mudah ataupun agar penguasaan terhadap barang yang dicuri tidak berpindah kepada orang lain yang bukan pelaku",
+      "line": 189,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 263,
+      "id": "p189"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi korban sutiah dan saksi korban purwanti dan saksi saksi lainnya serta keterangan terdakwa dipersidangan telah diperoleh fakta bahwa pada hari senin tanggal 03 september 2012 sekitar jam 03 00 wib bertempat di rumah saksi korban sutiah di desa banjarparakan rt 02 rw 11 kecamatan rawalo kabupaten banyumas telah terjadi tindak kekerasan terhadap saksi korban sutiah berupa tindak pemukulan yang dilakukan oleh ade tindakan pen herman oleh ikhsan dan tindakan penyekapan oleh terdakwa serta tindakan pengurungan didalam kamar terhadap saksi korban purwanti yang dilakukan oleh heri",
+      "line": 190,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 624,
+      "id": "p190"
+    },
+    {
+      "text": "menimbang bahwa setelah memasuki rumah saksi korban dan membuat mereka tidak berdaya terdakwa bersama ade heri dan ikhsan mengambil 1 buah note book 1 unit sepeda motor yamaha mio 2 buah hp nokia 9 monitor lcd 2 buah play station 1 i pad merk appel seuntai gelang emas seberat 7 gram dan uang tunai rp 1 000 000 dan pada saat heri menyalakan lampu kamar saksi korban sutiah terbangun dan berteriak teriak meminta tolong sehingga terdakwa ade dan heri menganiaya saksi korban sutiah dengan cara membekap memukul dan menyetrum saksi korban agar saksi korban berhenti berteriak teriak sehingga terdakwa dan teman temannya mudah mengambili barang barang milik saksi korban atau mempermudah terdakwa dan kawan kawan untuk melarikan diri",
+      "line": 191,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 731,
+      "id": "p191"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ini telah terpenuhi oleh perbuatan terdakwa",
+      "line": 192,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 81,
+      "id": "p192"
+    },
+    {
+      "text": "ad 3 dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang",
+      "line": 193,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 151,
+      "id": "p193"
+    },
+    {
+      "text": "menimbang bahwa unsur ini memberikan pengertian bahwa perbuatan tersebut dilakukan pada waktu malam yaitu antara saat matahari terbenam hingga matahari terbit bertempat di sebuah rumah atau pekarangan tertutup atau dijalan umum atau dalam kereta api atau trem yang sedang berjalan dari fakta persidangan yang diperoleh dari keterangan saksi korban sutiah dan saksi korban purwanti dan saksi saksi lainnya serta keterangan terdakwa diketahui bahwa perbuatan terdakwa bersama teman temannya mengambil 1 buah note book 1 unit sepeda motor yamaha mio 2 buah hp nokia 9 monitor lcd 2 buah play station 1 kartu atm bri 1 kartu atm bank danamon 1 i pad merk appel seuntai gelang emas seberat 7 gram dan uang tunai rp 1 000 000 milik saksi korban sutiah dan purwanti itu dilakukan pada hari senin tanggal 03 september 2012 sekitar jam 03 00 wib bertempat di rumah di rumah saksi korban sutiah di desa banjarparakan rt 02 rw 11 kecamatan rawalo kabupaten banyumas",
+      "line": 194,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 954,
+      "id": "p194"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ini telah terpenuhi oleh perbuatan terdakwa",
+      "line": 195,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 81,
+      "id": "p195"
+    },
+    {
+      "text": "ad 4 dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 196,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p196"
+    },
+    {
+      "text": "menimbang bahwa unsur ini mempunyai pengertian bahwa suatu perbuatan itu dilakukan oleh dua orang atau lebih dengan bersekutu artinya kedua orang tersebut saling berbagi tugas atau saling mendukung untuk melancarkan suatu perbuatan",
+      "line": 197,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 231,
+      "id": "p197"
+    },
+    {
+      "text": "menimbang bahwa di persidangan berdasarkan keterangan saksi korban sutiah dan saksi korban purwanti dan saksi saksi lainnya serta keterangan terdakwa diketahui bahwa perbuatan perbuatan mengambil 1 buah note book 1 unit sepeda motor yamaha mio 2 buah hp nokia 9 monitor lcd 2 buah play station 1 kartu atm bri 1 kartu atm bank danamon 1 i pad merk appel seuntai gelang emas seberat 7 gram dan uang tunai rp 1 000 000 itu dilakukan oleh terdakwa bersama heri ade ikhsan hartono slamet sutarjo dan agus suprihananto dengan pembagian tugas yaitu hartono bertugas mengantar kelokasi barang dari dalam rumah saksi korban sedangkan slamet sutarjo dan agus suprihananto bertugas mengawasi situasi dengan cara mengitari rumah saksi korban menggunakan sepeda motor",
+      "line": 198,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 755,
+      "id": "p198"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ini juga telah terpenuhi oleh perbuatan terdakwa",
+      "line": 199,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "p199"
+    },
+    {
+      "text": "ad 5 dilakukan dengan merusak atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 200,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 122,
+      "id": "p200"
+    },
+    {
+      "text": "menimbang bahwa unsur ini memberikan pengertian bahwa untuk sampai ke tempat melakukan kejahatan itu dilakukan dengan cara merusak atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 201,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 223,
+      "id": "p201"
+    },
+    {
+      "text": "menimbang bahwa di persidangan saksi andriyanto aw s h saksi korban sutiah dan saksi korban purwanti menerangkan menemukan jendela warnet yang semula terkunci telah rusak karena dicongkel keterangan saksi saksi tersebut bersesuaian pela dengan keterangan saksi yang lain dan keterangan terdakwa sendiri yang menerangkan untuk masuk ke rumah korban terdakwa bersama pelaku yang lain telah memanjat tembok samping rumah dan kemudian mencongkel jendela kemudian masuk ke warnet dan membuka pintu dalam rumah",
+      "line": 202,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 504,
+      "id": "p202"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut maka dengan demikian unsur kelima telah terpenuhi oleh perbuatan terdakwa",
+      "line": 203,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 123,
+      "id": "p203"
+    },
+    {
+      "text": "menimbang bahwa oleh karena unsur selain unsur kesatu barang siapa tersebut telah terbukti dilakukan oleh terdakwa bukan oleh orang lain sedangkan dari hasil pemeriksaan dipersidangan tidak diketemukan bukti yang menunjukkan bahwa terdakwa tidak dapat dipertanggungjawabkan atas perbuatan yang dilakukan dan tidak diketemukan alasan pengecualian penuntutan alasan pemaaf atau hapusnya kesalahan dengan demikian",
+      "line": 204,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 410,
+      "id": "p204"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian pertimabngan tersebut diatas maka semua unsur yang terkandung dalam pasal 365 ayat 2 ke 1 ke 2 dan ke 3 kuhp telah terpenuhi oleh perbuatan terdakwa maka sudah cukup alasan untuk menyatakan perbuatan terdakwa tersebut telah terbukti secara sah dan meyakinkan melanggar pasal sebagaimana dalam dakwaan primair",
+      "line": 205,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 343,
+      "id": "p205"
+    },
+    {
+      "text": "menimbang bahwa oleh karena dakwaan primair telah terbukti maka dakwaan subsidair tidak perlu lagi untuk dibuktikan",
+      "line": 206,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 115,
+      "id": "p206"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya dari fakta fakta tersebut majelis akan mempertimbangkan apakah perbuatan terdakwa tersebut telah memenuhi unsur unsur dari pasal pasal yang didakwakan oleh penuntut umum sehingga terdakwa dianggap telah terbukti bersalah melakukan tindak pidana",
+      "line": 173,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 272,
+      "id": "c173"
+    },
+    {
+      "text": "menimbang bahwa untuk dapatnya terdakwa dipersalahkan melakukan tindak pidana maka perbuatan terdakwa tersebut haruslah memenuhi semua unsur dari pasal yang didakwakan oleh penuntut umum",
+      "line": 174,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 186,
+      "id": "c174"
+    },
+    {
+      "text": "menimbang bahwa terdakwa diajukan oleh penuntut umum ke persidangan karena telah didakwa melakukan tindak pidana sebagaimana dakwaan penuntut umum yang tersusun secara subsidaritas",
+      "line": 175,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 180,
+      "id": "c175"
+    },
+    {
+      "text": "primair melakukan tindak pidana melanggar pasal 365 ayat 2 ke 1 ke 2 dan ke 3 kuhp",
+      "line": 176,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "c176"
+    },
+    {
+      "text": "subsidair melakukan tindak pidana melanggar pasal 365 ayat l kuhp",
+      "line": 177,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "c177"
+    },
+    {
+      "text": "menimbang oleh karena dakwaan penuntut umum tersebut disusun secara subsidair itas maka majelis hakim terlebih dahulu mempertimbangkan dakwaan primair dan apabila telah terbukti maka dakwaan subsidair tidak perlu lagi untuk dibuktikan",
+      "line": 178,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 234,
+      "id": "c178"
+    },
+    {
+      "text": "menimbang bahwa pasal 365 ayat 2 ke l ke 2 dan ke 3 kuhp yang unsur unsurnya sebagai berikut",
+      "line": 179,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c179"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 180,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c180"
+    },
+    {
+      "text": "2 dengan kekerasan atau ancaman kekerasan dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang berjalan",
+      "line": 181,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 393,
+      "id": "c181"
+    },
+    {
+      "text": "4 dilakukan oleh dua orang atau lebih secara bersekutu",
+      "line": 182,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "c182"
+    },
+    {
+      "text": "5 dilakukan dengan merusak atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 183,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 119,
+      "id": "c183"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat (2) ke-1, ke-2, dan ke-3 KUHP"
+      ],
+      "charge": "dakwaan primair",
+      "source_span": {
+        "start_line": 176,
+        "start_column": 0,
+        "end_line": 206,
+        "end_column": 115
+      },
+      "passage_ids": [
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204",
+        "p205",
+        "p206"
+      ],
+      "context_ids": [
+        "c176",
+        "c177",
+        "c178",
+        "c179",
+        "c180",
+        "c181",
+        "c182",
+        "c183"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 barang siapa",
+          "source_span": {
+            "start_line": 184,
+            "start_column": 0,
+            "end_line": 187,
+            "end_column": 261
+          },
+          "passage_ids": [
+            "p184",
+            "p185",
+            "p186",
+            "p187"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 dengan kekerasan atau ancaman kekerasan dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+          "source_span": {
+            "start_line": 188,
+            "start_column": 0,
+            "end_line": 192,
+            "end_column": 81
+          },
+          "passage_ids": [
+            "p188",
+            "p189",
+            "p190",
+            "p191",
+            "p192"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang",
+          "source_span": {
+            "start_line": 193,
+            "start_column": 0,
+            "end_line": 195,
+            "end_column": 81
+          },
+          "passage_ids": [
+            "p193",
+            "p194",
+            "p195"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 196,
+            "start_column": 0,
+            "end_line": 199,
+            "end_column": 86
+          },
+          "passage_ids": [
+            "p196",
+            "p197",
+            "p198",
+            "p199"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "ad 5 dilakukan dengan merusak atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 200,
+            "start_column": 0,
+            "end_line": 203,
+            "end_column": 123
+          },
+          "passage_ids": [
+            "p200",
+            "p201",
+            "p202",
+            "p203"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 173,
+    "end_line": 206,
+    "source_span": {
+      "start_line": 173,
+      "start_column": 0,
+      "end_line": 206,
+      "end_column": 115
+    },
+    "notes": [
+      "Inventaris awal unsur pada baris 181–183 melompati nomor 3, tetapi pembahasan Ad 3 tersendiri ada pada baris 193–195.",
+      "Judul Ad 3 pada baris 193 terputus setelah kata sedang; teks sumber dipertahankan apa adanya.",
+      "Putusan menyatakan dakwaan subsidair tidak perlu dibuktikan pada baris 206; tidak ada analisis unsur subsidair tersendiri."
+    ]
+  }
+}

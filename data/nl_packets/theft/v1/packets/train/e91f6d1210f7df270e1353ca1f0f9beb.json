@@ -1,0 +1,400 @@
+{
+  "packet_id": "e91f6d1210f7df270e1353ca1f0f9beb",
+  "case_id": "e91f6d1210f7df270e1353ca1f0f9beb",
+  "case_label": "e91f6d1210f7df270e1353ca1f0f9beb.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/e91f6d1210f7df270e1353ca1f0f9beb.xml",
+    "sha256": "a578291fc44a0d9c1eb76c2a9d370c5f2bd07e3840af46707c7ff0a4587dbcf1",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "mengenai unsur ke 1 barang siapa",
+      "line": 179,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 32,
+      "id": "p179"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah setiap orang atau manusia dan badan hukum sebagai subyek hukum yang didakwa melakukan suatu perbuatan yang kepadanya dapat dipertanggungjawabkan atas perbuatan yang dilakukannya",
+      "line": 180,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 234,
+      "id": "p180"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara ini telah diajukan kepersidangan terdakwa tiba nuraini bin h m zain bram dengan identitas tersebut diatas yang pada saat melakukan perbuatan pidana tersebut dalam keadaan sehat baik jasmani maupun rohaninya dan selama dalam persidangan dapat menjawab dan menanggapi dengan baik semua pertanyaan yang diajukan kepadanya oleh karena itu kepadanya dapat dipertanggungjawabkan atas perbuatan yang dilakukannya",
+      "line": 181,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 435,
+      "id": "p181"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka yang dimaksud dengan barang siapa dalam perkara ini adalah terdakwa tiba nuraini bin h m zain bram sehingga unsur barang siapa ini telah terpenuhi maka unsur ke 1 ini telah terbukti",
+      "line": 182,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "p182"
+    },
+    {
+      "text": "mengenai unsur ke 2 dengan maksud untuk menguntungkan diri sendiri atau orang 2 menimbang bahwa diartikan dengan maksud adalah tujuan terdekat sehingga apabila pelaku masih memerlukan tindakan lain untuk mencapai keuntungan tersebut maka unsur dengan maksud tersebut belum terpenuhi",
+      "line": 183,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 282,
+      "id": "p183"
+    },
+    {
+      "text": "bahwa dengan maksud tersebut harus ditujukan pada menguntungkan dengan melawan hukum maka pelaku harus mengetahui atau menyadari bahwa keuntungan yang menjadi tujuannya tersebut harus bersifat melawan hukum",
+      "line": 184,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 206,
+      "id": "p184"
+    },
+    {
+      "text": "menimbang bahwa ketentuan mengenai menguntungkan diri sendiri atau menguntungkan orang lain tersebut dapat bersifat alternatif ataupun komulatif",
+      "line": 185,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 144,
+      "id": "p185"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum yang terungkap dipersidangan telah ternyata bahwa terdakwa telah bertujuan atau mempunyai maksud untuk menguntungkan diri sendiri yaitu terdakwa mengaku dapat membantu mencairkan dana dari abu dhabi untuk bantuan modal bagi wanita muslim dan mengajak saksi nurlaini s s sos dan saksi kristiyani wahyuningtyas st untuk ketemuan di wisma mm ugm caturtunggal depok sleman dan mengatakan agar menjalani prosesi rukiyah dengan terlebih dahulu mengosongkan rekeningnya menaruh semua barang barang milik mereka diatas meja kemudian melepas pakaian dan berganti dengan mukena setelah itu disuruh tidur terlentang dengan wajah menghadap kiblat dan terdakwa mengikat kedua tangan dan kedua kaki saksi nurlaini s s sos dan saksi kristiyani wahyuningtyas st dengan raffia serta menutup mata dengan lakban warna hitam",
+      "line": 186,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 837,
+      "id": "p186"
+    },
+    {
+      "text": "bahwa setelah itu terdakwa mengambil semua barang barang milik saksi nurlaini s s sos dan saksi kristiyani wahyuningtyas st",
+      "line": 187,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 123,
+      "id": "p187"
+    },
+    {
+      "text": "bahwa perbuatan para terdakwa telah menguntungkan diri terdakwa dengan melawan hukum karena mengambil barang barang tersebut tanpa seijin pemiliknya dan akibat perbuatan terdakwa tersebut saksi nurlaini s s sos dan saksi kristiyani wahyuningtyas st merasa dirugikan sekitar rp 8 800 000 delapan juta delapan ratus ribu rupiah",
+      "line": 188,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 325,
+      "id": "p188"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka unsur dengan maksud untuk menguntungkan diri sendiri atau orang lain secara melawan hukum telah terpenuhi maka unsur ke 2 inipun telah terbukti",
+      "line": 189,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 205,
+      "id": "p189"
+    },
+    {
+      "text": "mengenai unsur ke 3 dengan memakai nama palsu atau martabat palsu dengan tipu muslihat ataupun rangkaian kebohongan",
+      "line": 190,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 115,
+      "id": "p190"
+    },
+    {
+      "text": "menimbang bahwa diartikan dengan nama palsu adalah nama yang bukan nama sebenarnya dari pelaku sedangkan maksud dari martabat palsu adalah keadaan 2 menimbang bahwa yang dimaksud dengan tipu muslihat adalah merupakan tindakan tindakan yang bersifat menipu untuk memberikan kesan bahwa sesuatu itu adalah benar dan tidak palsu untuk kemudian memperoleh kepercayaan dari orang lain",
+      "line": 191,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 379,
+      "id": "p191"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan rangkaian kebohongan adalah susunan kata kata yang terjalin sedemikian rupa sehingga kata kata tersebut jika dihubungkan antara satu dengan yang lain akan memberikan kesan seolah olah yang satu membenarkan yang lain atau kata kata yang satu itu memperkuat kata kata yang lain",
+      "line": 192,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 312,
+      "id": "p192"
+    },
+    {
+      "text": "menimbang bahwa unsur ke 3 ini bersifat alternatif sehingga apabila perbuatan terdakwa telah memenuhi salah satu dari beberapa perbuatan tersebut maka unsur ini dianggap telah terpenuhi dan terbukti",
+      "line": 193,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "p193"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap dipersidangan tersebut maka telah ternyata terdakwa telah melakukan tipu muslihat ataupun rangkaian kebohongan yaitu terdakwa mengatakan kepada saksi saksi nurlaini s s sos dan saksi kristiyani wahyuningtyas st kalau dapat mencairkan dana dari abu dhabi melalui proses rukiyah yaitu setelah ketemu di wisma mm ugm kemudian terdakwa menyuruh saksi nurlaini s s sos dan saksi kristiyani wahyuningtyas st mengosongkan rekening mereka yang sebelumnya harus berisi minimal rp 1 000 000 satu juta rupiah kemudian mengajak mereka masuk kamar no 24 dan menyuruh menaruh semua barang mereka diatas meja serta melepaskan pakaian mereka dan diganti dengan mukena setelah itu terdakwa menyuruh saksi nurlaini s s sos dan saksi kristiyani wahyuningtyas st tidur terlentang dengan wajah menghadap kiblat dan terdakwa mengikat kedua tangan dan kedua kaki serta menutup mata mereka dengan lakban hitam",
+      "line": 194,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 946,
+      "id": "p194"
+    },
+    {
+      "text": "bahwa saksi nurlaini s s sos dan saksi kristiyani wahyuningtyas st mau melakukan hal tersebut karena percaya terdakwa dapat mencairkan dana dari abu dhabi padahal semua yang dikatakan oleh terdakwa tersebut tidak benar dan terdakwa tidak pernah dapat mencairkan dana dari abu dhabi",
+      "line": 195,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 281,
+      "id": "p195"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka unsur dengan menggunakan nama palsu atau martabat palsu dengan tipu muslihat ataupun dengan rangkaian kebohongan tersebut telah terpenuhi sehingga unsur ke 3 ini telah terbukti pula",
+      "line": 196,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 243,
+      "id": "p196"
+    },
+    {
+      "text": "mengenai unsur ke 4 menggerakkan orang lain untuk menyerahkan barang sesuatu 2 menimbang bahwa pengertian menggerakkan orang lain menurut pasal 378 kuhp tidak disyaratkan upaya upaya seperti dimaksud dalam pasal 55 ayat 1 kuhp melainkan menggunakan tindakan tindakan baik berupa perbuatan perbuatan ataupun perkataan perkataan yang bersifat menipu",
+      "line": 197,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 347,
+      "id": "p197"
+    },
+    {
+      "text": "menimbang bahwa unsur menggerakkan orang lain ini dihubungkan atau ditujukan untuk menyerahkan barang sesuatu atau agar memberi utang ataupun menghapuskan piutang",
+      "line": 198,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 162,
+      "id": "p198"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan telah ternyata bahwa tipu muslihat dan rangkaian kebohongan yang dilakukan oleh terdakwa yaitu terdakwa mengaku dapat mencairkan dana dari abu dhabi padahal terdakwa sebenarnya tidak dapat mencairkan dana dari manapun",
+      "line": 199,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 286,
+      "id": "p199"
+    },
+    {
+      "text": "menimbang bahwa dengan tipu muslihat atau rangkaian kebohongan yang dilakukan oleh terdakwa tersebut maka saksi nurlaini s s sos dan saksi kristiyani wahyuningtyas st menjadi percaya dan kemudian menggerakkan kedua saksi untuk menaruh semua barangnya diatas meja dan akhirnya diambil oleh terdakwa yaitu barang milik saksi nurlaini s s sos yang hilang berupa",
+      "line": 200,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 358,
+      "id": "p200"
+    },
+    {
+      "text": "1 satu buah hp blackberry onick warna hitam hp merk nokia warna putih dan hp samsung cdma warna merah muda dan uang tunai rp 950 000 sembilan ratus lima puluh ribu rupiah sedangkan barang milik saksi kristian wahyuningtyas st yang hilang yaitu hp blackberry gemini warna putih hp nokia slik warna putih dan uang tunai rp 1 300 000 satu juta tiga ratus ribu rupiah",
+      "line": 201,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 363,
+      "id": "p201"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka unsur menggerakkan orang lain untuk menyerahkan barang sesuatu kepadanya atau supaya memberi utang maupun menghapuskan piutang inipun telah terpenuhi sehingga unsur ke 4 ini pun telah terbukti pula",
+      "line": 202,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 259,
+      "id": "p202"
+    },
+    {
+      "text": "menimbang bahwa dari hasil pemeriksaan dipersidangan diperoleh bukti yang menunjukkan bahwa terdakwa dapat dipertanggungjawabkan atas perbuatan yang dilakukannya serta tidak diketemukan adanya alasan pemaaf dan pembenar",
+      "line": 203,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 219,
+      "id": "p203"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum tersebut diatas selanjutnya majelis hakim akan mempertimbangkan dan membuktikan apakah perbuatan yang dilakukan oleh terdakwa tersebut telah sesuai dengan perbuatan yang didakwakan oleh 1 menimbang bahwa terdakwa dipersidangan oleh penuntut umum telah didakwa dengan dakwaan alternatif yaitu kesatu sebagaimana diatur dan diancam pidana dalam pasal 362 kuhp atau dakwaan kedua sebagaimana diatur dan diancam pidana dalam pasal 378 kuhp atau ketiga sebagaimana diatur dan diancam dalam pasal 372 kuhp",
+      "line": 173,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 545,
+      "id": "c173"
+    },
+    {
+      "text": "menimbang bahwa oleh karena dakwaan penuntut umum merupakan dakwaan alternatif maka majelis hakim boleh memilih dakwaan mana yang akan dipertimbangkan terlebih dahulu dan dalam perkara ini majelis hakin akan mempertimbangkan dakwaan kedua terlebih dahulu yaitu sebagaimana diatur dan diancam pidana dalam pasal 378 kuhp yang mempunyai unsur unsur hukum yaitu",
+      "line": 174,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 358,
+      "id": "c174"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 175,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c175"
+    },
+    {
+      "text": "2 dengan maksud untuk menguntungkan diri sendiri atau orang lain secara melawan hukum",
+      "line": 176,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 85,
+      "id": "c176"
+    },
+    {
+      "text": "3 dengan memakai nama palsu atau martabat palsu dengan tipu muslihat ataupun dengan rangkaian kebohongan",
+      "line": 177,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 104,
+      "id": "c177"
+    },
+    {
+      "text": "4 menggerakkan orang lain untuk menyerahkan barang sesuatu kepadanya atau supaya memberi utang maupun menghapuskan piutang",
+      "line": 178,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 122,
+      "id": "c178"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 378 KUHP"
+      ],
+      "charge": "dakwaan alternatif kedua",
+      "source_span": {
+        "start_line": 174,
+        "start_column": 0,
+        "end_line": 203,
+        "end_column": 219
+      },
+      "passage_ids": [
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203"
+      ],
+      "context_ids": [
+        "c174",
+        "c175",
+        "c176",
+        "c177",
+        "c178"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "mengenai unsur ke 1 barang siapa",
+          "source_span": {
+            "start_line": 179,
+            "start_column": 0,
+            "end_line": 182,
+            "end_column": 218
+          },
+          "passage_ids": [
+            "p179",
+            "p180",
+            "p181",
+            "p182"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "mengenai unsur ke 2 dengan maksud untuk menguntungkan diri sendiri atau orang lain secara melawan hukum",
+          "source_span": {
+            "start_line": 183,
+            "start_column": 0,
+            "end_line": 189,
+            "end_column": 205
+          },
+          "passage_ids": [
+            "p183",
+            "p184",
+            "p185",
+            "p186",
+            "p187",
+            "p188",
+            "p189"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "mengenai unsur ke 3 dengan memakai nama palsu atau martabat palsu dengan tipu muslihat ataupun rangkaian kebohongan",
+          "source_span": {
+            "start_line": 190,
+            "start_column": 0,
+            "end_line": 196,
+            "end_column": 243
+          },
+          "passage_ids": [
+            "p190",
+            "p191",
+            "p192",
+            "p193",
+            "p194",
+            "p195",
+            "p196"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "mengenai unsur ke 4 menggerakkan orang lain untuk menyerahkan barang sesuatu",
+          "source_span": {
+            "start_line": 197,
+            "start_column": 0,
+            "end_line": 202,
+            "end_column": 259
+          },
+          "passage_ids": [
+            "p197",
+            "p198",
+            "p199",
+            "p200",
+            "p201",
+            "p202"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 173,
+    "end_line": 203,
+    "source_span": {
+      "start_line": 173,
+      "start_column": 0,
+      "end_line": 203,
+      "end_column": 219
+    },
+    "notes": [
+      "The source has stray numeral markers in lines 173, 183, 191, and 197; an amount in line 188 differs from the itemized amounts. Source text is retained unchanged."
+    ]
+  }
+}

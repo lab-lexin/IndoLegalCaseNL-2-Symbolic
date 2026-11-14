@@ -1,0 +1,404 @@
+{
+  "packet_id": "1431d86601f48d1251a865a95250983b",
+  "case_id": "1431d86601f48d1251a865a95250983b",
+  "case_label": "1431d86601f48d1251a865a95250983b.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/1431d86601f48d1251a865a95250983b.xml",
+    "sha256": "e912d3d5067313177b26e6a867172f1ebe75b6c8283c3338958557faa9a0a107",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad",
+      "line": 99,
+      "section": "fakta_hukum",
+      "column_start": 42,
+      "column_end": 44,
+      "id": "p99"
+    },
+    {
+      "text": "1 unsur barangsiapa",
+      "line": 100,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "p100"
+    },
+    {
+      "text": "menimbang bahwa pada dasarnya kata barangsiapa menunjuk kepada orang sebagai subyek hukum yang telah didakwa dan akan dibuktikan tindakan atau perbuatannya yaitu apakah perbuatannya atau tindakannya tersebut telah memenuhi unsur unsur dari pasal yang didakwakan oleh penuntut umum dalam surat dakwaan nya",
+      "line": 101,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 304,
+      "id": "p101"
+    },
+    {
+      "text": "menimbang bahwa dipersidangan oleh penuntut umum telah dihadirkan terdakwa yang setelah diteliti oleh hakim tentang identitas terdakwa identitas terdakwa telah sesuai dengan tersebut ternyata sebagaimana yang terdapat dalam surat dakwaan penuntut umum oleh karena itu jelas bagi hakim bahwa terdakwa yang dimaksudkan oleh penuntut umum dalam surat dakwaan nya tersebut adalah terdakwa yang dihadapkan dalam persidangan ini serta terdakwa selama menjalani persidangan jasmani maupun rohaninya sehat",
+      "line": 102,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 497,
+      "id": "p102"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian telah cukup pula bagi hakim untuk mempertimbangkan lebih lanjut apakah benar terdakwa tersebut telah melakukan perbuatan atau tindakan seperti yang didakwakan oleh penuntut umum dalam surat dakwaan dan apakah perbuatan yang dilakukan tersebut merupakan suatu tindak pidana atau bukan",
+      "line": 103,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 315,
+      "id": "p103"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang sesuatu",
+      "line": 104,
+      "section": "fakta_hukum",
+      "column_start": 56,
+      "column_end": 91,
+      "id": "p104"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah memindahkan penguasaan nyata terhadap sesuatu barang dari penguasaan nyata orang lain kedalam penguasaan nyata diri sendiri dan perbuatan mengambil dianggap selesai apabila barang itu sudah pindah dari tempat asalnya sedangkan yang dimaksud dengan barang adalah segala sesuatu benda berwujud dan dapat dipindahkan atau segala sesuatu benda yang mempunyai nilai ekonomi dalam kehidupan seseorang",
+      "line": 105,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 448,
+      "id": "p105"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum persidangan pada hari selasa tanggal 11 maret 2014 sekira jam 09 30 wib di rumah saksi ummi mukhlisah nafiatun di dukuh wangkis desa dibal kecamatan ngemplak kabupaten boyolali terdakwa telah masuk ke dalam rumah ummi mukhlisah nafiatun melalui jendela yang terbuat dari kaca nako yang sebelumnya terdakwa melepas kaca nako tersebut dan setelah terdakwa berada didalam rumah tersebut terdakwa mengambil hand phone merk cross g 10 t warna merah dari dalam almari kaca dikamar lalu terdakwa menyimpan hand phone tersebut di dalam celana dalam terdakwa",
+      "line": 106,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 589,
+      "id": "p106"
+    },
+    {
+      "text": "menimbang bahwa terdakwa mengambil hand phone merk cross g 10 t warna merah untuk dijual lalu uang dari hasil penjualan tersebut terdakwa akan gunakan untuk membeli makanan",
+      "line": 107,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 172,
+      "id": "p107"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum tersebut diatas dengan demikian unsur mengambil barang sesuatu telah terpenuhi",
+      "line": 108,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 124,
+      "id": "p108_1"
+    },
+    {
+      "text": "ad",
+      "line": 108,
+      "section": "fakta_hukum",
+      "column_start": 125,
+      "column_end": 127,
+      "id": "p108_2"
+    },
+    {
+      "text": "3 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 109,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "p109"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum persidangan hand phone merk cross g 10 t warna merah yang telah diambil terdakwa dari dalam almari kaca kamar di rumahnya ummi mukhlisah nafiatun bukanlah milik terdakwa melainkan milik anaknya saksi ummi mukhlisah nafiatun dengan demikian unsur yang seluruhnya atau sebagian kepunyaan orang lain telah terpenuhi",
+      "line": 110,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 352,
+      "id": "p110_1"
+    },
+    {
+      "text": "ad",
+      "line": 110,
+      "section": "fakta_hukum",
+      "column_start": 353,
+      "column_end": 355,
+      "id": "p110_2"
+    },
+    {
+      "text": "4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 111,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p111"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud untuk dimiliki dengan melawan hak adalah sipelaku terdakwa dalam mengambil sesuatu barang milik orang lain bertujuan untuk memiliki barang itu yaitu berbuat terhadap barang tersebut seolah olah sebagai miliknya sendiri sedangkan ia tidak memperoleh ijin dari",
+      "line": 112,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 288,
+      "id": "p112"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum dipersidangan terdakwa dalam mengambil hand phone merk cross g 10 t warna merah tanpa adanya ijin dari ummi mukhlisah nafiatun dengan tujuan untuk dijual",
+      "line": 113,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 193,
+      "id": "p113"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum tersebut diatas dengan demikian unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 114,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 143,
+      "id": "p114_1"
+    },
+    {
+      "text": "ad",
+      "line": 114,
+      "section": "fakta_hukum",
+      "column_start": 144,
+      "column_end": 146,
+      "id": "p114_2"
+    },
+    {
+      "text": "5 unsur yang untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu atau perintah palsu atau pakai jabatan palsu",
+      "line": 115,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 226,
+      "id": "p115"
+    },
+    {
+      "text": "menimbang bahwa unsur ini bersifat alternatif artinya apabila salah satu elemen unsur telah terpenuhi maka unsur tersebut telah terpenuhi",
+      "line": 116,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 137,
+      "id": "p116"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum persidangan terdakwa sebelum dapat mengambil hand phone merk cross g 10 t warna merah yang diletakkan didalam almari kaca terdakwa melepas kaca nako jendela agar dapat masuk kedalam rumahnya ummi mukhlisah nafiatun",
+      "line": 117,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 254,
+      "id": "p117"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum tersebut diatas dengan demikian unsur untuk sampai pada barang yang diambil dilakukan dengan merusak telah terpenuhi",
+      "line": 118,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 156,
+      "id": "p118"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa terdakwa dalam perkara ini didakwa oleh penuntut umum dengan dakwaan yang berbentuk tunggal yaitu perbuatan terdakwa 1 barangsiapa",
+      "line": 94,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "c94"
+    },
+    {
+      "text": "2 mengambil barang sesuatu",
+      "line": 95,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "c95"
+    },
+    {
+      "text": "3 yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 96,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "c96"
+    },
+    {
+      "text": "4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 97,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c97"
+    },
+    {
+      "text": "5 yang untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu atau perintah palasu atau pakai jabatan palsu",
+      "line": 98,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 221,
+      "id": "c98"
+    },
+    {
+      "text": "untuk itu dipertimbangkan sebagai berikut",
+      "line": 99,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 41,
+      "id": "c99"
+    },
+    {
+      "text": "menimbang bahwa oleh karena itu menurut pengadilan unsur",
+      "line": 104,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 56,
+      "id": "c104"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 94,
+        "start_column": 0,
+        "end_line": 118,
+        "end_column": 156
+      },
+      "passage_ids": [
+        "p99",
+        "p100",
+        "p101",
+        "p102",
+        "p103",
+        "p104",
+        "p105",
+        "p106",
+        "p107",
+        "p108_1",
+        "p108_2",
+        "p109",
+        "p110_1",
+        "p110_2",
+        "p111",
+        "p112",
+        "p113",
+        "p114_1",
+        "p114_2",
+        "p115",
+        "p116",
+        "p117",
+        "p118"
+      ],
+      "context_ids": [
+        "c94",
+        "c95",
+        "c96",
+        "c97",
+        "c98",
+        "c99",
+        "c104"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 99,
+            "start_column": 42,
+            "end_line": 103,
+            "end_column": 315
+          },
+          "passage_ids": [
+            "p99",
+            "p100",
+            "p101",
+            "p102",
+            "p103"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil barang sesuatu",
+          "source_span": {
+            "start_line": 104,
+            "start_column": 56,
+            "end_line": 108,
+            "end_column": 124
+          },
+          "passage_ids": [
+            "p104",
+            "p105",
+            "p106",
+            "p107",
+            "p108_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 108,
+            "start_column": 125,
+            "end_line": 110,
+            "end_column": 352
+          },
+          "passage_ids": [
+            "p108_2",
+            "p109",
+            "p110_1"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 110,
+            "start_column": 353,
+            "end_line": 114,
+            "end_column": 143
+          },
+          "passage_ids": [
+            "p110_2",
+            "p111",
+            "p112",
+            "p113",
+            "p114_1"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak, memotong, atau memanjat, atau dengan memakai anak kunci palsu, perintah palsu, atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 114,
+            "start_column": 144,
+            "end_line": 118,
+            "end_column": 156
+          },
+          "passage_ids": [
+            "p114_2",
+            "p115",
+            "p116",
+            "p117",
+            "p118"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 94,
+    "end_line": 118,
+    "source_span": {
+      "start_line": 94,
+      "start_column": 0,
+      "end_line": 118,
+      "end_column": 156
+    },
+    "notes": [
+      "The opening element inventory on line 98 says palasu; the later Ad 5 heading on line 115 says palsu. Both source spellings are preserved.",
+      "The Ad 2 heading is joined to the preceding word as unsurad on line 104; Ad 3 through Ad 5 begin with ad prefixes appended to the preceding line."
+    ]
+  }
+}

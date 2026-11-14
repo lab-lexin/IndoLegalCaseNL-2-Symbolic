@@ -1,0 +1,416 @@
+{
+  "packet_id": "51a00d105fdb8eae8ba061a497974f86",
+  "case_id": "51a00d105fdb8eae8ba061a497974f86",
+  "case_label": "51a00d105fdb8eae8ba061a497974f86.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/51a00d105fdb8eae8ba061a497974f86.xml",
+    "sha256": "01438dc17deddc03bb167999ba4977dc71f0e214775218e73cbb55509ef51394",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "unsur ke 1 barangsiapa",
+      "line": 195,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p195"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barangsiapa adalah setiap orang secara pribadi sebagai pendukung hak yang mampu mempertanggungjawabkan perbuatannya dimuka hukum dan untuk itu disyaratkan adanya kesehatan rohani atau jiwa dari orang yang bersangkutan serta batasan usia agar orang itu dapat dikenakan sanksi pidana",
+      "line": 196,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 318,
+      "id": "p196"
+    },
+    {
+      "text": "menimbang bahwa dalam hal ini penuntut umum telah mengajukan terdakwa pahurosi sebagai terdakwa dan ia juga telah membenarkan identitasnya yang tercantum dalam surat dakwaan tersebut dan sepanjang pengamatan majelis selama persidangan terdakwa terlihat sebagai orang yang sehat baik jasmani maupun rohani sehingga dapat dimintai pertanggungjawaban secara hukum dengan demikian unsur ke 1 telah terpenuhi",
+      "line": 197,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 403,
+      "id": "p197"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian milik orang lain",
+      "line": 198,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "p198"
+    },
+    {
+      "text": "menimbang bahwa pengertian mengambil adalah memindahkan barang dari tempat semula berada dan yang dimaksud dengan barang adalah barang berwujud maupun yang tidak berwujud yang memiliki nilai ekonomi",
+      "line": 199,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "p199"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap dipersidangan telah terbukti pada hari selasa tanggal 5 juni 2018 sekira pukul 01 00 wib terdakwa bersama saksi herianto bedri dan slamet telah mengambil 1 satu unit kendaraan toyota avanza warna putih no pol l 1726 nt 1 satu power amply 1 satu sound mobil 2 dua buah hp samsung type z dengan kartu simpati paketan dan type champ dengan no simpati 081357138400 1 satu buah dompet berisi uang sebesar rp 720 000 00 tujuh ratus dua puluh ribu rupiah beserta sim ktp atm bri dan kartu bpjs milik saksi moch sunarto",
+      "line": 200,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 560,
+      "id": "p200"
+    },
+    {
+      "text": "bahwa awalnya terdakwa bersama sama saksi herianto bedri dan slamet berangkat dari malang sekira pukul 19 00 wib menuju sidoarjo dengan mengendarai mobil daihatsu xenia warna hitam no pol n 1430 f milik saksi hestyhana prihatin tyas yang disewa terdakwa mereka merencanakan mencuri mobil dengan modus memesan mobil grab sesampainya di pom bensin aloha sidoarjo sekira pukul 23 30 wib mobil berhenti kemudian saksi herianto memesan taxi online grab dengan tujuan krian dan mendapat 1 satu mobil toyota avanza warna putih no pol l 1726 nt dengan sopir saksi moch sunarto",
+      "line": 201,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 568,
+      "id": "p201"
+    },
+    {
+      "text": "bahwa saksi herianto duduk didepan samping sopir sedangakan saksi bedri duduk dibagian tengah belakang sopir dan dalam perjalanan tersebut saksi herianto memberikan pisau yang dibungkus plastik kresek kepada saksi bedri sedangkan terdakwa dan saksi slamet yang mengendarai mobil xenia mengikuti dari belakang",
+      "line": 202,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 308,
+      "id": "p202"
+    },
+    {
+      "text": "bahwa sesampainya di jalan raya trosobo taman sidoarjo saksi herianto meminta kepada saksi moch sunarto agar menghentikan mobilnya dengan alasan saksi herianto akan mengambil uang makan dulu di mandornya kemudian saksi herianto turun dan menuju mobil xenia yang dikendarai terdakwa dan saksi slamet",
+      "line": 203,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 298,
+      "id": "p203"
+    },
+    {
+      "text": "bahwa selanjutnya saksi bedri yang masih ada dalam mobil grab langsung menodongkan pisau kearah leher sopir grab saksi moch sunarto sambil mengancam jangan melawan ini pisau dan dagu saksi moch sunarto sudah terluka akibat pisau tersebut kemudian kedua tangan dan kaki korban moch sunarto diikat dengan lakban serta kedua mata dan mulut korban juga ditutup lakban oleh saksi herianto setelah korban dalam keadaan terikat saksi herianto menyuruh terdakwa agar korban dipindah ke mobil xenia warna pu tih yang dikendarai terdakwa dan saksi slamet",
+      "line": 204,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 544,
+      "id": "p204"
+    },
+    {
+      "text": "bahwa kemudian saksi herianto dan bedri membawa mobil toyota avanza warna putih no pol l 1726 nt milik saksi korban kedaerah malang setelah sampai mereka mengambil 1 satu power amply dan 1 satu sound dari mobil tersebut yang disimpan dirumah terdakwa selanjutnya mereka menuju pantai bale kambang untuk membuang pisau dan lakban",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 328,
+      "id": "p205"
+    },
+    {
+      "text": "bahwa sedangkan terdakwa dan saksi slamet yang membawa saksi korban langsung menuju batu malang dan diperjalanan saksi slamet mengambil dompet milik saksi korban yang berisi uang sebesar rp 720 000 00 tujuh ratus dua puluh ribu rupiah beserta sim ktp atm bri dan kartu bpjs dan sesampainya di daerah ngantang batu malang saksi korban dibuang dipinggir jalan",
+      "line": 206,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 357,
+      "id": "p206"
+    },
+    {
+      "text": "bahwa esok harinya sekitar pukul 08 00 wib terdakwa bersama sama saksi herianto bedri dan slamet bertemu untuk menjual hasil curian mereka berupa 1 satu unit mobil toyota avanza warna putih no pol l 1726 nt dan mobil tersebut dibeli oleh pak ji dpo sebesar rp 24 000 000 00 dua pul uh empat juta rupiah",
+      "line": 207,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 302,
+      "id": "p207"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat terdakwa bersama saksi herianto bedri dan slamet telah mengambil 1 satu unit kendaraan toyota avanza warna putih no pol l 1726 nt 1 satu power amply 1 satu sound mobil 2 dua buah hp samsung type z dengan kartu simpati paketan dan type champ dengan no simpati 081357138400 1 satu buah dompet berisi uang sebesar rp 720 000 00 tujuh ratus dua puluh ribu rupiah beserta sim ktp atm bri dan kartu bpjs milik saksi moch sunarto sehingga unsur ke 2 telah terpenuhi oleh perbuatan terdakwa",
+      "line": 208,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 540,
+      "id": "p208"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 209,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p209"
+    },
+    {
+      "text": "menimbang bahwa pengertian unsur ini adalah terwujud dalam kehendak atau tujuan dari pelaku untuk memiliki sesuatu barang dengan tan pa hak hal ini mengandung maksud terdakwa bersama saksi herianto bedri dan slamet telah bertindak dengan sadar yang diambilnya adalah milik orang lain akan tetapi mereka bertindak seolah olah barang tersebut adalah miliknya",
+      "line": 210,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 356,
+      "id": "p210"
+    },
+    {
+      "text": "menimbang bahwa dari fakta yang terungkap dipersidangan telah terbukti 1 satu unit kendaraan toyota avanza warna putih no pol l 1726 nt 1 satu power amply 1 satu sound mobil 2 dua buah hp samsung type z dengan kartu simpati paketan dan type champ dengan no simpati 081357138400 1 satu buah dompet berisi uang sebesar rp 720 000 00 tujuh ratus dua puluh ribu rupiah beserta sim ktp atm bri dan kartu bpjs yang diambil terdakwa bersama saksi herianto bedri dan slamet dan dengan tanpa ijin dari pemiliknya yaitu saksi moch sunarto mereka menjual 1 satu unit kendaraan toyota avanza warna putih no pol l 1726 nt tersebut dan uangnya dibagi mereka berempat yaitu herianto mendapat bagian rp 8 000 000 00 delapan juta rupiah bedri mendapat rp 4 500 000 00 empat juta lima ratus ribu rupiah slamet mendapat rp 4 000 000 00 empat juta rupiah terdakwa mendapat rp 5 000 000 00 lima juta rupiah biaya sewa mobil xenia rp 500 000 00 lima ratus ribu rupiah isteri anak serta saudara terdakwa masing masing mendapat rp 500 000 00 lima ratus ribu rupiah sehingga terdakwa dan saksi herianto bedri serta slamet telah bertindak seolah olah mereka adalah pemiliknya dengan demikian majelis hakim berpendapat unsur ke 3 juga telah terpenuhi oleh perbuatan terdakwa",
+      "line": 211,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1247,
+      "id": "p211"
+    },
+    {
+      "text": "ad 4 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 87,
+      "id": "p212"
+    },
+    {
+      "text": "menimbang bahwa dari fakta yang terungkap dipersidangan telah terbukti pada hari selasa tanggal 5 juni 2018 sekira pukul 01 00 wib terdakwa bersama saksi herianto bedri dan slamet telah mengambil 1 satu unit kendaraan toyota avanza warna putih no pol l 1726 nt 1 satu power amply 1 satu sound mobil 2 dua buah hp samsung type z dengan kartu simpati paketan dan type champ dengan n o simpati 081357138400 1 satu buah dompet berisi uang sebesar rp 720 000 00 tujuh ratus dua puluh ribu rupiah beserta sim ktp atm bri dan kartu bpjs milik saksi moch sunarto dengan cara awalnya saksi herianto dan bedri pura pura memesan taxi online yang dikemudikan saksi korban moch sunarto dengan tujuan krian kemu dian sesampainya di jalan raya trosobo taman sidoarjo saksi herianto minta agar mobil berhenti dan saksi herianto keluar sedangkan saksi bedri yang masih ada di dalam mobil grab langsung menodongkan pisau yang sebelumnya sudah disiapkan kearah leher saksi korban dan melukai dagu saksi korban selanjutnya saksi herianto melakban kaki tangan mulut dan mata saksi korban setelah saksi korban diikat kemudian oleh terdakwa dipindahkan dalam mobil xenia warna putih yang dikemudikan terdakwa dan saksi slamet yang mengikuti perjalanan mobil grab kemudian korban oleh terdakwa dibuang didaerah ngantang batu malang",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1307,
+      "id": "p213"
+    },
+    {
+      "text": "menimbang bahwa sedangkan mobil grab toyota avanza milik saksi korban dibawa oleh saksi herianto dan saksi bedri menuju malang keesokan harinya mobil tersebut dijual oleh mereka berempat kepada pak ji dengan harga rp 24 000 000 00 dua puluh empat juta rupiah dan hasilnya dibagi mereka berempat dan untuk biaya sewa mobil xenia serta diberikan kepada isteri anak dan saudara terdakwa",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 383,
+      "id": "p214"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ke 4 juga telah terpenuhi oleh perbuatan anak",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 83,
+      "id": "p215"
+    },
+    {
+      "text": "ad 5 unsur dilakukan di jalan umum oleh dua orang atau lebih",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p216"
+    },
+    {
+      "text": "menimbang bahwa dari fakta yang terungkap dipersidangan telah terbukti pada hari selasa tanggal 5 juni 2018 sekira pukul 01 00 wib terdakwa bersama sama saksi herianto bedri alias ngadi dan saksi slamet telah melakukan perampasan atau pencurian 1 satu unit kendaraan toyota avan warna putih no pol l 1726 nt 1 satu power ampli dan 1 satu sound dari mobil tersebut 2 dua buah handphone merk samsung type z dengan kartu simpati paketan dan type champ dengan kartu simpati no 081357138400 serta dompet berisi uang sebesar rp 720 000 00 tujuh ratus dua puluh ribu rupiah beserta sim ktp atm bri dan kartu bpjs di jalan raya trosobo kecamatan taman kabupaten sidoarjo dengan cara awalnya mereka berempat berangkat dari malang mengendarai mobil daih atsu xenia sewaan menuju sidoarjo dengan tujuan melakukan pencurian dengan modus memesan taxi online grab",
+      "line": 217,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 849,
+      "id": "p217"
+    },
+    {
+      "text": "menimbang bahwa sesampainya di pom bensin daerah aloha sidoarjo saksi herianto dan bedri turun untuk pura pura memesan mobil grab dengan tujuan krian dan akhirnya mendapatkan mobil toyota avanza warna putih no pol l 1726 nt dengan pengemudi saksi korban moch sunarto",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 266,
+      "id": "p218"
+    },
+    {
+      "text": "menimbang bahwa setelah sampai di jalan raya trosobo taman sidoarjo saksi herianto meminta kepada saksi korban agar mobil berhenti sebentar karena saksi herianto akan mengambil uang makan setelah saksi herianto keluar saksi bedri langsung menodongkan pisau kearah leher saksi korban dan melukai dagu saksi korban sedangkan saksi herianto kembali dengan melakban kaki tangan mulut dan mata saksi korban kemudian saksi korban oleh terdakwa dipindahkan ke dalam mobil xenia sewaan yang dikemudikan terdakwa dan saksi slamet saksi korban akhirnya dibuang di daerah ngantang batu malang setelah diambil dompetnya yang berisi uang sebesar rp 720 000 00 tujuh ratus dua puluh ribu rupiah beserta sim ktp atm bri dan kartu bpjs sedangkan mobil toyota avanza milik saksi korban dibawa oleh saksi herianto dan bedri menuju malang kemudian mereka mengambil 1 satu power ampli dan 1 satu soun d dari mobil tersebut dan disimpan dirumah terdakwa",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 932,
+      "id": "p219"
+    },
+    {
+      "text": "menimbang bahwa keesokan harinya terdakwa bersama saksi herianto bedri dan slamet menjual mobil hasil curian tersebut kepada pak ji dengan harga rp 24 000 000 00 dua puluh empat juta rupiah dan uangnya dibagi mereka berempat serta untuk biaya sewa mobil xenia dan sisanya diberikan kepada isteri anak dan saudara terdakwa",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 321,
+      "id": "p220"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berkesimpulan perbuatan pidana tersebut dilakukan oleh terdakwa pahurosi di jalan umum bersama saksi herianto saksi bedri dan saksi slamet sehingga unsur ke 5 juga telah terpenuhi oleh perbuatan terdakwa",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 249,
+      "id": "p221"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 191,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c191"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal yaitu melanggar pasal 365 ayat 2 ke 1 dan ke 2 kitab undang undang hukum pidana yang unsur unsurnya adalah sebagai berikut",
+      "line": 192,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "c192"
+    },
+    {
+      "text": "1 barangsiapa 2 mengambil sesuatu barang yang seluruhnya atau sebagian milik orang lain 3 dengan maksud untuk dimiliki secara melawan hukum 4 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan 5 dilakukan di jalan umum oleh dua orang atau lebih",
+      "line": 193,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 270,
+      "id": "c193"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 194,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c194"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat (2) ke-1 dan ke-2 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 192,
+        "start_column": 0,
+        "end_line": 221,
+        "end_column": 249
+      },
+      "passage_ids": [
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204",
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221"
+      ],
+      "context_ids": [
+        "c192",
+        "c193",
+        "c194"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "unsur ke 1 barangsiapa",
+          "source_span": {
+            "start_line": 195,
+            "start_column": 0,
+            "end_line": 197,
+            "end_column": 403
+          },
+          "passage_ids": [
+            "p195",
+            "p196",
+            "p197"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian milik orang lain",
+          "source_span": {
+            "start_line": 198,
+            "start_column": 0,
+            "end_line": 208,
+            "end_column": 540
+          },
+          "passage_ids": [
+            "p198",
+            "p199",
+            "p200",
+            "p201",
+            "p202",
+            "p203",
+            "p204",
+            "p205",
+            "p206",
+            "p207",
+            "p208"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 209,
+            "start_column": 0,
+            "end_line": 211,
+            "end_column": 1247
+          },
+          "passage_ids": [
+            "p209",
+            "p210",
+            "p211"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan",
+          "source_span": {
+            "start_line": 212,
+            "start_column": 0,
+            "end_line": 215,
+            "end_column": 83
+          },
+          "passage_ids": [
+            "p212",
+            "p213",
+            "p214",
+            "p215"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "ad 5 unsur dilakukan di jalan umum oleh dua orang atau lebih",
+          "source_span": {
+            "start_line": 216,
+            "start_column": 0,
+            "end_line": 221,
+            "end_column": 249
+          },
+          "passage_ids": [
+            "p216",
+            "p217",
+            "p218",
+            "p219",
+            "p220",
+            "p221"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 191,
+    "end_line": 221,
+    "source_span": {
+      "start_line": 191,
+      "start_column": 0,
+      "end_line": 221,
+      "end_column": 249
+    },
+    "notes": [
+      "Dakwaan paragraph line 67 has a malformed article citation; the court identifies and examines Pasal 365 ayat (2) ke-1 and ke-2 at line 192.",
+      "The judgment reports differing amounts for cash taken from the victim across factual accounts; these source discrepancies are retained."
+    ]
+  }
+}

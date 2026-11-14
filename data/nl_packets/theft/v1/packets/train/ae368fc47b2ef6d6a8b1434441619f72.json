@@ -1,0 +1,514 @@
+{
+  "packet_id": "ae368fc47b2ef6d6a8b1434441619f72",
+  "case_id": "ae368fc47b2ef6d6a8b1434441619f72",
+  "case_label": "ae368fc47b2ef6d6a8b1434441619f72.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/ae368fc47b2ef6d6a8b1434441619f72.xml",
+    "sha256": "60e9a54d2c4ca0b89d7851dd21e3889651f79cb217ed25cda901efd5f51cbf27",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "add 1 barang siapa rohani yang terhadapnya dapat dikenai pertanggungjawaban atas dan perbuatannya dan tidak terdapat kekeliruan terhadap orang yang diajukan sebagai terdakwa",
+      "line": 125,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 173,
+      "id": "p125"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang timbul di persidangan berdasarkan keterangan saksi saksi dan pengakuan terdakwa sendiri maka benar bahwa terdakwa atin bin emin yang identitasnya telah jelas dan sesuai dengan surat dakwaan penuntut umum adalah sebagai subyek hukum pelaku tindak pidana yang didakwakan tersebut",
+      "line": 126,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 322,
+      "id": "p126"
+    },
+    {
+      "text": "menimbang bahwa selama di persidangan terdakwa dapat memberikan keterangan secara lancar serta tidak menunjukkan kelainan fisik maupun mental sehingga majelis hakim tidak melihat adanya alasan yang dapat melepas pertanggungjawaban pidana pada diri terdakwa",
+      "line": 127,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 256,
+      "id": "p127"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian tersebut di atas maka majelis hakim berpendapat bahwa unsur barang siapa telah terpenuhi",
+      "line": 128,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 123,
+      "id": "p128"
+    },
+    {
+      "text": "add",
+      "line": 129,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 3,
+      "id": "p129"
+    },
+    {
+      "text": "2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 130,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "p130"
+    },
+    {
+      "text": "menimbang bahwa pada hari sabtu tanggal 6 desember 2014 sekira pukul 00 30 wib terdakwa mengajak saksi sade untuk mengambil barang di rumah saksi endah",
+      "line": 131,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 151,
+      "id": "p131"
+    },
+    {
+      "text": "menimbang bahwa setelah sampai di rumah saksi endah terdakwa langsung membongkar dinding rumah saksi endah yang terbuat dari anyaman bambu dengan cara merobeknya dengan menggunakan golok yang dibawa terdakwa dari rumah lalu memasukkan tangan terdakwa dan membuka slot kunci pintu belakang rumah saksi korban endah",
+      "line": 132,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 313,
+      "id": "p132"
+    },
+    {
+      "text": "menimbang bahwa setelah dinding rumah tersebut berhasil dirobek lalu terdakwa masuk ke dalam rumah dengan maksud hendak mengambil barang di dalam rumah dan masuk melalui dinding yang telah dirobek sedangkan saksi sade mengawasi keadaan sekitarnya dan menunggu di luar rumah",
+      "line": 133,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 273,
+      "id": "p133"
+    },
+    {
+      "text": "menimbang bahwa dari uraian di atas maka unsur mengambil barang sesuatu yang seluruhnya kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 134,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 174,
+      "id": "p134"
+    },
+    {
+      "text": "add",
+      "line": 135,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 3,
+      "id": "p135"
+    },
+    {
+      "text": "3 didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 136,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 291,
+      "id": "p136"
+    },
+    {
+      "text": "menimbang bahwa pada saat terdakwa masuk ke dalam rumah dan hendak mengambil barang saksi endah terbangun dan memergoki terdakwa lalu terdakwa langsung memukul saksi endah dengan menggunakan punggung golok di sisi bagian tumpulnya lalu terdakwa mencekik leher saksi endah",
+      "line": 137,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 271,
+      "id": "p137"
+    },
+    {
+      "text": "menimbang bahwa kemudian datanglah saksi siti hadidah dan langsung berteriak minta tolong dan mendengar itu lalu terdakwa langsung mengayunkan golok ke arah kepala saksi siti hadidah tetapi kemudian golok tersebut langsung di tangkap oleh saksi dengan menggunakan kedua tangan saksi endah",
+      "line": 138,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 288,
+      "id": "p138"
+    },
+    {
+      "text": "menimbang bahwa akibat perbuatan terdakwa saksi korban endah mengalami luka robek di telapak tangan kanan sampai ke sela jari luka robek di ibu jari kana luka robek di jari telunjuk kiri dan luka robek di jari tengah kiri sesuai dengan visum et repertum nomor 441 9 1108 rsud tanggal 8 desember 2014 atas nama edah binti engkin yang ditandatangani oleh dr h m sudrajat dokter pada rsud bayu asih kabupaten purwakarta",
+      "line": 139,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 416,
+      "id": "p139"
+    },
+    {
+      "text": "menimbang bahwa karena sub unsur tersebut adalah merupakan alternatif atau pil lisan maka dari uraian fakta hukum di atas tersebut maka unsur disertai dengan kekerasan terhadap orang dengan maksud untuk mempermudah pencurian telah terpenuhi",
+      "line": 140,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 240,
+      "id": "p140"
+    },
+    {
+      "text": "add",
+      "line": 141,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 3,
+      "id": "p141"
+    },
+    {
+      "text": "4 dilakukan diwaktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang berjalan",
+      "line": 142,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 154,
+      "id": "p142"
+    },
+    {
+      "text": "menimbang bahwa pukul 00 30 wib adalah termasuk pada malam hari antara saat matahari terbenam dan matahari ter bil sebagaimana dalam pasal 98 kuhp",
+      "line": 143,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "p143"
+    },
+    {
+      "text": "menimbang bahwa setelah sampai di rumah saksi endah terdakwa langsung membongkar dinding rumah saksi endah yang terbuat dari anyaman bambu dengan cara merobeknya dengan menggunakan golok yang dibawa terdakwa dari rumah lalu memasukkan tangan terdakwa dan membuka slot kunci pintu belakang rumah saksi korban endah",
+      "line": 144,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 313,
+      "id": "p144"
+    },
+    {
+      "text": "menimbang bahwa karena sub unsur tersebut adalah merupakan alternatif atau pil lisan maka dari uraian fakta hukum di atas tersebut maka unsur dilakukan diwaktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya telah terpenuhi",
+      "line": 145,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 243,
+      "id": "p145_1"
+    },
+    {
+      "text": "add",
+      "line": 145,
+      "section": "fakta_hukum",
+      "column_start": 244,
+      "column_end": 247,
+      "id": "p145_2"
+    },
+    {
+      "text": "5 dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 146,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "p146"
+    },
+    {
+      "text": "menimbang bahwa pada hari sabtu tanggal 6 desember 2014 sekira pukul 00 30 wib terdakwa mengajak saksi sade untuk mengambil barang di rumah saksi endah",
+      "line": 147,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 151,
+      "id": "p147"
+    },
+    {
+      "text": "menimbang bahwa setelah dinding rumah tersebut berhasil dirobek lalu terdakwa masuk ke dalam rumah melalui dinding yang telah dirobek sedangkan saksi sade mengawasi keadaan sekitarnya dan menunggu di luar rumah",
+      "line": 148,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 210,
+      "id": "p148"
+    },
+    {
+      "text": "menimbang bahwa dari uraian tersebut di atas maka unsur dilakukan oleh dua orang atau lebih dengan bersekutu telah terpenuhi",
+      "line": 149,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 124,
+      "id": "p149"
+    },
+    {
+      "text": "add",
+      "line": 150,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 3,
+      "id": "p150"
+    },
+    {
+      "text": "6 percobaan untuk melakukan kejahatan jika niat itu telah nyata dengan adanya permulaan pelaksanaan dan tidak selesainya perbuatan itu buka semata mata karena kehendaknya sendiri",
+      "line": 151,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 178,
+      "id": "p151"
+    },
+    {
+      "text": "menimbang bahwa pada saat terdakwa masuk ke dalam rumah dan hendak mengambil barang saksi endah terbangun dan memergoki terdakwa lalu terdakwa langsung memukul saksi endah dengan menggunakan punggung golok di sisi bagian tumpulnya lalu terdakwa mencekik leher saksi endah",
+      "line": 152,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 271,
+      "id": "p152"
+    },
+    {
+      "text": "menimbang bahwa kemudian datanglah saksi siti hadidah dan langsung berteriak minta tolong dan mendengar itu lalu terdakwa langsung mengayunkan golok ke arah kepala saksi siti hadidah tetapi kemudian golok tersebutlangsung di tangkap oleh saksi dengan menggunakan kedua tangan saksi endah",
+      "line": 153,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 287,
+      "id": "p153"
+    },
+    {
+      "text": "menimbang bahwa setelah itu terdakwa langsung kabur melarikan diri melalui pintu dapur rumah saksi endah tanpa berhasil mengambil satu barangpun di dalam rumah tersebut",
+      "line": 154,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 168,
+      "id": "p154"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian tersebut di atas maka unsur percobaan untuk melakukan kejahatan jika niat itu telah nyata dengan adanya permulaan pelaksanaan dan tidak selesainya perbuatan itu buka semata mata karena kehendaknya sendiri telah terpenuhi",
+      "line": 155,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 255,
+      "id": "p155"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa terdakwa mendakwa terdakwa dengan dakwaan tunggal yaitu pasal 365 ayat 2 ke 1 dan ke 2 kuhp jo pasal 53 ayat 1 kuhp dengan unsur unsur sebagai berikut",
+      "line": 117,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 166,
+      "id": "c117"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 118,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c118"
+    },
+    {
+      "text": "2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 119,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "c119"
+    },
+    {
+      "text": "3 didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 120,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 291,
+      "id": "c120"
+    },
+    {
+      "text": "4 dilakukan diwaktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang berjalan",
+      "line": 121,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 154,
+      "id": "c121"
+    },
+    {
+      "text": "5 dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 122,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "c122"
+    },
+    {
+      "text": "6 percobaan untuk melakukan kejahatan jika niat itu telah nyata dengan adanya permulaan pelaksanaan dan tidak selesainya perbuatan itu buka semata mata karena kehendaknya sendiri",
+      "line": 123,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 178,
+      "id": "c123"
+    },
+    {
+      "text": "menimbang bahwa majelis hakim akan menguraikan unsur unsur dalam pasal tersebut dan akan dihubungkan dengan fakta hukum yang terungkap di persidangan di bawah ini untuk membuktikan apakah terdakwa terbukti melakukan tindak pidana sebagaimana dakwaan alternatif kesatu penuntut umum tersebut",
+      "line": 124,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 290,
+      "id": "c124"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat (2) ke-1 dan ke-2 KUHP jo Pasal 53 ayat (1) KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 117,
+        "start_column": 0,
+        "end_line": 155,
+        "end_column": 255
+      },
+      "passage_ids": [
+        "p125",
+        "p126",
+        "p127",
+        "p128",
+        "p129",
+        "p130",
+        "p131",
+        "p132",
+        "p133",
+        "p134",
+        "p135",
+        "p136",
+        "p137",
+        "p138",
+        "p139",
+        "p140",
+        "p141",
+        "p142",
+        "p143",
+        "p144",
+        "p145_1",
+        "p145_2",
+        "p146",
+        "p147",
+        "p148",
+        "p149",
+        "p150",
+        "p151",
+        "p152",
+        "p153",
+        "p154",
+        "p155"
+      ],
+      "context_ids": [
+        "c117",
+        "c118",
+        "c119",
+        "c120",
+        "c121",
+        "c122",
+        "c123",
+        "c124"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barang siapa",
+          "source_span": {
+            "start_line": 125,
+            "start_column": 0,
+            "end_line": 128,
+            "end_column": 123
+          },
+          "passage_ids": [
+            "p125",
+            "p126",
+            "p127",
+            "p128"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 129,
+            "start_column": 0,
+            "end_line": 134,
+            "end_column": 174
+          },
+          "passage_ids": [
+            "p129",
+            "p130",
+            "p131",
+            "p132",
+            "p133",
+            "p134"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 didahului, disertai atau diikuti dengan kekerasan atau ancaman kekerasan",
+          "source_span": {
+            "start_line": 135,
+            "start_column": 0,
+            "end_line": 140,
+            "end_column": 240
+          },
+          "passage_ids": [
+            "p135",
+            "p136",
+            "p137",
+            "p138",
+            "p139",
+            "p140"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 dilakukan di waktu malam dalam sebuah rumah atau pekarangan tertutup",
+          "source_span": {
+            "start_line": 141,
+            "start_column": 0,
+            "end_line": 145,
+            "end_column": 243
+          },
+          "passage_ids": [
+            "p141",
+            "p142",
+            "p143",
+            "p144",
+            "p145_1"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 145,
+            "start_column": 243,
+            "end_line": 149,
+            "end_column": 124
+          },
+          "passage_ids": [
+            "p145_2",
+            "p146",
+            "p147",
+            "p148",
+            "p149"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6 percobaan untuk melakukan kejahatan",
+          "source_span": {
+            "start_line": 150,
+            "start_column": 0,
+            "end_line": 155,
+            "end_column": 255
+          },
+          "passage_ids": [
+            "p150",
+            "p151",
+            "p152",
+            "p153",
+            "p154",
+            "p155"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 117,
+    "end_line": 155,
+    "source_span": {
+      "start_line": 117,
+      "start_column": 0,
+      "end_line": 155,
+      "end_column": 255
+    },
+    "notes": [
+      "Source labels the charge as dakwaan tunggal at line 117, but calls it dakwaan alternatif kesatu at line 124 and dakwaan kesatu at line 156; those inconsistencies are preserved."
+    ]
+  }
+}

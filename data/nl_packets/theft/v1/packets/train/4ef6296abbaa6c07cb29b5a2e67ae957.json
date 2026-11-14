@@ -1,0 +1,354 @@
+{
+  "packet_id": "4ef6296abbaa6c07cb29b5a2e67ae957",
+  "case_id": "4ef6296abbaa6c07cb29b5a2e67ae957",
+  "case_label": "4ef6296abbaa6c07cb29b5a2e67ae957.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/4ef6296abbaa6c07cb29b5a2e67ae957.xml",
+    "sha256": "fe316c0e551015074ad5482895155a7185c3fd632b5b7761db35c1ed75d96b8f",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 210,
+      "section": "riwayat_dakwaan",
+      "column_start": 230,
+      "column_end": 253,
+      "id": "p210"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah subyek yang melakukan tindak pidana",
+      "line": 211,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "p211"
+    },
+    {
+      "text": "bahwa dengan diajukannya anak andri budi santoso ke persidangan sebagai orang yang didakwa melakukan tidak pidana",
+      "line": 212,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 113,
+      "id": "p212"
+    },
+    {
+      "text": "bahwa dari keterangan para saksi dan anak andri budi santoso benar anak andri budi santoso pelakunya",
+      "line": 213,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 100,
+      "id": "p213"
+    },
+    {
+      "text": "bahwa identitas yang diberikan anak andri budi santoso di persidangan telah sama dengan surat dakwaan",
+      "line": 214,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 101,
+      "id": "p214"
+    },
+    {
+      "text": "bahwa selama persidangan tidak diketemukan alasan pemaaf maupun pembenar",
+      "line": 215,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 72,
+      "id": "p215"
+    },
+    {
+      "text": "menimbang bahwa dari uraian tersebut unsur 1 terpenuhi",
+      "line": 216,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "p216_1"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang",
+      "line": 216,
+      "section": "riwayat_dakwaan",
+      "column_start": 55,
+      "column_end": 90,
+      "id": "p216_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud mengambil yaitu memindahkan penguasaan barang dari tangan pemilik ke tangan anak sedangkan barang adalah sesuatu yang mempunyai nilai ekonomis",
+      "line": 217,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 172,
+      "id": "p217"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta yang terungkap di persidangan pada hari senin 26 desember 2016 sekitar pukul 5 30 wib di jalan ronggowarsito saksi suwarni yang waktu itu mengendarai sepeda motor sambil mencangklong tas di badannya hendak ke pasar gede dipepet dari arah kanan sepeda motor yang dikendarai saksi galang mandala putra yang berboncengan dengan anak andri budi santoso setelah dekat dengan saksi suwarsini anak andri budi santoso menarik tas yang dicangklong saksi suwarsini tetapi tidak berhasil kemudian dengan menggunakan tangan sebelah kiri saksi galang mandala putra menarik tas yang dicangklong saksi suwarni hingga tas tersebut putus dan saksi suwarni terjatuh setelah mendapatkan tas tersebut saksi galang mandala putra memberikan tas pada anak andri budi santoso pada saat di tengah perjalanan anak andri budi santoso mengambil sebagian isi dompet sejumlah rp 6 000 000 enam juta rupiah sisanya dikembalikan kepada saksi galang mandala putra sesampai di rumah saksi galang mandala putra tas dibuka oleh saksi galang mandala putra anak andri budi santoso diberi uang sejumlah rp 200 000 dua ratus ribu rupiah dan hp merk samsung dijual laku rp 60 000 enam puluh ribu rupiah sedangkan saksi galang mandala putra mendapatkan rp 300 000 tiga ratus ribu rupiah",
+      "line": 218,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 1277,
+      "id": "p218"
+    },
+    {
+      "text": "menimbang bahwa dari uraian tersebut unsur 2 terpenuhi",
+      "line": 219,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "p219"
+    },
+    {
+      "text": "ad 3 unsur yang sebagian atau seluruhnya milik orang lain",
+      "line": 220,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p220"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta yang terungkap di persidangan sebuah tas berisi sebuah dompet berisi uang sebesar rp 6 500 000 enam juta lima ratus ribu rupiah sebuah hp merk samsung ktp sim c masing masing atas nama suwarsini yang diambil oleh anak andri budi santoso dan saksi galang mandala putra adalah keseluruhan milik saksi suwarsini",
+      "line": 221,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 341,
+      "id": "p221"
+    },
+    {
+      "text": "menimbang bahwa dari uraian tersebut unsur 3 terpenuhi",
+      "line": 222,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "p222_1"
+    },
+    {
+      "text": "ad 4 unsur dengan maksud akan memiliki barang tersebut dengan melawan hukum",
+      "line": 222,
+      "section": "riwayat_dakwaan",
+      "column_start": 55,
+      "column_end": 130,
+      "id": "p222_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan melawan hukum adalah bertentangan dengan hukum",
+      "line": 223,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 83,
+      "id": "p223"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta yang terungkap di persidangan pada hari senin tanggal 26 desember 2016 sekitar pukul 05 30 wib di jalan ronggowarsito sewaktu saksi suwarsini hendak berbelanja di pasar gede dengan mengendarai sepeda motor anak andri budi santosa alias kombo dan saksi galang mandala putra yang sebelumnya bersepakat untuk melakukan penjambretan sewaktu melihat saksi suwarsini memepet sepeda motor saksi suwarsini dari sebelah kanan setelah dekat anak andri budi santosa alias kobo menarik tas yang dicangklongkan pada badan saksi suwarsini akan tetapi tidak berhasil karena tidak berhasil saksi galang mandala putra menarik tas saksi hingga talinya putus saksi suwarsini terjatuh setelah berhasil mendapatkan tas tersebut tas diberikan kepada anak andri budi santosa alias kobo di tengah perjalanan menuju rumah saksi galang mandala putra anak andri budi santosa alias kobo mengambil sebagian isi dompet sejumlah rp 6 000 000 enam juta rupiah setelah sampai di rumah saksi galang mandala putra tas dibuka anak andri budi santosa diberi rp 200 000 dua ratus ribu rupiah dan sebuah hp merk samsung sedangkan saksi galang mandala putra mendapatkan rp 300 000 tiga ratus ribu rupiah",
+      "line": 224,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 1196,
+      "id": "p224"
+    },
+    {
+      "text": "menimbang bahwa dari uraian tersebut unsur 4 terpenuhi",
+      "line": 225,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "p225_1"
+    },
+    {
+      "text": "ad 5 unsur dilakukan oleh 2 dua orang atau lebih secara bersama sama",
+      "line": 225,
+      "section": "riwayat_dakwaan",
+      "column_start": 55,
+      "column_end": 123,
+      "id": "p225_2"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta yang terungkap di persidangan anak andri budi santosa bertemu dengan saksi galang mandala putra di warnet setelah itu mereka berputar putar dengan menggunakan sepeda motor yamaha mio milik anak andri budi santosa alias kobo dengan posisi saksi galang mandala putra di depan anak andri budi santosa membonceng",
+      "line": 226,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 341,
+      "id": "p226"
+    },
+    {
+      "text": "sebelumnya anak andri budi santosa alias kobo bertanya pada saksi galang mandala putra apakah berani untuk menjambret yang dijawab oleh saksi galang mandala putra berani setelah ada sasaran yaitu sewaktu saksi suwarsini melintas saksi galang mandala putra memepet dari arah kanan sepeda motor yang dinaiki saksi suwarsini setelah dekat anak andri budi santoso alias kobo menarik tas yang diselempangkan di badan saksi suwarsini akan tetapi tidak berhasil karena tidak berhasil saksi galang mandala putra kemudian menarik tas saksi suwarsini tersebut sehingga tas putus tas diberikan kepada anak andri budi santosa di tengah perjalanan anak andri budi santosa mengambil sebagian isi dompet sejumlah rp 6 000 000 enam juta rupiah oleh anak andri budi santosa tas dikembalikan kepada saksi galang budi santosa oleh saksi galang mandala putra anak andri budi santoso diberi rp 200 000 dua ratus ribu rupiah dan hp merk samsung hp dijual laku rp 60 000 enam puluh ribu rupiah saksi galang mandala putra mendapatkan rp 300 000 tiga ratus ribu rupiah",
+      "line": 227,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 1043,
+      "id": "p227"
+    },
+    {
+      "text": "menimbang bahwa dari uraian uraian tersebut unsur 5 terpenuhi",
+      "line": 228,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "p228"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa apakah dari fakta fakta hukum yang terungkap di persidangan perbuatan anak memenuhi rumusan pasal yang didakwakan kepadanya",
+      "line": 206,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 139,
+      "id": "c206"
+    },
+    {
+      "text": "menimbang bahwa surat dakwaan penuntut umum di susun tunggal yaitu melanggar pasal 363 ayat 1 ke 4 kuhp yang unsur unsurnya",
+      "line": 209,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 123,
+      "id": "c209"
+    },
+    {
+      "text": "1 unsur barang siapa 2 unsur mengambil sesuatu barang 3 unsur yang sebagian atau seluruhnya milik orang lain 4 unsur dengan maksud akan dimiliki secara melawan hukum 5 unsur dilakukan oleh dua orang atau lebih secara bersama sama",
+      "line": 210,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 229,
+      "id": "c210"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-4 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 209,
+        "start_column": 0,
+        "end_line": 228,
+        "end_column": 61
+      },
+      "passage_ids": [
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216_1",
+        "p216_2",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222_1",
+        "p222_2",
+        "p223",
+        "p224",
+        "p225_1",
+        "p225_2",
+        "p226",
+        "p227",
+        "p228"
+      ],
+      "context_ids": [
+        "c209",
+        "c210"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 210,
+            "start_column": 230,
+            "end_line": 216,
+            "end_column": 55
+          },
+          "passage_ids": [
+            "p210",
+            "p211",
+            "p212",
+            "p213",
+            "p214",
+            "p215",
+            "p216_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 216,
+            "start_column": 55,
+            "end_line": 219,
+            "end_column": 54
+          },
+          "passage_ids": [
+            "p216_2",
+            "p217",
+            "p218",
+            "p219"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur yang sebagian atau seluruhnya milik orang lain",
+          "source_span": {
+            "start_line": 220,
+            "start_column": 0,
+            "end_line": 222,
+            "end_column": 55
+          },
+          "passage_ids": [
+            "p220",
+            "p221",
+            "p222_1"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur dengan maksud akan memiliki barang tersebut dengan melawan hukum",
+          "source_span": {
+            "start_line": 222,
+            "start_column": 55,
+            "end_line": 225,
+            "end_column": 55
+          },
+          "passage_ids": [
+            "p222_2",
+            "p223",
+            "p224",
+            "p225_1"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur dilakukan oleh 2 dua orang atau lebih secara bersama sama",
+          "source_span": {
+            "start_line": 225,
+            "start_column": 55,
+            "end_line": 228,
+            "end_column": 61
+          },
+          "passage_ids": [
+            "p225_2",
+            "p226",
+            "p227",
+            "p228"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 206,
+    "end_line": 228,
+    "source_span": {
+      "start_line": 206,
+      "start_column": 0,
+      "end_line": 228,
+      "end_column": 61
+    },
+    "notes": []
+  }
+}

@@ -1,0 +1,379 @@
+{
+  "packet_id": "5a92e0b295df8ca36e91ca371ebcc0a4",
+  "case_id": "5a92e0b295df8ca36e91ca371ebcc0a4",
+  "case_label": "5a92e0b295df8ca36e91ca371ebcc0a4.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/5a92e0b295df8ca36e91ca371ebcc0a4.xml",
+    "sha256": "e427f137ff2dcf047aece3df6cd47e1bae22c760149f025b193e7ad76a02ce6f",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "pasal 65 kuhp berbunyi dalam hal perbarengan beberapa perbuatan yang harus dipandang sebagai perbuatan yang berdiri sendiri sehingga merupakan beberapa kejahatan yang diancam dengan pidana pokok yang sejenis maka dijatuhkan hanya satu pidana",
+      "line": 210,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 241,
+      "id": "p210"
+    },
+    {
+      "text": "ad 1 barangsiapa",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 16,
+      "id": "p212"
+    },
+    {
+      "text": "menimbang bahwa unsur barangsiapa dalam hal ini mengandung pengertian setiap orang sebagai subyek yang didakwa melakukan tindak pidana",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 134,
+      "id": "p213"
+    },
+    {
+      "text": "menimbang bahwa penuntut umum dalam perkara ini mengajukan orang sebagai subyek yang didakwa melakukan tindak pidana yaitu i sugiman bin mino ii pityadi alias pak reza bin jumadin iii misnadin alias pak iwan bin suhri iv heri wijayanto bin nisam dengan identitas yang jelas dan lengkap",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 285,
+      "id": "p214"
+    },
+    {
+      "text": "menimbang bahwa sepanjang mengenai identitas para terdakwa berdasarkan atas bukti keterangan saksi saksi surat surat keterangan terdakwa maka menurut majelis hakim identitas para terdakwa telah sesuai dengan yang tertera dalam surat dakwaan sehingga terbukti para terdakwa tersebut diatas lah yang didakwa oleh penuntut umum bukan orang yang lain maka dengan demikian unsur barangsiapa telah terpenuhi",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 401,
+      "id": "p215"
+    },
+    {
+      "text": "ad 2 mengambil barang sesuatu",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 29,
+      "id": "p216"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum di atas telah terbukti para terdakwa mengambil barang sesuatu berupa dua mesin pompa air merek kubota dengan demikian unsur mengambil barang sesuatu telah terpenuhi",
+      "line": 217,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 210,
+      "id": "p217"
+    },
+    {
+      "text": "ad 3 yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "p218"
+    },
+    {
+      "text": "menimbang bahwa dua mesin pompa air merek kubota tersebut adalah milik himpunan petani pengguna air hippa panji makmur dan hippa tirto mulyo dengan demikian unsur yang seluruhnya kepunyaan orang lain telah terpenuhi",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 215,
+      "id": "p219"
+    },
+    {
+      "text": "ad 4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "p220"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana fakta fakta hukum yang telah diuraikan di atas telah jelas perbuatan para terdakwa mengambil dua mesin pompa air milik hippa panji makmur dan hippa tirto mulyo lalu menjualnya kepada sanatun seharga _unk_ 500 000 00 tiga belas juta lima ratus ribu rupiah dilakukan dengan tujuan memilikinya tanpa didasari suatu alas hak dengan demikian unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 436,
+      "id": "p221"
+    },
+    {
+      "text": "ad 6 dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p222"
+    },
+    {
+      "text": "menimbang bahwa di persidangan terungkap fakta hukum bahwa terdakwa sugiman dan pityadi adalah orang yang memiliki ide untuk mengambil mesin pompa air di wilayah desa panji kidul dan desa klampokan terdakwa misnadin mencongkel gembok pintu tempat penyimpanan mesin lalu terdakwa pityadi masuk dan membuka baut dan mur mesin kemudian terdakwa sugiman pityadi dan misnadin membawa mesin tersebut bersama sama menuju mobil sewaan sugiman yang dikendarai oleh terdakwa heri",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 469,
+      "id": "p223"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum tersebut di atas membuktikan bahwa para terdakwa telah merencanakan perbuatannya dengan dan berbagi tugas sedemikian rupa agar tujuan mereka tercapai dengan demikian unsur dilakukan oleh dua orang atau lebih dengan bersekutu telah terpenuhi",
+      "line": 224,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 273,
+      "id": "p224"
+    },
+    {
+      "text": "ad 7 yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 221,
+      "id": "p225"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana telah diuraikan dalam pertimbangan unsur sebelumnya untuk sampai pada mesin pompa yang akan diambil para terdakwa merusak kunci gembok pintu tempat penyimpanan mesin dengan demikian unsur untuk sampai pada barang yang diambil dilakukan dengan merusak telah terpenuhi",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 294,
+      "id": "p226"
+    },
+    {
+      "text": "menimbang bahwa mengenai pasal 65 kuhp di persidangan di peroleh fakta bahwa para terdakwa melakukan perbuatan mengambli mesin pompa air milik hippa panji makmur dan hippa tirto mulyo di bulan yang sama yakni bulan april 2017 namun di hari yang berbeda",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 252,
+      "id": "p227"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian para terdakwa telah melakukan beberapa kejahatan yang berdiri sendiri yang diancam dengan pidana pokok sejenis karenanya akan dijatuhi satu pidana",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 178,
+      "id": "p228"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas para terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 202,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "c202"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal 363 ayat 1 ke 4 dan ke 5 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 203,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 184,
+      "id": "c203"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 204,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c204"
+    },
+    {
+      "text": "2 mengambil barang sesuatu",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "c205"
+    },
+    {
+      "text": "3 yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 206,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "c206"
+    },
+    {
+      "text": "4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 207,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c207"
+    },
+    {
+      "text": "5 dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 208,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "c208"
+    },
+    {
+      "text": "6 yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 209,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "c209"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 211,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c211"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-4 dan ke-5 KUHP jo. Pasal 65 ayat (1) KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 203,
+        "start_column": 0,
+        "end_line": 228,
+        "end_column": 178
+      },
+      "passage_ids": [
+        "p210",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228"
+      ],
+      "context_ids": [
+        "c203",
+        "c204",
+        "c205",
+        "c206",
+        "c207",
+        "c208",
+        "c209",
+        "c211"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barangsiapa",
+          "source_span": {
+            "start_line": 212,
+            "start_column": 0,
+            "end_line": 215,
+            "end_column": 401
+          },
+          "passage_ids": [
+            "p212",
+            "p213",
+            "p214",
+            "p215"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil barang sesuatu",
+          "source_span": {
+            "start_line": 216,
+            "start_column": 0,
+            "end_line": 217,
+            "end_column": 210
+          },
+          "passage_ids": [
+            "p216",
+            "p217"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 218,
+            "start_column": 0,
+            "end_line": 219,
+            "end_column": 215
+          },
+          "passage_ids": [
+            "p218",
+            "p219"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 220,
+            "start_column": 0,
+            "end_line": 221,
+            "end_column": 436
+          },
+          "passage_ids": [
+            "p220",
+            "p221"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 6 dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 222,
+            "start_column": 0,
+            "end_line": 224,
+            "end_column": 273
+          },
+          "passage_ids": [
+            "p222",
+            "p223",
+            "p224"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 7 yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 225,
+            "start_column": 0,
+            "end_line": 226,
+            "end_column": 294
+          },
+          "passage_ids": [
+            "p225",
+            "p226"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 202,
+    "end_line": 228,
+    "source_span": {
+      "start_line": 202,
+      "start_column": 0,
+      "end_line": 228,
+      "end_column": 178
+    },
+    "notes": [
+      "Element numbering in the inventory and discussions is inconsistent: the court discusses Ad 1–4, then labels the joint-action discussion Ad 6 and the breaking-entry discussion Ad 7; no Ad 5 discussion appears. Source labels and sequence are preserved."
+    ]
+  }
+}

@@ -1,0 +1,951 @@
+{
+  "packet_id": "ebd547c190bad75d4b9936ae7afbb387",
+  "case_id": "ebd547c190bad75d4b9936ae7afbb387",
+  "case_label": "ebd547c190bad75d4b9936ae7afbb387.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/ebd547c190bad75d4b9936ae7afbb387.xml",
+    "sha256": "d01e73b3cf1d9e83f719ed6202bb2437a7995dfb1d7428228fef934926d08712",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "tentang unsur pencurian",
+      "line": 148,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p148"
+    },
+    {
+      "text": "menimbang bahwa pasal 363 kitab undang undang hukum pidana merupakan pemberatan dari tindak pidana pencurian sebagaimana yang dimaksud dalam pasal 362 kitab undang undang hukum pidana oleh karena itu dengan menggunakan interprestasi sistematik maka unsur pencurian dalam pasal 363 kitab undang undang hukum pidana haruslah diartikan sebagai suatu tindakan terlarang seperti dimaksud dalam pasal 362 kitab undang undang hukum pidana oleh karena itu haruslah dibuktikan unsur unsur yang terdapat dalam pasal 362 kitab undang undang hukum pidana yaitu",
+      "line": 149,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 548,
+      "id": "p149"
+    },
+    {
+      "text": "barang siapa",
+      "line": 150,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 12,
+      "id": "p150"
+    },
+    {
+      "text": "mengambil barang",
+      "line": 151,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 16,
+      "id": "p151"
+    },
+    {
+      "text": "yang seluruhnya atau sebagian termasuk kepunyaan orang lain",
+      "line": 152,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "p152"
+    },
+    {
+      "text": "dengan maksud akan memiliki barang itu dengan melawan hukum",
+      "line": 153,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "p153"
+    },
+    {
+      "text": "menimbang bahwa majelis hakim selanjutnya akan menguraikan dan membuktikan unsur unsur tersebut diatas sebagai berikut",
+      "line": 154,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 118,
+      "id": "p154"
+    },
+    {
+      "text": "tentang sub unsur barangsiapa",
+      "line": 155,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 29,
+      "id": "p155"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barangsiapa adalah orang sebagai subyek hukum yang didakwa melakukan tindak pidana dan diajukan sebagai terdawa maka pelakunya tidaklah memerlukan suatu kriteria tertentu siapa saja dapat melakukannya dan kepadanya dapat dipertanggungjawabkan atas tindak pidana yang dilakukannya",
+      "line": 156,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 309,
+      "id": "p156"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara ini telah diajukan oleh penuntut umum seorang terdakwa yaitu edi al p nasabah sita yang dalam persidangan identitas terdakwa tersebut telah dibenarkan oleh terdakwa dan saksi saksi sehingga tidak terjadi error in persona dan menurut pengamatan majelis hakim terdakwa tersebut dalam keadaan sehat jasmani dan rohani sehingga kepadanya dapat dibebani tanggung jawab atas perbuatannya",
+      "line": 157,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 411,
+      "id": "p157"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur barangsiapa telah terbukti secara sah dan meyakinkan serta terpenuhi dalam diri terdakwa",
+      "line": 158,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 126,
+      "id": "p158"
+    },
+    {
+      "text": "tentang sub unsur mengambil sesuatu barang",
+      "line": 160,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 42,
+      "id": "p160"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah memindahkan penguasaan nyata terhadap suatu barang ke dalam penguasaan nyata diri sendiri dari penguasaan orang lain s r sianturi tindak pidana di kitab undang undang hukum pidana berikut uraiannya alumni ahm pthm jakarta 1983 hlm",
+      "line": 161,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 284,
+      "id": "p161"
+    },
+    {
+      "text": "591",
+      "line": 162,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 3,
+      "id": "p162"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang adalah segala sesuatu yang berharga bagi korban harga dalam hal ini tidak selalu bersifat ekonomis wirjono prodjodikoro prof dr tindak tindak pidana tertentu di indonesia pt refika aditama bandung 2003 hlm",
+      "line": 163,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 249,
+      "id": "p163"
+    },
+    {
+      "text": "16 harga disini dilihat dari sudut pandang korban jadi walaupun orang lain menganggap barang tersebut tidak berharga namun apabila menurut korban berharga maka kriteria barang sudah terpenuhi",
+      "line": 164,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "p164"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah memindahkan penguasaan nyata terhadap suatu barang ke dalam penguasaan nyata diri sendiri dari penguasaan orang lain s r sianturi tindak pidana di kitab undang undang hukum pidana berikut uraiannya alumni ahm pthm menimbang bahwa yang dimaksud dengan barang adalah segala sesuatu yang berharga bagi korban harga dalam hal ini tidak selalu bersifat ekonomis wirjono prodjodikoro prof dr tindak tindak pidana tertentu di indonesia pt refika aditama bandung 2003 hlm",
+      "line": 165,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 517,
+      "id": "p165"
+    },
+    {
+      "text": "16 harga disini dilihat dari sudut pandang korban jadi walaupun orang lain menganggap barang tersebut tidak berharga namun apabila menurut korban berharga maka kriteria barang sudah terpenuhi",
+      "line": 166,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "p166"
+    },
+    {
+      "text": "menimbang bahwa penuntut umum dalam tuntutannya mendalilkan unsur delik ini telah terpenuhi dengan argumentasi keterangan terdakwa dalam berita acara penyidikan keterangan saksi onim dan saksi abdus salam als p aisyah di persidangan serta keterangan saksi helmiatin nisak saksi wahyu kuncoro dan saksi rianto teguh s di persidangan yang merupakan penyidik yang melakukan proses verbal terhadap terdakwa yang saling bersesuaian satu sama lain telah terungkap",
+      "line": 167,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 457,
+      "id": "p167"
+    },
+    {
+      "text": "terdakwa ikut serta mengambil kabel feeder milik pt xl axiata di desa dulang kecamatan torjun kabupaten sampang",
+      "line": 168,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 111,
+      "id": "p168"
+    },
+    {
+      "text": "menimbang bahwa terdakwa membantah dalil dalil penuntut umum tersebut dengan argumen sebagai berikut",
+      "line": 169,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 100,
+      "id": "p169"
+    },
+    {
+      "text": "bahwa bap berita acara pemeriksaan yang dibuat oleh penyidik pembantu pada kantor polsek torjun tersebut karena antara terdakwa saksi abdus salam als p aisyah dan saksi onim telah terjadi kesepakatan bahwa perbuatan mengambil kabel feeder xl axiata di desa dulang kecamatan torjun kabupaten sampang dilakukan oleh terdakwa saksi abdus salam als p aisyah dan saksi onim",
+      "line": 170,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 368,
+      "id": "p170"
+    },
+    {
+      "text": "bahwa terdakwa saksi abdus salam als p aisyah dan saksi onim melakukan kesepakatan tersebut dengan alasan untuk mempercepat proses pemeriksaan di polsek torjun",
+      "line": 171,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 159,
+      "id": "p171"
+    },
+    {
+      "text": "menimbang bahwa terhadap argumentasi argumentasi baik dari penuntut umum maupun terdakwa yang bertentangan satu sama lain tersebut maka majelis hakim akan mempertimbangkan sebagai berikut",
+      "line": 172,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 187,
+      "id": "p172"
+    },
+    {
+      "text": "menimbang bahwa terdakwa saksi onim dan saksi abdus salam als p asiyah di persidangan menerangkan bahwa terdakwa tidak terlibat sama sekali dengan mengambil kabel feeder xl axiata di desa dulang kecamatan torjun kabupaten sampang",
+      "line": 173,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 229,
+      "id": "p173"
+    },
+    {
+      "text": "menimbang bahwa terhadap keterangan terdakwa saksi onim dan saksi abdus salam als p aisyah di persidangan tersebut maka majelis hakim akan mempertimbangkan sebagai berikut",
+      "line": 174,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 171,
+      "id": "p174"
+    },
+    {
+      "text": "mneimbang bahwa keterangan terdakwa di persidangan tersebut ternyata berbeda dengan keterangannya di berita acara penyidikan di mana dalam berita acara penyidikan tersebut terdakwa menerangkan",
+      "line": 175,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 192,
+      "id": "p175"
+    },
+    {
+      "text": "bahwa pada hari rabu tanggal 4 maret 2015 sekira pukul 23 00 wib terdakwa saksi onim saksi abdus salam als p aisyah dan karwek dengan mengendarai mobil xenia yang dikemudikan oleh saksi abdus salam als p aisyah menuju tower xl axiata di desa dulang kecamatan torjun kabupaten sampang",
+      "line": 176,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 283,
+      "id": "p176"
+    },
+    {
+      "text": "bahwa sesampainya di lokasi tower kemudian terdakwa saksi dan karwek turun dari mobil sedangkan saksi abdus salam als p aisyah pergi menjauh karena saksi abdus salam als p aisyah mendapat tugas mengantarkan dan menjemput saksi dan karwek",
+      "line": 177,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 237,
+      "id": "p177"
+    },
+    {
+      "text": "bahwa kemudian terdakwa saksi onim dan karwek masuk ke dalam lokasi tower xl axiata dengan cara karwek merusak kawat pagar yang mengelilingi tower xl axiata dengan memotong kawat tersebut hingga terputus sehingga terdakwa saksi onim dan karwek dapat masuk ke dalam lokasi tower tersebut kemudian karwek naik ke atas tower membuka mur yang mengaitkan kabel feeder ke tower dan memotong kabel feeder tersebut agar mudah terlepas dari towernya setelah kabel feeder terlepas dari tower kemudian saksi menarik kabel feeder tersebut kemudian terdakwa menari kabel feeder tersebut menjauh dari lokasi tower dan memotong motong kabel tersebut",
+      "line": 178,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 634,
+      "id": "p178"
+    },
+    {
+      "text": "bahwa kemudian karwek menelpon saksi abdus salam als p aisyah dan menjual kabel feeder tersebut ke rumah orang tua munip di desa gulbung kecamatan pangarengan kabupaten sampang dan setelah dilakukan penimbangan berat kebel feeder tersebut 45 kg dengan harga rp 45 000 per kgnya sehingga hasil yang didapat dari menjual kabel feeder tersebut sejumlah rp 2 025 000 dua juta dua puluh lima ribu rupiah yang ditransfer ke rekening tabungan milik saksi abdus",
+      "line": 179,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 453,
+      "id": "p179"
+    },
+    {
+      "text": "menimbang bahwa begitu pula dengan saksi onim ternyata keterangannya di persidangan tersebut berbeda dengan keterangannya di berita acara penyidikan dimana dalam berita acara penyidikan tersebut saksi onim menerangkan",
+      "line": 180,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 217,
+      "id": "p180"
+    },
+    {
+      "text": "bahwa pada hari rabu tanggal 4 maret 2015 sekira pukul 23 00 wib saksi terdakwa saksi abdus salam als p aisyah dan karwek dengan mengendarai mobil xenia yang dikemudikan oleh saksi abdus salam als p aisyah menuju tower xl axiata di desa dulang kecamatan torjun kabupaten sampang",
+      "line": 181,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 278,
+      "id": "p181"
+    },
+    {
+      "text": "bahwa sesampainya di lokasi tower kemudian saksi terdakwa dan karwek turun dari mobil sedangkan saksi abdus salam als p aisyah pergi menjauh karena saksi abdus salam als p aisyah mendapat tugas mengantarkan dan menjemput saksi terdakwa dan karwek",
+      "line": 182,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 246,
+      "id": "p182"
+    },
+    {
+      "text": "bahwa kemudian saksi terdakwa dan karwek masuk ke dalam lokasi tower xl axiata dengan cara merusak kawat pagar yang mengelilingi tower xl axiata dengan memotong kawat tersebut hingga terputus sehingga terdakwa saksi onim dan karwek dapat masuk ke dalam lokasi tower tersebut kemudian karwek naik ke atas tower membuka mur yang mengaitkan kabel feeder ke tower dan memotong kabel feeder tersebut agar mudah terlepas dari towernya setelah kabel feeder terlepas dari tower kemudian saksi menarik kabel feeder tersebut dan menggulung kabel tersebut kemudian terdakwa menari kabel feeder tersebut menjauh dari lokasi tower dan memotong motong kabel tersebut",
+      "line": 183,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 652,
+      "id": "p183"
+    },
+    {
+      "text": "bahwa kemudian terdakwa saksi abdus salam als p aisyah saksi onim menjual kabel feeder tersebut ke rumah orang tua munip di desa gulbung kecamatan pangarengan kabupaten sampang dan setelah dilakukan penimbangan berat kebel feeder tersebut 45 kg dengan harga rp 45 000 per kgnya sehingga hasil yang didapat dari menjual kabel feeder tersebut sejumlah rp 2 025 000 dua juta dua puluh lima ribu rupiah yang ditransfer ke rekening tabungan milik saksi abdus salam als p aisyah",
+      "line": 184,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 472,
+      "id": "p184"
+    },
+    {
+      "text": "menimbang bahwa akan tetapi di persidangan baik terdakwa maupun saksi onim dan saksi abdus salam al p asiyah telah mencabut keterangannya di berita acara penyidikan tersebut dengan alasan terdakwa saksi abdus salam als p aisyah dan saksi onim melakukan kesepakatan tersebut dengan alasan untuk mempercepat proses pemeriksaan di polsek torjun",
+      "line": 185,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 341,
+      "id": "p185"
+    },
+    {
+      "text": "menimbang bahwa atas keterangan yang berbeda beda tersebut majelis hakim akan mempertimbangkan sebagai berikut",
+      "line": 186,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 110,
+      "id": "p186"
+    },
+    {
+      "text": "menimbang bahwa di muka persidangan telah didengar keterangan saksi verbalisan yaitu saksi helmiatin nisak saksi wahyu kuncoro dan saksi rianto teguh s yang melakukan pemeriksaan saat terdakwa menjadi tersangka di tingkat penyidikan dan kedua saksi tersebut memberikan keterangan yang senada bila mereka melakukan pemeriksaan terhadap para terdakwa di tingkat penyidikan sudah sesuai prosedur yang berlaku dimana saat itu para terdakwa memberikan keterangan secara bebas dan tanpa ada paksaan maupun tekanan bahkan hasil pemeriksaan tersebut sesuai pemeriksaan telah dibacakan dan diberi kesempatan kepada kepada para terdakwa dan setelah kesempatan tersebut barulah para terdakwa menandatanganinya",
+      "line": 187,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 698,
+      "id": "p187"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi verbalisan tersebut maka majelis hakim berpendapat pencabutan keterangan terdakwa saksi tomi dan saksi abdus salam al p aisyah tidaklah beralasan karena tidak ada tekanan dan paksaan sebagaimana didal hilangnya sedangkan alibi terdakwa tanpa dikuatkan oleh bukti bukti lain selain itu apabila pihak penyidik ingin melakukan paksaan dan tekanan tersebut maka tidak mungkin penyidik sebelum melakukan pemeriksaan terhadap terdakwa saksi onim dan saksi abdus salam als p aisyah",
+      "line": 188,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 519,
+      "id": "p188"
+    },
+    {
+      "text": "menimbang bahwa oleh karena pencabutan berita acara penyidikan tidak beralasan maka berdasarkan yurisprudensi",
+      "line": 189,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 109,
+      "id": "p189"
+    },
+    {
+      "text": "tanggal 23 februari 1960 nomor 299 k kr 1959 yang menjelaskan pengakuan terdakwa di luar sidang yang kemudian di sidang pengadilan dicabut tanpa alasan yang berdasar merupakan petunjuk tentang kesalahan terdakwa",
+      "line": 190,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 211,
+      "id": "p190"
+    },
+    {
+      "text": "tanggal 25 februari 1960 nomor 225 k kr 1960 tanggal 25 juni 1961 tanggal 25 juni 1961 nomor 6 k kr 1961 dan tanggal 27 september 1961 nomor 5 k kr 1961 yang menegaskan pengakuan yang diberikan",
+      "line": 191,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 193,
+      "id": "p191"
+    },
+    {
+      "text": "menimbang bahwa majelis hakim berpendapat pencabutan keterangan terdakwa saksi onim dan saksi abdus salam als p aisyah di berita acara penyidikan tersebut tanpa alasan yang sah dan karenanya mutatis mutandis merupakan bukti petunjuk atas kesalahan terdakwa",
+      "line": 192,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 256,
+      "id": "p192"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan yurisprudensi mahkamah agung tanggal 20 september 1977 nomor 177 k kr 1965 ditegaskan",
+      "line": 193,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 113,
+      "id": "p193"
+    },
+    {
+      "text": "bahwa pengakuan pengakuan para terdakwa di muka polisi dan jaksa ditinjau dalam hubungannya satu sama lain dapat dipergunakan sebagai petunjuk untuk menetapkan kesalahan terdakwa",
+      "line": 194,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 178,
+      "id": "p194"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian keterangan saksi onim dan saksi abdus salam als p aisyah tersebut senada dan menguatkan keterangan terdakwa sebagaimana dalam berita acara penyidikan yang telah dipertimbangkan sebelumnya oleh karena itu dalam perkara ini telah terdapat dua alat bukti petunjuk sehingga minimal dua alat bukti telah terpenuhi untuk menyatakan terdakwa edi ikut serta dalam mengambil kabel feeder tower xl axiata di desa dulang kecamatan torjun kabupaten sampang",
+      "line": 195,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 476,
+      "id": "p195"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya keterangan para terdakwa di berita acara penyidikan serta saat dilakukan penangkapan terhadap mereka akan dipergunakan untuk penguraian uraian unsur unsur delik selanjutnya",
+      "line": 196,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 200,
+      "id": "p196"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur mengambil sesuatu barang telah terpenuhi",
+      "line": 197,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 78,
+      "id": "p197"
+    },
+    {
+      "text": "tentang sub unsur yang seluruhnya atau sebagian termasuk kepunyaan orang lain",
+      "line": 199,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "p199"
+    },
+    {
+      "text": "menimbang bahwa orang lain disini haruslah diartikan sebagai subyek hukum selain dari petindak sehingga orang lain disini bisa berupa orang maupun suatu badan hukum",
+      "line": 200,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 164,
+      "id": "p200"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan dihubungkan dengan keterangan terdakwa serta barang bukti kemudian didapat fakta fakta hukum yang terjadi seperti diuraikan diatas dan juga pengamatan majelis hakim selama jalannya persidangan ini maka majelis hakim berkesimpulan bahwa kabel feeder tower tersebut adalah milik pt huawei xl axiata yang diambil oleh terdakwa sebagaimana diuraikan dalam pembuktian sub unsur mengambil sesuatu barang",
+      "line": 201,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 452,
+      "id": "p201"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian sub unsur yang seluruhnya termasuk kepunyaan orang lain telah terbukti secara sah dan meyakinkan serta terpenuhi dalam perbuatan terdakwa",
+      "line": 202,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 169,
+      "id": "p202"
+    },
+    {
+      "text": "tentang sub unsur dengan maksud akan memiliki barang itu dengan melawan hukum",
+      "line": 204,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "p204"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan memiliki adalah perbuatan apa saja terhadap barang itu seperti halnya seorang pemilik s r sianturi op cit hlm",
+      "line": 205,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "p205"
+    },
+    {
+      "text": "597",
+      "line": 206,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 3,
+      "id": "p206"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan melawan hukum onrechtmatige daad adalah perbuatan yang bertentangan dengan hak subyektif seseorang het subjectief recht atau bertentangan dengan kewajiban hukum pelaku in strijd is met des daders rechts plicht atau bertentangan dengan kesusilaan tegen de goede zeden atau bertentangan dengan tujuan moral dan lalu lintas pergaulan masyarakat wat indruisch tegen de eischen van de moraal of het maatschappelijk verkeer",
+      "line": 207,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 454,
+      "id": "p207"
+    },
+    {
+      "text": "menimbang bahwa di berita acara penyidikan terdakwa menerangkan pada awalnya terdakwa diajak oleh saksi abdus salam als p aisyah untuk mengambil kabel feeder tower milik pt huawei xl axiata yang berada di daerah madura kemudian terdakwa bersama saksi abdus salam als p aisyah saksi onim dan karwek berangkat dari subang jawa barat dan mengontrak rumah di jalan teuku umar kelurahan gunung sekar kecamatan sampang kabupaten sampang",
+      "line": 208,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 430,
+      "id": "p208"
+    },
+    {
+      "text": "menimbang bahwa pada saat terdakwa mengambil kabel feeder tower pt huawei xl axiata di dusun dulang kecamatan torjun kabupaten sampang tersebut dilakukan tanpa sepengetahuan dan seizin dari pt huawei xl axiata sebagai pemilik sah dari kawat kabel tower xl axiata tersebut oleh karenanya perbuatan terdakwa tersebut tidak didasarkan atas suatu alas hak yang sah selain itu perbuatan terdakwa tersebut telah merugikan kepentingan hukum dari pt huawei xl axiata sebagai pemilik sah dari",
+      "line": 209,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 483,
+      "id": "p209"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian sub unsur dengan maksud akan memiliki barang itu dengan melawan hukum telah terpenuhi dalam perbuatan terdakwa",
+      "line": 210,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 142,
+      "id": "p210"
+    },
+    {
+      "text": "menimbang bahwa oleh karena sub unsur barangsiapa sub unsur mengambil sesuatu barang sub unsur yang seluruhnya termasuk kepunyaan orang lain dan sub unsur dengan maksud akan memiliki barang itu dengan melawan hukum yang ketiganya merupakan unsur yang membentuk kriteria pencurian telah terpenuhi maka dengan demikian unsur",
+      "line": 211,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 322,
+      "id": "p211"
+    },
+    {
+      "text": "pencurianpun telah terpenuhi dalam perbuatan terdakwa",
+      "line": 212,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 53,
+      "id": "p212"
+    },
+    {
+      "text": "tentang unsur delik dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 214,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p214"
+    },
+    {
+      "text": "menimbang bahwa untuk dapat terpenuhinya unsur dilakukan oleh dua orang bersama sama atau lebih ini maka haruslah dibuktikan bahwa tindakan tersebut dilakukan oleh lebih dari seorang pelaku dan pada saat tindakan itu dilakukan telah ada saling pengertian di antara para pelaku dan kemudian terjadi kerjasama diantara mereka",
+      "line": 215,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 323,
+      "id": "p215"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana telah diuraikan dan dipertimbangkan dalam pembuktian unsur pencurian diatas maka pencurian terhadap kawat kabel tower xl milik pt huawai xl axiata di lakukan oleh terdakwa bersama sama dengan saksi abdus salam al p aisyah saksi onim dan karwek secara bersama sama dimana sebelum melakukan pencurian tersebut terdakwa saksi abdus salam als p aisyah saksi onim dan karwek keluar dari rumah kontrakan dengan mengendarai mobil xenia yang dikemudikan oleh karwek menuju tower yang terletak di dusun dulang kecamatan torjun kabupaten sampang kemudian terdakwa karwek dan saksi onim turun dari mobil sedangkan saksi abdus salam mendapat tugas mengantarkan dan menjemput terdakwa dan teman teman kemudian karwek terdakwa dan saksi onim masuk ke dalam lokasi tower xl axiata dengan cara merusak kawat pagar yang mengelilingi tower xl axiata dengan memotong kawat tersebut hingga terputus sehingga terdakwa saksi onim dan karwek dapat masuk ke dalam lokasi tower tersebut kemudian karwek naik ke atas tower membuka mur yang mengaitkan kabel feeder ke tower dan memotong kabel feeder tersebut agar mudah terlepas dari towernya setelah kabel feeder terlepas dari tower kemudian saksi menarik kabel feeder tersebut dan menggulung kabel tersebut kemudian terdakwa menari kabel feeder tersebut menjauh dari lokasi tower dan memotong motong kabel tersebut",
+      "line": 216,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1367,
+      "id": "p216"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian tersebut diatas maka majelis hakim berkesimpulan pencurian kawat kabel tower milik pt huawei xl axiata sebagaimana telah diuraikan dalam pembuktian unsur delik pencurian tersebut dilakukan oleh 4 orang yaitu terdakwa saksi abdus salam als p aisyah saksi onim dan karwek",
+      "line": 217,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 304,
+      "id": "p217"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur delik dilakukan dua orang atau lebih secara bersama sama telah terpenuhi dalam perbuatan terdakwa",
+      "line": 218,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 135,
+      "id": "p218"
+    },
+    {
+      "text": "tentang unsur dilakukan dengan jalan membongkar atau memecah atau memanjat atau dengan jalan memakai kunci palsu atau perintah palsu atau pakaian jabatan palsu",
+      "line": 220,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 159,
+      "id": "p220"
+    },
+    {
+      "text": "menimbang bahwa pasal 363 ayat 1 ke 5 kitab undang undang hukum pidana ini memuat elemen alternatif kualifikasinya oleh karena itu majelis hakim tidak perlu mempertimbangkan semua elemennya cukup dengan terbuktinya salah satu elemen maka unsur yang dikehendaki dalam pasal 363 ayat 1 ke 5 kitab undang undang hukum pidana tersebut telah terpenuhi",
+      "line": 221,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 346,
+      "id": "p221"
+    },
+    {
+      "text": "menimbang bahwa in casu majelis majelis hakim memilih untuk mempertimbangkan elemen membongkar karena lebih tepat dan sesuai diterapkan pada fakta fakta hukum yang terjadi di persidangan",
+      "line": 222,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 186,
+      "id": "p222"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan membongkar adalah merusak barang sehingga menjadi rusak putus atau pecah",
+      "line": 223,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 109,
+      "id": "p223"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan dihubungkan dengan keterangan terdakwa serta barang bukti kemudian didapat fakta fakta hukum yang terjadi seperti diuraikan diatas bahwa karwek terdakwa dan saksi onim masuk ke dalam lokasi tower xl dengan merusak kawat pagar tersebut dengan cara memotong kawat pagar dengan menggunakan gunting kemudian karwek terdakwa dan saksi onim masuk menguatkan kabel feeder ke tower dan memotong kabel feeder tersebut agar mudah terlepas dari towernya setelah kabel feeder terlepas dari tower kemudian saksi menarik kabel feeder tersebut dan menggulung kabel tersebut kemudian terdakwa menari kabel feeder tersebut menjauh dari lokasi tower dan memotong motong kabel tersebut",
+      "line": 224,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 721,
+      "id": "p224"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan pertimbangan tersebut diatas terbukti pencurian yang dilakukan oleh terdakwa tersebut dilakukan dengan jalan membongkar",
+      "line": 225,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 160,
+      "id": "p225"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur delik dilakukan dengan jalan membongkar telah terpenuhi dalam perbuatan terdakwa",
+      "line": 226,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 118,
+      "id": "p226"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan alat bukti tersebut di atas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 142,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 192,
+      "id": "c142"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal 363 ayat 1 ke 4 ke 5 kuhp idana",
+      "line": 143,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 143,
+      "id": "c143"
+    },
+    {
+      "text": "pencurian",
+      "line": 144,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 9,
+      "id": "c144"
+    },
+    {
+      "text": "dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 145,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 48,
+      "id": "c145"
+    },
+    {
+      "text": "dilakukan dengan jalan membongkar atau memecah atau memanjat atau dengan jalan memakai kunci palsu atau perintah palsu atau pakaian jabatan palsu",
+      "line": 146,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 145,
+      "id": "c146"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 147,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c147"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya akan dipertimbangkan sub unsur mengambil sesuatu barang",
+      "line": 159,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 83,
+      "id": "c159"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya akan dipertimbangkan sub unsur yang seluruhnya atau sebagian termasuk kepunyaan orang lain",
+      "line": 198,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 118,
+      "id": "c198"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya akan dipertimbangkan sub unsur dengan maksud akan memiliki barang itu dengan melawan hukum",
+      "line": 203,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 118,
+      "id": "c203"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya akan dipertimbangkan unsur delik dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 213,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 109,
+      "id": "c213"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya akan dipertimbangkan unsur dilakukan dengan jalan membongkar atau memecah atau memanjat atau dengan jalan memakai kunci palsu atau perintah palsu atau pakaian jabatan palsu",
+      "line": 219,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 200,
+      "id": "c219"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-4 dan ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 143,
+        "start_column": 0,
+        "end_line": 226,
+        "end_column": 118
+      },
+      "passage_ids": [
+        "p148",
+        "p149",
+        "p150",
+        "p151",
+        "p152",
+        "p153",
+        "p154",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p204",
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226"
+      ],
+      "context_ids": [
+        "c143",
+        "c144",
+        "c145",
+        "c146",
+        "c147",
+        "c159",
+        "c198",
+        "c203",
+        "c213",
+        "c219"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "tentang sub unsur barangsiapa",
+          "source_span": {
+            "start_line": 155,
+            "start_column": 0,
+            "end_line": 158,
+            "end_column": 126
+          },
+          "passage_ids": [
+            "p155",
+            "p156",
+            "p157",
+            "p158"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "tentang sub unsur mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 160,
+            "start_column": 0,
+            "end_line": 197,
+            "end_column": 78
+          },
+          "passage_ids": [
+            "p160",
+            "p161",
+            "p162",
+            "p163",
+            "p164",
+            "p165",
+            "p166",
+            "p167",
+            "p168",
+            "p169",
+            "p170",
+            "p171",
+            "p172",
+            "p173",
+            "p174",
+            "p175",
+            "p176",
+            "p177",
+            "p178",
+            "p179",
+            "p180",
+            "p181",
+            "p182",
+            "p183",
+            "p184",
+            "p185",
+            "p186",
+            "p187",
+            "p188",
+            "p189",
+            "p190",
+            "p191",
+            "p192",
+            "p193",
+            "p194",
+            "p195",
+            "p196",
+            "p197"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "tentang sub unsur yang seluruhnya atau sebagian termasuk kepunyaan orang lain",
+          "source_span": {
+            "start_line": 199,
+            "start_column": 0,
+            "end_line": 202,
+            "end_column": 169
+          },
+          "passage_ids": [
+            "p199",
+            "p200",
+            "p201",
+            "p202"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "tentang sub unsur dengan maksud akan memiliki barang itu dengan melawan hukum",
+          "source_span": {
+            "start_line": 204,
+            "start_column": 0,
+            "end_line": 210,
+            "end_column": 142
+          },
+          "passage_ids": [
+            "p204",
+            "p205",
+            "p206",
+            "p207",
+            "p208",
+            "p209",
+            "p210"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "unsur delik dilakukan oleh dua orang bersama-sama atau lebih",
+          "source_span": {
+            "start_line": 214,
+            "start_column": 0,
+            "end_line": 218,
+            "end_column": 135
+          },
+          "passage_ids": [
+            "p214",
+            "p215",
+            "p216",
+            "p217",
+            "p218"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "unsur delik dilakukan dengan jalan membongkar atau memecah atau memanjat atau dengan jalan memakai kunci palsu atau perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 220,
+            "start_column": 0,
+            "end_line": 226,
+            "end_column": 118
+          },
+          "passage_ids": [
+            "p220",
+            "p221",
+            "p222",
+            "p223",
+            "p224",
+            "p225",
+            "p226"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 142,
+    "end_line": 226,
+    "source_span": {
+      "start_line": 142,
+      "start_column": 0,
+      "end_line": 226,
+      "end_column": 118
+    },
+    "notes": [
+      "Judgment wording varies between PT XL Axiata and PT Huawei XL Axiata; source wording is preserved."
+    ]
+  }
+}

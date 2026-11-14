@@ -1,0 +1,840 @@
+{
+  "packet_id": "70d964fbeb488d3cbb25bfe49707b848",
+  "case_id": "70d964fbeb488d3cbb25bfe49707b848",
+  "case_label": "70d964fbeb488d3cbb25bfe49707b848.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/70d964fbeb488d3cbb25bfe49707b848.xml",
+    "sha256": "86003dd62b2140f5e9cafef9cd516122af4bfd9ede2fbc505b7071823f1cb5de",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "1 unsur barangsiapa",
+      "line": 215,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "p215"
+    },
+    {
+      "text": "menimbang bahwa unsur barangsiapa ini urgensinya menunjuk kepada orang yang harus mempertanggungjawabkan perbuatan kejadian yang didakwakan atau setidak tidaknya mengenai siapa orangnya yang harus dijadikan terdakwa dalam perkara pidana dalam putusan mahkamah agung ri nomor 1398 k pid 1994 tanggal 30 juni 1995 terminologi kata barangsiapa atau hij sebagai siapa saja yang harus dijadikan terdakwa atau setiap orang sebagai subyek hukum pendukung hak dan kewajiban yang dapat diminta pertanggungjawaban dalam segala tindakannya",
+      "line": 216,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 528,
+      "id": "p216"
+    },
+    {
+      "text": "menimbang bahwa dari uraian diatas secara historis kronologis maka kata barangsiapa menunjuk kepada manusia sebagai subyek hukum dan dengan sendirinya melekat kemampuan bertanggung jawab terhadap manusia orang tersebut kecuali secara tegas undang undang menentukan lain",
+      "line": 217,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 269,
+      "id": "p217"
+    },
+    {
+      "text": "menimbang bahwa oleh karenanya konsekuensi logis anasir ini maka adanya kemampuan bertanggung jawab toerekeningsvaanbaarheid tidak perlu dibuktikan lagi oleh karena setiap subyek hukum melekat erat dengan kemampuan bertanggung jawab sebagaimana ditegaskan dalam memorie van toelichting mv t",
+      "line": 218,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 290,
+      "id": "p218"
+    },
+    {
+      "text": "menimbang bahwa dari berkas berkas perkara yang diajukan oleh penuntut umum yang diajukan sebagai terdakwa dalam perkara ini adalah supriyadi alias pri bin alm muhajir yang mana dalam pemeriksaan di persidangan terdakwa tersebut telah membenarkan identitasnya sebagaimana yang termuat dalam berkas berkas perkara ini sehingga barangsiapa yang dimaksudkan dalam unsur ini benar tertuju kepada terdakwa supriyadi alias pri bin alm muhajir dan oleh karenanya maka unsur barangsiapa telah terpenuhi menurut hukum",
+      "line": 219,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 508,
+      "id": "p219"
+    },
+    {
+      "text": "2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 220,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 83,
+      "id": "p220"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil sesuatu barang yang seluruhnya atau sebagian milik orang lain adalah setiap perbuatan yang bertujuan untuk membawa atau mengalihkan suatu barang atau benda dari suatu tempat ke tempat lain dimana barang atau benda tersebut sebagian atau seluruhnya milik orang lain barang dalam hal ini berupa segala barang baik yang berwujud maupun yang tidak berwujud yang mempunyai nilai ekonomis ataupun tidak bagi pemiliknya",
+      "line": 221,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 459,
+      "id": "p221"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pemeriksaan di persidangan telah diperoleh fakta bahwa terdakwa dihadapkan ke persidangan karena pada bulan februari 2014 telah mengambil uang milik nasabah bank bri unit karangmojo",
+      "line": 222,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 209,
+      "id": "p222"
+    },
+    {
+      "text": "bahwa cara terdakwa melakukan perbuatannya yaitu pada bulan februari 2014 sekira pukul 10 00 wib terdakwa dihubungi oleh hadi dpo dan diajak untuk mengambil uang milik nasabah melalui atm bersama dengan 2 dua orang teman hadi yang identitasnya tidak diketahui",
+      "line": 223,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 259,
+      "id": "p223"
+    },
+    {
+      "text": "bahwa tujuan saat itu yaitu ke atm bank bri unit karangmojo ds",
+      "line": 224,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 62,
+      "id": "p224"
+    },
+    {
+      "text": "rejomulyo kecamatan barat kabupaten magetan sehingga ketika telah sampai di lokasi atm tersebut dan keadaan sepi hadi menempelkan stiker himbauan yang terdapat nomor call center diatas layar monitor atm lalu setelah itu 2 dua orang teman hadi masuk ke dalam mesin atm bank bri dan memasukkan kartu atm yang telah dimodifikasi dengan diberi batang korek api ke mesin atm dengan tujuan agar kartu atm nasabah yang akan menarik uangnya akan tersangkut di mesin atm sedangkan tugas terdakwa adalah mengambil kartu atm milik nasabah yang tertelan didalam mesin atm dengan menggunakan gergaji besi",
+      "line": 225,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 591,
+      "id": "p225"
+    },
+    {
+      "text": "bahwa pada hari dan tanggal diatas sekitar pukul 18 30 wib korban sri supeni datang ke atm bank bri untuk mengambil uang melalui mesin atm dan setelah korban sri supeni memasukkan kartu atm nya ternyata uang dan kartu atm nya tidak mau keluar dari mesin atm",
+      "line": 226,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 257,
+      "id": "p226"
+    },
+    {
+      "text": "bahwa pada situasi tersebut dua orang teman hadi mendatangi korban sri supeni dan menyarankan untuk menghubungi nomor call centre yang ada di dekat layar monitor atm",
+      "line": 227,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 165,
+      "id": "p227"
+    },
+    {
+      "text": "bahwa setelah korban sri supeni menghubungi nomor call centre yang ada di dekat layar monitor atm yang tidak lain orang yang menerima telepon dari korban sri supeni adalah hadi dan korban keluar dari mesin atm dan setelah itu terdakwa masuk ke dalam ruangan mesin atm bank bri unit karangmojo untuk mengambil kartu atm milik korban yang tertelan di mesin atm dengan menggunakan gergaji besi",
+      "line": 228,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 390,
+      "id": "p228"
+    },
+    {
+      "text": "bahwa setelah berhasil kartu atm milik korban sri supeni terdakwa menyerahkan atm tersebut kepada hadi kemudian setelah itu hadi yang sudah mendapatkan nomor pin atm milik korban sri supeni langsung mengambil uang melalui mesin atm di tempat yang lain dan saat itu hadi menunjukkan kepada terdakwa bahwa ia telah berhasil mengambil uang sebesar rp 500 000 00 lima ratus ribu rupiah padahal sebenarnya uang telah ditarik oleh hadi dari rekening korban sri supeni adalah sebesar rp 4 900 000 00 empat juta sembilan ratus ribu rupiah",
+      "line": 229,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 530,
+      "id": "p229"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta diatas maka telah terbukti terdakwa bersama sama dengan hadi dan dua orang temannya telah mengambil barang berupa uang yang seluruh milik korban sri supeni yang berada di rekening tabungannya di bank bri unit karangmojo",
+      "line": 230,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 259,
+      "id": "p230"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan diatas maka unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain telah terpenuhi menurut hukum",
+      "line": 231,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 164,
+      "id": "p231"
+    },
+    {
+      "text": "3 unsur dengan maksud memiliki barang itu dengan melawan hukum",
+      "line": 232,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 62,
+      "id": "p232"
+    },
+    {
+      "text": "menimbang bahwa maksud unsur ini tertuju pada perbuatan terdakwa dalam mengambil barang milik korban tanpa adanya ijin atau alas hak yang sah dengan tujuan memiliki barang barang tersebut",
+      "line": 233,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 187,
+      "id": "p233"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana telah diuraikan diatas bahwa uang yang telah diambil oleh hadi bersama dengan dua orang temannya dan juga terdakwa dari rekening tabungan korban sri supeni di bank bri unit karangmojo dengan menggunakan atm milik korban sri supeni adalah seluruhnya milik korban sri supeni dan tanpa seijin dari korban sri supeni sehingga oleh karenanya perbuatan hadi bersama dengan terdakwa dan dua orang temannya yang lain adalah perbuatan yang melawan hak atau melawan hukum",
+      "line": 234,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 489,
+      "id": "p234"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya setelah berhasil mengambil uang milik korban tersebut terdakwa bersama dengan hadi menggunakan uang tersebut untuk kepentingan pribadi mereka",
+      "line": 235,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 169,
+      "id": "p235"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan diatas maka telah terbukti maksud dari hadi dan terdakwa mengambil uang milik korban sri supeni adalah untuk dimiliki dan oleh karena perbuatan terdakwa dilakukan tanpa seijin atau sepengetahuan korban maka perbuatan tersebut dilakukan dengan melawan hukum sehingga berdasarkan pertimbangan tersebut maka unsur dengan maksud memiliki barang itu dengan melawan hukum telah terpenuhi menurut hukum",
+      "line": 236,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 436,
+      "id": "p236"
+    },
+    {
+      "text": "4 unsur yang dilakukan oleh dua orang atau lebih secara bersama sama",
+      "line": 237,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p237"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang sebagaimana diuraikan diatas tugas terdakwa sebelum hadi menarik uang milik korban sri supeni menggunakan atm milik korban sri supeni adalah mengambil atm milikkorban sri supeni yang tertelan mesin atm di bri unit karangmojo dengan menggunakan gergaji besi yang telah disiapkan sebelumnya dan tugas dari dua orang teman hadi yang lain yang tidak dikenal oleh terdakwa adalah memberitahu korban agar menghubungi nomor telepon call center yang sebelumnya telah ditempelkan oleh hadi ketika korban kebingungan karena uang yang akan ditariknya beserta kartu atm miliknya tidak keluar atau tertelan mesin atm",
+      "line": 238,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 648,
+      "id": "p238"
+    },
+    {
+      "text": "menimbang bahwa dari rangkaian fakta fakta diatas maka telah terbukti terdakwa telah bekerja sama dengan hadi dan dua orang lainnya dalam mengambil uang milik korban sri supeni yang ada di rekening tabungannya di bank bri unit karangmojo",
+      "line": 239,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 237,
+      "id": "p239"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan diatas maka unsur yang dilakukan oleh dua orang atau lebih secara bersama sama telah terpenuhi pula menurut hukum",
+      "line": 240,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 154,
+      "id": "p240"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan diatas maka semua unsur pasal 363 ayat 1 ke 4 kuhp telah terpenuhi sehingga terdakwa harus dinyatakan telah terbukti secara sah dan meyakinkan bersalah melakukan tindak pidana pencurian dalam keadaan yang memberatkan sebagaimana di dakwakan dalam dakwaan kesatu dan harus dijatuhi pidana",
+      "line": 241,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 328,
+      "id": "p241"
+    },
+    {
+      "text": "1 unsur barangsiapa",
+      "line": 248,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "p248"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan unsur dalam dakwaan kesatu diatas unsur barangsiapa ini telah dinyatakan terbukti sehingga dalam mempertimbangkan unsur barangsiapa dalam dakwaan kedua ini cukup mengambil alih pertimbangan dalam dakwaan kesatu diatas dan untuk selanjutnya unsur barangsiapa ini haruslah dianggap telah terbukti",
+      "line": 249,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 335,
+      "id": "p249"
+    },
+    {
+      "text": "2 unsur melakukan percobaan mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 250,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 103,
+      "id": "p250"
+    },
+    {
+      "text": "menimbang bahwa undang undang tidak memberikan penjelasan mengenai apa yang dimaksud dengan percobaan namun demikian agar percobaan kejahatan tersebut bisa dihukum haruslah orang yang akan mengambil barang tersebut haruslah ada niat harus sudah memulai kejahatan tersebut perbuatan yang berupa kejahatan tersebut tidak jadi selesai oleh karena terhalang sebab sebab yang timbul kemudian tidak terletak dalam kemauan penjahat itu sendiri",
+      "line": 251,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 436,
+      "id": "p251"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya yang dimaksud dengan mengambil sesuatu barang yang seluruhnya atau sebagian milik orang lain adalah setiap perbuatan yang bertujuan untuk membawa atau mengalihkan suatu barang atau benda dari suatu tempat ke tempat lain dimana barang atau benda tersebut sebagian atau seluruhnya milik orang lain barang dalam hal ini berupa segala barang baik yang berwujud maupun yang tidak berwujud yang mempunyai nilai ekonomis ataupun tidak bagi pemiliknya",
+      "line": 252,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 471,
+      "id": "p252"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pemeriksaan di persidangan telah diperoleh fakta bahwa berdasarkan pengalamannya yang pertama bersama dengan hadi terdakwa bermaksud akan mengulangi perbuatannya untuk mengambil uang milik nasabah bank melalui atm sehingga setelah mempersiapkan peralatan yang dibutuhkan maka pada hari jumat tanggal 11 april 2014 terdakwa menghubungi saksi sumarji als jindul dan saksi suntoro bin marwi",
+      "line": 253,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 415,
+      "id": "p253"
+    },
+    {
+      "text": "bahwa setelah bertemu dengan saksi suntoro bin marwi dan saksi sumarji alias jindul yaitu saat dalam perjalanan menuju magetan terdakwa berkata kepada saksi suntoro bin marwi dan saksi sumarji alias jindul bahwa mereka akan mengambil uang milik nasabah bank melalui atm tugas saksi sumarji alias jindul adalah mengawasi nasabah bank yang akan melakukan transaksi di mesin atm dan memastikan keadaan sekitar mesin atm aman sedangkan tugas saksi suntoro bin marwi adalah menyopir mobil dan uang yang akan diperoleh akan dibagi rata",
+      "line": 254,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 529,
+      "id": "p254"
+    },
+    {
+      "text": "bahwa setelah berkeliling mencari sasaran akhirnya pada hari minggu tanggal 13 april 2014 jam 09 00 wib terdakwa bersama dengan saksi suntoro bin marwi dan saksi sumarji alias jindul sampai di atm bank bri unit karangmojo dan situasi di tempat tersebut tampak sepi lalu terdakwa turun dari mobil dan masuk ke dalam ruangan mesin atm kemudian menempelkan stiker berlogo bank bri yang bertuliskan maaf apabila terjadi off line error kartu tertelan uang tidak keluar dll segera hub teknisi kami cs",
+      "line": 255,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 494,
+      "id": "p255"
+    },
+    {
+      "text": "082245 0 88880 diatas monitor mesin atm sedangkan saksi suntoro bin marwi dan saksi sumarji alias jindul masuk ke warung yang berada di dekat atm bank bri unit karangmojo ds rejomulyo kec barat kabupaten magetan untuk mengamati keadaan sekitar atm",
+      "line": 256,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 247,
+      "id": "p256"
+    },
+    {
+      "text": "bahwa setelah selesai menempelkan stiker terdakwa ikut masuk ke warung yang berada didekat atm bank bri unit karangmojo tersebut namun ternyata saksi nyono als ndando yang berada di dalam warung tersebut dan merupakan satpam bank bri unit karangmojo ds rejomulyo kec barat kabupaten magetan mencurigai terdakwa sehingga selanjutnya melaporkan terdakwa ke kepolisian sektor barat dan akhirnya sebelum terdakwa bersama dengan saksi suntoro bin marwi dan saksi sumarji alias jindul berhasil mengambil uang milik nasabah bank bri unit karangmojo terdakwa bersama dengan saksi suntoro bin marwi dan saksi sumarji alias jindul ditangkap oleh petugas kepolisian",
+      "line": 257,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 654,
+      "id": "p257"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta diatas maka telah terungkap bahwa terdakwa bersama sama dengan saksi suntoro bin marwi dan saksi sumarji alias jindul telah berniat mengambil uang milik nasabah bank bri unit karangmojo magetan dan mereka telah memulai perbuatan mereka dengan menempelkan stiker yang bertuliskan maaf apabila terjadi off line error kartu tertelan uang tidak keluar dll segera hub teknisi kami cs",
+      "line": 258,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 418,
+      "id": "p258"
+    },
+    {
+      "text": "082245 0 88880 diatas layar monitor atm bri unit karangmojo namun terdakwa dan saksi suntoro bin marwi dan saksi sumarji alias jindul belum berhasil mengambil uang milik nasabah bank bri saksi nyono alias ndando telah mengenali terdakwa melalui rekaman cctv yang telah diperlihatkan kepadanya melaporkan terdakwa dan saksi suntoro bin marwi serta saksi sumarji alias jindul ke polsek barat dan selanjutnya terdakwa dan saksi suntoro bin marwi dan saksi sumarji alias jindul ditangkap oleh anggota kepolisian dari polsek barat",
+      "line": 259,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 525,
+      "id": "p259"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan diatas maka telah terbukti terdakwa bersama dengan saksi suntoro bin marwi dan saksi sumarji alias jindul telah mempunyai niat untuk mengambil uang milik nasabah bank bri unit karangmojo dan mereka telah memulai niatnya tersebut dengan menempelkan stiker himbauan diatas layar monitor mesin atm dan perbuatan tersebut tidak selesai karena terdakwa yang telah dikenali oleh saksi nyono alias ndando melaporkan terdakwa dan saksi suntoro bin marwi serta saksi sumarji alias jindul ke kepolisian dan akhirnya aparat kepolisian dari polsek barat menangkap terdakwa",
+      "line": 260,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 601,
+      "id": "p260"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan diatas maka unsur melakukan percobaan mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain telah terpenuhi menurut hukum",
+      "line": 261,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 184,
+      "id": "p261"
+    },
+    {
+      "text": "3 unsur dengan maksud memiliki barang itu dengan melawan hukum",
+      "line": 262,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 62,
+      "id": "p262"
+    },
+    {
+      "text": "menimbang bahwa maksud unsur ini tertuju pada perbuatan terdakwa dalam mengambil barang milik korban tanpa adanya ijin atau alas hak yang sah dengan tujuan memiliki barang barang tersebut",
+      "line": 263,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 187,
+      "id": "p263"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan maksud terdakwa mengambil uang milik nasabah bank bri adalah untuk dimiliki dimana hal tersebut terbukti dari keterangan terdakwa kepada saksi suntoro bin marwi dan saksi sumarji alias jindul yang menerangkan bahwa uang yang akan didapat dari perbuatan mereka tersebut akan dibagi rata",
+      "line": 264,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 349,
+      "id": "p264"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya sebagaimana telah dipertimbangkan diatas bahwa terdakwa bersama dengan saksi suntoro bin marwi dan saksi sumarji alias jindul melakukan perbuatannya tanpa ijin atau sepengetahuan dari pihak bank bri ataupun pemilik rekening dari nasabah bank bri",
+      "line": 265,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 273,
+      "id": "p265"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut maka perbuatan terdakwa bersama dengan saksi suntoro bin marwi dan saksi sumarji alias jindul adalah merupakan perbuatan melawan hukum",
+      "line": 266,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 184,
+      "id": "p266"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan diatas maka unsur dengan maksud memiliki barang itu dengan melawan hukum telah terpenuhi menurut hukum",
+      "line": 267,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 143,
+      "id": "p267"
+    },
+    {
+      "text": "4 unsur yang dilakukan oleh dua orang atau lebih secara bersama sama",
+      "line": 268,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p268"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana keterangan terdakwa mereka akan mengambil uang milik nasabah bank melalui mesin atm dimana tugas dari saksi sumarji alias jindul adalah mengawasi nasabah bank yang akan melakukan transaksi di mesin atm dan memastikan keadaan sekitar mesin atm aman dan tugas saksi suntoro bin marwi adalah menyopir mobil",
+      "line": 269,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 331,
+      "id": "p269"
+    },
+    {
+      "text": "bahwa setelah berkeliling mencari sasaran akhirnya pada hari minggu tanggal 13 april 2014 jam 09 00 wib terdakwa bersama dengan saksi suntoro bin marwi dan saksi sumarji alias jindul sampai di atm bank bri unit karangmojo dan situasi di tempat tersebut tampak sepi lalu selanjutnya terdakwa turun dari mobil dan masuk ke dalam ruangan mesin atm kemudian menempelkan stiker berlogo bank bri yang bertuliskan maaf apabila terjadi off line error kartu tertelan uang tidak keluar dll segera hub teknisi kami cs",
+      "line": 270,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 506,
+      "id": "p270"
+    },
+    {
+      "text": "082245 0 88880 diatas monitor mesin atm sedangkan saksi suntoro bin marwi dan saksi sumarji alias jindul masuk ke warung yang berada di dekat atm bank bri unit karangmojo ds",
+      "line": 271,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 173,
+      "id": "p271"
+    },
+    {
+      "text": "rejomulyo kec barat kabupaten magetan untuk mengamati keadaan sekitar atm",
+      "line": 272,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 73,
+      "id": "p272"
+    },
+    {
+      "text": "bahwa setelah selesai menempelkan setiker terdakwa ikut masuk ke warung yang berada didekat atm bank bri unit karangmojo tersebut namun ternyata saksi nyono als ndando yang berada di dalam warung tersebut dan merupakan satpam bank bri unit karangmojo ds rejomulyo kec barat kabupaten magetan mencurigai terdakwa sehingga selanjutnya melaporkan terdakwa ke kepolisian sektor barat dan akhirnya sebelum terdakwa bersama dengan saksi suntoro bin marwi dan saksi sumarji alias jindul berhasil mengambil uang milik nasabah bank bri unit karangmojo terdakwa bersama dengan saksi suntoro bin marwi dan saksi sumarji alias jindul ditangkap oleh petugas kepolisian",
+      "line": 273,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 655,
+      "id": "p273"
+    },
+    {
+      "text": "menimbang bahwa dari rangkaian fakta fakta diatas maka telah terbukti terdakwa telah bekerja sama dengan saksi suntoro bin marwi dan saksi sumarji alias jindul dalam melaksanakan niatnya untuk mengambil uang milik nasabah bank bri unit karangmojo",
+      "line": 274,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 246,
+      "id": "p274"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan diatas maka unsur yang dilakukan oleh dua orang atau lebih secara bersama sama telah terpenuhi pula menurut hukum",
+      "line": 275,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 154,
+      "id": "p275"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa berdasarkan rangkaian fakta fakta diatas majelis hakim akan mempertimbangkan apakah terdakwa dapat dinyatakan bersalah melakukan tindak pidana sebagaimana yang didakwakan terhadap terdakwa",
+      "line": 205,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 204,
+      "id": "c205"
+    },
+    {
+      "text": "menimbang bahwa untuk dapat menyatakan terdakwa bersalah melakukan tindak pidana sebagaimana yang didakwakan oleh penuntut umum maka harus dapat dibuktikan perbuatan terdakwa memenuhi semua unsur tindak pidana yang didakwakan terhadapnya",
+      "line": 206,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 237,
+      "id": "c206"
+    },
+    {
+      "text": "menimbang bahwa terdakwa dihadapkan ke persidangan dengan dakwaan komulatif yaitu kesatu melanggar pasal 363 ayat 1 ke 4 kuhp dan kedua melanggar pasal 363 ayat 1 ke 4 kuhp jo pasal 53 ayat 1 kuhp",
+      "line": 207,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 196,
+      "id": "c207"
+    },
+    {
+      "text": "menimbang bahwa oleh karena dakwaan penuntut umum berbentuk dakwaan komulatif maka majelis hakim akan membuktikan dakwaan kesatu terlebih dahulu baru kemudian membuktikan dakwaan kedua",
+      "line": 208,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 184,
+      "id": "c208"
+    },
+    {
+      "text": "menimbang bahwa dakwaan kesatu penuntut umum terhadap terdakwa yaitu perbuatan terdakwa sebagaimana diatur di dalam pasal 363 ayat 1 ke 4 kuhp yang unsur unsurnya adalah",
+      "line": 209,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 169,
+      "id": "c209"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 210,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c210"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 211,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "c211"
+    },
+    {
+      "text": "3 dengan maksud memiliki barang itu dengan melawan hukum",
+      "line": 212,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 56,
+      "id": "c212"
+    },
+    {
+      "text": "4 yang dilakukan oleh dua orang atau lebih secara bersama sama",
+      "line": 213,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 62,
+      "id": "c213"
+    },
+    {
+      "text": "terhadap unsur unsur diatas majelis hakim mempertimbangkannya sebagai berikut",
+      "line": 214,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "c214"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya akan dipertimbangkan dakwaan kedua yaitu perbuatan terdakwa sebagaimana diatur dan diancam pidana dalam pasal 363 ayat 1 ke 4 kuhp jo pasal 53 ayat 1 kuhp yang berdasarkan rumusannya unsur unsur tindak pidananya adalah",
+      "line": 242,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 246,
+      "id": "c242"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 243,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c243"
+    },
+    {
+      "text": "2 melakukan percobaan mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 244,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 97,
+      "id": "c244"
+    },
+    {
+      "text": "3 dengan maksud memiliki barang itu dengan melawan hukum",
+      "line": 245,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 56,
+      "id": "c245"
+    },
+    {
+      "text": "4 yang dilakukan oleh dua orang atau lebih secara bersama sama",
+      "line": 246,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 62,
+      "id": "c246"
+    },
+    {
+      "text": "terhadap unsur unsur diatas majelis hakim mempertimbangkannya sebagai berikut",
+      "line": 247,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "c247"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke-4 KUHP"
+      ],
+      "charge": "dakwaan kesatu",
+      "source_span": {
+        "start_line": 209,
+        "start_column": 0,
+        "end_line": 241,
+        "end_column": 328
+      },
+      "passage_ids": [
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238",
+        "p239",
+        "p240",
+        "p241"
+      ],
+      "context_ids": [
+        "c209",
+        "c210",
+        "c211",
+        "c212",
+        "c213",
+        "c214"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 215,
+            "start_column": 0,
+            "end_line": 219,
+            "end_column": 508
+          },
+          "passage_ids": [
+            "p215",
+            "p216",
+            "p217",
+            "p218",
+            "p219"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 220,
+            "start_column": 0,
+            "end_line": 231,
+            "end_column": 164
+          },
+          "passage_ids": [
+            "p220",
+            "p221",
+            "p222",
+            "p223",
+            "p224",
+            "p225",
+            "p226",
+            "p227",
+            "p228",
+            "p229",
+            "p230",
+            "p231"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "3 unsur dengan maksud memiliki barang itu dengan melawan hukum",
+          "source_span": {
+            "start_line": 232,
+            "start_column": 0,
+            "end_line": 236,
+            "end_column": 436
+          },
+          "passage_ids": [
+            "p232",
+            "p233",
+            "p234",
+            "p235",
+            "p236"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "4 unsur yang dilakukan oleh dua orang atau lebih secara bersama-sama",
+          "source_span": {
+            "start_line": 237,
+            "start_column": 0,
+            "end_line": 240,
+            "end_column": 154
+          },
+          "passage_ids": [
+            "p237",
+            "p238",
+            "p239",
+            "p240"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "articles": [
+        "Pasal 363 ayat 1 ke-4 KUHP jo Pasal 53 ayat 1 KUHP"
+      ],
+      "charge": "dakwaan kedua",
+      "source_span": {
+        "start_line": 242,
+        "start_column": 0,
+        "end_line": 275,
+        "end_column": 154
+      },
+      "passage_ids": [
+        "p248",
+        "p249",
+        "p250",
+        "p251",
+        "p252",
+        "p253",
+        "p254",
+        "p255",
+        "p256",
+        "p257",
+        "p258",
+        "p259",
+        "p260",
+        "p261",
+        "p262",
+        "p263",
+        "p264",
+        "p265",
+        "p266",
+        "p267",
+        "p268",
+        "p269",
+        "p270",
+        "p271",
+        "p272",
+        "p273",
+        "p274",
+        "p275"
+      ],
+      "context_ids": [
+        "c242",
+        "c243",
+        "c244",
+        "c245",
+        "c246",
+        "c247"
+      ],
+      "elements": [
+        {
+          "id": "a2_u1",
+          "heading": "2 unsur melakukan percobaan mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 250,
+            "start_column": 0,
+            "end_line": 261,
+            "end_column": 184
+          },
+          "passage_ids": [
+            "p250",
+            "p251",
+            "p252",
+            "p253",
+            "p254",
+            "p255",
+            "p256",
+            "p257",
+            "p258",
+            "p259",
+            "p260",
+            "p261"
+          ]
+        },
+        {
+          "id": "a2_u2",
+          "heading": "3 unsur dengan maksud memiliki barang itu dengan melawan hukum",
+          "source_span": {
+            "start_line": 262,
+            "start_column": 0,
+            "end_line": 267,
+            "end_column": 143
+          },
+          "passage_ids": [
+            "p262",
+            "p263",
+            "p264",
+            "p265",
+            "p266",
+            "p267"
+          ]
+        },
+        {
+          "id": "a2_u3",
+          "heading": "4 unsur yang dilakukan oleh dua orang atau lebih secara bersama-sama",
+          "source_span": {
+            "start_line": 268,
+            "start_column": 0,
+            "end_line": 275,
+            "end_column": 154
+          },
+          "passage_ids": [
+            "p268",
+            "p269",
+            "p270",
+            "p271",
+            "p272",
+            "p273",
+            "p274",
+            "p275"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 205,
+    "end_line": 275,
+    "source_span": {
+      "start_line": 205,
+      "start_column": 0,
+      "end_line": 275,
+      "end_column": 154
+    },
+    "notes": [
+      "Dakwaan kedua explicitly adopts the first analysis's finding on unsur barangsiapa; that adoption is retained as reasoning without duplicating the earlier element discussion."
+    ]
+  }
+}

@@ -1,0 +1,354 @@
+{
+  "packet_id": "c290ce1e93bc8499e0e2d6fb6b72464f",
+  "case_id": "c290ce1e93bc8499e0e2d6fb6b72464f",
+  "case_label": "c290ce1e93bc8499e0e2d6fb6b72464f.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/c290ce1e93bc8499e0e2d6fb6b72464f.xml",
+    "sha256": "bdccb56c870be000404689889b3f9ff46fbe947cf7e2595753c1a90aaebe0ca6",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 150,
+      "section": "fakta",
+      "column_start": 166,
+      "column_end": 189,
+      "id": "p150"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barang siapa adalah siapa saja atau setiap orang sebagai subjek hukum yang didakwa melakukan suatu tindak pidana dan orang tersebut dapat dipertanggungjawabkan dalam hal ini terdakwa jaenudin bin ekot telah mengakui identitasnya sama dengan identitas terdakwa yang diuraikan dalam surat dakwaan jaksa penuntut umum dan sepanjang penelitian majelis hakim dapat dipertanggungjawabkan atas perbuatannya",
+      "line": 151,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 429,
+      "id": "p151"
+    },
+    {
+      "text": "dengan demikian unsur barang siapa telah terpenuhi",
+      "line": 152,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 50,
+      "id": "p152_1"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang sesuatu",
+      "line": 152,
+      "section": "fakta",
+      "column_start": 51,
+      "column_end": 86,
+      "id": "p152_2"
+    },
+    {
+      "text": "menimbang bahwa fakta yang terungkap dipersidangan baik keterangan saksi saksi dan keterangan terdakwa dengan dihubungkan adanya barang bukti bahwa yang dimaksud dengan unsur ini adalah suatu barang berwujud atau tidak berwujud yang memiliki nilai ekonomis atau sekurang kurangnya lebih dari rp 250 dua ratus lima puluh rupiah dalam kasus ini barang yang diambil oleh terdakwa mengambil 1 satu unit sepeda motor fit s nomor polisi b 6183 pbd warna hitam silver tahun 2004 milik saksi yati nurhayati",
+      "line": 153,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 498,
+      "id": "p153"
+    },
+    {
+      "text": "dengan demikian unsur inipun telah terpenuhi",
+      "line": 154,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 44,
+      "id": "p154_1"
+    },
+    {
+      "text": "ad",
+      "line": 154,
+      "section": "fakta",
+      "column_start": 45,
+      "column_end": 47,
+      "id": "p154_2"
+    },
+    {
+      "text": "3 unsur yang seluruhnya atau sebagian milik orang lain",
+      "line": 155,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "p155"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi saksi maupun keterangan terdakwa dengan dihubungkan adanya barang bukti bahwa 1 satu unit sepeda motor fit s nomor polisi b 6183 pbd warna hitam silver tahun 2004 yang di taksir seharga rp 4 500 000 empat juta lima ratus ribu rupiah yang diambil terdakwa tanpa seijin pemiliknya dan sepeda motor tersebut bukan milik terdakwa baik sebagian maupun seluruhnya akan tetapi milik saksi yati nurhayati",
+      "line": 156,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 434,
+      "id": "p156"
+    },
+    {
+      "text": "dengan demikian unsur ini pun telah terpenuhi",
+      "line": 157,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 45,
+      "id": "p157_1"
+    },
+    {
+      "text": "ad",
+      "line": 157,
+      "section": "fakta",
+      "column_start": 46,
+      "column_end": 48,
+      "id": "p157_2"
+    },
+    {
+      "text": "4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 158,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p158"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dalam unsur ini pelaku mengambil dan menguasai barang yang tersebut memang sengaja untuk dimiliki dihaki dan hal itu tidak dikehendaki oleh yang berhak yang punya barang",
+      "line": 159,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "p159"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi saksi maupun keterangan terdakwa dengan dihubungkan adanya barang bukti bahwa terdakwa telah mengambil 1 satu unit sepeda motor fit s nomor polisi b 6183 pbd warna hitam silver tahun 2004 terdakwa bermaksud untuk menguasai barang yang diambilnya dengan cara terdakwa men hongkong lubang kunci stang sepeda motor fit s nomor polisi b 6183 pbd milik saksi yati nurhayati menggunakan kunci leter t sambil memutar kunci leter t tersebut dan setelah kunci motor rusak dan dalam keadaan on lampu hijau menyala terdakwa melepaskan kunci leter t kemudian menghidupkannya untuk dikendarai untuk dititipkan di saksi dede riyana",
+      "line": 160,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 655,
+      "id": "p160"
+    },
+    {
+      "text": "dengan demikian unsur ini pun telah terpenuh",
+      "line": 161,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 44,
+      "id": "p161_1"
+    },
+    {
+      "text": "ad 5 unsur untuk masuk ke tempat melakukan kejahatan atau sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan mamakai anak kunci palsu",
+      "line": 161,
+      "section": "fakta",
+      "column_start": 45,
+      "column_end": 219,
+      "id": "p161_2"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi saksi maupun keterangan terdakwa dengan dihubungkan adanya barang bukti bahwa terdakwa telah mengambil 1 satu unit sepeda motor fit s nomor polisi b 6183 pbd warna hitam silver tahun 2004 terdakwa bermaksud untuk menguasai barang yang diambilnya dengan cara terdakwa men hongkong lubang kunci stang sepeda motor fit s nomor polisi b 6183 pbd milik saksi yati nurhayati menggunakan kunci leter t sambil memutar kunci leter t tersebut dan setelah kunci motor rusak dan dalam keadaan on lampu hijau menyala terdakwa melepaskan kunci leter t kemudian menghidupkannya untuk dikendarai untuk dititipkan di saksi dede riyana",
+      "line": 162,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 655,
+      "id": "p162"
+    },
+    {
+      "text": "dengan demikian unsur dengan mamakai anak kunci palsu telah terpenuh",
+      "line": 163,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p163"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh jaksa penuntut umum dengan dakwaan dakwaan tunggal yaitu pasal 363 ayat 1 ke 5 kuhp",
+      "line": 144,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "c144"
+    },
+    {
+      "text": "menimbang bahwa pasal 363 ayat 1 ke 5 kuhp yang unsur unsurnya sebagai berikut",
+      "line": 145,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 78,
+      "id": "c145"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 146,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c146"
+    },
+    {
+      "text": "2 mengambil barang sesuatu",
+      "line": 147,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "c147"
+    },
+    {
+      "text": "3 yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 148,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "c148"
+    },
+    {
+      "text": "4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 149,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c149"
+    },
+    {
+      "text": "5 untuk masuk ke tempat melakukan kejahatan atau sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan mamakai anak kunci palsu",
+      "line": 150,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 165,
+      "id": "c150"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 144,
+        "start_column": 0,
+        "end_line": 163,
+        "end_column": 68
+      },
+      "passage_ids": [
+        "p150",
+        "p151",
+        "p152_1",
+        "p152_2",
+        "p153",
+        "p154_1",
+        "p154_2",
+        "p155",
+        "p156",
+        "p157_1",
+        "p157_2",
+        "p158",
+        "p159",
+        "p160",
+        "p161_1",
+        "p161_2",
+        "p162",
+        "p163"
+      ],
+      "context_ids": [
+        "c144",
+        "c145",
+        "c146",
+        "c147",
+        "c148",
+        "c149",
+        "c150"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 150,
+            "start_column": 166,
+            "end_line": 152,
+            "end_column": 51
+          },
+          "passage_ids": [
+            "p150",
+            "p151",
+            "p152_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil barang sesuatu",
+          "source_span": {
+            "start_line": 152,
+            "start_column": 51,
+            "end_line": 154,
+            "end_column": 44
+          },
+          "passage_ids": [
+            "p152_2",
+            "p153",
+            "p154_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur yang seluruhnya atau sebagian milik orang lain",
+          "source_span": {
+            "start_line": 154,
+            "start_column": 45,
+            "end_line": 157,
+            "end_column": 45
+          },
+          "passage_ids": [
+            "p154_2",
+            "p155",
+            "p156",
+            "p157_1"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 157,
+            "start_column": 46,
+            "end_line": 161,
+            "end_column": 44
+          },
+          "passage_ids": [
+            "p157_2",
+            "p158",
+            "p159",
+            "p160",
+            "p161_1"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur untuk masuk ke tempat melakukan kejahatan atau sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan mamakai anak kunci palsu",
+          "source_span": {
+            "start_line": 161,
+            "start_column": 45,
+            "end_line": 163,
+            "end_column": 68
+          },
+          "passage_ids": [
+            "p161_2",
+            "p162",
+            "p163"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 144,
+    "end_line": 163,
+    "source_span": {
+      "start_line": 144,
+      "start_column": 0,
+      "end_line": 163,
+      "end_column": 68
+    },
+    "notes": [
+      "The final element heading and conclusion are inline after the preceding element conclusion and are split at the exact source boundary.",
+      "The article analysis has one examined charge: Pasal 363 ayat 1 ke 5 KUHP."
+    ]
+  }
+}

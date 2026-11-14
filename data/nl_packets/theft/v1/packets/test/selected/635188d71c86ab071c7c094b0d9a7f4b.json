@@ -1,0 +1,512 @@
+{
+  "packet_id": "635188d71c86ab071c7c094b0d9a7f4b",
+  "case_id": "635188d71c86ab071c7c094b0d9a7f4b",
+  "case_label": "635188d71c86ab071c7c094b0d9a7f4b.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/635188d71c86ab071c7c094b0d9a7f4b.xml",
+    "sha256": "07c1f143d4848ef394316d99e1052088132096d3679c91d59c4634bfaedbee91",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 259,
+      "section": "pertimbangan_hukum",
+      "column_start": 99,
+      "column_end": 116,
+      "id": "p259"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah orang sebagai manusia atau badan hukum atau korporasi yang dapat dipertanggungjawabkan atas perbuatan yang dilakukan in casu dalam perkara ini yang dimaksud dengan barang siapa adalah terdakwa misbah nugroho surya alamsyah bin marjono yang diajukan oleh penuntut umum sebagai para terdakwa dalam persidangan dimana baik saksi saksi maupun terdakwa telah menerangkan bahwa baik identitas maupun orangnya para terdakwa adalah orang yang bernama terdakwa misbah nugroho surya alamsyah bin marjono sehingga oleh karenanya unsur hukum barang siapa ini telah terpenuhi",
+      "line": 260,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 619,
+      "id": "p260_1"
+    },
+    {
+      "text": "ad 2 mengambil sesuatu barang seluruhnya atau sebagian milik orang lain",
+      "line": 260,
+      "section": "pertimbangan_hukum",
+      "column_start": 620,
+      "column_end": 691,
+      "id": "p260_2"
+    },
+    {
+      "text": "menimbang bahwa perbuatan mengambil barang yang disyaratkan dalam hal ini adalah termasuk juga memindahkan barang yang mempunyai nilai ekonomis dari suatu tempat ke tempat lainnya dan barang tersebut dikuasai sepenuhnya secara nyata dalam pengertian secara meteriil mengambil adalah suatu tingkah laku yang disengaja pada umumnya dengan menggunakan jari jari tangan yang kemudian diarahkan pada suatu benda menyentuh memegang mengangkat lalu membawa dan memindahkan ke tempat lain atau dalam kekuasaannya pengambilan telah selesai jika barang berada pada pelaku",
+      "line": 261,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 561,
+      "id": "p261"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barang adalah benda berwujud maupun benda tidak berwujud yang berharga dan bersifat ekonomis bagi pemiliknya",
+      "line": 262,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 138,
+      "id": "p262"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan sebagian kepunyaan orang lain adalah bahwa barang sebagai objek tidak perlu kepunyaan orang lain secara keseluruhan sebagian dari barang tersebut dapat menjadi objek walaupun sebagian lagi adalah kepunyaan pelaku sendiri",
+      "line": 263,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 257,
+      "id": "p263"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta dipersidangan yaitu dari keterangan para saksi dan terdakwa bahwa berawal pada hari rabu tanggal 21 juni 2018 terdakwa berangkat dari ds kopeng kab magelang dengan mengendarai mobil honda brio warna hitam yang dirental dari galih selama 24 jam dengan sewa rp 320 000 00 tiga ratus dua puluh ribu rupiah untuk menemui saksi aldi mulyadi alias monyet dirumah temannya bernama hendra yang beralamat di kecamatan bringin kabupaten semarang",
+      "line": 264,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 475,
+      "id": "p264"
+    },
+    {
+      "text": "bahwa terdakwa mengajak saksi aldi mulyadi untuk mengambil barang milik saksi korban tuminah secara paksa dengan mencegat dijalan pada saat saksi korban tuminah hendak pergi ke pasar namun saksi aldi mulyadi merasa ragu untuk melakukan perbuatan tersebut kalau hanya berdua lalu hendra menjawab ada orang yang mau diajak yakni rendra dalam pencarian oleh karena rendra tidak bisa dihubungi via telepon terdakwa bersama hendra mendatangi rumah rendra selanjutnya terdakwa kembali ke rumah hendra bersama hendra dan rendra untuk menemui saksi aldi",
+      "line": 265,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 545,
+      "id": "p265"
+    },
+    {
+      "text": "bahwa pada jam 18 00 wib terdakwa mengajak saksi aldi mulyadi untuk menemui teman terdakwa yang bernama randi untuk meminjam senjata tajam berupa samurai dan sangkur selanjutnya terdakwa pergi menuju rumah kontrakannya yang berada di ds donohudan kec ngemplak kab boyolali",
+      "line": 266,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 272,
+      "id": "p266"
+    },
+    {
+      "text": "bahwa pada hari kamis tanggal 22 juni 2018 sekira jam 01 00 wib terdakwa bersama sama dengan saksi aldi mulyadi dan rendra berangkat dari kontrakan terdakwa di donohudan menuju kemusu dengan mengendarai mobil brio warna hitam tersebut dan sesampainya di kemusu sekira jam 03 30 wib terdakwa menunjukkan kepada saksi aldi mulyadi dan rendra lokasi jalan kampung desa sarimulyo yang akan dilewati oleh saksi korban tuminah untuk pergi kepasar yang merupakan lokasi nantinya saksi tuminah akan dicegat untuk dimintai barang barangnya kemudian terdakwa bersama saksi aldi mulyadi dan rendra menunggu dipertigaan jalan tersebut",
+      "line": 267,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 622,
+      "id": "p267"
+    },
+    {
+      "text": "bahwa sekitar jam 05 00 wib terdakwa melihat saksi tuminah berboncengan dengan suaminya yakni saksi sukamto melewati jalan kampung desa sarimulyo dengan menggunakan sepeda motor supra terdakwa dengan mengemudikan mobil brio warna hitam tersebut mengikuti saksi tuminah dari belakang dan sekitar 500 lima ratus meter kemudian menyalip dan menghentikan mobil tepat didepan sepeda motor saksi korban tuminah dan saksi sukamto hingga berhenti karena sepeda motor terhalang oleh mobil terdakwa di saat itu juga saksi aldi mulyadi dan rendra turun dari mobil dengan membawa senjata tajam dimana saksi aldi mulyadi membawa sangkur dan rendra membawa samurai sedangkan terdakwa tetap berada didalam mobil posisi sopir",
+      "line": 268,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 709,
+      "id": "p268"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi sukamto saksi tuminah yang bersesuaian dengan keterangan saksi aldi mulyadi dan terdakwa bahwa saksi aldi mulyadi dan rendra menodongkan senjata yang dibawanya kearah saksi korban tuminah dan saksi sukamto dimana waktu itu saksi tuminah posisi sudah turun dari sepeda motor sedangkan saksi sukamto masih berada diatas motor dengan mengancam dengan mengatakan ojo bengok bengok yen bengok bengok tak pateni jangan teriak teriak kalau teriak nanti saya bunuh dan rendra yang mengahampiri saksi korban tuminah dan merebut tas yang dibawa saksi korban tuminah namun sempat terjadi tarik menarik antara rendra dan saksi korban tuminah sambil berkata ya allah ya allah kemudian saksi aldi mulyadi mengatakan kepada saksi tuminah kekno kekno yen ora tak pateni koe berikan berikan kalau tidak nanti kamu kubunuh setelah itu saksi korban tuminah melepaskan tasnya selanjutnya rendra berjalan menuju mobil dengan membawa tas saksi korban tuminah tersebut dan setelah itu saksi aldi mulyadi mengambil kunci sepeda motor saksi sukamto selanjutnya terdakwa menjalankan mobil dengan kencang dan saksi aldi mulyadi sempat membuang kunci motor yang dibawa tadi dijalan dengan pembagian masing masing mendapat",
+      "line": 269,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1238,
+      "id": "p269"
+    },
+    {
+      "text": "bahwa di jembatan yang berada di kec bringin kab semarang terdakwa bersama dengan saksi aldi mulyadi dan rendra membagi hasil kajahatannya berupa sejumlah uang rp 17 000 000 00 tujuh belas juta rupiah bagian rp 5 500 000 00 lima juta lima ratus ribu rupiah sedangkan yang rp 500 000 00 lima ratus ribu rupiah dipakai untuk membayar rental mobil setelah itu terdakwa mengantar pulang rendra dan mengantar saksi aldi mulyadi kerumah hendra",
+      "line": 270,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 437,
+      "id": "p270"
+    },
+    {
+      "text": "bahwa terdakwa bersama dengan saksi aldi mulyadi dan rendra mengambil barang milik saksi tuminah di jalan kampung desa sarimulyo kec kemusu kab boyolali sebelumnya tidak ada ijin dari saksi tuminah melainkan dengan cara paksa disertai dengan ancaman menggunakan senjata tajam",
+      "line": 271,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 275,
+      "id": "p271"
+    },
+    {
+      "text": "bahwa akibat perbuatan terdakwa bersama dengan saksi aldi mulyadi dan rendra tersebut saksi tuminah mengalami kerugian materiil kurang lebih sebesar rp 17 000 000 tujuh belas juta rupiah",
+      "line": 272,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 186,
+      "id": "p272"
+    },
+    {
+      "text": "menimbang bahwa dari rangkaian peristiwa tersebut jelaslah bahwa terdakwa bersama saksi aldi mulyadi dan rendra telah melakukan mengambil kunci kontak sepeda motor tas yang berisi uang sejumlah rp 17 000 000 tujuh belas juta rupiah beserta surat surat didalamnya milik saksi korban tuminah dengan demikian maka unsur hukum mengambil sesuatu barang seluruhnya atau sebagian milik orang lain telah terpenuhi",
+      "line": 273,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 405,
+      "id": "p273_1"
+    },
+    {
+      "text": "ad 3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 273,
+      "section": "pertimbangan_hukum",
+      "column_start": 406,
+      "column_end": 460,
+      "id": "p273_2"
+    },
+    {
+      "text": "menimbang bahwa maksud dari unsur ini bahwa perbuatan mengambil barang milik orang lain itu harus ditujukan untuk memilikinya dengan melawan hukum yang mengandung pengertian bahwa memperoleh atau mengambil sesuatu barang sengaja tanpa izin dan tanpa sepengetahuan atau bukan atas perintah dari pemiliknya serta dengan cara bertentangan dengan undang undang atau etika pergaulan",
+      "line": 274,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 377,
+      "id": "p274"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta dipersidangan bahwa setelah terdakwa bersama saksi aldi mulyadi dan rendra mengambil kunci kontak sepeda motor tas yang berisi uang sejumlah rp 17 000 000 tujuh belas juta rupiah beserta surat surat didalamnya milik saksi korban tuminah dan saksi sukamto tidak seijin dari pemiliknya dan kunci kontak sepeda motor telah dibuang saksi aldi mulyadi diperjalanan untuk tas serta surat surat didalamnya dibawa oleh rendra sedangkan uang sejumlah rp 17 000 000 00 tujuh belas juta rupiah telah dibagi dengan pembagian masing masing mendapat bagian rp 5 500 000 00 lima juta lima ratus ribu rupiah sedangkan yang rp 500 000 00 lima ratus ribu rupiah dipakai untuk membayar rental mobil dengan demikian maka unsur hukum dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi pula",
+      "line": 275,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 817,
+      "id": "p275_1"
+    },
+    {
+      "text": "ad 4 dengan didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau untuk peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 275,
+      "section": "pertimbangan_hukum",
+      "column_start": 818,
+      "column_end": 1125,
+      "id": "p275_2"
+    },
+    {
+      "text": "menimbang bahwa unsur hukum ini bersifat alternatif hal ini terlihat dari tanda koma dan kata sambung atau dalam perumusannya sehingga dengan terpenuhinya salah satu kriteria dalam unsur hukum ini maka unsur hukum ini telah terpenuhi pula",
+      "line": 276,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 238,
+      "id": "p276"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur ini adalah kekerasan atau ancaman kekerasan tersebut harus dilakukan kepada orang bukan kepada barang dan dapat dilakukan sebelumnya pada saat atau setelah pencurian dilakukan menurut doktrin kekerasan adalah setiap perbuatan yang terdiri atas digunakannya kekuatan badan yang tidak ringan atau agak berat yang ditujukan kepada orang yang menjadikan tidak berdaya penggunaan kekuatan fisik adalah ciri dari kekerasan yang membedakannya dengan ancaman kekerasan yang membuat secara psikis pada orang menjadi tidak berdaya",
+      "line": 277,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 563,
+      "id": "p277"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum dipersidangan dan uraian peristiwa pada unsur kedua tersebut diatas menjadi satu kesatuan dengan peristiwa ini",
+      "line": 278,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 156,
+      "id": "p278"
+    },
+    {
+      "text": "menimbang bahwa setelah terdakwa dengan mengendarai mobil honda brio berhasil menghentikan saksi sukamto yang mengendarai sepeda motor kemudian saksi aldi mulyadi dan rendra turun dari mobil menodongkan senjata yang dibawanya yaitu saksi aldi mulyadi membawa sangkur sedangkan red r membawa samurai kearah saksi korban tuminah dan saksi sukamto dimana waktu itu saksi korban tuminah posisi sudah turun dari sepeda motor sedangkan saksi sukamto masih berada diatas motor dengan mengancam dengan mengatakan ojo bengok bengok yen bengok bengok tak pateni jangan teriak teriak kalau teriak nanti saya bunuh dan rendra yang mengahampiri saksi korban tuminah dan merebut tas yang dibawa saksi korban tuminah namun sempat terjadi tarik menarik antara rendra dan saksi korban tuminah sambil berkata ya allah ya allah kemudian saksi aldi mulyadi mengatakan kepada saksi tuminah kekno kekno yen ora tak pateni koe berikan berikan kalau tidak nanti kamu kubunuh setelah itu saksi korban tuminah melepaskan tasnya selanjutnya rendra berjalan menuju mobil dengan membawa tas saksi korban tuminah tersebut dan setelah itu saksi aldi mulyadi mengambil kunci sepeda motor saksi sukamto selanjutnya terdakwa menjalankan mobil dengan kencang dan saksi aldi mulyadi sempat membuang kunci motor yang dibawa tadi dijalan dengan demikian maka unsur hukum dengan didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang telah terpenuhi pula",
+      "line": 279,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1447,
+      "id": "p279"
+    },
+    {
+      "text": "ad 5 dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang berjalan",
+      "line": 280,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 160,
+      "id": "p280"
+    },
+    {
+      "text": "menimbang bahwa unsur hukum ini bersifat alternatif hal ini terlihat dari tanda koma dan kata sambung atau dalam perumusannya sehingga dengan terpenuhinya salah satu kriteria dalam unsur hukum ini maka unsur hukum ini telah terpenuhi pula",
+      "line": 281,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 238,
+      "id": "p281"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud waktu malam dalam pasal 98 kuhp adalah waktu antara matahari terbenam dan matahari terbit",
+      "line": 282,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 119,
+      "id": "p282"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi saksi dan keterangan terdakwa bahwa kejadian terjadi pada hari kamis tanggal 22 juni 2017 sekitar pukul 05 00 wib di jalan kampung desa sarimulyo kecamatan kemusu kabupaten boyolali yang menandakan terjadi masih masuk dalam kualifikasi malam dan dilakukan dijalan umum dengan demikian maka unsur hukum dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang berjalan telah terpenuhi pula",
+      "line": 283,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 516,
+      "id": "p283"
+    },
+    {
+      "text": "ad 6 yang dilakukan dua orang atau lebih dengan bersekutu",
+      "line": 284,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p284"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan yang dilakukan oleh dua orang atau lebih dengan cara bersekutu adalah perbuatan tersebut dilakukan oleh lebih dari 1 satu orang dimana para pelaku tersebut telah terjalin kerja sama yang sangat erat antara para pelaku untuk melakukan perbuatan pidana tersebut",
+      "line": 285,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 296,
+      "id": "p285"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum tersebut bahwa perbuatan pencurian yang dilakukan kekerasan pada hari kamis tanggal 22 juni 2017 sekitar pukul 05 00 wib di jalan kampung desa sarimulyo kecamatan kemusu kabupaten boyolali dilakukan oleh terdakwa bersama saksi aldi mulyadi alias monyet dan rendra dimana terdakwa sebagai yang mempunyai ide dan meminjam mobil serta senjata tajam berupa 1 satu bilah pedang samurai warna sarung hitam dan 1 satu bilah sangkur warna sarung hijau doreng yang bertugas membawa mobil dengan menunjukkan tempat lokasi kejadian serta membagi hasil kejahatan untuk saksi aldi mulyadi bertugas membantu rendra untuk menakuti korban dengan membawa senjata tajam berupa sangkur dan mengambil kunci kontak sepeda motor serta membuangnya dijalan dan untuk rendra bertugas menakut korban dengan membawa senjata tajam berupa samurai serta menarik atau mengambil tas yang dipegang oleh saksi korban tuminah dengan demikian maka unsur hukum yang dilakukan dua orang atau lebih dengan bersekutu telah terpenuhi pula",
+      "line": 286,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1036,
+      "id": "p286"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 251,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c251"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum didakwa dengan dakwaan yang berbentuk alternatif sehingga majelis hakim dengan memperhatikan fakta fakta hukum tersebut diatas memilih langsung dakwaan alternatif ke satu sebagaimana diatur dalam pasal 365 ayat 2 ke 1 ke 2 kitab undang undang hukum pidana kuhp yang unsur unsurnya sebagai berikut",
+      "line": 252,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 354,
+      "id": "c252"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 253,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c253"
+    },
+    {
+      "text": "2 mengambil sesuatu barang seluruhnya atau sebagian milik orang lain",
+      "line": 254,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "c254"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 255,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c255"
+    },
+    {
+      "text": "4 didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk menyiapkan atau mempermudah pencurian itu atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 256,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 292,
+      "id": "c256"
+    },
+    {
+      "text": "5 dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang berjalan",
+      "line": 257,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 157,
+      "id": "c257"
+    },
+    {
+      "text": "6 dilakukan dua orang atau lebih dengan bersekutu",
+      "line": 258,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 49,
+      "id": "c258"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur hukum tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 259,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 98,
+      "id": "c259"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat (2) ke-1 dan ke-2 KUHP"
+      ],
+      "charge": "dakwaan alternatif kesatu",
+      "source_span": {
+        "start_line": 252,
+        "start_column": 0,
+        "end_line": 286,
+        "end_column": 1036
+      },
+      "passage_ids": [
+        "p259",
+        "p260_1",
+        "p260_2",
+        "p261",
+        "p262",
+        "p263",
+        "p264",
+        "p265",
+        "p266",
+        "p267",
+        "p268",
+        "p269",
+        "p270",
+        "p271",
+        "p272",
+        "p273_1",
+        "p273_2",
+        "p274",
+        "p275_1",
+        "p275_2",
+        "p276",
+        "p277",
+        "p278",
+        "p279",
+        "p280",
+        "p281",
+        "p282",
+        "p283",
+        "p284",
+        "p285",
+        "p286"
+      ],
+      "context_ids": [
+        "c252",
+        "c253",
+        "c254",
+        "c255",
+        "c256",
+        "c257",
+        "c258",
+        "c259"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barang siapa",
+          "source_span": {
+            "start_line": 259,
+            "start_column": 99,
+            "end_line": 260,
+            "end_column": 620
+          },
+          "passage_ids": [
+            "p259",
+            "p260_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil sesuatu barang seluruhnya atau sebagian milik orang lain",
+          "source_span": {
+            "start_line": 260,
+            "start_column": 620,
+            "end_line": 273,
+            "end_column": 406
+          },
+          "passage_ids": [
+            "p260_2",
+            "p261",
+            "p262",
+            "p263",
+            "p264",
+            "p265",
+            "p266",
+            "p267",
+            "p268",
+            "p269",
+            "p270",
+            "p271",
+            "p272",
+            "p273_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 273,
+            "start_column": 406,
+            "end_line": 275,
+            "end_column": 818
+          },
+          "passage_ids": [
+            "p273_2",
+            "p274",
+            "p275_1"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 dengan didahului, disertai atau diikuti dengan kekerasan atau ancaman kekerasan",
+          "source_span": {
+            "start_line": 275,
+            "start_column": 818,
+            "end_line": 279,
+            "end_column": 1447
+          },
+          "passage_ids": [
+            "p275_2",
+            "p276",
+            "p277",
+            "p278",
+            "p279"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang berjalan",
+          "source_span": {
+            "start_line": 280,
+            "start_column": 0,
+            "end_line": 283,
+            "end_column": 516
+          },
+          "passage_ids": [
+            "p280",
+            "p281",
+            "p282",
+            "p283"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6 yang dilakukan dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 284,
+            "start_column": 0,
+            "end_line": 286,
+            "end_column": 1036
+          },
+          "passage_ids": [
+            "p284",
+            "p285",
+            "p286"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 251,
+    "end_line": 286,
+    "source_span": {
+      "start_line": 251,
+      "start_column": 0,
+      "end_line": 286,
+      "end_column": 1036
+    },
+    "notes": [
+      "Uraian fakta hukum menyebut kejadian 22 Juni 2017, sedangkan pertimbangan baris 264 menyebut 21 Juni 2018; kedua teks dipertahankan tanpa perbaikan."
+    ]
+  }
+}

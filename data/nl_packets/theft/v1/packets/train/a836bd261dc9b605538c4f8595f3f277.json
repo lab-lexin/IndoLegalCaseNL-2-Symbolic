@@ -1,0 +1,458 @@
+{
+  "packet_id": "a836bd261dc9b605538c4f8595f3f277",
+  "case_id": "a836bd261dc9b605538c4f8595f3f277",
+  "case_label": "a836bd261dc9b605538c4f8595f3f277.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/a836bd261dc9b605538c4f8595f3f277.xml",
+    "sha256": "f4062e1b771d46116ed11b8147946af07c7baeb2745c7c3f03f06fa4bcac9229",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 187,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p187"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barang siapa dalam rumusan delik ini adalah siapa saja artinya setiap orang yang dapat bertindak sebagai subyek hukum serta mampu bertanggungjawab toerekenings vaan baarheid atas segala perbuatan yang telah dilakukan",
+      "line": 188,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 259,
+      "id": "p188"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara ini penuntut umum telah menghadapkan terdakwa lengkap dengan identitasnya dan menurut keterangan saksi saksi yang diberikan di bawah sumpah dimana atas pertanyaan majelis hakim telah mengaku dan membenarkan orang yang disebut dalam surat dakwaan tersebut adalah terdakwa saifur rozi alias pur bin kurdi sebagai pelakunya dan memperhatikan pula kemampuan serta keadaan terdakwa selama proses pemeriksaan di persidangan ternyata terdakwa adalah orang yang tergolong sehat baik secara fisik maupun mental serta bukan termasuk orang yang sakit jiwanya sebagaimana dimaksud dalam pasal 44 kuhp oleh karena itu para terdakwa dapat dipertanggungjawabkan atas perbuatan yang dilakukannya",
+      "line": 189,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 709,
+      "id": "p189"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan sebagaimana terurai di atas maka majelis hakim berpendapat bahwa unsur barang siapa telah terpenuhi namun demikian apakah terdakwa adalah subyek hukum dalam artian pelaku suatu perbuatan pidana hal tersebut harus dikaitkan dengan unsur unsur selebihnya dari pasal yang didakwakan dengan demikian majelis hakim akan mempertimbangkan terlebih dahulu mengenai unsur unsur lain dari pasal dakwaan ini",
+      "line": 190,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 437,
+      "id": "p190"
+    },
+    {
+      "text": "ad 2 mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 191,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 80,
+      "id": "p191"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil sesuatu barang adalah apabila suatu barang telah berpindah tempat dari tempatnya semula dengan tujuan untuk memiliki barang tersebut",
+      "line": 192,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 179,
+      "id": "p192"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur yang seluruhnya atau sebagian kepunyaan orang lain adalah menurut koster henke komentar w v s dengan mengambil saja belum merupakan pencurian karena harus seluruhnya atau sebagian kepunyaan orang lain lagi pula pengambilan itu harus dengan maksud untuk memilikinya bertentangan dengan hak pemiliknya",
+      "line": 193,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 342,
+      "id": "p193"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang adalah semua benda yang berwujud atau benda yang tak berwujud karena sifat tindak pidana pencurian ialah merugikan kekayaan si korban maka barang yang diambil harus berharga walaupun harga ini tidak selalu mempunyai nilai ekonomis akan tetapi bila mempunyai nilai ekonomis maka barang itu harus mempunyai harga di atas rp 250 00 dua ratus lima puluh rupiah",
+      "line": 194,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 400,
+      "id": "p194"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap di persidangan yaitu pada hari selasa tanggal 12 februari 2019 sekira jam 04 30 wib di rumah saksi moch ikhwan bin sumijan jalan desa bogangin rt 06 rw 02 kecamatan sumberrejo kabupaten bojonegoro telah terjadi pencurian 1 satu unit handphone merek vivo _unk_ s dengan nomor imei 1",
+      "line": 195,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 336,
+      "id": "p195"
+    },
+    {
+      "text": "863915032475258 imei 2",
+      "line": 196,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p196"
+    },
+    {
+      "text": "863915032475241",
+      "line": 197,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 15,
+      "id": "p197"
+    },
+    {
+      "text": "menimbang bahwa pada hari selasa tanggal 12 februari 2019 sekira jam 04 30 wib rumah saksi moch ikhwan bin sumijan dalam keadaan sepi kemudian terdakwa menuju rumah saksi dan mencongkel jendela rumah tersebut menggunakan obeng yang sudah tersedia di sebelah rumah saksi selanjutnya terdakwa memasukkan tangannya untuk mengambil handphone tersebut di atas kasur",
+      "line": 198,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 360,
+      "id": "p198"
+    },
+    {
+      "text": "menimbang bahwa atas perbuatan terdakwa saksi moch ikhwan bin sumijan mengalami kerugian sebesar rp 2 300 000 dua juta tiga ratus ribu rupiah",
+      "line": 199,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 141,
+      "id": "p199"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan sebagaimana terurai di atas maka majelis hakim berpendapat bahwa unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 200,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 253,
+      "id": "p200"
+    },
+    {
+      "text": "ad 3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 201,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "p201"
+    },
+    {
+      "text": "menimbang bahwa dengan maksud untuk memiliki barang adalah berbuat sesuatu terhadap suatu barang seolah olah barang itu adalah miliknya",
+      "line": 202,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 135,
+      "id": "p202"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan melawan hukum adalah perbuatan tersebut bertentangan dengan hukum atau tidak sesuai dengan larangan atau keharusan hukum atau menyerang suatu kepentingan yang dilindungi oleh hukum dalam hal ini yang dimaksud dengan hukum adalah hukum positif",
+      "line": 203,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 279,
+      "id": "p203"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap di persidangan yaitu",
+      "line": 204,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 75,
+      "id": "p204"
+    },
+    {
+      "text": "bahwa pada awalnya terdakwa mencari bekicot menggunakan sepeda motor suzuki smash setelah selesai mencari bekicot terdakwa melewati rumah milik saksi moch ikhwan bin sumijan karena situasinya sepi kemudian terdakwa melakukan pengambilan barang berupa handphone milik adik moch ikhwan bin sumijan selanjutnya terdakwa membawa handphone tersebut ke rumah dan keesokan harinya terdakwa menjual handphone tersebut kepada muhammad abdul rois seharga rp 450 000 empat ratus lima puluh ribu rupiah",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 490,
+      "id": "p205"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi muhammad abdul rois bin suwono handphone tersebut diperoleh dari terdakwa yang menyuruh untuk menjualkan handphone tersebut dengan harga rp 450 000 empat ratus lima puluh ribu rupiah kemudian saksi muhammad abdul rois bin suwono telah menjual handphone tersebut dengan harga rp 520 000 lima ratus dua puluh ribu rupiah atas kegiatan jual beli tersebut saksi muhammad abdul rois bin suwono memperoleh upah rp 70 000 tujuh puluh ribu rupiah",
+      "line": 206,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 476,
+      "id": "p206"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan sebagaimana terurai di atas maka majelis hakim berpendapat bahwa unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 207,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 177,
+      "id": "p207"
+    },
+    {
+      "text": "ad 4 yang dilakukan pada malam hari antara terbenam dan terbit dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada di situ tanpa diketahui atau tanpa dikehendaki oleh yang berhak",
+      "line": 208,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 223,
+      "id": "p208"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud malam hari adalah waktu antara matahari terbenam dan matahari terbit dan pengertian rumah adalah suatutempat yang dipergunakan untuk berdiam siang malam artinya untuk makan tidur dan sebagainya",
+      "line": 209,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 223,
+      "id": "p209"
+    },
+    {
+      "text": "menimbang bahwa perbuatan pidana yang dilakukan oleh terdakwa terjadi di sebuah rumah pada waktu antara matahari terbenam dan matahari terbit sebagaimana fakta yang terungkap dalam persidangan sebagai berikut",
+      "line": 210,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 208,
+      "id": "p210"
+    },
+    {
+      "text": "bahwa pada hari selasa tanggal 12 februari 2019 sekira jam 04 30 wib di rumah saksi moch ikhwan bin sumijan jalan desa bogangin rt 06 rw 02 kecamatan sumberrejo kabupaten bojonegoro telah terjadi pencurian 1 satu unit handphone merek vivo _unk_ s dengan nomor imei 1",
+      "line": 211,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 266,
+      "id": "p211"
+    },
+    {
+      "text": "863915032475258 imei 2",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p212"
+    },
+    {
+      "text": "863915032475241",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 15,
+      "id": "p213"
+    },
+    {
+      "text": "bahwa pada hari selasa tanggal 12 februari 2019 sekira jam 04 30 wib rumah saksi moch ikhwan bin sumijan dalam keadaan sepi kemudian terdakwa menuju rumah saksi dan mencongkel jendela rumah tersebut menggunakan obeng yang sudah tersedia di sebelah rumah saksi selanjutnya terdakwa memasukkan tangannya untuk mengambil handphone tersebut di atas kasur",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 350,
+      "id": "p214"
+    },
+    {
+      "text": "bahwa di jendela rumah saksi moch ikhwan bin sumijan terdapat bekas congkelan namun saksi tidak tahu secara pasti siapa yang melakukan",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 134,
+      "id": "p215"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan sebagaimana terurai di atas maka majelis hakim berpendapat bahwa unsur yang dilakukan pada malam hari antara terbenam dan terbit dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada di situ tanpa diketahui atau tanpa dikehendaki oleh yang berhak telah terpenuhi",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 346,
+      "id": "p216"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 180,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c180"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan yang berbentuk alternatif sehingga majelis hakim dengan memperhatikan fakta fakta hukum tersebut diatas memilih langsung dakwaan alternatif ke satu sebagaimana diatur dalam pasal 363 ayat 1 ke 3 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 181,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 315,
+      "id": "c181"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 182,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c182"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 183,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "c183"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 184,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c184"
+    },
+    {
+      "text": "4 yang dilakukan pada malam hari antara terbenam dan terbit dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada di situ tanpa diketahui atau tanpa dikehendaki oleh yang berhak",
+      "line": 185,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 220,
+      "id": "c185"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 186,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c186"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 363 ayat 1 ke 3 kuhp"
+      ],
+      "charge": "dakwaan alternatif ke satu",
+      "source_span": {
+        "start_line": 181,
+        "start_column": 0,
+        "end_line": 216,
+        "end_column": 346
+      },
+      "passage_ids": [
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204",
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216"
+      ],
+      "context_ids": [
+        "c181",
+        "c182",
+        "c183",
+        "c184",
+        "c185",
+        "c186"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barang siapa",
+          "source_span": {
+            "start_line": 187,
+            "start_column": 0,
+            "end_line": 190,
+            "end_column": 437
+          },
+          "passage_ids": [
+            "p187",
+            "p188",
+            "p189",
+            "p190"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 191,
+            "start_column": 0,
+            "end_line": 200,
+            "end_column": 253
+          },
+          "passage_ids": [
+            "p191",
+            "p192",
+            "p193",
+            "p194",
+            "p195",
+            "p196",
+            "p197",
+            "p198",
+            "p199",
+            "p200"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 201,
+            "start_column": 0,
+            "end_line": 207,
+            "end_column": 177
+          },
+          "passage_ids": [
+            "p201",
+            "p202",
+            "p203",
+            "p204",
+            "p205",
+            "p206",
+            "p207"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 yang dilakukan pada malam hari antara terbenam dan terbit dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada di situ tanpa diketahui atau tanpa dikehendaki oleh yang berhak",
+          "source_span": {
+            "start_line": 208,
+            "start_column": 0,
+            "end_line": 216,
+            "end_column": 346
+          },
+          "passage_ids": [
+            "p208",
+            "p209",
+            "p210",
+            "p211",
+            "p212",
+            "p213",
+            "p214",
+            "p215",
+            "p216"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 180,
+    "end_line": 216,
+    "source_span": {
+      "start_line": 180,
+      "start_column": 0,
+      "end_line": 216,
+      "end_column": 346
+    },
+    "notes": []
+  }
+}

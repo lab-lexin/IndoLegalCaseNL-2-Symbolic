@@ -1,0 +1,625 @@
+{
+  "packet_id": "8750152d6de10864bcb5f8e683206182",
+  "case_id": "8750152d6de10864bcb5f8e683206182",
+  "case_label": "8750152d6de10864bcb5f8e683206182.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/8750152d6de10864bcb5f8e683206182.xml",
+    "sha256": "531c34267e4f9ccffd458ff674f5d035d44a540e41059ed5e9115593fc63f355",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "unsur ke 1 barang siapa",
+      "line": 258,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p258"
+    },
+    {
+      "text": "menimbang bahwa barang siapa hij die dimaksudkan sebagai kata yang menyatakan kata ganti manusia sebagai subyek hukum pidana dimana manusia yang akan mempertangung jawabkan secara pidana dimana manusia sebagai subjek hukum mampu mempertanggungjawabkan perbuatannya baik secara jasmani maupun rohani dalam perkara ini adalahyang identitasnya secara lengkap diuraikan oleh penuntut umum dalam surat dakwaannya tersebut yaitu para terdakwa dan rohani bernama terdakwa i",
+      "line": 259,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 466,
+      "id": "p259"
+    },
+    {
+      "text": "bahwa di persidangan telah diajukan seorang terdakwa yang telah gunawan mengaku sehat jasmani wibisono als ambon bin nasiri alm dan terdakwa ii wahyudi als gemblong als endus bin tupar dimana dipersidangan para terdakwa membenarkan identitas dirinya sebagaimana tertera dalam surat dakwaan dan para terdakwa mampu menjawab seluruh pertanyaan majelis hakim penuntut umum dengan baik dan lancar dapat mengingat serta menerangkan yang benar sesuai dengan perbuatan yang para terdakwa telah lakukan maka hal tersebut menunjukkan bahwa terdakwa saat melakukan perbuatan maupun saat memberikan keterangan di muka persidangan adalah berada dalam kondisi sehat jasmani dan rohan i sehingga kepada para terdakwa dipandang mampu bertanggungjawab dan saksi saksi juga membenarkan bahwa yang dihadapkan sebagai para terdakwa dalam perkara ini adalah terdakwa i gunawan wibisono als ambon bin nasiri alm dan terdakwa ii wahyudi als gemblong als endus bin tupar sehingga dengan demikian unsur barangsiapa telah terpenuhi",
+      "line": 260,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1006,
+      "id": "p260_1"
+    },
+    {
+      "text": "unsur ke 2 mengambil sesuatu barang yang seluruhnya atau sebagian milik orang lain",
+      "line": 260,
+      "section": "fakta",
+      "column_start": 1007,
+      "column_end": 1089,
+      "id": "p260_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi maupun keterangan para terdakwa dan dikaitkan dengan barang bukti di persidangan maka unsur mengambil disini diartikan sebagai suatu perbuatan memindahkan barang dari tempat semula ke tempat lain ini berarti membawa barang dibawah kekuasaan yang nyata perbuatan mengambil berarti perbuatan yang mengakibatkan barang dibawah kekuasaan yang melakukan atau yang mengakibatkan barang berada di luar kekuasaan pemiliknya dari fakta persidangan terungkap bahwa",
+      "line": 261,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 505,
+      "id": "p261"
+    },
+    {
+      "text": "bahwa pada hari jumat tanggal 16 pebruari 2018 sekitar pukul 22 00 wib di jl pondok joko tingkir kp isep isep kel cebongan kec argomulyo kota salatiga tas saksi korban siti saudah binti abu hanifah diambil secara paksa jambret oleh para terdakwa",
+      "line": 262,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 245,
+      "id": "p262"
+    },
+    {
+      "text": "bahwa barang yang diambil oleh para terdakwa dari saksi korban siti saudah binti abu hanifah alm berupa 1 buah tas warna cream yang berisi",
+      "line": 263,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 138,
+      "id": "p263"
+    },
+    {
+      "text": "1 satu buah hp merk xiaomi 5 warna hitam 1 satu buah hp merk samsung warna putih 1 satu buah hp merk lenovo warna hitam 1 satu buah dompet warna kuning berisi",
+      "line": 264,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 158,
+      "id": "p264"
+    },
+    {
+      "text": "1 satu lembar kartu tanda penduduk ktp an korban 1 satu lembar surat ijin mengemudi sim c an korban 1 satu lembar surat pembelian emas uang tunai sekitar rp 1 000 000 satu juta rupish",
+      "line": 265,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 183,
+      "id": "p265"
+    },
+    {
+      "text": "bahwa barang tersebut sebelum diambil semula untuk 1 satu buah tas warna cream yang didalamnya berisi barang tersebut diatas semula tas saksi korban sti saudah bawa dengan cara di cangklong di pundak sebelah kiri dan saksi saat itu sedang naik sepeda motor yamaha mio fino perjalanan pulang kerumah",
+      "line": 266,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 298,
+      "id": "p266"
+    },
+    {
+      "text": "bahwa para terdakwa mengambil dengan cara pada hari jumat tanggal 16 februari 2018 sekitar pukul 22 00 wib pada saat saksi korban siti saudah perjalanan pulang dari kerja dengan naik sepeda motor tepatnya di jalan pondok joko tingkir kp isep isep kel cebongan kec argomulyo kota salatiga untuk sepeda motor yang saksi korban siti saudah naiki tiba tiba dari sebelah kiri dipepet oleh sepeda motor terdakwa setelah posisi sepeda motor sejajar selanjutnya terdakwa yang dibonceng dengan ciri ciri badan kurus menarik tas yang ada dipundak sebelah kiri terdakwa menarik tas tersebut hingga gantungan tas putus dan terdakwa menggambil tas tersebut selanjutnya sepeda motor terdakwa kabur melarikan diri saksi berusaha mengejar dan berteriak teriak minta tolong namun para terdakwa tidak terkejar karena sepeda motor melaju dengan kencang",
+      "line": 267,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 833,
+      "id": "p267"
+    },
+    {
+      "text": "bahwa para terdakwa mengambil pada waktu menggambil barang barang tersebut tidak ijin dari saksi korban siti saudah binti abu hanifah alm selaku pemilik barang barang tersebut",
+      "line": 268,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 175,
+      "id": "p268"
+    },
+    {
+      "text": "bahwa pada saat kejadian situasi malam hari jalan sepi namun ada penerangan lampu jalan",
+      "line": 269,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 87,
+      "id": "p269"
+    },
+    {
+      "text": "bahwa selain mengambil barang barang milik saksi korban siti saudah binti abu hanifah para terdakwa juga mengambil barang barang milik saksi korban anne ralita chulsum binti slamet yaitu pada hari sabtu tanggal 24 pebruari 2018 pukul 22 45 wib bertempat di perempatan gang smk saraswati banjaran kel mangunsari kec sidomukti kota salatiga yaitu barang berupa",
+      "line": 270,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 358,
+      "id": "p270"
+    },
+    {
+      "text": "1 satu buah tas cangklong warna coklat yang berisi 1 unit hp merk xiomi 4 warna hitam dengan nomor imei 865354037594137 dan 865354037594145 uang tunai sebesar rp 20 000 00 dua puluh ribu rupiah surat surat penting berupa ktp kartu mahasiswa bpjs kartu atm bank bca yang semuanya atas nama saksi sendiri dan juga 1 satu buah kaos oblong warna merah yang dilakukan 2 dua laki lakiyang tidak ia kenal para terdakwa dengan mengendarai sepeda motor honda versa nomor polisi tidak tahu",
+      "line": 271,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 479,
+      "id": "p271"
+    },
+    {
+      "text": "bahwa para terdakwa pernah dihukum sebelumnya",
+      "line": 272,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 45,
+      "id": "p272"
+    },
+    {
+      "text": "bahwa para terdakwa dalam mengambil barang barang milik para saksi korban tidak ada ijin dari pemiliknya",
+      "line": 273,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 104,
+      "id": "p273"
+    },
+    {
+      "text": "bahwa akibat perbuatan para terdakwa saksi korban siti saudah binti abu hanifah alm menderita kerugian sejumlah rp 2 500 000 00 dua juta lima ratus ribu rupiah dan saksi anne ralita chulsum binti slamet menderita kerugian sejumlah rp 1 800 000 00 satu juta delapan ratus ribu rupiah",
+      "line": 274,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 282,
+      "id": "p274"
+    },
+    {
+      "text": "dengan demikian unsur mengambil sesuatu barang yang seluruhnya atau sebagian milik orang lain telah terpenuhi",
+      "line": 275,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 109,
+      "id": "p275_1"
+    },
+    {
+      "text": "unsur ke 3 dengan maksud hendak memiliki barang itu secara melawan hak",
+      "line": 275,
+      "section": "fakta",
+      "column_start": 110,
+      "column_end": 180,
+      "id": "p275_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap dipersidangan bahwa yang dimaksud dengan untuk dimiliki secara melawan hukum adalah tanpa hak atau bertentangan dengan undang undang dalam memperoleh barang tersebut",
+      "line": 276,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 214,
+      "id": "p276"
+    },
+    {
+      "text": "bahwa para terdakwa dalam barang milik saksi korban siti saudah binti abu hanifah alm berupa 1 buah tas warna cream yang berisi",
+      "line": 277,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "p277"
+    },
+    {
+      "text": "1 satu buah hp merk xiaomi 5 warna hitam 1 satu buah hp merk samsung warna putih 1 satu buah hp merk lenovo warna hitam 1 satu buah dompet warna kuning berisi",
+      "line": 278,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 158,
+      "id": "p278"
+    },
+    {
+      "text": "1 satu lembar kartu tanda penduduk ktp an korban 1 satu lembar surat ijin mengemudi sim c an korban 1 satu lembar surat pembelian emas uang tunai sekitar rp 1 000 000 satu juta rupiah dan barang milik saksi korban anne ralita chulsum binti slamet yaitu pada hari sabtu tanggal 24 pebruari 2018 pukul 22 45 wib bertempat di perempatan gang smk saraswati banjaran kel mangunsari kec sidomukti kota salatiga yaitu barang berupa",
+      "line": 279,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 424,
+      "id": "p279"
+    },
+    {
+      "text": "1 satu buah tas cangklong warna coklat yang berisi 1 unit hp merk xiomi 4 warna hitam dengan nomor imei 865354037594137 dan 865354037594145 uang tunai sebesar rp 20 000 00 dua puluh ribu rupiah surat surat penting berupa ktp kartu mahasiswa bpjs kartu atm bank bca yang semuanya atas nama saksi sendiri dan juga 1 satu buah kaos oblong warna merah tanpa seijin dari pemiliknya yaitu saksi korban siti saudah dan saksi korban anne ralita chulsum binti slamet dengan demikian unsur dengan maksud untuk dimiliki secara melawan hukum terpenuhi",
+      "line": 280,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 539,
+      "id": "p280_1"
+    },
+    {
+      "text": "unsur ke 4 dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 280,
+      "section": "fakta",
+      "column_start": 540,
+      "column_end": 603,
+      "id": "p280_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur dilakukan oleh dua orang atau lebih dengan bersekutu adalah perbuatan tersebut dilakukan oleh dua orang atau lebih yang mana itu semua harus bertindak sebagai pembuat atau turut melakukan maka berdasarkan fakta fakta yang terungkap para terdakwa melakukan perbuatan mengambil barang milik saksi korban siti saudah binti abu hanifah alm berupa 1 buah tas warna cream yang berisi",
+      "line": 281,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 420,
+      "id": "p281"
+    },
+    {
+      "text": "1 satu buah hp merk xiaomi 5 warna hitam 1 satu buah hp merk samsung warna putih 1 satu buah hp merk lenovo warna hitam 1 satu buah dompet warna kuning berisi",
+      "line": 282,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 158,
+      "id": "p282"
+    },
+    {
+      "text": "1 satu lembar kartu tanda penduduk ktp an korban 1 satu lembar surat ijin mengemudi sim c an korban 1 satu lembar surat pembelian emas uang tunai sekitar rp 1 000 000 satu juta rupiah dan barang milik saksi korban anne ralita chulsum binti slamet yaitu pada hari sabtu tanggal 24 pebruari 2018 pukul 22 45 wib bertempat di perempatan gang smk saraswati banjaran kel mangunsari kec sidomukti kota salatiga yaitu barang berupa",
+      "line": 283,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 424,
+      "id": "p283"
+    },
+    {
+      "text": "1 satu buah tas cangklong warna coklat yang berisi 1 unit hp merk xiomi 4 warna hitam dengan nomor imei 865354037594137 dan 865354037594145 uang tunai sebesar rp 20 000 00 dua puluh ribu rupiah surat surat penting berupa ktp kartu mahasiswa bpjs kartu atm bank bca yang semuanya atas nama saksi sendiri dan juga 1 satu buah kaos oblong warna merah",
+      "line": 284,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 347,
+      "id": "p284"
+    },
+    {
+      "text": "bahwa cara para terdakwa mengambil barang milik saksi korban siti saudah yaitu pada hari jumat tanggal 16 februari 2018 sekitar pukul 22 00 wib pada saat saksi korban siti saudah perjalanan pulang dari kerja dengan naik sepeda motor tepatnya di jalan pondok joko tingkir kp isep isep kel cebongan kec argomulyo kota salatiga untuk sepeda motor yang saksi korban siti saudah naiki tiba tiba dari sebelah kiri dipepet oleh sepeda motor terdakwa setelah posisi sepeda motor sejajar selanjutnya terdakwa yang dibonceng dengan ciri ciri badan kurus menarik tas yang ada dipundak sebelah kiri terdakwa menarik tas tersebut hingga gantungan tas putus dan terdakwa menggambil tas tersebut selanjutnya sepeda motor terdakwa kabur melarikan diri saksi berusaha mengejar dan berteriak teriak minta tolong namun para terdakwa tidak terkejar karena sepeda motor melaju dengan kencang dan saat itu situasi malam hari jalan sepi namun ada penerangan lampu jalan",
+      "line": 285,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 946,
+      "id": "p285"
+    },
+    {
+      "text": "bahwa selain mengambil barang barang milik saksi korban siti saudah binti abu hanifah para terdakwa juga mengambil barang barang milik saksi korban anne ralita chulsum binti slamet yaitu pada hari sabtu tanggal 24 pebruari 2018 pukul 22 45 wib bertempat di perempatan gang smk saraswati banjaran kel mangunsari kec sidomukti kota salatiga dengan cara yang sama dan para terdakwa pernah dihukum sebelumnya dengan demikian unsur dilakukan oleh dua orang atau lebih dengan bersekutu terpenuhi",
+      "line": 286,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 489,
+      "id": "p286_1"
+    },
+    {
+      "text": "unsur ke 5 apabila beberapa perbuatan mempunyai hubungan yang demikian rupa sehingga harus dianggap sebagai satu tindakan yang dilanjutkan walaupun tia tiap perbuatan itu masing masing merupakan kejahatan atau pelanggaran",
+      "line": 286,
+      "section": "fakta",
+      "column_start": 490,
+      "column_end": 711,
+      "id": "p286_2"
+    },
+    {
+      "text": "menimbang bahwa hoge raad mengartikan voortgezette handeling atau tindakan yang dilanjutkan sebagai perbuatan perbuatan yang sejenis dan sekaligus merupakan pelaksanaan dari satu maksud yang sama yang dilarang oleh undang undang",
+      "line": 287,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 228,
+      "id": "p287"
+    },
+    {
+      "text": "menimbang bahwa dari dari fakta persidangan terungkap bahwa",
+      "line": 288,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "p288"
+    },
+    {
+      "text": "bahwa pada hari jumat tanggal 16 pebruari 2018 sekitar pukul 22 00 wib di jl pondok joko tingkir kp isep isep kel cebongan kec argomulyo kota salatiga tas saksi korban siti saudah binti abu hanifah diambil secara paksa jambret oleh para terdakwa",
+      "line": 289,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 245,
+      "id": "p289"
+    },
+    {
+      "text": "bahwa barang yang diambil oleh para terdakwa dari saksi korban siti saudah binti abu hanifah alm berupa 1 buah tas warna cream yang berisi",
+      "line": 290,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 138,
+      "id": "p290"
+    },
+    {
+      "text": "1 satu buah hp merk xiaomi 5 warna hitam 1 satu buah hp merk samsung warna putih 1 satu buah hp merk lenovo warna hitam 1 satu buah dompet warna kuning berisi",
+      "line": 291,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 158,
+      "id": "p291"
+    },
+    {
+      "text": "1 satu lembar kartu tanda penduduk ktp an korban 1 satu lembar surat ijin mengemudi sim c an korban 1 satu lembar surat pembelian emas uang tunai sekitar rp 1 000 000 satu juta rupish",
+      "line": 292,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 183,
+      "id": "p292"
+    },
+    {
+      "text": "bahwa barang tersebut sebelum diambil semula untuk 1 satu buah tas warna cream yang didalamnya berisi barang tersebut diatas semula tas saksi korban sti saudah bawa dengan cara di cangklong di pundak sebelah kiri dan saksi saat itu sedang naik sepeda motor yamaha mio fino perjalanan pulang kerumah",
+      "line": 293,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 298,
+      "id": "p293"
+    },
+    {
+      "text": "bahwa para terdakwa mengambil dengan cara pada hari jumat tanggal 16 februari 2018 sekitar pukul 22 00 wib pada saat saksi korban siti saudah perjalanan pulang dari kerja dengan naik sepeda motor tepatnya di jalan pondok joko tingkir kp isep isep kel cebongan kec argomulyo kota salatiga untuk sepeda motor yang saksi korban siti saudah naiki tiba tiba dari sebelah kiri dipepet oleh sepeda motor terdakwa setelah posisi sepeda motor sejajar selanjutnya terdakwa yang dibonceng dengan ciri ciri badan kurus menarik tas yang ada disebelah kiri terdakwa menarik tas tersebut hingga gantungan tas putus dan terdakwa menggambil tas tersebut selanjutnya sepeda motor terdakwa kabur melarikan diri saksi berusaha mengejar dan berteriak teriak minta tolong namun para terdakwa tidak terkejar karena sepeda motor melaju dengan kencang",
+      "line": 294,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 826,
+      "id": "p294"
+    },
+    {
+      "text": "bahwa para terdakwa mengambil pada waktu menggambil barang barang tersebut tidak ijin dari saksi korban siti saudah binti abu hanifah alm selaku pemilik barang barang tersebut",
+      "line": 295,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 175,
+      "id": "p295"
+    },
+    {
+      "text": "bahwa pada saat kejadian situasi malam hari jalan sepi namun ada penerangan lampu jalan",
+      "line": 296,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 87,
+      "id": "p296"
+    },
+    {
+      "text": "bahwa selain mengambil barang barang milik saksi korban siti saudah binti abu hanifah para terdakwa juga mengambil barang barang milik saksi korban anne ralita chulsum binti slamet yaitu pada hari sabtu tanggal 24 pebruari 2018 pukul 22 45 wib bertempat di perempatan gang smk saraswati banjaran kel mangunsari kec sidomukti kota salatiga yaitu barang berupa",
+      "line": 297,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 358,
+      "id": "p297"
+    },
+    {
+      "text": "1 satu buah tas cangklong warna coklat yang berisi 1 unit hp merk xiomi 4 warna hitam dengan nomor imei 865354037594137 dan 865354037594145 uang tunai sebesar rp 20 000 00 dua puluh ribu rupiah surat surat penting berupa ktp kartu mahasiswa bpjs kartu atm bank bca yang semuanya atas nama saksi sendiri dan juga 1 satu buah kaos oblong warna merah yang dilakukan 2 dua laki laki yang tidak ia kenal para terdakwa dengan mengendarai sepeda motor honda versa nomor polisi tidak tahu",
+      "line": 298,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 480,
+      "id": "p298"
+    },
+    {
+      "text": "bahwa para terdakwa pernah dihukum sebelumnya",
+      "line": 299,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 45,
+      "id": "p299"
+    },
+    {
+      "text": "bahwa para terdakwa dalam mengambil barang barang milik para saksi korban tidak ada ijin dari pemiliknya",
+      "line": 300,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 104,
+      "id": "p300"
+    },
+    {
+      "text": "bahwa akibat perbuatan para terdakwa saksi korban siti saudah binti abu hanifah alm menderita kerugian sejumlah rp 2 500 000 00 dua juta lima ratus ribu rupiah dan saksi anne ralita chulsum binti slamet menderita kerugian sejumlah rp 1 800 000 00 satu juta delapan ratus ribu rupiah dengan demikian unsur ini telah terpenuhi",
+      "line": 301,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 324,
+      "id": "p301"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa untuk dapat menyatakan para terdakwa bersalah atau tidak melakukan perbuatan pidana sebagaimana yang didakwakan dalam surat dakwaan maka terlebih dahulu akan dipertimbangkan apakah perbuatan perbuatan para terdakwa sebagaimana yang terungkap didalam fakta fakta hukum perkara ini dapat diterapkan ke dalam unsur unsur dakwaan penuntut umum sehingga para terdakwa dapat dipersalahkan atau tidak atas perbuatannya tersebut",
+      "line": 254,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 436,
+      "id": "c254"
+    },
+    {
+      "text": "menimbang bahwa terdakwa diajukan ke persidangan dengan dakwaan dalam bentuk alternatif yaitu pasal 363 ayat 1 ke 4 kuhp jo pasal 65 ayat 1 kuhp atau kedua pasal 365 ayat 2 ke 1 ke 2 kuhp jo pasal 65 ayat 1 kuhp yang mana dalam dakwaan dalam bentuk alternative majelis hakim akan memilih dakwaan yang nilai paling tepat dan sesuai dengan perbuatan para terdakwa yaitu dakwaan pertama pasal 363 ayat 1 ke 4 kuhp jo pasal 65 ayat 1 kuhp yang unsur unsurnya adalah sebagai berikut barang siapa mengambil sesuatu barang yang seluruhnya atau sebagian dengan maksud hendak memiliki barang itu secara 1 2 milik orang lain",
+      "line": 255,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 614,
+      "id": "c255"
+    },
+    {
+      "text": "3 melawan hak dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 256,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 66,
+      "id": "c256"
+    },
+    {
+      "text": "4 5 apabila beberapa perbuatan mempunyai hubungan yang demikian rupa sehingga harus dianggap sebagai satu tindakan yang dilanjutkan walaupun tia tiap perbuatan itu masing masing merupakan kejahatan atau pelanggaran",
+      "line": 257,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 214,
+      "id": "c257"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-4 KUHP jo Pasal 65 ayat (1) KUHP"
+      ],
+      "charge": "dakwaan pertama",
+      "source_span": {
+        "start_line": 255,
+        "start_column": 0,
+        "end_line": 301,
+        "end_column": 324
+      },
+      "passage_ids": [
+        "p258",
+        "p259",
+        "p260_1",
+        "p260_2",
+        "p261",
+        "p262",
+        "p263",
+        "p264",
+        "p265",
+        "p266",
+        "p267",
+        "p268",
+        "p269",
+        "p270",
+        "p271",
+        "p272",
+        "p273",
+        "p274",
+        "p275_1",
+        "p275_2",
+        "p276",
+        "p277",
+        "p278",
+        "p279",
+        "p280_1",
+        "p280_2",
+        "p281",
+        "p282",
+        "p283",
+        "p284",
+        "p285",
+        "p286_1",
+        "p286_2",
+        "p287",
+        "p288",
+        "p289",
+        "p290",
+        "p291",
+        "p292",
+        "p293",
+        "p294",
+        "p295",
+        "p296",
+        "p297",
+        "p298",
+        "p299",
+        "p300",
+        "p301"
+      ],
+      "context_ids": [
+        "c255",
+        "c256",
+        "c257"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "unsur ke 1 barang siapa",
+          "source_span": {
+            "start_line": 258,
+            "start_column": 0,
+            "end_line": 260,
+            "end_column": 1007
+          },
+          "passage_ids": [
+            "p258",
+            "p259",
+            "p260_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "unsur ke 2 mengambil sesuatu barang yang seluruhnya atau sebagian milik orang lain",
+          "source_span": {
+            "start_line": 260,
+            "start_column": 1007,
+            "end_line": 275,
+            "end_column": 110
+          },
+          "passage_ids": [
+            "p260_2",
+            "p261",
+            "p262",
+            "p263",
+            "p264",
+            "p265",
+            "p266",
+            "p267",
+            "p268",
+            "p269",
+            "p270",
+            "p271",
+            "p272",
+            "p273",
+            "p274",
+            "p275_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "unsur ke 3 dengan maksud hendak memiliki barang itu secara melawan hak",
+          "source_span": {
+            "start_line": 275,
+            "start_column": 110,
+            "end_line": 280,
+            "end_column": 540
+          },
+          "passage_ids": [
+            "p275_2",
+            "p276",
+            "p277",
+            "p278",
+            "p279",
+            "p280_1"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "unsur ke 4 dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 280,
+            "start_column": 540,
+            "end_line": 286,
+            "end_column": 490
+          },
+          "passage_ids": [
+            "p280_2",
+            "p281",
+            "p282",
+            "p283",
+            "p284",
+            "p285",
+            "p286_1"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "unsur ke 5 apabila beberapa perbuatan mempunyai hubungan yang demikian rupa sehingga harus dianggap sebagai satu tindakan yang dilanjutkan",
+          "source_span": {
+            "start_line": 286,
+            "start_column": 490,
+            "end_line": 301,
+            "end_column": 324
+          },
+          "passage_ids": [
+            "p286_2",
+            "p287",
+            "p288",
+            "p289",
+            "p290",
+            "p291",
+            "p292",
+            "p293",
+            "p294",
+            "p295",
+            "p296",
+            "p297",
+            "p298",
+            "p299",
+            "p300",
+            "p301"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 254,
+    "end_line": 301,
+    "source_span": {
+      "start_line": 254,
+      "start_column": 0,
+      "end_line": 301,
+      "end_column": 324
+    },
+    "notes": [
+      "The alternative charge under Pasal 365 is mentioned in the opening, but the court selects and examines only the first charge under Pasal 363 jo Pasal 65."
+    ]
+  }
+}

@@ -1,0 +1,773 @@
+{
+  "packet_id": "8aeab040c0a389841b0469a0c22f3d33",
+  "case_id": "8aeab040c0a389841b0469a0c22f3d33",
+  "case_label": "8aeab040c0a389841b0469a0c22f3d33.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/8aeab040c0a389841b0469a0c22f3d33.xml",
+    "sha256": "7cfe987aa309b563b15964fc8c982b4f9317e9ebc81c0f4e7ab74bec981736bb",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa setelah diperoleh fakta fakta hukum tersebut di atas maka selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta tersebut terdakwa dapat dinyatakan terbukti telah melakukan tindak pidana sebagaimana yang didakwakan oleh penuntut umum",
+      "line": 141,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 273,
+      "id": "p141"
+    },
+    {
+      "text": "menimbang bahwa untuk menyatakan terdakwa terbukti bersalah melakukan tindak pidana sebagaimana yang didakwakan penuntut umum maka perbuatan terdakwa haruslah memenuhi semua unsur unsur dari tindak pidana yang didakwakan kepadanya",
+      "line": 142,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 230,
+      "id": "p142"
+    },
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 150,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p150"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barangsiapa adalah menunjuk kepada subyek pelaku tindak pidana yakni orang natuurlijke persoon atau badan hukum rechts persoon sebagai pendukung hak dan kewajiban yang mampu mempertanggung jawabkan segala perbuatannya",
+      "line": 151,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 247,
+      "id": "p151"
+    },
+    {
+      "text": "menimbang bahwa unsur ini perlu dipertimbangkan untuk menghindari agar supaya tidak terjadi kesalahan mengenai orangnya error in persona",
+      "line": 152,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 136,
+      "id": "p152"
+    },
+    {
+      "text": "menimbang bahwa di persidangan penuntut umum telah menghadapkan terdakwa sagiman bin sukardi dengan identitas sebagaimana dalam surat dakwaan dan di persidangan terdakwa telah membenarkan identitas tersebut saksi saksi yang diajukan oleh penuntut umum yaitu saksi korban marsi binti samin saksi korban pitono bin sutopo dan saksi sukimin bin sarmadi kesemuanya membenarkanbahwa terdakwa lah orang yang dimaksud oleh penuntut umum dalam surat dakwaannya",
+      "line": 153,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 452,
+      "id": "p153"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta tersebut telah terbukti bahwa orang yang dihadapkan ke muka persidangan adalah benar terdakwa yang dimaksud oleh penuntut umum bukan orang lain dengan kata lain tidak ada kesalahan orang",
+      "line": 154,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 226,
+      "id": "p154"
+    },
+    {
+      "text": "menimbang bahwa menurut pengamatan majelis hakim selama pemeriksaan di persidangan terdakwa adalah seorang yang sehat jasmani dan rohaninya tidak sedang dalam pengampuan dapat mengikuti jalannya persidangan dengan baik dapat menanggapi keterangan saksi saksi sertadapat memberikan keterangan dengan lancar selama persidangan sehingga dengan demikian terdakwa terbukti sebagai subyek hukum yang sempurna",
+      "line": 155,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 402,
+      "id": "p155"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur barangsiapa telah terpenuhi",
+      "line": 156,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "p156"
+    },
+    {
+      "text": "ad 2 unsur melakukan pencurian",
+      "line": 157,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 30,
+      "id": "p157"
+    },
+    {
+      "text": "menimbang bahwa di dalam unsur pencurian ini terkandung unsur unsur sebagai berikut",
+      "line": 158,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 83,
+      "id": "p158"
+    },
+    {
+      "text": "mengambil sesuatu barang",
+      "line": 159,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 24,
+      "id": "p159"
+    },
+    {
+      "text": "yang sebagian atau seluruhnya kepunyaan orang lain",
+      "line": 160,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 50,
+      "id": "p160"
+    },
+    {
+      "text": "untuk dimiliki secara melawan hukum",
+      "line": 161,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 35,
+      "id": "p161"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap di persidangan ternyata pada hari sabtu tanggal 29 maret 2014 sekitar pukul 01 00 wib terdakwa bersama dengan temannya yang bernama kincuk pak di dan min manuk serta seorang lagi yang tidak terdakwa kenal telah mengambil barang barang milik para korban yaitu suami istri marsi binti samin dan pitono bin sutopo di dukuh wuni rt 03 rw 01 desa kajar kecamatan gunem kabupaten rembang",
+      "line": 162,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 442,
+      "id": "p162"
+    },
+    {
+      "text": "bahwa barang barang yang diambil berupa uang tunai dan perhiasan emas uang tunai sejumlah rp 10 000 000 sepuluh juta rupiah disimpan di dalam almari toilet dan yang sejumlah rp 7 000 000 tujuh juta rupiah ditaruh di dalam dompet yang disimpan dibawah kasur sedangkan perhiasan emas berupa 2 dua buah gelang emas masing masing seberat 10 sepuluh gram 1 satu buah kalung seberat 8 delapan gram lengkap dengan mendelnya seberat 2 dua gram yang saat itu sedang dipakai oleh saksi korban marsi serta sebuah handphone merk samsung yang sedang dicarge di dapur sehingga total kerugian yang diderita para korban sebesar rp 35 000 000 tiga puluh lima juta rupiah",
+      "line": 163,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 653,
+      "id": "p163"
+    },
+    {
+      "text": "bahwa terdakwa bersama teman temannya mengambil barang barang milik saksi korban tersebut dengan cara 3 tiga teman terdakwa yaitu kincuk pak di dan min manuk masuk rumah saksi korban dengan membongkar genteng diatas dapur sedangkan terdakwa menunggu di belakang rumah saksi korban dengan jarak sekitar 150 seratus lima puluh meter untuk mengawasi situasi dan seorang yang tidak dikenal bertugas untuk menunggu sepeda motor yang mereka gunakan untuk menuju tempat kejadian yang disembunyikan di semak semak di desa waru kecamatan bogorejo kabupaten blora",
+      "line": 164,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 553,
+      "id": "p164"
+    },
+    {
+      "text": "bahwa setelah kurang lebih 1 satu jam kincuk pak di dan min manuk kembali ke tempat terdakwa menunggu dan selanjutnya mereka meninggalkan tempat kejadian dan ketika sampai di selatan dukuh wuni desa kajar kecamatan gunem kabupaten rembang mereka berpisah dan terdakwa kembali ke rumahnya",
+      "line": 165,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 287,
+      "id": "p165"
+    },
+    {
+      "text": "bahwa dari hasil perbuatannya tersebut yang berupa uang tunai dibagi untuk 5 lima orang dan terdakwa mendapat bagian sebesar rp 2 700 000 dua juta tujuh ratus ribu rupiah sedangkan perhiasan emas dan handphone dibawa oleh kincuk",
+      "line": 166,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 228,
+      "id": "p166"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta tersebut ternyata terdakwa bersama dengan kincuk pak di dan min manuk serta seseorang yang tidak terdakwa kenal telah mengambil barang barang berupa uang tunai dan perhiasan emas serta handphone merk samsung milik para korban suami istri marsi binti samin dan pitono bin sutopo tanpa seijin para korban dan dari hasil perbuatan tersebut terdakwa telah mendapat bagian uang tunai sebesar rp 2 700 000 dua juta tujuh ratus ribu rupiah yang telah dipergunakan untuk kepentingan pribadi terdakwa sehingga berdasarkan uraian pertimbangan di atas maka unsur ad",
+      "line": 167,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 594,
+      "id": "p167"
+    },
+    {
+      "text": "2 ini telah terpenuhi",
+      "line": 168,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 21,
+      "id": "p168"
+    },
+    {
+      "text": "ad 3 unsur didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan terpergok supaya ada kesempatan bagi dirinya sendiri atau bagi kawannya yang turut melakukan kejahatan itu melarikan diri atau supaya barang yang dicurinya itu tetap ada ditangannya",
+      "line": 169,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 362,
+      "id": "p169"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap di persidangan ternyata pada hari sabtu tanggal 29 maret 2014 sekira pukul 01 00 wib terdakwa bersama dengan temannya yang bernama kincuk pak di dan min manuk serta seorang lagi yang tidak terdakwa kenal telah mengambil barang barang milik para korban yaitu suami istri marsi binti samin dan pitono bin sutopo di dukuh wuni rt 03 rw 01 desa kajar kecamatan gunem kabupaten rembang",
+      "line": 170,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 441,
+      "id": "p170"
+    },
+    {
+      "text": "bahwa kejadian tersebut berawal ketika pada hari jumat tanggal 28 maret 2014 sekira pukul 21 00 wib terdakwa ditelpon oleh temannya yang bernama kincuk untuk datang di jembatan dukuh juwet desa nglengkir kecamatan bogorejo kabupaten blora yang jaraknya kurang lebih 500 lima ratus meter dari rumah terdakwa",
+      "line": 171,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 306,
+      "id": "p171"
+    },
+    {
+      "text": "bahwa setelah sampai di jembatan terdakwa bertemu dengan kincuk bersama 3 tiga orang temannya yaitu pak di min manuk dan seorang laki laki yang tidak terdakwa kenal kemudian terdakwa diajak musyawarah untuk mengambil uang saksi korban pitono",
+      "line": 172,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 241,
+      "id": "p172"
+    },
+    {
+      "text": "bahwa 2 dua atau 3 tiga sebelumnya terdakwa telah ditelpon oleh kincuk yang menanyakan apakah kenal dengan pitono dan apakah benar kalau pitono mempunyai banyak uang kincuk juga bercerita kalau baru saja main judi dengan pitono sebagai bandarnya dan kincuk kalah sehingga kincuk berencana untuk mengerjai saksi korban pitono tersebut dengan mengambil uangnya",
+      "line": 173,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 358,
+      "id": "p173"
+    },
+    {
+      "text": "bahwa kincuk juga memerintahkan kepada terdakwa untuk membawa alat sehingga terdakwa pulang kembali kerumahnya untuk mengambil linggis sepanjang 30 tiga puluh centimeter miliknya",
+      "line": 174,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 178,
+      "id": "p174"
+    },
+    {
+      "text": "bahwa setelah kembali ke jembatan lalu mereka bersama sama berangkat dengan berboncengan menggunakan 2 dua sepeda motor dan sesampainya di sebelah selatan desa waru kecamatan bogorejo kabupaten blora 2 dua sepeda motor yang digunakan tersebut disembunyikan disemak semak dan ditunggui oleh laki laki yang tidak terdakwa kenal tersebut",
+      "line": 175,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 334,
+      "id": "p175"
+    },
+    {
+      "text": "bahwa selanjutnya terdakwa bersama dengan kincuk pak di dan min manuk berangkat dengan berjalan kaki menuju rumah saksi korban pitono dan sesampainya dibelakang rumah saksi korban pitono kira kira dari jarak 150 seratus lima puluh meter mereka berhenti dan terdakwa disuruh untuk menunggu di tempat tersebut untuk mengawasi situasi sedangkan kincuk pak di dan min manuk melanjutkannya menuju rumah saksi korban pitono",
+      "line": 176,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 417,
+      "id": "p176"
+    },
+    {
+      "text": "bahwa setelah sampai di rumah saksi korban pitono sekitar pukul 01 00 wib lalu ketiga orang tersebut masuk rumah melalui atap dengan membuka genting di atas ruang dapur dan masuk kamar tidur tempat saksi korban marsi sehingga istri saksi korban pitono yang saat itu sedang tidur sendirian terbangun",
+      "line": 177,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 298,
+      "id": "p177"
+    },
+    {
+      "text": "bahwa saat itu para pelaku menutup wajahnya menggunakan kain ter puas dan hanya terlihat matanya saja",
+      "line": 178,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 101,
+      "id": "p178"
+    },
+    {
+      "text": "bahwa kemudian ke 3 tiga orang tersebut langsung menindih dan memegangi saksi korban marsi lalu menjambak dan memukul saksikorban marsi 3 tiga kali mengenai kepala dan punggung dan selanjutnya mengikat tangan dan kaki saksi korban marsi dengan menggunakan tali rafia berwarna hitam dan menutup mulut saksi korban marsi dengan menggunakan masker",
+      "line": 179,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 344,
+      "id": "p179"
+    },
+    {
+      "text": "bahwa saksi korban marsi berhasil melepaskan masker di mulutnya namun kemudian saksi korban marsi ditelungkupkan dan dicekik serta diancam akan dibunuh sehingga saksi korban marsi hanya diam saja karena ketakutan",
+      "line": 180,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 212,
+      "id": "p180"
+    },
+    {
+      "text": "bahwa kemudian dari ke 3 tiga orang tersebut ada yang memegangi saksi korban marsi dan ada juga yang mengambil uang saksi korban marsi sebanyak rp 10 000 000 sepuluh juta rupiah yang disimpan di almari toilet dengan cara dicongkel dikarenakan almari toilet dalam keadaan terkunci",
+      "line": 181,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 279,
+      "id": "p181"
+    },
+    {
+      "text": "bahwa selain mengambil uang tunai di dalam almari toilet orang tersebut juga mengambil uang yang ditaruh di dalam dompet yang disimpan dibawah kasur sebanyak kurang lebih rp 7 000 000 tujuh juta rupiah",
+      "line": 182,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 201,
+      "id": "p182"
+    },
+    {
+      "text": "bahwa selanjutnya orang tersebut mengambil perhiasan emas yang saksi korban marsi pakai berupa 1 kalung emas dengan berat 8 delapan gram beserta mendelnya seberat 2 dua gram dengan cara menariknya dari belakang leher saksi marsi serta 2 dua gelang emas dengan berat masing masing 10 sepuluh gram dan sebuah hand phone merk samsung yang sedang dicarge di dapur",
+      "line": 183,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 359,
+      "id": "p183"
+    },
+    {
+      "text": "bahwa setelah berhasil mengambil barang barang ketiga orang tersebut pergi keluar ada yang melalui pintu depan dan ada yangmelalui pintu samping lalu mereka kembali ke tempat terdakwa menunggu",
+      "line": 184,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 192,
+      "id": "p184"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta tersebut di atas ternyata teman teman terdakwa yaitu kincuk pak di dan min manuk telah mengambil barang barang milik saksi korban yang berupa uang tunai sebesar rp 17 000 000 tujuh belas juta rupiah dan perhiasan emas total seberat 30 tiga puluh gram dengan terlebih dahulu memukul menjambak dan mengikat tangan dan kaki serta menutup mulut saksi korban marsi dengan masker",
+      "line": 185,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 413,
+      "id": "p185"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan ketentuan pasal 89 kuhp dinyatakan bahwa yang disamakan melakukan kekerasan itu membuat orang pingsan atau tidak berdaya lagi dan r soesilo dalam bukunya kuhp serta komentar komentarnya lengkap pasal demi pasal dalam penjelasan pasal tersebut menyatakan bahwa yang dimaksud dengan melakukan kekerasan artinya mempergunakan tenaga atau kekuatan jasmani tidak kecil secra yang tidak sah misalnya memukul dengan tangan atau dengan segala macam senjata menyepak menendang dsb dan dalam penjelasannya terhadap pasal 365 kuhp dinyatakan bahwa yang termasuk pula kekerasan dalam pasal ini adalah mengikat orangyang punya rumah menutup didalam kamar dsb dengan demikian perbuatan yang dilakukan kincuk pak di dan min manuk dapat dikatakan sebagai melakukan kekerasan kepada saksi korban marsi dan perbuatan kekerasan tersebut adalah dimaksudkan supaya saksi korban tidak berdaya sehingga mempermudah para pelaku dapat dengan seluas melakukan perbuatannya mengambil barang barang milik saksi korban",
+      "line": 186,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1017,
+      "id": "p186"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian pertimbangan di atas maka unsur ad 3 telah terpenuhi",
+      "line": 187,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 87,
+      "id": "p187"
+    },
+    {
+      "text": "ad 4 unsur dilakukan pada waktu malam hari dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya atau dijalan umum atau didalam kereta api atau trem yang sedang berjalan",
+      "line": 188,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 182,
+      "id": "p188"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan malam hari adalah waktu antara matahari terbenam dan matahari terbit",
+      "line": 189,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 105,
+      "id": "p189"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap di persidangan bahwa perbuatan terdakwa bersama dengan kincuk pak di dan min manuk mengambil barang barang berupa uang tunai sebesar rp 17 000 000 tujuh belas juta rupiah dan perhiasan emas total seberat 30 tiga puluh gram serta handphone milik para korban suami istri marsi binti samin dan pitono bin sutopo dilakukan pada hari sabtu tanggal 29 maret 2014 sekira pukul 01 00 wib di rumah para korban di dukuh wuni rt 03 rw 01 desa kajar kecamatan gunem kabupaten rembang",
+      "line": 190,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 532,
+      "id": "p190"
+    },
+    {
+      "text": "menimbang bahwa pada saat kejadian uang tunai disimpan di dalam almari toilet dan di dalam dompet yang disimpan dibawah kasur di kamar tidur para korban sedangkan perhiasan emas sedang dipakai oleh saksi korban marsi serta handphone sedang dicarge di dapur",
+      "line": 191,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 256,
+      "id": "p191"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta tersebut di atas ternyata terdakwa bersama kincuk pak di dan min manuk melakukan perbuatannya pada waktu malam hari dan dalam sebuah rumah dengan demikian unsur ad",
+      "line": 192,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "p192"
+    },
+    {
+      "text": "4 telah terpenuhi",
+      "line": 193,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p193"
+    },
+    {
+      "text": "ad 5 unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 194,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 63,
+      "id": "p194"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan bahwa barang barang milik saksi korban marsi binti samin dan saksi korban pitono yang berupa uang tunai sebanyak rp 17 000 000 tujuh belas juta rupiah dan perhiasan emas berupa 1 kalung emas dengan berat 8 delapan gram 1 satu buah mendel emas dengan berat 2 dua gram 2 dua buah gelang emas dengan berat masing masing 10 sepuluh gram dan sebuah hand phone merk samsung pada hari sabtu tanggal 29 maret 2014 sekira pukul 01 00 wib di rumah saksi korban marsi binti samin di desa kajar kecamatan gunem kabupaten rembang telah diambil oleh terdakwa bersama sama dengan teman temannya yaitu kincuk pak di dan min manuk dimana mereka melakukannya diawali dengan terdakwa diajak oleh kincuk untuk mengerjai saksi korban pitono dengan cara mengambil uang milik saksi korban pitono lalu pada hari kejadian terdakwa ditelpon oleh kincuk untuk datang ke jembatan dukuh juwet desa nglengkir kecamatan bogorejo kabupaten blora yang jaraknya kurang lebih 500 lima ratus meter dari rumah terdakwa",
+      "line": 195,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1050,
+      "id": "p195"
+    },
+    {
+      "text": "bahwa setelah sampai di jembatan terdakwa bertemu dengan kincuk bersama 3 tiga orang temannya yaitu pak di min manuk dan seorang laki laki yang tidak terdakwa kenal kemudian terdakwa diajak musyawarah untuk mengambil uang saksi korban pitono",
+      "line": 196,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 241,
+      "id": "p196"
+    },
+    {
+      "text": "bahwa 2 dua atau 3 tiga sebelumnya terdakwa telah ditelpon oleh kincuk yang menanyakan apakah kenal dengan pitono dan apakah benar kalau pitono mempunyai banyak uang kincuk juga bercerita kalau baru saja main judi dengan pitono sebagai bandarnya dan kincuk kalah sehingga kincuk berencana untuk mengerjai saksi korban pitono tersebut dengan mengambil uangnya",
+      "line": 197,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 358,
+      "id": "p197"
+    },
+    {
+      "text": "bahwa kincuk juga memerintahkan kepada terdakwa untuk membawa alat sehingga terdakwa pulang kembali kerumahnya untuk mengambil linggis sepanjang 30 tiga puluh centimeter miliknya",
+      "line": 198,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 178,
+      "id": "p198"
+    },
+    {
+      "text": "bahwa setelah kembali ke jembatan lalu mereka bersama sama berangkat dengan berboncengan menggunakan 2 dua sepeda motor dan sesampainya di sebelah selatan desa waru kecamatan bogorejo kabupaten blora 2 dua sepeda motor yang digunakan tersebut disembunyikan disemak semak dan ditunggui oleh laki laki yang tidak terdakwa kenal tersebut",
+      "line": 199,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 334,
+      "id": "p199"
+    },
+    {
+      "text": "bahwa selanjutnya terdakwa bersama dengan kincuk pak di dan min manuk berangkat dengan berjalan kaki menuju rumah saksi korban pitono dan sesampainya dibelakang rumah saksi korban pitono kira kira dari jarak 150 seratus lima puluh meter mereka berhenti dan terdakwa disuruh untuk menunggu di tempat tersebut untuk mengawasi situasi sedangkan kincuk pak di dan min manuk melanjutkannya menuju rumah saksi korban pitono",
+      "line": 200,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 417,
+      "id": "p200"
+    },
+    {
+      "text": "bahwa setelah sampai di rumah saksi korban pitono sekitar pukul 01 00 wib lalu ketiga orang tersebut masuk rumah melalui atap dengan membuka genting di atas ruang dapur dan masuk ke kamar tidur tempat saksi korban marsi tidur",
+      "line": 201,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 225,
+      "id": "p201"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta tersebut di atas ternyata terdakwa bersama teman temannya telah melakukan perbuatanmengambil barang barang milik saksi korban yang berupa uang tunai perhiasan emas dan handphone secara bersama sama mereka melakukannya dengan kerjasama yang baik dengan pembagian tugas masing masing dimana terdakwa minta untuk tidak ikut masuk ke dalam rumah karena kenal dengan saksi korban pitono sehingga hanya kincuk pak di dan min manuk yang masuk ke dalam rumah dan ketika dilakukan pembagian dari hasil perbuatan tersebut terdakwa mendapat bagian uang sebesar rp 2 700 000 dua juta tujuh ratus ribu rupiah dari kincuk sehingga dengan demikian unsur ad",
+      "line": 202,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 681,
+      "id": "p202"
+    },
+    {
+      "text": "4 ini telah terpenuhi",
+      "line": 203,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 21,
+      "id": "p203"
+    },
+    {
+      "text": "ad 6 unsur untuk masuk ke tempat melakukan kejahatan itu dengan jalan membongkar atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 204,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 174,
+      "id": "p204"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap di persidangan ternyata teman teman terdakwa yaitu kincuk pak di dan min manuk masuk ke dalam rumah saksi korban untuk mengambil barang barang berupa uang tunai perhiasan emas dan handphone melalui atap rumah dengan membuka genting di atas dapur rumah saksi korban dan setelah selesai mereka keluar melalui pintu samping dan pintu belakang sedangkan terdakwa menunggu di belakang rumah dari jarak kurang lebih 150 seratus lima puluh meter untuk mengawasi situasi dengan demikian terdakwa bersama kincuk pak di dan min manuk untuk sampai ke tempat barang barang yang diambilnya dengan cara memanjat sehingga berdasarkan uraian pertimbangan tersebut di atas maka unsur ad",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 730,
+      "id": "p205"
+    },
+    {
+      "text": "6 ini pun telah terpenuhi pula",
+      "line": 206,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 30,
+      "id": "p206"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal yaitu perbuatan terdakwa sebagaimana yang diatur dan diancam pidana dalam pasal 365 ayat 2 ke 1 2 dan 3 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 143,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 232,
+      "id": "c143"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 144,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c144"
+    },
+    {
+      "text": "2 melakukan pencurian",
+      "line": 145,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 21,
+      "id": "c145"
+    },
+    {
+      "text": "3 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan terpergok supaya ada kesempatan bagi dirinya sendiri atau bagi peserta lainnya yang turut melakukan kejahatan itu melarikan diri atau supaya barang yang dicurinya itu tetap ada ditangannya",
+      "line": 146,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 365,
+      "id": "c146"
+    },
+    {
+      "text": "4 dilakukan pada waktu malam hari dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya atau dijalan umum atau didalam kereta api atau trem yang sedang berjalan",
+      "line": 147,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 173,
+      "id": "c147"
+    },
+    {
+      "text": "5 dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 148,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "c148"
+    },
+    {
+      "text": "6 untuk masuk ke tempat melakukan kejahatan itu dengan jalan membongkar atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 149,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 165,
+      "id": "c149"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat (2) ke-1, ke-2, dan ke-3 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 141,
+        "start_column": 0,
+        "end_line": 206,
+        "end_column": 30
+      },
+      "passage_ids": [
+        "p141",
+        "p142",
+        "p150",
+        "p151",
+        "p152",
+        "p153",
+        "p154",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204",
+        "p205",
+        "p206"
+      ],
+      "context_ids": [
+        "c143",
+        "c144",
+        "c145",
+        "c146",
+        "c147",
+        "c148",
+        "c149"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 150,
+            "start_column": 0,
+            "end_line": 156,
+            "end_column": 65
+          },
+          "passage_ids": [
+            "p150",
+            "p151",
+            "p152",
+            "p153",
+            "p154",
+            "p155",
+            "p156"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur melakukan pencurian",
+          "source_span": {
+            "start_line": 157,
+            "start_column": 0,
+            "end_line": 168,
+            "end_column": 21
+          },
+          "passage_ids": [
+            "p157",
+            "p158",
+            "p159",
+            "p160",
+            "p161",
+            "p162",
+            "p163",
+            "p164",
+            "p165",
+            "p166",
+            "p167",
+            "p168"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang ...",
+          "source_span": {
+            "start_line": 169,
+            "start_column": 0,
+            "end_line": 187,
+            "end_column": 87
+          },
+          "passage_ids": [
+            "p169",
+            "p170",
+            "p171",
+            "p172",
+            "p173",
+            "p174",
+            "p175",
+            "p176",
+            "p177",
+            "p178",
+            "p179",
+            "p180",
+            "p181",
+            "p182",
+            "p183",
+            "p184",
+            "p185",
+            "p186",
+            "p187"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur dilakukan pada waktu malam hari dalam sebuah rumah atau pekarangan ...",
+          "source_span": {
+            "start_line": 188,
+            "start_column": 0,
+            "end_line": 193,
+            "end_column": 17
+          },
+          "passage_ids": [
+            "p188",
+            "p189",
+            "p190",
+            "p191",
+            "p192",
+            "p193"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 194,
+            "start_column": 0,
+            "end_line": 203,
+            "end_column": 21
+          },
+          "passage_ids": [
+            "p194",
+            "p195",
+            "p196",
+            "p197",
+            "p198",
+            "p199",
+            "p200",
+            "p201",
+            "p202",
+            "p203"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6 unsur untuk masuk ke tempat melakukan kejahatan itu dengan jalan membongkar atau memanjat ...",
+          "source_span": {
+            "start_line": 204,
+            "start_column": 0,
+            "end_line": 206,
+            "end_column": 30
+          },
+          "passage_ids": [
+            "p204",
+            "p205",
+            "p206"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 141,
+    "end_line": 206,
+    "source_span": {
+      "start_line": 141,
+      "start_column": 0,
+      "end_line": 206,
+      "end_column": 30
+    },
+    "notes": [
+      "The single charge has six actual Ad 1-6 discussions; the Ad 2, Ad 4, Ad 5, and Ad 6 conclusions wrap across source lines. Ad 5 conclusion is printed as \"unsur ad 4\" in the source and is preserved within that discussion."
+    ]
+  }
+}

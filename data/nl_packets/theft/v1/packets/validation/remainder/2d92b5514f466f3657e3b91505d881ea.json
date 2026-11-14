@@ -1,0 +1,299 @@
+{
+  "packet_id": "2d92b5514f466f3657e3b91505d881ea",
+  "case_id": "2d92b5514f466f3657e3b91505d881ea",
+  "case_label": "2d92b5514f466f3657e3b91505d881ea.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/2d92b5514f466f3657e3b91505d881ea.xml",
+    "sha256": "d7ebb56ee7ed098a6201937fcffeb1f495be78edfa520066cc0f498bf3e6383c",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "barangsiapa ad 1 unsur",
+      "line": 166,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p166"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud unsur barangsiapa dalam perkara ini adalah subyek hukum sebagai pendukung hak dan kewajiban yang mampu mempertanggungjawabkan perbuatannya secara hukum",
+      "line": 167,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 181,
+      "id": "p167"
+    },
+    {
+      "text": "menimbang bahwa dipersidangan telah dihadapkan orang yang bernama zulva hadi prasetya bin ngadiman sebagai subyek pendukung hak dan kewajiban yang mampu mempertanggungjawabkan perbuatannya secara hukum hal ini terlihat dari fakta fakta",
+      "line": 168,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 235,
+      "id": "p168"
+    },
+    {
+      "text": "terdakwa sudah dewasa sehat jasmani dan rohani",
+      "line": 169,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 46,
+      "id": "p169"
+    },
+    {
+      "text": "terdakwa di persidangan telah dapat memberikan keterangan dengan lancar dan jelas tentang apa yang diperbuatnya dengan tanpa ada tekanan fisik atau psikis",
+      "line": 170,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 154,
+      "id": "p170"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian yang dimaksud barangsiapa dalam perkara ini adalah zulva hadi prastya bin ngadiman dengan identitas sebagaimana tercantum dalam dakwaan penuntut umum yang mana identitas tersebut dibenarkan oleh para saksi dan terdakwa sendiri dengan demikian majelis hakim berpendapat tidak ada kesalahan mengenai orang yang dimaksud dalam dakwaan ini yaitu terdakwa yang telah diajukan ke persidangan sehingga unsur barangsiapa menurut majelis hakim telah terpenuhi",
+      "line": 171,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 482,
+      "id": "p171"
+    },
+    {
+      "text": "ad 2 mengambil suatu barang yang seluruhnya atau sebagian milik orang lain",
+      "line": 172,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 74,
+      "id": "p172"
+    },
+    {
+      "text": "menimbang bahwa unsur pokok dari perbuatan mengambil adalah harus ada perbuatan aktif ditujukan pada benda dan berpindahnya kekuasaan benda itu ke dalam kekuasaannya berdasarkan hal tersebut maka mengambil dapat dirumuskan sebagai melakukan perbuatan terhadap suatu benda dengan membawa suatu benda tersebut kedalam kekuasaannya secara nyata dan mutlak",
+      "line": 173,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 352,
+      "id": "p173"
+    },
+    {
+      "text": "menimbang yang dimaksud dengan seluruhnya atau sebagian milik orang lain adalah barang benda tersebut yang seluruhnya atau sebagian milik orang lain atau dengan kata lain bukan milik terdakwa",
+      "line": 174,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "p174"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum dipersidangan diketahui bahwa pada sekitar bulan oktober 2017 saat terdakwa sedang melewati jalan di tepi rel kereta api terdakwa menemukan kartu atm bri milik saksi kartu atm bank mandiri syariah milik ibu kandung saksi dan ktp milik saksi yang sudah dalam keadaan setengah terbakar terdakwa lalu pergi menuju atm bri untuk berusaha mengecek atm bri yang ditemukan namun ternyata atm tersebut sudah terblokir",
+      "line": 175,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 449,
+      "id": "p175"
+    },
+    {
+      "text": "menimbang bahwa setelah itu terdakwa menuju atm bank mandiri syariah untuk berusaha mengecek atm bank mandiri syariah tersebut dengan cara mencoba memasukkan nomor pin 123456 dan ternyata berhasil dan saldo atm bank mandiri syariah tersebut sebanyak rp 502 500 000 lima ratus dua juta lima ratus ribu rupiah",
+      "line": 176,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 307,
+      "id": "p176"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya terdakwa beberapa kali mengambil uang yang ada dalam atm bank mandiri syariah tersebut baik secara tarik tunai maupun ditransfer ke rekening lain yaitu rekening bri atas nama ibu terdakwa saksi sumiatun dan ke rekening bri simpedes nomor rekening 5831 01 017003 53 4 milik mertua terdakwa saksi sarmo terdakwa kemudian mempergunakan uang tersebut untuk berbagai keperluan diantaranya",
+      "line": 177,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 411,
+      "id": "p177"
+    },
+    {
+      "text": "untuk membangun rumah sebesar rp 60 000 000 enam puluh juta rupiah dipinjamkan kepada orang tua terdakwa saksi sumiatun sebesar rp 190 000 000 seratus sembilan puluh juta rupiah untuk buka usaha jual beli sarang burung wallet sebesar rp 100 000 000 seratus juta rupiah untuk karaoke sebesar rp 60 000 000 enam puluh juta rupiah untuk membeli sapi sebesar rp 13 000 000 tiga belas juta rupiah untuk membeli handycame merk polytron sebesar rp 2 400 000 dua juta empat ratus ribu rupiah untuk membeli drone sebesar rp 2 500 000 dua juta lima ratus ribu rupiah untuk membeli hp merk oppo warna hitam sebesar rp 2 700 00 dua juta tujuh ratus ribu rupiah untuk kebutuhan rumah tangga berdasarkan hal tersebut diatas unsur mengambil suatu barang yang seluruhnya atau sebagian milik orang lain menurut majelis hakim telah terpenuhi",
+      "line": 178,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 823,
+      "id": "p178"
+    },
+    {
+      "text": "ad 3 dengan maksud akan dimiliki dengan melawan hak",
+      "line": 179,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "p179"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dimiliki secara melawan hak artinya tanpa hak tanpa ijin ingin memiliki untuk dirinya sendiri sesuatu barang dari pemilik yang sah",
+      "line": 180,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 160,
+      "id": "p180"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum dipersidangan diketahui bahwa uang di dalam atm bank mandiri syariah yang diambil oleh terdakwa adalah milik saksi masfufah sebagian atau keseluruhan bukanlah milik terdakwa akan tetapi secara keseluruhan adalah milik saksi masfufah yang mana terdakwa dalam mengambil uang dari dalam atm bank mandiri syariah tersebut tersebut tidak mendapatkan izin dari pemiliknya maka unsur dengan maksud akan dimiliki dengan melawan hak menurut majelis hakim telah terpenuhi",
+      "line": 181,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 501,
+      "id": "p181"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 160,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c160"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal 362 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 161,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 163,
+      "id": "c161"
+    },
+    {
+      "text": "barangsiapa",
+      "line": 162,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 11,
+      "id": "c162"
+    },
+    {
+      "text": "1 2 mengambil suatu barang yang seluruhnya atau sebagian milik orang lain",
+      "line": 163,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 73,
+      "id": "c163"
+    },
+    {
+      "text": "3 dengan maksud akan dimiliki dengan melawan hak",
+      "line": 164,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 48,
+      "id": "c164"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 165,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c165"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 362 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 161,
+        "start_column": 0,
+        "end_line": 181,
+        "end_column": 501
+      },
+      "passage_ids": [
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181"
+      ],
+      "context_ids": [
+        "c161",
+        "c162",
+        "c163",
+        "c164",
+        "c165"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Barangsiapa ad 1 unsur",
+          "source_span": {
+            "start_line": 166,
+            "start_column": 0,
+            "end_line": 171,
+            "end_column": 482
+          },
+          "passage_ids": [
+            "p166",
+            "p167",
+            "p168",
+            "p169",
+            "p170",
+            "p171"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil suatu barang yang seluruhnya atau sebagian milik orang lain",
+          "source_span": {
+            "start_line": 172,
+            "start_column": 0,
+            "end_line": 178,
+            "end_column": 823
+          },
+          "passage_ids": [
+            "p172",
+            "p173",
+            "p174",
+            "p175",
+            "p176",
+            "p177",
+            "p178"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 dengan maksud akan dimiliki dengan melawan hak",
+          "source_span": {
+            "start_line": 179,
+            "start_column": 0,
+            "end_line": 181,
+            "end_column": 501
+          },
+          "passage_ids": [
+            "p179",
+            "p180",
+            "p181"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 160,
+    "end_line": 181,
+    "source_span": {
+      "start_line": 160,
+      "start_column": 0,
+      "end_line": 181,
+      "end_column": 501
+    },
+    "notes": [
+      "In the third element the reasoning identifies the loss as belonging to Masfufah, while earlier source facts identify Chalimatus Sadiyah as the account holder; the stated amounts also vary."
+    ]
+  }
+}

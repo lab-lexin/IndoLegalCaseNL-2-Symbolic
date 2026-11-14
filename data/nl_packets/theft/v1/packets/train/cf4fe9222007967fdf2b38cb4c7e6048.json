@@ -1,0 +1,402 @@
+{
+  "packet_id": "cf4fe9222007967fdf2b38cb4c7e6048",
+  "case_id": "cf4fe9222007967fdf2b38cb4c7e6048",
+  "case_label": "cf4fe9222007967fdf2b38cb4c7e6048.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/cf4fe9222007967fdf2b38cb4c7e6048.xml",
+    "sha256": "1b7e1756d0eb8c1f9df8744b4dfead4ecf3938e7a655a9d6c9be59d69deb9769",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 176,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p176"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barangsiapa adalah setiap orang siapa saja sebagai subyek hukum sehat jasmani rohani mampu melakukan suatu perbuatan dan dapat mempertanggungjawabkan setiap perbuatannya tersebut secara yuridis formal dalam pemeriksaan proses peradilan di hadapan hukum",
+      "line": 177,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 295,
+      "id": "p177"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara ini telah diajukan ke depan persidangan sebagai terdakwa dalam keadaan sehat jasmani maupun rohani dan atas pertanyaan majelis hakim mengaku bernama erika triyas feriyanti sebagaimana identitasnya secara lengkap tercantum dalam berkas perkara yang bersangkutan dan secara yuridis formal mampu mempertanggungjawabkan perbuatan yang didakwakan kepadanya sehingga dalam perkara ini tidak terdapat kesalahan mengenai orang error in persona yang diajukan ke muka persidangan",
+      "line": 178,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 499,
+      "id": "p178"
+    },
+    {
+      "text": "menimbang bahwa dari uraian pertimbangan tersebut di atas terdakwa telah nyata sebagai pelaku dari tindak pidana yang didakwakan oleh penuntut umum dalam surat dakwaan dan bukan orang lain sehingga menurut majelis hakim unsur barangsiapa di dalam dakwaan ini telah terpenuhi",
+      "line": 179,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 274,
+      "id": "p179"
+    },
+    {
+      "text": "ad 2 unsur dengan sengaja dan melawan hukum memiliki sesuatu",
+      "line": 180,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p180"
+    },
+    {
+      "text": "menimbang bahwa mengenai arti kesengajaan tidak ada dijelaskan secara otentik dalam kuhp namun di dalam memorie van toelichting dijelaskan bahwa yang dimaksud dengan kesengajaan adalah kehendak dan menginsyafi terjadinya suatu tindakan beserta akibatnya artinya seseorang yang melakukan suatu tindakan dengan sengaja harus menghendaki dan menginsyafi tindakan tersebut dan atau akibatnya",
+      "line": 181,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 387,
+      "id": "p181"
+    },
+    {
+      "text": "menimbang bahwa dalam perkembangan selanjutnya mengenai arti kesengajaan timbul 2 teori yaitu teori kehendak dan teori pengetahuan menurut teori kehendak kesengajaan adalah kehendak yang diarahkan untuk terwujudnya perbuatan seperti dirumuskan oleh undang undang sedangkan menurut teori pengetahuan kesengajaan adalah kehendak untuk berbuat dengan mengetahui unsur unsur yang diperlukan menurut undang undang",
+      "line": 182,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 408,
+      "id": "p182"
+    },
+    {
+      "text": "menimbang bahwa dalam kaitannya dengan perkara ini majelis hakim akan menggunakan teori pengetahuan sehingga untuk membuktikan adanya kesengajaan pada diri terdakwa cukup membuktikan bahwa terdakwa mengerti dan menginsyafi terhadap apa yang dilakukannya beserta akibat akibat dan keadaan keadaan yang menyertainya",
+      "line": 183,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 313,
+      "id": "p183"
+    },
+    {
+      "text": "menimbang bahwa dalam praktek peradilan istilah dengan sengaja diartikan pula bahwa pelaku tindak pidana tidak saja menghendaki tindakannya itu akan tetapi juga menginsyafi bahwa tindakannya itu dilarang oleh undang undang dan diancam dengan pidana kesengajaan ini adalah merupakan sikap batin dari terdakwa dimana untuk membuktikan apakah perbuatan pidana ini dilakukan dengan sengaja atau tidak maka dapat dicari dari keterangan saksi barang bukti serta dari keterangan terdakwa sendiri sehingga dari keterangan keterangan tersebut serta adanya barang bukti dapat diambil kesimpulan apakah perbuatan tersebut dilakukan dengan sengaja atau tidak",
+      "line": 184,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 646,
+      "id": "p184"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan melawan hukum adalah bertentangan dengan undang undang hak subyektif orang lain kepatutan dan kehati hatian",
+      "line": 185,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 144,
+      "id": "p185"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang adalah segala sesuatu yang berwujud yang mempunyai nilai ekonomis dan non ekonomis bagi seseorang dan barang disini harus seluruhnya atau sebagian kepunyaan orang lain dimana penguasaan atau kepemilikan suatu barang tersebut tanpa adanya ijin atau sepengetahuan dari pemilik barang tersebut",
+      "line": 186,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 334,
+      "id": "p186"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap diterdakwa serta barang bukti yang diajukan ke persidangan bahwa pada bulan juni 2016 sampai dengan bulan agustus 2016 bertempat di kokha profesional wedding terdakwa telah mengambil dan menggunakan uang milik kokha profesional wedding untuk keperluan terdakwa",
+      "line": 187,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 315,
+      "id": "p187"
+    },
+    {
+      "text": "menimbang bahwa terdakwa mulai mengambil uang tersebut sejak bulan juni 2016 sampai dengan bulan agustus 2016",
+      "line": 188,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 109,
+      "id": "p188"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian pertimbangan tersebut diatas maka menurut majelis hakim unsur dengan sengaja dan melawan hukum memiliki sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain dalam dakwaan ini telah terpenuhi",
+      "line": 189,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 238,
+      "id": "p189"
+    },
+    {
+      "text": "ad 3 unsur yang ada dalam kekuasaannya bukan karena kejahatan",
+      "line": 190,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "p190"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan yang ada dalam kekuasaannya bukan karena kejahatan adalah penguasaan barang tersebut terjadi secara langsung dan dengan sukarela bukan atas kejahatan yang telah dilakukan oleh pelaku dimana barang tersebut memang secara nyata sudah berada di dalam penguasaannya",
+      "line": 191,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 298,
+      "id": "p191"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap di persidangan dihubungkan dengan keterangan saksi saksi keterangan terdakwa serta barang bukti yang diajukan ke persidangan bahwa cara terdakwa mengambil uang setoran yang diambil tersebut adalah dengan tidak menyetorkan uang jasa merias kepada pemilik salon kokha profesional wedding",
+      "line": 192,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 340,
+      "id": "p192"
+    },
+    {
+      "text": "menimbang bahwa keseluruhan uang yang terdakwa ambil dari tempat ia bekerja adalah sebesar rp 10 800 000 sepuluh juta delapan ratus ribu rupiah dan belum ada yang terdakwa dikembalikan",
+      "line": 193,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 184,
+      "id": "p193"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian pertimbangan tersebut diatas maka menurut majelis hakim unsur yang ada dalam kekuasaannya bukan karena kejahatan dalam dakwaan ini telah terpenuhi",
+      "line": 194,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 181,
+      "id": "p194"
+    },
+    {
+      "text": "ad 4 unsur yang dilakukan oleh orang yang penguasaannya terhadap barang disebabkan karena ada hubungan kerja atau karena pencarian atau karena mendapat upah untuk itu",
+      "line": 195,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 166,
+      "id": "p195"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan yang dilakukan oleh orang yang penguasaannya terhadap barang disebabkan karena ada hubungan kerja atau karena pencarian atau karena mendapat upah untuk itu dalam doktrin adalah orang bekerja pada suatu tempat yang mempekerjakan orang banyak dimana yang bersangkutan telah menerima gaji upah setiap bulannya atas tenaga yang telah dikeluarkannya tersebut",
+      "line": 196,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 390,
+      "id": "p196"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap di persidangan dihubungkan dengan keterangan saksi saksi keterangan terdakwa serta barang bukti yang diajukan ke persidangan bahwa terdakwa adalah nyata nyata bekerja di kokha profesional wedding sejak bulan mei 2005 di cabang surabaya dan terdakwa ditempatkan di bagian finance dimana awalnya terdakwa ditempatkan di surabaya lalu gresik kemudian terakhir di malang dan jabatan terdakwa adalah sebagai pimpinan",
+      "line": 197,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 466,
+      "id": "p197"
+    },
+    {
+      "text": "menimbang bahwa terdakwa bekerja di kokha profesional wedding sejak desember 2011 sampai dengan februari 2014 dan terdakwa mengetahui dari awal jika telah terjadi selisih di kantor terdakwa",
+      "line": 198,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 189,
+      "id": "p198"
+    },
+    {
+      "text": "menimbang bahwa oleh karena terdakwa bekerja sebagai perias di kokha profesional wedding maka secara otomatis terdakwa dapat dengan leluasa mengambil dan mempergunakan uang perusahaan tersebut sebesar rp 10 800 000 sepuluh juta delapan ratus ribu rupiah berdasarkan hasil audit pembukuan dengan nota yang dikeluarkan kepada pelanggan dan ternyata benar ada selisih antara laporan pembukuan dengan nota yang dikeluarkan",
+      "line": 199,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 418,
+      "id": "p199"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan",
+      "line": 169,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 188,
+      "id": "c169"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan yang berbentuk alternatif sehingga majelis hakim dengan memperhatikan fakta fakta hukum tersebut diatas memilih langsung dakwaan alternatif kesatu sebagaimana diatur dalam pasal 374 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 170,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 302,
+      "id": "c170"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 171,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c171"
+    },
+    {
+      "text": "2 dengan sengaja dan melawan hukum memiliki sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 172,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 109,
+      "id": "c172"
+    },
+    {
+      "text": "3 yang ada dalam kekuasaannya bukan karena kejahatan",
+      "line": 173,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "c173"
+    },
+    {
+      "text": "4 yang dilakukan oleh orang yang penguasaannya terhadap barang disebabkan karena ada hubungan kerja atau karena pencarian atau karena mendapat upah untuk itu",
+      "line": 174,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 157,
+      "id": "c174"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 175,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c175"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 374 KUHP"
+      ],
+      "charge": "dakwaan alternatif kesatu",
+      "source_span": {
+        "start_line": 170,
+        "start_column": 0,
+        "end_line": 199,
+        "end_column": 418
+      },
+      "passage_ids": [
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199"
+      ],
+      "context_ids": [
+        "c170",
+        "c171",
+        "c172",
+        "c173",
+        "c174",
+        "c175"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 176,
+            "start_column": 0,
+            "end_line": 179,
+            "end_column": 274
+          },
+          "passage_ids": [
+            "p176",
+            "p177",
+            "p178",
+            "p179"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur dengan sengaja dan melawan hukum memiliki sesuatu",
+          "source_span": {
+            "start_line": 180,
+            "start_column": 0,
+            "end_line": 189,
+            "end_column": 238
+          },
+          "passage_ids": [
+            "p180",
+            "p181",
+            "p182",
+            "p183",
+            "p184",
+            "p185",
+            "p186",
+            "p187",
+            "p188",
+            "p189"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur yang ada dalam kekuasaannya bukan karena kejahatan",
+          "source_span": {
+            "start_line": 190,
+            "start_column": 0,
+            "end_line": 194,
+            "end_column": 181
+          },
+          "passage_ids": [
+            "p190",
+            "p191",
+            "p192",
+            "p193",
+            "p194"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur yang dilakukan oleh orang yang penguasaannya terhadap barang disebabkan karena ada hubungan kerja atau karena pencarian atau karena mendapat upah untuk itu",
+          "source_span": {
+            "start_line": 195,
+            "start_column": 0,
+            "end_line": 199,
+            "end_column": 418
+          },
+          "passage_ids": [
+            "p195",
+            "p196",
+            "p197",
+            "p198",
+            "p199"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 169,
+    "end_line": 199,
+    "source_span": {
+      "start_line": 169,
+      "start_column": 0,
+      "end_line": 199,
+      "end_column": 418
+    },
+    "notes": [
+      "The Ad 1 discussion identifies the defendant as Erika Triyas Feriyanti, inconsistent with the named defendant elsewhere in the judgment.",
+      "Ad 4 contains employment dates and roles (2005 and 2011-2014) that conflict with the charged-case account; retained verbatim.",
+      "The following whole-charge conclusion at line 200 is excluded."
+    ]
+  }
+}

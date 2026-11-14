@@ -1,0 +1,783 @@
+{
+  "packet_id": "5238cec9ee11d3730892dd98f24510e0",
+  "case_id": "5238cec9ee11d3730892dd98f24510e0",
+  "case_label": "5238cec9ee11d3730892dd98f24510e0.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/5238cec9ee11d3730892dd98f24510e0.xml",
+    "sha256": "fbee65ae65f47b4e0233ad2830a6ee90f52d3cb974b1c47ea45ccb55e871b28f",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 278,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p278"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah orang sebagai manusia atau badan hukum atau korporasi yang dapat dipertanggungjawabkan atas perbuatan yang dilakukan in casu dalam perkara ini yang dimaksud dengan barang siapa adalah terdakwa i haryanto alias njegrak bin warsito dan terdakwa ii novi andrian dwi cahyo alias cowek bin mahmud fawzi yang diajukan oleh penuntut umum sebagai para terdakwa dalam persidangan dimana baik saksi saksi maupun terdakwa telah menerangkan bahwa baik identitas maupun orangnya para terdakwa adalah orang yang bernama terdakwa i haryanto alias njegrak bin warsito dan terdakwa ii novi andrian dwi cahyo alias cowek bin mahmud fawzi sehingga oleh karenanya unsur hukum barang siapa ini telah terpenuhi",
+      "line": 279,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 745,
+      "id": "p279"
+    },
+    {
+      "text": "ad 2 mengambil sesuatu barang seluruhnya atau sebagian milik orang lain",
+      "line": 280,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 71,
+      "id": "p280"
+    },
+    {
+      "text": "menimbang bahwa perbuatan mengambil barang yang disyaratkan dalam hal ini adalah termasuk juga memindahkan barang yang mempunyai nilai ekonomis dari suatu tempat ke tempat lainnya dan barang tersebut dikuasai sepenuhnya secara nyata dalam pengertian secara meteriil mengambil adalah suatu tingkah laku yang disengaja pada umumnya dengan menggunakan jari jari tangan yang kemudian diarahkan pada suatu benda menyentuh memegang mengangkat lalu membawa dan memindahkan ke tempat lain atau dalam kekuasaannya pengambilan telah selesai jika barang berada pada pelaku",
+      "line": 281,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 561,
+      "id": "p281"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barang adalah benda berwujud maupun benda tidak berwujud yang berharga dan bersifat ekonomis bagi pemiliknya",
+      "line": 282,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 138,
+      "id": "p282"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan sebagian kepunyaan orang lain adalah bahwa barang sebagai objek tidak perlu kepunyaan orang lain secara keseluruhan sebagian dari barang tersebut dapat menjadi objek walaupun sebagian lagi adalah kepunyaan pelaku sendiri",
+      "line": 283,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 257,
+      "id": "p283"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta dipersidangan yaitu dari keterangan para saksi dan terdakwa ii bahwa berawal pada hari rabu tanggal 10 agustus 2016 sekitar jam 11 00 wib terdakwa ii bersama 4 empat orang temannya bernama saksi edo prabowo alias kodok bin edi subagyo saksi suwarno alias kopet bin alm ngadino bagus ari wibowo alias gendut dpo dan wigung jatmiko berangkat dari setro rt 03 rw 11 kelurahan set bojonegoro kecamatan bergas kabupaten semarang menuju gal panas untuk melakukan minum minuman keras sekitar jam 21 00 wib pergi menuju boyolali dan sampai sekitar jam 23 00 wib di simpang lima boyolali",
+      "line": 284,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 618,
+      "id": "p284"
+    },
+    {
+      "text": "menimbang bahwa sesampai di bola dunia simpang lima boyolali terdakwa ii dan teman temannya tersebut bertemu dengan terdakwa i bersama sebloh yang sebelumnya telah dihubungi oleh bagus kemudian menuju ke komplek kabupaten boyolali untuk kembali minum minuman keras setelah habis sekitar jam 23 30 wib para terdakwa dan teman temannya tersebut kembali ke semarang",
+      "line": 285,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 362,
+      "id": "p285"
+    },
+    {
+      "text": "menimbang bahwa pada saat itu saksi suwarno berboncengan dengan terdakwa ii dengan menggunakan sepeda motor mio sedangkan saksi edo berboncengan dengan bagus ari wibowo alias gendut dpo menggunakan sepeda yamaha vega dan terdakwa i berboncengan dengan sebloh dengan menggunakan sepeda motor warna gelap",
+      "line": 286,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 302,
+      "id": "p286"
+    },
+    {
+      "text": "menimbang bahwa pada hari kamis tanggal 11 agustus 2016 sekira pukul 01 30 wib di jalan tentara pelajar sebelah timur smu 2 tlatar kabupaten boyolali para terdakwa bersama teman temannya tersebut melakukan perampasan sepeda motor merk honda beat warna biru putih milik saksi suyitno dengan no pol h 5786 zc",
+      "line": 287,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 306,
+      "id": "p287"
+    },
+    {
+      "text": "bahwa berdasarkan keterangan saksi korban suyitno saat itu saksi korban suyitno akan menjemput ibunya di terminal sunggingan dan ketika sampai di jalan tentara pelajar sebelah timur smu 2 tlatar saksi korban suyitno dipepet kemudian ditendang oleh 2 dua orang yang mengendarai sepeda motor sehingga jatuh ke parit dan dikaitkan dengan keterangan saksi edo saksi suwarno dan keterangan terdakwa ii bersesuaian bahwa yang melakukan adalah terdakwa ii",
+      "line": 288,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 448,
+      "id": "p288"
+    },
+    {
+      "text": "bahwa setelah saksi korban suyitno terjatuh terdakwa i terdakwa ii dan bagus bergantian menganiaya saksi korban dengan cara membacokkan parangnya ke badan korban mengenai tangan kiri lalu saksi korban mau bangkit berdiri dengan maksud mau naik ke jalan tiba tiba kaki saksi korban dibacok lagi mengenai lutut kiri tumit kaki kanan pinggang atau perut bawah bagian kanan hingga saksi korban suyitno tidak berdaya dan meminta tolong yang kemudian di dengar oleh saksi purwadi saksi warsiti dan warga sekitar sehingga warga keluar kemudian para terdakwa bersama teman temanya tersebut pergi sedangkan sepeda motornya saksi korban suyitno berdasarkan keterangan saksi edo dan saksi suwarno dibawa oleh terdakwa i",
+      "line": 289,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 708,
+      "id": "p289"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi edo saksi suwarno dan terdakwa ii menerangkan mereka sebelumnya sekitar jam 00 45 wib juga melakukan hal yang sama di daerah penggung dengan korban agung budi susanto",
+      "line": 290,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 211,
+      "id": "p290"
+    },
+    {
+      "text": "menimbang bahwa dari rangkaian peristiwa tersebut jelaslah bahwa para terdakwa bersama teman temannya telah melakukan mengambil sepeda motor milik saksi korban suyitno dan saksi agung budi susanto dengan demikian maka unsur hukum mengambil sesuatu barang seluruhnya atau sebagian milik orang lain telah terpenuhi",
+      "line": 291,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 312,
+      "id": "p291"
+    },
+    {
+      "text": "ad 3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 292,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "p292"
+    },
+    {
+      "text": "menimbang bahwa maksud dari unsur ini bahwa perbuatan mengambil barang milik orang lain itu harus ditujukan untuk memilikinya dengan melawan hukum yang mengandung pengertian bahwa memperoleh atau mengambil sesuatu barang sengaja tanpa izin dan tanpa sepengetahuan atau bukan atas perintah dari pemiliknya serta dengan cara bertentangan dengan undang undang atau etika pergaulan",
+      "line": 293,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 377,
+      "id": "p293"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum tersebut sepeda motor merk honda beat yang diambil oleh para terdakwa bersama teman temannya tersebut tidak seijin dari saksi korban suyitno sebagai pemilik sepeda motor tersebut bahkan sebelum para terdakwa mengambil sepeda motor tersebut terlebih dahulu dilakukan dengan kekerasan sehingga mengakibatkan saksi korban suyitno mengalami luka",
+      "line": 294,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 380,
+      "id": "p294"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi edo dan saksi suwarno hasil kejahatan telah digunakan untuk karaoke sedangkan hasil kejahatan dari tlatar berupa sepeda motor merk honda beat dibawa oleh terdakwa i",
+      "line": 295,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 209,
+      "id": "p295"
+    },
+    {
+      "text": "menimbang bahwa akibat perbuatan para terdakwa bersama teman temannya tersebut dalam mengambil sepeda motor milik saksi korban suyitno mengalami kerugian sebesar rp 12 000 000 00 dua belas juta rupiah dengan perincian rp 9 000 000 00 sembilan juta rupiah harga sepeda motor yang sampai dengan sekarang belum kembali dan rp 3 000 000 00 tiga juta rupiah berupa biaya peng obatan saksi korban suyitno dengan demikian maka unsur hukum dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi pula",
+      "line": 296,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 502,
+      "id": "p296"
+    },
+    {
+      "text": "ad 4 dengan didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau untuk peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 297,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 307,
+      "id": "p297"
+    },
+    {
+      "text": "menimbang bahwa unsur hukum ini bersifat alternatif hal ini terlihat dari tanda koma dan kata sambung atau dalam perumusannya sehingga dengan terpenuhinya salah satu kriteria dalam unsur hukum ini maka unsur hukum ini telah terpenuhi pula",
+      "line": 298,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 238,
+      "id": "p298"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur ini adalah kekerasan atau ancaman kekerasan tersebut harus dilakukan kepada orang bukan kepada barang dan dapat dilakukan sebelumnya pada saat atau setelah pencurian dilakukan menurut doktrin kekerasan adalah setiap perbuatan yang terdiri atas digunakannya kekuatan badan yang tidak ringan atau agak berat yang ditujukan kepada orang yang menjadikan tidak berdaya penggunaan kekuatan fisik adalah ciri dari kekerasan yang membedakannya dengan ancaman kekerasan yang membuat secara psikis pada orang menjadi tidak berdaya",
+      "line": 299,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 563,
+      "id": "p299"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum dipersidangan dan uraian peristiwa pada unsur kedua tersebut diatas menjadi satu kesatuan dengan peristiwa ini",
+      "line": 300,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 156,
+      "id": "p300"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa bersama teman temannya sebelum mengambil sepeda motor milik agung budi santoso dan saksi korban suyitno terlebih dahulu melakukan kekerasan dengan cara membacok korban dengan menggunakan parang",
+      "line": 301,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 223,
+      "id": "p301"
+    },
+    {
+      "text": "menimbang bahwa saksi korban suyitno telah kehilangan sepeda motor miliknya yakni sepeda motor merk honda jenis honda beat warna putih biru dengan nomor polisi h 5786 zc dengan kerugian kurang lebih rp 9 000 000 00 sembilan juta rupiah serta menderita luka akibat bacokan yang dilakukan oleh terdakwa i terdakwa ii dan bagus yaitu luka di pinggul kanan lengan bawah kiri lutut kiri dan luka robek di pergelangan kaki kiri dan luka lecet pada tungkai bawah kiri dengan kesimpulan bahwa luka tersebut diakibatkan karena benda tajam dan benturan benda keras dan mengalami opname selama 3 hari sejak tanggal 11 agustus 2016 sampai dengan tanggal 13 agustus 2016 sesuai visum et repertum nomor 458 rs pku a xi 2016 tanggal 1 nopember 2016 yang ditanda tangani oleh dr gazali haeruddin sp b finacs dokter pada rsu pku aisyiyah singkil boyolali dengan demikian maka unsur hukum dengan didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang telah terpenuhi pula",
+      "line": 302,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 985,
+      "id": "p302"
+    },
+    {
+      "text": "ad 5 dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang berjalan",
+      "line": 303,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 160,
+      "id": "p303"
+    },
+    {
+      "text": "menimbang bahwa unsur hukum ini bersifat alternatif hal ini terlihat dari tanda koma dan kata sambung atau dalam perumusannya sehingga dengan terpenuhinya salah satu kriteria dalam unsur hukum ini maka unsur hukum ini telah terpenuhi pula",
+      "line": 304,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 238,
+      "id": "p304"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud waktu malam dalam pasal 98 kuhp adalah waktu antara matahari terbenam dan matahari terbit",
+      "line": 305,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 119,
+      "id": "p305"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi saksi dan keterangan para terdakwa bahwa kejadian terjadi pada hari kamis tanggal 11 agustus 2016 pertama sekira pukul 00 45 wib di jalan raya ampel boyolali tepatnya di depan sd negeri penggung desa penggung kecamatan boyolali kabupaten boyolali dan kedua sekira pukul 01 30 wib di jalan tentara pelajar sebelah timur smu 2 tlatar kabupaten boyolali yang berarti terjadi di malam hari dan dijalan umum dengan demikian maka unsur hukum dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang berjalan telah terpenuhi pula",
+      "line": 306,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 650,
+      "id": "p306"
+    },
+    {
+      "text": "ad 6 yang dilakukan dua orang atau lebih dengan bersekutu",
+      "line": 307,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p307"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan yang dilakukan oleh dua orang atau lebih dengan cara bersekutu adalah perbuatan tersebut dilakukan oleh lebih dari 1 satu orang dimana para pelaku tersebut telah terjalin kerja sama yang sangat erat antara para pelaku untuk melakukan perbuatan pidana tersebut",
+      "line": 308,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 296,
+      "id": "p308"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum tersebut bahwa para terdakwa bersama dengan saksi edo prabowo saksi suwarno bagus ari wibowo wigung dan sebloh telah melakukan perbuatan mengambil barang pertama berupa sepeda motor merk honda vario milik agung budi santoso pada hari kamis tanggal 11 agustus 2016 sekira pukul 00 45 wib ketika melintas di jalan raya ampel boyolali tepatnya di depan sd negeri penggung desa penggung kecamatan boyolali kabupaten boyolali",
+      "line": 309,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 459,
+      "id": "p309"
+    },
+    {
+      "text": "menimbang bahwa kemudian kedua pada hari yang sama sekira pukul 01 30 wib di jalan tentara pelajar sebelah timur smu 2 tlatar kabupaten boyolali para terdakwa bersama teman temannya tersebut kembali melakukan perampasan sepeda motor merk honda beat warna biru putih milik saksi korban suyitno yang akan menjemput ibunya di terminal sunggingan dengan cara dipepet oleh terdakwa ii dan terdakwa i lalu sepeda motor yang dikendarai saksi korban suyitno ditendang hingga saksi korban jatuh tersungkur bersama sepeda motornya ke sebuah parit",
+      "line": 310,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 536,
+      "id": "p310"
+    },
+    {
+      "text": "menimbang bahwa setelah saksi korban suyitno terjatuh terdakwa ii terdakwa i dan bagus bergantian menganiaya saksi korban dengan cara membacokkan parangnya ke badan korban mengenai tangan kiri ketika saksi korban mau bangkit berdiri dengan maksud mau naik ke jalan tiba tiba kaki saksi korban dibacok lagi mengenai lutut kiri tumit kaki kanan pinggang atau perut bawah bagian kanan hingga saksi korban suyitno tidak berdaya dan akhirnya sepeda motor milik saksi korban suyitno diambil dan dibawa oleh terdakwa i",
+      "line": 311,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 511,
+      "id": "p311"
+    },
+    {
+      "text": "menimbang bahwa dari uraian tersebut jelaslah bahwa perbuatan dalam mengambil sepeda motor dilakukan oleh dua orang atau lebih dengan peran terdakwa i pada kejadian kedua berperan menganiaya saksi korban suyitno dan membawa lari sepeda motor saksi korban suyitno sedangkan terdakwa ii berperan memepet dan menendang saksi korban suyitno dan ikut menganiaya saksi korban",
+      "line": 312,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 369,
+      "id": "p312"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa juga telah mempersiapkan senjata yang digunakan berupa parang yang dibawa dari semarang dan sebelum melakukan aksinya para terdakwa bersama teman temannya terlebih dahulu minum minumankeras dengan demikian maka unsur hukum yang dilakukan dua orang atau lebih dengan bersekutu telah terpenuhi pula",
+      "line": 313,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 326,
+      "id": "p313"
+    },
+    {
+      "text": "ad 7 jika perbuatan mengakibatkan luka luka berat",
+      "line": 314,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 49,
+      "id": "p314"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pasal 90 kuhp bahwa yang dimaksud luka berat berarti a jatuh sakit atau mendapat luka yang tidak memberi harapan akan sembuh sama sekali atau yang menimbulkan bahaya maut b tidak mampu terus menerus untuk menjalankan tugas jabatan atau pekerjaan pencarian c kehilangan salah satu panca indera d mendapat cacat berat e terganggunya daya pikir selama empat minggu lebih f gugur atau matinya kandungan seorang perempuan",
+      "line": 315,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 444,
+      "id": "p315"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan visum et repertum no 458 rs pku a xi 2016 tertanggal 1 november 2016 atas nama suyitno yang ditandatangani oleh dr gazali haeruddin sp b inch menerangkan bahwa dari hasil pemeriksaan sebagai berikut luka sayat pada pinggul kanan lengan bawah kiri dan lutut kiri luka robek pada pergelangan kaki kiri dan luka lecet pada tungkai bawah kiri dengan kesimpulan luka diakibatkan oleh benda tajam dan benturan benda keras",
+      "line": 316,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 443,
+      "id": "p316"
+    },
+    {
+      "text": "menimbang bahwa halaman dua dari visum tersebut pada angka kedua menyarankan orang yang bersangkutan menjadi sakit atau mendapat halangan untuk menjalankan pekerjaan dan jabatannya selama 3 tiga hari dari tanggal 11 8 2016 sampai dengan 13 8 2016 selanjutnya menerangkan bahwa menderita kini telah sembuh dan akan sembuh lebih kurang dalam waktu 7 10 hari",
+      "line": 317,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 355,
+      "id": "p317"
+    },
+    {
+      "text": "menimbang bahwa dari uraian tersebut dapat diambil kesimpulan bahwa korban tidak masuk dalam luka berat sebagaimana yang diuraikan dalam pasal 90 kuhp sehingga unsur ini tidak terpenuhi",
+      "line": 318,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 185,
+      "id": "p318"
+    },
+    {
+      "text": "menimbang bahwa oleh karena salah satu unsur dakwaan primair penuntut umum tidak terpenuhi oleh perbuatan para terdakwa maka para terdakwa harus dinyatakan tidak terbukti secara sah dan meyakinkan bersalah melakukan tindak pidana sebagaimana yang didakwakan oleh penuntut umum dalam dakwaan primair penuntut umum",
+      "line": 319,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 312,
+      "id": "p319"
+    },
+    {
+      "text": "menimbang bahwa oleh karena para terdakwa dinyatakan tidak terbukti secara sah dan meyakinkan bersalah melakukan tindak pidana sebagaimana yang didakwakan oleh penuntut umum dalam dakwaan primair nya sehingga oleh karena itu majelis hakim harus menyatakan membebaskan para terdakwa dari dakwaan primair penuntut umum tersebut",
+      "line": 320,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 325,
+      "id": "p320"
+    },
+    {
+      "text": "menimang bahwa oleh karena unsur unsur dakwaan subsidair ini seluruhnya sama dengan sebagian unsur dakwaan primair sehingga majelis berpendapat bahwa karena seluruh unsur subsidair telah dipertimbangkan dan terpenuhi serta terbukti dalam sebagian dakwaan primair maka untuk hemat nya pertimbangan dakwaan primair diambil alih secara mutatis mutandis dalam pertimbangan dalam dakwaan subsidair ini",
+      "line": 326,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 396,
+      "id": "p326"
+    },
+    {
+      "text": "menimbang bahwa karena dakwaan subidair telah terpenuhi dan terbukti maka unsur pencurian dengan kekerasan dalam keadaan memberatkan telah terpenuhi oleh perbuatan para terdakwa",
+      "line": 327,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 177,
+      "id": "p327"
+    },
+    {
+      "text": "menimbang bahwa atas dakwaan penuntut umum tersebut oleh terdakwa i membantah tidak ikut melakukan perbuatan yang dituduhkan kepadanya selanjutnya majelis mempertimbangkan sebagai berikut berdasarkan keterangan saksi edo saksi suwarno dan terdakwa ii menerangkan bahwa pada kejadian hari kamis tanggal 11 agustus 2016 tersebut membenarkan bahwa terdakwa i ikut dalam melakukan tindak pidana pencurian dengan kekerasan bahkan terdakwa i yang membawa hasil kejahatannya selanjutnya bukti hasil print out chating antara terdakwa i dengan terdakwa ii telah memberi gambaran bahwa terdakwa i berusaha tidak terlibat dan sebagian chatnya mengatakan jam 5 sor e tek o jam 5 sor e ra a en ek peng a uan yo o beb as to o yo o m ong aw ake rem ok q ra a en ek peng a uan kow e me lu or an e yo o ra a di go lek i to o pent eng ra a en ek s aksi r o bukti jam 5 sore datang jam 5 sore tidak ada pengakuan yo bebas to yo hanya badan jadi remuk aku tidak ada pengakuan kamu ikut jadi tidak dicari to penting tidak ada saksi sama bukti selanjutnya dari fakta riil dipersidangan antara saksi suwarno dengan terdakwa i ada ketakutan begitu juga antara terdakwa ii dengan terdakwa i yang akhirnya mengakuibahwa mereka saksi suwarno dan terdakwa ii mendapat ancaman dari terdakwa i untuk tidak membawa namanya",
+      "line": 328,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1291,
+      "id": "p328"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya terdakwa i memberikan penyangkalan bahwa pada saat kejadian berada di palembang atas penyangkalan terdakwa i tersebut majelis telah memberikan waktu kepada terdakwa i untuk bisa membuktikannya dan waktu yang telah diberikan untuk menghadirkan saksi yang meringankan a de charge tidak bisa dipergunakan terdakwa i untuk membuktikan bahwa terdakwa i berada di palembang pada saat kejadian sehingga penyangkalan terdakwa tersebut dikesampingkan",
+      "line": 329,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 469,
+      "id": "p329"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut maka majelis berpendapat bahwa terdakwa i benar terlibat sebagaimana telah majelis pertimbangkan dalam unsur unsur dalam pasal dakwaan dari penuntut umum tersebut",
+      "line": 330,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 212,
+      "id": "p330"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis akan mempertimbangkan apakah dari rangkaian perbuatan para terdakwa tersebut para terdakwa terbukti bersalah atau tidak atas pasal yang didakwakan kepadanya",
+      "line": 265,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 192,
+      "id": "c265"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum sebagaimana diatur dan diancam dalam dakwaan secara subsidair itas yaitu",
+      "line": 266,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "c266"
+    },
+    {
+      "text": "primair pasal 365 ayat 2 ke 1 ke 2 ke 4 kitab undang undang hukum pidana kuhp",
+      "line": 267,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "c267"
+    },
+    {
+      "text": "subsidair pasal 365 ayat 1 kitab undang undang hukum pidana kuhp",
+      "line": 268,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 64,
+      "id": "c268"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan yang berbentuk subsidairitas maka majelis hakim terlebih dahulu mempertimbangkan dakwaan primair sebagaimana diatur dalam pasal 365 ayat 2 ke 1 ke 2 ke 4 kitab undang undang hukum pidana kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 269,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 307,
+      "id": "c269"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 270,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c270"
+    },
+    {
+      "text": "2 mengambil sesuatu barang seluruhnya atau sebagian milik orang lain",
+      "line": 271,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "c271"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 272,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c272"
+    },
+    {
+      "text": "4 didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk menyiapkan atau mempermudah pencurian itu atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 273,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 292,
+      "id": "c273"
+    },
+    {
+      "text": "5 dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang berjalan",
+      "line": 274,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 157,
+      "id": "c274"
+    },
+    {
+      "text": "6 dilakukan dua orang atau lebih dengan bersekutu",
+      "line": 275,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 49,
+      "id": "c275"
+    },
+    {
+      "text": "7 jika perbuatan mengakibatkan luka luka berat",
+      "line": 276,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 46,
+      "id": "c276"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur hukum tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 277,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 98,
+      "id": "c277"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan dakwaan subsidair penuntut umum yang mana paraterdakwa telah didakwa sebagaimana diatur dan diancam pidana dalam pasal 365 ayat 1 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 321,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 241,
+      "id": "c321"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 322,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c322"
+    },
+    {
+      "text": "2 mengambil sesuatu barang seluruhnya atau sebagian milik orang lain",
+      "line": 323,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "c323"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 324,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c324"
+    },
+    {
+      "text": "4 didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk menyiapkan atau mempermudah pencurian itu atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 325,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 292,
+      "id": "c325"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat (2) ke-1, ke-2, ke-4 KUHP"
+      ],
+      "charge": "dakwaan primair",
+      "source_span": {
+        "start_line": 269,
+        "start_column": 0,
+        "end_line": 320,
+        "end_column": 325
+      },
+      "passage_ids": [
+        "p278",
+        "p279",
+        "p280",
+        "p281",
+        "p282",
+        "p283",
+        "p284",
+        "p285",
+        "p286",
+        "p287",
+        "p288",
+        "p289",
+        "p290",
+        "p291",
+        "p292",
+        "p293",
+        "p294",
+        "p295",
+        "p296",
+        "p297",
+        "p298",
+        "p299",
+        "p300",
+        "p301",
+        "p302",
+        "p303",
+        "p304",
+        "p305",
+        "p306",
+        "p307",
+        "p308",
+        "p309",
+        "p310",
+        "p311",
+        "p312",
+        "p313",
+        "p314",
+        "p315",
+        "p316",
+        "p317",
+        "p318",
+        "p319",
+        "p320"
+      ],
+      "context_ids": [
+        "c269",
+        "c270",
+        "c271",
+        "c272",
+        "c273",
+        "c274",
+        "c275",
+        "c276",
+        "c277"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barang siapa",
+          "source_span": {
+            "start_line": 278,
+            "start_column": 0,
+            "end_line": 279,
+            "end_column": 745
+          },
+          "passage_ids": [
+            "p278",
+            "p279"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil sesuatu barang seluruhnya atau sebagian milik orang lain",
+          "source_span": {
+            "start_line": 280,
+            "start_column": 0,
+            "end_line": 291,
+            "end_column": 312
+          },
+          "passage_ids": [
+            "p280",
+            "p281",
+            "p282",
+            "p283",
+            "p284",
+            "p285",
+            "p286",
+            "p287",
+            "p288",
+            "p289",
+            "p290",
+            "p291"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 292,
+            "start_column": 0,
+            "end_line": 296,
+            "end_column": 502
+          },
+          "passage_ids": [
+            "p292",
+            "p293",
+            "p294",
+            "p295",
+            "p296"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang",
+          "source_span": {
+            "start_line": 297,
+            "start_column": 0,
+            "end_line": 302,
+            "end_column": 985
+          },
+          "passage_ids": [
+            "p297",
+            "p298",
+            "p299",
+            "p300",
+            "p301",
+            "p302"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang berjalan",
+          "source_span": {
+            "start_line": 303,
+            "start_column": 0,
+            "end_line": 306,
+            "end_column": 650
+          },
+          "passage_ids": [
+            "p303",
+            "p304",
+            "p305",
+            "p306"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6 yang dilakukan dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 307,
+            "start_column": 0,
+            "end_line": 313,
+            "end_column": 326
+          },
+          "passage_ids": [
+            "p307",
+            "p308",
+            "p309",
+            "p310",
+            "p311",
+            "p312",
+            "p313"
+          ]
+        },
+        {
+          "id": "a1_u7",
+          "heading": "Ad 7 jika perbuatan mengakibatkan luka luka berat",
+          "source_span": {
+            "start_line": 314,
+            "start_column": 0,
+            "end_line": 318,
+            "end_column": 185
+          },
+          "passage_ids": [
+            "p314",
+            "p315",
+            "p316",
+            "p317",
+            "p318"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "articles": [
+        "Pasal 365 ayat (1) KUHP"
+      ],
+      "charge": "dakwaan subsidair",
+      "source_span": {
+        "start_line": 321,
+        "start_column": 0,
+        "end_line": 330,
+        "end_column": 212
+      },
+      "passage_ids": [
+        "p326",
+        "p327",
+        "p328",
+        "p329",
+        "p330"
+      ],
+      "context_ids": [
+        "c321",
+        "c322",
+        "c323",
+        "c324",
+        "c325"
+      ],
+      "elements": []
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 265,
+    "end_line": 330,
+    "source_span": {
+      "start_line": 265,
+      "start_column": 0,
+      "end_line": 330,
+      "end_column": 212
+    },
+    "notes": [
+      "Source states the main event as 11 August 2016; the indictment section says 16 August 2016."
+    ]
+  }
+}

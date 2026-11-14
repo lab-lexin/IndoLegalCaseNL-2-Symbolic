@@ -1,0 +1,428 @@
+{
+  "packet_id": "05b26d1b329073f1691d84e2dad15899",
+  "case_id": "05b26d1b329073f1691d84e2dad15899",
+  "case_label": "05b26d1b329073f1691d84e2dad15899.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/05b26d1b329073f1691d84e2dad15899.xml",
+    "sha256": "7dcc3369bdb3de01065477593e906c611db75e347d1144029deb8635f01d73ff",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p212"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barang siapa disini adalah subyek hukum atau orang yang melakukan tindak pidana artinya agar orang yang didakwa melakukan perbuatan pidana oleh penuntut umum tidak keliru atau salah sasaran",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 232,
+      "id": "p213"
+    },
+    {
+      "text": "menimbang bahwa benar terdakwa barak robi hendrianto bin herman dalam surat dakwaan penuntut umum telah didakwa melakukan perbuatan pidana sebagaimana dalam dakwaan penuntut umum",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 178,
+      "id": "p214"
+    },
+    {
+      "text": "menimbang bahwa di persidangan identitas terdakwa dalam surat dakwaan penuntut umum telah dibenarkan oleh terdakwa serta sehingga terdakwa yang diajukan di persidangan adalah orang yang dimaksudkan sebagai pelaku dalam dakwaan yaitu barak robi hendrianto bin herman sehingga tidak ada kekeliruan tentang pelaku tindak pidana tentang benar atau terdakwa telah melakukan tindak pidana maka harus dipertimbangkan unsur selanjutnya",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 427,
+      "id": "p215"
+    },
+    {
+      "text": "dengan demikian unsur barangsiapa telah terpenuhi",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 49,
+      "id": "p216"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 217,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "p217"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta di persidangan adalah pada hari kamis tanggal 13 juli 2017 sekira jam 18 15 wib di pinggir jalan depan rumah saksi di perum bumi mas i blok j no 04 rt 57 rw 13 kel mojorejo kec taman kota madiun terdakwa mengambil tas warna merah milik saksi rr haryani widyastuti",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 303,
+      "id": "p218"
+    },
+    {
+      "text": "bahwa pada saat saksi rr haryani widyastuti berhenti di depan rumah perum bumi mas i blok j no 04 rt 57 rw 13 kel mojorejo kec taman kota madiun kemudian terdakwa mendekati saksi rr haryani widyastuti dari samping kanan dan terdakwa menarik tas milik saksi rr haryani widyastuti yang dijepit diantara tangan kiri dan badan saksi rr haryani widyastuti dengan menggunakan tangan kiri selanjutnya melarikan diri",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 408,
+      "id": "p219"
+    },
+    {
+      "text": "bahwa barang yang diambil oleh terdakwa berupa 1 satu buah tas warna merah yang di dalamnya berisi",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 98,
+      "id": "p220"
+    },
+    {
+      "text": "1 satu dompet warna lupa yang didalamnya berisi uang sebesar rph 300 000 00 satu juta tiga ratus ribu rupiah 1 satu buah tab 3 merk samsung warna putih 1 satu buah hand phone merk huawei warna gold 1 satu buah amplop warna coklat yang berisi uang tunai sebesar _unk_ 000 000 00 sepuluh juta rupiah 2 dua buah stnk 1 satu buah sim c 1 satu buah ktp 1 satu buah npwp 2 dua buah atm 1 satu buah kartu pegawai",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 405,
+      "id": "p221"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta diatas terdakwa telah mengambil barang barang yang seluruhnya milik saksi rr haryani widyastuti",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 129,
+      "id": "p222"
+    },
+    {
+      "text": "dengan demikian unsur mengambil barang sesuatu yang seluruhnya milik orang lain telah terpenuhi",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "p223"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 224,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p224"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan melawan hukum adalah bertentangan dengan hukum bertentangan denga hak oerang lain atau melawan hak orang lain",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "p225"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta di persidangan adalah pada hari kamis tanggal 13 juli 2017 sekira jam 18 15 wib di pinggir jalan depan rumah saksi di perum bumi mas i blok j no 04 rt 57 rw 13 kel mojorejo kec taman kota madiun terdakwa mengambil tas warna merah milik saksi rr haryani widyastuti",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 303,
+      "id": "p226"
+    },
+    {
+      "text": "bahwa pada saat saksi rr haryani widyastuti berhenti di depan rumah perum bumi mas i blok j no 04 rt 57 rw 13 kel mojorejo kec taman kota madiun kemudian terdakwa mendekati saksi rr haryani widyastuti dari samping kanan dan terdakwa menarik tas milik saksi rr haryani widyastuti yang dijepit diantara tangan kiri dan badan saksi rr haryani widyastuti dengan menggunakantangan kiri selanjutnya melarikan diri",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 407,
+      "id": "p227"
+    },
+    {
+      "text": "bahwa kemudian uang tersebut digunakan oleh terdakwa sejumlah rph 000 000 00 empat juta rupiah untuk melunasi hutang terdakwa sejumlah rph 500 000 00 lima juta lima ratus ribu rupiah untuk membeli sepeda motor suzuki satria fu dan sianya digunakan untuk keperluan keluarga terdakwa",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 281,
+      "id": "p228"
+    },
+    {
+      "text": "bahwa 1 satu buah tab 3 merk samsung warna putih digunakan sendiri oleh terdakwa sedangkan 1 satu buah hand phone merk huawei warna gold digunakan oleh istri terdakwa",
+      "line": 229,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 166,
+      "id": "p229"
+    },
+    {
+      "text": "bahwa 2 dua buah stnk 1 satu buah sim c 1 satu buah ktp 1 satu buah npwp 2 dua buah atm 1 satu buah kartu pegawai dibuang terdakwa di sungai patihan",
+      "line": 230,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 148,
+      "id": "p230"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta diatas dengan terdakwa mengambil barang milik saksi rr haryani widyastuti dengan cara sebagaimana tersebut jelas tujuan terdakwa mengambilbarang barang tersebut untuk dimilikinya dan perbuatan tersebut tidaklah dikehendaki oleh pemiliknya yaitu saksi rr haryani widyastuti sehingga perbuatan terdakwa mengambil barang milik saksi rr haryani widyastuti tersebut telah melanggar hak orang lain",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 431,
+      "id": "p231"
+    },
+    {
+      "text": "dengan demikian unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 232,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 87,
+      "id": "p232"
+    },
+    {
+      "text": "ad 4 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 233,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 298,
+      "id": "p233"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta di persidangan adalah pada hari kamis tanggal 13 juli 2017 sekira jam 18 15 wib di pinggir jalan depan rumah saksi di perum bumi mas i blok j no 04 rt 57 rw 13 kel mojorejo kec taman kota madiun terdakwa mengambil tas warna merah milik saksi rr haryani widyastuti",
+      "line": 234,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 303,
+      "id": "p234"
+    },
+    {
+      "text": "bahwa pada saat saksi rr haryani widyastuti berhenti di depan rumah perum bumi mas i blok j no 04 rt 57 rw 13 kel mojorejo kec taman kota madiun kemudian terdakwa mendekati saksi rr haryani widyastuti dari samping kanan dan terdakwa menarik tas milik saksi rr haryani widyastuti yang dijepit diantara tangan kiri dan badan saksi rr haryani widyastuti dengan menggunakan tangan kiri selanjutnya melarikan diri",
+      "line": 235,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 408,
+      "id": "p235"
+    },
+    {
+      "text": "bahwa terdakwa dalam mengambil tas tersebut secara kuat sehingga mengakibatkan saksi rr haryani widyastuti terjatuh",
+      "line": 236,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 115,
+      "id": "p236"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta diatas terdakwa mengambil barang milik saksi rr haryani widyastuti dengan cara menarik tas milik saksi rr haryani widyastuti yang dijepit diantara tangan kiri dan badan saksi rr haryani widyastuti dengan menggunakan tangan kiri selanjutnya melarikan diri dan mengakibatkan saksi rr haryani widyastuti terjatuh sehingga perbuatan pencurian tersebut dilakukan dengan disertai dengan kekerasan",
+      "line": 237,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 430,
+      "id": "p237"
+    },
+    {
+      "text": "dengan demikian unsur didahului disertai atau diikuti dengan kekerasan telah terpenuhi",
+      "line": 238,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "p238"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c205"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan subsideritas maka majelis hakim terlebih dahulu mempertimbangkan dakwaan primer sebagaimana diatur dalam pasal 365 ayat 1 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 206,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 242,
+      "id": "c206"
+    },
+    {
+      "text": "1 unsur barangsiapa",
+      "line": 207,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "c207"
+    },
+    {
+      "text": "2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 208,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 83,
+      "id": "c208"
+    },
+    {
+      "text": "3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 209,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "c209"
+    },
+    {
+      "text": "4 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 210,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 295,
+      "id": "c210"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 211,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c211"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat (1) KUHP"
+      ],
+      "charge": "dakwaan primer",
+      "source_span": {
+        "start_line": 206,
+        "start_column": 0,
+        "end_line": 238,
+        "end_column": 86
+      },
+      "passage_ids": [
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238"
+      ],
+      "context_ids": [
+        "c206",
+        "c207",
+        "c208",
+        "c209",
+        "c210",
+        "c211"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 212,
+            "start_column": 0,
+            "end_line": 216,
+            "end_column": 49
+          },
+          "passage_ids": [
+            "p212",
+            "p213",
+            "p214",
+            "p215",
+            "p216"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 217,
+            "start_column": 0,
+            "end_line": 223,
+            "end_column": 95
+          },
+          "passage_ids": [
+            "p217",
+            "p218",
+            "p219",
+            "p220",
+            "p221",
+            "p222",
+            "p223"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 224,
+            "start_column": 0,
+            "end_line": 232,
+            "end_column": 87
+          },
+          "passage_ids": [
+            "p224",
+            "p225",
+            "p226",
+            "p227",
+            "p228",
+            "p229",
+            "p230",
+            "p231",
+            "p232"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+          "source_span": {
+            "start_line": 233,
+            "start_column": 0,
+            "end_line": 238,
+            "end_column": 86
+          },
+          "passage_ids": [
+            "p233",
+            "p234",
+            "p235",
+            "p236",
+            "p237",
+            "p238"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 205,
+    "end_line": 238,
+    "source_span": {
+      "start_line": 205,
+      "start_column": 0,
+      "end_line": 238,
+      "end_column": 86
+    },
+    "notes": []
+  }
+}

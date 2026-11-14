@@ -1,0 +1,384 @@
+{
+  "packet_id": "b344e36d9aadcec39ce4bdb6be1f81b4",
+  "case_id": "b344e36d9aadcec39ce4bdb6be1f81b4",
+  "case_label": "b344e36d9aadcec39ce4bdb6be1f81b4.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/b344e36d9aadcec39ce4bdb6be1f81b4.xml",
+    "sha256": "f8a515b5275d435d236c80ce0b5089ad7572e2cb71e12146bac5626417421807",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad",
+      "line": 111,
+      "section": "fakta",
+      "column_start": 55,
+      "column_end": 57,
+      "id": "p111"
+    },
+    {
+      "text": "1 unsur barang siapa",
+      "line": 112,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "p112"
+    },
+    {
+      "text": "menimbang bahwa unsur barang siapa dalam tindak pidana menunjuk kepada subyek hukum yaitu manusia pribadi natuurlijke persoon dan badan hukum rechts persoon selaku pendukung hak dan kewajiban",
+      "line": 113,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "p113"
+    },
+    {
+      "text": "menimbang bahwa unsur barang siapa adalah untuk mengetahui siapa atau siapa saja orangnya yang didakwa atau akan dipertanggungjawabkan karena perbuatannya yang telah dilakukan sebagaimana dirumuskan di dalam surat dakwaan",
+      "line": 114,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 221,
+      "id": "p114"
+    },
+    {
+      "text": "menimbang bahwa di dalam persidangan penuntut umum telah menghadapkan mudai yang diajukan sebagai terdakwa setelah identitasnya diperiksa ternyata telah sesuai dengan yang tercantum dalam surat dakwaan mengenai perbuatan terdakwa sebagaimana dalam dakwaan akan dibuktikan perbuatannya dalam unsur selanjutnya sehingga dengan demikian unsur ini telah terpenuhi",
+      "line": 115,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 359,
+      "id": "p115"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud akan memiliki barang itu dengan melawan hak",
+      "line": 116,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 144,
+      "id": "p116"
+    },
+    {
+      "text": "menimbang bahwa pengertian mengambil adalah memindahkan barang dari tempat semula ke tempat lain perbuatan mengambil berarti perbuatan yang mengakibatkan barang di bawah kekuasaan yang melakukan atau yang mengakibatkan barang berada di luar kekuasaan pemiliknya sedangkan pengertian barang adalah sesuatu benda yang mempunyai nilai di dalam kehidupan ekonomi dari seseorang",
+      "line": 117,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 373,
+      "id": "p117"
+    },
+    {
+      "text": "menimbang bahwa pengertian dengan maksud akan memiliki barang bagi diri sendiri yaitu setiap perbuatan penguasaan atas barang tersebut seakan akan pemiliknya sedangkan ia bukan pemiliknya",
+      "line": 118,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 187,
+      "id": "p118"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum dalam persidangan yaitu sebagai berikut berdasarkan keterangan saksi saksi supadlah muhammad amin mahfud h moh yusuf dan hazainuddin dalam perkara terpisah dibawah sumpah serta keterangan terdakwa sendiri yang karena persesuaiannya antara yang satu dengan yang lainnya menandakan terjadinya suatu tindak pidana yaitu pada hari jumat tanggal 16 maret 2012 sekitar jam 01 30 wib bertempat di kandang sapi milik dari saksi supadlah yang terletak di dusun sumberngerjat desa bunga kecamatan kadur kabupaten pamekasan terdakwa mudai bersama dengan munali dpo telah mengambil barang berupa ternak yaitu 2 dua ekor sapi dengan ciri ciri jenis kelamin jantan tinggi 120 cm warna bulu coklat ke kuning kuningan dengan panjang tanduk 10 cm berbadan kurus sedangkan sapi yang satunya berciri kelamin jantan tinggi 110 cm warna bulu coklat kekuning kuningan posisi tanduk melengkung ke dalam dengan panjang 5 cm jenis sapi limusin dan pada dahi ada tanda supadlah dan dibawanya sapi tersebut ke luar kandang tidak mendapatkan izin dari pemiliknya saksi supadlah",
+      "line": 119,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1089,
+      "id": "p119"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum diatas majelis hakim berkesimpulan perbuatan terdakwa yang telah mengambil barang berupa ternak yaitu 2 dua ekor sapi milik saksi supadlah dapat dikategorikan mengambil sesuatu barang kepunyaan orang sehingga dengan demikian unsur ini telah terpenuhi",
+      "line": 120,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 290,
+      "id": "p120"
+    },
+    {
+      "text": "ad 3 di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 121,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 179,
+      "id": "p121"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pasal 98 kuhp yang disebut waktu malam yaitu waktu antara matahari terbenam dan matahari terbit",
+      "line": 122,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 123,
+      "id": "p122"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dalam sebuah rumah yaitu tempat kediaman orang atau dimana orang bertempat tinggal sedangkan pekarangan tertutup adalah sebidang tanah yang mempunyai tanda tanda batas yang nyata tanda tanda mana menunjukkan bahwa tanah dapat dibedakan dari bidang bidang tanah sekelilingnya",
+      "line": 123,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 304,
+      "id": "p123"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum di persidangan yaitu peristiwa hilang 2 dua ekor sapi yaitu pada hari jumat tanggal 16 maret 2012 sekitar jam 01 30 wib bertempat di kandang sapi milik dari saksi supadlah yang terletak di dusun sumberngerjat desa bunga kecamatan kadur kabupaten pamekasan terdakwa mudai bersama dengan munali dpo telah mengambil barang berupa ternak yaitu 2 dua ekor sapi dengan ciri ciri jenis kelamin jantan tinggi 120 cm warna bulu coklat ke kuning kuningan dengan panjang tanduk 10 cm berbadan kurus",
+      "line": 124,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 527,
+      "id": "p124"
+    },
+    {
+      "text": "sedangkan sapi yang satunya berciri kelamin jantan tinggi 110 cm warna bulu coklat kekuning kuningan posisi tanduk melengkung ke dalam dengan panjang 5 cm jenis sapi limusin dan pada dahi ada tanda putih",
+      "line": 125,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "p125"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum tersebut majelis hakim berkesimpulan waktu jam 01 30 wib dapat dikategorikan malam karena pada saat itu matahari belum terbit berdasarkan pasal 98 kuhp sedangkan kandang dimana sapi tersebut berada ada dalam pekarangan atau rumah dari saksi supadlah dengan demikian dapat dikategorikan dalam suatu rumah dengan demikian unsur ini telah terpenuhi",
+      "line": 126,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 385,
+      "id": "p126"
+    },
+    {
+      "text": "ad 4 yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 127,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 221,
+      "id": "p127"
+    },
+    {
+      "text": "menimbang bahwa unsur ini bersifat alternative dengan terpenuhinya salah satu unsur dari apa yang dimaksud diatas maka perbuatan terdakwa telah dapat ter pem penuh unsur tersebut",
+      "line": 128,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 178,
+      "id": "p128"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum di persidangan berdasarkan keterangan saksi saksi supadlah muhammad amin mahfud h moh yusuf dan hazainuddin dibawah sumpah serta keterangan terdakwa sendiri yang karena persesuaiannya antara yang satu dengan yang lainnya yang menerangkan peristiwa hilang 2 dua ekor sapi yaitu pada hari jumat tanggal 16 maret 2012 sekitar jam 01 30 wib bertempat di kandang sapi milik dari saksi supadlah yang terletak di dusun sumberngerjat desa bunga kecamatan kadur kabupaten pamekasan terdakwa mudai bersama dengan munali dpo telah mengambil barang berupa ternak yaitu 2 dua ekor sapi dengan ciri ciri jenis kelamin jantan tinggi 120 cm warna bulu coklat ke kuning kuningan dengan panjang tanduk 10 cm berbadan kurus",
+      "line": 129,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 744,
+      "id": "p129"
+    },
+    {
+      "text": "sedangkan sapi yang satunya berciri kelamin jantan tinggi 110 cm warna bulu coklat kekuning kuningan posisi tanduk melengkung ke dalam dengan panjang 5 cm jenis sapi limusin dan pada dahi ada tanda putih dimana terdakwa mudai untuk mencapai dengan cara masuk melalui tembok kandang yang dalam keadaan dirusak atau dibolongi dengan demikian unsur dengan cara merusak tersebut menurut majelis telah terpenuhi",
+      "line": 130,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 406,
+      "id": "p130"
+    },
+    {
+      "text": "ad 5 unsur dilakukan oleh 2 dua orang atau lebih secara bersekutu",
+      "line": 131,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "p131"
+    },
+    {
+      "text": "menimbang bahwa dari fakta di persidangan perbuatan hilangnya sapi milik saksi supadlah berdasar keterangan terdakwa mudai ia melakukannya bersama dengan munali dpo yang untuk mencapai tujuannya mengambil sapi milik saksi supadlah adalah dengan cara munali dpo mempunyai peran merusak dinding kandang sapi yang terbuat dari anyaman bambu sedangkan terdakwa mudai mengawasi atau berjaga jaga setelah dinding terbuka mereka terdakwa mudai dan munali dpo bersama sama masuk kedalam kandang sapi tersebut kemudian membuka tali pengikat sapi yang besar sedangkan terdakwa mudai membuka tali pengikat sapi yang lebih kecil yang selanjutnya sapi sapi tersebut setelah terlepas dari ikatannya dibawa keluar melalui jalan semula yang telah dirusak dengan posisi munali dpo berjalan di depan dan di ikuti terdakwa mudai dibelakangnya membawa sapi sapi tersebut setelah sampai diluar kandang sapi yang dibawa oleh terdakwa mudai berhasil meronta dan lari sedangkan sapi yang lebih besar berhasil dibawa oleh terdakwa mudai dan munali dpo sehingga dengan demikian unsur ini telah terpenuhi",
+      "line": 132,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1077,
+      "id": "p132"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa sampailah kini majelis hakim akan mempertimbangkan serta mengkonstantir fakta fakta hukum yang terungkap dipersidangan setelah dilakukannya penilaian atas alat alat bukti yang sah berupa keterangan saksi saksi saling berkaitan saling berkesesuaian dihubungkan dengan dakwaan jaksa penuntut umum dengan dakwaan tunggal yaitu melanggar pasal 363 ayat 1 ke 1 3 4 dan 5 kuhp yang unsur unsurnya sebagai berikut",
+      "line": 106,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 422,
+      "id": "c106"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 107,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c107"
+    },
+    {
+      "text": "2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 108,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "c108"
+    },
+    {
+      "text": "3 di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 109,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 176,
+      "id": "c109"
+    },
+    {
+      "text": "4 yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 110,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "c110"
+    },
+    {
+      "text": "5 dilakukan oleh dua orang atau lebih secara bersekutu",
+      "line": 111,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "c111"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-1, ke-3, ke-4, dan ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 106,
+        "start_column": 0,
+        "end_line": 132,
+        "end_column": 1077
+      },
+      "passage_ids": [
+        "p111",
+        "p112",
+        "p113",
+        "p114",
+        "p115",
+        "p116",
+        "p117",
+        "p118",
+        "p119",
+        "p120",
+        "p121",
+        "p122",
+        "p123",
+        "p124",
+        "p125",
+        "p126",
+        "p127",
+        "p128",
+        "p129",
+        "p130",
+        "p131",
+        "p132"
+      ],
+      "context_ids": [
+        "c106",
+        "c107",
+        "c108",
+        "c109",
+        "c110",
+        "c111"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 111,
+            "start_column": 55,
+            "end_line": 115,
+            "end_column": 359
+          },
+          "passage_ids": [
+            "p111",
+            "p112",
+            "p113",
+            "p114",
+            "p115"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud akan memiliki barang itu dengan melawan hak",
+          "source_span": {
+            "start_line": 116,
+            "start_column": 0,
+            "end_line": 120,
+            "end_column": 290
+          },
+          "passage_ids": [
+            "p116",
+            "p117",
+            "p118",
+            "p119",
+            "p120"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+          "source_span": {
+            "start_line": 121,
+            "start_column": 0,
+            "end_line": 126,
+            "end_column": 385
+          },
+          "passage_ids": [
+            "p121",
+            "p122",
+            "p123",
+            "p124",
+            "p125",
+            "p126"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 127,
+            "start_column": 0,
+            "end_line": 130,
+            "end_column": 406
+          },
+          "passage_ids": [
+            "p127",
+            "p128",
+            "p129",
+            "p130"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur dilakukan oleh 2 dua orang atau lebih secara bersekutu",
+          "source_span": {
+            "start_line": 131,
+            "start_column": 0,
+            "end_line": 132,
+            "end_column": 1077
+          },
+          "passage_ids": [
+            "p131",
+            "p132"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 106,
+    "end_line": 132,
+    "source_span": {
+      "start_line": 106,
+      "start_column": 0,
+      "end_line": 132,
+      "end_column": 1077
+    },
+    "notes": [
+      "Line 132 states that the larger cow was carried by Mudai and Munali; line 102 says Munali carried the larger cow while Mudai released the smaller one. Preserve both source statements as written."
+    ]
+  }
+}

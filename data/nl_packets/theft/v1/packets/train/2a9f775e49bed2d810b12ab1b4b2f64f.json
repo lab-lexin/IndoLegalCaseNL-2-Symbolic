@@ -1,0 +1,309 @@
+{
+  "packet_id": "2a9f775e49bed2d810b12ab1b4b2f64f",
+  "case_id": "2a9f775e49bed2d810b12ab1b4b2f64f",
+  "case_label": "2a9f775e49bed2d810b12ab1b4b2f64f.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/2a9f775e49bed2d810b12ab1b4b2f64f.xml",
+    "sha256": "4716ecad4c08799f4541df4d46dfe5103db8a4a406f6501df2941997adfc9f74",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa untuk menyatakan seseorang telah melakukan suatu tindak pidana maka perbuatan orang tersebut haruslah memenuhi seluruh unsur unsur dari tindak pidana yang didakwakan kepadanya",
+      "line": 236,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "p236"
+    },
+    {
+      "text": "ad 1 unsur kesatu barang siapa",
+      "line": 242,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 30,
+      "id": "p242"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barang siapa menurut hukum pidana ialah setiap orang atau siapa saja sebagai subyek hukum yang melakukan suatu tindak pidana tidak terkecuali termasuk diri terdakwa yang dapat dituntut dan dimintai pertanggungjawaban dalam segala tindakannya",
+      "line": 243,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 284,
+      "id": "p243"
+    },
+    {
+      "text": "bahwa dipersidangan telah diajukan 3 tiga orang terdakwa yang telah mengaku sehat jasmani dan rohani bernama cepi mulyadi bin oleh ajang bin atang dan riki bin aay dimana dipersidangan mereka membenarkan identitas dirinya sebagaimana tertera dalam surat dakwaan dan ia mampumenjawab seluruh pertanyaan hakim penuntut umum dengan baik dan lancar dapat mengingat serta menerangkan yang benar sesuai dengan perbuatan yang para terdakwa telah lakukan maka hal tersebut menunjukkan bahwa para terdakwa saat melakukan perbuatan maupun saat memberikan keterangan di muka persidangan adalah berada dalam kondisi sehat jasmani dan rohani serta tidak ditemukan adanya unsur pembenar dan atau unsur pemaaf sehingga kepada para terdakwa dipandang mampu bertanggungjawab atas seluruh perbuatan pidana yang telah dilakukannya menurut hukum serta tidak terdapat adanya pengecualian sebagaimana yang dimaksud dalam pasal 44 kuhp",
+      "line": 244,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 912,
+      "id": "p244"
+    },
+    {
+      "text": "demikian juga saksi saksi membenarkan bahwa yang dihadapkan sebagai para terdakwa dalam perkara ini adalah cepi mulyadi bin oleh ajang bin atang dan riki bin aay sehingga tidak terjadi error in persona kekeliruan terhadap orang yang diajukan dipersidangan dalam perkara ini",
+      "line": 245,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 273,
+      "id": "p245"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan hal hal yang diuraikan tersebut maka unsur barang siapa telah terpenuhi",
+      "line": 246,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 99,
+      "id": "p246"
+    },
+    {
+      "text": "ad 2 unsur kedua mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 247,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 142,
+      "id": "p247"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan dari saksi nunu nurjaman bin yaya saksi agus emen bin ayo saksi dede julaeha binti iin saksi jaja bin zuhri alm dan keterangan para terdakwa sendiri para terdakwa telah mengambil barang berupa 1 satu buah tv merk polytron 32 inch tv 2 dua buah tabung gas 3 kg 1 satu buah senapan angin merek canon 1 satu helai kain sarung merk wadimor 1 satu unit hend phone merk samsung champ dan 1 satu bilah celurit tersebut adalah bukan milik para terdakwa tetapi merupakan milik orang lain dalam hal ini saksi nunu nurjaman bin yaya dengan maksud untuk dimiliki kemudian akan dijual dan uangnya akan dibagi bertiga",
+      "line": 248,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 642,
+      "id": "p248"
+    },
+    {
+      "text": "menimbang bahwa perbuatan para terdakwa mengambil barang berupa 1 satu buah tv merk polytron 32 inch tv 2 dua buah tabung gas 3 kg 1 satu buah senapan angin merek canon 1 satu helai kain sarung merk wadimor 1 satu unit hend phone merk samsung champ dan 1 satu bilah celurit tersebut bertentangan dengan hukum",
+      "line": 249,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 308,
+      "id": "p249"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan hal hal yang diuraikan tersebut maka unsur mengambil barang sesuatu yang seluruhnya atau sebagiankepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum tersebut diatas telah terpenuhi",
+      "line": 250,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 227,
+      "id": "p250"
+    },
+    {
+      "text": "ad 3 unsur ketiga pencurian yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 251,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 85,
+      "id": "p251"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan yaitu dari keterangan saksi saksi dan keterangan para terdakwa bahwa pada waktu melakukan pencurian tersebut terdakwa cepi mulyadi dibantu oleh dengan peran dan tugas masing masing terdakwa cepi mulyadi bertugas merusak jendela rumah saksi korban menggunakan 1 satu buah obeng besar dengan ujung obeng min atau pipih milik terdakwa dengan cara mencongkelnya secara berulang ulang kali hingga rusak dan terlepas kemudian masuk kedalam rumah dan mengambil barang barang tersebut sedangkan terdakwa ajang bin atang dan terdakwa riki bin aay bertugas menunggu di teras pinggir rumah saksi korban dekat dengan jendela yang telah dirusak tersebut sambil melihat situasi atau keadaan sekitar kemudian terdakwa ajang bin atang dan terdakwa riki bin aay mengambil atau menerima barang barang yang dikeluarkan oleh terdakwa cepi mulyadi bin oleh dari dalam rumah melalui jendela rumah yang telah dirusak tersebut dan disimpan di teras rumah",
+      "line": 252,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 999,
+      "id": "p252"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan hal hal yang diuraikan tersebut maka unsur pencurian yang dilakukan oleh dua orang atau lebih dengan bersekutu tersebut diatas telah terpenuhi",
+      "line": 253,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 170,
+      "id": "p253"
+    },
+    {
+      "text": "ad 4 unsur keempat untuk sampai pada barang yang diambil dilakukan dengan jalan memanjat atau merusak",
+      "line": 254,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 101,
+      "id": "p254"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan yaitu dari keterangan saksi saksi dan keterangan para terrdakwa bahwa pencurian tersebut dilakukan para terdakwa dengan cara terdakwa cepi mulyadi bertugas merusak jendela rumah saksi korban menggunakan 1 satu buah obeng besar dengan ujung obeng min atau pipih milik terdakwa dengan cara mencongkelnya secara berulang ulang kali hingga rusak dan terlepas kemudian masuk kedalam rumah dan mengambil barang barang tersebut sedangkan terdakwa ajang bin atang dan terdakwa riki bin aay bertugas menunggu di teras pinggir rumah saksi korban dekat dengan jendela yang telah dirusak tersebut sambil melihat situasi atau keadaan sekitar kemudian terdakwa ajang bin atang dan terdakwa riki bin aay mengambil atau menerima barang barang yang dikeluarkan oleh terdakwa cepi mulyadi bin oleh dari dalam rumah melalui jendela rumah yang telah dirusak tersebut dan disimpan di teras rumah",
+      "line": 255,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 943,
+      "id": "p255"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan hal hal yang diuraikan tersebut maka unsur untuk sampai pada barang yang diambil dilakukan dengan jalan memanjat atau merusak tersebut diatas telah terpenuhi",
+      "line": 256,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 185,
+      "id": "p256"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum tersebut diatas hakim selanjutnya akan mempertimbangkan apakah perbuatan para terdakwa tersebut telah memenuhi unsur unsur dakwaan penuntut umum yang didakwakan kepadanya",
+      "line": 235,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 216,
+      "id": "c235"
+    },
+    {
+      "text": "menimbang bahwa benar para terdakwa diajukan dipersidangan dan telah didakwa oleh penuntut umum dengan dakwaan yang disusun secara tunggal yaitu diatur dan diancam pidana dalam pasal 363 ayat 1 ke 3 ke 4 ke 5 kuhp yang mengandung unsur unsur sebagai berikut",
+      "line": 237,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 257,
+      "id": "c237"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 238,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c238"
+    },
+    {
+      "text": "2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 239,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "c239"
+    },
+    {
+      "text": "3 pencurian yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 240,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 69,
+      "id": "c240"
+    },
+    {
+      "text": "4 untuk sampai pada barang yang diambil dilakukan dengan jalan memanjat atau merusak",
+      "line": 241,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 84,
+      "id": "c241"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-3, ke-4, dan ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 235,
+        "start_column": 0,
+        "end_line": 256,
+        "end_column": 185
+      },
+      "passage_ids": [
+        "p236",
+        "p242",
+        "p243",
+        "p244",
+        "p245",
+        "p246",
+        "p247",
+        "p248",
+        "p249",
+        "p250",
+        "p251",
+        "p252",
+        "p253",
+        "p254",
+        "p255",
+        "p256"
+      ],
+      "context_ids": [
+        "c235",
+        "c237",
+        "c238",
+        "c239",
+        "c240",
+        "c241"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur kesatu barang siapa",
+          "source_span": {
+            "start_line": 242,
+            "start_column": 0,
+            "end_line": 246,
+            "end_column": 99
+          },
+          "passage_ids": [
+            "p242",
+            "p243",
+            "p244",
+            "p245",
+            "p246"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur kedua mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 247,
+            "start_column": 0,
+            "end_line": 250,
+            "end_column": 227
+          },
+          "passage_ids": [
+            "p247",
+            "p248",
+            "p249",
+            "p250"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur ketiga pencurian yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 251,
+            "start_column": 0,
+            "end_line": 253,
+            "end_column": 170
+          },
+          "passage_ids": [
+            "p251",
+            "p252",
+            "p253"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur keempat untuk sampai pada barang yang diambil dilakukan dengan jalan memanjat atau merusak",
+          "source_span": {
+            "start_line": 254,
+            "start_column": 0,
+            "end_line": 256,
+            "end_column": 185
+          },
+          "passage_ids": [
+            "p254",
+            "p255",
+            "p256"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 235,
+    "end_line": 256,
+    "source_span": {
+      "start_line": 235,
+      "start_column": 0,
+      "end_line": 256,
+      "end_column": 185
+    },
+    "notes": []
+  }
+}

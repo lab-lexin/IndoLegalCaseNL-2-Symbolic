@@ -1,0 +1,521 @@
+{
+  "packet_id": "85d34b00d0adcb7cf461b1674685d642",
+  "case_id": "85d34b00d0adcb7cf461b1674685d642",
+  "case_label": "85d34b00d0adcb7cf461b1674685d642.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/85d34b00d0adcb7cf461b1674685d642.xml",
+    "sha256": "d10e53c573837e2ec797716db002e21c6971cc043152d58bbfd6aa56315b7083",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barangsiapa",
+      "line": 197,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 16,
+      "id": "p197"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barangsiapa adalah subyek hukum orang seseorang atau setiap orang pendukung hak dan kewajiban yang dapat atau dikenai pertanggung jawaban atas setiap perbuatannya",
+      "line": 198,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "p198"
+    },
+    {
+      "text": "menimbang bahwa di persidangan telah diajukan terdakwa suparman alias karpet bin nata dan benar identitasnya sesuai dengan dakwaan penuntut umum yang selama dalam pemeriksaan di persidangan terdakwa dalam keadaan sehat jasmani dan rohani serta telah dapat menerangkan dengan jelas dan terang segala sesuatu yang berhubungan dengan dakwaan yang diajukan kepadanya dan dapat menjawab dengan baik pertanyaan yang diajukan oleh karena itu terdakwa suparman alias karpet bin nata adalah subyek hukum orang pribadi yang sehat jasmani dan rohani serta mampu untuk mempertanggungjawabkan perbuatannya dengan demikian menurut majelis hakim unsur ini telah terpenuhi",
+      "line": 199,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 656,
+      "id": "p199"
+    },
+    {
+      "text": "ad 2 mengambil sesuatu barang yang sama sekali atau sebagian kepunyaan orang lain dengan maksud akan memiliki barang itu dengan melawan hak",
+      "line": 200,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 139,
+      "id": "p200"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah memindahkan penguasaan atas suatu barang kepada penguasaannya sendiri dari orang lain sedangkan yang dimaksud dengan barang adalah segala sesuatu yang berwujud atau pun tidak berwujud dan mempunyai nilai keekonomisan atau pun tidak",
+      "line": 201,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 285,
+      "id": "p201"
+    },
+    {
+      "text": "menimbang bahwa dengan maksud mengandung pengertian suatu kesengajaan yang dilakukan dengan penuh kesadaran dan juga kehendak dari pelakunya sedangkan yang dimaksud dengan memiliki secara melawan hak yaitu menguasai suatu benda seolah olah ia adalah pemiliknya perbuatan itu haruslah dilakukan oleh orang yang menguasai benda itu dan perlakuan terhadap benda tersebut haruslah bertentangan dengan sifat dari hak dengan mana hak benda itu dapat berada di bawah kekuasaannya selain itu perbuatan tersebut juga bertentangan dengan hak subyektif seseorang atau bertentangan dengan kewajiban hukum pelaku kesusilaan dan moral dalam lalu lintas pergaulan masyarakat",
+      "line": 202,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 659,
+      "id": "p202"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan alat bukti dan barang bukti yang diajukan diperoleh fakta fakta hukum sebagai berikut bahwa pada hari senin tanggal 29 januari 2018 sekitar pukul 03 15 wib terdakwa saksi wasna dan sdr acong mengambil 4 empat buah lcd dan 4 empat buah ps milik saksi ferdyansah yudhistira bin sukarta di tempat rental playstasion ps fb di jalan gunung galunggung rata rt rw 05 14 kelurahan kecapi kecamatan harjamukti kota cirebon",
+      "line": 205,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 441,
+      "id": "p205"
+    },
+    {
+      "text": "menimbang bahwa awalnya pada hari minggu tanggal 28 januari 2018 saksi wasna menyuruh terdakwa mencari mobil rental untuk mengangkut sayuran kemudian sekitar pukul 10 00 wib terdakwa merental mobil daihatsu pick up warna silver dengan nomor polisi e 8987 pt milik saksi jojo sujoko lalu terdakwa serahkan ke saksi wasna dan terdakwa pulang",
+      "line": 206,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 339,
+      "id": "p206"
+    },
+    {
+      "text": "menimbang bahwa kemudian antara pukul 23 00 wib 24 00 wib saksi wasna dan sdr acong datang menjemput terdakwa dengan alasan tidak ada sopirnya",
+      "line": 207,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 142,
+      "id": "p207"
+    },
+    {
+      "text": "menimbang bahwa ketika saksi wasna dan sdr acong menjemput terdakwa mobil dalam keadaan kosong tidak ada barang yang dimuat lalu setelah naik ke mobil terdakwa yang mengambil alih kemudi lalu saksi wasna dan sdr acong duduk di depan",
+      "line": 208,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 232,
+      "id": "p208"
+    },
+    {
+      "text": "menimbang bahwa terdakwa mengemudikan mobil diarahkan oleh sdr acong dan tiba tiba disuruh berhenti di sebuah ruko tempat rental ps jl galunggung kota cirebon setelah mobil berhenti di depan rental saksi wasna dan sdr acong turun dari mobil sedangkan terdakwa tetap berada di dalam mobil dengan kaca mobil tertutup",
+      "line": 209,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 314,
+      "id": "p209"
+    },
+    {
+      "text": "menimbang bahwa setelah keadaan dianggap memungkinkan kemudian saksi wasna mengikat pintu kios di sebelah sedangkan sdr acong menggunting gembok rental ps dan kemudian membuka paksa rollingdoor rental",
+      "line": 210,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 200,
+      "id": "p210"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya sdr acong masuk ke dalam rental ps dan mengambil barang barang berupa lcd led dan ps lalu menyuruh saksi wasna untuk menaikkan 4 empat buah lcd dan 4 empat buah ps dari pintu rental ke atas mobil setelah semua barang terangkut ke mobil kemudian saksi wasna menutup barang tersebut dengan terpal kemudian terdakwa mengemudikan mobil meninggalkan rental menuju ke rumah sdr acong di indramayu",
+      "line": 211,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 418,
+      "id": "p211"
+    },
+    {
+      "text": "menimbang bahwa esok harinya sekitar pukul 08 00 wib saksi wasna menjemput terdakwa dengan mobil rental jenis daihatsu grand max warna silver yang dipakai semalam dan diajak menjual 1 satu buah televisi",
+      "line": 212,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 202,
+      "id": "p212"
+    },
+    {
+      "text": "menimbang bahwa terdakwa tanyakan ini televisi punya siapa dan saksi wasna menjawab dapat dari semalam kemudian terdakwa dan saksi wasna menjual televisi tersebut kepada saksi iwan purnama sejumlah _unk_ 000 00 lima ratus ribu rupiah dan terdakwa mendapat bagian sejumlah _unk_ 000 00 dua ratus ribu rupiah",
+      "line": 213,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 306,
+      "id": "p213"
+    },
+    {
+      "text": "menimbang bahwa terdakwa saksi wasna dan sdr acong mengambil barang milik orang lain tanpa izin",
+      "line": 214,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "p214"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian pertimbangan diatas terbukti terdakwa saksi wasna dan sdr acong telah memindahkan beberapa barang milik saksi ferdyansah yudhistira bin sukarta dari rental ps nya tanpa ada izin",
+      "line": 215,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 212,
+      "id": "p215"
+    },
+    {
+      "text": "terdakwa dan saksi wasna kemudian menjual 1 satu buah lcd seolah olah terdakwa dan saksi wasna adalah pemilik dari barang tersebut karena uang hasil penjualannya dibagi dibagi untuk keperluan pribadi terdakwa dan saksi wasna dengan demikian menurut majelis hakim unsur ini telah terpenuhi",
+      "line": 216,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 288,
+      "id": "p216"
+    },
+    {
+      "text": "ad 3 pada waktu malam dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya dilakukan oleh orang yang ada disitu tiada dengan setahunya atau bertentangan dengan kemauannya orang yang berhak",
+      "line": 217,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 202,
+      "id": "p217"
+    },
+    {
+      "text": "menimbang bahwa pengertian malam yaitu waktu antara matahari terbenam sampai terbitnya matahari dan unsur ini merupakan pemberatan dari unsur pencurian",
+      "line": 218,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 151,
+      "id": "p218"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan alat bukti dan barang bukti yangdiajukan diperoleh fakta fakta hukum sebagai berikut bahwa pada hari senin tanggal 29 januari 2018 sekitar pukul 03 15 wib terdakwa saksi wasna dan sdr acong mengambil 4 empat buah lcd dan 4 empat buah ps di tempat rental playstasion ps fb di jalan gunung galunggung rata rt rw 05 14 kelurahan kecapi kecamatan harjamukti kota cirebon",
+      "line": 219,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 394,
+      "id": "p219"
+    },
+    {
+      "text": "menimbang bahwa awalnya pada hari minggu tanggal 28 januari 2018 saksi wasna menyuruh terdakwa mencari mobil rental untuk mengangkut sayuran kemudian sekitar pukul 10 00 wib terdakwa merental mobil daihatsu pick up warna silver dengan nomor polisi e 8987 pt milik saksi jojo sujoko lalu terdakwa serahkan ke saksi wasna dan terdakwa pulang",
+      "line": 220,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 339,
+      "id": "p220"
+    },
+    {
+      "text": "menimbang bahwa kemudian antara pukul 23 00 wib 24 00 wib saksi wasna dan sdr acong datang menjemput terdakwa dengan alasan tidak ada sopirnya",
+      "line": 221,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 142,
+      "id": "p221"
+    },
+    {
+      "text": "menimbang bahwa ketika saksi wasna dan sdr acong menjemput terdakwa mobil dalam keadaan kosong tidak ada barang yang dimuat lalu setelah naik ke mobil terdakwa yang mengambil alih kemudi lalu saksi wasna dan sdr acong duduk di depan",
+      "line": 222,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 232,
+      "id": "p222"
+    },
+    {
+      "text": "menimbang bahwa pukul 23 00 wib 24 00 wib masih merupakan waktu antara matahari terbenam sampai terbitnya matahari dan rental playstasion ps fb di jalan gunung galunggung rata rt rw 05 14 kelurahan kecapi kecamatan harjamukti kota cirebon merupakan tempat usaha sekaligus tempat tinggal saksi ferdyansah yudhistira bin sukarta meskipun tidak setiap malam saksi ferdyansah yudhistira bin sukarta tidur disana dengan demikian menurut majelis hakim unsur ini telah terpenuhi",
+      "line": 223,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 471,
+      "id": "p223"
+    },
+    {
+      "text": "ad 4 dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 224,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 53,
+      "id": "p224"
+    },
+    {
+      "text": "menimbang bahwa maksud dari unsur ini adalah perbuatan tersebut dilakukan oleh minimal dua orang atau lebih",
+      "line": 225,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 107,
+      "id": "p225"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan alat bukti dan barang bukti yang diajukan diperoleh fakta fakta hukum sebagai berikut bahwa terdakwa saksi wasna dan sdr acong mengambil 4 empat buah lcd dan 4 empat buah ps di tempat rental playstasion ps fb di jalan gunung galunggung rata rt rw 05 14 kelurahan kecapi kecamatan harjamukti kota cirebon",
+      "line": 226,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 331,
+      "id": "p226"
+    },
+    {
+      "text": "menimbang bahwa pada saat perbuatan terjadi terdakwa menjadi sopir dari kendaraan yang dipakai untuk mengangkut barang barang yang diambil kemudian ikut menjualnya saksi wasna berperan mengikat tali pintu toko disebelah rental playstasion ps fb dan memindahkan barang barang dari pintu rental playstasion ps fb ke mobil sedangkan sdr acong berperan merusak pintu rental playstasion ps fb dan mengambil 4 empat buah lcd dan 4 empat buah ps dari dalam rental playstasion ps fb dan meletakkannya di depan pintu",
+      "line": 227,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 507,
+      "id": "p227"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut menurut majelis hakim unsur ini telah terpenuhi",
+      "line": 228,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 97,
+      "id": "p228"
+    },
+    {
+      "text": "ad 5 dengan masuk ke tempat kejahatan itu atau dapat mencapai barang untuk diambilnya dengan jalan membongkar memecah atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 229,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 210,
+      "id": "p229"
+    },
+    {
+      "text": "menimbang bahwa unsur ini bersifat alternatif maka apabila salah satu sub unsur terpenuhi maka unsur ini pun terpenuhi",
+      "line": 230,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 118,
+      "id": "p230"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan alat bukti dan barang bukti yang diajukan diperoleh fakta fakta hukum sebagai berikut bahwa sdr acong masuk kedalam rental playstasion ps dengan cara menggunting gembok rental ps dan kemudian membuka paksa rollingdoor",
+      "line": 231,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 245,
+      "id": "p231"
+    },
+    {
+      "text": "menimbang bahwa cara sdr acong tersebut merupakan kategori membongkar dari salah satu sub unsur ini dengan demikian unsur ini pun telah terpenuhi",
+      "line": 232,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 145,
+      "id": "p232"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa dakwaan penuntut umum berbentuk subsidaritas maka majelis hakim akan mempertimbangkan dakwaan primair lebih dahulu apabila dakwaan primair tidak terbukti maka dipertimbangkan dakwaan subsidair",
+      "line": 189,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 208,
+      "id": "c189"
+    },
+    {
+      "text": "menimbang bahwa dakwaan primair sebagaimana diatur dan diancam pidana dalam pasal 363 ayat 1 ke 3 4 5 kuhp idana unsur unsurnya adalah sebagai berikut",
+      "line": 190,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 150,
+      "id": "c190"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 191,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c191"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang sama sekali atau sebagian kepunyaan orang lain dengan maksud akan memiliki barang itu dengan melawan hak",
+      "line": 192,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 136,
+      "id": "c192"
+    },
+    {
+      "text": "3 pada waktu malam dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya dilakukan oleh orang yang ada disitu tiada dengan setahunya atau bertentangan dengan kemauannya orang yang berhak",
+      "line": 193,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "c193"
+    },
+    {
+      "text": "4 dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 194,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 50,
+      "id": "c194"
+    },
+    {
+      "text": "5 dengan masuk ke tempat kejahatan itu atau dapat mencapai barang untuk diambilnya dengan jalan membongkar memecah atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 195,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 207,
+      "id": "c195"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim akan mempertimbangkan sebagai berikut",
+      "line": 196,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 97,
+      "id": "c196"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke 3, 4, dan 5 KUHP"
+      ],
+      "charge": "dakwaan primair",
+      "source_span": {
+        "start_line": 190,
+        "start_column": 0,
+        "end_line": 232,
+        "end_column": 145
+      },
+      "passage_ids": [
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232"
+      ],
+      "context_ids": [
+        "c190",
+        "c191",
+        "c192",
+        "c193",
+        "c194",
+        "c195",
+        "c196"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 barangsiapa",
+          "source_span": {
+            "start_line": 197,
+            "start_column": 0,
+            "end_line": 199,
+            "end_column": 656
+          },
+          "passage_ids": [
+            "p197",
+            "p198",
+            "p199"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 mengambil sesuatu barang yang sama sekali atau sebagian kepunyaan orang lain dengan maksud akan memiliki barang itu dengan melawan hak",
+          "source_span": {
+            "start_line": 200,
+            "start_column": 0,
+            "end_line": 216,
+            "end_column": 288
+          },
+          "passage_ids": [
+            "p200",
+            "p201",
+            "p202",
+            "p205",
+            "p206",
+            "p207",
+            "p208",
+            "p209",
+            "p210",
+            "p211",
+            "p212",
+            "p213",
+            "p214",
+            "p215",
+            "p216"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 pada waktu malam dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya dilakukan oleh orang yang ada disitu tiada dengan setahunya atau bertentangan dengan kemauannya orang yang berhak",
+          "source_span": {
+            "start_line": 217,
+            "start_column": 0,
+            "end_line": 223,
+            "end_column": 471
+          },
+          "passage_ids": [
+            "p217",
+            "p218",
+            "p219",
+            "p220",
+            "p221",
+            "p222",
+            "p223"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 dilakukan oleh dua orang bersama sama atau lebih",
+          "source_span": {
+            "start_line": 224,
+            "start_column": 0,
+            "end_line": 228,
+            "end_column": 97
+          },
+          "passage_ids": [
+            "p224",
+            "p225",
+            "p226",
+            "p227",
+            "p228"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "ad 5 dengan masuk ke tempat kejahatan itu atau dapat mencapai barang untuk diambilnya dengan jalan membongkar memecah atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 229,
+            "start_column": 0,
+            "end_line": 232,
+            "end_column": 145
+          },
+          "passage_ids": [
+            "p229",
+            "p230",
+            "p231",
+            "p232"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 189,
+    "end_line": 232,
+    "source_span": {
+      "start_line": 189,
+      "start_column": 0,
+      "end_line": 232,
+      "end_column": 145
+    },
+    "notes": [
+      "The judgment lists a subsidiary charge but does not examine it after finding the primary charge proved. The outer range ends with the Ad 5 finding and excludes the following overall charge conclusion."
+    ]
+  }
+}

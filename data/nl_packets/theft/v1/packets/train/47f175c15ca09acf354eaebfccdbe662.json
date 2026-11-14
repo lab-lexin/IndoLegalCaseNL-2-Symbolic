@@ -1,0 +1,488 @@
+{
+  "packet_id": "47f175c15ca09acf354eaebfccdbe662",
+  "case_id": "47f175c15ca09acf354eaebfccdbe662",
+  "case_label": "47f175c15ca09acf354eaebfccdbe662.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/47f175c15ca09acf354eaebfccdbe662.xml",
+    "sha256": "159e07fa3e232e7eac66a3f6aa25b5bf9837971b6b97f5fc14b9d6a5d1853d13",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 103,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p103"
+    },
+    {
+      "text": "menimbang bahwa di dalam teori dan praktek hukum dan peradilan pidana maka unsur setiap orang adalah unsur yang harus ada baik di nyatakan secara eksplisit maupun secara implisit dalam kuhp",
+      "line": 104,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 189,
+      "id": "p104"
+    },
+    {
+      "text": "menimbang bahwa menurut hukum yang di maksud dengan barangsiapa adalah setiap orang natuurlijke personen yang mampu bertanggung jawab toerehenbaarheid atas segala perbuatannya",
+      "line": 105,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 175,
+      "id": "p105"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pengertian di atas maka barangsiapa di tujukan kepada manusia atau persoon yang sudah dewasa berpikir berbuat dan bertindak sebagai manusia normal sehingga dengan demikian manusia atau persoon tersebut di pandang sebagai subjek hukum yang dalam hal ini pelaku tindak pidana sebagai orang yang dapat dan mampu untuk mempertanggungjawabkan setiap perbuatannya",
+      "line": 106,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 385,
+      "id": "p106"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara ini yang di maksud barangsiapa mengacu kepada terdakwa iwan rudianto di mana terdakwa yang di hadapkan ke muka persidangan itu ternyata telah sesuai identitasnya dengan yang tercantum dalam surat dakwaan jaksa penuntut umum",
+      "line": 107,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 253,
+      "id": "p107"
+    },
+    {
+      "text": "menimbang bahwa selama persidangan majelis hakim tidak melihat adanya kelainan kelainan ataupun keadaan yang menunjukkan kurang sempurnanya akal terdakwa sehingga terdakwa di pandang sebagai manusia normal",
+      "line": 108,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 205,
+      "id": "p108"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berkeyakinan terdakwa adalah subjek hukum dalam perkara ini di mana terdakwa dapat dan mampu bertanggung jawab atas segala perbuatannya",
+      "line": 109,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 181,
+      "id": "p109"
+    },
+    {
+      "text": "menimbang bahwa oleh karenanya unsur barang siapa telah terpenuhi",
+      "line": 110,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "p110"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian adalah milik orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 111,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 139,
+      "id": "p111"
+    },
+    {
+      "text": "menimbang bahwa bahwa pengertian mengambil barang sesuatu akan majelis hakim uraikan di bawah ini",
+      "line": 112,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 97,
+      "id": "p112"
+    },
+    {
+      "text": "menimbang bahwa pengertian mengambil adalah memindahkan sesuatu dari kekuasaan orang lain kedalam kekuasaan pelaku dalam artian penguasaan secara nyata yaitu sesuatu itu harus sudah pindah dari tempat asalnya berada",
+      "line": 113,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 215,
+      "id": "p113"
+    },
+    {
+      "text": "menimbang bahwa pengertian barang sesuatu adalah segala sesuatu benda berwujud atau tidak berwujud yang dapat dapat dipindahkan dan dapat di kuasai dimana segala sesuatu benda itu mempunyai nilai bagi kehidupan seseorang baik yang bernilai emosional sentimental maupun yang bernilai ekonomis yaitu dapat di tentukan dinyatakan dengan sejumlah uang",
+      "line": 114,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 347,
+      "id": "p114"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian pengertian mengambil barang sesuatu adalah perbuatan pelaku untuk memindahkan sesuatu dari kekuasaan orang lain kedalam kekuasaan pelaku dalam artian penguasaan secara nyata yaitu sesuatu itu harus sudah pindah dari tempat asalnya berada di mana segala sesuatu itu adalah benda berwujud atau tidak berwujud yang dapat dapat dipindahkan dan dapat di kuasai yang mempunyai nilai bagi kehidupan seseorang baik yang bernilai emosional sentimental maupun yang bernilai ekonomis yaitu dapat di tentukan dinyatakan dengan sejumlah uang",
+      "line": 115,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 560,
+      "id": "p115"
+    },
+    {
+      "text": "menimbang bahwa pengertian yang seluruhnya atau sebagian kepunyaan orang lain adalah segala sesuatu benda tersebut di miliki oleh seseorang secara sah di lihat dari segi hukum maupun dari segi haknya baik itu secara utuh menyeluruh benda itu atau hanya secara tidak utuh sebagian benda itu jadi dalam hal ini segala sesuatu benda tersebut bukanlah milik dari pelaku baik seluruhnya maupun sebagian",
+      "line": 116,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 397,
+      "id": "p116"
+    },
+    {
+      "text": "menimbang bahwa pengertian dengan maksud untuk di miliki secara melawan hukum akan majelis hakim uraikan di bawah ini",
+      "line": 117,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 117,
+      "id": "p117"
+    },
+    {
+      "text": "menimbang bahwa pengertian dengan maksud untuk di miliki adalah telah adanya niat kehendak dan tujuan pelaku untuk melakukan perbuatan menguasai dan atau mendaku sesuatu benda seolah olah sebagai atau menjadi miliknya sendiri",
+      "line": 118,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 225,
+      "id": "p118"
+    },
+    {
+      "text": "menimbang bahwa pengertian secara melawan hukum adalah perbuatan pelaku bertentangan dengan hak orang yang menjadi pemilik sah sesuatu benda tersebut dalam artian bertentangan dengan kehendak keinginan pemiliknya serta tidak ada ijin dari pemiliknya tersebut",
+      "line": 119,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 258,
+      "id": "p119"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian pengertian dengan maksud untuk di miliki secara melawan hukum adalah telah adanya niat kehendak dan tujuan pelaku untuk melakukan perbuatan menguasai dan atau mendaku sesuatu benda seolah olah sebagai atau menjadi miliknya sendiri di mana perbuatan pelaku bertentangan dengan hak orang yang menjadi pemilik sah sesuatu benda tersebut dalam artian bertentangan dengan kehendak keinginan pemiliknya serta tidak ada ijin dari pemiliknya tersebut",
+      "line": 120,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 474,
+      "id": "p120"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana fakta fakta di persidangan terungkap bahwa",
+      "line": 121,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 70,
+      "id": "p121"
+    },
+    {
+      "text": "bahwa benar terdakwa telah di periksa oleh penyidik sehubungan dengan perkara ini dan terdakwa mengakui serta membenarkan semua keterangannya di dalam berita acara pemeriksaan bap penyidik yang telah ditandatanganinya",
+      "line": 122,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 217,
+      "id": "p122"
+    },
+    {
+      "text": "bahwa benar terdakwa membenarkan dakwaan penuntut umum",
+      "line": 123,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "p123"
+    },
+    {
+      "text": "bahwa ia terdakwa iwan rudianto pada hari selasa tanggal 23 februari 2016 sekitar pukul 19 25 wib di depan kantor kelurahan sukun di jalan rajawali kelurahan turen kecamatan sukun kota malang mengambil barang berupa 1 gelang emas dengan berat 8 82 gram yang seluruhnya atau sebagian kepunyaan orang lain yakni milik saksi surati dengan maksud untuk dimiliki secara melawan hukum yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud akan menyiapkan atau mempermudahkan pencurian itu atau jika tertangkap tangan supaya ada kesempatan bagi dirinya atau supaya barang yang dicuri itu tetap ada ditangannya perbuatan tersebut dilakukan oleh terdakwa dengan cara sebagai berikut",
+      "line": 124,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 725,
+      "id": "p124"
+    },
+    {
+      "text": "bahwa pada hari selasa tanggal 23 februari 2016 sekitar pukul 19 25 wib di depan kantor kelurahan sukun di jalan rajawali kelurahan turen kecamatan sukun kota malang mulanya saksi surati mengendarai sepeda motor berbocengan dengan saksi devi lindasari dari kota malang menuju kearah kecamatan sukun selesai saksi berbelanja",
+      "line": 125,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 323,
+      "id": "p125"
+    },
+    {
+      "text": "bahwa pada saat saksi surati sampai di depan kantor kelurahan sukun saksi tiba tiba sepeda motor saksi surati didekati oleh terdakwa dengan mengendarai sepeda motor yamaha v xion warna hitam kemudian terdakwa langsung mengambil secara paksa gelang emas yang digunakan saksi surati pada tangan sebelah kanan dengan cara menarik nya gelang emas tersebut dengan kuat sampai patah selanjutnya terdakwa melarikan diri",
+      "line": 126,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 412,
+      "id": "p126"
+    },
+    {
+      "text": "bahwa pada jarak yang tidak begitu jauh sekitar 50 meter terdakwa kemudian bertabrakan dengan saksi samsul arifin dan selanjutnya terdakwa diamankan di kantor polisi",
+      "line": 127,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 165,
+      "id": "p127"
+    },
+    {
+      "text": "bahwa berdasarkan surat penimbangan dari pegadaian cabang kota lama malang nomor 63 12 01 14050 2016 tanggal 3 maret 2016 1 buah gelang rantai plat putus dengan berat 8 82 gram dengan kadar emas 16 karat",
+      "line": 128,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "p128"
+    },
+    {
+      "text": "bahwa dalam melakukan perbuatan tersebut dilakukan terdakwa tanpa ijin atau tanpa diketahui dari pemiliknya yakni saksi surati",
+      "line": 129,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 126,
+      "id": "p129"
+    },
+    {
+      "text": "menimbang bahwa dari pertimbangan di atas maka majelis hakim meyakini bahwasannya benar terdakwa telah mengambil sesuatu barang berupa gelang emas yang seluruhnya atau sebagian adalah milik saksi korban saksi surati dimana perbuatan tersebut bertentangan dengan kehendak dari pemilik sah barang tersebut yakni saksi korban surati",
+      "line": 130,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 329,
+      "id": "p130"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka majelis hakim berkeyakinan terdakwa telah melakukan perbuatan mengambil sesuatu barang yang seluruhnya atau sebagian adalah milik orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 131,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 227,
+      "id": "p131"
+    },
+    {
+      "text": "menimbang bahwa oleh karenanya unsur ini terpenuhi",
+      "line": 132,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 50,
+      "id": "p132"
+    },
+    {
+      "text": "ad 3 unsur didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang atau dengan maksud akan menyiapkan memudahkan pencurian itu",
+      "line": 133,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 157,
+      "id": "p133"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta yang terungkap dalam persidangan diketahui bahwa terdakwa melakukan perbuatannya dengan cara",
+      "line": 134,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 125,
+      "id": "p134"
+    },
+    {
+      "text": "bahwa pada saat saksi surati sampai di depan kantor kelurahan sukun saksi tiba tiba sepeda motor saksi surati didekati oleh terdakwa dengan mengendarai sepeda motor yamaha v xion warna hitam kemudian terdakwa langsung mengambil secara paksa gelang emas yang digunakan saksi surati pada tangan sebelah kanan dengan cara menariknya gelang emas tersebut dengan kuat sampai patah selanjutnya terdakwa melarikan diri",
+      "line": 135,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 411,
+      "id": "p135"
+    },
+    {
+      "text": "menimbang bahwa dari uraian fakta tersebut majelis hakim berkeyakinan bahwa terdakwa telah melakukan perbuatannya dengan disertai kekerasan terhadap saksi korban surati dengan maksud untuk mendapatkan gelang emas yang seluruhnya atau sebagian adalah milik saksi korban surati",
+      "line": 136,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 275,
+      "id": "p136"
+    },
+    {
+      "text": "menimbang bahwa oleh karenanya unsur ini terpenuhi",
+      "line": 137,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 50,
+      "id": "p137"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa penuntut umum telah menyusun dakwaannya secara tunggal yaitu pasal 365 ayat 1 kuhp",
+      "line": 97,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 98,
+      "id": "c97"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan memeriksa meneliti dan mempertimbangkan dakwaan tersebut sebagai berikut",
+      "line": 98,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 119,
+      "id": "c98"
+    },
+    {
+      "text": "menimbang bahwa unsur unsur yang perlu dipertimbangkan dari pasal 365 ayat 1 kuhp tersebut adalah sebagai berikut",
+      "line": 99,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 113,
+      "id": "c99"
+    },
+    {
+      "text": "1 unsur barangsiapa",
+      "line": 100,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "c100"
+    },
+    {
+      "text": "2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian adalah milik orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 101,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 136,
+      "id": "c101"
+    },
+    {
+      "text": "3 unsur didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang atau dengan maksud akan menyiapkan memudahkan pencurian itu",
+      "line": 102,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 154,
+      "id": "c102"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat (1) KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 97,
+        "start_column": 0,
+        "end_line": 137,
+        "end_column": 50
+      },
+      "passage_ids": [
+        "p103",
+        "p104",
+        "p105",
+        "p106",
+        "p107",
+        "p108",
+        "p109",
+        "p110",
+        "p111",
+        "p112",
+        "p113",
+        "p114",
+        "p115",
+        "p116",
+        "p117",
+        "p118",
+        "p119",
+        "p120",
+        "p121",
+        "p122",
+        "p123",
+        "p124",
+        "p125",
+        "p126",
+        "p127",
+        "p128",
+        "p129",
+        "p130",
+        "p131",
+        "p132",
+        "p133",
+        "p134",
+        "p135",
+        "p136",
+        "p137"
+      ],
+      "context_ids": [
+        "c97",
+        "c98",
+        "c99",
+        "c100",
+        "c101",
+        "c102"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 103,
+            "start_column": 0,
+            "end_line": 110,
+            "end_column": 65
+          },
+          "passage_ids": [
+            "p103",
+            "p104",
+            "p105",
+            "p106",
+            "p107",
+            "p108",
+            "p109",
+            "p110"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian adalah milik orang lain dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 111,
+            "start_column": 0,
+            "end_line": 132,
+            "end_column": 50
+          },
+          "passage_ids": [
+            "p111",
+            "p112",
+            "p113",
+            "p114",
+            "p115",
+            "p116",
+            "p117",
+            "p118",
+            "p119",
+            "p120",
+            "p121",
+            "p122",
+            "p123",
+            "p124",
+            "p125",
+            "p126",
+            "p127",
+            "p128",
+            "p129",
+            "p130",
+            "p131",
+            "p132"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang atau dengan maksud akan menyiapkan memudahkan pencurian itu",
+          "source_span": {
+            "start_line": 133,
+            "start_column": 0,
+            "end_line": 137,
+            "end_column": 50
+          },
+          "passage_ids": [
+            "p133",
+            "p134",
+            "p135",
+            "p136",
+            "p137"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 97,
+    "end_line": 137,
+    "source_span": {
+      "start_line": 97,
+      "start_column": 0,
+      "end_line": 137,
+      "end_column": 50
+    },
+    "notes": []
+  }
+}

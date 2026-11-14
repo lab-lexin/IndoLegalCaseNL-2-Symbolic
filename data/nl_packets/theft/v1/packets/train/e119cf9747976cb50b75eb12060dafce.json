@@ -1,0 +1,290 @@
+{
+  "packet_id": "e119cf9747976cb50b75eb12060dafce",
+  "case_id": "e119cf9747976cb50b75eb12060dafce",
+  "case_label": "e119cf9747976cb50b75eb12060dafce.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/e119cf9747976cb50b75eb12060dafce.xml",
+    "sha256": "bad5852f0c98512d15e80838627c59b05b4efd4f71346c1b69f890444a558f44",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur pencurian",
+      "line": 135,
+      "section": "pertimbangan_hukum",
+      "column_start": 93,
+      "column_end": 113,
+      "id": "p135"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan pencurian adalah kualifikasi berdasarkan hukum pidana yaitu mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 136,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 222,
+      "id": "p136"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum dipersidangan dan dihubungkan dengan pengertian unsur tersebut di atas maka terdakwa bersama sama dengan sdr naga melarikan diri dan belum tertangkap telah mengambil barang sesuatu berupa 1 satu unit sepeda motor merk honda scoopy warna coklat hitam no pol e 4231 pao milik saksi nita fetriyanti binti tasdik sutrisno",
+      "line": 137,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 357,
+      "id": "p137"
+    },
+    {
+      "text": "menimbang bahwa perbuatan tersebut terdakwa lakukan dengan maksud untuk dimiliki secara melawan hukum yaitu tanpa sepengetahuan dan tanpa izin dari pemiliknya yaitu saksi nita fetriyanti binti tasdik sutrisno",
+      "line": 138,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 208,
+      "id": "p138"
+    },
+    {
+      "text": "menimbang bahwa saksi nita fetriyanti binti tasdik sutrisno tidak mengenal terdakwa dan saksi nita fetriyanti binti tasdik sutrisno tidak pernah mengizinkan ataupun memerintahkan terdakwa untuk membawa sepeda motor tersebut",
+      "line": 139,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 223,
+      "id": "p139"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur pencurian telah terpenuhi",
+      "line": 140,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 63,
+      "id": "p140_1"
+    },
+    {
+      "text": "ad 2 unsur yang dilakukan oleh dua orang atau lebih",
+      "line": 140,
+      "section": "pertimbangan_hukum",
+      "column_start": 64,
+      "column_end": 115,
+      "id": "p140_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum dipersidangan ternyata terdakwa bersama sama dengan sdr naga melarikan diri dan belum tertangkap telah bekerja sama secara bersama sama mewujudkan perbuatan mengambil 1 satu unit sepeda motor merk honda scoopy warna coklat hitam no pol e 4231 pao milik saksi nita fetriyanti binti tasdik sutrisno yang dilakukan tanpa sepengetahuan dan tanpa izin dari saksi nita fetriyanti binti tasdik sutrisno",
+      "line": 141,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 435,
+      "id": "p141"
+    },
+    {
+      "text": "menimbang bahwa ada pembagian tugas antara terdakwa dengan sdr naga yaitu sdr naga bertugas untuk mengawasi situasi sekeliling tempat tersebut dan terdakwa yang bertugas mengambil sepeda motor tersebut dimana setelah sdr naga memastikan situasi aman kemudian terdakwa merusak kunci kontak sepeda motor merk honda scoopy warna coklat hitam no pol e 4231 pao dengan menggunakan kunci leter t",
+      "line": 142,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 389,
+      "id": "p142"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian menurut hemat majelis unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu telah terpenuhi",
+      "line": 143,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 133,
+      "id": "p143_1"
+    },
+    {
+      "text": "ad 3 unsur yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 143,
+      "section": "pertimbangan_hukum",
+      "column_start": 134,
+      "column_end": 361,
+      "id": "p143_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum tersebut di atas ternyata terdakwa bersama sama dengan sdr naga setibanya di depan rumah saksi nita fetriyanti binti tasdik sutrisno di blok roma rt 002 rw 001 desa bulak kec jatibarang kab indramayu kemudian terdakwa mendekati sepeda motor merk honda scoopy no pol e 4231 pao yang sedang terparkir didepan rumah saksi nita fetriyanti binti tasdik sutrisno kemudian terdakwa merusak kunci kontak sepeda motor tersebut dengan menggunakan kunci leter t",
+      "line": 144,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 490,
+      "id": "p144"
+    },
+    {
+      "text": "menimbang bahwa setelah terdakwa berhasil merusak lubang kunci kontak sepeda motor merk honda scoopy no pol e 4231 pao tersebut kemudian terdakwa mendorong sepeda motor merk honda scoopy no pol e 4231 pao tersebut namun baru berjarak 1 satu meter perbuatan terdakwa telah diketahui oleh saksi nita fetriyanti binti tasdik sutrisno sehingga terdakwa diteriaki maling",
+      "line": 145,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 365,
+      "id": "p145"
+    },
+    {
+      "text": "menimbang bahwa pada saat terdakwa hendak kabur bersama dengan sdr naga dengan membonceng sepeda motor merk honda vario namun baju terdakwa sempat ditarik oleh ahmad fauzi bin mukmin sobari sehingga terdakwa terjatuh dan berhasil diamankan sedangkan sdr naga berhasil melarikan diri",
+      "line": 146,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 282,
+      "id": "p146"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu telah terpenuhi",
+      "line": 147,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 270,
+      "id": "p147"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang majelis hakim bahwa selanjutnya akan mempertimbangkan apakah berdasarkan fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 130,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 192,
+      "id": "c130"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal 363 ayat 1 ke 4 dan ke 5 kuhp idana yang unsur unsurnya adalah sebagai berikut",
+      "line": 131,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 190,
+      "id": "c131"
+    },
+    {
+      "text": "1 pencurian",
+      "line": 132,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 11,
+      "id": "c132"
+    },
+    {
+      "text": "2 yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 133,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "c133"
+    },
+    {
+      "text": "3 yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 134,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "c134"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 135,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c135"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-4 dan ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 130,
+        "start_column": 0,
+        "end_line": 147,
+        "end_column": 270
+      },
+      "passage_ids": [
+        "p135",
+        "p136",
+        "p137",
+        "p138",
+        "p139",
+        "p140_1",
+        "p140_2",
+        "p141",
+        "p142",
+        "p143_1",
+        "p143_2",
+        "p144",
+        "p145",
+        "p146",
+        "p147"
+      ],
+      "context_ids": [
+        "c130",
+        "c131",
+        "c132",
+        "c133",
+        "c134",
+        "c135"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur pencurian",
+          "source_span": {
+            "start_line": 135,
+            "start_column": 93,
+            "end_line": 140,
+            "end_column": 64
+          },
+          "passage_ids": [
+            "p135",
+            "p136",
+            "p137",
+            "p138",
+            "p139",
+            "p140_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur yang dilakukan oleh dua orang atau lebih",
+          "source_span": {
+            "start_line": 140,
+            "start_column": 64,
+            "end_line": 143,
+            "end_column": 134
+          },
+          "passage_ids": [
+            "p140_2",
+            "p141",
+            "p142",
+            "p143_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak, memotong, atau memanjat atau dengan memakai anak kunci palsu, perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 143,
+            "start_column": 134,
+            "end_line": 147,
+            "end_column": 270
+          },
+          "passage_ids": [
+            "p143_2",
+            "p144",
+            "p145",
+            "p146",
+            "p147"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 130,
+    "end_line": 147,
+    "source_span": {
+      "start_line": 130,
+      "start_column": 0,
+      "end_line": 147,
+      "end_column": 270
+    },
+    "notes": [
+      "Pertimbangan menyebut terdakwa bersama Naga belum tertangkap, meski terdakwa tertangkap; redaksi sumber dipertahankan."
+    ]
+  }
+}

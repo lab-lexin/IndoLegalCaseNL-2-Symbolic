@@ -1,0 +1,279 @@
+{
+  "packet_id": "913967698ff60175001685f06fcc1f2f",
+  "case_id": "913967698ff60175001685f06fcc1f2f",
+  "case_label": "913967698ff60175001685f06fcc1f2f.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/913967698ff60175001685f06fcc1f2f.xml",
+    "sha256": "5ffc6794df0ab83d40ba88d10753eff1846c9f5ba94853acba911241700bcd1e",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 89,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p89"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah menunjuk pada setiap orang sebagai subyek hukum pemangku hak dan kewajiban atau pelaku tindak pidana yang mana dalam doktrin hukum pidana dianut asas bahwa yang bersalah atau yang dapat dipersalahkan untuk suatu tindak pidana adalah orang atau manusia yang dapat dimintai pertanggungjawaban kepadanya",
+      "line": 90,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 357,
+      "id": "p90"
+    },
+    {
+      "text": "menimbang bahwa penuntut umum telah menghadapkan terdakwa karmadi alias madet bin suryana dengan seluruh identitas sebagaimana termuat dalam surat dakwaan dan setelah majelis hakim menelitinya ternyata sesuai satu sama lain sebagaimana dapat dilihat dalam bagian awal putusan ini dan oleh karenanya dapat disimpulkan bahwa pelaku yang diduga melakukan tindak pidana adalah terdakwa sendiri dan bukan orang lain dengan demikian unsur barang siapa dalam rumusan pasal ini harus dinyatakan telah terpenuhi",
+      "line": 91,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 502,
+      "id": "p91"
+    },
+    {
+      "text": "ad 2 melakukan pencurian",
+      "line": 92,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 24,
+      "id": "p92"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud pencurian dalam unsur ini adalah perbuatan mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 93,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "p93"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi dihubungkan dengan keterangan terdakwa yang didukung dengan keberadaan barang bukti maka dapat diperoleh fakta bahwa pada hari jumat tanggal 18 mei 2018 sekira pukul 10 30 wib atau setidak tidaknya pada waktu lain dalam bulan mei 2018 bertempat di jalan raya desa juntikebon blok carik kecamatan juntinyuat kabupaten indramayu terdakwa telah mengambil paksa barang berupa 1 satu buah kalung emas dengan berat sekira 5 lima gram berikut bandulnya berbentuk salib dengan berat sekira 2 dua gram milik saksi korban tasem alias tas ong tanpa seijin dari pemiliknya",
+      "line": 94,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 610,
+      "id": "p94"
+    },
+    {
+      "text": "menimbang bahwa dari uraian fakta hukum tersebut majelis hakim berpendapat unsur melakukan pencurian dalam rumusan pasal ini harus dinyatakan telah terpenuhi menurut hukum",
+      "line": 95,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 171,
+      "id": "p95"
+    },
+    {
+      "text": "ad 3 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 96,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 299,
+      "id": "p96"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap dipersidangan telah ternyata bahwa",
+      "line": 97,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "p97"
+    },
+    {
+      "text": "bahwa pada hari jumat tanggal 18 mei 2018 sekira pukul 10 30 wib awal mulanya terdakwa berangkat dari rumahnya dengan mengendarai sepeda motor honda beat nopol t 3387 ku dengan tujuan jalan jalan ketika terdakwa tiba di jalan raya desa juntikebon blok carik kecamatan juntinyuat kabupaten indramayu terdakwa melihat saksi korban yang memakai kalung emas berikut bandul berbentuk salib di lehernya sedang mengendarai sepeda angin kemudian timbul niat terdakwa untuk mengambil kalung tersebut dan menguasainya",
+      "line": 98,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 507,
+      "id": "p98"
+    },
+    {
+      "text": "bahwa selanjutnya terdakwa memutar balikan sepeda motornya kemudian mengikuti saksi korban dari arah belakang setelah jarak sepeda motor terdakwa dengan sepeda angin yang dikendarai saksi korban dekat lalu dari arah belakang sebelah kanan terdakwa langsung menarik paksa kalung emas berikut bandul yang melilit di leher saksi korban dengan tangan kiri hingga kalung tersebut putus dan kalung berikut bandulnya terjatuh di tanah kemudian terdakwa langsung memungut kalung berikut bandulnya tersebut dan membawanya kabur dari tempat tersebut",
+      "line": 99,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 539,
+      "id": "p99"
+    },
+    {
+      "text": "bahwa saat itu saksi korban berteriak jambret jambret hingga teriakan tersebut secara bersamaan didengar oleh pengendara mobil yang melewati tempat tersebut kemudian mobil tersebut menghalangi sepeda motor yang dikendarai terdakwa lalu warga yang mendengar teriakan saksi korban berusaha mengejar terdakwa hingga akhirnya terdakwa berhasil ditangkap kemudian diserahkan kepada petugas kepolisian yang sedang melakukan tugas patroli",
+      "line": 100,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 431,
+      "id": "p100"
+    },
+    {
+      "text": "bahwa akibat kejadian tersebut saksi korban mengalami kerugian materiil sekitar rp 3 000 000 tiga juta rupiah",
+      "line": 101,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 109,
+      "id": "p101"
+    },
+    {
+      "text": "menimbang bahwa bertitik tolak dari uraian fakta hukum tersebut diatas majelis hakim berpendapat perbuatan terdakwa dalam melakukan pencurian tersebut telah didahului disertai dengan kekerasan atau ancaman kekerasan terhadap orang dalam hal ini saksi korban tasem alias tas ong dengan maksud untuk mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri atau untuk tetap menguasai barang yang dicuri telah terpenuhi menurut hukum",
+      "line": 102,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 462,
+      "id": "p102"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang majelis hakim bahwa selanjutnya akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 83,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c83"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal 365 ayat 1 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 84,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 170,
+      "id": "c84"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 85,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c85"
+    },
+    {
+      "text": "2 melakukan pencurian",
+      "line": 86,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 21,
+      "id": "c86"
+    },
+    {
+      "text": "3 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 87,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 296,
+      "id": "c87"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 88,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c88"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat (1) KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 84,
+        "start_column": 0,
+        "end_line": 102,
+        "end_column": 462
+      },
+      "passage_ids": [
+        "p89",
+        "p90",
+        "p91",
+        "p92",
+        "p93",
+        "p94",
+        "p95",
+        "p96",
+        "p97",
+        "p98",
+        "p99",
+        "p100",
+        "p101",
+        "p102"
+      ],
+      "context_ids": [
+        "c84",
+        "c85",
+        "c86",
+        "c87",
+        "c88"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barang siapa",
+          "source_span": {
+            "start_line": 89,
+            "start_column": 0,
+            "end_line": 91,
+            "end_column": 502
+          },
+          "passage_ids": [
+            "p89",
+            "p90",
+            "p91"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 melakukan pencurian",
+          "source_span": {
+            "start_line": 92,
+            "start_column": 0,
+            "end_line": 95,
+            "end_column": 171
+          },
+          "passage_ids": [
+            "p92",
+            "p93",
+            "p94",
+            "p95"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+          "source_span": {
+            "start_line": 96,
+            "start_column": 0,
+            "end_line": 102,
+            "end_column": 462
+          },
+          "passage_ids": [
+            "p96",
+            "p97",
+            "p98",
+            "p99",
+            "p100",
+            "p101",
+            "p102"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 83,
+    "end_line": 102,
+    "source_span": {
+      "start_line": 83,
+      "start_column": 0,
+      "end_line": 102,
+      "end_column": 462
+    },
+    "notes": [
+      "Line 103 begins separate overall-conclusion reasoning; line 104 states the full-charge finding and is excluded."
+    ]
+  }
+}

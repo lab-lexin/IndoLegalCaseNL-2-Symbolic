@@ -1,0 +1,408 @@
+{
+  "packet_id": "6995936dd574771f544c015dc4b1b487",
+  "case_id": "6995936dd574771f544c015dc4b1b487",
+  "case_label": "6995936dd574771f544c015dc4b1b487.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/6995936dd574771f544c015dc4b1b487.xml",
+    "sha256": "f0a4d0bbc52a3a6cdd66d49b0055111c3b8ce2b99e4d202aff51741236a93ead",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "1 unsur barang siapa",
+      "line": 96,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "p96"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barang siapa adalah setiap orang selaku subjek hukum yang didakwa melakukan perbuatan pidana dan kepadanya dapat dipertanggungjawabkan perbuatannya menurut hukum apabila semua unsure yang didakwakan jaksa penuntut umum telah terpenuhi dipersidangan diajukan 1 satu orang yang bernama muhamad faisal als apeng bin sobar berdasarkan keterangan saksi dan pengakuan terdakwa dipersidangan adalah benar muhamad faisal als apeng bin sobari ahwa dengan demikian tidak ada kesalahan ataupun kekeliruan dalam menghadapkan terdakwa ke persidangan",
+      "line": 97,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 566,
+      "id": "p97"
+    },
+    {
+      "text": "olehkarenanya majelis hakim berpendapat unsur barang siapa telah terpenuhi yaitu terdakwa muhamad faisal als apeng bin sobar",
+      "line": 98,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 124,
+      "id": "p98_1"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 98,
+      "section": "fakta",
+      "column_start": 125,
+      "column_end": 211,
+      "id": "p98_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah memindahkan suatu barang dari tempat semula ke tempat yang lain atau membawa barang dibawah kekuasaannya yang nyata mengalihkan kekuasaan barang kepada kekuasaan terdakwa dan mengakibatkan barang berada diluar kekuasaan pemiliknya dalam hal ini berdasarkan keterangan saksi korban keterangan terdakwa dan dihubungkan dengan barang bukti yang diajukan ke persidangan menyatakan barang tersebut adalah kepunyaan milik saksi korban ahmad muhamad berupa sepeda motor merk yamaha vega tahun 2005 warna hitam orange yang telah diambil terdakwa pada hari senin tanggal 18 april 2011 jam 24 00 wib di jln cisirung desa cangkuang wetan kec dayeuhkolot kab bandung",
+      "line": 99,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 708,
+      "id": "p99"
+    },
+    {
+      "text": "bahwa dengan demikian berdasarkan pertimbangan tersebut diatas unsure mengambil sesuatu barang yang seluruhnya atau sebagiannya kepunyaan orang lain telah terpenuhi",
+      "line": 100,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 164,
+      "id": "p100_1"
+    },
+    {
+      "text": "ad",
+      "line": 100,
+      "section": "fakta",
+      "column_start": 165,
+      "column_end": 167,
+      "id": "p100_2"
+    },
+    {
+      "text": "3 unsur dengan maksud untuk dimiliki secara melawan hak",
+      "line": 101,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "p101"
+    },
+    {
+      "text": "menimbang bahwa unsure dengan maksud ini terwujud dalam kehendak keinginan atau tujuan dari terdakwa untuk memiliki barang secara melawan hukum",
+      "line": 102,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 143,
+      "id": "p102"
+    },
+    {
+      "text": "bahwa yang dimaksud",
+      "line": 103,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "p103"
+    },
+    {
+      "text": "bahwa yang dimaksud dengan melawan hukum adalah bahwa terdakwa harus menyadari bahwa memiliki yang dikehendakinya secara tanpa hak barang yang diambilnya adalah milik orang lain",
+      "line": 104,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 177,
+      "id": "p104"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta dan keadaan hukum yang terungkap dipersidangan bahwa terdakwa telah melarikan dan memakai sepeda motor sepeda motor merk yamaha vega tahun 2005 warna hitam orange milik saksi ahmad muhamad tersebut hal ini menunjukkan bahwa terdakwa seakan akan pemilik sepeda",
+      "line": 105,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 293,
+      "id": "p105"
+    },
+    {
+      "text": "menimbang bahwa kehendak terdakwa memiliki sepeda motor tersebut dilakukan tanpa seijin dan sepengetahuan dari pemiliknya atau dilakukan secara tanpa hak atau melawan hukum",
+      "line": 106,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 172,
+      "id": "p106"
+    },
+    {
+      "text": "oleh karenanya dengan demikian unsure ke 3 ini perbuatan terdakwa secara sah dan menyakinkan telah terpenuhi dan terbukti melakukan tindak pidana pencurian",
+      "line": 107,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 155,
+      "id": "p107_1"
+    },
+    {
+      "text": "ad",
+      "line": 107,
+      "section": "fakta",
+      "column_start": 156,
+      "column_end": 158,
+      "id": "p107_2"
+    },
+    {
+      "text": "4 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudahkan pencurian",
+      "line": 108,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 163,
+      "id": "p108"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan kekerasan adalah setiap perbuatan yang mempergunakan tenaga badan kekuatan fisik yang tidak ringan seperti memukul baik dengan tangan saja atau menggunakan senjata menyekap mengikat menahan dan sebagainya",
+      "line": 109,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 241,
+      "id": "p109"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan ancaman kekerasan adalah setiap perbuatan yang sedemikian rupa hingga menimbulkan akibat rasa takut atau cemas pada orang yang diancamnya",
+      "line": 110,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 174,
+      "id": "p110"
+    },
+    {
+      "text": "menimbang bahwa unsure kekerasan atau ancaman kekerasan dalam pasal ini adalah merupakan alternative dengan demikian cukup salah satu saja yang terpenuhi maka unsure ini sudah terbukti",
+      "line": 111,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 184,
+      "id": "p111"
+    },
+    {
+      "text": "menimbang bahwa demikian pula dengan perbuatan didahului disertai atau diikuti adalah hal yang bersifat alternative dengan demikian cukup salah satu saja yang terpenuhi maka unsure ini sudah terbukti",
+      "line": 112,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "p112"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta dan keadaan hukum yang terungkap dipersidangan bahwa untuk mempermudah pencuriannya terdakwa telah mengayun ayunkan senjata pisau belatinya ke arah saksi ahmad muhamad lalu saksi ahmad muhamad melepaskan sepeda motornya dan lari lalu terdakwa mengejar saksi ahmad muhamad sambil mengacung acungkan senjata belatinya tetapi saksi ahmad tidak terkejar kemudian terdakwa mengambil dan melarikan sepeda motor milik saksi korban ahmad muhamad",
+      "line": 113,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 471,
+      "id": "p113"
+    },
+    {
+      "text": "dengan demikian maka",
+      "line": 114,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "p114"
+    },
+    {
+      "text": "dengan demikian maka unsur ke 4 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudahkan pencurian dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai",
+      "line": 115,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 311,
+      "id": "p115"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa dari fakta fakta yang terungkap dipersidangan tersebut majelis akan meneliti apakah terdakwa tersebut terbukti secara sah dan meyakinkan melakukan perbuatan sebagaimana didakwakan penuntut umum",
+      "line": 87,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 209,
+      "id": "c87"
+    },
+    {
+      "text": "menimbang bahwa untuk menyatakan seseorang telah melakukan suatu tindak pidana maka perbuatan orang tersebut haruslah memenuhi seluruh unsur dari pasal yang didakwakan kepadanya",
+      "line": 88,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 177,
+      "id": "c88"
+    },
+    {
+      "text": "menimbang bahwa terdakwa oleh penuntut umum telah didakwa melakukan perbuatan sebagaimana diatur dan diancam pidana dalam pasal 365 ayat 1 kuhp",
+      "line": 89,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 143,
+      "id": "c89"
+    },
+    {
+      "text": "menimbang bahwa pasal tersebut diatas mengandung unsur unsur sebagai berikut",
+      "line": 90,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 76,
+      "id": "c90"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 91,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c91"
+    },
+    {
+      "text": "2 mengambil suatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 92,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 125,
+      "id": "c92"
+    },
+    {
+      "text": "3 dengan maksud untuk",
+      "line": 93,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 21,
+      "id": "c93"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hak",
+      "line": 94,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 49,
+      "id": "c94"
+    },
+    {
+      "text": "4 yang didahului disertai atau diikuti dengan kekerasan atau ancaman terhadap orang dengan maksud untuk mempersiapkan atau kekerasan mempermudahkan pencurian ad",
+      "line": 95,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 160,
+      "id": "c95"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat 1 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 89,
+        "start_column": 0,
+        "end_line": 115,
+        "end_column": 311
+      },
+      "passage_ids": [
+        "p96",
+        "p97",
+        "p98_1",
+        "p98_2",
+        "p99",
+        "p100_1",
+        "p100_2",
+        "p101",
+        "p102",
+        "p103",
+        "p104",
+        "p105",
+        "p106",
+        "p107_1",
+        "p107_2",
+        "p108",
+        "p109",
+        "p110",
+        "p111",
+        "p112",
+        "p113",
+        "p114",
+        "p115"
+      ],
+      "context_ids": [
+        "c89",
+        "c90",
+        "c91",
+        "c92",
+        "c93",
+        "c94",
+        "c95"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 96,
+            "start_column": 0,
+            "end_line": 98,
+            "end_column": 125
+          },
+          "passage_ids": [
+            "p96",
+            "p97",
+            "p98_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 98,
+            "start_column": 125,
+            "end_line": 100,
+            "end_column": 164
+          },
+          "passage_ids": [
+            "p98_2",
+            "p99",
+            "p100_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur dengan maksud untuk dimiliki secara melawan hak",
+          "source_span": {
+            "start_line": 100,
+            "start_column": 165,
+            "end_line": 107,
+            "end_column": 155
+          },
+          "passage_ids": [
+            "p100_2",
+            "p101",
+            "p102",
+            "p103",
+            "p104",
+            "p105",
+            "p106",
+            "p107_1"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudahkan pencurian",
+          "source_span": {
+            "start_line": 107,
+            "start_column": 156,
+            "end_line": 115,
+            "end_column": 311
+          },
+          "passage_ids": [
+            "p107_2",
+            "p108",
+            "p109",
+            "p110",
+            "p111",
+            "p112",
+            "p113",
+            "p114",
+            "p115"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 87,
+    "end_line": 115,
+    "source_span": {
+      "start_line": 87,
+      "start_column": 0,
+      "end_line": 115,
+      "end_column": 311
+    },
+    "notes": [
+      "Inventaris unsur pada baris 92-95 tidak konsisten dengan pembahasan aktual dan sebagian rusak; seleksi mengikuti pembahasan Ad 1-4.",
+      "Baris 115 berakhir pada frasa untuk tetap menguasai; kesimpulan umum dimulai pada baris 116 dan dikecualikan."
+    ]
+  }
+}

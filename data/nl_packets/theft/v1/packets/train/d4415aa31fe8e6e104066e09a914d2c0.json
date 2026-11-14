@@ -1,0 +1,337 @@
+{
+  "packet_id": "d4415aa31fe8e6e104066e09a914d2c0",
+  "case_id": "d4415aa31fe8e6e104066e09a914d2c0",
+  "case_label": "d4415aa31fe8e6e104066e09a914d2c0.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/d4415aa31fe8e6e104066e09a914d2c0.xml",
+    "sha256": "f83e49533ffcb18a2d192c76c8e5489a2c7ba1aa32496a4831dfa516b0e57a79",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 129,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p129"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barangsiapa adalah setiap orang sebagai subjek hukum pendukung hak dan kewajiban yang diajukan ke depan persidangan karena didakwa melakukan suatu perbuatan pidana",
+      "line": 130,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 193,
+      "id": "p130"
+    },
+    {
+      "text": "menimbang bahwa sesuai dengan surat dakwaan dari penuntut umum maka yang diajukan ke persidangan adalah terdakwa kasno dan terdakwa telah membenarkan identitas tersebut demikian pula terdakwa adalah subjek hukum yang setiap perbuatannya dapat dipertanggungjawabkan dimuka hukum sehingga dengan demikian unsur barang siapa ini telah terbukti",
+      "line": 131,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 340,
+      "id": "p131"
+    },
+    {
+      "text": "ad 2 unsur dengan sengaja dan melawan hukum memiliki sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain dan yang ada dalam kekuasaannya bukan karena kejahatan",
+      "line": 132,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 173,
+      "id": "p132"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi serta keterangan terdakwa sendiri dan adanya bukti surat dan barang bukti yang diajukan di dalam persidangan bahwa benar terdakwa adalah karyawan ksp mitra raya yang bekerja sebagai pimpinan ksp mitra raya cabang jombang sejak tahun 2008 dan memperoleh gaji dari ksp mitra raya pusat tiap bulannya",
+      "line": 133,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 348,
+      "id": "p133"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi dan cabang mojoagung yang seharusnya disetorkan kepada kasir ksp mitra raya cabang mojoagung",
+      "line": 134,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 142,
+      "id": "p134"
+    },
+    {
+      "text": "menimbang bahwa terdakwa dalam menggunkan uang para nasabah ksp mitra raya cabang mojoagung tersebut terdakwa lakukan dengan cara pada awalnya terdakwa menggunakan uang setoran pinjaman serta uang pelunasan pinjaman para nasabah ksp mitra raya cabang mojoagung uang yang tersebut adalah uang angsuran dan pelunasan para nasabah yang telah disetorkan kepada terdakwa selaku pimpinan ksp namun uang tersebut tidak terdakwa setorkan kepada kasir ksp mitra raya cabang mojoagung",
+      "line": 135,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 474,
+      "id": "p135"
+    },
+    {
+      "text": "menimbang bahwa seharusnya nasabah yang akan melunasi pinjamannya dan membayar angsuran datang ke kantor selanjutnya melakukan pembayaran kepada kasir kemudian kasir akan menerbitkan kwitansi pembayaran bagi nasabah yang melunasi setelah melakukan pembayaran dan kasir yang membuatkan kwitansi tersebut selanjutnya melaporkan kepada pimpinan untuk dikeluarkan jaminan bpkb nya",
+      "line": 136,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 376,
+      "id": "p136"
+    },
+    {
+      "text": "menimbang bahwa terdakwa tidak menyetorkan uang nasabah tersebut ke kasir melainkan terdakwa menggunakan uang tersebut untuk kepentingan pribadi terdakwa serta terdakwa mengajukan kredit fiktif yaitu terdakwa mengajukan pinjaman kembali atas nasabah yang sudah melunasi pinjamannya dan uang pinjaman yang telah cair tersebut terdakwa gunakan untuk terdakwa sendiri tidak diberikan kepada nasabah",
+      "line": 137,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 395,
+      "id": "p137"
+    },
+    {
+      "text": "menimbang bahwa terdakwa menggunakan uang nasabah ksp mitra raya cabang jombang sejak tahun 2012 sampai dengan tahun 2017 dan sudah 143 seratus empat puluh tiga nasabah uangnya telah terdakwa gunakan",
+      "line": 138,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "p138"
+    },
+    {
+      "text": "menimbang bahwa akibat perbuatan terdakwa ksp mitra raya mengalami kerugian sejumlah rp 805 211 000 00 delapan ratus lima juta dua raus sebelas ribu rupiah",
+      "line": 139,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 155,
+      "id": "p139"
+    },
+    {
+      "text": "menimbang bahwa terdakwa pada saat kejadian masih bertugas",
+      "line": 140,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "p140"
+    },
+    {
+      "text": "menimbang bahwa barang barang tersebut berada di dalam kekuasaan terdakwa karena terdakwa mendapatkan tugas oleh pimpinan ksp mitra raya sebagai pimpinan ksp mitra raya cabang mojoagung yang bertugas menerima permohonan kredit serta mencairkan kredit para nasabah bukan karena kejahatan sehingga dengan demikian unsur ini telah terbukti",
+      "line": 141,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 336,
+      "id": "p141"
+    },
+    {
+      "text": "ad 3 penguasaan terhadap suatu barang yang disebabkan ada hubungan kerja atau karena pencaharian atau karena mendapat upah untuk itu",
+      "line": 142,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 132,
+      "id": "p142"
+    },
+    {
+      "text": "menim bang bahwa berdasarkan keterangan para saksi petunjuk serta barang bukti yang diajukan bahwa terdakwa bekerja sebagai pimpinan di ksp mitra raya cabang mojoagung sejak tahun 2008 terdakwa bekerja sebagai pimpinan bertugas dan bertanggung jawab mengawasi dan mengontrol semua kegiatan pada bagian operasional ksp mitra raya cabang mojoagung sehingga dengan demikian unsur ini telah terbukti",
+      "line": 143,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 395,
+      "id": "p143"
+    },
+    {
+      "text": "ad 4 perbuatan dilakukan secara berlanjut",
+      "line": 144,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 41,
+      "id": "p144"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi petunjuk serta barang bukti yang diajukan bahwa terdakwa telah menggunakan uang nasabah ksp mitra raya cabang jombang tanpa seijin ksp mitra raya pusat sejak tahun 2012 sampai dengan tahun 2017 dan sudah 143 seratus empat puluh tiga nasabah uangnya telah terdakwa gunakan sehingga dengan demikian unsur ini telah terbukti",
+      "line": 145,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 371,
+      "id": "p145"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta sebagaimana terurai diatas kini majelis hakim akan mempertimbangkan apakah tindakan terdakwa telah memenuhi atau tidak seluruh unsur unsur dari pasal yang didakwakan kepadanya",
+      "line": 121,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 215,
+      "id": "c121"
+    },
+    {
+      "text": "menimbang bahwa terdakwa dihadapkan ke persidangan oleh jaksa penuntut umum berdasarkan surat dakwaan yang secara alternatif yaitu kesatu melanggar pasal 374 kuhp jo 64 ayat 1 kuhp atau kedua",
+      "line": 122,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "c122"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan praktek peradilan dan doktrin hukum acara pidana yang diikuti hingga sekarang ini bahwa apabila surat dakwaan penuntut umum disusun secara alternatif maka majelis hakim dapat memilih dakwaan mana yang menurut majelis hakim sesuai dengan fakta hukum yang terungkap di persidangan",
+      "line": 123,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 306,
+      "id": "c123"
+    },
+    {
+      "text": "menimbang bahwa majelis hakim akan mempertimbangkan dakwaan kesatu yaitu melanggar pasal 374 kuhp jo pasal 64 ayat 1 kuhp apabila diuraikan mengandung unsur unsur sebagai berikut",
+      "line": 124,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 178,
+      "id": "c124"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 125,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c125"
+    },
+    {
+      "text": "2 dengan sengaja dan melawan hukum memiliki sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain dan yang ada dalam kekuasaannya bukan karena kejahatan",
+      "line": 126,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 164,
+      "id": "c126"
+    },
+    {
+      "text": "3 penguasaan terhadap barang yang disebabkan ada hubungan kerja atau karena pencaharian karena mendapat upah untuk itu",
+      "line": 127,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 118,
+      "id": "c127"
+    },
+    {
+      "text": "4 perbuatan dilakukan secara berlanjut",
+      "line": 128,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 38,
+      "id": "c128"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 374 KUHP jo Pasal 64 ayat (1) KUHP"
+      ],
+      "charge": "dakwaan kesatu (primair)",
+      "source_span": {
+        "start_line": 124,
+        "start_column": 0,
+        "end_line": 145,
+        "end_column": 371
+      },
+      "passage_ids": [
+        "p129",
+        "p130",
+        "p131",
+        "p132",
+        "p133",
+        "p134",
+        "p135",
+        "p136",
+        "p137",
+        "p138",
+        "p139",
+        "p140",
+        "p141",
+        "p142",
+        "p143",
+        "p144",
+        "p145"
+      ],
+      "context_ids": [
+        "c124",
+        "c125",
+        "c126",
+        "c127",
+        "c128"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 129,
+            "start_column": 0,
+            "end_line": 131,
+            "end_column": 340
+          },
+          "passage_ids": [
+            "p129",
+            "p130",
+            "p131"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur dengan sengaja dan melawan hukum memiliki sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain dan yang ada dalam kekuasaannya bukan karena kejahatan",
+          "source_span": {
+            "start_line": 132,
+            "start_column": 0,
+            "end_line": 141,
+            "end_column": 336
+          },
+          "passage_ids": [
+            "p132",
+            "p133",
+            "p134",
+            "p135",
+            "p136",
+            "p137",
+            "p138",
+            "p139",
+            "p140",
+            "p141"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 penguasaan terhadap suatu barang yang disebabkan ada hubungan kerja atau karena pencaharian atau karena mendapat upah untuk itu",
+          "source_span": {
+            "start_line": 142,
+            "start_column": 0,
+            "end_line": 143,
+            "end_column": 395
+          },
+          "passage_ids": [
+            "p142",
+            "p143"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 perbuatan dilakukan secara berlanjut",
+          "source_span": {
+            "start_line": 144,
+            "start_column": 0,
+            "end_line": 145,
+            "end_column": 371
+          },
+          "passage_ids": [
+            "p144",
+            "p145"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 121,
+    "end_line": 145,
+    "source_span": {
+      "start_line": 121,
+      "start_column": 0,
+      "end_line": 145,
+      "end_column": 371
+    },
+    "notes": [
+      "Ad 2 has incomplete fragments at lines 134 and 140; line 139 contains the spelling dua raus."
+    ]
+  }
+}

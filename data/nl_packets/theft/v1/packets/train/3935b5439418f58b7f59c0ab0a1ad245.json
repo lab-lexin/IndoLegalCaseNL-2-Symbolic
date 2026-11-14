@@ -1,0 +1,628 @@
+{
+  "packet_id": "3935b5439418f58b7f59c0ab0a1ad245",
+  "case_id": "3935b5439418f58b7f59c0ab0a1ad245",
+  "case_label": "3935b5439418f58b7f59c0ab0a1ad245.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/3935b5439418f58b7f59c0ab0a1ad245.xml",
+    "sha256": "65509707679ab16fa06eb2933bccf71f8a962d873131c1f94c4eeaf1136e45cb",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 288,
+      "section": "pertimbangan_hukum",
+      "column_start": 93,
+      "column_end": 110,
+      "id": "p288"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barang siapa adalah siapa saja sebagai subyek hukum dan didalam melakukan perbuatan pidana ia mampu dan dapat dipertanggung jawabkan menurut hukum",
+      "line": 289,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 176,
+      "id": "p289"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap dipersidangan yang diajukan ke depan persidangan sebagai terdakwa adalah abdul muin bin m toha sesuai dengan indentitas para terdakwa di dalam surat dakwaan",
+      "line": 290,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 205,
+      "id": "p290"
+    },
+    {
+      "text": "menimbang bahwa terhadap diri terdakwa berdasarkan fakta persidangan tidak terdapat adanya alasan pemaaf sehingga perbuatannya dapat dipertanggung jawabkan kepada para terdakwa",
+      "line": 291,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 176,
+      "id": "p291"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut maka unsur ini menggadaikan mengangkut telah terpenuhi",
+      "line": 292,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 104,
+      "id": "p292_1"
+    },
+    {
+      "text": "ad 2 membeli menyewa menerima tukar menerima gadai menerima sebagai hadiah atau karena hendak mendapat untung menjual menukarkan menyimpan atau menyembunyikan sesuatu barang yang diketahuinya atau patut diduga diperoleh dari kejahatan",
+      "line": 292,
+      "section": "pertimbangan_hukum",
+      "column_start": 105,
+      "column_end": 339,
+      "id": "p292_2"
+    },
+    {
+      "text": "menimbang bahwa elemen unsur ini bersifat alternatif sehingga apabila salah satu elemen unsur terpenuhi telah cukup untuk menyatakan unsur terpenuhi",
+      "line": 293,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 148,
+      "id": "p293"
+    },
+    {
+      "text": "fakta fakta dipersidangan dari keterangan saksi saksi dan keterangan terdakwa dan barang bukti yang ada yaitu saksi budi ws suhendra sarways fransisco dan aris gunardi men era kan di depan persidanqan sebaqai berikut",
+      "line": 294,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 216,
+      "id": "p294"
+    },
+    {
+      "text": "bahwa pada hari kamis tanggal 23 mei 2019 sekira pukul 22 00 wib terdakwa ditangkap oleh anggota polsek metro penjaringan berpakaian preman di kampung pintu cilamaya wetan karawang karena saksi telah menitipkan menaruh dan menyimpan sepeda motor tanpa plat nomor di rumah teman terdakwa",
+      "line": 295,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 286,
+      "id": "p295"
+    },
+    {
+      "text": "bahwa awalnya polsek metro penjaringan metro penjaringan menerima laporan dari saksi suhendra bahwa sepeda motor miliknya telah hilang",
+      "line": 296,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 134,
+      "id": "p296"
+    },
+    {
+      "text": "bahwa setelah menerima laporan kami menindaklanjuti laporan tersebut dengan mengecek lokasi kejadian hilangnya sepeda motor milik korban di teluk gong",
+      "line": 297,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 150,
+      "id": "p297"
+    },
+    {
+      "text": "bahwa menurut korban sebelum hilang sepeda motornya terparkir di depan rumah",
+      "line": 298,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 76,
+      "id": "p298"
+    },
+    {
+      "text": "bahwa benar di rumah tetangga korban ada yang masang cctv",
+      "line": 299,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p299"
+    },
+    {
+      "text": "bahwa korban memperlihatkan rekaman cctv kepada anggota polsek metro penjaringan",
+      "line": 300,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 80,
+      "id": "p300"
+    },
+    {
+      "text": "rekaman cctv tersebut terlihat tidak begitu jelas jika pelaku yang mengambil sepeda motor milik korban ada 2 dua orang dimana salah satu pelaku ada yang menggunakan helm ojek online warna hijau 2 dua orang pelaku yang mengambil sepeda motor milik krban suhendra menggunakan helm semuanya sehingga tidak terlihat w a j a h n y a",
+      "line": 301,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 327,
+      "id": "p301"
+    },
+    {
+      "text": "yang saksi lihat dari rekaman cctv bahwa ada 2 dua orang yang mengambil sepeda motor korban di depan rumahnya dimana salah satu pelaku menggunakan helm ojek online dan kedua orang tesebut menggunakan helm dimana terlihat d cctv satu orang pelaku turun dari motor dan 1 satu pelaku lainnya menunggu di atas motor",
+      "line": 302,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 311,
+      "id": "p302"
+    },
+    {
+      "text": "bahwa selain alat bantu cctv ada alat bantu lain yang dipergunakan untuk mengungkap kejadian ini yaitu alat berupa gps milik korban yang terpasang di motor merk honda beat milik korban",
+      "line": 303,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 184,
+      "id": "p303"
+    },
+    {
+      "text": "bahwa setelah dari tempat kejadian hilangnya sepeda motor milik korban di teluk gong kemudian saksi bersama anggota polsek metro penjaringan lainnya berjumlah total 5 lima orang ditambah korban serta keluarga korban yang duduk di belakang sehingga di dalam mobil tersebut ada 6 enam orang membawa kendaraan mobil merk innova mengejar mengikuti pergerakan pelaku pencurian dengan menggunakan alat bantu gps yang terpasang di dalam sepeda motor milik korban",
+      "line": 304,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 455,
+      "id": "p304"
+    },
+    {
+      "text": "bahwa yang mengendarai mobil adalah saksi sarways",
+      "line": 305,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 49,
+      "id": "p305"
+    },
+    {
+      "text": "bahwa saksi memulai berangkat dari polsek metro penjaringan untuk meng ikuti pergerakan para pelaku sekira kurang lebih jam 15 00 wib dan awal saksi melihat dari gps jika posisi sepeda motor masih berada di daerah sunter jakarta utara",
+      "line": 306,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 234,
+      "id": "p306"
+    },
+    {
+      "text": "bahwa dengan menggunakan alat bantu gps saksi mengikuti pergerakan pelaku dari awal sekira jam 3 sore dijalanan dimana yang saksi lihat ada 2 dua orang yang memakai 2 dua unit sepeda motor dan salahsatunya sepeda motor milik korban",
+      "line": 307,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 231,
+      "id": "p307"
+    },
+    {
+      "text": "bahwa awal saksi membuntuti pelaku yang saksi lihat saat itu pelaku yang membawa sepeda motor merk honda beat milik korban 1 satu orang dan 1 satu orang lainnya mengendarai sepeda motor x ride",
+      "line": 308,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 192,
+      "id": "p308"
+    },
+    {
+      "text": "bahwa pada saat membuntuti tersebut yang saksi lihat saat itu para pelaku menggunakan helm sehingga saksi tidak bisa melihat wajahnya dan sepeda motor milik korban plat nomornya masih terpasang",
+      "line": 309,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 193,
+      "id": "p309"
+    },
+    {
+      "text": "bahwa nomer plat motor masih terpasang dan terlihat jelas serta korban mengenalnya kalau sepeda motor yang kami buntuti adalah milik korban",
+      "line": 310,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 139,
+      "id": "p310"
+    },
+    {
+      "text": "bahwa motor korban dibawa oleh 1 satu orang pelaku",
+      "line": 311,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 50,
+      "id": "p311"
+    },
+    {
+      "text": "bahwa awal pertama arah gps terlacak keberadaan sepeda motor milik korban tersebut berada di daerah sunter lalu mengarah ke daerah sunter itc cempaka mas dimana di itc cempaka mas para pelaku berhenti",
+      "line": 312,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 200,
+      "id": "p312"
+    },
+    {
+      "text": "bahwa ada saat bertem di itc cempaka mas saksi melihat ada 2 dua orang pelaku masing masng membawa motor",
+      "line": 313,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 104,
+      "id": "p313"
+    },
+    {
+      "text": "bahwa salah satu pelaku ada yang menggunakan helm ojek online",
+      "line": 314,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "p314"
+    },
+    {
+      "text": "bahwa setelah itu saksi bertemu lagi dengan sepeda motor korban tersebut di pasar pulogadung dimana saat itu saksi berpapasan sama sepeda motor korban di pasar pulogadung",
+      "line": 315,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 170,
+      "id": "p315"
+    },
+    {
+      "text": "bahwa pada saat di pasar pulogadung saksi berpapasan dengan pelaku orangnya pelaku sudah berubah dan sudah berboncengan dimana awalnya ber tiga setelah di pulogadung ada 4 empat oran berboncengan",
+      "line": 316,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 195,
+      "id": "p316"
+    },
+    {
+      "text": "bahwa saksi mengejar sepeda motor milik korban hingga daerah cilamaya karawang berdasarkan arah gps",
+      "line": 317,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 99,
+      "id": "p317"
+    },
+    {
+      "text": "bahwa saksi masuk tiba di daerah cilamaya malam hari sekitar jam 22 00 wib",
+      "line": 318,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 74,
+      "id": "p318"
+    },
+    {
+      "text": "bahwa gps masih aktif terlihat dan terlihat terakhir posisi sepeda motor milik korban berhenti di daerah cilamaya tepatnya berada di dalam sebuah rumah yang saksi tidak tau",
+      "line": 319,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 172,
+      "id": "p319"
+    },
+    {
+      "text": "bahwa setelah mengetahui keberadaan sepeda motor milik korban berada di dalam sebuah rumah selanjutnya saksi menuju kantor polsek cilamaya terlebih dahulu guna melaporkan ada sepeda motor milik korban berada di daerah cilamaya dan untuk meminta bantuan polisi setempat untuk memback up penangkapan",
+      "line": 320,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 297,
+      "id": "p320"
+    },
+    {
+      "text": "bahwa setelah dari polsek cilamaya kemudian saksi langsung menuju ke lokasi ditemukannya keberadaan sepeda motor milik korban di rumah namun olah karena akses menuju rumah warga tersebut berada di dalam gang mobil tidak dapat masuk lalu saksi serta anggota lainnya turun dan menuju lokasi rumah tempat ditemukan nnya sepeda motor milik korban berada sedangkan korban tidak ikut dan menunggu di mobil",
+      "line": 321,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 399,
+      "id": "p321"
+    },
+    {
+      "text": "bahwa korban suhendra menunggu di depan tidak ikut proses penangkapan terdakwa",
+      "line": 322,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 78,
+      "id": "p322"
+    },
+    {
+      "text": "bahwa berdasarkan arahan gps jika sepeda motor milik korban beradadi dalam rumah selanjutnya saksi menuju rumah tersebut dan benar di dalam rumah tersebut tersebut ada sepeda motor milik korban yang sudah tanpa plat nomor",
+      "line": 323,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 221,
+      "id": "p323"
+    },
+    {
+      "text": "bahwa setelah tiba dirumah yang diperkirakan di dalamya ada motor korban lalu saksi sarways mengintip dari pintu kemudian saksi sarways melihat ada sepeda motor didalamya selanjutnya saksi mengetuk pintu rumah lalu dibukakan oleh pemilik rumah kemudian kami menanyakan kepada pemilik rumah tentang sepeda motor yang ada di dalam rumahnya dan saat itu pemilik rumah menjawab jika sepeda motor itu ditaruh disimpan di rumahnya oleh sdr abdul muin lalu kami menanyakan keberadaan sdr abdul muin berada dimana selanjutnya salah satu anggota keluarga pemilik rumah memberitahukan jika sdr abdul muin sekarang berada di bengkel",
+      "line": 324,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 621,
+      "id": "p324"
+    },
+    {
+      "text": "bahwa kemudian terdakwa abdul muin ditangkap oleh anggota di bengkel yang jaraknya tidak jauh dari rumah tempat penyimpanan sepeda motor tanpa plat nomor milik saksi suhendra",
+      "line": 325,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 174,
+      "id": "p325"
+    },
+    {
+      "text": "terdakwa men era kan sebagai berikut",
+      "line": 326,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 36,
+      "id": "p326"
+    },
+    {
+      "text": "bahwa awalnya pada hari kamis tanggal 23 mei 2019 saya manyung bendot serta jido berkumpul di makam cabang cilamaya karawang dengan dikomandoi oleh manyung guna merencanakan untuk mengambil sepeda motor di daerah pulo gadung selanjutnya saya bersama bendot dan jido dengan menggunakan bis berangkat dari karawang menuju jakarta lalu turun di pulo gebang sedangkan sdr manyung tidak ikut kemudian dari pulo gebang saya bendot dan jido berangkat menuju daerah pulo gadung dengan menggunakan angkot dan setibanya di pulo gadung bendot ditelepon oleh manyung dan menyuruh saya bendot dan jido ke pasar pulogadung setelah itu saya bendot dan jido menunggu di pasar pulo gadung dan tidak berapa lama kemudian datang 2 dua orang laki laki yang saya tidak kenal dengan membawa sepeda motor honda beat nomor polisi terdakwa tidak ingat dan juga membawa sepeda motor x ride yang untuk selanjutnya sepeda motor tersebut diserahkan ke kami selanjutnya dari pulogadung terdakwa bersama jido berboncengan dengan menggunakan sepeda motor merk honda beat yang masih terpasang plat nomornya dimana saat itu jido yang membawa sepeda motornya sedangkan sdr bendot membawa sendirian sepeda motor lainnya menuju daerah karawang tepatnya daerah cilamaya",
+      "line": 327,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1231,
+      "id": "p327"
+    },
+    {
+      "text": "bahwa selanjutnya pada saat menuju ke karawang terdakwa dengan sdr jido bergantian posisi dimana terdakwa yang membawa sepeda motor merk honda beat dan jido yang dibonceng dan kurang lebih terdakwa sampai daerah cilamaya sekira jam 21 00 wib kemudian motor dititipkan di rumah datung karena pada saat ke rumah manyung manyung tidak ada di rumah",
+      "line": 328,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 344,
+      "id": "p328"
+    },
+    {
+      "text": "bahwa benar sebelumnya terdakwa bendot jido dan manyung ada berkumpul di makam cabang untuk mengambil sepeda motor di daerah pulo gadung",
+      "line": 329,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 136,
+      "id": "p329"
+    },
+    {
+      "text": "bahwa terdakwa bendot dan jido turun di pulo gebang lalu langsung berangkat menuju pulogadung dan tiba di pulogadung sekitar jam setengah 5 sore",
+      "line": 330,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 144,
+      "id": "p330"
+    },
+    {
+      "text": "bahwa dari pulo gebang sampai pulo gadung terdakwa bertiga yaitu terdakwa bendot dan jido hingga ke daerah cilamaya",
+      "line": 331,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 115,
+      "id": "p331"
+    },
+    {
+      "text": "bahwa setelah di pulogadung terdakwa bersama jido berboncengan menggunakan sepeda motor merk honda beat dengan nomor plat yang terdakwa tidak tahu dimana awalnya jido yang mengendarai sepeda motor tersebut dan pada saat menuju ke daerah karawang terdakwa lah yang gentian membawa sepeda motor sedangkan sdr bendot membawa sendiri sepeda motor merk lainnya menuju daerah cilamaya dan sampai di cilamaya sekitar jam 21 00 wib dan saat itu sudah berpencar kemudian terdakwa menuju rumah manyung namun manyung tidak ada di rumah kemudian terdakwa menuju rumah datung untuk menitipkan sepeda motor tanpa plat tersebut di rumah datung",
+      "line": 332,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 628,
+      "id": "p332"
+    },
+    {
+      "text": "bahwa pada saat di pulogadung plat nomor motor masih terpasang dan terdakwa baru sadar plat nomor motor sudah tidak ada pada saat sampai di karawang",
+      "line": 333,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 148,
+      "id": "p333"
+    },
+    {
+      "text": "bahwa benar foto rumah yang diperlihatkan oleh pengacara terdakwa adalah rumah datung dimana terdakwa menitipkan menyimpan sepeda motor tanpa plat nomor tersebut di rumah datung",
+      "line": 334,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 177,
+      "id": "p334"
+    },
+    {
+      "text": "bahwa benar foto yang diperlihatkan oleh pengacara terdakwa adalah sebuah bengkel dimana terdakwa ditangkap oleh anggota polsek penjaringan karena telah menyimpan sepeda motor milik korban di dalam rumah datung",
+      "line": 335,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 210,
+      "id": "p335"
+    },
+    {
+      "text": "bahwa alasan terdakwa menaruh atau menitipkan sepeda motor tanpaplat tersebut di rumah temannya bernama datung bukannya terdakwa taruh di rumah terdakwa sendiri karena terdakwa takut dimarahi sama orang tua itu sudah jelas menandakan bahwa terdakwa sudah mengetahui atau terdakwa patut menduga bahwa sepeda motor tanpa plat tersebut diperoleh dari kejahatan",
+      "line": 336,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 357,
+      "id": "p336"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut maka unsur ini telah terpenuhi",
+      "line": 337,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 80,
+      "id": "p337"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 284,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c284"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan yang berbentuk alternatif sehingga majelis hakim dengan memperhatikan fakta fakta hukum tersebut diatas memilih langsung dakwaan alternatif kedua sebagaimana diatur dalam pasal 480 ke 1 kuhp yang unsur unsurnya adalah sebagai berikut menggadaikan mengangkut",
+      "line": 285,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 330,
+      "id": "c285"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 286,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c286"
+    },
+    {
+      "text": "2 membeli menyewa menerima tukar menerima gadai menerima sebagai hadiah atau karena hendak mendapat untung menjual menukarkan menyimpan atau menyembunyikan sesuatu barang yang diketahuinya atau patut diduga diperoleh dari kejahatan",
+      "line": 287,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 231,
+      "id": "c287"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 288,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c288"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 480 ke 1 kuhp"
+      ],
+      "charge": "dakwaan alternatif kedua",
+      "source_span": {
+        "start_line": 285,
+        "start_column": 0,
+        "end_line": 337,
+        "end_column": 80
+      },
+      "passage_ids": [
+        "p288",
+        "p289",
+        "p290",
+        "p291",
+        "p292_1",
+        "p292_2",
+        "p293",
+        "p294",
+        "p295",
+        "p296",
+        "p297",
+        "p298",
+        "p299",
+        "p300",
+        "p301",
+        "p302",
+        "p303",
+        "p304",
+        "p305",
+        "p306",
+        "p307",
+        "p308",
+        "p309",
+        "p310",
+        "p311",
+        "p312",
+        "p313",
+        "p314",
+        "p315",
+        "p316",
+        "p317",
+        "p318",
+        "p319",
+        "p320",
+        "p321",
+        "p322",
+        "p323",
+        "p324",
+        "p325",
+        "p326",
+        "p327",
+        "p328",
+        "p329",
+        "p330",
+        "p331",
+        "p332",
+        "p333",
+        "p334",
+        "p335",
+        "p336",
+        "p337"
+      ],
+      "context_ids": [
+        "c285",
+        "c286",
+        "c287",
+        "c288"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 barang siapa",
+          "source_span": {
+            "start_line": 288,
+            "start_column": 93,
+            "end_line": 292,
+            "end_column": 105
+          },
+          "passage_ids": [
+            "p288",
+            "p289",
+            "p290",
+            "p291",
+            "p292_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 membeli menyewa menerima tukar menerima gadai menerima sebagai hadiah atau karena hendak mendapat untung menjual menukarkan menyimpan atau menyembunyikan sesuatu barang yang diketahuinya atau patut diduga diperoleh dari kejahatan",
+          "source_span": {
+            "start_line": 292,
+            "start_column": 105,
+            "end_line": 337,
+            "end_column": 80
+          },
+          "passage_ids": [
+            "p292_2",
+            "p293",
+            "p294",
+            "p295",
+            "p296",
+            "p297",
+            "p298",
+            "p299",
+            "p300",
+            "p301",
+            "p302",
+            "p303",
+            "p304",
+            "p305",
+            "p306",
+            "p307",
+            "p308",
+            "p309",
+            "p310",
+            "p311",
+            "p312",
+            "p313",
+            "p314",
+            "p315",
+            "p316",
+            "p317",
+            "p318",
+            "p319",
+            "p320",
+            "p321",
+            "p322",
+            "p323",
+            "p324",
+            "p325",
+            "p326",
+            "p327",
+            "p328",
+            "p329",
+            "p330",
+            "p331",
+            "p332",
+            "p333",
+            "p334",
+            "p335",
+            "p336",
+            "p337"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 284,
+    "end_line": 337,
+    "source_span": {
+      "start_line": 284,
+      "start_column": 0,
+      "end_line": 337,
+      "end_column": 80
+    },
+    "notes": [
+      "The source appends menggadaikan mengangkut to the element inventory and Ad 1 conclusion; preserved as written."
+    ]
+  }
+}

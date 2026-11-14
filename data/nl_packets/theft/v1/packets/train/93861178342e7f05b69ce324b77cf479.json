@@ -1,0 +1,393 @@
+{
+  "packet_id": "93861178342e7f05b69ce324b77cf479",
+  "case_id": "93861178342e7f05b69ce324b77cf479",
+  "case_label": "93861178342e7f05b69ce324b77cf479.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/93861178342e7f05b69ce324b77cf479.xml",
+    "sha256": "5de8cca21afd0a372163b4019bfe4b708553a78e303e440488dc2ad1c7863c84",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 110,
+      "section": "pertimbangan_hukum",
+      "column_start": 93,
+      "column_end": 110,
+      "id": "p110"
+    },
+    {
+      "text": "menimbang bahwa unsur ini ditujukan kepada siapa saja sebagai subjek hukum yang melakukan suatu perbuatan tindak pidana dan mampu bertanggung jawab",
+      "line": 111,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 147,
+      "id": "p111"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan para saksi dan dihubungkan dengan keterangan terdakwa sendiri serta keterangan tentang identitas diri terdakwa telah diperiksa secara seksama sebagaimana tersebut dalam berita acara penyidikan dan surat dakwaan penuntut umum terbukti terdakwa adalah orang yang bernama rizki julianto bin ujang ruhimat dengan identitas sebagaimana disebut dalam dakwaan penuntut umum dan dipersidangan terdakwa menerangkan dirinya dalam keadaan sehat jasmani dan rohani sehingga mampu mempertanggungjawabkan perbuatannya apabila perbuatan yang didakwakan kepada terdakwa dinyatakan terbukti maka dengan demikian unsur ini terpenuhi secara sah menurut hukum",
+      "line": 112,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 671,
+      "id": "p112_1"
+    },
+    {
+      "text": "ad 2 mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 112,
+      "section": "pertimbangan_hukum",
+      "column_start": 672,
+      "column_end": 752,
+      "id": "p112_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan keterangan terdakwa yang menerangkan bahwa pada hari rabu tanggal 1 maret 2017 sekitar jam 02 00 wib bertempat di dusun desa rt 05 03 desa jalatrang kecamatan cipaku kabupaten ciamis mengambil mobil dengan no pol z 8522 wr tahun 2013 milik saksi h agus sutarya dan pada hari sabtu tanggal 4 maret 2017 sekitar jam 02 00 wib di dusun cieurih ii rt 004 rw 04 desa cieurih kecamatan cipaku kab ciamis mengambil mobil no pol z 8333 dm th 2010 milik saksi deni argani",
+      "line": 113,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 517,
+      "id": "p113"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi yang menerangkan bahwa sebelumnya mobil mobil tersebut diparkir dalam halaman rumah yang tidak ada pintunya dan mobil dalam keadaan terkunci dan para saksi baru mengetahui mobil hilang pada pagi harinya",
+      "line": 114,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 253,
+      "id": "p114"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi yendri dan saksi nendi juga keterangan terdakwa yang menerangkan ketika mengambil mobil dengan menggunakan kunci letter t dan kemudian mendorong mobil keluar dari rumah setelah itu baru menyambungkan soket yang telah dibawa sebelumnya setelah mobil menyala baru membawanya ke tasikmalaya untuk dijual kepada dais dan hasil penjualan mobil dibagi rata oleh terdakwa saksi yendri dan saksi nendi dengan demikian unsur ini terpenuhi secara sah menurut hukum",
+      "line": 115,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 499,
+      "id": "p115_1"
+    },
+    {
+      "text": "ad 3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 115,
+      "section": "pertimbangan_hukum",
+      "column_start": 500,
+      "column_end": 554,
+      "id": "p115_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan keterangan terdakwa yang menerangkan mobil mobil yang diambil oleh terdakwa saksi yendri dan saksi nendi kemudian dijual kepada dais dengan harga masing masing rp 6 000 000 enam juta rupiah dan masing masing mendapat bagian sebesar rp 1 750 000 satu juta tujuh ratus lima puluh ribu rupiah setelah dipotong sebesar rp 500 000 lima ratus ribu rupiah untuk biaya operasional dengan demikian unsur ini telah terpenuhi secara sah menurut hukum",
+      "line": 116,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 494,
+      "id": "p116_1"
+    },
+    {
+      "text": "ad 4 yang dilakukan di waktu malam dalam sebuah rumah atau pekarangan yang tertutup rumahnya yang dilakukan oleh orang yang ada di situ tidak diketahui atau tidak dikehendaki oleh orang yang berhak",
+      "line": 116,
+      "section": "pertimbangan_hukum",
+      "column_start": 495,
+      "column_end": 692,
+      "id": "p116_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi yang menerangkan bahwa sebelum diambil oleh terdakwa mobil mobil tersebut diparkir dihalaman rumah saksi agus sedangkan mobil milik deni diparkir oleh saksi jubaedi dihalaman rumah heni karena sebelumnya mobil deni dititipkan kepada saksi jubaedi untuk diperbaiki di bengkel saksi jubaedi namun mobil mobil tersebut diparkir dalam keadaan terkunci meskipun halaman rumah masing masing tidak ada pintu garasinya dan terdakwa bersama dengan saksi yendri dan saksi nendi masuk kehalaman rumah tersebut tanpa dikehendaki oleh para saksi dengan demikian unsur ini telah terpenuhi secara sah menurut hukum",
+      "line": 117,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 650,
+      "id": "p117_1"
+    },
+    {
+      "text": "ad 5 yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 117,
+      "section": "pertimbangan_hukum",
+      "column_start": 651,
+      "column_end": 713,
+      "id": "p117_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi yendri saksi nendi dan terdakwa yang menerangkan sebelum melakukan perbuatan tersebut terdakwa saksi yendri dan saksi nendi berkumpul terlebih dahulu dirumah saksi yendri untuk membagi tugas masing masing dimana dalam perbuatan pertama saksi yendri dan terdakwa berperan mendekati mobil pick up no pol z 8522 wr sedangkan saksi nendi menunggu di atas motor sarana sambil mengawasi situasi sekitar seanjutnya saksi yendri merusak membongkar kunci pintu mobil dan kunci kontaknya dengan menggunakan alat letter t kemudian oleh terdakwa mobil didorong keluar dari garasi sejauh kurang lebih 100 meter dan selanjutnya mesin mobil dihidupkan oleh terdakwa dengan menggunakan soket kunci kontak yang telah disiapkan dan bersama sama saksi yendri kendaraan hasil kejahatan itu dibawa oleh terdakwa perbuatan kedua kalinya sdr budi dpo bertugas membuka paksa merusak kunci pintu mobil dan membuka kunci gembok rantai pada stir serta membuka paksa kunci kontak mobil dengan menggunakan alat letter t sedangkan saksi yendri bersama terdakwa dan saksi nendi tetap menunggu di atas motor sarana sambil mengawasi situasi sekitar dan setelah itu saksi yendri membantu sdr budi mendorong mobil itu keluar dari halaman rumah garasi yang tidak berpintu selanjutnya mesin mobil dihidupkan oleh sdr budi dengan menggunakan soket kunci kontak dan langsung dibawa dikendarai sdr budi dengan demikian unsur ini telah terpenuhi secara sah menurut hukum",
+      "line": 118,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1474,
+      "id": "p118_1"
+    },
+    {
+      "text": "ad 6 untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambilnya dilakukan dengan merusak memotong atau memanjat atau dengan memakai terdakwa kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 118,
+      "section": "pertimbangan_hukum",
+      "column_start": 1475,
+      "column_end": 1698,
+      "id": "p118_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi yang menerangkan bahwa terdakwa membuka pintu mobil dengan cara merusak menggunakan kunci letter t dan soket kunci kontak yang sebelumnya dibawa dengan demikian unsur ini telah terpenuhi secara sah menurut hukum",
+      "line": 119,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 262,
+      "id": "p119_1"
+    },
+    {
+      "text": "ad 7 melakukan beberapa perbuatan yang masing masing harus dipandang sebagai perbuatan tersendiri dan yang masing masing menjadi kejahatan yang terancam dengan hukuman utama yang sejenis",
+      "line": 119,
+      "section": "pertimbangan_hukum",
+      "column_start": 263,
+      "column_end": 449,
+      "id": "p119_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan terdakwa yang menerangkan bahwa terdakwa mengambil mobil bersama dengan saksi yendri dan saksi nendi yang dilakukan sebanyak 2 dua kali pada hari yang berbeda yaitu pada hari rabu tanggal 1 maret 2017 sekitar jam 02 00 wib bertempat di dusun desa rt 05 03 desa jalatrang kecamatan cipaku kabupaten ciamis mengambil mobil dengan no pol z 8522 wr tahun 2013 milik saksi h agus sutarya pada hari sabtu tanggal 4 maret 2017 sekitar jam 02 00 wib di dusun cieurih ii rt 004 rw 04 desa cieurih kecamatan cipaku kab ciamis mengambil mobil no pol z 8333 dm th 2010 milik saksi deni argani dengan demikian unsur ini telah terpenuhi secara sah menurut hukum",
+      "line": 120,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 686,
+      "id": "p120"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 101,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c101"
+    },
+    {
+      "text": "menimbang bahwa majelis hakim akan mempertimbangkan apakah terdakwa telah melakukan perbuatan melanggar hukum sebagaimana yangdidakwakan secara tunggal yaitu melanggar pasal 363 ayat 1 ke 3 ke 4 dan ke 5 kuhp jo pasal 65 ayat 1 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 102,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 275,
+      "id": "c102"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 103,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c103"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 104,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "c104"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 105,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c105"
+    },
+    {
+      "text": "4 yang dilakukan di waktu malam dalam sebuah rumah atau pekarangan yang tertutup rumahnya yang dilakukan oleh orang yang ada di situ tidak diketahui atau tidak dikehendaki oleh orang yang berhak",
+      "line": 106,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 194,
+      "id": "c106"
+    },
+    {
+      "text": "5 yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 107,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "c107"
+    },
+    {
+      "text": "6 yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 108,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "c108"
+    },
+    {
+      "text": "7 melakukan beberapa perbuatan yang masing masing harus dipandang sebagai perbuatan tersendiri dan yang masing masing menjadi kejahatan yang terancam dengan hukuman utama yang sejenis",
+      "line": 109,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 183,
+      "id": "c109"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 110,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c110"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-3, ke-4, dan ke-5 KUHP jo. Pasal 65 ayat (1) KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 102,
+        "start_column": 0,
+        "end_line": 120,
+        "end_column": 686
+      },
+      "passage_ids": [
+        "p110",
+        "p111",
+        "p112_1",
+        "p112_2",
+        "p113",
+        "p114",
+        "p115_1",
+        "p115_2",
+        "p116_1",
+        "p116_2",
+        "p117_1",
+        "p117_2",
+        "p118_1",
+        "p118_2",
+        "p119_1",
+        "p119_2",
+        "p120"
+      ],
+      "context_ids": [
+        "c102",
+        "c103",
+        "c104",
+        "c105",
+        "c106",
+        "c107",
+        "c108",
+        "c109",
+        "c110"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barang siapa",
+          "source_span": {
+            "start_line": 110,
+            "start_column": 93,
+            "end_line": 112,
+            "end_column": 672
+          },
+          "passage_ids": [
+            "p110",
+            "p111",
+            "p112_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 112,
+            "start_column": 672,
+            "end_line": 115,
+            "end_column": 500
+          },
+          "passage_ids": [
+            "p112_2",
+            "p113",
+            "p114",
+            "p115_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 115,
+            "start_column": 500,
+            "end_line": 116,
+            "end_column": 495
+          },
+          "passage_ids": [
+            "p115_2",
+            "p116_1"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 yang dilakukan di waktu malam dalam sebuah rumah atau pekarangan yang tertutup rumahnya yang dilakukan oleh orang yang ada di situ tidak diketahui atau tidak dikehendaki oleh orang yang berhak",
+          "source_span": {
+            "start_line": 116,
+            "start_column": 495,
+            "end_line": 117,
+            "end_column": 651
+          },
+          "passage_ids": [
+            "p116_2",
+            "p117_1"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 117,
+            "start_column": 651,
+            "end_line": 118,
+            "end_column": 1475
+          },
+          "passage_ids": [
+            "p117_2",
+            "p118_1"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6 untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambilnya dilakukan dengan merusak memotong atau memanjat atau dengan memakai terdakwa kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 118,
+            "start_column": 1475,
+            "end_line": 119,
+            "end_column": 263
+          },
+          "passage_ids": [
+            "p118_2",
+            "p119_1"
+          ]
+        },
+        {
+          "id": "a1_u7",
+          "heading": "Ad 7 melakukan beberapa perbuatan yang masing masing harus dipandang sebagai perbuatan tersendiri dan yang masing masing menjadi kejahatan yang terancam dengan hukuman utama yang sejenis",
+          "source_span": {
+            "start_line": 119,
+            "start_column": 263,
+            "end_line": 120,
+            "end_column": 686
+          },
+          "passage_ids": [
+            "p119_2",
+            "p120"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 101,
+    "end_line": 120,
+    "source_span": {
+      "start_line": 101,
+      "start_column": 0,
+      "end_line": 120,
+      "end_column": 686
+    },
+    "notes": [
+      "Ad 6 heading has malformed source wording."
+    ]
+  }
+}

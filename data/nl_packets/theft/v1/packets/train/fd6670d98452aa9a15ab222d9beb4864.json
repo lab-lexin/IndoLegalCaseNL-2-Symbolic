@@ -1,0 +1,518 @@
+{
+  "packet_id": "fd6670d98452aa9a15ab222d9beb4864",
+  "case_id": "fd6670d98452aa9a15ab222d9beb4864",
+  "case_label": "fd6670d98452aa9a15ab222d9beb4864.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/fd6670d98452aa9a15ab222d9beb4864.xml",
+    "sha256": "5608afb95f928619be9416676132e8b8a4e3789ca96f735290fb338e72168087",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad a barang siapa",
+      "line": 174,
+      "section": "fakta_hukum",
+      "column_start": 93,
+      "column_end": 110,
+      "id": "p174"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa disini menunjukkan kepada subjek hukum atau orang yang dihadapkan penuntut umum sebagai terdakwa dalam perkara ini",
+      "line": 175,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 164,
+      "id": "p175"
+    },
+    {
+      "text": "menimbang bahwa ternyata setelah ditanya identitas terdakwa permana alias endang bin asep saepudin dengan identitas seperti apa yang tertulis sebagaimana data lengkap dalam surat dakwaan penuntut umum dan terdakwa yang dihadapkan dipersidangan perkara ini adalah benar dan tidak ada kekeliruan tentang orangnya sehingga dalam perkara ini tidak terjadi error in persona",
+      "line": 176,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 368,
+      "id": "p176"
+    },
+    {
+      "text": "menimbang bahwa demikian pula menurut penilaian majelis hakim selama persidangan ini berlangsung ternyata terdakwa memiliki kemampuan untuk mengikuti jalannya persidangan dan terdakwa selalu dapat menjawab secara baik setiap pertanyaan yang diajukan kepadanya serta tidak pula ditemukan adanya suatu perilaku jasmani maupun rohani dalam diri terdakwa yang berdasarkan alasan pemaaf atau pembenar dalam hukum pidana dapat melepaskan dari kemampuan untuk mempertanggung jawabkan atas perbuatan yang telah dilakukannya tersebut sehingga ia terdakwa tidak termasuk dalam katagori orang sebagaimana diatur dalam pasal 44 kuhp dan majelis hakim menilai terdakwa dianggap mampu untuk mempertanggung jawabkan terhadap perbuatan yang telah dilakukannya tersebut",
+      "line": 177,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 752,
+      "id": "p177"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan alasan dan fakta tersebut diatas maka unsur pertama ad a barang siapa telah terpenuhi",
+      "line": 178,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 113,
+      "id": "p178_1"
+    },
+    {
+      "text": "ad b mengambil sesuatu barang benda",
+      "line": 178,
+      "section": "fakta_hukum",
+      "column_start": 114,
+      "column_end": 149,
+      "id": "p178_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan ternyata",
+      "line": 179,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "p179"
+    },
+    {
+      "text": "bahwa pada hari minggu tanggal 08 maret 2015 sekitar pukul 13 00 wib terdakwa bersama sama dengan saksi kiswanto alias wanto alias dodi bin kiswandi dan sdr wawan alias deni serta sdr endu bertempat di toko mas barokah di kampung cijawal rt 03 rw 04 desa cibedug kecamatan rongga kabupaten bandung barat telah melakukan perampokan dan mengambil barang berupa emas berbagai bentuk yang ada di etalase dan mengambil uang dalam brankas di toko tersebut",
+      "line": 180,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 449,
+      "id": "p180"
+    },
+    {
+      "text": "bahwa awalnya terdakwa yang telah memiliki gambaran toko mas barokah di daerah kampung cijawal rt 03 rw 04 desa cibedug kecamatan rongga kabupaten bandung barat yang akan dirampok selanjutnya terdakwa meminta bantuan kepada sdr deden untuk memperkenalkan teman deden yang mau diajak oleh terdakwa untuk melakukan perampokan kemudian terdakwa dikenalkan kepada sdr wawan alias deni",
+      "line": 181,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 380,
+      "id": "p181"
+    },
+    {
+      "text": "bahwa selanjutnya sdr wawan alias deni datang ke rumah terdakwa dan melakukan pemantauan terhadap lokasi toko mas yang ditunjukkan oleh terdakwa dan sdr wawan alias deni mengatakan toko mas yang akan dirampok adalah toko mas barokah yang terletak di kampung cijawal rt 03 rw 04 desa cibedug kecamatan rongga kabupaten bandung barat",
+      "line": 182,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 331,
+      "id": "p182"
+    },
+    {
+      "text": "bahwa selanjutnya sdr wawan alias deni menghubungi saksi kiswanto alias wawan alias dodi dan meminta untuk mencari orang yang bisa membantu dengan menyediakan perahu untuk menyebrang situ saguling menuju maroko dan menghubungi endu untuk menyiapkan senjata api",
+      "line": 183,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 260,
+      "id": "p183"
+    },
+    {
+      "text": "bahwa selanjutnya terdakwa bersama saksi kiswanto aias wawan alias dodi melakukan pemantauan jalan untuk melarikan diri melewati situ saguling menuju maroko kemudian setelah semua siap terdakwa kembali pulang ke rumahnya",
+      "line": 184,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 220,
+      "id": "p184"
+    },
+    {
+      "text": "bahwa selanjutnya pada tanggal 27 pebruari 2015 terdakwa bersama sdr wawan alias deni menemui saksi kiswanto alias wawan alias dodi dan saksi h ali asep nurohman untuk mengambil motor versa jacket hitam dan sarung tangan hitam yang akan dipakai nanti pada saat melakukan perampokan",
+      "line": 185,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 281,
+      "id": "p185"
+    },
+    {
+      "text": "bahwa setelah semua rencana disiapkan lalu terdakwa bersama sdr endu dengan mengendarai sepeda motor yamaha vixion warna putih merah yang telah dit ipa dengan light hitam tanpa nomor polisi serta saksi kiswanto alias wawan alias dodi berboncengan dengan sdr wawan alias deni yang menggunakan sepeda motor merk versa dan masing masing membawa senjata api berangkat menuju lokasi toko mas barokah",
+      "line": 186,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 394,
+      "id": "p186"
+    },
+    {
+      "text": "bahwa saksi kiswanto alias wawan alias dodi dan wawan alias terdakwa bersama sdr endu dan langsung masuk ke dalam toko mas barokah selanjutnya membuka etalase toko yang berisi emas berbagai bentuk dan memasukan emas emas tersebut ke dalam tas yang sudah dipersiapkan dibawa serta memasukkan sebagaian emas emas yang diambilnya tersebut ke dalam saku celananya terdakwa",
+      "line": 187,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 368,
+      "id": "p187"
+    },
+    {
+      "text": "bahwa perbuatan terdakwa juga diikuti oleh saksi kiswanto alias wawan alias dodi dan wawan alias deni dengan membuka brankas dan mengambil uang di dalam brankas tersebut",
+      "line": 188,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 169,
+      "id": "p188"
+    },
+    {
+      "text": "bahwa setelah menguras emas dalam etalase dan uang dalam brankas lalu terdakwa bersama temannya sebelum keluar dari toko mas tersebut telah menembakkan senjata api ke udara dan menembak teman temannya tersebut ban mobil yang sedang parkir di depan toko mas barokah kemudian terdakwa bersama lalu pergi menuju dermaga curug gunung saguling",
+      "line": 189,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 338,
+      "id": "p189"
+    },
+    {
+      "text": "bahwa disana mereka terdakwa dan teman temannya telah ditunggu oleh saksi h ali asep nurohman dan selanjutnya saksi kiswanto alias wawan alias dodi sdr endu dan sdr wawan alias deni menyeberang ke maroko kecamatan cihampelas kabupaten bandung barat sementara terdakwa pergi menuju daerah cipatat untuk mengamankan diri",
+      "line": 190,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 318,
+      "id": "p190"
+    },
+    {
+      "text": "bahwa atas perbuatan terdakwa bersama teman temannya tersebut saksi h nandang abdulatif sebagai pemilik toko mas barokah mengalami kerugian sebesar rp 2 000 000 000 dua milyar rupiah",
+      "line": 191,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 182,
+      "id": "p191"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta dan alasan tersebut diatas maka unsur ke dua ad b mengambil sesuatu barang benda telah pula terpenuhi",
+      "line": 192,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 135,
+      "id": "p192_1"
+    },
+    {
+      "text": "ad c yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 192,
+      "section": "fakta_hukum",
+      "column_start": 136,
+      "column_end": 191,
+      "id": "p192_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan sebagaimana tersebut diatas ternyata barang barang berupa emas berbagai bentuk yang tersimpan dalam etalase toko dan uang dalam brankas seluruhnya atau sebagian bukan kepunyaan terdakwa dan teman temannya tetapi barang barang tersebut emas dan uang adalah milik saksi h nandang abdul latip pemilik toko mas barokah dan berdasarkan keterangan saksi saksi h nandang abdul latip jumlah emas seluruhnya adalah kurang lebih sekitar 8 5 delapan koma lima kg sehinggga jumlah kerugian seluruhnya emas dan uang dalam brankas kurang lebih sekitar rp 2 000 000 000 dua milyar rupiah",
+      "line": 193,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 641,
+      "id": "p193"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta dan alasan tersebut diatas maka unsur ke tiga ad c yang seluruhnya atau sebagian kepunyaan orang lain telah pula terpenuhi",
+      "line": 194,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 156,
+      "id": "p194_1"
+    },
+    {
+      "text": "ad d dengan maksud untuk memiliki secara melawan hukum bahwa fakta fakta yang",
+      "line": 194,
+      "section": "fakta_hukum",
+      "column_start": 157,
+      "column_end": 234,
+      "id": "p194_2"
+    },
+    {
+      "text": "menimbang berdasarkan terungkap dipersidangan ternyata kesengajaan dan maksud terdakwa serta teman teman temannya yaitu saksi kiswanto alias wawan alias dodi sdr wawan alias deni dan sdr endu yang telah mengambil barang berupa emas bebagai bentuk dalam etelase dan uang dalam tersebut dilakukan dengan cara pembagian tugas dengan cara cara sebagaimana tersebut diatas dimana terdakwa dan teman temannya tersebut sudah mengetahui dan menyadari kalau mengambil dan memiliki barang tersebut yang dilakukan dengan cara yang demikian seperti yang telah terdakwa dan teman temannya lakukan adalah bertentangan dengan hukum akan tetapi terdakwa dan teman temannya tetap saja melaksanakan melakukan perbuatan tersebut",
+      "line": 195,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 709,
+      "id": "p195"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta dan alasan tersebut diatas maka unsur ke empat ad d dengan maksud untuk memliki secara melawan hukum telah pula terpenuhi oleh perbuatan terdakwa tersebut",
+      "line": 196,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 188,
+      "id": "p196_1"
+    },
+    {
+      "text": "ad e yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan",
+      "line": 196,
+      "section": "fakta_hukum",
+      "column_start": 189,
+      "column_end": 270,
+      "id": "p196_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta tersebut diatas ternyata perbuatan terdakwa dan teman temannya tersebut yaitu saksi kiswanto alias wawan alias dodi sdr wawan alias deni dan sdr endu untuk dapat mengambil barang barang berupa emas berbagai bentuk dalam etalase dan uang dalam brankas tersebut dilakukan dengan diawali disertai dan diikuti ancaman kekerasan dengan cara sebagai berikut",
+      "line": 197,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 391,
+      "id": "p197"
+    },
+    {
+      "text": "bahwa saksi kiswanto alias wawan alias dodi dan wawan alias deni tiba pertama di toko mas barokah dan langsung mereka menodongkan senjata api kepada saksi yadi supriadi dan saksi rima rosidah karyawan toko mas barokah selanjutnya datang mas barokah selanjutnya membuka etalase toko yang berisi emas berbagai bentuk dan memasukan emas emas tersebut ke dalam tas yang sudah dipersiapkan dibawa serta memasukkan sebagaian emas emas yang diambilnya tersebut ke dalam saku celananya terdakwa",
+      "line": 198,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 486,
+      "id": "p198"
+    },
+    {
+      "text": "bahwa perbuatan terdakwa juga diikuti oleh saksi kiswanto alias wawan alias dodi dan wawan alias deni dengan membuka brankas dan mengambil uang di dalam brankas tersebut",
+      "line": 199,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 169,
+      "id": "p199"
+    },
+    {
+      "text": "bahwa setelah menguras emas dalam etalase dan uang dalam brankas lalu terdakwa bersama temannya sebelum keluar dari toko mas tersebut telah menembakkan senjata api ke udara dan menembak ban mobil yang sedang parkir di depan toko mas barokah kemudian teman temannya tersebut lalu pergi menuju terdakwa bersama dermaga curug gunung saguling",
+      "line": 200,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 338,
+      "id": "p200"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta dan alasan tersebut diatas maka unsur ke lima ad e yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan telah pula terpenuhi",
+      "line": 201,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 182,
+      "id": "p201_1"
+    },
+    {
+      "text": "ad f dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 201,
+      "section": "fakta_hukum",
+      "column_start": 183,
+      "column_end": 240,
+      "id": "p201_2"
+    },
+    {
+      "text": "menimbang bahwa untuk pembuktian pencurian yang dilakukan secara bersekutu oleh dua orang atau lebih adalah cukup bahwa perbuatan itu telah dilakukan dan mereka secara langsung turut serta melakukannya tidak perlu ternyata berapa bagian yang dilakukan oleh mereka terdakwa masing masing sebagaimana halnya dalam perkara ini hr 1 desember 1902 bahwa fakta fakta yang",
+      "line": 202,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 365,
+      "id": "p202"
+    },
+    {
+      "text": "menimbang berdasarkan terungkap dipersidangan ternyata perbuatan perampokan toko mas barokah tersebut dilakukan oleh terdakwa tidak sendirian melainkan dilakukan bersama teman temannya yaitu saksi kiswanto alias wawan alias dodi sdr wawan alias deni dan sdr endu dengan pembagian tugas yang telah dibicarakan sebelumnya dan masing masing menjalankan tugas sesuai dengan yang direncanakan sebagaimana tersebut diatas",
+      "line": 203,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 415,
+      "id": "p203"
+    },
+    {
+      "text": "menimbang bahwa oleh karena diantara mereka terdakwa dan teman temannya yaitu kiswanto alias wawan alias dodi sdr wawan alias deni dan sdr endu telah ada kesepakatan untuk melakukan perbuatan tersebut sebagaimana yang dikehendaki oleh mereka maka disini telah terjadi pers kekuatan dan adanya kerja sama diantara mereka terdakwa dan teman temannya tersebut diatas",
+      "line": 204,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 363,
+      "id": "p204"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta dan alasan tersebut diatas maka unsur ke enam ad f dilakukan oleh dua orang atau lebih dengan bersekutu telah pula terpenuhi",
+      "line": 205,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 158,
+      "id": "p205"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum tersebut diatas selanjutnya majelis hakim akan mempertimbangkan apakah terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 172,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c172"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal melakukan suatu tindak pidana sebagaimana diatur dan diancam dalam pasal 365 ayat 2 ke 2 kuhp yang mempunyai unsur unsur sebagai berikut a barang siapa b mengambil sesuatu barang benda c yang seluruhnya atau sebagian kepunyaan orang lain d dengan maksud untuk memiliki secara melawan hukum e yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan f dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 173,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 504,
+      "id": "c173"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 174,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c174"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat 2 ke 2 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 173,
+        "start_column": 0,
+        "end_line": 205,
+        "end_column": 158
+      },
+      "passage_ids": [
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178_1",
+        "p178_2",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192_1",
+        "p192_2",
+        "p193",
+        "p194_1",
+        "p194_2",
+        "p195",
+        "p196_1",
+        "p196_2",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201_1",
+        "p201_2",
+        "p202",
+        "p203",
+        "p204",
+        "p205"
+      ],
+      "context_ids": [
+        "c173",
+        "c174"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad a barang siapa",
+          "source_span": {
+            "start_line": 174,
+            "start_column": 93,
+            "end_line": 178,
+            "end_column": 114
+          },
+          "passage_ids": [
+            "p174",
+            "p175",
+            "p176",
+            "p177",
+            "p178_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad b mengambil sesuatu barang/benda",
+          "source_span": {
+            "start_line": 178,
+            "start_column": 114,
+            "end_line": 192,
+            "end_column": 136
+          },
+          "passage_ids": [
+            "p178_2",
+            "p179",
+            "p180",
+            "p181",
+            "p182",
+            "p183",
+            "p184",
+            "p185",
+            "p186",
+            "p187",
+            "p188",
+            "p189",
+            "p190",
+            "p191",
+            "p192_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad c yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 192,
+            "start_column": 136,
+            "end_line": 194,
+            "end_column": 157
+          },
+          "passage_ids": [
+            "p192_2",
+            "p193",
+            "p194_1"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad d dengan maksud untuk memiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 194,
+            "start_column": 157,
+            "end_line": 196,
+            "end_column": 189
+          },
+          "passage_ids": [
+            "p194_2",
+            "p195",
+            "p196_1"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad e yang didahului, disertai, atau diikuti dengan kekerasan atau ancaman kekerasan",
+          "source_span": {
+            "start_line": 196,
+            "start_column": 189,
+            "end_line": 201,
+            "end_column": 183
+          },
+          "passage_ids": [
+            "p196_2",
+            "p197",
+            "p198",
+            "p199",
+            "p200",
+            "p201_1"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad f dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 201,
+            "start_column": 183,
+            "end_line": 205,
+            "end_column": 158
+          },
+          "passage_ids": [
+            "p201_2",
+            "p202",
+            "p203",
+            "p204",
+            "p205"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 172,
+    "end_line": 205,
+    "source_span": {
+      "start_line": 172,
+      "start_column": 0,
+      "end_line": 205,
+      "end_column": 158
+    },
+    "notes": [
+      "Source text around the inline Ad headings contains transcription/word-order damage; spans preserve it verbatim."
+    ]
+  }
+}

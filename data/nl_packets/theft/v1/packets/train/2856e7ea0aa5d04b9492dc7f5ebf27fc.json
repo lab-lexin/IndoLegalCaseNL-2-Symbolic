@@ -1,0 +1,380 @@
+{
+  "packet_id": "2856e7ea0aa5d04b9492dc7f5ebf27fc",
+  "case_id": "2856e7ea0aa5d04b9492dc7f5ebf27fc",
+  "case_label": "2856e7ea0aa5d04b9492dc7f5ebf27fc.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/2856e7ea0aa5d04b9492dc7f5ebf27fc.xml",
+    "sha256": "34cc845938109d4cf63c7ccd9de179954730c417f50e2d4605db5997d2156b76",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 156,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p156"
+    },
+    {
+      "text": "menimbang bahwa unsur barang siapa mengandung pengertian orang atau manusia sebagai subyek hukum penyandang hak dan kewajiban yang didakwa oleh penuntut umum sebagai pelaku tindak pidana yang dalam hal ini adalah para terdakwa aditya ryanto bin eka riyanto dan eka bagus saputro bin ilham dimuka persidangan identitasnya telah dicocokkan dengan identitas sebagaimana dalam surat dakwaan penuntut umum ternyata adanya kecocokan sehingga dalam perkara ini tidak terdapat kesalahan orang error in persona yang diajukan ke muka persidangan",
+      "line": 157,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 535,
+      "id": "p157"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas hakim berkeyakinan unsur barang siapa ini telah terpenuhi",
+      "line": 158,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 114,
+      "id": "p158"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang yang sebagian atau seluruhnya milik orang lain untuk dimiliki secara melawan hukum",
+      "line": 159,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 118,
+      "id": "p159"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi saksi dan keterangan para terdakwa serta adanya barang bukti yang diajukan di persidangan diperoleh fakta hukum b ahwa pada hari minggu tanggal 31 juli 2016 sekitar jam 13 30 wib paraterdakwa di depan smkn 1 purwodadi jl diponegoro kelurahan danyang kecamatan danyang kabupaten grobogan telah mengambil dompet milik nsaksi juwanti yang diletakkan di atas kardus belanjaan di jok depan sepeda motornya",
+      "line": 160,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 438,
+      "id": "p160"
+    },
+    {
+      "text": "menimbang bahwa awalnya terdakwa yang kehabisan uang saku dalam perjalanan dari jakarta ke malang sempat beristirahat di pom bensin di semarang kemudian melanjutkan perjalanan melalui purwodadi ketika sampai di depan smkn 1 purwodadi para terdakwa melihat seorang ibu berboncengan dengan 2 dua anaknya yang masih kecil dan melihat dompet yang ada di atas kardus belanjaan",
+      "line": 161,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 371,
+      "id": "p161"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa berniat mengambil dompet tersebut dan mempercepat kendaraannya hingga bersebelahan dengan saksi juwanti selanjutnya terdakwa eka bagus saputro yang berada di belakang dengan menggunakan tangan kiri langsung mengambil dompet tersebut dan terdakwa aditya ryanto langsung tancap gas menuju ke arah solo pada saat bersamaan saksi juwanti kaget dan spontan berteriak jambret jambret setelah tahu dompetnya diambil para terdakwa",
+      "line": 162,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 452,
+      "id": "p162"
+    },
+    {
+      "text": "menimbang bahwa warga yang mendengar teriakan saksi juwanti lansung ikut mengejar dan ketika sampai di dekat tugu perbatasan kota purwodadi secara tiba tiba ban sepeda motor yang dinaiki ara terdakwa bocor dan kempes sehingga mereka berhenti saat hendak melarikan diri mereka dapat ditangkap warga dan diserahkan ke polsek purwodadi beserta barang buktinya yaitu",
+      "line": 163,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 362,
+      "id": "p163"
+    },
+    {
+      "text": "1 satu unit sepeda motor merek suzuki sky drive warna biru putih no pol b 3684 _unk_ noka _unk_ nosin _unk_ an wishnu nugroho btt asrma yonkav 9 bu rt 02 rw 03 kel pondok jagung kec serpong utara kota tangerang selatan berikut stnk dan kunci kontaknya yang diakui sebagai milik terdakwa eka bagus saputro",
+      "line": 164,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 304,
+      "id": "p164"
+    },
+    {
+      "text": "1 satu buah dompet warna ping yang berisi",
+      "line": 165,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 41,
+      "id": "p165"
+    },
+    {
+      "text": "1 satu lembar stnk sepeda motro honda supra 125 no pol b 6048 _unk_ an ratna alamat jl talas iii rt 02 rw 02 pondok cabe ilir kec pamulang kota tangerang selatan",
+      "line": 166,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 161,
+      "id": "p166"
+    },
+    {
+      "text": "1 satu lembar stnk sepeda motor yamaha mio soul no pol k 6833 dj an juwanti alamat dsn tunggak i rt 10 rw 02 ds tunggak kec toroh kab grobogan",
+      "line": 167,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 142,
+      "id": "p167"
+    },
+    {
+      "text": "1 satu buah sim c an juwanti alamat dsn tunggak i rt 10 rw 02 ds",
+      "line": 168,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 64,
+      "id": "p168"
+    },
+    {
+      "text": "tunggak kec toroh kab grobogan",
+      "line": 169,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 30,
+      "id": "p169"
+    },
+    {
+      "text": "1 satu buah ktp an juwanti alamat dsn tunggak i rt 10 rw 02 ds tunggak kec toroh kab grobogan 1 satu buah atm bri",
+      "line": 170,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 113,
+      "id": "p170"
+    },
+    {
+      "text": "1 satu buah handphone merk nokia tipe rm 713 warna hitam kombinasi biru",
+      "line": 171,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 71,
+      "id": "p171"
+    },
+    {
+      "text": "uang tunai sebesar rp 123 000 seratus dua puluh tiga ribu rupiah",
+      "line": 172,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 64,
+      "id": "p172"
+    },
+    {
+      "text": "yang diakui sebagai milik saksi juwanti",
+      "line": 173,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 39,
+      "id": "p173"
+    },
+    {
+      "text": "menimbang bahwa akibat perbuatan para terdakwa saksi juwanti mengalami kerugian sekitar rp 4 000 000 00 empat juta rupiah",
+      "line": 174,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 121,
+      "id": "p174"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut maka unsur kedua inipun telah terpenuhi",
+      "line": 175,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 89,
+      "id": "p175"
+    },
+    {
+      "text": "ad 3 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 176,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p176"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi saksi dan keterangan terdakwa diperoleh fakta hukum bahwa perbuatan para terdakwa tersebut telah diniati dan disepati bersama dengan tujuan untuk menambah uang saku dalam perjalanan dari semarang sampai ke malang sehingga begitu ada kesempatan dan ada korban yang akan dijadikan sasaran tanpa berpikir dua kali lagi para terdakwa langsung melakukan niatnya",
+      "line": 177,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 394,
+      "id": "p177"
+    },
+    {
+      "text": "menimbang bahwa terdakwa aditya ryanto bertugas untuk mengendarai sepeda motor sedangkan terdakwa eka bagus saputra yang bertugas mengambil dompet saksi juwanti yang berada di atas kardus belanjaan di jok depan setelah berhasil mengambil dompet tersebut keduanya langsung tancap gas ke arah solo",
+      "line": 178,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 295,
+      "id": "p178"
+    },
+    {
+      "text": "tetapi niat keduanya untuk sampai ke malang tidak terwujud karena ban sepeda motor yang dinaiki keduanya bocor sehingga akhirnya para terdakwa berhasil ditangkap dan diserahkan ke polsek purwodadi",
+      "line": 179,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 196,
+      "id": "p179"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ketiga telah terpenuhi",
+      "line": 180,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p180"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tentang perbuatan para terdakwa sebagaimana dikemukakan diatas dari keterangan saksi saksi dan keterangan para terdakwa dimuka persidangan para terdakwa dapat dipersalahkan melakukan tindak pidana sebagaimana dikemukakan oleh penuntut umum dalam surat dakwaannya",
+      "line": 151,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 355,
+      "id": "c151"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa diajukan ke muka persidangan telah didakwa oleh penuntut umum dengan dakwaan tunggal maka akan langsung dipertimbangkan dakwaan tersebut yaitu melanggar pasal 363 ayat 1 ke 4 kuhp yang unsur unsurnya",
+      "line": 152,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 229,
+      "id": "c152"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 153,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c153"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang sebagian atau seluruhnya milik orang lain untuk dimiliki secara melawan hukum",
+      "line": 154,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 109,
+      "id": "c154"
+    },
+    {
+      "text": "3 yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 155,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "c155"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 363 ayat 1 ke 4 kuhp"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 152,
+        "start_column": 0,
+        "end_line": 180,
+        "end_column": 60
+      },
+      "passage_ids": [
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180"
+      ],
+      "context_ids": [
+        "c152",
+        "c153",
+        "c154",
+        "c155"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 156,
+            "start_column": 0,
+            "end_line": 158,
+            "end_column": 114
+          },
+          "passage_ids": [
+            "p156",
+            "p157",
+            "p158"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu barang yang sebagian atau seluruhnya milik orang lain untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 159,
+            "start_column": 0,
+            "end_line": 175,
+            "end_column": 89
+          },
+          "passage_ids": [
+            "p159",
+            "p160",
+            "p161",
+            "p162",
+            "p163",
+            "p164",
+            "p165",
+            "p166",
+            "p167",
+            "p168",
+            "p169",
+            "p170",
+            "p171",
+            "p172",
+            "p173",
+            "p174",
+            "p175"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 176,
+            "start_column": 0,
+            "end_line": 180,
+            "end_column": 60
+          },
+          "passage_ids": [
+            "p176",
+            "p177",
+            "p178",
+            "p179",
+            "p180"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 151,
+    "end_line": 180,
+    "source_span": {
+      "start_line": 151,
+      "start_column": 0,
+      "end_line": 180,
+      "end_column": 60
+    },
+    "notes": [
+      "Ad 2 contains malformed spacing and spellings; source text is preserved."
+    ]
+  }
+}

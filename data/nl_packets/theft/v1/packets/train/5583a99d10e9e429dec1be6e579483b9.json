@@ -1,0 +1,963 @@
+{
+  "packet_id": "5583a99d10e9e429dec1be6e579483b9",
+  "case_id": "5583a99d10e9e429dec1be6e579483b9",
+  "case_label": "5583a99d10e9e429dec1be6e579483b9.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/5583a99d10e9e429dec1be6e579483b9.xml",
+    "sha256": "a2314e672064b89895816a14343ff9dd612f0e619838d5753775cd923c4b5805",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 259,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p259"
+    },
+    {
+      "text": "menimbang bahwa perumusan unsur barangsiapa hij dalam kuhp menunjuk pada subyek hukum sebagai pelaku atau dader daripada suatu delik yaitu setiap orang yang dipandang mampu untuk mempertanggungjawabkan perbuatannya menurut hukum yang padanya tidak terdapat adanya alasan pemaaf maupun alasan pembenar",
+      "line": 260,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 300,
+      "id": "p260"
+    },
+    {
+      "text": "menimbang bahwa yang diajukan sebagai pelaku dipersidangan dalam perkara a quo adalah terdakwa bernama arif hartoyo alias arif bin amad tolib dengan segala identitasnya saat penuntut umum membacakan surat dakwaan yang antara lain menyebutkan identitas terdakwa ia terdakwa tidak berkeberatan atas identitas tersebut sehingga memang terdakwa tersebutlah yang dimaksud oleh penuntut umum yang didakwa sebagai pelaku tindak pidana dalam perkara ini",
+      "line": 261,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 445,
+      "id": "p261"
+    },
+    {
+      "text": "menimbang bahwa namun demikian walaupun unsur ini telah terbukti dan terpenuhi tidaklah secara mutatis mutandis dapat dinyatakan bahwa terdakwa telah terbukti sebagai pelaku atas pasal dakwaan yang diajukan terhadapnya",
+      "line": 262,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "p262"
+    },
+    {
+      "text": "unsur ini semata mata hanyalah menunjukkan bahwa dalam perkara a quo tidak terjadi kekeliruan orang yang didakwa sebagai terdakwa error in persona",
+      "line": 263,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "p263"
+    },
+    {
+      "text": "sehingga oleh karenanya untuk membuktikan apakah terdakwa adalah benar sebagai pelaku yang secara yuridis terbukti melakukan tindak pidana maka tentunya akan ditentukan lebih lanjut dalam pembuktian unsur unsur dibawah ini",
+      "line": 264,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 222,
+      "id": "p264"
+    },
+    {
+      "text": "menimbang bahwa oleh karena identitas terdakwa sebagaimana dalam surat dakwaan telah dibenarkan oleh terdakwa sendiri dan sudah sesuai dengan identitas pelaku tindak pidana yang didakwakan oleh penuntut umum dalam perkara ini maka majelis berpendapat bahwa unsur barang siapa ini telah terpenuhi",
+      "line": 265,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 295,
+      "id": "p265"
+    },
+    {
+      "text": "ad 2 sengaja memberi kesempatan sarana atau keterangan untuk melakukan kejahatan",
+      "line": 266,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 80,
+      "id": "p266"
+    },
+    {
+      "text": "menimbang bahwa menurut doktrin dijelaskan bahwa pelaku tindak pidana dapat digolongkan beberapa peserta sebagaimana dikemukakan oleh prof dr wirjono prodjodikoro s h yang menyebutkan ada lima golongan peserta tindak pidana yaitu",
+      "line": 267,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 229,
+      "id": "p267"
+    },
+    {
+      "text": "1 yang melakukan perbuatan plegen dader 2 yang menyuruh melakukan perbuatan doen plegen middelijke dader 3 yang turut melakukan perbuatan medeplegen mededader 4 yang membujuk supaya perbuatan dilakukan uitlokken uitlokker 5 yang membantu perbuatan medeplichtig zijn medeplichtige",
+      "line": 268,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 279,
+      "id": "p268"
+    },
+    {
+      "text": "menimbang bahwa mengenai penyertaan ini dijelaskan oleh s r sianturi s h dalam bukunya yang berjudul asas asas hukum pidana di indonesia dan penerapannya hal",
+      "line": 269,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 157,
+      "id": "p269"
+    },
+    {
+      "text": "363 sianturi mengatakan bahwa pemberian kesempatan sarana atau keterangan adalah cara untuk menggerakkan seseorang jelas kiranya bahwa jika ada pembantu tentu ada yang dibantu yaitu yang disebut sebagai pelaku utama atau petindak hubungan antara pembantu dengan petindak atau pelaku utama adalah pembantuan pembantuan ditentukan bersamaan dengan terjadinya kejahatan pasal 56 ke 1 kuhp atau mendahului terjadinya kejahatan pasal 56 ke 2 kuhp",
+      "line": 270,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 441,
+      "id": "p270"
+    },
+    {
+      "text": "selain itu sianturi membedakan antara pembantuan aktif dan pembantuan pasif",
+      "line": 271,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 75,
+      "id": "p271"
+    },
+    {
+      "text": "1 pembantuan aktif active medeplichtigheid adalah benar benar terjadi suatu gerakan untuk melakukan suatu tindakan bantuan",
+      "line": 272,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 122,
+      "id": "p272"
+    },
+    {
+      "text": "2 pembantuan pasif passive medeplichtigheid adalah tidak melakukan suatu gerakan tindakan namun dengan kep sifatnya itu ia telah dengan segaja memberi bantuan",
+      "line": 273,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 158,
+      "id": "p273"
+    },
+    {
+      "text": "dicontohkan oleh sianturi dalam kasus yakni si x melakukan pembantuan bersamaan dengan terjadinya kejahatan maka dalam hal ini pasal yang tepat dikenakan terhadapnya adalah pasal 56 ke 1 kuhp kami berasumsi bahwa x hanya meminjamkan mobilnya tanpa turut mengemudikan mobil tersebut sehingga dalam hal ini pembantuan yang dilakukan x berupa pembantuan pasif yakni hanya meminjamkan mobilnya untuk melakukan suatu kejahatan",
+      "line": 274,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 421,
+      "id": "p274"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan diketahui bahwa pada hari rabu tanggal 20 april 2016 sekira jam 07 00 wib terdakwa menyerahkan 1 satu unit mobil toyota inova nopol b 1840 diajukan secara terpisah yang sebelumnya menyuruh terdakwa untuk mencarikan mobil sewaan selanjutnya saksi jagat abilowo alias abi mengajak terdakwa untuk menemui teman temannya diantaranya sdr agus ponco alias agus parlan sdr john sdr begeng sdr hartono alias maste serta sdr solihin alias bantat masing masing belum tertangkap yang kemudian saksi jagat abilowo alias abi bersama sdr agus ponco alias agus parlan sdr john sdr begeng sdr hartono alias maste serta sdr solihin alias bantat tersebut ber nana untuk melakukan pencurian dengan kekerasan pada kantor bank rakyat indonesia bri unit tugu cabang jatibarang yang berada di desa tugu kecamatan lelea kabupaten indramayu dengan sasaran brangkas uang milik bank bri unit tugu dan bank bri unit sliyeg kab indramayu",
+      "line": 275,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 977,
+      "id": "p275"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum tersebut diatas maka dapat disimpulkan bahwa terdakwa telah terbukti melakukan suatu perbuatan yang dapat dikategorikan sebagai pihak yang membantu untuk adanya perbuatan perampokan bank dengan demikian unsur ini telah terpenuhi",
+      "line": 276,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 261,
+      "id": "p276"
+    },
+    {
+      "text": "ad 3 mengambil barang sesuatu",
+      "line": 277,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 29,
+      "id": "p277"
+    },
+    {
+      "text": "menimbang bahwa sebelum pembahasan lebih lanjut terlebih dahulu majelis akan memaparkan beberapa pengertian yang nantinya dijadikan pedoman dalam mempertimbangkan unsur ini apa yang dimaksud dengan mengambil dalam rangka penerapan pasal ini ialah memindahkan penguasaan nyata terhadap suatu barang ke dalam penguasaan nyata sendiri dari penguasaan nyata orang lain selanjutnya yang dimaksud dengan barang sesuatu pada delik ini pada dasarnya adalah setiap benda bergerak yang mempunyai nilai ekonomik s r sianturi sh tindak pidana di kuhp berikut uraiannya alumni ahaem petehaem 1983 hal 591 593",
+      "line": 278,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 595,
+      "id": "p278"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya menurut sianturi dalam buku tindak pidana di kuhp berikut uraiannya dalam halaman 591 593 mengemukakan bahwa yang dimaksud dengan barang sesuatu pada delik ini pada dasarnya adalah setiap benda bergerak yang mempunyai nilai ekonomik",
+      "line": 279,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 260,
+      "id": "p279"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan diketahui bahwa",
+      "line": 280,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 84,
+      "id": "p280"
+    },
+    {
+      "text": "1 bahwa pada hari jumat tanggal 22 april 2016 sekira jam 03 00 wib bertempat di kantor bank rakyat indonesia bri unit tugu cabang jatibarang yang berada di desa tugu kecamatan lelea kabupaten indramayu terdakwamemberi telah memberi sarana berupa menyerahkan mobil toyota inova warna abu abu metalik nopol b 1840 fve yang terdakwa rental dari saksi subagio dan diserahkan kepada saksi jagat abilowo kemudian ketika di bank bri unit tugu tersebut dengan posisi terdakwa duduk dijok paling belakang bersama dengan saksi jagat duduk dijok tengah dan 1 orang lagi yakni sdr hartono alias ate menunggu didalam mobil yang berhenti didepan bank bri unit tugu lalu 4 orang lainnya yakni sdr agus ponco sdr begeng sdr jon dan sdr solihin alias bantat keluar dari mobil dan masuk kedalam bank bri unit tugu sambil membawa peralatan berupa linggis dan gergaji yang disimpan didalam karung dan terdakwa sempat melihat ujung linggis tersebut men ong gol keluar dari karung tidak lama kemudian 4 orang tersebut datang lagi sambil mengatakan gak bisa kemakan ga bisa kemakan yang mana terdakwa mengerti arti dari perkataan tersebut yakni brangkas yang berisi uang yang ada didalam bank bri unit tugu tersebut tidak bisa diambil kemudian sdr agus farlan alias agus ponco mengatakan kepada kepada sdr ate untuk mengurus sdr dan hp yang diambil dari dalam bri unit tugu tersebut hingga semuanya pergi sambil mencari sasaran bank bri lainnya",
+      "line": 281,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1421,
+      "id": "p281"
+    },
+    {
+      "text": "2 bahwa keesokan harinya sekitar pukul 16 00 wib terdakwa meminta pulang ketika berada didaerah losari cirebon karena ada telepon dari bos terdakwa untuk membawa orang hingga terdakwa diberi uang rp 200 000 untuk ongkos pulang oleh saksi jagat selanjutnya terdakwa pun pulang namun terdakwa tidak melaporkan kepada pihak yang berwajib bahwa teman teman terdakwa tersebut hendak merampok melainkan terdakwa tetap pulang dengan menyerahkan mobil yang terdakwa rental tersebut untuk dijadikan sebagai sarana kejahatan selanjutnya saksi jagat dan teman temannya yang lain pergi menuju bank bri unit sliyeg dan sampai sekitar pukul 03 00 wib selanjutnya sesuai dengan formasi yang sama ketika masuk ke bank bri unit tugu yakni saksi jagat dan sdr hartono alias ate menunggu didalam mobil sedangkan 4 orang lainnya yakni sdr agus ponco sdr begeng sdr jon dan sdr solihin alias bantat turun dari mobil dengan membawa peralatan berupa gergaji dan linggis lalu masuk kedalam bank bri unit sliyeg dengan menyekap security bri lalu mengangkut brangkas dari dalam bank bri unit sliyeg tersebut kedalam jok belakang mobil toyota inova yang dirental oleh terdakwa tersebut selanjutnya brangkas tersebut dibawa kerumah sdr solihin alias bantat didaerah srengseng krangkeng dan dibuka ternyata brangkas tersebut berisi uang sebanyak rp 1 163 469 000 selanjutnya brangkas tersebut dibuang didaerah krangkeng dan dibagi uanghasil kejahatannya yakni saksi jagat mendapatkan bagian sebesar rp 120 000 000 sedangkan terdakwa mendapatkan bagian rp 10 000 000",
+      "line": 282,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1536,
+      "id": "p282"
+    },
+    {
+      "text": "3 bahwa terdakwa bersama sama dengan saksi jagat abilowo dan teman temannya tersebut dalam mengambil barang berupa brangkas yang berisi uang sebanyak rp 1 163 469 000 milik bank bri unit sliyeg akibatnya bank bri unit sliyeg mengalami kerugian sebesar rp 1 163 469 000",
+      "line": 283,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 268,
+      "id": "p283"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum tersebut di atas majelis hakim dapat mengambil kesimpulan bahwa terdakwa bersama sama dengan saksi jagat abilowo dan teman temannya tersebut telah mengambil barang berupa brangkas yang berisi uang sebanyak rp 1 163 469 000 milik bank bri unit sliyeg",
+      "line": 284,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 295,
+      "id": "p284"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum tersebut maka dapat disimpulkan bahwa telah terbukti adanya perbuatan mengambil barang barang tersebut diatas dengan demikian unsur mengambil barang sesuatu telah terpenuhi",
+      "line": 285,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 205,
+      "id": "p285"
+    },
+    {
+      "text": "ad 4 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 286,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "p286"
+    },
+    {
+      "text": "menimbang bahwa berkaitan dengan benda yang diambil oleh pelaku tindak pidana tidak perlu seluruhnya milik orang lain cukup sebagian saja sudah masuk dalam pengertian unsur ini jadi benda yang dapat menjadi obyek pencurian haruslah benda benda yang ada pemiliknya sehingga benda benda yang tidak ada pemiliknya tidak dapat menjadi obyek pencurian benda yang tidak ada pemiliknya dibedakan menjadi 2 yaitu",
+      "line": 287,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 404,
+      "id": "p287"
+    },
+    {
+      "text": "1 benda yang sejak semula tidak ada pemiliknya res nullius seperti batu di sungai buah buahan dihutan 2 benda yang semula da pemiliknya kemudian kepemilikannya dilepaskan res derelictae sebagai contoh sepatu bekas yang sudah dibuang ditempat sampah",
+      "line": 288,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 248,
+      "id": "p288"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya berdasarkan fakta yang terungkap dipersidangan diketahui bahwa barang berupa 1 satu unit dvr cctv tersebut adalah milik inventaris kantor bank bri unit tugu dan 1 satu unit handphone merk evercross tersebut adalah milik saksi sunanto serta brangkas yang berisi uang sebesar rp 1 163 469 000 milik bank bri unit sliyeg tersebut yang diambil oleh teman teman terdakwa bukan milik terdakwa ataupun teman temannya",
+      "line": 289,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 437,
+      "id": "p289"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum tersebut maka dapat disimpulkan bahwa barang barang yang diambil tersebut bukan milik terdakwa dan teman temannya sehingga dengan demikian unsur yang seluruhnya atau sebagian kepunyaan orang lain telah terpenuhi",
+      "line": 290,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 251,
+      "id": "p290"
+    },
+    {
+      "text": "ad 5 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 291,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p291"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan istilah dengan maksud met het oogmerk tidak selalu merupakan istilah lain dari kata kata sengaja tetapi bagaimanapun ada kaitannya seseorang yang bermaksud untuk melakukan sesuatu tidak ayal lagi bahwa sesungguhnya iapun mempunyai kehendak untuk melakukan sesuatu itu mempunyai kehendak berarti ada kesengajaan di pasal 362 kuhp pencantuman dengan maksud itu tidak berarti yang dimaksudkan itu harus sudah terwujud sepenuhnya",
+      "line": 292,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 462,
+      "id": "p292"
+    },
+    {
+      "text": "menimbang bahwa sedangkan yang dimaksud dengan memiliki secara melawan hukum ialah melakukan perbuatan apa saja terhadap barang itu seperti halnya seorang pemilik apakah itu akan dijual diubah bentuknya diberikan sebagai hadiah kepada orang lain semata mata tergantung pada kemauannya tanpa sepengetahuan izin dari pemiliknya s r sianturi sh tindak pidana di kuhp berikut uraiannya alumni ahaem petehaem 1983 hal 591 597",
+      "line": 293,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 420,
+      "id": "p293"
+    },
+    {
+      "text": "menimbang bahwa sedangkan yang dimaksud dengan menguasai benda tersebut secara melawan hukum ialah penguasaan secara sepihak oleh pemegang sebuah benda seolah olah ia adalah pemiliknya bertentangan dengan hak yang membuat benda tersebut berada padanya drs p a f lamintang sh delik delik khusus kejahatan kejahatan terhadap kekayaan negara sinar baru bandung 1989 hal 24",
+      "line": 294,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 369,
+      "id": "p294"
+    },
+    {
+      "text": "menimbang bahwa unsur melawan hukum dalam rumusan tindak pidana pencurian pasal 362 kuhp termasuk sifat melawan hukum khusus karena dicantumkan secara tegas dan eksplisit dalam perumusannya selain secara tegas unsur melawan hukum dalam pasal 362 kuhp memiliki makna yang berbeda dengan unsur melawan hukum pasal lainnya melawan hukum dalam rumusan tindak pidana pencurian pasal 362 berarti tiap perbuatan mengambil milik orang lain dengan maksud memiliki dilakukan dengan cara yang bertentangan dengan hukum dan didasarkan pada niat jahat bertentangan dengan hukum maksudnya bertentangan dengan undang undang dan hak subyektif orang lain",
+      "line": 295,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 637,
+      "id": "p295"
+    },
+    {
+      "text": "diaturnya unsur melawan hukum secara tegas dalam rumusan tindak pidana mempunyai arti penting untuk memberikan perlindungan atau jaminan tidak dipidananya orang yang berhak atau berwenang melakukan perbuatan perbuatan sebagaimana yang dirumuskan dalam undang undang selain itu ditambahkannya unsur melawan hukum dalam rumusan tindak pidana pencurian bertujuan untuk membatasi ruang lingkup rumusan agar tidak terlalu luas karena tidak semua perbuatan mengambil seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki merupakan perbuatan melawan hukum",
+      "line": 296,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 569,
+      "id": "p296"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan diketahui bahwa terdakwa memberi kesempatan atau sarana kepada saksi jagat abi limo sdr agus ponco alias agus parlan sdr hartono alias maste sdr john dan sdr begeng untuk mengambil barang berupa 1 satu unit dvr cctv milik inventaris kantor bank bri unit tugu serta mengambil 1 satu unit handphone merk evercross milik saksi sunanto dan brangkas yang berisi uang sebesar rp 1 163 469 000 milik bank bri unit sliyeg tersebut tanpa seijin dari pemiliknya tersebut maksud dipergunakan untuk kebutuhan terdakwa dan terdakwa tahu bahwa perbuatan tersebut adalah melanggar dan tidak dibenarkan menurut hukum",
+      "line": 297,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 669,
+      "id": "p297"
+    },
+    {
+      "text": "bahwa atas perbuatan terdakwa tersebut kemudian terdakwa mendapatkan bagian sebesar rp 10 000 000 sepuluh juta rupiah dari saksi jagat abilowo dan uang tersebut dipergunakan terdakwa untuk membayar rental mobil selama 11 hari sebesar rp 3 850 000 dan perbaiki mobil sebesar rp 2 500 000 serta membeli bensin sebesar rp 200 000 sedangkan sisanya sebesar rp 3 450 000 telah dipergunakan untuk kepentingan pribadi terdakwa",
+      "line": 298,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 419,
+      "id": "p298"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum tersebut maka dapat disimpulkan bahwa perbuatan untuk mengambil barang barang tersebut dilakukan dengan cara yang tidak sesuai aturan hukum yang sah dengan demikian unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 299,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 276,
+      "id": "p299"
+    },
+    {
+      "text": "ad 6 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 300,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 299,
+      "id": "p300"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan kekerasan menurut kamus umum bahasa indonesia w j s poerwadarminta berarti sifat atau hal yang keras kekuatan dan paksaan dalam bahasa inggris yang lebih lazim dipakai orang indonesia disebut violence istilah violence berasal dari dua kata bahasa latin vis yang berarti daya atau kekuatan dan ratus bentuk per faktur dari kata kerja ferry yang berarti telah membawa maka secara harafiah violence berarti membawa kekuatan daya dan paksaan",
+      "line": 301,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 474,
+      "id": "p301"
+    },
+    {
+      "text": "menimbang bahwa pengertian tindak pidana pencurian dengan kekerasan atau pemberatan _unk_ dirental diatur dalam pasal 363 dan 365 kuhp menurut p a f lam intan dan jisman samosir yang dimaksud dengan pencurian dengan kekerasan atau pemberatan adalah perbuatan pencurian yang mempunyai unsur unsur dari perbuatan pencurian di dalam bentuknya yang pokok dan karena ditambah dengan lain lain unsur sehingga ancaman hukumannya menjadi diperberat",
+      "line": 302,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 440,
+      "id": "p302"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan diketahui bahwa",
+      "line": 303,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 84,
+      "id": "p303"
+    },
+    {
+      "text": "bahwa terdakwa memberi kesempatan kepada sdr agus ponco alias agus parlan sdr hartono alias maste sdr john dan sdr begeng untuk mengambil barang berupa 1 satu unit dvr cctv milik inventaris kantor bank bri unit tugu serta mengambil 1 satu unit handphone merk evercross milik saksi sunanto serta brangkas yang berisi uang sebesar rp 1 163 469 000 milik bank bri unit sliyeg tersebut dengan cara sebagai berikut",
+      "line": 304,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 409,
+      "id": "p304"
+    },
+    {
+      "text": "bahwa pada hari jumat tanggal 23 april 2016 sekira jam 03 00 wib terdakwa dan teman temannya tiba di tempat sasaran tepatnya di depan kantor bank rakyat indonesia bri unit tugu cabang jatibarang yang berada di desa tugu kecamatan lelea kabupaten indramayu lalu sdr agus ponco alias agus parlan bersama sdr hartono alias maste keluar dari mobil sambil membawa karung yang berisikan alat alat kemudian disusul sdr john serta sdr begeng yang turun dari mobil dengan membawa golok sedangkan terdakwa bersama saksi jagat abilowo alias abi dan sdr solihin alias bantat berperan mengawasi situasi di dalam mobil selanjutnya sdr agus ponco alias agus parlan bersama sdr hartono alias maste sdr john dan sdr begeng berjalan mendekati kantor bank rakyat indonesia bri unit tugu cabang jatibarang dari arah samping kemudian sdr agus ponco alias agus parlan bersama sdr hartono alias maste sdr john dan sdr begeng mendobrak pintu samping sebelah kiri kantor bank bri tersebut dengan menggunakan alat alat yang telah dipersiapkan setelah pintu berhasil dibuka kemudian sdr agus ponco alias agus parlan bersama sdr hartono alias maste sdr john dan sdr begeng mendekati saksi abdurohim yang saat itu sedang tidur setelah saksi abdurohim terbangun kemudian salah seorang pelaku menodongkan senjata api ke kepala saksi abdurohim dari arah depan sambil mengancam udah kamu diam jangan bicara kalo gak nanti saya bunuh kemudian sdr agus ponco alias agus parlan bersama sdr hartono alias maste sdr john dan sdr begeng membawa saksi abdurohim ke ruangan pimpinan bank bri unit tugu kemudian menyuruh saksi abdurohim untuk tidur di lantai kemudian para pelaku mengikat kedua tangan dan kaki saksi abdurohim lalu menutup mulut dan mata saksi abdurohim dengan menggunakan kain taplak meja yang ada di ruangan tersebut kemudian sdr agus ponco alias agus parlan bersama sdr hartono alias maste sdr john dan sdr begeng mendekati brangkas uang yang ada di ruangan tersebut dan selanjutnya berusaha membongkar brangkas yang berisikan uang tersebut dengan menggunakan alat alat yang telah dipersiapkan namun karena alat yang dibawa kurang lengkap sehingga brangkas tersebut tidak berhasil dibuka yang kemudian sdr agus ponco alias agus parlan bersama sdr hartono alias maste sdr john dan sdr begeng mengambil 1 satu unit dvr cctv milik inventaris kantor bank bri unit tugu serta mengambil 1 satu unit handphone merk evercross milik saksi sunanto yang berada di ruangan pimpinan bank bri tersebut kemudian barang barang tersebut dimasukan ke dalam karung yang telah dipersiapkan dan kemudian dibawa",
+      "line": 305,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 2567,
+      "id": "p305"
+    },
+    {
+      "text": "bahwa di kantor bank bri unit sliyeg desa sliyeg lor kecamatan sliyeg kabupaten indramayu pada hari sabtu tanggal 23 april 2016 sekira jam 04 30 wib yang dilakukan dengan cara sdr agus ponco alias agus parlan mencongkel gembok pintu gerbang dengan menggunakan linggis kecil dan setelah pintu gerbang berhasil dibuka lalu sdr agus ponco alias agus parlan bersama sdr hartono alias maste sdr john serta sdr begeng masuk ke dalam kantor bank bri tersebut dengan cara merusak atau membongkar pintu belakang kemudian mengancam petugas jaga malam yang bernama supyani di kantor bri sliyeg dan mengikat kedua kaki dan kedua tangannya lalu para pelaku menuju ruangan tempat penyimpanan brangkas uang namun sekira 40 menit kemudian para pelaku kembali kepada saksi supyani dan menanyakan kunci depan mana dikarenakan saksi supyani merasa takut lalu saksi supyani menjawab kunci depan dan kunci lainnya masih tergantung di lemari ruangan belakang lalu para pelaku membekap mulut saksi supyani dengan menggunakan mukenah dan menutup kepala saksi supyani dengan menggunakan bantal lalu para pelaku meninggalkan saksi supyani untuk mengambil kunci dan menuju ruangan tempat penyimpanan brankas uang namun para pelaku kembali menemui petugas jaga malam dan menanyakan kunci brangkat tersebut setelah diberitahu letak kunci brangkas tersebut lalu para pelaku membekap mulut petugas jaga malam tersebut dengan menggunakan mukenah dan menutup kepalanya dengan menggunakan bantal lalu para pelaku mengambil kunci dan menuju ruang penyimpanan brangkas uang kas milik bank bri unit sliyeg lalu para pelaku yaitu sdr agus ponco alias agus parlan bersama sdr hartono alias maste sdr john serta sdr begeng mendekati pintu brankas penyimpanan uang kas kemudian merusak pintu brankas tersebut dan selanjutnya mendekati brankas uang yang ada di sebelah utara kemudian membongkar dudukan brankas dan kemudian mengambil brankas yang berisikan uang tersebut lalu membawanya keluar dari kantor bank bri unit sliyeg melalui samping sebelah kiri lalu sdr agus ponco alias agus parlan langsung naik ke dalam mobil dan memarkirkan mobil dengan kepala kearah jalan dengan tujuan agar mudah menaikkan brankas yang berisikan uang tersebut lalu brankas yang berisikan uang tersebut dinaikan ke dalam mobil dan selanjutnya saksi jagat abilowo alias abi bersama sdr agus ponco alias agus parlan sdr solihin alias bantat sdr hartono alias maste sdr john serta sdr begeng meninggalkan tempat tersebut menuju rumah sdr solihin alias bantat di wilayah srengseng kecamatan krangkeng kabupaten indramayu kemudian sekira jam 05 00 wib tiba di rumah yang dimaksud dan saksi jagat abilowo alias abi bersama sdr agus ponco alias agus parlan sdr solihin alias bantat sdr hartono alias maste sdr john serta sdr begeng membuka brankas uang milik bank bri unit sliyeg tersebut yang ternyata berisikan uang tunai sejumlah rp 1 163 469 000 satu milyar seratus enam puluh tiga juta empat ratus enam puluh sembilan ribu rupiah yang kemudian sdr agus ponco alias agus parlan memberikan bagian kepada saksi jagat abilowo alias abi sebesar rp 120 000 000 seratus dua puluh juta rupiah dan kemudian sdr agus ponco alias agus parlan memberikan lagi rp 10 000 000 sepuluh juta rupiah untuk diberikan kepada terdakwa",
+      "line": 306,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 3251,
+      "id": "p306"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum tersebut terbukti bahwa perbuatan yang dilakukan teman teman terdakwa untuk mengambil barang barang tersebut yang dilakukan di kedua bri tersebut diatas dilakukan dengan kekerasan yakni dengan mengikat tangan dan kaki dengan tali serta menyumpal mulut petugas pengamanan satpam dengan taplak meja atau kain mukena dengan demikian unsur ini juga telah terpenuhi",
+      "line": 307,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 393,
+      "id": "p307"
+    },
+    {
+      "text": "ad 7 unsur oleh dua orang atau lebih dengan bersekutu",
+      "line": 308,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 53,
+      "id": "p308"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan bersekutu menurut kamus besar bahasa indonesia adalah",
+      "line": 309,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 90,
+      "id": "p309"
+    },
+    {
+      "text": "1 ber eka ngan dengan ber kawan a dengan menggabungkan diri dengan dua maskapai besar telah untuk mengusahakan tambang minyak itu",
+      "line": 310,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 129,
+      "id": "p310"
+    },
+    {
+      "text": "2 berserikat dengan menggabungkan diri dengan negara itu tetap netral tidak mau dengan negara negara tetangganya",
+      "line": 311,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 112,
+      "id": "p311"
+    },
+    {
+      "text": "3 berkomplot bersekongkol bukan tidak mungkin di antara mereka ada yang dalam penyelundupan",
+      "line": 312,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 91,
+      "id": "p312"
+    },
+    {
+      "text": "4 merupakan himpunan persekutuan manusia adalah makhluk yang",
+      "line": 313,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p313"
+    },
+    {
+      "text": "menimbang bahwa berkaitan dengan pencurian yang dilakukan oleh dua orang atau lebih sudah ada beberapa yurisprudensi yang dapat dijadikan sebagai pegangan bagi majelis hakim untuk mengadili perkara sebagai contoh adalah pencurian yang dilakukan dengan oleh dua orang atau lebih secara bersekutu harus dilakukan secara turut serta melakukan dan bukan secara pembantuan hr 10 desember 1894 untuk pembuktian pencurian yang dilakukan secara bersekutu oleh dua orang atau lebih adalah cukup bahwa jelas perbuatan itu telah dilakukan dan bahwa mereka secara langsung turut serta melakukannya tidak perlu ternyata berapa bagian yang dilakukan oleh mereka masing masing hr 1 desember 1902",
+      "line": 314,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 680,
+      "id": "p314"
+    },
+    {
+      "text": "selain itu menurut doktrin berkaitan dengan pembahasan bersekutu dijabarkan oleh sianturi yakni dalam hal ini tidak dipersyaratkan harus telah ada persekutuan atau pembicaraan diantara mereka pelaku jauh sebelum tindakan tersebut yang penting di sini adalah bahwa pada saat tindakan itu dilakukan ada saling pengertian diantara mereka kendati pengertian itu tidak harus terperinci lalu terjadi kerjasama dengan suatu gerakan berupa isyarat tertentu saja kerjasama itu dapat terjadi s r sianturi sh tindak pidana di kuhp berikut uraiannya alumni ahaem petehaem 1983 hal 604",
+      "line": 315,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 572,
+      "id": "p315"
+    },
+    {
+      "text": "bahwa dengan demikian juga dalam ini harus dapat dibuktikan para pelaku tindak pidana pencurian itu harus menyadari bahwa mereka telah bekerjasama pada waktu melakukan pencurian dan para pelaku pencurian itu harus telah menghendaki untuk bekerjasama secara fisik dalam melakukan pencurian tersebut drs p a f lamintang sh delik delik khusus kejahatan kejahatan terhadap harta kekayaan sinar baru bandung 1989 hal 44",
+      "line": 316,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 414,
+      "id": "p316"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan diketahui bahwa yang mengambil 1 satu unit dvr cctv milik inventaris kantor bank bri unit tugu dan 1 satu unit handphone merk evercross milik saksi sunanto serta brangkas yang berisi uang sebesar rp 1 163 469 000 milik bank bri unit sliyeg tersebut dilakukan oleh teman teman terdakwa yakni saksi jagat abilowo alias abi berkas diajukan secara terpisah sdr agus ponco alias agus parlan sdr john sdr begeng sdr hartono alias maste serta sdr solihin alias bantat masing masing belum tertangkap",
+      "line": 317,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 560,
+      "id": "p317"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum tersebut di atas maka dapat disimpulkan bahwa perbuatan mengambil barang barang tersebut diatas dilakukan oleh dua orang atau lebih dengan demikian unsur ini juga telah terpenuhi",
+      "line": 318,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 224,
+      "id": "p318"
+    },
+    {
+      "text": "ad 8 unsur jika masuk ke tempat melakukan kejahatan dengan merusak atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 319,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 159,
+      "id": "p319"
+    },
+    {
+      "text": "menimbang bahwa dari unsur ini ada beberapa perbuatan yang sifatnya alternative yaitu dengan terpenuhinya salah satu dari perbuatan tersebut maka dianggap bahwa unsur ini telah terbukti",
+      "line": 320,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 185,
+      "id": "p320"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan diketahui bahwa yang mengambil 1 satu unit dvr cctv milik inventaris kantor bank bri unit tugu dan 1 satu unit handphone merk evercross milik saksi sunanto serta brangkas yang berisi uang sebesar rp 1 163 469 000 milik bank bri unit sliyeg tersebut dilakukan oleh terdakwa bersama sama dengan saksi jagat abilowo alias abi berkas diajukan secara terpisah sdr agus ponco alias agus parlan sdr john sdr begeng sdr hartono alias maste serta sdr solihin alias bantat masing masing belum tertangkap dilakukan dengan cara",
+      "line": 321,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 584,
+      "id": "p321"
+    },
+    {
+      "text": "1 di bri unit tugu",
+      "line": 322,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 18,
+      "id": "p322"
+    },
+    {
+      "text": "pada hari jumat tanggal 23 april 2016 sekira jam 03 00 wib terdakwa untuk melakukan perampokan di kantor bank rakyat indonesia bri unit tugu cabang jatibarang dengan sasaran brangkas uang milik bank bri unit tugu terdakwa dan teman temannya tiba di tempat sasaran tepatnya di depan kantor bank rakyat indonesia bri unit tugu cabang jatibarang lalu sdr agus ponco alias agus parlan bersama sdr hartono alias maste keluar dari mobil sambil membawa karung yang berisikan alatalat kemudian disusul sdr john serta sdr begeng yang turun dari mobil dengan membawa golok sedangkan terdakwa bersama saksi jagat abilowo alias abi dan sdr solihin alias bantat berperan mengawasi situasi di dalam mobil selanjutnya sdr agus ponco alias agus parlan bersama sdr hartono alias maste sdr john dan sdr begeng berjalan mendekati kantor bank rakyat indonesia bri unit tugu cabang jatibarang dari arah samping kemudian sdr agus ponco alias agus parlan bersama sdr hartono alias maste sdr john dan sdr begeng mendobrak pintu samping sebelah kiri kantor bank bri tersebut dengan menggunakan alat alat yang telah dipersiapkan",
+      "line": 323,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1102,
+      "id": "p323"
+    },
+    {
+      "text": "setelah pintu berhasil dibuka kemudian sdr agus ponco alias agus parlan bersama sdr hartono alias maste sdr john dan sdr begeng mendekati saksi abdurohim yang saat itu sedang tidur setelah saksi abdurohim terbangun kemudian salah seorang pelaku menodongkan senjata api ke kepala saksi abdurohim dari arah depan sambil mengancam udah kamu diam jangan bicara kalo gak nanti saya bunuh kemudian sdr agus ponco alias agus parlan bersama sdr hartono alias maste sdr john dan sdr begeng membawa saksi abdurohim ke ruangan pimpinan bank bri unit tugu kemudian menyuruh saksi abdurohim untuk tidur di lantai",
+      "line": 324,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 599,
+      "id": "p324"
+    },
+    {
+      "text": "kemudian para pelaku mengikat kedua tangan dan kaki saksi abdurohim lalu menutup mulut dan mata saksi abdurohim dengan menggunakan kain taplak meja yang ada di ruangan tersebut kemudian sdr agus ponco alias agus parlan bersama sdr hartono alias maste sdr john dan sdr begeng mendekati brangkas uang yang ada di ruangan tersebut dan selanjutnya berusaha membongkar brangkas yang berisikan uang tersebut dengan menggunakan alat alat yang telah dipersiapkan namun karena alat yang dibawa kurang lengkap sehingga brangkas tersebut tidak berhasil dibuka yang kemudian sdr agus ponco alias agus parlan bersama sdr hartono alias maste sdr john dan sdr begeng mengambil 1 satu unit dvr cctv milik inventaris kantor bank bri unit tugu serta mengambil 1 satu unit handphone merk evercross milik saksi sunanto yang berada di ruangan pimpinan bank bri tersebut",
+      "line": 325,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 848,
+      "id": "p325"
+    },
+    {
+      "text": "2 di bri unit sliyeg",
+      "line": 326,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "p326"
+    },
+    {
+      "text": "pada hari sabtu tanggal 23 april 2016 sekira jam 04 30 wib yang dilakukan dengan cara sdr agus ponco alias agus parlan mencongkel gembok pintu gerbang dengan menggunakan linggis kecil dan setelah pintu gerbang berhasil dibuka lalu sdr agus ponco alias agus parlan bersama sdr hartono alias maste sdr john serta sdr begeng masuk kedalam kantor bank bri tersebut dengan cara merusak atau membongkar pintu belakang kemudian mengancam petugas jaga malam yang bernama supyani di kantor bri sliyeg dan mengikat kedua kaki dan kedua tangannya lalu para pelaku menuju ruangan tempat penyimpanan brangkas uang namun sekira 40 menit kemudian para pelaku kembali kepada saksi supyani dan menanyakan kunci depan mana dikarenakan saksi supyani merasa takut lalu saksi supyani menjawab kunci depan dan kunci lainnya masih tergantung di lemari ruangan belakang lalu para pelaku membekap mulut saksi supyani dengan menggunakan mukenah dan menutup kepala saksi supyani dengan menggunakan bantal lalu para pelaku meninggalkan saksi supyani untuk mengambil kunci dan menuju ruangan tempat penyimpanan brankas uang namun para pelaku kembali menemui petugas jaga malam dan menanyakan kunci brangkat tersebut setelah diberitahu letak kunci brangkas tersebut lalu para pelaku membekap mulut petugas jaga malam tersebut dengan menggunakan mukenah dan menutup kepalanya dengan menggunakan bantal lalu para pelaku mengambil kunci dan menuju ruang penyimpanan brangkas uang kas milik bank bri unit sliyeg lalu para pelaku yaitu sdr agus ponco alias agus parlan bersama sdr hartono alias maste sdr john serta sdr begeng mendekati pintu brankas penyimpanan uang kas kemudian merusak pintu brankas tersebut dan selanjutnya mendekati brankas uang yang ada di sebelah utara kemudian membongkar dudukan brankas dan kemudian mengambil brankas yang berisikan uang tersebut lalu membawanya keluar dari kantor bank bri unit sliyeg berisikan uang tunai sejumlah rp 1 163 469 000 satu milyar seratus enam puluh tiga juta empat ratus enam puluh sembilan ribu rupiah dan dinaikkan kedalam mobil",
+      "line": 327,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 2053,
+      "id": "p327"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum tersebut majelis hakim dapat mengambil kesimpulan bahwa untuk dapat mengambil barang barang tersebut diatas dilakukan oleh teman teman terdakwa dengan cara merusak pintu dan membongkar dudukan brangkas dengan demikian unsur ini juga telah terpenuhi",
+      "line": 328,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 281,
+      "id": "p328"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 246,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c246"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan berbentuk alternatif yaitu pertama pasal 56 ke 2 kuhp idana jo pasal 365 ayat 2 ke 2 dan ke 3 kuhp idana atau kedua pasal 480 ke 1 kuhp idana",
+      "line": 247,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 214,
+      "id": "c247"
+    },
+    {
+      "text": "menimbang bahwa oleh karena dakwaan yang didakwakan kepada terdakwa berbentuk alternative atau berbentuk pilihan maka berakibat majelis hakim mempunyai kebebasan untuk memilih dakwaan mana yang paling sesuai untuk dipertimbangkan dengan berdasar pada fakta fakta hukum yang terungkap dipersidangan",
+      "line": 248,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 297,
+      "id": "c248"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan majelis hakim menilai bahwa dakwaan yang pertama yang paling sesuai untuk dipertimbangkan yaitu pasal 56 ke 2 kuhp idana jo pasal 365 ayat 2 ke 2 dan ke 3 kuhp idana yang unsur unsurnya adalah sebagai berikut",
+      "line": 249,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 277,
+      "id": "c249"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 250,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c250"
+    },
+    {
+      "text": "2 sengaja memberi kesempatan sarana atau keterangan untuk melakukan kejahatan",
+      "line": 251,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "c251"
+    },
+    {
+      "text": "3 mengambil barang sesuatu",
+      "line": 252,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "c252"
+    },
+    {
+      "text": "4 yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 253,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "c253"
+    },
+    {
+      "text": "5 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 254,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c254"
+    },
+    {
+      "text": "6 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 255,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 290,
+      "id": "c255"
+    },
+    {
+      "text": "7 yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 256,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "c256"
+    },
+    {
+      "text": "8 jika masuk ke tempat melakukan kejahatan dengan merusak atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 257,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 150,
+      "id": "c257"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 258,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c258"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 56 ke-2 KUHP jo Pasal 365 ayat (2) ke-2 dan ke-3 KUHP"
+      ],
+      "charge": "dakwaan pertama",
+      "source_span": {
+        "start_line": 247,
+        "start_column": 0,
+        "end_line": 328,
+        "end_column": 281
+      },
+      "passage_ids": [
+        "p259",
+        "p260",
+        "p261",
+        "p262",
+        "p263",
+        "p264",
+        "p265",
+        "p266",
+        "p267",
+        "p268",
+        "p269",
+        "p270",
+        "p271",
+        "p272",
+        "p273",
+        "p274",
+        "p275",
+        "p276",
+        "p277",
+        "p278",
+        "p279",
+        "p280",
+        "p281",
+        "p282",
+        "p283",
+        "p284",
+        "p285",
+        "p286",
+        "p287",
+        "p288",
+        "p289",
+        "p290",
+        "p291",
+        "p292",
+        "p293",
+        "p294",
+        "p295",
+        "p296",
+        "p297",
+        "p298",
+        "p299",
+        "p300",
+        "p301",
+        "p302",
+        "p303",
+        "p304",
+        "p305",
+        "p306",
+        "p307",
+        "p308",
+        "p309",
+        "p310",
+        "p311",
+        "p312",
+        "p313",
+        "p314",
+        "p315",
+        "p316",
+        "p317",
+        "p318",
+        "p319",
+        "p320",
+        "p321",
+        "p322",
+        "p323",
+        "p324",
+        "p325",
+        "p326",
+        "p327",
+        "p328"
+      ],
+      "context_ids": [
+        "c247",
+        "c248",
+        "c249",
+        "c250",
+        "c251",
+        "c252",
+        "c253",
+        "c254",
+        "c255",
+        "c256",
+        "c257",
+        "c258"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 barang siapa",
+          "source_span": {
+            "start_line": 259,
+            "start_column": 0,
+            "end_line": 265,
+            "end_column": 295
+          },
+          "passage_ids": [
+            "p259",
+            "p260",
+            "p261",
+            "p262",
+            "p263",
+            "p264",
+            "p265"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 sengaja memberi kesempatan sarana atau keterangan untuk melakukan kejahatan",
+          "source_span": {
+            "start_line": 266,
+            "start_column": 0,
+            "end_line": 276,
+            "end_column": 261
+          },
+          "passage_ids": [
+            "p266",
+            "p267",
+            "p268",
+            "p269",
+            "p270",
+            "p271",
+            "p272",
+            "p273",
+            "p274",
+            "p275",
+            "p276"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 mengambil barang sesuatu",
+          "source_span": {
+            "start_line": 277,
+            "start_column": 0,
+            "end_line": 285,
+            "end_column": 205
+          },
+          "passage_ids": [
+            "p277",
+            "p278",
+            "p279",
+            "p280",
+            "p281",
+            "p282",
+            "p283",
+            "p284",
+            "p285"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 286,
+            "start_column": 0,
+            "end_line": 290,
+            "end_column": 251
+          },
+          "passage_ids": [
+            "p286",
+            "p287",
+            "p288",
+            "p289",
+            "p290"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "ad 5 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 291,
+            "start_column": 0,
+            "end_line": 299,
+            "end_column": 276
+          },
+          "passage_ids": [
+            "p291",
+            "p292",
+            "p293",
+            "p294",
+            "p295",
+            "p296",
+            "p297",
+            "p298",
+            "p299"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "ad 6 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+          "source_span": {
+            "start_line": 300,
+            "start_column": 0,
+            "end_line": 307,
+            "end_column": 393
+          },
+          "passage_ids": [
+            "p300",
+            "p301",
+            "p302",
+            "p303",
+            "p304",
+            "p305",
+            "p306",
+            "p307"
+          ]
+        },
+        {
+          "id": "a1_u7",
+          "heading": "ad 7 unsur oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 308,
+            "start_column": 0,
+            "end_line": 318,
+            "end_column": 224
+          },
+          "passage_ids": [
+            "p308",
+            "p309",
+            "p310",
+            "p311",
+            "p312",
+            "p313",
+            "p314",
+            "p315",
+            "p316",
+            "p317",
+            "p318"
+          ]
+        },
+        {
+          "id": "a1_u8",
+          "heading": "ad 8 unsur jika masuk ke tempat melakukan kejahatan dengan merusak atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 319,
+            "start_column": 0,
+            "end_line": 328,
+            "end_column": 281
+          },
+          "passage_ids": [
+            "p319",
+            "p320",
+            "p321",
+            "p322",
+            "p323",
+            "p324",
+            "p325",
+            "p326",
+            "p327",
+            "p328"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 246,
+    "end_line": 328,
+    "source_span": {
+      "start_line": 246,
+      "start_column": 0,
+      "end_line": 328,
+      "end_column": 281
+    },
+    "notes": [
+      "Dakwaan alternatif kedua Pasal 480 ke-1 KUHP disebut, tetapi tidak dianalisis setelah majelis memilih dakwaan pertama.",
+      "Terdapat ketegangan dalam temuan mengenai perampokan BRI Sliyeg: fakta hukum menyatakan terdakwa tidak ikut karena telah pulang (baris 236), sementara uraian unsur menyatakan ia bersama-sama mengambil brankas (baris 283)."
+    ]
+  }
+}

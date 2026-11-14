@@ -1,0 +1,740 @@
+{
+  "packet_id": "72e4081be8dc2681d15103897e8a97e6",
+  "case_id": "72e4081be8dc2681d15103897e8a97e6",
+  "case_label": "72e4081be8dc2681d15103897e8a97e6.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/72e4081be8dc2681d15103897e8a97e6.xml",
+    "sha256": "10ec5e4c1df39ce90e03caa54eff724935a1997265a5d8533beb9e3d71dd5363",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "1 unsur barangsiapa",
+      "line": 306,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "p306"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah subjek hukum setiap orang pendukung hak dan kewajiban sehat jasmani dan rohani yang terhadapnya dapat dikenai pertanggungjawaban atas perbuatannya dan tidak terdapat kekeliruan terhadap orang yang diajukan sebagai terdakwa",
+      "line": 307,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 279,
+      "id": "p307"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang timbul dipersidangan berdasarkan keterangan saksi saksi dan pengakuan terdakwa maka benar bahwa terdakwa tuhiran alias jenjet bin alm hartono wasimin yang identitasnya telah jelas dan sesuai dengan surat dakwaan penuntut umum adalah subjek hukum pelaku tindak pidana yang didakwakan tersebut",
+      "line": 308,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 330,
+      "id": "p308"
+    },
+    {
+      "text": "menimbang bahwa selama persidangan terdakwa dapat memberikan keterangan secara lancar",
+      "line": 309,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 85,
+      "id": "p309"
+    },
+    {
+      "text": "menimbang bahwa selama persidangan majelis hakim tidak melihat adanya alasan yang dapat melepaskan pertanggungjawaban pidana pada diri terdakwa sehingga majelis hakim berpendapat bahwa unsur kesatu telah terpenuhi",
+      "line": 310,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 213,
+      "id": "p310"
+    },
+    {
+      "text": "2 unsur mengambil sesuatu barang",
+      "line": 311,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 32,
+      "id": "p311"
+    },
+    {
+      "text": "menimbang bahwa menurut r soesilo unsur pengambilan pencurian dapat dikatakan selesai apabila barang barang yang diambil tersebut sudah pindah tempat dan hal tersebut harus dilakukan secara sengaja",
+      "line": 312,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 197,
+      "id": "p312"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah mengambil untuk dikuasainya maksudnya waktu terdakwa mengambil barang tersebut belum ada dalam kekuasaannya",
+      "line": 313,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 161,
+      "id": "p313"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksudkan dengan sengaja dalam hal ini adalah pada saat terdakwa melakukan perbuatan mengambil tersebut dilakukannya secara sadar dan tanpa ada tekanan atau paksaan dari luar orang lain dan akibat dari perbuatan tersebut dapat diperkirakan sendiri oleh terdakwa",
+      "line": 314,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 284,
+      "id": "p314"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan sesuatu barang adalah segala sesuatu benda baik yang berwujud maupun tidak berwujud termasuk binatang dalam hal ini tanpa memperhatikan tentang ada tidaknya nilai ekonomis dari barang tersebut",
+      "line": 315,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 229,
+      "id": "p315"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi serta keterangan terdakwa sendiri kemudian dihubungkan dengan barang bukti terungkap fakta fakta hukum sebagai berikut",
+      "line": 316,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 169,
+      "id": "p316"
+    },
+    {
+      "text": "bahwa pada hari senin tanggal 12 september 2016 sekitar pukul 22 00 wib bertempat di kios counter hand phone fortune cell milik saksi linda pangastuti binti alm ngatuwi yang terletak di komplek pasar besole terminal lama di jalan baron desa baleharjo kecamatan wonosari kabupaten gunungkidul terdakwa telah mengambil mengambil 4 empat unit hand phone yaitu 1 satu unit hand phone merk xiomi redmi 3 warna keemasan gold no imei 1",
+      "line": 317,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 428,
+      "id": "p317"
+    },
+    {
+      "text": "8620320 31039167 no imei 2",
+      "line": 318,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "p318"
+    },
+    {
+      "text": "99000854303910 masih terbungkus dos yang tersegel warna dos putih",
+      "line": 319,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "p319"
+    },
+    {
+      "text": "1 satu unit hand phone merk samsung galaxy j ace warna putih no imei 1",
+      "line": 320,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 70,
+      "id": "p320"
+    },
+    {
+      "text": "357926073066016 no imei 2",
+      "line": 321,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 25,
+      "id": "p321"
+    },
+    {
+      "text": "357927073066014 masih terbungkus dos yang tersegel warna dos orange",
+      "line": 322,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 67,
+      "id": "p322"
+    },
+    {
+      "text": "1 satu unit hand phone merk lenovo _unk_ warna putih no imei 1",
+      "line": 323,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 62,
+      "id": "p323"
+    },
+    {
+      "text": "868812025908970 no imei 2",
+      "line": 324,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 25,
+      "id": "p324"
+    },
+    {
+      "text": "868812025908988 masih terbungkus dos yang tersegel warna dos putih",
+      "line": 325,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 66,
+      "id": "p325"
+    },
+    {
+      "text": "1 satu unit hand phone merk asus zenfone 2 go warnasilver no imei 1",
+      "line": 326,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 67,
+      "id": "p326"
+    },
+    {
+      "text": "3580600 74989502 no imei 2",
+      "line": 327,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "p327"
+    },
+    {
+      "text": "358060074989510 masih terbungkus dos yang tersegel warna dos abu abu putih yang seluruh atau sebagian milik saksi linda pangastuti binti alm ngatuwi dengan cara terdakwa masuk ke dalam counter dengan menggunakan kunci asli yag sebelumnya diambil secara diam diam dari saksi santi safitri pada saat saksi santi safitri tertidur di kos terdakwa selanjutnya terdakwa membuka pengunci pintu folding gate dengan menggunakan anak kunci asli serta membuka pengunci gembok folding gate juga dengan menggunakan anak kunci asli setelah berhasil membuka gembok dan pintu folding gate tersebut terdakwa kemudian membuka pintu folding gate yang besar selebar sekitar 60 enam puluh centimeter dan masuk ke kios counter dan menutup lagi pintu folding gate hingga menyisakan sedikit setelah berada di dalam kios terdakwa kemudian membuka pengunci pintu almari etalase kaca dengan menggunakan anak kunci asli kemudian terdakwa mengambil 4 empat buah handphone tersebut dan memasukkannya ke dalam kantong plastik kemudian terdakwa bergegas keluar dari kios counter lalu menutup pintu folding gate lagi dan hanya menguncinya dengan gembok",
+      "line": 328,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 1119,
+      "id": "p328"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa sebagaimana fakta tersebut diatas menurut majelis hakim telah memenuhi kriteria mengambil karena terdakwa telah memindahkan penguasaan 4 empat unit handphone tersebut yang sebelumnya berada di dalam etalase dalam counter fortune cell milik saksi linda pangastuti ke dalam kekuasaan terdakwa dengan cara diambil dengan tangannya dan disimpan di dalam kantong plastik yang didapat terdakwa dari dalam counter tersebut",
+      "line": 329,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 450,
+      "id": "p329"
+    },
+    {
+      "text": "bahwa yang dimaksudkan dengan sengaja dalam hal ini adalah pada saat terdakwa melakukan perbuatan mengambil tersebut dilakukannya secara sadar dan tanpa ada tekanan atau paksaan dari luar orang lain dan akibat dari perbuatan tersebut dapat diperkirakan sendiri oleh terdakwa",
+      "line": 330,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 274,
+      "id": "p330"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan terdakwa di persidangan maka terbukti inisiatif awal perbuatan mengambil tersebut datang dari terdakwa dan terdakwa pula yang melakukan pengambilan 4 empat unit handphone tersebut dan selama persidangan tidak ditemukan bukti adanya paksaan maupun tekanan terhadap terdakwa pada saat perbuatan mengambil tersebut dilakukan selain itu hasil dari perbuatan mengambil tersebut rencananya akan dipergunakan terdakwa untuk kepentingannya sendiri yaitu untuk membayar hutang terdakwa oleh karena itu majelis hakim berpendapat perbuatan mengambil yang dilakukan terdakwa telah dilakukan dengan sengaja",
+      "line": 331,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 632,
+      "id": "p331"
+    },
+    {
+      "text": "menimbang bahwa dilihat dari barang barang yang diambil oleh terdakwa tersebut maka majelis hakim berpendapat barang barang tersebut termasuk dalam kategori benda berwujud dan dilihat dari jenisnya maka barang barang tersebut memiliki nilai ekonomis hal mana sesuai dengan keterangan saksi linda pangastuti yang menyatakan 4 unit handphone tersebut total kurang lebih seharga rp 5 000 000 00 lima juta rupiah oleh karena itu barang barang yang diambil terdakwa tersebut telah memenuhi kriteria sesuatu barang",
+      "line": 332,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 508,
+      "id": "p332"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat unsur kedua telah terpenuhi",
+      "line": 333,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 85,
+      "id": "p333"
+    },
+    {
+      "text": "3 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 334,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "p334"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan terdakwa maka terbukti pemilik 4 empat unit handphone tersebut adalah saksi linda pangastuti maka majelis hakim berpendapat barang yang diambil oleh terdakwa tersebut seluruhnya merupakan milik saksi linda pangastuti dan bukan milik terdakwa",
+      "line": 335,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 296,
+      "id": "p335"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat unsur ketiga telah terpenuhi",
+      "line": 336,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "p336"
+    },
+    {
+      "text": "4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 337,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p337"
+    },
+    {
+      "text": "menimbang bahwa diambilnya barang itu adalah dengan maksud untuk dimiliki secara melawan hukum yang dimaksud dengan memiliki adalah melakukan perbuatan apa saja terhadap barang itu seperti hal nya seorang pemilik apakah itu akan dijual dirubah bentuknya diberikan sebagai hadiah kepada orang lain semata mata tergantung pada kemauannya",
+      "line": 338,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 335,
+      "id": "p338"
+    },
+    {
+      "text": "bahwa terdakwa di persidangan mengakui perbuatan mengambil 4 empat unit handphone tersebut dilakukan tanpa sepengetahuan dan seijin dari saksi linda pangastuti keterangan mana senada dengan keterangan saksi linda pangastuti di persidangan yang menyatakan tidak pernah memberikan ijin pada terdakwa untuk mengambil barang tersebut",
+      "line": 339,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 329,
+      "id": "p339"
+    },
+    {
+      "text": "menimbang bahwa oleh karena perbuatan yang dilakukan terdakwa atas 4 empat unit handphone milik saksi linda pangastuti tersebut dilakukan tanpa sepengetahuan dan seijin saksi linda pangastuti maka majelis hakim berpendapat perbuatan terdakwa tersebut dilakukan dengan melawan hukum karena terdakwa tidak memiliki alas hak yang sah untuk melakukan perbuatan tersebut",
+      "line": 340,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 365,
+      "id": "p340"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat unsur keempat telah terpenuhi",
+      "line": 341,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 87,
+      "id": "p341"
+    },
+    {
+      "text": "menimbang bahwa oleh karena semua unsur dari pasal 362 kuhp telah terpenuhi maka terdakwa haruslah dinyatakan telah terbukti secara sah dan meyakinkan melakukan tindak pidana sebagaimana didakwakan dalam dakwaan kesatu",
+      "line": 342,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "p342"
+    },
+    {
+      "text": "1 unsur barangsiapa",
+      "line": 344,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "p344"
+    },
+    {
+      "text": "menimbang bahwa mengenai unsur barangsiapa ini majelis hakim berpendapat bahwa oleh karena unsur ini telah dipertimbangkan dalam pertimbangan dakwaan kesatu maka majelis hakim secara mutatis mutandis akan mengambil alih pertimbangan unsur barangsiapa pada dakwaan kesatu tersebut sebagai pertimbangan unsur barangsiapa pada dakwaan kedua ini",
+      "line": 345,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 341,
+      "id": "p345"
+    },
+    {
+      "text": "menimbang bahwa oleh karena unsur barangsiapa dalam dakwaan kedua dinyatakan terpenuhi maka unsur barangsiapa dalam dakwaan kedua haruslah dinyatakan terpenuhi",
+      "line": 346,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 159,
+      "id": "p346"
+    },
+    {
+      "text": "2 unsur mengambil sesuatu barang",
+      "line": 347,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 32,
+      "id": "p347"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi serta keterangan terdakwa sendiri kemudian dihubungkan dengan barang bukti terungkap fakta fakta hukum sebagai berikut",
+      "line": 348,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 169,
+      "id": "p348"
+    },
+    {
+      "text": "bahwa pada hari sabtu tanggal 30 juli 2016 sekitar pukul 10 00 wib terdakwa masuk ke rumah saksi korban wasiyo bin kasan rejo di dusun kwangen lor rt 06 rw 05 desa pacarejo kecamatan semanu kabupaten gunungkidul dengan cara membuka pengait pintu melalui ventilasi yang ada di atas pintu menggunakan tangan kirinya dan setelah berhasil masuk terdakwa kemudian mengambil uang sebesar rp 20 000 000 00 dua puluh juta rupiah yang diletakkan di dalam sebuah kantong plastik berwarna hijau di bawah tempat tidur setelah mendapatkan uang tersebut terdakwa kemudian membawa uang tersebut pergi dan menggunakan uang tersebut untuk membeli 1 satu potong celana jeans warna biru merk peter says denim 1 satu potong celana jeans warna hitam merk frens denim 1 satu potong kaos warna coklat bertuliskan triger 1 satu potong kaos warna hitam bertuliskan power boy 1 satu potong kaos kaos warna abu abu garis garis biru 1 satu potong celana jeans panjang warna biru donger merk black star denim dan 1 satu potong celana jeans panjang warna hitam merk western senilai rp 800 000 00 delapan ratus ribu rupiah untuk membayar hutang kepada saksi wisnu pratomo alias met bin prapto sebesar rp 900 000 00 sembilan ratus ribu rupiah untuk membayar hutang kepada saudara rus sebesar rp 1 200 000 00 satu juta dua ratus ribu rupiah untuk bersenang senang di tempat karaoke tera jan grogol karangmojo dan kick off wonosari sebesar rp 11 000 000 00 sebelas juta rupiah untuk menebus sepeda motor sebesar rp 2 700 000 00 dua juta tujuh ratus ribu rupiah untuk mentraktir teman teman sebesar rp 1 000 000 00 satu juta rupiah untuk diberikan pada anak terdakwa sebesar rp 300 000 00 tiga ratus ribu rupiah dan sisanya digunakan untuk keperluan sehari hari terdakwa",
+      "line": 349,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 1735,
+      "id": "p349"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa sebagaimana fakta tersebut diatas menurut majelis hakim telah memenuhi kriteria mengambil karena terdakwa telah memindahkan penguasaan uang sejumlah rp 20 000 000 00 dua puluh juta rupiah tersebut yang sebelumnya berada di bawah kasur di dalam rumah milik saksi wasiyo ke dalam kekuasaan terdakwa dengan cara diambil dengan tangannya dan dibawa pergi oleh terdakwa",
+      "line": 350,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 399,
+      "id": "p350"
+    },
+    {
+      "text": "bahwa yang dimaksudkan dengan sengaja dalam hal ini adalah pada saat terdakwa melakukan perbuatan mengambil tersebut dilakukannya secara sadar dan tanpa ada tekanan atau paksaan dari luar orang lain dan akibat dari perbuatan tersebut dapat diperkirakan sendiri oleh terdakwa",
+      "line": 351,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 274,
+      "id": "p351"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan terdakwa di persidangan maka terbukti inisiatif awal perbuatan mengambil tersebut datang dari terdakwa dan terdakwa pula yang melakukan pengambilan uang sejumlah rp 20 000 000 00 dua puluh juta rupiah tersebut dan selama persidangan tidak ditemukan bukti adanya paksaan maupun tekanan terhadap terdakwa pada saat perbuatan mengambil tersebut dilakukan selain itu hasil dari perbuatan mengambil tersebut rencananya akan dipergunakan terdakwa untuk kepentingannya sendiri yaitu untuk membayar hutang terdakwa oleh karena itu majelis hakim berpendapat perbuatan mengambil yang dilakukan terdakwa telah dilakukan dengan sengaja",
+      "line": 352,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 662,
+      "id": "p352"
+    },
+    {
+      "text": "menimbang bahwa dilihat dari barang barang yang diambil oleh terdakwa tersebut maka majelis hakim berpendapat barang barang tersebut termasuk dalam kategori benda berwujud dan dilihat dari jenisnya maka barang barang tersebut memiliki nilai ekonomis oleh karena itu barang barang yang diambil terdakwa tersebut telah memenuhi kriteria sesuatu barang",
+      "line": 353,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 349,
+      "id": "p353"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat unsur kedua telah terpenuhi",
+      "line": 354,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 85,
+      "id": "p354"
+    },
+    {
+      "text": "3 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 355,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "p355"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan terdakwa maka terbukti pemilik uang sejumlah rp 20 000 000 00 dua puluh juta rupiah tersebut adalah saksi wasiyo maka majelis hakim berpendapat barang yang diambil oleh terdakwa tersebut seluruhnya merupakan milik saksi wasiyo dan bukan milik terdakwa",
+      "line": 356,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 306,
+      "id": "p356"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat unsur ketiga telah terpenuhi",
+      "line": 357,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "p357"
+    },
+    {
+      "text": "4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 358,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p358"
+    },
+    {
+      "text": "bahwa terdakwa di persidangan mengakui perbuatan mengambil uang sejumlah rp 20 000 000 00 dua puluh juta rupiah tersebut dilakukan tanpa sepengetahuan dan seijin dari saksi wasiyo keterangan mana senada dengan keterangan saksi wasiyo di persidangan yang menyatakan tidak pernah memberikan ijin pada terdakwa untuk mengambil barang tersebut",
+      "line": 359,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 339,
+      "id": "p359"
+    },
+    {
+      "text": "menimbang bahwa oleh karena perbuatan yang dilakukan terdakwa atas uang sejumlah rp 20 000 000 00 dua puluh juta rupiah milik saksi wasiyo tersebut dilakukan tanpa sepengetahuan dan seijin saksi wasiyo maka majelis hakim berpendapat perbuatan terdakwa tersebut dilakukan dengan melawan hukum karena terdakwa tidak memiliki alas hak yang sah untuk melakukan perbuatan tersebut",
+      "line": 360,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 375,
+      "id": "p360"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat unsur keempat telah terpenuhi",
+      "line": 361,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 87,
+      "id": "p361"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan keterangan terdakwa serta dihubungkan dengan barang bukti majelis akan mempertimbangkan tentang terbukti tidaknya terdakwa melakukan perbuatan sebagaimana didakwakan penuntut umum kepadanya dan apakah terdakwa dapat bertanggungjawab terhadap perbuatannya",
+      "line": 304,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 309,
+      "id": "c304"
+    },
+    {
+      "text": "menimbang bahwa terdakwa didakwa oleh penuntut umum dengan dakwaan kumulatif maka majelis hakim terlebih dahulu mempertimbangkan dakwaan kesatu sebagaimana diatur dalam pasal 362 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 305,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 226,
+      "id": "c305"
+    },
+    {
+      "text": "menimbang bahwa oleh karena dakwaan penuntut umum disusun secara kumulatif maka selanjutnya majelis hakim mempertimbangkan dakwaan kedua sebagaimana diatur dalam pasal 362 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 343,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 219,
+      "id": "c343"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 362 kuhp"
+      ],
+      "charge": "dakwaan kesatu",
+      "source_span": {
+        "start_line": 305,
+        "start_column": 0,
+        "end_line": 342,
+        "end_column": 218
+      },
+      "passage_ids": [
+        "p306",
+        "p307",
+        "p308",
+        "p309",
+        "p310",
+        "p311",
+        "p312",
+        "p313",
+        "p314",
+        "p315",
+        "p316",
+        "p317",
+        "p318",
+        "p319",
+        "p320",
+        "p321",
+        "p322",
+        "p323",
+        "p324",
+        "p325",
+        "p326",
+        "p327",
+        "p328",
+        "p329",
+        "p330",
+        "p331",
+        "p332",
+        "p333",
+        "p334",
+        "p335",
+        "p336",
+        "p337",
+        "p338",
+        "p339",
+        "p340",
+        "p341",
+        "p342"
+      ],
+      "context_ids": [
+        "c305"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 306,
+            "start_column": 0,
+            "end_line": 310,
+            "end_column": 213
+          },
+          "passage_ids": [
+            "p306",
+            "p307",
+            "p308",
+            "p309",
+            "p310"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "2 unsur mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 311,
+            "start_column": 0,
+            "end_line": 333,
+            "end_column": 85
+          },
+          "passage_ids": [
+            "p311",
+            "p312",
+            "p313",
+            "p314",
+            "p315",
+            "p316",
+            "p317",
+            "p318",
+            "p319",
+            "p320",
+            "p321",
+            "p322",
+            "p323",
+            "p324",
+            "p325",
+            "p326",
+            "p327",
+            "p328",
+            "p329",
+            "p330",
+            "p331",
+            "p332",
+            "p333"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "3 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 334,
+            "start_column": 0,
+            "end_line": 336,
+            "end_column": 86
+          },
+          "passage_ids": [
+            "p334",
+            "p335",
+            "p336"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 337,
+            "start_column": 0,
+            "end_line": 341,
+            "end_column": 87
+          },
+          "passage_ids": [
+            "p337",
+            "p338",
+            "p339",
+            "p340",
+            "p341"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "articles": [
+        "pasal 362 kuhp"
+      ],
+      "charge": "dakwaan kedua",
+      "source_span": {
+        "start_line": 343,
+        "start_column": 0,
+        "end_line": 361,
+        "end_column": 87
+      },
+      "passage_ids": [
+        "p344",
+        "p345",
+        "p346",
+        "p347",
+        "p348",
+        "p349",
+        "p350",
+        "p351",
+        "p352",
+        "p353",
+        "p354",
+        "p355",
+        "p356",
+        "p357",
+        "p358",
+        "p359",
+        "p360",
+        "p361"
+      ],
+      "context_ids": [
+        "c343"
+      ],
+      "elements": [
+        {
+          "id": "a2_u1",
+          "heading": "1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 344,
+            "start_column": 0,
+            "end_line": 346,
+            "end_column": 159
+          },
+          "passage_ids": [
+            "p344",
+            "p345",
+            "p346"
+          ]
+        },
+        {
+          "id": "a2_u2",
+          "heading": "2 unsur mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 347,
+            "start_column": 0,
+            "end_line": 354,
+            "end_column": 85
+          },
+          "passage_ids": [
+            "p347",
+            "p348",
+            "p349",
+            "p350",
+            "p351",
+            "p352",
+            "p353",
+            "p354"
+          ]
+        },
+        {
+          "id": "a2_u3",
+          "heading": "3 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 355,
+            "start_column": 0,
+            "end_line": 357,
+            "end_column": 86
+          },
+          "passage_ids": [
+            "p355",
+            "p356",
+            "p357"
+          ]
+        },
+        {
+          "id": "a2_u4",
+          "heading": "4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 358,
+            "start_column": 0,
+            "end_line": 361,
+            "end_column": 87
+          },
+          "passage_ids": [
+            "p358",
+            "p359",
+            "p360",
+            "p361"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 304,
+    "end_line": 361,
+    "source_span": {
+      "start_line": 304,
+      "start_column": 0,
+      "end_line": 361,
+      "end_column": 87
+    },
+    "notes": [
+      "Kedua dakwaan kumulatif diperiksa terpisah meskipun masing-masing merujuk Pasal 362 KUHP; dakwaan kedua secara eksplisit mengambil alih temuan unsur barangsiapa dari dakwaan kesatu."
+    ]
+  }
+}

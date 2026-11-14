@@ -1,0 +1,631 @@
+{
+  "packet_id": "b700559643a6a6f6f9e93ecff14aa50e",
+  "case_id": "b700559643a6a6f6f9e93ecff14aa50e",
+  "case_label": "b700559643a6a6f6f9e93ecff14aa50e.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/b700559643a6a6f6f9e93ecff14aa50e.xml",
+    "sha256": "b958ad80c689a64a4b7ab4679e721c5ace2eebc48a3f9267f94905cc0055bb9f",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa hij",
+      "line": 142,
+      "section": "fakta",
+      "column_start": 96,
+      "column_end": 117,
+      "id": "p142"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barang siapa dalam pengertian hukum adalah setiap subjek hukum pendukung hak dan kewajiban baik badan hukum maupun perorangan yang mampu mempertanggungjawabkan perbuatannya dihadapan hukum sesuai dengan pasal 2 kuhp yang mengatakan bahwa ketentuan pidana dalam perundang undangan indonesia diterapkan bagi setiap orang yang melakukan suatu delik di indonesia",
+      "line": 143,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 388,
+      "id": "p143"
+    },
+    {
+      "text": "menimbang bahwa dalam kaitan ini orang sebagai subjek hukum sebagaimana layaknya haruslah memenuhi kriteria kemampuan dan kecakapan bertanggung jawab secara hukum atau yang disebut juga sebagai syarat subjektif dan syarat objektif",
+      "line": 144,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 230,
+      "id": "p144"
+    },
+    {
+      "text": "bahwa secara objektif orang yang disangka atau didakwa melakukan tindak pidana haruslah sudah dewasa secara hukum serta cakap dan mampu dalam arti tidak terganggu akal pikirannya serta dapat memahami dan menyadari sepenuhnya akan apa yang diperbuat hingga akibat yang bakal ditimbulkan dari perbuatannya itu",
+      "line": 145,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 307,
+      "id": "p145"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara ini secara objektif sesuai fakta fakta di persidangan bahwa terdakwa rival rizali bin saefulloh dengan identitasnya sebagaimana tersebut di atas dan telah dibenarkan serta diakui kebenarannya di persidangan ternyata adalah seorang laki laki yang telah dewasa menurut hukum dan berada dalam keadaan sehat jasmani dan rohani sedangkan secara subjektif terdakwa rival rizali bin saefulloh sebagai subjek hukum tidak ternyata sedang dalam keadaan berhalangan untuk mempertanggungjawabkan perbuatannya sehingga dengan demikian unsur barang siapa yang dimaksud dalam pasal ini telah terpenuhi",
+      "line": 146,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 616,
+      "id": "p146_1"
+    },
+    {
+      "text": "ad 2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 146,
+      "section": "fakta",
+      "column_start": 617,
+      "column_end": 747,
+      "id": "p146_2"
+    },
+    {
+      "text": "menimbang bahwa dalam unsur kedua ini undang undang menentukan secara alternatif perbuatan perbuatan mana yang dilarang oleh undang terpenuhi oleh perbuatan terdakwa maka telah cukup untuk dinyatakan bahwa perbuatan terdakwa memenuhi undur kedua tersebut",
+      "line": 147,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 254,
+      "id": "p147"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang telah terungkap dipersidangan berupa keterangan saksi saksi dan bukti bukti serta pengakuan terdakwa sendiri bahwa terdakwa telah melakukan pencurian sepeda motor pertama pada hari rabu tanggal 5 november 2014 jam 15 00 wib di cibeureum kp pajagan sari desa cibeureum kec kertasari kab bandung sepeda motor vega r milik ibu bidan selanjutnya masih pada hari dan tanggal yang sama sekitar jam 15 30 wib di jl cibaliung desa cihawuk kec kertasari kab bandung sepeda motor honda cbr dengan cara menyalip sepeda motor tersebut kemudian men jatuh nya tepat didepan sepeda motor korban dengan demikian unsur kedua ini telah terpenuhi adanya",
+      "line": 148,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 679,
+      "id": "p148_1"
+    },
+    {
+      "text": "ad 3 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 148,
+      "section": "fakta",
+      "column_start": 680,
+      "column_end": 979,
+      "id": "p148_2"
+    },
+    {
+      "text": "menimbang bahwa dalam unsur kedua ini undang undang menentukan secara alternatif perbuatan perbuatan mana yang dilarang oleh undang undang artinya bahwa perbuatan terdakwa tidak harus memenuhi semua elemen dari unsur tersebut tetapi apabila salah satu elemen unsur tersebut terpenuhi oleh perbuatan terdakwa maka telah cukup untuk dinyatakan bahwa perbuatan terdakwa memenuhi undur kedua tersebut",
+      "line": 149,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 396,
+      "id": "p149"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang telah terungkap dipersidangan berupa keterangan saksi saksi dan bukti bukti serta pengakuan terdakwa sendiri bahwa terdakwa telah melakukan pencurian sepeda motor pertama pada hari rabu tanggal 5 november 2014 jam 15 00 wib di cibeureum kp pajagan sari desa cibeureum kec kertasari kab bandung sepeda motor vega r milik ibu bidan dengan cara membacok sehingga sadel dan tangan korban mengakibatkan luka selanjutnya masih pada hari dankorban dengan cara menarik narik baju korban sampai robek dan terjatuh yang mengakibatkan luka dikaki dengan demikian unsur kedua ini telah terpenuhi adanya",
+      "line": 150,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 635,
+      "id": "p150_1"
+    },
+    {
+      "text": "ad 4 jika perbuatan dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 150,
+      "section": "fakta",
+      "column_start": 636,
+      "column_end": 708,
+      "id": "p150_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang telah terungkap dipersidangan berupa keterangan saksi saksi dan bukti bukti serta pengakuan terdakwa sendiri bahwa terdakwa telah melakukan pencurian sepeda motor pertama pada hari rabu tanggal 5 november 2014 jam 15 00 wib di cibeureum kp pajagan sari desa cibeureum kec kertasari kab bandung sepeda motor vega r milik ibu bidan dengan cara membacok sehingga sadel dan tangan korban mengakibatkan luka selanjutnya masih pada hari dan tanggal yang sama sekitar jam 15 30 wib di jl cibaliung desa cihawuk kec kertasari kab bandung sepeda motor honda cbr dengan cara menyalip sepeda motor tersebut kemudian men jatuh nya tepat didepan sepeda motor korban dengan cara menarik narik baju korban sampai robek dan terjatuh yang mengakibatkan luka dikaki yang dilakukan terdakwa bersama dengan temannya yang bernama sdr deden dpo dengan demikian unsur kedua ini telah terpenuhi adanya",
+      "line": 151,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 922,
+      "id": "p151_1"
+    },
+    {
+      "text": "ad 5 dalam hal perbarengan beberapa perbutan yang harus dipandang sebagai perbuatan yang berdiri sendiri sehingga merupakan beberapa kejahatan",
+      "line": 151,
+      "section": "fakta",
+      "column_start": 923,
+      "column_end": 1065,
+      "id": "p151_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang telah terungkap dipersidangan berupa keterangan saksi saksi dan bukti bukti serta pengakuan terdakwa sendiri bahwa terdakwa dan temannya yang bernama sdr deden dpo telah melakukan pencurian sepeda motor pertama pada hari rabu tanggal 5 november 2014 jam 15 00 wib di cibeureum kp pajagan sari desa cibeureum kec kertasari kab bandung sepeda motor vega r milik ibu bidan selanjutnya masih pada hari dan tanggal yang sama sekitar jam 15 30 wib di jl cibaliung desa cihawuk kec kertasari kab bandung sepeda motor honda cbr dengan cara menyalip sepeda motor tersebut kemudian",
+      "line": 152,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 616,
+      "id": "p152"
+    },
+    {
+      "text": "ad 1 barang siapa hij",
+      "line": 159,
+      "section": "fakta",
+      "column_start": 96,
+      "column_end": 117,
+      "id": "p159"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barang siapa dalam pengertian hukum adalah setiap subjek hukum pendukung hak dan kewajiban baik badan hukum maupun perorangan yang mampu mempertanggungjawabkan perbuatannya dihadapan hukum sesuai dengan pasal 2 kuhp yang mengatakan bahwa ketentuan pidana dalam perundang undangan indonesia diterapkan bagi setiap orang yang melakukan suatu delik di indonesia",
+      "line": 160,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 388,
+      "id": "p160"
+    },
+    {
+      "text": "menimbang bahwa dalam kaitan ini orang sebagai subjek hukum sebagaimana layaknya haruslah memenuhi kriteria kemampuan dan kecakapan bertanggung jawab secara hukum atau yang disebut juga sebagai syarat subjektif dan syarat objektif",
+      "line": 161,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 230,
+      "id": "p161"
+    },
+    {
+      "text": "bahwa secara objektif orang yang disangka atau didakwa melakukan tindak pidana haruslah sudah dewasa secara hukum serta cakap dan mampu dalam arti tidak terganggu akal pikirannya serta dapat memahami dan menyadari sepenuhnya akan apa yang diperbuat hingga akibat yang bakal ditimbulkan dari perbuatannya itu di persidangan bahwa terdakwa rival rizali bin saefulloh dengan identitasnya sebagaimana tersebut di atas dan telah dibenarkan serta diakui kebenarannya di persidangan ternyata adalah seorang laki laki yang telah dewasa menurut hukum dan berada dalam keadaan sehat jasmani dan rohani sedangkan secara subjektif terdakwa rival rizali bin saefulloh sebagai subjek hukum tidak ternyata sedang dalam keadaan berhalangan untuk mempertanggungjawabkan perbuatannya sehingga dengan demikian unsur barang siapa yang dimaksud dalam pasal ini telah terpenuhi",
+      "line": 162,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 855,
+      "id": "p162_1"
+    },
+    {
+      "text": "ad 2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 162,
+      "section": "fakta",
+      "column_start": 856,
+      "column_end": 986,
+      "id": "p162_2"
+    },
+    {
+      "text": "menimbang bahwa dalam unsur kedua ini undang undang menentukan secara alternatif perbuatan perbuatan mana yang dilarang oleh undang undang artinya bahwa perbuatan terdakwa tidak harus memenuhi semua elemen dari unsur tersebut tetapi apabila salah satu elemen unsur tersebut terpenuhi oleh perbuatan terdakwa maka telah cukup untuk dinyatakan bahwa perbuatan terdakwa memenuhi undur kedua tersebut",
+      "line": 163,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 396,
+      "id": "p163"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang telah terungkap dipersidangan berupa keterangan saksi saksi dan bukti bukti serta pengakuan terdakwa sendiri bahwa terdakwa telah melakukan pencurian sepeda motor pertama pada hari rabu tanggal 5 november 2014 jam 15 00 wib di cibeureum kp pajagan sari desa cibeureum kec kertasari kab bandung sepeda motor vega r milik ibu bidan selanjutnya masih pada hari dan tanggal yang sama sekitar jam 15 30 wib di jl cibaliung desa cihawuk kec kertasari kab bandung sepeda motor honda cbr dengan cara menyalip sepeda motor tersebut kemudian men jatuh nya tepat didepan sepeda motor korban dengan demikian unsur kedua ini telah terpenuhi adanya",
+      "line": 164,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 679,
+      "id": "p164_1"
+    },
+    {
+      "text": "ad 3 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 164,
+      "section": "fakta",
+      "column_start": 680,
+      "column_end": 923,
+      "id": "p164_2"
+    },
+    {
+      "text": "menimbang bahwa dalam unsur kedua ini undang undang menentukan secara alternatif perbuatan perbuatan mana yang dilarang oleh undang undang artinya bahwa perbuatan terdakwa tidak harus memenuhi semua elemen dari unsur tersebut tetapi apabila salah satu elemen unsur tersebut terpenuhi oleh perbuatan terdakwa maka telah cukup untuk dinyatakan bahwa perbuatan terdakwa memenuhi undur kedua tersebut",
+      "line": 165,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 396,
+      "id": "p165"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang telah terungkap dipersidangan berupa keterangan saksi saksi dan bukti bukti serta pengakuan terdakwa sendiri bahwa terdakwa telah melakukan pencurian sepeda motor pertama pada hari rabu tanggal 5 november 2014 jam 15 00 wib di cibeureum kp pajagan sari desa cibeureum kec kertasari kab bandung sepeda motor vega r milik ibu bidan dengan cara membacok sehingga sadel dan tangan korban mengakibatkan luka selanjutnya masih pada hari dan tanggal yang sama sekitar jam 15 30 wib di jl cibaliung desa cihawuk kec kertasari kab bandung sepeda motor honda cbr dengan cara menyalip sepeda motor tersebut kemudian men jatuh nya tepat didepan sepeda motor korban dengan cara menarik narik baju korban sampai robek dan terjatuh yang mengakibatkan luka dikaki dengan demikian unsur kedua ini telah terpenuhi adanya",
+      "line": 166,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 847,
+      "id": "p166_1"
+    },
+    {
+      "text": "ad 4 jika perbuatan dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 166,
+      "section": "fakta",
+      "column_start": 848,
+      "column_end": 920,
+      "id": "p166_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang telah terungkap dipersidangan berupa keterangan saksi saksi dan bukti bukti serta pengakuan terdakwa sendiri bahwa terdakwa telah melakukan pencurian sepeda motor pertama pada hari rabu tanggal 5 november 2014 jam 15 00 wib di cibeureum kp pajagan sari desa cibeureum kec kertasari kab bandung sepeda motor vega r milik ibu bidan dengan cara membacok sehingga sadel dan tangan korban mengakibatkan luka selanjutnya masih pada hari dan tanggal yang sama sekitar jam 15 30 wib di jl cibaliung desa cihawuk kec kertasari kab bandung sepeda motor honda cbr dengan cara menyalip korban dengan cara menarik narik baju korban sampai robek dan terjatuh yang luka dikaki yang dilakukan terdakwa bersama dengan mengakibatkan temannya yang bernama sdr deden dpo dengan demikian unsur kedua ini telah terpenuhi adanya",
+      "line": 167,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 850,
+      "id": "p167_1"
+    },
+    {
+      "text": "ad 5 jika niat untuk itu telah nyata dari adanya permulaan pelaksanaan dan tidak selesainya pelaksanaan itu bukan semata mata disebabkan karena kehendaknya sendiri",
+      "line": 167,
+      "section": "fakta",
+      "column_start": 851,
+      "column_end": 1014,
+      "id": "p167_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang telah terungkap dipersidangan berupa keterangan saksi saksi dan bukti bukti serta pengakuan terdakwa sendiri bahwa terdakwa dan temannya yang bernama sdr deden dpo telah melakukan pencurian sepeda motor pertama pada hari rabu tanggal 5 november 2014 jam 15 00 wib di cibeureum kp pajagan sari desa cibeureum kec kertasari kab bandung sepeda motor vega r milik ibu bidan dengan cara membacok sehingga sadel dan tangan korban mengakibatkan luka tetapi masih dapat melarikan diri kabur dari terdakwa dan temannya yang bernama sdr deden dpo dengan demikian unsur kedua ini telah terpenuhi adanya",
+      "line": 168,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 636,
+      "id": "p168"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang dikemukakan di atas selanjutnya majelis hakim akan mempertimbangkan apakah dengan adanya fakta fakta hukum yang terungkap di persidangan dapat menyatakan terdakwa bersalah atau tidak melakukan perbuatan sebagaimana didakwakan oleh jaksa penuntut umum kepadanya sehingga akan dijatuhi pidana atau terbukti tetapi tidak merupakan tindak pidana sehingga terdakwa akan dilepas dari tuntutan hukum atau sama sekali tidak terbukti sehingga akan dibebaskan dari segala dakwaan",
+      "line": 133,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 514,
+      "id": "c133"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan dari fakta fakta yang terungkap dipersidangan tersebut majelis hakim selanjutnya akan meneliti dan mempertimbangkan apakah secara yuridis perbuatan terdakwa memenuhi unsur unsur dakwaan jaksa penuntut umum seperti tersebut dalam surat dakwaannya",
+      "line": 134,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 273,
+      "id": "c134"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah diajukan dipersidangan dengan dakwaan alternatif yaitu kesatu pasal 365 ayat 2 ke 2 kuhp jo pasal 65 ayat 1 kuhp dan kedua pasal 365 ayat 2 ke 2 kuhp jo pasal 53 ayat 1 kuhp",
+      "line": 135,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 204,
+      "id": "c135"
+    },
+    {
+      "text": "menimbang bahwa dakwaan kesatu jaksa penuntut umum adalah kesatu pasal 365 ayat 2 ke 2 kuhp jo pasal 65 ayat 1 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 136,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 158,
+      "id": "c136"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 137,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c137"
+    },
+    {
+      "text": "2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 138,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "c138"
+    },
+    {
+      "text": "3 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau tertangkap mempermudah pencurian atau dalam hal tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 139,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 296,
+      "id": "c139"
+    },
+    {
+      "text": "4 jika perbuatan dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 140,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 69,
+      "id": "c140"
+    },
+    {
+      "text": "5 dalam hal perbarengan beberapa perbutan yang harus dipandang sebagai perbuatan yang berdiri sendiri sehingga merupakan",
+      "line": 141,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 120,
+      "id": "c141"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkannya sebagai berikut",
+      "line": 142,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "c142"
+    },
+    {
+      "text": "menimbang bahwa dakwaan kesatu jaksa penuntut umum adalah kedua pasal 365 ayat 2 ke 2 kuhp jo pasal 53 ayat 1 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 153,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 157,
+      "id": "c153"
+    },
+    {
+      "text": "1 barang siapa hij",
+      "line": 154,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 18,
+      "id": "c154"
+    },
+    {
+      "text": "2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 155,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "c155"
+    },
+    {
+      "text": "3 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau tertangkap mempermudah pencurian atau dalam hal tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 156,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 296,
+      "id": "c156"
+    },
+    {
+      "text": "4 jika perbuatan dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 157,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 69,
+      "id": "c157"
+    },
+    {
+      "text": "5 jika niat untuk itu telah nyata dari adanya permulaan pelaksanaan tidak selesainya pelaksanaan itu bukan semata mata dan disebabkan karena kehendaknya sendiri",
+      "line": 158,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 160,
+      "id": "c158"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkannya sebagai berikut",
+      "line": 159,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "c159"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat 2 ke 2 KUHP jo Pasal 65 ayat 1 KUHP"
+      ],
+      "charge": "dakwaan kesatu",
+      "source_span": {
+        "start_line": 136,
+        "start_column": 0,
+        "end_line": 152,
+        "end_column": 616
+      },
+      "passage_ids": [
+        "p142",
+        "p143",
+        "p144",
+        "p145",
+        "p146_1",
+        "p146_2",
+        "p147",
+        "p148_1",
+        "p148_2",
+        "p149",
+        "p150_1",
+        "p150_2",
+        "p151_1",
+        "p151_2",
+        "p152"
+      ],
+      "context_ids": [
+        "c136",
+        "c137",
+        "c138",
+        "c139",
+        "c140",
+        "c141",
+        "c142"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barang siapa hij",
+          "source_span": {
+            "start_line": 142,
+            "start_column": 96,
+            "end_line": 146,
+            "end_column": 617
+          },
+          "passage_ids": [
+            "p142",
+            "p143",
+            "p144",
+            "p145",
+            "p146_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 146,
+            "start_column": 617,
+            "end_line": 148,
+            "end_column": 680
+          },
+          "passage_ids": [
+            "p146_2",
+            "p147",
+            "p148_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+          "source_span": {
+            "start_line": 148,
+            "start_column": 680,
+            "end_line": 150,
+            "end_column": 636
+          },
+          "passage_ids": [
+            "p148_2",
+            "p149",
+            "p150_1"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 jika perbuatan dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 150,
+            "start_column": 636,
+            "end_line": 151,
+            "end_column": 923
+          },
+          "passage_ids": [
+            "p150_2",
+            "p151_1"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 dalam hal perbarengan beberapa perbuatan yang harus dipandang sebagai perbuatan yang berdiri sendiri sehingga merupakan beberapa kejahatan",
+          "source_span": {
+            "start_line": 151,
+            "start_column": 923,
+            "end_line": 152,
+            "end_column": 616
+          },
+          "passage_ids": [
+            "p151_2",
+            "p152"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "articles": [
+        "Pasal 365 ayat 2 ke 2 KUHP jo Pasal 53 ayat 1 KUHP"
+      ],
+      "charge": "dakwaan kedua",
+      "source_span": {
+        "start_line": 153,
+        "start_column": 0,
+        "end_line": 168,
+        "end_column": 636
+      },
+      "passage_ids": [
+        "p159",
+        "p160",
+        "p161",
+        "p162_1",
+        "p162_2",
+        "p163",
+        "p164_1",
+        "p164_2",
+        "p165",
+        "p166_1",
+        "p166_2",
+        "p167_1",
+        "p167_2",
+        "p168"
+      ],
+      "context_ids": [
+        "c153",
+        "c154",
+        "c155",
+        "c156",
+        "c157",
+        "c158",
+        "c159"
+      ],
+      "elements": [
+        {
+          "id": "a2_u1",
+          "heading": "Ad 1 barang siapa hij",
+          "source_span": {
+            "start_line": 159,
+            "start_column": 96,
+            "end_line": 162,
+            "end_column": 856
+          },
+          "passage_ids": [
+            "p159",
+            "p160",
+            "p161",
+            "p162_1"
+          ]
+        },
+        {
+          "id": "a2_u2",
+          "heading": "Ad 2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 162,
+            "start_column": 856,
+            "end_line": 164,
+            "end_column": 680
+          },
+          "passage_ids": [
+            "p162_2",
+            "p163",
+            "p164_1"
+          ]
+        },
+        {
+          "id": "a2_u3",
+          "heading": "Ad 3 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+          "source_span": {
+            "start_line": 164,
+            "start_column": 680,
+            "end_line": 166,
+            "end_column": 848
+          },
+          "passage_ids": [
+            "p164_2",
+            "p165",
+            "p166_1"
+          ]
+        },
+        {
+          "id": "a2_u4",
+          "heading": "Ad 4 jika perbuatan dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 166,
+            "start_column": 848,
+            "end_line": 167,
+            "end_column": 851
+          },
+          "passage_ids": [
+            "p166_2",
+            "p167_1"
+          ]
+        },
+        {
+          "id": "a2_u5",
+          "heading": "Ad 5 jika niat untuk itu telah nyata dari adanya permulaan pelaksanaan dan tidak selesainya pelaksanaan itu bukan semata mata disebabkan karena kehendaknya sendiri",
+          "source_span": {
+            "start_line": 167,
+            "start_column": 851,
+            "end_line": 168,
+            "end_column": 636
+          },
+          "passage_ids": [
+            "p167_2",
+            "p168"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 133,
+    "end_line": 168,
+    "source_span": {
+      "start_line": 133,
+      "start_column": 0,
+      "end_line": 168,
+      "end_column": 636
+    },
+    "notes": [
+      "Both Ad 1 headings append the source token hij after barang siapa; the selected spans and labels preserve it.",
+      "The line 153 second-analysis introduction says dakwaan kesatu while naming the provision with jo Pasal 53 ayat 1 KUHP; line 135 distinguishes this as dakwaan kedua, so the charge label follows that distinction.",
+      "The second analysis Ad 3 heading at line 164 differs from its line 156 inventory wording; the source selections preserve both."
+    ]
+  }
+}

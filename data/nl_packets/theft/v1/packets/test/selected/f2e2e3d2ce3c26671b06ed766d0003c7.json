@@ -1,0 +1,431 @@
+{
+  "packet_id": "f2e2e3d2ce3c26671b06ed766d0003c7",
+  "case_id": "f2e2e3d2ce3c26671b06ed766d0003c7",
+  "case_label": "f2e2e3d2ce3c26671b06ed766d0003c7.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/f2e2e3d2ce3c26671b06ed766d0003c7.xml",
+    "sha256": "de23164aaa2461ce6153c88d9634341eba33de30cb2ab11263e07552bf46d38f",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 237,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p237"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan setiap orang ialah subyek hukum baik orang pribadi badan hukum maupun badan usaha",
+      "line": 238,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 118,
+      "id": "p238"
+    },
+    {
+      "text": "menimbang bahwa oleh karena unsur setiap orang dalam putusan ini dipertimbangkan mendahului unsur unsur delik lainnya yang belum terbukti maka pembuktian unsur setiap orang disini hanya dimaksudkan sebagai tindak lanjut pemeriksaan penuntut umum atas pelimpahan tersangka beserta berkasnya dari penuntut umum untuk menghindari kekeliruan mengenai orangnya atau error in persona",
+      "line": 239,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 377,
+      "id": "p239"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara ini penuntut umum telah menghadapkan seorang terdakwa kemuka persidangan yang lengkap dengan segala identitasnya mengaku bernama terdakwa i ari chandra alias alex alias afdal alias siaf bin m kamil terdakwa ii fauzan azim bin syahrial manday terdakwa iii deri iskandar alias david bin sumarman dan terdakwa iv miranti sabaniah binti yunan suparman dan setelah majelis meneliti identitas terdakwa antara yang tercantum dalam bap penyidikan dan surat dakwaan penuntut umum dengan yang dinyatakan di sidang dan dihubungkan dengan alat alat bukti ternyata telah sesuai dengan satu sama lain dan cocok pada diri orangnya",
+      "line": 240,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 645,
+      "id": "p240"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian terdakwa i ari chandra alias alex alias afdal alias siaf bin m kamil terdakwa ii fauzan azim bin syahrial manday terdakwa iii deri iskandar alias david bin sumarman dan terdakwa iv miranti sabaniah binti yunan suparman inilah orang yang dimaksud sebagai terdakwa dan oleh karena itu apabila nanti perbuatannya dapat memenuhi unsur unsur delik lainnya dalam pertimbangan hukum dibawah ini kepadanya akan dipandang sebagai subyek hukum dan dimintakan pertanggungjawaban pidana",
+      "line": 241,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 506,
+      "id": "p241"
+    },
+    {
+      "text": "menimbang bahwa atas dasar pertimbangan hukum di atas majelis hakim berpendapat bahwa unsur ke 1 telah terpenuhi menurut hukum pada diri terdakwa",
+      "line": 242,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 145,
+      "id": "p242"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang sebagian atau seluruhnya milik orang lain",
+      "line": 243,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "p243"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan dengan unsur mengambil secara gramatikal adalah memegang sesuatu kemudian dibawa baik diangkat digunakan atau disimpan kamus besar bahasa indonesia edisi iii cet ke 3 balai pustaka jakarta 2003 hal 36",
+      "line": 244,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 237,
+      "id": "p244"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur sesuatu barang zaak adalah segala apapun yang merupakan obyek suatu hak milik yang dapat berupa barang berwujud barang bergerak maupun tidak bergerak dan barang tidak berwujud yan pramadya puspa kamus hukum aneka ilmu semarang 1977 hal 105",
+      "line": 245,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 282,
+      "id": "p245"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur yang seluruhnya aau sebagian milik orang lain adalah barang ini sebagian atau bahkan seluruhnya adalah milik orang lain secara sah menurut hukum",
+      "line": 246,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 187,
+      "id": "p246"
+    },
+    {
+      "text": "menimbang bahwa dari uraian pengertian unsur diatas dikaitkan dengan keterangan para saksi keterangan terdakwa serta barang bukti yang diajukan dipersidangan maka dapat diketahui bahwa",
+      "line": 247,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 184,
+      "id": "p247"
+    },
+    {
+      "text": "pada hari kamis tanggal 31 mei 2018 di atm bank bca area spbu depan terminal anjuk ladang termasuk kel kauman kec nganjuk kab nganjuk terdakwa ari chandra turun dari mobil lalu masuk ke atm bank bca dan menempelkan stiker bertuliskan nomor call centre 085846066008 pelayanan kerusakan mesin atm di tutup tombol mesin atm yang mana nomor tersebut adalah nomor hp milik terdakwa ari chandra kemudian terdakwa ari chandra memotong kayu korek api dengan menggunakan pisau cutter kemudian memasukkanya ke dalam lubang kartu di mesin atm dengan menggunakan kartu atm yang sudah dimodifikasi setelah kayu korek api tersebut masuk ke dalam mesin atm muncul tulisan pemberitahuan bahwa mesin tidak bisa beroperasi 5 menit kemudian mesin atm normal kembali lalu terdakwa fauzan memasukkan kartu atm ke mesin atm dengan tujuan merusak mesin atm tersebut jika dimasukkan kartu atm di mesin atm maka kartu atm akan keluar secara otomatis dan pada layar monitor ada pemberitahuan bahwa mesin tidak bisa beroperasi lalu 5 menit kemudian mesin normal kembali layar monitor normal tetapi jika dimasukkan kartu atm maka kartu atm akan tersangkut tidak bisa keluar kemudian terdakwa ari chandra dan terdakwa fauzan masuk mobil bergabung dengan terdakwa deri dan terdakwa miranti sambil menunggu orang yang akan mengambil uang di atm bca tersebut",
+      "line": 248,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1326,
+      "id": "p248"
+    },
+    {
+      "text": "tidak berselang sekitar jam 18 00 wib saksi wijayanti datang ke atm bank bca di area spbu depan terminal nganjuk untuk mengambil uang ketika saksi wijayanti masuk ke dalam atm lalu terdakwa deri turun dari mobil berpura pura mengantri dibelakang saksi wijayanti ketika saksi wijayanti memasukkan kartu atm tiba tiba kartu atm milik saksi wijayanti tertelan atau tidak bisa keluar lalu ketika saksi wijayanti mau keluar dari ruang atm terdakwa deri yang pura pura mengantri bertanya kenapa buk yang dijawab saksi wijayanti atm saya tertelan kemudian terdakwa deri masuk ke dalam ruang atm bersama saksi wijayanti dan menyuruh saksi wijayanti untuk menghubungi nomor hp call center bca yang di stiker yang ditempel di mesin atm lalu saksi wijayanti menelpon nomor hp call center seperti arahan terdakwa deri tersebut ketika tersambung diterima oleh terdakwa ari chandra selamat malam ada yang bisa saya bantu dari pihak bank bca bagian tekhnisi yang dijawab oleh saksi wijayanti pak kartu saya ketelan dan tidak bisa keluar lagi yang dijawab terdakwa ari chandra baiklah bu kami akan bantu mengeluarkan kartu ibu secara otomatis tapi ibu harus mengganti pin ibu dengan pin yang baru baiklah kalau begitu ibu ikuti petunjuk dari kami tekan tombol bintang dibawah angka 7 dan masukkan 6 digit pin baru ibu ditekan lagi pagar dibawah angka 9 diakhiri dengan tekan cancel ditekan terus jangan dilepas dulu untuk diaktifkan pin baru pin lama harus dihapus dulu berapa pin lama ibu biar kita hapus dulu saksi wijayanti menjawab pin lama saya 567890 kartu tidak bisa keluar pak terdakwa ari chandra berkata kartu ibu mengalami kerusakan jadi mesin atm kami tidak bisa mengeluarkan kartu ibu jadi untuk saat ini kartu ibu kita blokir dan ibu besok langsung datang ke kantor cabang bca terdekat supaya tidak ada kesalah pahaman antara nasabah dengan pihak bank informasi saldo terakhir masih ingat dijawab saksi wijayanti saldo terakhir saya sekitar rp 5 000 lima ribu rupiah tetapi saya ada transfer sekitar 400 500 dollar lalu terdakwa ari chandra berkata baiklah terima kasih untuk informasinya selamat malam bca kemudian telepon ditutup karena kartu atm milik saksi wijayanti tetap tidak bisa keluar kemudian saksi keluar dari ruang atm dan pergi",
+      "line": 249,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 2239,
+      "id": "p249"
+    },
+    {
+      "text": "bahwa sesudah saksi wijayant i pergi kemudian lalu terdakwa ari chandra dan terdakwa sabaniah keluar dari mobil dan masuk ke ruang atm untuk mengambil kartu atm milik saksi wijayanti dengan menggunakan gergaji besi sementara terdakwa sabaniah berdiri disamping terdakwa ari chandra dengan tujuan menghalangi pandangan orang saat terdakwa ari chandra berusaha mengeluarkan kartu atm setelah berhasil terdakwa ari chandra terdakwa sabaniah terdakwa fauzan dan terdakwa deri mengendarai mobil kearah barat mencari mesin atm terdekat kemudian berhenti di depan toko swalayan diva mart kemudian masuk ke ruang atm bri dengan tujuan mengambil isi atau saldo dari rekening milik saksi wijayanti namun saldonya masih kosong kemudian kartu atm tetap terdakwa ari chandra simpan dengan tujuan jika tranferan ke rekening saksi wijayanti telah masuk maka terdakwa dapat mengambilnya",
+      "line": 250,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 870,
+      "id": "p250"
+    },
+    {
+      "text": "bahwa saksi wijayanti setelah pergi dari area spbu merasa curiga dengan orang orang yang mengantri di belakang saksi ketika mengambil uang segera menuju ke polres nganjuk dan melaporkan kejadian yang menimpa saksi wijayanti dengan memberikan gambaran para terdakwa yang mengendarai mobil warna silver metalik dengan nopol d segera saksi endro santoso bersama tim opsnal polres nganjuk melakukan patrol di area spbu depan terminal nganjuk dan mengejar kearah barat dan berhasil menghentikan para terdakwa yang mengandarai mobil toyota calya 1 2 m t warna silver metalik nopol d 1805 afo di jalan wilayah guyangan dan kemudian membawa para terdakwa ke polres nganjuk",
+      "line": 251,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 664,
+      "id": "p251"
+    },
+    {
+      "text": "menimbang bahwa pengertian suatu barang sebagai benda yang memiliki nilai ekonomis hal tersebut terbukti karena memang suatu fakta bahwa kartu atm paspor bca gold no 5307952001576587 atas nama wijayanti tersebut tidak bisa didapatkan begitu saja secara gratis sebagaimana pengakuan saksi saksi wijayanti yang menyatakan akibat perbuatan para terdakwa tersebut saksi merasa dirugikan",
+      "line": 252,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 382,
+      "id": "p252"
+    },
+    {
+      "text": "menimbang bahwa dari uraian pertimbangan tersebut diatas maka dapat diketahui bahwa unsur ke 2 ini telah terbukti menurut hukum pada perbuatan yang dilakukan oleh para terdakwa",
+      "line": 253,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 176,
+      "id": "p253"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud dimiliki dengan melawan hukum melawan hak",
+      "line": 254,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 66,
+      "id": "p254"
+    },
+    {
+      "text": "menimbang bahwa pengertian unsur dengan maksud disini menjelaskan tentang adanya suatu kesengajaan untuk dapat mencapai suatu tujuan atau kehendak yang ingin dicapai oleh pelaku dengan perbuatan yang sadar dengan tujuannya",
+      "line": 255,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 222,
+      "id": "p255"
+    },
+    {
+      "text": "menimbang bahwa pengertian unsur dimiliki dengan melawan hukum adalah suatu bentuk penguasaan sepenuhnya atau pengalihan sesuatu barang kepada pihak lain dimana dalam pencapaiannya telah merugikan atau tidak memperdulikan hak dari pemilik barang tersebut atau bertentangan dengan hak subyektif orang lain atas barang tersebut dan bertentangan dengan kewajiban hukum pelaku sendiri",
+      "line": 256,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 380,
+      "id": "p256"
+    },
+    {
+      "text": "menimbang bahwa dalam membuktikan unsur ini berdasarkan pemeriksaan saksi saksi terdakwa dan barang bukti yang terungkap dipersidangan diperoleh fakta bahwa para terdakwa telah melakukan perbuatan mengambil barang berupa kartu atm paspor bca gold no 5307952001576587 atas nama wijayanti dengan tanpa hak atau meminta persetujuan dari pemiliknya dan para terdakwa sadar bahwa kartu atm paspor bca gold no 5307952001576587 atas nama wijayanti tersebut adalah milik saksi wijayanti atau setidak tidaknya milik orang lain selanjutnya setelah mengambil barang tersebut dimaksud para terdakwa akan menggunakannya untukmengambil uang yang ada dalam buku tabungan milik saksi wijayanti dengan memakai kartu atm tersebut",
+      "line": 257,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 711,
+      "id": "p257"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berkeyakinan bahwa unsur ke 3 ini telah terbukti dan terpenuhi menurut hukum pada perbuatan terdakwa",
+      "line": 258,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "p258"
+    },
+    {
+      "text": "ad 4 unsur yang dilakukan oleh dua orang atau lebih",
+      "line": 259,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "p259"
+    },
+    {
+      "text": "menimbang bahwa unsure ini mengisyaratkan bahwa perbuatan pidana tersebut diharuskan dilakukan oleh dua orang atau lebih",
+      "line": 260,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 120,
+      "id": "p260"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian keterangan para saksi keterangan terdakwa serta barang bukti yang diajukan selama jalannya persidangan ini dapat diketahui suatu fakta bahwa dalam melakukan perbuatan mengambil kartu atm paspor bca gold no 5307952001576587 atas nama wijayanti di mesin atm bank bca yang berada di spbu depan terminal anjuk ladang termasuk kelurahan kauman kecamatan nganjuk kabupaten nganjuk pada hari kamis tanggal 31 mei 2018 para terdakwa melakukannya secara bersama dimana terdakwa ari chandra bertugas menyiapkan semua alat yang dipergunakan untuk melakukan pencurian dan atau penipuan termasuk mobil sebagai sopir kemudian masuk ke mesin atm untuk menempelkan stiker call center yang ia buat merusak mesin atm dengan menggunakan kartu atm yang dimodifikasi dan batang korek api kayu menerima telepon pengaduan gangguan dari korban mengambil atm korban yang tertelan di mesin atm",
+      "line": 261,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 902,
+      "id": "p261"
+    },
+    {
+      "text": "terdakwa fauzan azim bertugas merusak mesin atm yaitu memasukkan kartu atm ke mesin atm setelah terdakwa memasukkan batang korek api kayu ke lubang kartu atm",
+      "line": 262,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 157,
+      "id": "p262"
+    },
+    {
+      "text": "terdakwa deri iskandar alias david bertugas berpura pura mengantri di mesin atm dan menyuruh korban untuk menelpon nomor call center yang ada pada stiker sebelumnya sudah saya tempelkan di atas mesin atm",
+      "line": 263,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "p263"
+    },
+    {
+      "text": "terdakwa miranti sabaniah bertugas masuk ke mesin atm bersama terdakwa ketika terdakwa mengambil kartu atm milik korban yang tertelan dengan tujuan menghalangi atau mengalihkan perhatian orang yang melihat ketika terdakwa mengambil kartu atm korban",
+      "line": 264,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 248,
+      "id": "p264"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uaraian fakta tersebut maka dapat diketahui bahwa perbuatan tersebut dilakukan oleh 4 empat orang sehingga unsur ini telah dapat terbukti pada perbuatan para terdakwa",
+      "line": 265,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 194,
+      "id": "p265"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa terdakwa di dakwa dengan dakwaan alternative subsidaritas yaitu melanggar kesatu primair pasal 363 ayat 1 ke 4 kuhp subsidiair pasal 363 ayat 1 ke 4 kuhp jo pasal 53 kuhp atau kedua primair pasal 378 kuhp jo pasal 55 ayat 1 ke 1 kuhp subsidiair pasal 378 kuhp jo pasal 55 ayat 1 ke 1 kuhp jo pasal 53 kuhp maka diakrenakan dakwaan berbentuk alternative subsidaritas maka majelis hakim berdasarkan fakta fakta hukum yang telah ditemukan dipersidangan berdasarkan keterangan para saksi keterangan terdakwa serta barang bukti yang diajukan dipersidangan akan memilih membuktikan dakwaan kesatu dimana terlebih dahulu majelis hakim akan membuktikan dakwaan primair terlebih dahulu dimana unsur unsur adalah sebagai berikut",
+      "line": 232,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 734,
+      "id": "c232"
+    },
+    {
+      "text": "1 unsur barang siapa",
+      "line": 233,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "c233"
+    },
+    {
+      "text": "2 unsur mengambil sesuatu barang sebagian atau seluruhnya milik orang lain",
+      "line": 234,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 74,
+      "id": "c234"
+    },
+    {
+      "text": "3 unsur dengan maksud dimiliki dengan melawan hukum melawan hak",
+      "line": 235,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 63,
+      "id": "c235"
+    },
+    {
+      "text": "4 unsur yang dilakukan oleh dua orang atau lebih",
+      "line": 236,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 48,
+      "id": "c236"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-4 KUHP"
+      ],
+      "charge": "dakwaan kesatu primair",
+      "source_span": {
+        "start_line": 232,
+        "start_column": 0,
+        "end_line": 265,
+        "end_column": 194
+      },
+      "passage_ids": [
+        "p237",
+        "p238",
+        "p239",
+        "p240",
+        "p241",
+        "p242",
+        "p243",
+        "p244",
+        "p245",
+        "p246",
+        "p247",
+        "p248",
+        "p249",
+        "p250",
+        "p251",
+        "p252",
+        "p253",
+        "p254",
+        "p255",
+        "p256",
+        "p257",
+        "p258",
+        "p259",
+        "p260",
+        "p261",
+        "p262",
+        "p263",
+        "p264",
+        "p265"
+      ],
+      "context_ids": [
+        "c232",
+        "c233",
+        "c234",
+        "c235",
+        "c236"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 237,
+            "start_column": 0,
+            "end_line": 242,
+            "end_column": 145
+          },
+          "passage_ids": [
+            "p237",
+            "p238",
+            "p239",
+            "p240",
+            "p241",
+            "p242"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 unsur mengambil sesuatu barang sebagian atau seluruhnya milik orang lain",
+          "source_span": {
+            "start_line": 243,
+            "start_column": 0,
+            "end_line": 253,
+            "end_column": 176
+          },
+          "passage_ids": [
+            "p243",
+            "p244",
+            "p245",
+            "p246",
+            "p247",
+            "p248",
+            "p249",
+            "p250",
+            "p251",
+            "p252",
+            "p253"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 unsur dengan maksud dimiliki dengan melawan hukum melawan hak",
+          "source_span": {
+            "start_line": 254,
+            "start_column": 0,
+            "end_line": 258,
+            "end_column": 146
+          },
+          "passage_ids": [
+            "p254",
+            "p255",
+            "p256",
+            "p257",
+            "p258"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 unsur yang dilakukan oleh dua orang atau lebih",
+          "source_span": {
+            "start_line": 259,
+            "start_column": 0,
+            "end_line": 265,
+            "end_column": 194
+          },
+          "passage_ids": [
+            "p259",
+            "p260",
+            "p261",
+            "p262",
+            "p263",
+            "p264",
+            "p265"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 232,
+    "end_line": 265,
+    "source_span": {
+      "start_line": 232,
+      "start_column": 0,
+      "end_line": 265,
+      "end_column": 194
+    },
+    "notes": []
+  }
+}

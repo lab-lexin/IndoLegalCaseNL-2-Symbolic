@@ -1,0 +1,649 @@
+{
+  "packet_id": "1456ae780755def7aee9933eb745c9cc",
+  "case_id": "1456ae780755def7aee9933eb745c9cc",
+  "case_label": "1456ae780755def7aee9933eb745c9cc.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/1456ae780755def7aee9933eb745c9cc.xml",
+    "sha256": "216297eaa078644533a50cd81ca9ceff3aad398f6d2269c9708389700cc1e209",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "unsur ke 1 barang siapa",
+      "line": 148,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p148"
+    },
+    {
+      "text": "menimbang bahwa pengertian barang siapa adalah orang atau subyek hukum pendukung hak dan kewajiban yang dapat mempertanggungjawabkan atas perbuatannya",
+      "line": 149,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 150,
+      "id": "p149"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara ini oleh jaksa penuntut umum di persidangan telah dihadapkan terdakwa dan mengaku bernama widiyanto bin sukamto sri wardoyo sesuai identitas lengkap dalam dakwaan jaksa penuntut umum dan selama proses persidangan tidak pernah ada penyangkalan tentang orang yang diajukan jaksa penuntut umum sebagai terdakwa tersebut oleh karena itu majelis hakim berpendapat unsur barang siapa telah terbukti akan tetapiuntuk menyatakan terdakwa bersalah dan dihukum masih perlu dibuktikan unsur unsur lain yang ada dalam dakwaan jaksa penuntut umum",
+      "line": 150,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 563,
+      "id": "p150"
+    },
+    {
+      "text": "unsur ke 2 telah mengambil barang sesuatu",
+      "line": 151,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 41,
+      "id": "p151"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur mengambil yaitu memindahkan suatu barang sehingga barang tersebut telah berpindah dari tempatnya atau sudah bergeser dari tempatnya semula",
+      "line": 152,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 181,
+      "id": "p152"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan sesuatu barang yaitu baik barang berujud mupun tidak berujud dan mempunyai nilai ekonomis dan belum dilepas haknya atau masih berada dalam kekuasaan pemiliknya",
+      "line": 153,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 196,
+      "id": "p153"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan dan dari keterangan para saksi dihubungkan dengan keterangan terdakwa petunjuk dan barang bukti diperoleh fakta hukum sebagai berikut",
+      "line": 156,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 197,
+      "id": "p156"
+    },
+    {
+      "text": "bahwa dalam perkara ini yang dimaksud mengambil adalah berpindahnya barang dari tempat semula ke tempat yang lain bahwa barang yang diambil berupa tas cangklong merk lv warna coklat yang didalamnya berisi 3 tiga buah handphone masing masing blackberry tipe 9800 warna hitam samsung galaxy grand 2 warna putih serta nokia tipe 1200 warna putih dan dompet warna coklat krem yang berisi uang tunai rp 2 500 000 dua juta lima ratus ribu rupiah 1 satu kartu tanda penduduk ktp atas nama linda mega wijayanti 1 satu kartu atm bank bni 1 satu buah kartu atm bank bri 1 satu sim c atas nama linda mega wijayanti dan 1 satu lembar stnk sepeda motor honda scoopy no pol ad 5454 rq semula berada dalam penguasaan korban linda mega wijayanti binti joko mursito yang saat itu sedang berada di pinggir jalan tepatnya di depan rumah saksi wiwik prihdyastuti binti haryanto di jl anggrek kp sekalekan kel kabupaten kec klaten tengah kab klaten yang kemudian oleh terdakwa karena secara terang terangan diambil secara paksa dengan cara merebut penguasaan tas dari tangan korban maka penguasaan tersebut berpindah tangan yang kemudian karena terdakwa berhasil melarikan diri maka penguasaan tas cangklong merk lv warna coklat yang semula berada dalam kekuasaan korban telah berpindah tangan yang dalam artian telah berpindah dari tempat yang semula fakta tersebut dapat dibuktikan berdasarkan persesuaian keterangan para saksi masing masing saksi linda mega wijayanti binti joko mursito saksi wiwik prihdyastuti binti haryanto dan saksi yanuar ichsan yang walaupun keterangannya satu sama lain berbeda namun keterangannya telah membentuk suatu persesuaian keterangan yang dapat membuktikan adanya peristiwa pengambilan barang berupa tas cangklong merk lv warna coklat yang didalamnya berisi 3 tiga buah handphone masing masing blackberry tipe 9800 warna hitam samsung galaxy grand 2 warnaputih serta nokia tipe 1200 warna putih dan dompet warna coklat krem yang berisi uang tunai rp 2 500 000 dua juta lima ratus ribu rupiah 1 satu kartu tanda penduduk ktp atas nama linda mega wijayanti 1 satu kartu atm bank bni 1 satu buah kartu atm bank bri 1 satu sim c atas nama linda mega wijayanti dan 1 satu lembar stnk sepeda motor honda scoopy no pol ad 5454 rq yang semula berada dalam kekuasaan korban telah berpindah ke dalam penguasaan terdakwa hal tersebut semakin diperkuat dengan adanya penyitaan barang bukti berupa hp blackberry tipe 9800 warna hitam dan hp samsung galaxy grand 2 warna putih yang disita dari tangan terdakwa dan terdakwa pun telah membenarkan",
+      "line": 157,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 2545,
+      "id": "p157"
+    },
+    {
+      "text": "menimbang bahwa berdasar uraian tersebut di atas maka unsur ini telah terbukti",
+      "line": 158,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 78,
+      "id": "p158"
+    },
+    {
+      "text": "unsur ke 3 yang sebagian atau seluruhnya kepunyaan orang lain",
+      "line": 159,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "p159"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur yang sebagian atau seluruhnya milik orang lain adalah barang tersebut tidaklah harus seluruhnya milik orang lain tetapi bisa juga hanya sebagian yang milik orang lain akan tetapi barang tersebut berada pada penguasaan atau pengawasan orang lain yang juga berhak atas barang tersebut dan sewaktu mengambil tanpa seijin orang yang bertanggungjawab atas barang tersebut",
+      "line": 160,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 409,
+      "id": "p160"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan dan dari keterangan para saksi dihubungkan dengan keterangan terdakwa dan barang bukti diperoleh fakta hukum bahwa barang yang diambil oleh terdakwa berupa tas cangklong merk lv warna coklat yang didalamnya berisi 3 tiga buah handphone masing masing blackberry tipe 9800 warna hitam samsung galaxy grand 2 warna putih serta nokia tipe 1200 warna putih dan dompet warna coklat krem yang berisi uang tunai rp 2 500 000 dua juta lima ratus ribu rupiah 1 satu kartu tanda penduduk ktp atas nama linda mega wijayanti 1 satu kartu atm bank bni 1 satu buah kartu atm bank bri 1 satu sim c atas nama linda mega wijayanti dan 1 satu lembar stnk sepeda motor honda scoopy no pol ad 5454 rq yang seluruhnya adalah milik korban linda mega wijayanti binti joko mursito fakta ini diperoleh berdasarkan persesuaian keterangan para saksi masing masing saksi linda mega wijayanti binti joko mursito saksi wiwik prihdyastuti binti haryanto dan saksi yanuar ichsan yang telah membenarkan bahwa barang barang tersebut adalah milik korban linda mega wijayanti binti joko mursito dan bukan milik terdakwa dari persesuaian keterangan tersebut ternyata telah dibenarkan pula oleh terdakwa yang pada intinya menyatakan bahwa barang barang yang berhasil diambilnya tersebut kesemuanya adalah bukan milik terdakwa melainkan milik orang lain yaitu korban linda mega wijayanti binti joko mursito",
+      "line": 161,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 1430,
+      "id": "p161"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian tersebut diatas maka unsur ini telah terbukti",
+      "line": 162,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 80,
+      "id": "p162"
+    },
+    {
+      "text": "unsur ke 4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 163,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p163"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur dengan maksud untuk dimiliki secara melawan hukum adalah adanya niat atau kehendak dari terdakwa untuk dapat memiliki atau menguasai seolah olah barang tersebut miliknya tanpa seijin pemiliknya",
+      "line": 164,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 236,
+      "id": "p164"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan dan dari keterangan para saksi dihubungkan dengan keterangan terdakwa dan barang bukti diperoleh fakta hukum bahwa pada saat terdakwa widiyanto bin sukamto sri wardoyo berhasil mengambil barang barang berupa tas cangklong merk lv warna coklat yang didalamnya berisi 3 tiga buah handphone masing masing blackberry tipe 9800 warna hitam samsung galaxy grand 2 warna putih serta nokia tipe 1200 warna putih dan dompet warna coklat krem yang berisi uang tunai rp 2 500 000 dua juta lima ratus ribu rupiah 1 satu kartu tanda penduduk ktp atas nama linda mega wijayanti 1 satu kartu atm bank bni 1 satu buah kartu atm bank bri 1 satu sim c atas nama linda mega wijayanti dan 1 satu lembar stnk sepeda motor honda scoopy no pol ad 5454 rq yang kemudian karena terdakwa telah berhasil menguasai barang barang yang diambilnya tersebut khususnya barang yang berharga diambilnya masing masing berupa uang tunai rp 2 500 000 dua juta lima ratus ribu rupiah dan 3 tiga buah handphone masing masing blackberry tipe 9800 warna hitam samsung galaxy grand 2 warna putih serta nokia tipe 1200 warna putih untuk dimiliki yang kenyataannya uang tunai rp 2 500 000 dua juta lima ratus ribu rupiah telah habis dipergunakan terdakwa sedangkan handphone nokia tipe 1200 warna putih telah dijualnya laku rp 50 000 lima puluh ribu rupiah dan hasilnya telah dinikmati oleh terdakwa terhadap penguasaan barang barang milik korban linda mega wijayanti binti joko mursito yang kemudian sebagian barang hasilnya telah dipergunakan sedangkan 2 dua buah handphone masing masing blackberry tipe 9800 warna hitam dan samsung galaxy grand 2 warna putih belum laku dijual penguasaan tersebut jelas bersifat melawan hukum dan bertentangan dengan hak milik orang lain yang dalam hal ini baik penguasaan barang barang di tangan terdakwa maupun pengunaan uang rp 2 500 000 dan penjualan handphone nokia tipe 1200 warna putih jelas jelas tanpa seijin dan sepengetahuan pemiliknya yang sah fakta tersebut dapat dibuktikan berdasarkan persesuaian keterangan para saksi masing masing saksi linda mega wijayanti binti joko mursito saksi wiwik prihdyastuti binti haryanto dan saksi yanuar ichsan yang kesemuanya telah saling bersesuaian dan telah membentuk suatu rangkaian peristiwa yang dapat membuktikan adanya maksud terdakwa untuk memiliki barang barang milik korban",
+      "line": 165,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 2387,
+      "id": "p165"
+    },
+    {
+      "text": "hal mana nampak semakin jelas adanya fakta teriakan jambret dari saksi linda mega wijayanti binti joko mursito maupun saksi wiwik prihdyastuti binti haryanto yang dengan fakta tersebut menujukkan bahwa pengambilan barang oleh terdakwa yang ditujukan untuk dikuasai dan dimiliki terdakwa jelas tidak dikehendaki oleh korban linda mega wijayanti binti joko mursito dari fakta fakta yang sedemikian tersebut ternyata telah diakui dan dibenarkan oleh terdakwa bahwa maksud mengambil barang milik orang lain tersebut dikarenakan ingin menguasai yang seolah olah sebagai miliknya sendiri sehingga terdakwa dapat dengan bebas menjualnya",
+      "line": 166,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 629,
+      "id": "p166"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian tersebut diatas maka unsur ini telah terbukti",
+      "line": 167,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 80,
+      "id": "p167"
+    },
+    {
+      "text": "unsur ke 5 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicurinya",
+      "line": 168,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 308,
+      "id": "p168"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan dan dari keterangan para saksi dihubungkan dengan keterangan terdakwa petunjuk dan barang bukti diperoleh fakta hukum bahwa terdakwa sewaktu mengambil barang barang milik korban sebagai telah diuraikan pada uraian pertimbangan unsur di atas dilakukan dengan cara menarik langsung tas yang korban san dan kan di bahu sebelah kiri dengan menggunakan tangan kiri terdakwa sehingga tas tersebut tali selempangnya putus dan pengaitnya rusak hal tersebut dilakukan oleh terdakwa untuk memudahkan terdakwa mengambil tas milik korban saksi linda mega wijayanti binti joko mursito yang berisi barang barang sebagaimana telah diraikan pada unsur ke 2 di atas",
+      "line": 169,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 712,
+      "id": "p169"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian tersebut diatas maka unsur ini telah terbukti",
+      "line": 170,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 80,
+      "id": "p170"
+    },
+    {
+      "text": "unsur ke 6 jika perbuatan itu dilakukan pada waktu malam di dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya atau di jalan umum atau di dalam kereta api atau trem yang sedang berjalan",
+      "line": 171,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 201,
+      "id": "p171"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan dan dari keterangan para saksi dihubungkan dengan keterangan terdakwa petunjuk danbarang bukti diperoleh fakta hukum bahwa ada kejadian pencurian pada hari rabu tanggal 15 oktober 2014 sekitar jam 16 15 wib di depan rumah ibu wiwik prihdyastuti di jalan anggrek di dukuh sekalekan kelurahan kabupaten kecamatan klaten tengah kabupaten klaten",
+      "line": 172,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 405,
+      "id": "p172"
+    },
+    {
+      "text": "menimbang bahwa oleh karena kejadian tersebut terjadi sekitar jam 16 15 wib sehingga unsur dilakukan pada waktu malam tidak terbukti",
+      "line": 173,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 132,
+      "id": "p173"
+    },
+    {
+      "text": "menimbang bahwa dari uraian tersebut diatas maka unsur ini tidak terbukti",
+      "line": 174,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 73,
+      "id": "p174"
+    },
+    {
+      "text": "menimbang bahwa oleh karena salah satu unsur dalam dakwaan primair penuntut umum tidak terbukti maka dakwaan primair penuntut umum tidak terbukti pula sehingga terdakwa harus dibebaskan dari dakwaan primair tersebut",
+      "line": 175,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 215,
+      "id": "p175"
+    },
+    {
+      "text": "unsur ke 1 barang siapa",
+      "line": 183,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p183"
+    },
+    {
+      "text": "menimbang bahwa oleh karena unsur barang siapa telah dipertimbangkan dalam dakwaan primair penuntut umum sehingga majelis hakim hanya akan mengambil alih uraian pertimbangan unsur pada dakwaan primair penuntut umum ke dalam unsur ini sehingga unsur barang siapa telah terbukti",
+      "line": 184,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 276,
+      "id": "p184"
+    },
+    {
+      "text": "unsur ke 2 telah mengambil barang sesuatu",
+      "line": 185,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 41,
+      "id": "p185"
+    },
+    {
+      "text": "menimbang bahwa oleh karena unsur ini telah dipertimbangkan dalam dakwaan primair penuntut umum sehingga majelis hakim hanya akan mengambil alih uraian pertimbangan unsur pada dakwaan primair penuntut umum ke dalam unsur ini sehingga unsur ini telah terbukti",
+      "line": 186,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 258,
+      "id": "p186"
+    },
+    {
+      "text": "unsur ke 3 yang sebagian atau seluruhnya kepunyaan orang lain",
+      "line": 187,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "p187"
+    },
+    {
+      "text": "menimbang bahwa oleh karena unsur ini telah dipertimbangkan dalam dakwaan primair penuntut umum sehingga majelis hakim hanya akan mengambilalih uraian pertimbangan unsur pada dakwaan primair penuntut umum ke dalam unsur ini sehingga unsur ini telah terbukti",
+      "line": 188,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 257,
+      "id": "p188"
+    },
+    {
+      "text": "unsur ke 4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 189,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p189"
+    },
+    {
+      "text": "menimbang bahwa oleh karena unsur ini telah dipertimbangkan dalam dakwaan primair penuntut umum sehingga majelis hakim hanya akan mengambil alih uraian pertimbangan unsur pada dakwaan primair penuntut umum ke dalam unsur ini sehingga unsur ini telah terbukti",
+      "line": 190,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 258,
+      "id": "p190"
+    },
+    {
+      "text": "unsur ke 5 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicurinya",
+      "line": 191,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 308,
+      "id": "p191"
+    },
+    {
+      "text": "menimbang bahwa oleh karena unsur ini telah dipertimbangkan dalam dakwaan primair penuntut umum sehingga majelis hakim hanya akan mengambil alih uraian pertimbangan unsur pada dakwaan primair penuntut umum ke dalam unsur ini sehingga unsur ini telah terbukti",
+      "line": 192,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 258,
+      "id": "p192"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah fakta fakta tersebut diatas dapat diterapkan pada dakwaan penuntut umum",
+      "line": 137,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 142,
+      "id": "c137"
+    },
+    {
+      "text": "menimbang bahwa untuk dapat dipersalahkan terdakwa telah melakukan tindak pidana sebagaimana didakwakan kepadanya maka perbuatan terdakwa sebagaimana fakta fakta tersebut diatas haruslah memenuhi unsur unsur pasal yang didakwakan",
+      "line": 138,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 229,
+      "id": "c138"
+    },
+    {
+      "text": "menimbang bahwa terdakwa oleh penuntut umum telah didakwa dengan bentuk dakwaan subsidairitas yaitu dakwaan primair yaitu melanggar pasal 365 ayat 2 ke 1 kuhp dakwaan subsidair yaitu melanggar pasal 365 ayat 1 kuhp",
+      "line": 139,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 214,
+      "id": "c139"
+    },
+    {
+      "text": "menimbang bahwa oleh karena terdakwa didakwa dengan bentuk dakwaan subsidair itas maka majelis hakim akan membuktikan dakwaan primair terlebih dahulu yaitu melanggar pasal 365 ayat 2 ke 1 kuhp yang unsur unsurnya sebagai berikut",
+      "line": 140,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 228,
+      "id": "c140"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 141,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c141"
+    },
+    {
+      "text": "2 telah mengambil barang sesuatu",
+      "line": 142,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 32,
+      "id": "c142"
+    },
+    {
+      "text": "3 sebagian atau seluruhnya kepunyaan orang lain",
+      "line": 143,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 47,
+      "id": "c143"
+    },
+    {
+      "text": "4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 144,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c144"
+    },
+    {
+      "text": "5 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicurinya",
+      "line": 145,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 299,
+      "id": "c145"
+    },
+    {
+      "text": "6 jika perbuatan itu dilakukan pada waktu malam di dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya atau di jalan umum atau di dalam kereta api atau trem yang sedang berjalan",
+      "line": 146,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 192,
+      "id": "c146"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan unsur unsur tersebut diatas yang uraiannya sebagai berikut",
+      "line": 147,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 122,
+      "id": "c147"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan dakwaan subsidair penuntut umum yaitu melanggar pasal 365 ayat 1 kuhp yang unsur unsurnya sebagai berikut",
+      "line": 176,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 169,
+      "id": "c176"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 177,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c177"
+    },
+    {
+      "text": "2 telah mengambil barang sesuatu",
+      "line": 178,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 32,
+      "id": "c178"
+    },
+    {
+      "text": "3 sebagian atau seluruhnya kepunyaan orang lain",
+      "line": 179,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 47,
+      "id": "c179"
+    },
+    {
+      "text": "4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 180,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c180"
+    },
+    {
+      "text": "5 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicurinya",
+      "line": 181,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 299,
+      "id": "c181"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan unsur unsur tersebut di atas yang uraiannya sebagai berikut",
+      "line": 182,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 123,
+      "id": "c182"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 365 ayat 2 ke 1 kuhp"
+      ],
+      "charge": "dakwaan primair",
+      "source_span": {
+        "start_line": 139,
+        "start_column": 0,
+        "end_line": 175,
+        "end_column": 215
+      },
+      "passage_ids": [
+        "p148",
+        "p149",
+        "p150",
+        "p151",
+        "p152",
+        "p153",
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175"
+      ],
+      "context_ids": [
+        "c139",
+        "c140",
+        "c141",
+        "c142",
+        "c143",
+        "c144",
+        "c145",
+        "c146",
+        "c147"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "unsur ke 1 barang siapa",
+          "source_span": {
+            "start_line": 148,
+            "start_column": 0,
+            "end_line": 150,
+            "end_column": 563
+          },
+          "passage_ids": [
+            "p148",
+            "p149",
+            "p150"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "unsur ke 2 telah mengambil barang sesuatu",
+          "source_span": {
+            "start_line": 151,
+            "start_column": 0,
+            "end_line": 158,
+            "end_column": 78
+          },
+          "passage_ids": [
+            "p151",
+            "p152",
+            "p153",
+            "p156",
+            "p157",
+            "p158"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "unsur ke 3 yang sebagian atau seluruhnya kepunyaan orang lain",
+          "source_span": {
+            "start_line": 159,
+            "start_column": 0,
+            "end_line": 162,
+            "end_column": 80
+          },
+          "passage_ids": [
+            "p159",
+            "p160",
+            "p161",
+            "p162"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "unsur ke 4 dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 163,
+            "start_column": 0,
+            "end_line": 167,
+            "end_column": 80
+          },
+          "passage_ids": [
+            "p163",
+            "p164",
+            "p165",
+            "p166",
+            "p167"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "unsur ke 5 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang",
+          "source_span": {
+            "start_line": 168,
+            "start_column": 0,
+            "end_line": 170,
+            "end_column": 80
+          },
+          "passage_ids": [
+            "p168",
+            "p169",
+            "p170"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "unsur ke 6 jika perbuatan itu dilakukan pada waktu malam di dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya atau di jalan umum atau di dalam kereta api atau trem yang sedang berjalan",
+          "source_span": {
+            "start_line": 171,
+            "start_column": 0,
+            "end_line": 174,
+            "end_column": 73
+          },
+          "passage_ids": [
+            "p171",
+            "p172",
+            "p173",
+            "p174"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "articles": [
+        "pasal 365 ayat 1 kuhp"
+      ],
+      "charge": "dakwaan subsidair",
+      "source_span": {
+        "start_line": 176,
+        "start_column": 0,
+        "end_line": 192,
+        "end_column": 258
+      },
+      "passage_ids": [
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192"
+      ],
+      "context_ids": [
+        "c176",
+        "c177",
+        "c178",
+        "c179",
+        "c180",
+        "c181",
+        "c182"
+      ],
+      "elements": []
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 137,
+    "end_line": 192,
+    "source_span": {
+      "start_line": 137,
+      "start_column": 0,
+      "end_line": 192,
+      "end_column": 258
+    },
+    "notes": [
+      "The primary charge is rejected because its sixth element is not proven; the subsidiary analysis expressly adopts the earlier element findings."
+    ]
+  }
+}

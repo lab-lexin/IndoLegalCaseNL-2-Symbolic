@@ -1,0 +1,833 @@
+{
+  "packet_id": "5bad1e6c8dbfcdbc362dca5941987cab",
+  "case_id": "5bad1e6c8dbfcdbc362dca5941987cab",
+  "case_label": "5bad1e6c8dbfcdbc362dca5941987cab.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/5bad1e6c8dbfcdbc362dca5941987cab.xml",
+    "sha256": "312564e4b9d0c09f0ca9c6826947d8396cc1fd1337bdd5686aaad2a9acd0753e",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 193,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p193"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barangsiapa dalam rumusan delik ini orientasinya adalah menunjuk pada seseorang atau pribadi pribadi sebagai subyek hukum yang dapat dipertanggung jawabkan secara pidana atas segala perbuatannya karena didakwa telah melakukan suatu tindak pidana",
+      "line": 194,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 288,
+      "id": "p194"
+    },
+    {
+      "text": "menimbang bahwa di persidangan subyek ini telah terpenuhi dengan hadirnya terdakwa yang identitasnya setelah diperiksa oleh majelis hakim yang mengadili perkara ini ternyata sesuai dengan identitas terdakwa yang tercantum dalam surat dakwaan jaksa penuntut umum demikian pula berdasarkan keterangan saksi saksi maupun keterangan terdakwa sendiri di persidangan tersebut adalah subyek hukum telah menerangkan bahwa terdakwa sebagaimana dimaksud dalam surat dakwaan jaksa penuntut umum tersebut",
+      "line": 195,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 492,
+      "id": "p195"
+    },
+    {
+      "text": "menimbang bahwa dengan diajukannya terdakwa khasan pamuji alias muji bin slamet ke persidangan oleh jaksa penuntut umum yang juga telah membenarkan sebagai subyek yang dimaksud dan berdasarkan fakta yang terungkap di persidangan terdakwa mempunyai kondisi kesehatan baik fisik maupun mental yang sehat terbukti terdakwa mampu menjawab seluruh pertanyaan yang diajukan oleh majelis hakim dan jaksa penuntut umum dengan baik dan lancar oleh karena itu terdakwa tidak termasuk pada golongan orang sebagaimana dimaksud dalam pasal 44 kuhp maka dengan demikian unsur barangsiapa ini telah terpenuhi terpenuhi secara sah menurut hukum",
+      "line": 196,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 628,
+      "id": "p196_1"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang sesuatu",
+      "line": 196,
+      "section": "pertimbangan_hukum",
+      "column_start": 629,
+      "column_end": 664,
+      "id": "p196_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil di sini adalah memindahkan sesuatu barang dari suatu tempat ke tempat lain dengan maksud untuk dimiliki dimana perbuatan tersebut dianggap telah selesai apabila benda tersebut telah berpindah tempatnya dari tempat semula",
+      "line": 197,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 267,
+      "id": "p197"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan sesuatu barang disini dapat berarti benda berwujud yang mempunyai nilai ekonomis dan bukan milik terdakwa sendiri ataupun teman terdakwa",
+      "line": 198,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 173,
+      "id": "p198"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang telah terungkap di persidangan bahwa pada hari jumat tanggal 12 desember 2014 sekira pukul 12 15 wib di halaman parkir sebelah barat masjid nurul hikmah stasiun sokka yang terletak di desa kedawung kecamatan pejagoan kabupaten kebumen terdakwa telah mengambil 1 satu unit sepeda motor merk yamaha jupiter z no pol aa 4233 jm tahun 2007 warna biru perak milik saksi solikhin bin dulah mamuri",
+      "line": 199,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 435,
+      "id": "p199"
+    },
+    {
+      "text": "menimbang bahwa dari uraian tersebut maka majelis hakim berpendapat unsur mengambil barang sesuatu telah terpenuhi",
+      "line": 200,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 114,
+      "id": "p200_1"
+    },
+    {
+      "text": "ad 3 unsur yang seluruhnya atau sebagian kepunyaaan orang lain",
+      "line": 200,
+      "section": "pertimbangan_hukum",
+      "column_start": 115,
+      "column_end": 177,
+      "id": "p200_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang telah terungkap di persidangan bahwa 1 satu unit sepeda motor merk yamaha jupiter z no pol aa 4233 jm tahun 2007 warna biru perak yang diambil oleh terdakwa tesrebut adalah milik saksi solikhin bin dulah mamuri",
+      "line": 201,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 255,
+      "id": "p201"
+    },
+    {
+      "text": "menimbang bahwa dari uraian tersebut maka majelis hakim berpendapat unsur yang seluruhnya atau sebagian kepunyaan orang lain telah terpenuhi",
+      "line": 202,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 140,
+      "id": "p202_1"
+    },
+    {
+      "text": "ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 202,
+      "section": "pertimbangan_hukum",
+      "column_start": 141,
+      "column_end": 201,
+      "id": "p202_2"
+    },
+    {
+      "text": "menimbang bahwa dengan maksud met het oogmerk tidak selalu lain dari kata kata sengaja istilah merupakan tetapi bagaimanapun ada kaitannya seseorang yang bermaksud untuk melakukan sesuatu tidak ayal lagi bahwa sesungguhnya iapun mempunyai kehendak untuk melakukan sesuatu itu mempunyai kehendak berarti ada kesengajaan di pasal 363 ayat 1 ke 3 5 kuhp pencantuman dengan maksud itu tidak berarti yang dimaksudkan itu harus sudah terwujud sepenuhnya sedangkan yang dimaksud dengan memiliki secara melawan hukum ialah melakukan perbuatan apa saja terhadap barang itu seperti halnya seorang pemilik apakah itu akan dijual diubah bentuknya kemauannya tanpa sepengetahuan izin dari pemiliknya s r sianturi sh tindak pidana di kuhp berikut uraiannya alumni ahaem petehaem 1983 hal 591 597",
+      "line": 203,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 781,
+      "id": "p203"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang telah terungkap di persidangan bahwa terdakwa dalam mengambil 1 satu unit sepeda motor merk yamaha jupiter z no pol aa 4233 jm tahun 2007 warna biru perak milik saksi solikhin bin dulah mamuri tersebut dilakukan tanpa seijin dan tanpa sepengetahuan saksi solikhin bin dulah mamuri dan selanjutnya sepeda motor tersebut akan dijual dan uangnya akan digunakan untuk keperluan terdakwa",
+      "line": 204,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 427,
+      "id": "p204"
+    },
+    {
+      "text": "menimbang bahwa dari uraian tersebut maka majelis hakim berpendapat unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 139,
+      "id": "p205_1"
+    },
+    {
+      "text": "ad 6 unsur yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 140,
+      "column_end": 367,
+      "id": "p205_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang telah terungkap di persidangan bahwa terdakwa dalam mengambil 1 satu unit sepeda motor merk yamaha jupiter z no pol aa 4233 jm tahun 2007 warna biru perak milik saksi solikhin bin dulah mamuri berawal pada hari jumat tanggal 12 desember 2014 sekira pukul 10 00 wib dimana terdakwa berangkat dari rumah dengan berjalan kaki dan membawa tas kecil warna hitam yang berisi anak kunci sepeda motor dan obeng kemudian terdakwa naik angkot dan turun dipertigaan sokka dengan tujuan akan mengambil sepeda motor milik orang lain tanpa ijin pemiliknya di masjid nurul hikmah stasiun sokka yang terletak di desa kedawung kecamatan pejagoan kabupaten kebumen",
+      "line": 206,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 691,
+      "id": "p206"
+    },
+    {
+      "text": "menimbang bahwa sebelum melakukan aksinya tersebut terlebih dahulu terdakwa duduk di stasiun sokka sambil menunggu orang melaksanakan sholat jumat dan ketika sholat jumat dimulai terdakwa langsung berjalan menuju masjid lalu mendekat kearah 1 satu unit sepeda motor yamaha jupiter z no pol aa 4233 jm tahun 2007 warna biru perak milik saksi solikhin bin dulah mamuri yang sudah diincar oleh terdakwa karena sepeda motor tersebut parkir diposisi paling barat tepatnya disebelah tempat wudhu menghadap ke selatan",
+      "line": 207,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 510,
+      "id": "p207"
+    },
+    {
+      "text": "menimbang bahwa setelah berada disamping sepeda motor tersebut yang dalam keadaan dikunci stang lalu terdakwa mengambil anak kunci sepeda motor dari dalam tas yang sudah dibawa dari rumah dimasukan kedalam lubang kunci kontak kemudian secara paksa dengan menggunakan kedua tangannya terdakwa berhasil membuka kunci pengaman stang sepeda motor tersebut namun anak kunci yang terdakwa pergunakan patah didalam",
+      "line": 208,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 407,
+      "id": "p208"
+    },
+    {
+      "text": "menimbang bahwa ketika terdakwa berusaha untuk menghidupkan namun sepeda motor tersebut tidak bisa hidup selanjutnya terdakwa membawa sepeda motor tersebut dengan cara mendorong sejauh kurang lebih 150 seratus lima puluh meter dari masjid nurul hikmah dan sepeda motor tersebut disembunyikan di semak semak dengan ditutupi daun pisang kering dengan maksud supaya tidak diketahui oleh orang lain",
+      "line": 209,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 394,
+      "id": "p209"
+    },
+    {
+      "text": "menimbang bahwa dari uraian tersebut maka majelis hakim berpendapat unsur yang dilakukan dengan masuk ke tempat kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu telah terpenuhi",
+      "line": 210,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 308,
+      "id": "p210"
+    },
+    {
+      "text": "menimbang bahwa karena semua unsur dari pasal 363 ayat 1 ke 5 kuhp telah terpenuhi maka terdakwa telah terbukti secara sah dan meyakinkan melakukan perbuatan sebagaimana didakwakan dalam dakwaan kesatu penuntut umum",
+      "line": 211,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 215,
+      "id": "p211"
+    },
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p219"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barangsiapa dalampidana atas segala perbuatannya karena didakwa telah melakukan suatu tindak pidana",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 142,
+      "id": "p220"
+    },
+    {
+      "text": "menimbang bahwa di persidangan subyek ini telah terpenuhi dengan hadirnya terdakwa yang identitasnya setelah diperiksa oleh majelis hakim yang mengadili perkara ini ternyata sesuai dengan identitas terdakwa yang tercantum dalam surat dakwaan jaksa penuntut umum demikian pula berdasarkan keterangan saksi saksi maupun keterangan terdakwa sendiri di persidangan tersebut adalah subyek hukum telah menerangkan bahwa terdakwa sebagaimana dimaksud dalam surat dakwaan jaksa penuntut umum tersebut",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 492,
+      "id": "p221"
+    },
+    {
+      "text": "menimbang bahwa dengan diajukannya terdakwa khasan pamuji alias muji bin slamet ke persidangan oleh jaksa penuntut umum yang juga telah membenarkan sebagai subyek yang dimaksud dan berdasarkan fakta yang terungkap di persidangan terdakwa mempunyai kondisi kesehatan baik fisik maupun mental yang sehat terbukti terdakwa mampu menjawab seluruh pertanyaan yang diajukan oleh majelis hakim dan jaksa penuntut umum dengan baik dan lancar oleh karena itu terdakwa tidak termasuk pada golongan orang sebagaimana dimaksud dalam pasal 44 kuhp maka dengan demikian unsur barangsiapa ini telah terpenuhi terpenuhi secara sah menurut hukum",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 628,
+      "id": "p222_1"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang sesuatu",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 629,
+      "column_end": 664,
+      "id": "p222_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil di sini adalah memindahkan sesuatu barang dari suatu tempat ke tempat lain dengan maksud untuk dimiliki dimana perbuatan tersebut dianggap telah selesai apabila benda tersebut telah berpindah tempatnya dari tempat semula",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 267,
+      "id": "p223"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan sesuatu barang disini dapat berarti benda berwujud yang mempunyai nilai ekonomis dan bukan milik terdakwa sendiri ataupun teman terdakwa",
+      "line": 224,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 173,
+      "id": "p224"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang telah terungkap di persidangan bahwa pada hari jumat tanggal 12 desember 2014 sekira pukul 15 00 wib di pekarangan kosong sebelah selatan jalan raya sodor batas kota pejagoan yang terletak di desa kuwayuhan kecamatan pejagoan kabupaten kebumen terdakwa telah mencoba mengambil 1 satu unit sepeda motor merk honda vario no pol aa 6899 nw tahun 2012 warna hitam silver milik saksi turyono alias yono bin wahyono",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 454,
+      "id": "p225"
+    },
+    {
+      "text": "menimbang bahwa dari uraian tersebut maka majelis hakim berpendapat unsur mengambil barang sesuatu telah terpenuhi",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 114,
+      "id": "p226_1"
+    },
+    {
+      "text": "ad 3 unsur yang seluruhnya atau sebagian kepunyaaan orang lain",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 115,
+      "column_end": 177,
+      "id": "p226_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang telah terungkap di persidangan bahwa 1 satu unit sepeda motor merk honda vario no pol aa 6899 nw tahun 2012 warna hitam silver yang coba diambil oleh terdakwa tersebut adalah milik saksi turyono alias yono bin wahyono",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 262,
+      "id": "p227"
+    },
+    {
+      "text": "menimbang bahwa dari uraian tersebut maka majelis hakim berpendapat unsur yang seluruhnya atau sebagian kepunyaan orang lain telah terpenuhi",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 140,
+      "id": "p228_1"
+    },
+    {
+      "text": "ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 141,
+      "column_end": 201,
+      "id": "p228_2"
+    },
+    {
+      "text": "menimbang bahwa dengan maksud met het oogmerk tidak selalu lain dari kata kata sengaja istilah merupakan tetapi bagaimanapun ada kaitannya seseorang yang bermaksud untuk melakukan sesuatu tidak ayal lagi bahwa sesungguhnya iapun mempunyai kehendak untuk melakukan sesuatu itu mempunyai kehendak berarti ada kesengajaan di pasal 363 ayat 1 ke 3 5 kuhp pencantuman dengan maksud itu tidak berarti yang dimaksudkan itu harus sudah terwujud sepenuhnya sedangkan yang dimaksud dengan memiliki secara melawan hukum ialah melakukan perbuatan apa saja terhadap barang itu seperti halnya seorang pemilik apakah itu akan dijual diubah bentuknya diberikan sebagai hadiah kepada orang lain semata mata tergantung pada kemauannya tanpa sepengetahuan izin dari pemiliknya s r sianturi sh tindak pidana di kuhp berikut uraiannya alumni ahaem petehaem 1983 hal 591 597",
+      "line": 229,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 852,
+      "id": "p229"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang telah terungkap di persidangan bahwa terdakwa dalam mengambil 1 satu unit sepeda motor merk honda vario no pol aa 6899 nw tahun 2012 warna hitam silver milik saksi turyono alias yono bin wahyono tersebut dilakukan tanpa seijin dan tanpa sepengetahuan saksi turyono alias yono bin wahyono dan selanjutnya sepeda motor tersebut akan dijual dan uangnya akan digunakan untuk keperluan terdakwa",
+      "line": 230,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 434,
+      "id": "p230"
+    },
+    {
+      "text": "menimbang bahwa dari uraian tersebut maka majelis hakim berpendapat unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 139,
+      "id": "p231_1"
+    },
+    {
+      "text": "ad 6 unsur yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 140,
+      "column_end": 274,
+      "id": "p231_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang telah terungkap di persidangan bahwa selanjutnya setelah mengetahui sepeda motor yamaha jupiter z yang baru dicuri oleh terdakwa sudah ditemukan oleh warga lalu terdakwa meninggalkan lokasi tersebut dengan tujuan pulang kerumah dengan berjalan melalui rel kereta api melewati jembatan kecil diatas irigasi dengan tujuan ke jalan raya setelah sampai di pekarangan kosong tepatnya di dekat jalan raya sodor batas kota yang terletak di desa kuwayuhan kecamatan pejagoan kabupaten kebumen terdakwa melihat ada sepeda motor merk honda vario no pol aa 6899 nw tahun 2012 warna hitam silver milik saksi turyono alias yono bin wahyono yang sedang diparkir dipekarangan di bawah semak semak pohon pisang",
+      "line": 232,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 739,
+      "id": "p232"
+    },
+    {
+      "text": "menimbang bahwa karena tempat tersebut dalam keadaan sepi tidak ada orang sehingga timbul niat terdakwa untuk mengambil sepeda motor tersebut tanpa ijin pemiliknya kemudian terdakwa melakukan aksinya dengan cara membuka paksa kunci kontak dengan menggunakan obeng yang terdakwa bawa dari rumah dengan cara ujung obeng min terdakwa masukan dalam kunci kontak kemudian terdakwa buka paksa dan akhirnya berhasil membuka kunci kontak sepeda motor vario tersebut",
+      "line": 233,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 457,
+      "id": "p233"
+    },
+    {
+      "text": "menimbang bahwa pada saat terdakwa memasukan obeng kedalam tas tiba tiba saksi turyono alias yono pemilik sepeda motor datang dari arah belakang dan berkata kepada terdakwa hai itu motor saya kamu apakan namun terdakwa diam saja dan meninggalkan tempat tersebut dengan berlari menuju jalan raya kemudian terdakwa dikejar oleh saksi turyono alias yono menggunakan sepeda motor honda vario no pol aa 6899 nw",
+      "line": 234,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 405,
+      "id": "p234"
+    },
+    {
+      "text": "menimbang bahwa dari uraian tersebut maka majelis hakim berpendapat unsur yang dilakukan dengan masuk ke tempat kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu telah terpenuhi",
+      "line": 235,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 308,
+      "id": "p235_1"
+    },
+    {
+      "text": "ad 6 unsur perbuatan mana tidak sampai selesai dilaksanakan bukan semata mata disebabkan atas kehendaknya terdakwa sendiri",
+      "line": 235,
+      "section": "pertimbangan_hukum",
+      "column_start": 309,
+      "column_end": 431,
+      "id": "p235_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang telah terungkap di persidangan bahwa terdakwa pada hari jumat tanggal 12 desember 2014 sekira pukul 15 00 wib di pekarangan kosong sebelah selatan jalan raya sodor batas kota pejagoan yang terletak di desa kuwayuhan kecamatan pejagoan kabupaten kebumen telah mencoba melakukan kejahatan mengambilsesuatu barang berupa 1 satu unit sepeda motor merk honda vario no pol aa 6899 nw tahun 2012 warna hitam silver milik saksi turyono alias yono bin wahyono tetapi perbuatan terdakwa tersebut terhenti karena diketahui oleh saksi turyono yang datang dari arah belakang dan berkata kepada terdakwa hai itu motor saya kamu apakan namun terdakwa diam saja dan meninggalkan tempat tersebut dengan berlari menuju jalan raya",
+      "line": 236,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 756,
+      "id": "p236"
+    },
+    {
+      "text": "menimbang bahwa kemudian terdakwa dikejar oleh saksi turyono alias yono menggunakan sepeda motor honda vario no pol aa 6899 nw dan berhasil memegang terdakwa lalu memegang krah baju dan menampar pipi kanan kiri terdakwa setelah itu saksi turyono alias yono berkata hai itu kontak motor saya rusak bagaiman dijawab oleh terdakwa saya tanggung jawab ni tak asih hp kemudian terdakwa menyerahkan 1 satu buah hp merk nokia type rm 1011 warna hitam kepada saksi turyono alias yono setelah hp diterima kemudian saksi turyono alias yono pergi meninggalkan terdakwa",
+      "line": 237,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 557,
+      "id": "p237"
+    },
+    {
+      "text": "menimbang bahwa terdakwa tidak berhasil membawa sepeda motor honda vario no pol aa 6899 nw bukan karena niatnya sendiri namun karena ketahuan oleh pemiliknya yaitu saksi turyono alias yono",
+      "line": 238,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 188,
+      "id": "p238"
+    },
+    {
+      "text": "menimbang bahwa karena semua unsur dari pasal 363 ayat 1 ke 5 kuhp jo pasal 53 ayat 1 kuhp telah terpenuhi maka terdakwa telah terbukti secara sah dan meyakinkan melakukan perbuatan sebagaimana didakwakan dalam dakwaan kedua penuntut umum",
+      "line": 239,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 238,
+      "id": "p239"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 184,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c184"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah diajukan oleh penuntut umum dengan dakwaan yang berbentuk komulatif yaitu dakwaan kesatu melanggar pasal 363 ayat 1 ke 5 kuhp",
+      "line": 185,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 156,
+      "id": "c185"
+    },
+    {
+      "text": "dakwaan kedua melanggar pasal 363 ayat 1 ke 5 kuhp jo pasal 53 ayat 1 kuhp",
+      "line": 186,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 74,
+      "id": "c186"
+    },
+    {
+      "text": "menimbang bahwa oleh karena dakwaan jaksa penuntut umum disusun secara komulatif maka konsekuensi pembuktiannya adalah majelis hakim akan membuktikan pasal yang didakwakan tersebut satu persatu yaitu dakwaan ke satu melanggar pasal 363 ayat 1 ke 5 kuhp yang unsur unsurnya sebagai berikut",
+      "line": 187,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 288,
+      "id": "c187"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 188,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c188"
+    },
+    {
+      "text": "2 mengambil barang sesuatu",
+      "line": 189,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "c189"
+    },
+    {
+      "text": "3 yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 190,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "c190"
+    },
+    {
+      "text": "4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 191,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c191"
+    },
+    {
+      "text": "5 yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 192,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "c192"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan membuktikan dakwaan kedua penuntut umum yaitu melanggar pasal 363 ayat 1 ke 5 kuhp jo pasal 53 ayat 1 kuhp dengan unsur unsur sebagai berikut",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 188,
+      "id": "c212"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c213"
+    },
+    {
+      "text": "1 mengambil barang sesuatu",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "c214"
+    },
+    {
+      "text": "2 yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "c215"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c216"
+    },
+    {
+      "text": "4 yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 217,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "c217"
+    },
+    {
+      "text": "5 perbuatan mana tidak sampai selesai dilaksanakan bukan semata mata disebabkan atas kehendaknya terdakwa sendiri",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 113,
+      "id": "c218"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke 5 KUHP"
+      ],
+      "charge": "dakwaan kesatu",
+      "source_span": {
+        "start_line": 185,
+        "start_column": 0,
+        "end_line": 211,
+        "end_column": 215
+      },
+      "passage_ids": [
+        "p193",
+        "p194",
+        "p195",
+        "p196_1",
+        "p196_2",
+        "p197",
+        "p198",
+        "p199",
+        "p200_1",
+        "p200_2",
+        "p201",
+        "p202_1",
+        "p202_2",
+        "p203",
+        "p204",
+        "p205_1",
+        "p205_2",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210",
+        "p211"
+      ],
+      "context_ids": [
+        "c185",
+        "c186",
+        "c187",
+        "c188",
+        "c189",
+        "c190",
+        "c191",
+        "c192"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 193,
+            "start_column": 0,
+            "end_line": 196,
+            "end_column": 629
+          },
+          "passage_ids": [
+            "p193",
+            "p194",
+            "p195",
+            "p196_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil barang sesuatu",
+          "source_span": {
+            "start_line": 196,
+            "start_column": 629,
+            "end_line": 200,
+            "end_column": 115
+          },
+          "passage_ids": [
+            "p196_2",
+            "p197",
+            "p198",
+            "p199",
+            "p200_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur yang seluruhnya atau sebagian kepunyaaan orang lain",
+          "source_span": {
+            "start_line": 200,
+            "start_column": 115,
+            "end_line": 202,
+            "end_column": 141
+          },
+          "passage_ids": [
+            "p200_2",
+            "p201",
+            "p202_1"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 202,
+            "start_column": 141,
+            "end_line": 205,
+            "end_column": 140
+          },
+          "passage_ids": [
+            "p202_2",
+            "p203",
+            "p204",
+            "p205_1"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 6 unsur yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 205,
+            "start_column": 140,
+            "end_line": 210,
+            "end_column": 308
+          },
+          "passage_ids": [
+            "p205_2",
+            "p206",
+            "p207",
+            "p208",
+            "p209",
+            "p210"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "articles": [
+        "Pasal 363 ayat 1 ke 5 KUHP jo Pasal 53 ayat 1 KUHP"
+      ],
+      "charge": "dakwaan kedua",
+      "source_span": {
+        "start_line": 212,
+        "start_column": 0,
+        "end_line": 239,
+        "end_column": 238
+      },
+      "passage_ids": [
+        "p219",
+        "p220",
+        "p221",
+        "p222_1",
+        "p222_2",
+        "p223",
+        "p224",
+        "p225",
+        "p226_1",
+        "p226_2",
+        "p227",
+        "p228_1",
+        "p228_2",
+        "p229",
+        "p230",
+        "p231_1",
+        "p231_2",
+        "p232",
+        "p233",
+        "p234",
+        "p235_1",
+        "p235_2",
+        "p236",
+        "p237",
+        "p238",
+        "p239"
+      ],
+      "context_ids": [
+        "c212",
+        "c213",
+        "c214",
+        "c215",
+        "c216",
+        "c217",
+        "c218"
+      ],
+      "elements": [
+        {
+          "id": "a2_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 219,
+            "start_column": 0,
+            "end_line": 222,
+            "end_column": 629
+          },
+          "passage_ids": [
+            "p219",
+            "p220",
+            "p221",
+            "p222_1"
+          ]
+        },
+        {
+          "id": "a2_u2",
+          "heading": "Ad 2 unsur mengambil barang sesuatu",
+          "source_span": {
+            "start_line": 222,
+            "start_column": 629,
+            "end_line": 226,
+            "end_column": 115
+          },
+          "passage_ids": [
+            "p222_2",
+            "p223",
+            "p224",
+            "p225",
+            "p226_1"
+          ]
+        },
+        {
+          "id": "a2_u3",
+          "heading": "Ad 3 unsur yang seluruhnya atau sebagian kepunyaaan orang lain",
+          "source_span": {
+            "start_line": 226,
+            "start_column": 115,
+            "end_line": 228,
+            "end_column": 141
+          },
+          "passage_ids": [
+            "p226_2",
+            "p227",
+            "p228_1"
+          ]
+        },
+        {
+          "id": "a2_u4",
+          "heading": "Ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 228,
+            "start_column": 141,
+            "end_line": 231,
+            "end_column": 140
+          },
+          "passage_ids": [
+            "p228_2",
+            "p229",
+            "p230",
+            "p231_1"
+          ]
+        },
+        {
+          "id": "a2_u5",
+          "heading": "Ad 6 unsur yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong",
+          "source_span": {
+            "start_line": 231,
+            "start_column": 140,
+            "end_line": 235,
+            "end_column": 309
+          },
+          "passage_ids": [
+            "p231_2",
+            "p232",
+            "p233",
+            "p234",
+            "p235_1"
+          ]
+        },
+        {
+          "id": "a2_u6",
+          "heading": "Ad 6 unsur perbuatan mana tidak sampai selesai dilaksanakan bukan semata mata disebabkan atas kehendaknya terdakwa sendiri",
+          "source_span": {
+            "start_line": 235,
+            "start_column": 309,
+            "end_line": 238,
+            "end_column": 188
+          },
+          "passage_ids": [
+            "p235_2",
+            "p236",
+            "p237",
+            "p238"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 184,
+    "end_line": 239,
+    "source_span": {
+      "start_line": 184,
+      "start_column": 0,
+      "end_line": 239,
+      "end_column": 238
+    },
+    "notes": [
+      "Dalam dakwaan kesatu penomoran melompat dari Ad 4 ke Ad 6; dalam dakwaan kedua unsur percobaan juga berlabel Ad 6. Label sumber dipertahankan.",
+      "Uraian definisi pada Ad 1 dakwaan kedua tampak terpotong pada sumber; teks sumber dipertahankan."
+    ]
+  }
+}

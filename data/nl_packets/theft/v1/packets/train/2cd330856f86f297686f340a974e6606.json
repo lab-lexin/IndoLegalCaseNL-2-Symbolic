@@ -1,0 +1,773 @@
+{
+  "packet_id": "2cd330856f86f297686f340a974e6606",
+  "case_id": "2cd330856f86f297686f340a974e6606",
+  "case_label": "2cd330856f86f297686f340a974e6606.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/2cd330856f86f297686f340a974e6606.xml",
+    "sha256": "0b38924023d3bcaac64c337892f971cc59b79601fc438e88a8c5cc4159f4e358",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "1 barang siapa",
+      "line": 175,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "p175"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa dapat diartikan sebagai atau menunjukkan adanya orang atau manusia dimana dalam ilmu hukum diartikan sebagai natuurlijke persoon yang merupakan salah satu subjek hukum yang berhak atas hak hak subjektif dan pelaku dalam hukum objektif",
+      "line": 176,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 284,
+      "id": "p176"
+    },
+    {
+      "text": "menimbang bahwa bahwa faktanya terdakwa rendy rachman d yang identitasnya sebagaimana dalam surat dakwaan telah dibenarkan oleh dirinya sendiri menunjuk terdakwa sebagai orang yang didakwa oleh penuntut umum dalam surat dakwaan sehingga dengan demikian unsur ini telah terpenuhi secara sah menurut hukum",
+      "line": 177,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 303,
+      "id": "p177"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang sebagian atau seluruhnya kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 178,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 355,
+      "id": "p178"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah melakukan perbuatan terhadap suatu benda dengan membawa benda tersebut ke dalam kekuasaannya secara nyata dan mutlak berpindahnya kekuasaan benda secara mutlak dan nyata adalah merupakan syarat selesainya perbuatan mengambil yang artinya juga merupakan syarat untuk selesainya suatu pencurian secara sempurna",
+      "line": 179,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 362,
+      "id": "p179"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang adalah barang bergerak barang tidak beregerak termasuk di dalamnya memiliki nilai ekonomis atau tidak",
+      "line": 180,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 145,
+      "id": "p180"
+    },
+    {
+      "text": "menimbang bahwa terhadap barang yang menjadi objek pencurian tidak perlu sepenuhnya milik orang lain akan tetapi cukup sebagian saja sedangkan pengertian orang lain adalah bahwa barang tersebut bukan milik pelaku jadi barang yang menjadi objek dalam pencurian ini haruslah barang barang yang ada pemiliknya",
+      "line": 181,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 306,
+      "id": "p181"
+    },
+    {
+      "text": "menimbang bahwa fakta yang terungkap di persidangan",
+      "line": 182,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "p182"
+    },
+    {
+      "text": "bahwa awalnya pada hari minggu tanggal 23 maret 2014 dini hari saksi albertus andre kusuma bersama indra gusria samuel dan saksi ecky dwi prasasti sedang nongkrong di museum brawijaya kemudian datang eka bagus dan temannya 7 orang termasuk terdakwa dan selanjutnya oleh eka bagus diajak jalan menuju stadion gajayana kemudian ke arah stasiun sampai ke arah pasar blimbing",
+      "line": 183,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 371,
+      "id": "p183"
+    },
+    {
+      "text": "bahwa setiba di pasar blimbing saksi albertus andre kusuma mengatakan ke teman teman mau mengambil motor di museum dan mau menjemput ecky dan pulang namun ternyata tidak boleh pulang malah diantar oleh para pelaku ke museum dan kembali lagi ke rumah kosong di pasar blimbing",
+      "line": 184,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 274,
+      "id": "p184"
+    },
+    {
+      "text": "bahwa sampai di pasal blimbing awalnya ngobrol ngobrol terus bagus meminjam handphone miliksaksi ecky dwi prasasti lalu handphone berpindah ke tangannya terdakwa dan setelah beberapa lama saksi hendak pamit dan menanyakan tentang handphone milik saksi ecky dwi prasasti karena mau pulang",
+      "line": 185,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 287,
+      "id": "p185"
+    },
+    {
+      "text": "bahwa terdakwa menanyakan ke aris mas aris mana hapenya mau diambil yang punya kemudian aris menjawab bilang saja tidak dikembalikan kemudian terdakwa mengatakan pada saksi ecky dwi prasasti maaf mbak saya tidak tahu yang membawa hp teman teman",
+      "line": 186,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 244,
+      "id": "p186"
+    },
+    {
+      "text": "bahwa saksi ecky dwi prasasti berusaha untuk menanyakan lagi dengan nada tinggi lalu terdakwa bilang kalau yang mengambil mas itu sambil menunjukkan ke arah aris selanjutnya aris menunjuk ke arah baduk kemudian saksi ecky dwi prasasti menanyakan ke baduk tentang hp nya secara spontan baduk tidak terima kalau dituduh mencuri dan saat itu juga saksi albertus andre kusuma datang menanyakan ada apa kemudian saksi ecky dwi prasasti menjawab hp saya diambil mas ini",
+      "line": 187,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 463,
+      "id": "p187"
+    },
+    {
+      "text": "bahwa baduk tetap tidak terima dituduh mencuri kemudian saksi albertus andre kusuma dipukul dari belakang oleh baduk spontan terdakwa dan",
+      "line": 188,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 137,
+      "id": "p188"
+    },
+    {
+      "text": "bahwa saksi andhika pratama yang saat itu sedang mabuk ikut memukul korban hanya 1 satu kali kemudian disuruh jaga di luar rumah kosong tersebut sambil minum minuman",
+      "line": 189,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 165,
+      "id": "p189"
+    },
+    {
+      "text": "bahwa setelah kejadian ada barang milik saksi albertus andre kusuma dan ecky dwi prasasti yaitu handphone merk nokia dan cross dompet nilainya kurang lebih 3 juta",
+      "line": 190,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 162,
+      "id": "p190"
+    },
+    {
+      "text": "bahwa pada saat kejadian itu ada barang milik korban yang diambil yang terdakwa ketahui ada 2 dua hp milik saksi ecky dwi prasasti dan albertus andre kusuma kemudian hp tersebut dijual dan laku 150 ribu uangnya dipakai makan makan dan terdakwa menikmati hasil dari penjualan hp tersebut",
+      "line": 191,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 286,
+      "id": "p191"
+    },
+    {
+      "text": "menimbang bahwa dari fakta tersebut menujukkan perbuatan terdakwa yang dilakukan bersama dengan saksi andhika pratama bagus baduk dan teman teman lainnya menunjukkan terdapat kekerasan yang dialkukan terhadap saksi albertus andre kusuma dengan cara memukul dan menendang yang dilakukan secara bersama sama pada saat saksi albertus andre kusuma meminta kembali handphone milik saksi ecky dwi prasasti hingga akhirnya setelah selesai pemukulan handphone milik saksi albertus andre kusuma dan ecky dwi prasasti telah berpindah dari kekuasaan saksi albertus andre kusuma dan ecky dwi prasasti ke dalam kekuasaan bagus dan baduk",
+      "line": 192,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 623,
+      "id": "p192"
+    },
+    {
+      "text": "menimbang bahwa fakta tersebut menunjukkan kekerasan yang dilakukan terhadap saksi albertus andre kusuma dimaksudkan agar handphone milik saksi albertus andre kusuma dan ecky dwi prasasti yang telah berhasil diambil tetap berada dalam penguasaan mereka hal mana sejalan dengan keteranganterdakwa bahwa setelah terjadinya pemukuluan pada saat di warung terdakwa bersama dengan wahyu mengatakan saya dapat hp sejumlah 2 dua serta keterangan saksi albertus andre kusuma dan ecky dwi prasasti yang merasa kehilanga handphone merk nokia dan cross dompet nilainya kurang lebih 3 juta hingga akhirnya handphone tersebut dijual dan laku 150 ribu lalu uang hasil menjual handphone dipakai makan makan dan terdakwa ikut menikmati hasil dari penjualan handphone tersebut dengan demikian menunjukkan bahwa perbuatan mengambil tersebut dilakukan secara melawan hukum yaitu tanpa seizin pemilik barang dan tujuannya untuk dimiliki dengan cara menjual semua handphone tersebut dan laku seharga 150 ribu yang uangnya dipakai makan makan oleh karenanya unsur ini telah terpenuhi secara sah menurut hukum",
+      "line": 193,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1086,
+      "id": "p193"
+    },
+    {
+      "text": "3 jika perbuatan dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 194,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 69,
+      "id": "p194"
+    },
+    {
+      "text": "menimbang bahwa dalam pengertian unsur ini yaitu pelaku tindak pidana dalam melakukan perbuatannya dilakukan oleh dua orang atau lebih dan dengan bekerja sama",
+      "line": 195,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 158,
+      "id": "p195"
+    },
+    {
+      "text": "menimbang bahwa fakta yang terungkap di persidangan pemukulan terhadap saksi albertus andre kusuma dilakukan bersama sama oleh terdakwa bersama dengan saksi andhika pratama bagus baduk dan setelah kejadian saat berkumpul di warung wahyu mengeluarkan 2 dua hp milik yang diketahui milik saksi saksi ecky dwi prasasti dan albertus andre kusuma kemudian hp tersebut dijual dan laku 150 ribu uangnya dipakai makan makan hal mana menunjukkan perbuatan tersebut dilakukan lebih dari 2 orang dan bekerja sama dengan",
+      "line": 196,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 508,
+      "id": "p196"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan pertimbangan tersebut di atas pengadilan berpendapat bahwa terdakwa telah terbukti secara sah dan meyakinkan bersalah menurut hukum melakukan tindak pidana sebagaimana dalam dakwakan kesatu penuntut umum",
+      "line": 197,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 244,
+      "id": "p197"
+    },
+    {
+      "text": "menimbang bahwa oleh karena dakwaan disusun secara alternatif dan dakwaan kesatu telah terbukti maka dakwaan kedua tidak akan dipertimbangkan lagi",
+      "line": 198,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "p198"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 202,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "p202"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa dapat diartikan sebagai atau menunjukkan adanya orang atau manusia dimana dalam ilmu hukum diartikan sebagai natuurlijke persoon yang merupakan salah satu subjek hukum yang berhak atas hak hak subjektif dan pelaku dalam hukum objektif",
+      "line": 203,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 284,
+      "id": "p203"
+    },
+    {
+      "text": "menimbang bahwa bahwa faktanya terdakwa rendy rachman d yang identitasnya sebagaimana dalam surat dakwaan telah dibenarkan oleh dirinya sendiri menunjuk terdakwa sebagai orang yang didakwa oleh penuntut umum dalam surat dakwaan sehingga dengan demikian unsur ini telah terpenuhi secara sah menurut hukum",
+      "line": 204,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 303,
+      "id": "p204"
+    },
+    {
+      "text": "2 dengan kekerasan atau ancaman kekerasan memaksa seorang wanita bersetubuh dengan dia di luar perkawinan",
+      "line": 205,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 105,
+      "id": "p205"
+    },
+    {
+      "text": "menimbang bahwa kekerasan artinya mempergunakan tenaga atau kekuatan jasmani tidak kecil secara tidak sah misalnya memukul dengan tangan atau dengan segala macam senjata menyepak menendang dan lain lain yang disamakan dengan kekerasan menurut pasal ini adalah membuat orang menjadi pingsan atau tidak berdaya",
+      "line": 206,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 308,
+      "id": "p206"
+    },
+    {
+      "text": "menimbang bahwa ancaman kekerasan adalah membuat seseorang yang diancam itu ketakutan karena ada sesuatu yang akan merugikan dirinya dengan",
+      "line": 207,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 139,
+      "id": "p207"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan memaksa adalah suatu tindakan yang memojokkan seseorang hingga tiada pilihan yang lebih wajar baginya selain daripada mengikuti kehendak dari si pemaksa dengan perkataan lain tanpa tindakan si pemaksa itu si terpaksa tidak akan melakukan atau melalaikan sesuatu sesuai dengan kehendak si pemaksa",
+      "line": 208,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 332,
+      "id": "p208"
+    },
+    {
+      "text": "menimbang bahwa pemaksaan pada dasarnya dibarengi dengan kekerasan atau ancaman kekerasan pokoknya akibat dari pemaksaan itu jika tidak dilakukan adalah sesuatu yang merugikan si terpaksa dalam pasal ini yang ditentukan hanyalah pemaksaan dengan kekerasan atau ancaman kekerasan",
+      "line": 209,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 278,
+      "id": "p209"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan bersetubuh untuk penerapan pasal ini ialah memasukkan kemaluan si pria ke kemaluan wanita sedemikian rupa yang normaliter atau yang dapat mengakibatkan kehamilan persetubuhan tersebut harus dilakukan oleh orang yang memaksa tersebut",
+      "line": 210,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 269,
+      "id": "p210"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan di luar perkawinan harus diperhatikan ketentuan uu no 1 1974 tentang perkawinan dan peraturan pelaksanaannya pp no 9 1973 dengan perkataan lain dalam rangka penerapan pasal ini tetap dipandang sebagai di luar perkawinan",
+      "line": 211,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 256,
+      "id": "p211"
+    },
+    {
+      "text": "menimbang bahwa fakta yang terungkap di persidangan",
+      "line": 212,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "p212"
+    },
+    {
+      "text": "bahwa pada saat saksi albertus andre kusuma dikeroyok saksi ecky dwi prasasti berteriak teriak kemudian ada orang 2 dua yang memegangi dan menyerat saksi ecky dwi prasasti ke arah dalam rumah kosong tersebut",
+      "line": 213,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 207,
+      "id": "p213"
+    },
+    {
+      "text": "bahwa saat diseret oleh 2 dua orang tidak dikenal saksi ecky dwi prasasti ditidurkan kemudian celana panjang dan celana pendek dilepas juga oleh pelaku orang yang agak gemuk pendek dan orang yang bernama bagus lalu orang yang gemuk itu melepaskan celananya kemudian kemaluannya yang gemuk itu dimasukan ke kemaluan saksi ecky dwi prasasti sampai masuk dan didorong maju mundur berulang sampai terasa ada yang keluar dari kemaluan si gemuk",
+      "line": 214,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 438,
+      "id": "p214"
+    },
+    {
+      "text": "bahwa setelah si gemuk gantian yang memperkosa saksi ecky dwi prasasti adalah bagus dengan cara dimasukan ke kemaluan saksi dengan cara didorong naik turun namun tidak sampai keluar air maninya lalu gantian dengan orang lainnya setelah itu ambon memperkosa saksi 2 dua kali dan yang pertama kali tidak sampai keluar air maninya baru yang kedua kalinya air maninya ambon terasa keluar di dalam kemaluan",
+      "line": 215,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 401,
+      "id": "p215"
+    },
+    {
+      "text": "bahwa setelah masih ada orang yang saksi ecky dwi prasasti tidak kenal orang yang berikutnya yaitu orangnya ke 5 6 dan 7 semuanya dengan cara kemaluannya dimasukkan ke kemaluan saksi dengan cara didorong naik turun dan keluar air mani di dalam kemaluan saksi ecky dwi prasasti sampai banyak air mani di luar kemaluan",
+      "line": 216,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 316,
+      "id": "p216"
+    },
+    {
+      "text": "bahwa terdakwa ikut memperkosa saksi ecky dwi prasasti yang terakhir saat itu sedang tiduran di lantai lalu kemaluan terdakwa dimasukkan ke kemaluan saksi ecky dwi prasasti sampai mengeluarkan sperma di luar kemaluannya saat menyetubuhi reaksinya saksi ecky dwi prasasti ecky hanya menangis sambil mengatakan sudah jangan setelah ecky bilang sakit mas",
+      "line": 217,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 351,
+      "id": "p217"
+    },
+    {
+      "text": "bahwa benar pada saat diperkosa saksi ecky dwi prasasti berteriak jangan jangan saat itu sempat menangis dan berontak tapi tidak berdaya",
+      "line": 218,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 136,
+      "id": "p218"
+    },
+    {
+      "text": "menimbang bahwa dari fakta yang terungkap tersebut nampak bahwa terdakwa telah memasukkan kemaluannya ke dalam kemaluan saksi ecky dwi prasasti yang merupakan seorang perempuan dimana saksi ecky dwi prasasti dalam keadaaan terpojok tidak memiliki pilihan yang lebih wajar baginya selain daripada mengikuti kehendak dari terdakwa selain itu pula nampak saksi ecky dwi prasasti mengalami ketakutan hal mana nampak dari kalimat yang diutarakan oleh saksi ecky dwi prasasti saat disetubuhi yaitu berteriak jangan jangan sudah jangan sakit mas hal mana menunjukkan bahwa persetubuhan tersebut dilakukan dengan ancaman kekerasan dan paksaan demikian pula dari fakta di persidangan terungkap pula bahwa natara terdakwa dengan saksi ecky dwi prasasti tidak terikat perkawinan sebagaimana dimaksud dalam pasal 1 undang undang nomor 1 tahun 1974 tentang perkawinan oleh karenanya unsur ini telah terpenuhi secara sah menurut hukum",
+      "line": 219,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 920,
+      "id": "p219_1"
+    },
+    {
+      "text": "1 orang yang melakukan yang menyuruh melakukan atau turut melakukan perbuatan itu",
+      "line": 219,
+      "section": "fakta",
+      "column_start": 921,
+      "column_end": 1002,
+      "id": "p219_2"
+    },
+    {
+      "text": "menimbang bahwa mengenai unsur turut serta melakukan perbuatan menurut hazewinkel suringa diisyaratkan ada dua syarat bagi adanya turut sertamelakukan tindak pidana yaitu kesatu kerjasama yang disadari antara para turut pelaku yang merupakan suatu kehendak bersama afspraak diantara mereka kedua mereka harus bersama sama melaksanakan kehendak itu vide prof dr wirjono _unk_ sh azas azas hukum pidana di indonesia edisi ketiga hal",
+      "line": 220,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 430,
+      "id": "p220"
+    },
+    {
+      "text": "123",
+      "line": 221,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 3,
+      "id": "p221"
+    },
+    {
+      "text": "menimbang bahwa fakta yang terungkap",
+      "line": 222,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 36,
+      "id": "p222"
+    },
+    {
+      "text": "bahwa saat diseret oleh 2 dua orang tidak dikenal saksi ecky dwi prasasti ditidurkan kemudian celana panjang dan celana pendek dilepas juga oleh pelaku orang yang agak gemuk pendek dan orang yang bernama bagus lalu orang yang gemuk itu melepaskan celananya kemudian kemaluannya yang gemuk itu dimasukan ke kemaluan saksi ecky dwi prasasti sampai masuk dan didorong maju mundur berulang sampai terasa ada yang keluar dari kemaluan si gemuk",
+      "line": 223,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 438,
+      "id": "p223"
+    },
+    {
+      "text": "bahwa setelah si gemuk gantian yang memperkosa saksi ecky dwi prasasti adalah bagus dengan cara dimasukan ke kemaluan saksi dengan cara didorong naik turun namun tidak sampai keluar air maninya lalu gantian dengan orang lainnya setelah itu ambon memperkosa saksi 2 dua kali dan yang pertama kali tidak sampai keluar air maninya baru yang kedua kalinya air maninya ambon terasa keluar di dalam kemaluan",
+      "line": 224,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 401,
+      "id": "p224"
+    },
+    {
+      "text": "bahwa setelah masih ada orang yang saksi ecky dwi prasasti tidak kenal orang yang berikutnya yaitu orangnya ke 5 6 dan 7 semuanya dengan cara kemaluannya dimasukkan ke kemaluan saksi dengan cara didorong naik turun dan keluar air mani di dalam kemaluan saksi ecky dwi prasasti sampai banyak air",
+      "line": 225,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 294,
+      "id": "p225"
+    },
+    {
+      "text": "bahwa terdakwa ikut memperkosa saksi ecky dwi prasasti yang terakhir saat itu sedang tiduran di lantai lalu kemaluan terdakwa dimasukkan ke kemaluan saksi ecky dwi prasasti sampai mengeluarkan sperma di luar kemaluannya saat menyetubuhi reaksinya saksi ecky dwi prasasti ecky hanya menangis sambil mengatakan sudah jangan setelah ecky bilang sakit mas kemudian terdakwa sudah selesai",
+      "line": 226,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 383,
+      "id": "p226"
+    },
+    {
+      "text": "bahwa benar pada saat diperkosa saksi ecky dwi prasasti berteriak jangan jangan saat itu sempat menangis dan berontak tapi tidak berdaya",
+      "line": 227,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 136,
+      "id": "p227"
+    },
+    {
+      "text": "menimbang bahwa dari fakta tersebut menunjukkan pelaku yang menyetubuhi saksi ecky dwi prasasti dilakukan oleh 7 orang termasuk yang terakhir adalah terdakwa oleh karenanya hakim berpendapat bahwa antara terdakwa dengan pelaku lainnya yaitu bagus ambon telah terdapat kerjasama yang disadari diantara mereka yang merupakan suatu kehendak bersama dan untuk mewujudkannya nampak dengan jelas telah persetubuhan tersebut dilakukan secara bergantian terhadap saksi ecky dwi prasasti dengan demikian unsur ini telah terpenuhi secara sah menurut hukum",
+      "line": 228,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 545,
+      "id": "p228"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut di atas pengadilan berpendapat bahwa terdakwa telah terbukti secara sah dan meyakinkan bersalah menurut hukum melakukan tindak pidana sebagaimana dalam dakwakan ketiga penuntut umum",
+      "line": 229,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 231,
+      "id": "p229"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa dari fakta hukum yang diuraikan sebagaimana tersebut diatas maka selanjutnya hakim akan mempertimbangkan apakah perbuatan terdakwa telah memenuhi semua unsur delik dari pasal yang didakwakan oleh jaksa penuntut umum",
+      "line": 166,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 231,
+      "id": "c166"
+    },
+    {
+      "text": "menimbang bahwa terdakwa diajukan ke hadapan persidangan pengadilan dengan dakwaan yang disusun secara kombinasi alternatif kumulatif kesatu melanggar pasal 365 ayat 2 ke 2 kuhp atau kedua melanggar pasal 368 ayat 1 kuhp jo",
+      "line": 167,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 223,
+      "id": "c167"
+    },
+    {
+      "text": "pasal 55 ayat 1 ke 1 kuhp dan ketiga pasal 285 kuhp jo pasal 55 ayat 1 ke 1 kuhp",
+      "line": 168,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 80,
+      "id": "c168"
+    },
+    {
+      "text": "menimbang bahwa oleh karena dakwaan disusun secara kombinasi alternatif kumulatif maka terlebih dahulu akan dibuktikan dakwaan alternatif baru selanjutnya dakwaan kumulatif",
+      "line": 169,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 172,
+      "id": "c169"
+    },
+    {
+      "text": "menimbang bahwa pertama tama akan dipertimbangkan dakwaan alternatif kesatu pasal 365 ayat 2 ke 2 kuh pidana yang unsur unsur deliknya",
+      "line": 170,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 134,
+      "id": "c170"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 171,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c171"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang sebagian atau seluruhnya kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atsu mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 172,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 422,
+      "id": "c172"
+    },
+    {
+      "text": "3 jika perbuatan dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 173,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 69,
+      "id": "c173"
+    },
+    {
+      "text": "pertimbangan uraian unsur delik",
+      "line": 174,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 31,
+      "id": "c174"
+    },
+    {
+      "text": "menimbang bahwa oleh karena dakwaan disusun secara kombinasi yaitu alternatif kumulatif selanjutnya akan dipertimbangkan dakwaan ketiga pasal 285 kuhp jo pasal 55 ayat 1 ke 1 kuhp yang unsur unsurnya",
+      "line": 199,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "c199"
+    },
+    {
+      "text": "1 barang siapa 2 dengan kekerasan atau ancaman kekerasan memaksa seorang wanita bersetubuh dengan dia di luar perkawinan",
+      "line": 200,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 120,
+      "id": "c200"
+    },
+    {
+      "text": "3 orang yang melakukan yang menyuruh melakukan atau turut melakukan perbuatan itu pertimbangan uraian unsur delik",
+      "line": 201,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 113,
+      "id": "c201"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat 2 ke 2 KUHP"
+      ],
+      "charge": "dakwaan alternatif kesatu",
+      "source_span": {
+        "start_line": 170,
+        "start_column": 0,
+        "end_line": 198,
+        "end_column": 146
+      },
+      "passage_ids": [
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198"
+      ],
+      "context_ids": [
+        "c170",
+        "c171",
+        "c172",
+        "c173",
+        "c174"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "1 barang siapa",
+          "source_span": {
+            "start_line": 175,
+            "start_column": 0,
+            "end_line": 177,
+            "end_column": 303
+          },
+          "passage_ids": [
+            "p175",
+            "p176",
+            "p177"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "2 mengambil sesuatu barang yang sebagian atau seluruhnya kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+          "source_span": {
+            "start_line": 178,
+            "start_column": 0,
+            "end_line": 193,
+            "end_column": 1086
+          },
+          "passage_ids": [
+            "p178",
+            "p179",
+            "p180",
+            "p181",
+            "p182",
+            "p183",
+            "p184",
+            "p185",
+            "p186",
+            "p187",
+            "p188",
+            "p189",
+            "p190",
+            "p191",
+            "p192",
+            "p193"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "3 jika perbuatan dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 194,
+            "start_column": 0,
+            "end_line": 196,
+            "end_column": 508
+          },
+          "passage_ids": [
+            "p194",
+            "p195",
+            "p196"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "articles": [
+        "Pasal 285 KUHP jo Pasal 55 ayat 1 ke 1 KUHP"
+      ],
+      "charge": "dakwaan ketiga",
+      "source_span": {
+        "start_line": 199,
+        "start_column": 0,
+        "end_line": 229,
+        "end_column": 231
+      },
+      "passage_ids": [
+        "p202",
+        "p203",
+        "p204",
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219_1",
+        "p219_2",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229"
+      ],
+      "context_ids": [
+        "c199",
+        "c200",
+        "c201"
+      ],
+      "elements": [
+        {
+          "id": "a2_u1",
+          "heading": "1 barang siapa",
+          "source_span": {
+            "start_line": 202,
+            "start_column": 0,
+            "end_line": 204,
+            "end_column": 303
+          },
+          "passage_ids": [
+            "p202",
+            "p203",
+            "p204"
+          ]
+        },
+        {
+          "id": "a2_u2",
+          "heading": "2 dengan kekerasan atau ancaman kekerasan memaksa seorang wanita bersetubuh dengan dia di luar perkawinan",
+          "source_span": {
+            "start_line": 205,
+            "start_column": 0,
+            "end_line": 219,
+            "end_column": 921
+          },
+          "passage_ids": [
+            "p205",
+            "p206",
+            "p207",
+            "p208",
+            "p209",
+            "p210",
+            "p211",
+            "p212",
+            "p213",
+            "p214",
+            "p215",
+            "p216",
+            "p217",
+            "p218",
+            "p219_1"
+          ]
+        },
+        {
+          "id": "a2_u3",
+          "heading": "1 orang yang melakukan yang menyuruh melakukan atau turut melakukan perbuatan itu",
+          "source_span": {
+            "start_line": 219,
+            "start_column": 921,
+            "end_line": 228,
+            "end_column": 545
+          },
+          "passage_ids": [
+            "p219_2",
+            "p220",
+            "p221",
+            "p222",
+            "p223",
+            "p224",
+            "p225",
+            "p226",
+            "p227",
+            "p228"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 166,
+    "end_line": 229,
+    "source_span": {
+      "start_line": 166,
+      "start_column": 0,
+      "end_line": 229,
+      "end_column": 231
+    },
+    "notes": [
+      "Line 196 ends with source wording bekerja sama dengan before the separate conclusion on line 197; retained as written.",
+      "Line 219 contains the end of the second element and the next element heading inline; spans split at character column 921."
+    ]
+  }
+}

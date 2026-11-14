@@ -1,0 +1,161 @@
+{
+  "packet_id": "d96453de7b2a1e72269eb004a87c9e93",
+  "case_id": "d96453de7b2a1e72269eb004a87c9e93",
+  "case_label": "d96453de7b2a1e72269eb004a87c9e93.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/d96453de7b2a1e72269eb004a87c9e93.xml",
+    "sha256": "cb093294ed443396aea80ad701538eeafdfa13e775fbd81529d40be999d8cf23",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "bahwa unsur setiap orang memberikan arah atau menunjuk kepada setiap subyek hukum yaitu orang atau manusia dan badan hukum apakah orang atau manusia itu sebagai seorang laki laki atau seorang perempuan warga negara indonesia atau warga negara asing terkecuali sepanjang perbuatan yang didakwakan dapat dipertanggungjawabkan kepadanya dalam persidangan ini terdakwa sebagai subyek hukum dapat dipertanggung jawabkan terhadap segala perbuatannya serta akibat dari perbuatan yang didakwakan kepada terdakwa berdasarkan halhal seperti tersebut diatas unsur setiap orang merujuk kepada terdakwa yuliansyah alias aki iis sepanjang unsur dalam dakwaan ini telah terpenuhi secara sah menurut hukum",
+      "line": 75,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 689,
+      "id": "p75"
+    },
+    {
+      "text": "2 secara tanpa hak yang dimaksud dengan tanpa hak adalah suatu perbuatan yang bertentangan dengan suatu hak dan hukum dibuktikan dengan keterangan saksisaksi dan keterangan terdakwa sendiri bahwa terdakwa dalam hal tersebut tanpa memiliki ijin dari pihak yang berwenang dan tidak ada kaitannya dengan pekerjaan terdakwa dengan demikian unsur ini telah terbukti",
+      "line": 76,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 360,
+      "id": "p76"
+    },
+    {
+      "text": "3 memiliki menyimpan menguasai atau menyediakan narkotika gol i bukan tanaman berdasarkan faktafakta yang terungkap dipersidangan baik dari keterangan para saksi maupun dari keterangan terdakwa sendiri bahwa benar pada saat para saksi melakukan pemeriksaan dan penggeledahan didalam rumah yang penguasannya dalam penguasaan terdakwa dan dari penggeledahan tersebut ditemukan barang bukti berupa narkotika jenis sabu dengan berat netto keseluruhan 4 2354 gram dan diakui barang tersebut milik terdakwa",
+      "line": 77,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 500,
+      "id": "p77"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan faktafakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 70,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 197,
+      "id": "c70"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan yang berbentuk alternatif sehingga majelis hakim dengan memperhatikan faktafakta hukum tersebut diatas memilih langsung dakwaan alternatif kedua sebagaimana diatur dalam pasal 112 ayat 1 uuri no 35 tahun 2009 tentang narkotika yang unsurunsurnya adalah sebagai berikut",
+      "line": 71,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 341,
+      "id": "c71"
+    },
+    {
+      "text": "setiap orang",
+      "line": 72,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 12,
+      "id": "c72"
+    },
+    {
+      "text": "tanpa hak atau melawan hukum memiliki menyimpan menguasai atau menyediakan narkotika golongan i bukan tanaman",
+      "line": 73,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 109,
+      "id": "c73"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsurunsur tersebut majelis hakim mempertimbangkan sebagai berikut tidak",
+      "line": 74,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 97,
+      "id": "c74"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 112 ayat (1) UU No. 35 Tahun 2009 tentang Narkotika"
+      ],
+      "charge": "dakwaan alternatif kedua",
+      "source_span": {
+        "start_line": 71,
+        "start_column": 0,
+        "end_line": 77,
+        "end_column": 500
+      },
+      "passage_ids": [
+        "p75",
+        "p76",
+        "p77"
+      ],
+      "context_ids": [
+        "c71",
+        "c72",
+        "c73",
+        "c74"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": null,
+          "source_span": {
+            "start_line": 75,
+            "start_column": 0,
+            "end_line": 75,
+            "end_column": 689
+          },
+          "passage_ids": [
+            "p75"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "2 secara tanpa hak",
+          "source_span": {
+            "start_line": 76,
+            "start_column": 0,
+            "end_line": 76,
+            "end_column": 360
+          },
+          "passage_ids": [
+            "p76"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "3 memiliki menyimpan menguasai atau menyediakan narkotika gol i bukan tanaman",
+          "source_span": {
+            "start_line": 77,
+            "start_column": 0,
+            "end_line": 77,
+            "end_column": 500
+          },
+          "passage_ids": [
+            "p77"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 70,
+    "end_line": 77,
+    "source_span": {
+      "start_line": 70,
+      "start_column": 0,
+      "end_line": 77,
+      "end_column": 500
+    },
+    "notes": [
+      "Unsur 3 menyebut berat netto 4.2354 gram, sedangkan hasil laboratorium sebelumnya menyebut 4.1757 gram.",
+      "Unsur pertama menyebut nama alias terdakwa sebagai aki iis."
+    ]
+  }
+}

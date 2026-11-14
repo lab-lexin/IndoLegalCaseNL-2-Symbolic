@@ -1,0 +1,436 @@
+{
+  "packet_id": "74b7827d84ada900f0d3ca5e8acf3739",
+  "case_id": "74b7827d84ada900f0d3ca5e8acf3739",
+  "case_label": "74b7827d84ada900f0d3ca5e8acf3739.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/74b7827d84ada900f0d3ca5e8acf3739.xml",
+    "sha256": "fc5f8ef6cfc258cfdd90db47a40159f9a2089b4f4f0852906dc80393ad16a74e",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 280,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p280"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah subjek hukum sebagai pengemban pendukung hak dan kewajiban meliputi subyek hukum orang pribadi natuurlijke persoon maupun badan hukum rechtpersoon yang dapat dimintakan pertanggungjawaban pidana atas perbuatan yang dilakukannya",
+      "line": 281,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 284,
+      "id": "p281"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara ini berdasarkan fakta fakta hasil pemeriksaan di persidangan dari keterangan saksi saksi dan keterangan terdakwa telah menunjuk kepada subyek hukum orang pribadi yaitu terdakwa arlian sandi bin ber yuni yang setelah dicocokkan identitasnya di persidangan sebagaimana ketentuan pasal 155 ayat 1 kuhap ternyata terdakwa membenarkannya dan telah sesuai pula dengan identitas terdakwa dalam surat dakwaan penuntut umum dan menurut keterangan terdakwa maupun pengamatan majelis hakim terdakwa berada dalam kondisi sehat jasmani dan rohani sehingga menurut hemat hakim unsur barang siapa ini telah terpenuhi menurut hukum",
+      "line": 282,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 645,
+      "id": "p282"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang sesuatu",
+      "line": 283,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 35,
+      "id": "p283"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil barang berdasarkan penafsiran secara gramatikal yang didasarkan pada arti kata kata menurut tata bahasa sehari hari adalah membawa suatu barang dari tempat semula ke tempat lain",
+      "line": 284,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 224,
+      "id": "p284"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud sama sekali atau sebagian milik orang lain adalah kepemilikan atas suatu barang dengan hak penuh sebagai eigenaar pemilik berada pada individu lain in casu saksi korban dan bukan berada pada si pembuat delik",
+      "line": 285,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 237,
+      "id": "p285"
+    },
+    {
+      "text": "menimbang bahwa untuk adanya perbuatan mengambil itu tidak disyaratkan bahwa benda yang diambil harus dipindahkan dari tempatnya semula akan tetapi tidak cukup jika pelakunya hanya memegang benda yang bersangkutan pelaku harus membuat benda tersebut berada dalam penguasaannya perbuatan mengambil itu sebagai baru terjadi yakni segera setelah benda yang diambil oleh pelaku itu dibawa pergi dari tempat terjadinya kejahatan sedangkan yang dimaksud dengan barang pada delik ini pada dasarnya adalah setiap benda bergerak yang mempunyai nilai ekonomis",
+      "line": 286,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 549,
+      "id": "p286"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi dan keterangan para terdakwa dan barang bukti yang saling bersesuaian maka diperoleh fakta bahwa benar pada hari kamis tanggal 06 november 2014 sekira jam 15 30 wib bertempat di ruang guru madrasah aliyah negeri man 1 garut yang beralamat di kp dangdeur desa suci kec karangpawitan kab garut terdakwa telah melakukan perbuatan mengambil barang sesuatu berupa 1 satu unit netbook merk acer aspire one warna merah berikut chargernya",
+      "line": 287,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 480,
+      "id": "p287"
+    },
+    {
+      "text": "1 satu unit laptop merk lenovo g _unk_ warna hitam tanpa baterai berikut 1 satu buah modem merk huawei dengan simcard merk three dan 5 lima buah flashdisk serta 1 satu buah tas gendong warna coklat merk polo hammer",
+      "line": 288,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 214,
+      "id": "p288"
+    },
+    {
+      "text": "1 satu unit laptop merk acer e 42 amd a warna hitam",
+      "line": 289,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "p289"
+    },
+    {
+      "text": "1 satu unit laptop merk toshiba satelite l 745 warna hitam dan 1 satu unit laptop merk toshiba l 460 warna hitam dengan cara awalnya terdakwa datang ke man 1 garut menggunakan 1 satu unit sepeda motor merk yamaha x ride warna biru no pol f 2457 mx yang niat awalnya bermaksud untuk menawarkan kalender namun sehubungan saat terdakwa datang ke ruangan guru tersebut ternyata sedang dalam keadaan kosong dikarenakan para guru sedang mengikuti acara porseni sehingga timbul niat terdakwa untuk mengambil barang barang tersebut",
+      "line": 290,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 523,
+      "id": "p290"
+    },
+    {
+      "text": "menimbang bahwa barang sesuatu berupa kelima laptop netbook dan 1 satu buah tas yang terdakwa ambil tersebut mempunyai nilai ekonomis yang diakumulasikan kurang lebih sebesar rp 20 000 000 dua puluh juta rupiah",
+      "line": 291,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 210,
+      "id": "p291"
+    },
+    {
+      "text": "dengan demikian unsur mengambil barang sesuatu telah terbukti atau terpenuhi secara sah menurut hukum",
+      "line": 292,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 101,
+      "id": "p292"
+    },
+    {
+      "text": "ad 3 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 293,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "p293"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan hasil pemeriksaan di depan persidangan yang diperoleh fakta bahwa benar barang sesuatu berupa kelima laptop netbook dan 1 satu buah tas yang terdakwa ambil tersebut seluruhnya atau sebagian kepunyaan orang lain diantaranya yaitu",
+      "line": 294,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 256,
+      "id": "p294"
+    },
+    {
+      "text": "a 1 satu unit netbook merk acer aspire one warna merah berikut chargernya adalah kepunyaan saksi korban nurhaeti binti ayo",
+      "line": 295,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 122,
+      "id": "p295"
+    },
+    {
+      "text": "b 1 satu unit laptop merk lenovo g _unk_ warna hitam tanpa baterai berikut 1 satu buah modem merk huawei dengan simcard merk three dan 5 lima buah flashdisk serta 1 satu buah tas gendong warna coklat merk polo hammer adalah kepunyaan saksi korban lukmanul hikmat bin encep ukan subari",
+      "line": 296,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 284,
+      "id": "p296"
+    },
+    {
+      "text": "c 1 satu unit laptop merk acer e 42 amd a warna hitam adalah kepunyaan saksi korban gozain mudzakir bin h ijo suharsono",
+      "line": 297,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 119,
+      "id": "p297"
+    },
+    {
+      "text": "d 1 satu unit laptop merk toshiba satelite l 745 warna hitam adalah kepunyaan saksi korban abdul holiq panhur bin h panhur dan e 1 satu unit laptop merk toshiba l 460 warna hitam adalah kepunyaan saksi korban aa rohman bin jaka somad dengan demikian unsur yang seluruhnya atau sebagian kepunyaan orang lain telah terbukti atau terpenuhi secara sah menurut hukum",
+      "line": 298,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 361,
+      "id": "p298"
+    },
+    {
+      "text": "ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 299,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p299"
+    },
+    {
+      "text": "menimbang bahwa istilah ini terwujud dalam kehendak keinginan atau tujuan dari pelaku untuk memiliki barang secara melawan hukum yaitu perbuatan memiliki yang dikehendaki tanpa hak atau kekuasaan sendiri dari si pelaku pelaku sadar bahwa barang yang diambilnya adalah milik orang lain",
+      "line": 300,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 284,
+      "id": "p300"
+    },
+    {
+      "text": "memiliki bagi diri sendiri adalah setiap perbuatan penguasaan atas barang tersebut melakukan tindakan atas barang tersebut seakan akan pemiliknya sedangkan ia bukan pemiliknya maksud untuk memiliki itu terwujud dalam berbagai jenis perbuatan yaitu menjual memakai memberikan kepada oranglain menggadaikan menukarkan merubah dan sebagainya pendeknya setiap penggunaan atas barang yang dilakukan pelaku seakan akan pemilik sedangkan ia bukan pemilik maksud untuk memiliki barang itu tidak perlu terlaksana cukup apabila maksud itu ada meskipun barang itu belum sempat dipergunakan misalnya sudah tertangkap karena kejahatan pencurian telah selesai terlaksana dengan selesainya perbuatan mengambil barang",
+      "line": 301,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 701,
+      "id": "p301"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan hasil pemeriksaan di depan persidangan ditemukan fakta fakta bahwa maksud terdakwa dalam mengambil barang barang tersebut yaitu untuk terdakwa jual kepada orang lain yang tidak dikenal di daerah cibinong kab bogor pada tanggal lupa di malam sabtu 2 dua buah laptop merk toshiba dijual dengan harga masing masing rp 1 000 000 satu juta rupiah selanjutnya pada malam minggunya 1 satu buah laptop merk acer dijual dengan harga rp 600 000 enam ratus ribu rupiah kemudian pada malam senin 1 satu buah laptop merk acer juga terdakwa jual dengan harga rp 600 000 enam ratus ribu rupiah dan yang terakhir pada malam selasa 1 satu buah laptop merk lenovo terdakwa jual dengan harga rp 600 000 enam ratus ribu rupiah sehingga total uang hasil penjualan yang sudah dinikmati oleh terdakwa yaitu sebesar rp 3 800 000 tiga juta delapan ratus ribu rupiah",
+      "line": 302,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 868,
+      "id": "p302"
+    },
+    {
+      "text": "bahwa uang hasil penjualan barang barang tersebut terdakwa gunakan untuk membayar hutang biaya kelahiran anaknya sebesar rp 2 000 000 dua juta rupiah dan membayar kontrakan rumah sebesar rp 400 000 empat ratus ribu rupiah sedangkan sisanya terdakwa gunakan untuk keperluan lainnya adapun dalam mengambil barang barang tersebut terdakwa lakukan dengan tanpa seizin dari para saksi korban selaku pemiliknya",
+      "line": 303,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 404,
+      "id": "p303"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan pertimbangan tersebut diatas maka unsur dengan maksud untuk dimiliki secara melawan hukum telah terbukti atau terpenuhi secara sah menurut hukum",
+      "line": 304,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 185,
+      "id": "p304"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah dari rangkaian perbuatan terdakwa tersebut dapat dinyatakan bahwa terdakwa terbukti melakukan tindak pidana berdasarkan pasal yang didakwakan kepadanya",
+      "line": 270,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 222,
+      "id": "c270"
+    },
+    {
+      "text": "menimbang bahwa untuk menyatakan terdakwa terbukti melakukan tindak pidana yang didakwakan kepadanya maka perbuatan terdakwa haruslah memenuhi seluruh unsur dari pasal yang didakwakan",
+      "line": 271,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 183,
+      "id": "c271"
+    },
+    {
+      "text": "menimbang bahwa di persidangan terdakwa oleh penuntut umum telah didakwa melakukan tindak pidana jenis dakwaan sebagaimana diatur dan diancam pidana dalam pasal 362 kuhp dengan unsur unsur sebagai berikut",
+      "line": 272,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 204,
+      "id": "c272"
+    },
+    {
+      "text": "barangsiapa",
+      "line": 273,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 11,
+      "id": "c273"
+    },
+    {
+      "text": "1",
+      "line": 274,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1,
+      "id": "c274"
+    },
+    {
+      "text": "mengambil barang sesuatu 2",
+      "line": 275,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "c275"
+    },
+    {
+      "text": "yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 276,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 50,
+      "id": "c276"
+    },
+    {
+      "text": "3",
+      "line": 277,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1,
+      "id": "c277"
+    },
+    {
+      "text": "dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 278,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 49,
+      "id": "c278"
+    },
+    {
+      "text": "4",
+      "line": 279,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1,
+      "id": "c279"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 362 KUHP"
+      ],
+      "charge": null,
+      "source_span": {
+        "start_line": 272,
+        "start_column": 0,
+        "end_line": 304,
+        "end_column": 185
+      },
+      "passage_ids": [
+        "p280",
+        "p281",
+        "p282",
+        "p283",
+        "p284",
+        "p285",
+        "p286",
+        "p287",
+        "p288",
+        "p289",
+        "p290",
+        "p291",
+        "p292",
+        "p293",
+        "p294",
+        "p295",
+        "p296",
+        "p297",
+        "p298",
+        "p299",
+        "p300",
+        "p301",
+        "p302",
+        "p303",
+        "p304"
+      ],
+      "context_ids": [
+        "c272",
+        "c273",
+        "c274",
+        "c275",
+        "c276",
+        "c277",
+        "c278",
+        "c279"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 280,
+            "start_column": 0,
+            "end_line": 282,
+            "end_column": 645
+          },
+          "passage_ids": [
+            "p280",
+            "p281",
+            "p282"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 unsur mengambil barang sesuatu",
+          "source_span": {
+            "start_line": 283,
+            "start_column": 0,
+            "end_line": 292,
+            "end_column": 101
+          },
+          "passage_ids": [
+            "p283",
+            "p284",
+            "p285",
+            "p286",
+            "p287",
+            "p288",
+            "p289",
+            "p290",
+            "p291",
+            "p292"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 293,
+            "start_column": 0,
+            "end_line": 298,
+            "end_column": 361
+          },
+          "passage_ids": [
+            "p293",
+            "p294",
+            "p295",
+            "p296",
+            "p297",
+            "p298"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 299,
+            "start_column": 0,
+            "end_line": 304,
+            "end_column": 185
+          },
+          "passage_ids": [
+            "p299",
+            "p300",
+            "p301",
+            "p302",
+            "p303",
+            "p304"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 270,
+    "end_line": 304,
+    "source_span": {
+      "start_line": 270,
+      "start_column": 0,
+      "end_line": 304,
+      "end_column": 185
+    },
+    "notes": [
+      "Line 287 uses plural wording for the defendant; the source wording is preserved."
+    ]
+  }
+}

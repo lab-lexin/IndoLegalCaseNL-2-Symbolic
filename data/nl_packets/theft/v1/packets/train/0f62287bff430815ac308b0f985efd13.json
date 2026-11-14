@@ -1,0 +1,551 @@
+{
+  "packet_id": "0f62287bff430815ac308b0f985efd13",
+  "case_id": "0f62287bff430815ac308b0f985efd13",
+  "case_label": "0f62287bff430815ac308b0f985efd13.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/0f62287bff430815ac308b0f985efd13.xml",
+    "sha256": "59c70c09449ee1d667a1c8ac30944c28f3a4517fde423c8a77776b386dd85f12",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "1 unsur barang siapa",
+      "line": 164,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "p164"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah setiap orang tanpa kecuali yang merupakan subyek hukum atau orang yang dihadapkan ke depan persidangan yang diduga telah didakwa melakukan tindak pidana dan dapat dipertanggungjawabkan atas semua perbuatannya",
+      "line": 165,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 265,
+      "id": "p165"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi saksi maupun keterangan terdakwa dipersidangan tidak terdapat sangkalan atau keberatan bahwa terdakwa adalah subjek atau pelaku tindak pidana ini",
+      "line": 166,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 183,
+      "id": "p166"
+    },
+    {
+      "text": "menimbang bahwa demikian juga dengan identitas terdakwa arif munandar als walang bin aset muladi yang termuat dalam dakwaan jaksa penuntut umum ternyata telah cocok dengan identitas terdakwa dipersidangan dan selama persidangan berlangsung terdakwa telah menunjukkan baik secara fisik maupun psychis adalah sempurna dan sehat sehingga dapat mempertanggung jawabkan segala perbuatannya selaku subjek hukum",
+      "line": 167,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 404,
+      "id": "p167"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan petimbangan tersebut diatas maka unsur barang siapa telah terbukti",
+      "line": 168,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 107,
+      "id": "p168"
+    },
+    {
+      "text": "2 unsur dengan sengaja mengambil barang sesuatu",
+      "line": 169,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 47,
+      "id": "p169"
+    },
+    {
+      "text": "berdasarkan fakta fakta yang terungkap dipersidangan terdakwa arif munandar als walang bin asep wahyudi bersama sama muhamad mahmud bin sukamto telah mengambil tanpa ijin barang milik korban pada hari sabtu tanggal 18 mei 2013 sekitar pukul 10 00 wib bertempat di jalan raya kudus pati turut desa terban kecamatan jekulo kabupaten kudus barang yang diambil tanpa ijin tersebut berupa",
+      "line": 170,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 383,
+      "id": "p170"
+    },
+    {
+      "text": "1 satu lembar ktp asli 1 satu lembar atm mandiri 1 satu lembar atm bca 1 satu lembar sim a 1 satu lembar sim c 1 satu unit handphone merk samsung galaxy 1 satu unit blackberry merk gemini no pin",
+      "line": 171,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 194,
+      "id": "p171"
+    },
+    {
+      "text": "_unk_ 1 satu unit blackberry merk baid no pin",
+      "line": 172,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 45,
+      "id": "p172"
+    },
+    {
+      "text": "_unk_ 1 satu lembar stnk sepeda motor honda scoopy nopol k 5343 vs 1 satu lembar stnk mobil honda jazz nopol b 2251 zi 1 satu buah modem plafon 1 satu buah token atm mandiri 1 satu buku catatan jual beli barang on line uang tunai sekitar rp 7 000 000 tujuh juta rupiah dan 8 delapan bpkb sepeda motor serta 1 satu buku bpkb mobil honda new civic nopol k 7508 fb yang diambil terdakwa bersama sama muhamad mahmud dengan mengambil dari kekuasaan saksi siti choeriyah dengan cara tas yang berada di tengah tengah pijakan honda scopy ditarik oleh terdakwa kemudian tas dibawa kabur",
+      "line": 173,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 577,
+      "id": "p173"
+    },
+    {
+      "text": "dengan demikian unsur dengan sengaja mengambil suatu barang menurut kami telah terbukti dan terpenuhi",
+      "line": 174,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 101,
+      "id": "p174"
+    },
+    {
+      "text": "3 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 175,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "p175"
+    },
+    {
+      "text": "bahwa menurut keterangan saksi saksi dan keterangan terdakwa yang terungkap dalam persidangan bahwa barang barang yang diambil oleh terdakwa arif munandar als walang bin asep wahyudi bersama sama dengan muhamad mahmud pada hari sabtu tanggal 18 mei 2013 sekitar pukul 10 00 wib bertempat di jalan raya kudus pati turut desa terban kecamatan jekulo kabupaten kudus barang yang diambil tanpa ijin tersebut berupa",
+      "line": 176,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 410,
+      "id": "p176"
+    },
+    {
+      "text": "1 satu lembar ktp asli 1 satu lembar atm mandiri 1 satu lembar handphone merk samsung galaxy 1 satu unit blackberry merk gemini no pin",
+      "line": 177,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 134,
+      "id": "p177"
+    },
+    {
+      "text": "_unk_ 1 satu unit blackberry merk baid no pin",
+      "line": 178,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 45,
+      "id": "p178"
+    },
+    {
+      "text": "_unk_ 1 satu lembar stnk sepeda motor honda scoopy nopol k 5343 vs 1 satu lembar stnk mobil honda jazz nopol b 2251 zi 1 satu buah modem plafon 1 satu buah token atm mandiri 1 satu buku catatan jual beli barang on line uang tunai sekitar rp 7 000 000 tujuh juta rupiah dan 8 delapan bpkb sepeda motor serta 1 satu buku bpkb mobil honda new civic nopol k 7508 fb barang yang diambil terdakwa bersama sama muhamad mahmud dengan mengambil dari kekuasaan saksi siti choeriyah dengan cara tas yang berada di tengah tengah pijakan honda scopy ditarik oleh muhamad mahmud kemudian tas dibawa kabur berdasarkan fakta pesidangan barang barang milik saksi siti choeriyah yang hilang adalah 1 satu lembar ktp asli 1 satu lembar atm mandiri 1 satu lembar atm bca 1 satu lembar sim a 1 satu lembar sim c 1 satu unit handphone merk samsung galaxy 1 satu unit blackberry merk gemini no pin",
+      "line": 179,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 874,
+      "id": "p179"
+    },
+    {
+      "text": "_unk_ 1 satu unit blackberry merk baid no pin",
+      "line": 180,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 45,
+      "id": "p180"
+    },
+    {
+      "text": "_unk_ 1 satu lembar stnk sepeda motor honda scoopy nopol k 5343 vs 1 satu lembar stnk mobil honda jazz nopol b 2251 zi 1 satu buah modem plafon 1 satu buah token atm mandiri 1 satu buku catatan jual beli barang on line uang tunai sekitar rp 5 000 000 lima juta rupiah sedangkan barang barang milik koperasi adalah berupa uang tunai sekitar rp 2 000 000 dua juta rupiah dan 8 delapan bpkb sepeda motor serta 1 satu buku bpkb mobil honda new civic nopol k 7508 fb barang barang tersebut diambil pelaku pada saat saksi dalam perjalanan berangkat kerja di jalan terban tas milik saksi ditarik paksa oleh pelaku sehingga atas perbuatan pelaku saksi mengalami kerugian sebesar rp 30 000 000 tiga puluh juta rupiah",
+      "line": 181,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 707,
+      "id": "p181"
+    },
+    {
+      "text": "dengan demikian unsur yang seluruhnya atau sebagian termasuk kepunyaan orang lain menurut kami telah terbukti dan terpenuhi",
+      "line": 182,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 123,
+      "id": "p182"
+    },
+    {
+      "text": "4 unsur dengan maksud untuk dimiliki secara melawan hukum berdasarkan fakta fakta yang terungkap dipersidangan berdasarkan keterangan para saksi dan keterangan terdakwa sendiri bahwa pada hari sabtu tanggal 18 mei 2013 sekitar jam 08 30 wib terdakwa arif munandar als",
+      "line": 183,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 267,
+      "id": "p183"
+    },
+    {
+      "text": "walang bin asep wahyudi berangkat bersama sama dengan muhamad mahmud dengan mengendarai sepeda motor honda beat no pol k 5962 cr terdakwa arif munandar als walang bin asep wahyudi sebagai pengendara sepeda motor sedangkan muhamad mahmud dibonceng di belakang menuju ke warung makan di desa terban kec jekulo kab kudus untuk sarapan setelah selesai sarapan sekitar jam 10 00 wib keduanya bermaksud untuk pulang dengan mengendarai spm honda beat no pol k 5962 cr terdakwa arif munandar als walang bin asep wahyudi sebagai pengendara sedangkan muhamad mahmud yang membonceng dibelakang dalam perjalanan pulang di jalan raya kudus pati tepatnya masih di desa terban jekulo kudus dibelakang terlihat ada saksi siti choeriyah dengan mengendarai sepeda motor honda scopy yang menyalip kendaraan yang dikendarai terdakwa arif munandar als walang dan muhamad mahmud sewaktu menyalip pelaku melihat 1 satu buah tas warna coklat yang diletakkan di tengah tengah pijakan honda scopy melihat tas warna coklat tersebut kemudian terdakwa arif munandar als",
+      "line": 184,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1040,
+      "id": "p184"
+    },
+    {
+      "text": "walang bin asep wahyudi mengajak untuk mengambil tas tersebut dan muhamad mahmud setuju selanjutnya terdakwa arif munandar als",
+      "line": 185,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 126,
+      "id": "p185"
+    },
+    {
+      "text": "walang langsung menancap gas spm honda beat dan setelah dekat kemudianselanjutnya terdakwa tanpa ijin pemiliknya menarik dan mengambil 1 satu buah tas warna coklat yang ada di tengah tengah pijakan honda scopy yang dikemudikan oleh saksi siti choeriyah melihat hal tersebut berusaha mempertahankan tas miliknya tetapi tidak berhasil karena mempertahankan tas miliknya lalu sepeda motor yang dikemudikan saksi siti choeriyah oleng dan terjatuh dan tas milik saksi siti choeriyah berhasil dibawa oleh terdakwa dan temannya pergi dari tempat itu untuk dimilki setelah tiba di desa klaling kecamatan jekulo kudus muhamad mahmud membuka tas tersebut lalu membagikan isi tas tersebut bersama terdakwa arif munandar als walang bin asep wahyudi dan dibagi berdua terdakwa aris munandar als walang mendapat bagian uang tunai sebesar rp 2 500 000 dua juta lima ratus ribu rupiah 1 satu buah blackberry merk gemini no pin",
+      "line": 186,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 910,
+      "id": "p186"
+    },
+    {
+      "text": "_unk_ 1 satu buah blackberry merk bold no pin",
+      "line": 187,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 45,
+      "id": "p187"
+    },
+    {
+      "text": "_unk_ kemudian oleh terdakwa uang sebesar rp 1 000 000 digunakan untuk meembeli sepeda motor suzuki smash tanpa dilengkapi surat surat yang syah dan sisanya telah habis untuk kebutuhan sehari hari sedangkan muhamad mahmud mendapat bagian uang tunai kurang lebih sebesar rp 2 500 000 dua juta lima ratus ribu rupiah dan hp merk samsung sedangkan untuk tas dan isi yang lainnya dibuang oleh muhamad mahmud disungai di desa terban kec jekulo kab kudus dan untuk 8 delapan bpkb sepeda motor dan 1 satu bpkb kendaraan bermotor oleh muhamad mahmud dibawa kerumahnya",
+      "line": 188,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 559,
+      "id": "p188"
+    },
+    {
+      "text": "dengan demikian unsur dengan maksud untuk dimiliki secara melawan hukum menurut kami telah terbukti dan terpenuhi",
+      "line": 189,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 113,
+      "id": "p189"
+    },
+    {
+      "text": "5 unsur disertai dengan kekerasan berdasarkan fakta fakta yang terungkap dipersidangan berdasarkan keterangan para saksi dan keterangan terdakwa sendiri bahwa pada hari sabtu tanggal 18 mei 2013 sekitar jam 08 30 wib terdakwa arif munandar als",
+      "line": 190,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 243,
+      "id": "p190"
+    },
+    {
+      "text": "walang bin asep wahyudi berangkat bersama sama dengan muhamad mahmud dengan mengendarai sepeda motor honda beat no pol k 5962 cr terdakwa arif munandar als walang bin asep wahyudi sebagai pengendara sepeda motor sedangkan muhamad mahmud dibonceng di belakang menuju ke warung makan di desa terban kec jekulo kab kudus untuk sarapan setelah selesai sarapan sekitar jam 10 00 wib keduanya bermaksud untuk pulang dengan mengendarai spm honda beat no pol k 5962 cr terdakwa arif munandar als walang bin asep wahyudi sebagai pengendara sedangkan muhamad mahmud yang membonceng dibelakang dalam perjalanan pulang di jalan raya kudus pati tepatnya masih di desa terban jekulo kudus dibelakang terlihat ada saksi siti choeriyah dengan mengendarai sepeda motor honda scopy yang menyalip kendaraan yang dikendarai terdakwa arif munandar als walang dan muhamad mahmud sewaktu menyalip pelaku melihat 1 satu buah tas warna coklat yang diletakkan di tengah tengah pijakan honda scopy melihat tas warna coklat tersebut kemudian terdakwa arif munandar als",
+      "line": 191,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1040,
+      "id": "p191"
+    },
+    {
+      "text": "walang bin asep wahyudi mengajak untuk mengambil tas tersebut dan muhamad mahmud setuju selanjutnya terdakwa arif munandar als",
+      "line": 192,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 126,
+      "id": "p192"
+    },
+    {
+      "text": "walang langsung menancap gas spm honda beat dan setelah dekat kemudian memepet sebelah kiri honda scopy yang dikendarai saksi siti choeriyah selanjutnya muhamad mahmud tanpa ijin pemiliknya menarik dan mengambil 1 satu buah tas warna coklat yang ada di tengah melihat hal tersebut berusaha mempertahankan tas miliknya tetapi tidak berhasil karena mempertahankan tas miliknya lalu sepeda motor yang dikemudikan saksi siti choeriyah oleng dan terjatuh dan tas milik saksi siti choeriyah berhasil dibawa oleh pelaku pergi dari tempat itu untuk dimilki setelah tiba di desa klaling kecamatan jekulo kudus muhamad mahmud membuka tas tersebut lalu membagikan isi tas tersebut bersama terdakwa arif munandar als walang bin asep wahyudi dan dibagi berdua aris munandar als walang bahwa akibat aksi tarik menarik tas maka akibatnya sepeda motor yang dinaiki saksi siti choeriyah oleng lalu saksi dan sepeda motor jatuh dijalan aspal dari jatuhnya saksi tersebut mengakibatkan luka lalu saksi berobat ke dokter dan anjuran dokter supaya beristirahat satu minggu untuk sepeda motor scopy mengalami kerusakan dengan demikian unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicurinya menurut kami telah terbukti dan terpenuhi",
+      "line": 193,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1458,
+      "id": "p193"
+    },
+    {
+      "text": "unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 194,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 63,
+      "id": "p194"
+    },
+    {
+      "text": "bahwa terdakwa arif munadar als walang mempunyai tugas mengemudikan sepeda motor dan dan kabur secepatnya sedangkan muhamad mahmud mempunyai tugas untuk menarik tas milik korban setelah mendapat tas milik saksi siti choeriyah kemudian setelah pelaku tiba di desa klaling kecamatan jekulo kudus muhamad mahmud membuka tas tersebut lalu membagikan isi tas tersebut bersama tedakwa arif munandar als walang bin asep wahyudi dan dibagi berdua unutuk terdakwa aris munandar als walang mendapat bagian uang tunai sebesar rp 2 500 000 dua juta lima ratus ribu rupiah 1 satu buah blackberry merk gemini no pin",
+      "line": 195,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 601,
+      "id": "p195"
+    },
+    {
+      "text": "_unk_ 1 satu buah blackberry merk bold no pin",
+      "line": 196,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 45,
+      "id": "p196"
+    },
+    {
+      "text": "_unk_ sedangkan muhamad mahmud mendapat bagian uang tunai kurang lebih sebesar rp 2 500 000 dua juta lima ratus ribu rupiah dan hp merk samsung sedangkan untuk tas dan isi yang lainnya dibuang oleh terdakwa disungai di desa terban kec jekulo kab kudus dan untuk 8 delapan bpkb sepeda motor dan 1 satu bpkb kendaraan bermotor oleh terdakwa dibawa kerumahnya",
+      "line": 197,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 356,
+      "id": "p197"
+    },
+    {
+      "text": "dengan demikian unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu menurut kami telah terbukti dan terpenuhi",
+      "line": 198,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 121,
+      "id": "p198"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa didasarkan fakta fakta yang telah diuraikan diatas baik dari keterangan saksi saksi keterangan terdakwa maupun alat bukti yang ada maka selanjutnya majelis hakim akan mempertimbangkan apakah terdakwa dapat dipersalahkan telah melakukan tindak pidana atau tidak dan apakah terdakwa dapat dijatuhi pidana atau tidak",
+      "line": 155,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 329,
+      "id": "c155"
+    },
+    {
+      "text": "menimbang bahwa untuk mempersingkat putusan ini segala sesuatu seperti yang termuat dalam berita acara persidangan secara keseluruhan harus dianggap sebagai satu kesatuan dalam putusan ini",
+      "line": 156,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 188,
+      "id": "c156"
+    },
+    {
+      "text": "menimbang bahwa untuk menyatakan seseorang telah melakukan tindak pidana maka perbuatan orang tersebut haruslah memenuhi unsur unsur dari tindak pidana yang didakwakan kepadanya",
+      "line": 157,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 177,
+      "id": "c157"
+    },
+    {
+      "text": "menimbang bahwa terdakwa didakwa oleh jaksa penuntut umum dengan dakwaan primair subsidair sementara dakwaan primairnya terdakwa didakwa telah melakukan tindak pidana sebagaimana diatur dan diancam dalam pasal 365 ayat 1 ayat 2 ke 2 kuhp yang unsur unsurnya adalah",
+      "line": 158,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 264,
+      "id": "c158"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 159,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c159"
+    },
+    {
+      "text": "3 yang seluruhnya atau sebagian milik orang lain",
+      "line": 160,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 48,
+      "id": "c160"
+    },
+    {
+      "text": "4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 161,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c161"
+    },
+    {
+      "text": "5 disertai dengan kekerasan",
+      "line": 162,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 27,
+      "id": "c162"
+    },
+    {
+      "text": "6 dilakukan oleh dua orang atau lebih",
+      "line": 163,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 37,
+      "id": "c163"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat 1 ayat 2 ke-2 KUHP"
+      ],
+      "charge": "dakwaan primair",
+      "source_span": {
+        "start_line": 158,
+        "start_column": 0,
+        "end_line": 198,
+        "end_column": 121
+      },
+      "passage_ids": [
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198"
+      ],
+      "context_ids": [
+        "c158",
+        "c159",
+        "c160",
+        "c161",
+        "c162",
+        "c163"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "1 unsur barang siapa",
+          "source_span": {
+            "start_line": 164,
+            "start_column": 0,
+            "end_line": 168,
+            "end_column": 107
+          },
+          "passage_ids": [
+            "p164",
+            "p165",
+            "p166",
+            "p167",
+            "p168"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "2 unsur dengan sengaja mengambil barang sesuatu",
+          "source_span": {
+            "start_line": 169,
+            "start_column": 0,
+            "end_line": 174,
+            "end_column": 101
+          },
+          "passage_ids": [
+            "p169",
+            "p170",
+            "p171",
+            "p172",
+            "p173",
+            "p174"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "3 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 175,
+            "start_column": 0,
+            "end_line": 182,
+            "end_column": 123
+          },
+          "passage_ids": [
+            "p175",
+            "p176",
+            "p177",
+            "p178",
+            "p179",
+            "p180",
+            "p181",
+            "p182"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 183,
+            "start_column": 0,
+            "end_line": 189,
+            "end_column": 113
+          },
+          "passage_ids": [
+            "p183",
+            "p184",
+            "p185",
+            "p186",
+            "p187",
+            "p188",
+            "p189"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "5 unsur disertai dengan kekerasan",
+          "source_span": {
+            "start_line": 190,
+            "start_column": 0,
+            "end_line": 193,
+            "end_column": 1458
+          },
+          "passage_ids": [
+            "p190",
+            "p191",
+            "p192",
+            "p193"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 194,
+            "start_column": 0,
+            "end_line": 198,
+            "end_column": 121
+          },
+          "passage_ids": [
+            "p194",
+            "p195",
+            "p196",
+            "p197",
+            "p198"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 155,
+    "end_line": 198,
+    "source_span": {
+      "start_line": 155,
+      "start_column": 0,
+      "end_line": 198,
+      "end_column": 121
+    },
+    "notes": [
+      "Inventaris awal melompati unsur nomor 2; pertimbangan selanjutnya membahas unsur mengambil sebagai unsur 2.",
+      "Diskusi unsur bersekutu tidak memiliki nomor heading eksplisit."
+    ]
+  }
+}

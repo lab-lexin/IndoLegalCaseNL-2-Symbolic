@@ -1,0 +1,335 @@
+{
+  "packet_id": "30b72fe1deb1406fd783c0ef82cdadf4",
+  "case_id": "30b72fe1deb1406fd783c0ef82cdadf4",
+  "case_label": "30b72fe1deb1406fd783c0ef82cdadf4.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/30b72fe1deb1406fd783c0ef82cdadf4.xml",
+    "sha256": "0e3eb29c0775537035905e6e2659be4694f737fa57e6d48f9cbb37f1ae463ccc",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 210,
+      "section": "pertimbangan_hukum",
+      "column_start": 93,
+      "column_end": 110,
+      "id": "p210"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barang siapa adalah menunjuk kepada pelaku tindak pidana yang saat ini sedang didakwa dan untuk menghindari adanya kesalahan terhadap orang error in persona maka identitasnya diuraikan secara cermat jelas dan lengkap dalam dakwaan",
+      "line": 211,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 273,
+      "id": "p211"
+    },
+    {
+      "text": "menimbang bahwa setelah majelis hakim meneliti dengan seksama perihal identitas terdakwa dipersidangan dengan cara mendengarkan keterangan para saksi yang materinya secara substansial bersesuaian dengan keterangan para terdakwa maka majelis hakim berpendapat bahwa seseorang yang saat ini dihadapkan untuk diadili dipersidangan adalah benar benar seseorang yang bernama winarto alias win alias bram alias panyul bin subandi sebagaimana identitas terdakwa yang tercantum dalam surat dakwaan yang diajukan oleh jaksa penuntut umum sehingga dengan demikian tidak terdapat kesalahan terhadap orang",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 593,
+      "id": "p212"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur diatas dapat dibuktikan menurut hukum",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 75,
+      "id": "p213"
+    },
+    {
+      "text": "ad 2 mengambil barang yang seluruhnya atau sebagian kepunyaan orang lain u kum engan maksud untuk dimiliki secara melawan h d",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 125,
+      "id": "p214"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil dalam unsur ini adalah melakukan suatu perbuatan yang berupa memindahkan suatu barang benda dari tempat pemiliknya ke kekuasaan diri sendiri atau orang lain selain pemiliknya",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 221,
+      "id": "p215"
+    },
+    {
+      "text": "adapun pengertian barang dalam perkembangannya adalah benda yang bernilai ekonomis estetika historis dan lain sebagainya bisa berwujud dan tidak berwujud",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 153,
+      "id": "p216"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan yang seluruhnya atau sebagian kepunyaan orang lain bahwa benda tersebut tidak perlu seluruhnya milik orang lain cukup sebagian saja sedangkan yang sebagian adalah milik petindak sendiri",
+      "line": 217,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 222,
+      "id": "p217"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan maksud untuk dimiliki adalah menguasai suatu benda seolah olah ia pemilik dari benda tersebut adapun secara melawan hukum mempunyai pengertian bahwa memiliki ditujukan pada melawan hukum atau bertentangan dengan hukum",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 254,
+      "id": "p218"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap dipersidangan yang berasal dari keterangan terdakwa yang materinya bersesuaian pula dengan keterangan para saksi serta barang bukti dipersidangan dapat diketahui bahwa",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 216,
+      "id": "p219"
+    },
+    {
+      "text": "terdakwa mengambil rokok berbagai merk tanpa ijin dari pemiliknya pada hari selasa tanggal 6 juni 2017 sekitar pukul 18 30 wib di toko teguh jaya milik h muhammad aldar yang terletak di dukuh balutan gang kenanga kelurahan purwoharjo kecamatan comal kabupaten pemalang terdakwa telah mengambil rokok dengan berbagai merk tanpa ijin pemiliknya",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 342,
+      "id": "p220"
+    },
+    {
+      "text": "yaitu h muhammad aldar berdasarkan fakta tersebut diatas menimbang bahwa berdasarkan fakta yang terungkap dipersidangan tersebut maka untuk unsur kedua telah terpenuhi menurut hukum",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 181,
+      "id": "p221"
+    },
+    {
+      "text": "ad 3 dilakukan dalam sebuah rumah atau pekarang tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak dikehendaki oleh yang berhak",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 151,
+      "id": "p222"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan yaitu pada hari selasa tanggal 6 juni 2017 sekitar pukul 18 30 wib di toko teguh jaya milik h muhammad aldar yang terletak di dukuh balutan gang kenanga kelurahan purwoharjo kecamatan comal kabupaten pemalang terdakwa telah mengambil rokok dengan berbagai merk tanpa ijin pemiliknya yang sah yaitu korban",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 373,
+      "id": "p223"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap dipersidangan tersebut maka untuk unsur ketiga telah terpenuhi menurut hukum",
+      "line": 224,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 125,
+      "id": "p224"
+    },
+    {
+      "text": "4 yang dilakukan oleh dua orang atau lebih dengan bersekutu ad yang fakta fakta",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 79,
+      "id": "p225"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan terungkap dipersidangan sebagaimana yang telah dipertimbangkan dalam unsur kedua yang mana terdakwa melakukan perbuatan tersebut bersama dengan azwar musa alias awang yang bertugas menunjukan dan menggambarkan tempat sasaran serta ngawasi situasi sekitar saat terdakwa sedang melakukan perbuatanya dan arif rahman hakim yang merekomendasikan terdakwa kepada azwar musa sebagai orang yang mengambil barang milik oranglain sehingga dengan demikian unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu telah terpenuhi menurut hukum",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 567,
+      "id": "p226"
+    },
+    {
+      "text": "ad 5 yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 221,
+      "id": "p227"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan sebagaimana yang telah dipertimbangkan sebelumnya yang mana terdakwa memanjat tiang bambu antena tv untuk naik ke atas genteng lalu membuka genteng dan masuk kedalam rak gudang toko tersebut lalu terdakwa membuka pintu gudang dengan cara merusak kunci menggunakan linggis besi kemudian terdakwa menuju ke warung bagian depan dan masuk kedalam ruang gudang penyimpanan rokok dengan cara merusak pintu menggunakan linggis besi kemudian terdakwa mengambil berbagai macam merk rokok sebanyak 8 kardus maka dengan demikian untuk unsur 5 tersebut juga telah terpenuhi menurut hukum",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 644,
+      "id": "p228"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang majelis hakim bahwa selanjutnya akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 207,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c207"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal 363 ayat 1 ke 3 4 5 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 208,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 179,
+      "id": "c208"
+    },
+    {
+      "text": "barang siapa mengambil barang sesuatu yang seluruhnya atau sebagian 2 adalah kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum dilakukan dalam sebuah rumah atau pekarang tertutup yang 3 ada rumahnya yang dilakukan oleh orang yang ada disitu tidak dikehendaki oleh yang berhak 4 yang dilakukan oleh dua orang atau lebih dengan bersekutu pada barang yang diambil yang untuk masuk ke tempat melakukan kejahatan atau untuk 5 sampai dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 209,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 575,
+      "id": "c209"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 210,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c210"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke 3, 4, dan 5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 208,
+        "start_column": 0,
+        "end_line": 228,
+        "end_column": 644
+      },
+      "passage_ids": [
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228"
+      ],
+      "context_ids": [
+        "c208",
+        "c209",
+        "c210"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1: barang siapa",
+          "source_span": {
+            "start_line": 210,
+            "start_column": 93,
+            "end_line": 213,
+            "end_column": 75
+          },
+          "passage_ids": [
+            "p210",
+            "p211",
+            "p212",
+            "p213"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2: mengambil barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 214,
+            "start_column": 0,
+            "end_line": 221,
+            "end_column": 181
+          },
+          "passage_ids": [
+            "p214",
+            "p215",
+            "p216",
+            "p217",
+            "p218",
+            "p219",
+            "p220",
+            "p221"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3: dilakukan dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya, yang dilakukan oleh orang yang ada di situ tidak dikehendaki oleh yang berhak",
+          "source_span": {
+            "start_line": 222,
+            "start_column": 0,
+            "end_line": 224,
+            "end_column": 125
+          },
+          "passage_ids": [
+            "p222",
+            "p223",
+            "p224"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4: yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 225,
+            "start_column": 0,
+            "end_line": 226,
+            "end_column": 567
+          },
+          "passage_ids": [
+            "p225",
+            "p226"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5: untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak, memotong, memanjat, atau memakai anak kunci palsu, perintah palsu, atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 227,
+            "start_column": 0,
+            "end_line": 228,
+            "end_column": 644
+          },
+          "passage_ids": [
+            "p227",
+            "p228"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 207,
+    "end_line": 228,
+    "source_span": {
+      "start_line": 207,
+      "start_column": 0,
+      "end_line": 228,
+      "end_column": 644
+    },
+    "notes": [
+      "Element 4 source line includes malformed trailing text ad yang fakta fakta after its numbered heading; the selection preserves it."
+    ]
+  }
+}

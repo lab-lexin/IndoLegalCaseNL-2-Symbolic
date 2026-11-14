@@ -1,0 +1,446 @@
+{
+  "packet_id": "addd1d81d2d088275395332a9fff5b7c",
+  "case_id": "addd1d81d2d088275395332a9fff5b7c",
+  "case_label": "addd1d81d2d088275395332a9fff5b7c.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/addd1d81d2d088275395332a9fff5b7c.xml",
+    "sha256": "4329013bdcbf5ae5e680f37e8c323f3aac924328ff3650f629e01832c3f90456",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barangsiapa",
+      "line": 190,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 16,
+      "id": "p190"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barangsiapa adalah setiap orang selaku subjek hukum yaitu pendukung hak dan kewajiban yang mampu bertanggungjawab dalam segala tindakannya",
+      "line": 191,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 181,
+      "id": "p191"
+    },
+    {
+      "text": "menimbang bahwa penuntut umum telah menghadapkan seorang terdakwa ke muka persidangan dimana majelis hakim telah menanyakan identitas terdakwa secara lengkap dan ternyata bahwa identitas terdakwa yang dihadapkan ke muka persidangan identik dengan identitas terdakwa vian adi prasetyo alias pakel bin abdul kodir sebagaimana tercantum dalam surat dakwaan penuntut umum dengan demikian dapat dipastikan bahwa terdakwa yang dihadapkan ke muka persidangan adalah benar terdakwa sebagaimana yang dimaksud dalam surat dakwaan penuntut umum",
+      "line": 192,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 533,
+      "id": "p192"
+    },
+    {
+      "text": "menimbang bahwa dalam pemeriksaan di persidangan terdakwa mampu menjawab dengan baik pertanyaan pertanyaan yang diajukan oleh majelis hakim penuntut umum dan penasihat hukum yang menunjukkan bahwa terdakwa sehat akal dan fikirannya oleh karena itu terdakwa adalah subjek hukum yang mampu bertanggungjawab dalam segala tindakannya maka dengan demikian unsur barangsiapa telah terpenuhi",
+      "line": 193,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 384,
+      "id": "p193"
+    },
+    {
+      "text": "ad 2 dan ad 3 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 194,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 139,
+      "id": "p194"
+    },
+    {
+      "text": "menimbang bahwa unsur kedua dan ketiga ini akan sekaligus dipertimbangkan didalam perkara ini karena satu sama lain saling terkait erat sehingga pembahasan satu unsur akan langsung terkait dengan unsur lainnya",
+      "line": 195,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 209,
+      "id": "p195"
+    },
+    {
+      "text": "menimbang bahwa majelis hakim akan mempertimbangkan unsur kedua dan unsur ketiga ini berdasarkan fakta fakta hukum sebagai berikut",
+      "line": 196,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "p196"
+    },
+    {
+      "text": "bahwa terdakwa vian adi prasetyo alias pakel bin abdul kodir melakukan pencurian dengan anak saksi bobi noerman aldi fadillan bin misman pelaku tindak pidana anak dalam berkas terpisah pada hari minggu tanggal 15 mei 2016 sekitar pukul 12 30 wib bertempat di desa petarangan rt 01 01 kecamatan kemranjen kabupaten banyumas tepatnya saat itu tempat kejadiannya di pinggir jalan dekat sebuah bangunan warung milik saksi saryati binti mad warno",
+      "line": 197,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 441,
+      "id": "p197"
+    },
+    {
+      "text": "bahwa barang yang diambil oleh terdakwa vian adi prasetyo alias pakel bin abdul kodir yaitu 1 satu unit sepeda motor honda blade no pol r 2484 eh noka _unk_ nosin _unk_ dengan stnk atas nama buraedah mustangin alamat rt 01 01 desa petarangan kecamatan kemranjen kabupaten banyumas berikut kunci kontaknya",
+      "line": 198,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 304,
+      "id": "p198"
+    },
+    {
+      "text": "bahwa sepeda motor honda blade yang diambil atau dicuri oleh terdakwa vian adi prasetyo alias pakel dan anak saksi bobi noerman aldi fadillan tersebut adalah milik saksi korban buraedah mustangin",
+      "line": 199,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 195,
+      "id": "p199"
+    },
+    {
+      "text": "bahwa sepeda motor honda blade pada waktu diambil atau dicuri oleh terdakwa vian adi prasetyo alias pakel dan anak saksi bobi noerman aldi fadillah saat itu di parkir di pinggir jalan dan kuncinya masih tergantung pada lubang kontaknya sehingga memudahkan bagi terdakwa vian adi prasetyo alias pakel untuk mengambil dan membawanya",
+      "line": 200,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 330,
+      "id": "p200"
+    },
+    {
+      "text": "bahwa terdakwa vian adi prasetyo alias pakel bin abdul kodir pada waktu melakukan pencurian sudah berumur 22 dua puluh dua tahun atau sudah dewasa sedangkan anak saksi bobi noerman aldi fadillan bin misman baru berumur 15 lima belas tahun dan masih sekolah di smp 1 kroya kelas 3",
+      "line": 201,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 279,
+      "id": "p201"
+    },
+    {
+      "text": "bahwa anak saksi bobi noerman aldi fadillan bin misman sebelumnya tidak mempunyai niat atau tidak merencanakan untuk melakukan pencurian",
+      "line": 202,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 136,
+      "id": "p202"
+    },
+    {
+      "text": "bahwa yang mempunyai niat ide dan rencana untuk melakukan pencurian adalah terdakwa vian adi prasetyo alias pakel",
+      "line": 203,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 113,
+      "id": "p203"
+    },
+    {
+      "text": "bahwa tujuan terdakwa vian adi prasetyo alias pakel mengambil atau mencuri sepeda motor tersebut tidak untuk dijual namun untuk dimiliki dan digunakan sendiri oleh terdakwa vian adi prasetyo alias pakel tersbut bahkan sepeda motor tersebut digunakan oleh terdakwa vian adi prasetyo alias pakel untuk berangkat ke tempat kerjanya",
+      "line": 204,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 328,
+      "id": "p204"
+    },
+    {
+      "text": "bahwa sepeda motor honda blade hasil curian tersebut kondisinya telah dirubah dengan cara dipreteli atau banyak yang diganti sehingga bentuknya tidak sama lagi dengan aslinya bahkan saksi korban buraedah mustangin selaku pemilik sepeda motor honda blade tersebut sudah tidak mengenalinya lagi",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 292,
+      "id": "p205"
+    },
+    {
+      "text": "bahwa bagian bagian atau sparepart sepeda motor honda blade yang telah diganti atau dirubah diantaranya cat warna bodi sepeda motor knalpot velg depan dan belakang begel ban shockbecker kaca sepion jok bahkan plat nomor dan tebeng tebengnya tidak ada",
+      "line": 206,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 250,
+      "id": "p206"
+    },
+    {
+      "text": "bahwa yang mempunyai ide merubah atau mengganti sepeda motor honda blade tersebut adalah terdakwa vian adi prasetyo alias pakel dan teman temannya dengan tujuan untuk menghilangkan jejak dan supaya tidak dikenali lagi oleh pemiliknya sedangkan anak saksi bobi noerman aldi fadillan tidak faham atau tidak mengerti mengenai perbuatan tujuan maupun alasan yang dikehendaki oleh terdakwa vian adi prasetyo alias pakel tersebut",
+      "line": 207,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 423,
+      "id": "p207"
+    },
+    {
+      "text": "bahwa terdakwa vian adi prasetyo alias pakel maupun anak saksi bobi noerman aldi fadillan mengambil sepeda motor honda blade tersebut tanpa seijin dan tanpa sepengetahuan saksi korban buraedah mustangin",
+      "line": 208,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 202,
+      "id": "p208"
+    },
+    {
+      "text": "bahwa akibat perbuatan yang dilakukan oleh terdakwa vian adi prasetyo alias pakel dan anak saksi bobi noerman aldi fadillan bin misman saksi korban buraedah mustangin mengalami kerugian sekitar rph 000 000 00 enam juta rupiah",
+      "line": 209,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 225,
+      "id": "p209"
+    },
+    {
+      "text": "bahwa barang bukti berupa 1 satu unit sepeda motor blade dengan no pol r 2484 eh beserta kunci kontaknya adalah milik saksi buraedah mustangin sedangkan barang bukti 1 satu unit sepeda motor honda vario dengan no pol r 3827 hg adalah milik kakak kandungnya terdakwa vian adi prasetyo yang bernama ika murdiyanti",
+      "line": 210,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 311,
+      "id": "p210"
+    },
+    {
+      "text": "bahwa terdakwa belum pernah duhukum",
+      "line": 211,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 35,
+      "id": "p211"
+    },
+    {
+      "text": "menimbang bahwa terdakwa vian adi prasetyo alias pakel dan anak saksi bobi noerman aldi fadillan bin misman melakukan pencurian pada hari minggu tanggal 15 mei 2016 sekitar pukul 12 30 wib di pinggir jalan desa petarangan rt 01 01 kecamatan kemranjen kabupaten banyumas",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 269,
+      "id": "p212"
+    },
+    {
+      "text": "menimbang bahwa barang yang dicuri diambil oleh terdakwa vian adi prasetyo alias pakel anak saksi bobi noerman aldi fadillan bin misman tersebut yaitu berupa 1 satu unit sepeda motor honda blade no pol r 2484 eh noka _unk_ nosin _unk_ sesuai dengan stnk atas nama buraedah mustangin alamat rt 01 01 desa petarangan kecamatan kemranjen kabupaten banyumas berikut kunci kontaknya milik saksi korban bernama buraedah mustangin dimana perbuatan terdakwa vian adi prasetyo alias pakel dan anak saksi bobi noerman aldi fadillan bin misman tersebut dilakukan tanpa seijin dan tanpa sepengetahuan saksi korban bernama buraedah mustangin sehingga perbuatan terdakwa vian adi prasetyo alias pakel dan anak saksi bobi noerman aldi fadillan bin misman tersebut melanggar ketentuan pasal 363 kitab undang undang hukum pidana",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 811,
+      "id": "p213"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian pertimbangan hukum di atas hakim berpendapat unsur kedua dan ketiga telah terpenuhi secara sah dan meyakinkan menurut hukum",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 158,
+      "id": "p214"
+    },
+    {
+      "text": "ad 4 unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 63,
+      "id": "p215"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan dalam unsur kedua dan ketiga diatas telah diuraikan dengan jelas dan terang ternyata terdakwa vian adi prasetyo alias pakel bin abdul kodir pada waktu melakukan pencurian sepeda motor honda blade milik saksi korban buraedah mustangin dilakukan bersama sama dengan anak saksi bobi noerman aldi fadillan bin misman pelaku tindak pidana anak dalam berkas perkara terpisah",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 409,
+      "id": "p216"
+    },
+    {
+      "text": "menimbang bahwa pada waktu itu anak saksi bobi noerman aldi fadillan bin misman berboncengan dengan terdakwa vian adi prasetyo alias pakel bin abdul kodir naik sepeda motor honda vario hendak menuju curug pemandian air terjun yang terletak di desa petarangan kecamatan kemranjen kabupaten banyumas di tengah perjalanan saat melewati area persawahan anak saksi bobi noerman aldi fadillan bin misman melihat ada sepeda motor yang di parkir di pinggir jalan dekat sebuah warung terlihat kuncinya tergantung di lubang kontaknya lalu anak saksi bobi noerman aldi fadillan bin misman memberitahu terdakwa vian adi prasetyo alias pakel setelah terdakwa vian adi prasetyo alias pakel mendengar apa yang disampaikan oleh anak saksi bobi noerman aldi fadillan bin misman tersebut kemudian terdakwa vian adi prasetyo alias pakel menyuruh anak saksi bobi noerman aldi fadillan bin misman supaya memutar balik sepeda motornya kembali menuju tempat dimana sepeda motor yang hendak dijadikan target pencurian karena sebelumnya terdakwa vian adi prasetyo alias pakel telah mempunyai niat dan rencana ingin mencuri sepeda motor kemudian setelah sampai di tempat kejadian yang kebetulan saat itu situasinya mendukung dalam keadaan sepi maka terdakwa vian adi prasetyo alias pakel mewujudkan niatnya setelah ada kesempatan tersebut dan tanpa berpikir lama saat itu terdakwa vian adi prasetyo alias pakel langsung turun dari sepeda motor honda vario yang dikemudikan oleh anak saksi bobi noerman aldi fadillan bin misman langsung menghampiri sepeda motor honda blade yang hendak diambilnya sedangkan anak saksi bobi noerman aldi fadillan bin misman tetap di atas sepeda motor honda vario sambil mengawasi keadaan di sekitar tempat kejadian tersebut selanjutnya dengan mudah terdakwa vian adi prasetyo alias pakel berhasil mengambil menghidupkan dan membawa pergi sepeda motor honda blade tersebut lalu anak saksi bobi noerman aldi fadillan bin misman mengikutinya daribelakang menuju ke arah rumah kakeknya anak saksi bobi noerman aldi fadil lab bin misman yang bernama basirun yang bertempat tinggal di desa grujugan kecamatan kemranjen kabupaten banyumas",
+      "line": 217,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 2136,
+      "id": "p217"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian pertimbangan hukum di atas hakim berpendapat unsur keempat telah terpenuhi secara sah dan meyakinkan menurut hukum",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 149,
+      "id": "p218"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut di atas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 182,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "c182"
+    },
+    {
+      "text": "menimbang bahwa untuk menyatakan seseorang telah melakukan suatu tindak pidana maka perbuatan orang tersebut haruslah memenuhi seluruh unsur dari tindak pidana yang didakwakan kepadanya",
+      "line": 183,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 185,
+      "id": "c183"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan yang berbentuk tunggal yaitu melanggar pasal 363 ayat 1 ke 4 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 184,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 181,
+      "id": "c184"
+    },
+    {
+      "text": "1 unsur barangsiapa",
+      "line": 185,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "c185"
+    },
+    {
+      "text": "2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 186,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 83,
+      "id": "c186"
+    },
+    {
+      "text": "3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 187,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "c187"
+    },
+    {
+      "text": "4 unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 188,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "c188"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim akan mempertimbangkannya sebagai berikut",
+      "line": 189,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 100,
+      "id": "c189"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 363 ayat 1 ke 4 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 184,
+        "start_column": 0,
+        "end_line": 218,
+        "end_column": 149
+      },
+      "passage_ids": [
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204",
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218"
+      ],
+      "context_ids": [
+        "c184",
+        "c185",
+        "c186",
+        "c187",
+        "c188",
+        "c189"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barangsiapa",
+          "source_span": {
+            "start_line": 190,
+            "start_column": 0,
+            "end_line": 193,
+            "end_column": 384
+          },
+          "passage_ids": [
+            "p190",
+            "p191",
+            "p192",
+            "p193"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 dan Ad 3 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 194,
+            "start_column": 0,
+            "end_line": 214,
+            "end_column": 158
+          },
+          "passage_ids": [
+            "p194",
+            "p195",
+            "p196",
+            "p197",
+            "p198",
+            "p199",
+            "p200",
+            "p201",
+            "p202",
+            "p203",
+            "p204",
+            "p205",
+            "p206",
+            "p207",
+            "p208",
+            "p209",
+            "p210",
+            "p211",
+            "p212",
+            "p213",
+            "p214"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 4 unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 215,
+            "start_column": 0,
+            "end_line": 218,
+            "end_column": 149
+          },
+          "passage_ids": [
+            "p215",
+            "p216",
+            "p217",
+            "p218"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 182,
+    "end_line": 218,
+    "source_span": {
+      "start_line": 182,
+      "start_column": 0,
+      "end_line": 218,
+      "end_column": 149
+    },
+    "notes": [
+      "Unsur kedua dan ketiga dibahas bersama dalam satu rentang."
+    ]
+  }
+}

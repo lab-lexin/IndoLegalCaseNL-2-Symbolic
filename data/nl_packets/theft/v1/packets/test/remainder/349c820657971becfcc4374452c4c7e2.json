@@ -1,0 +1,539 @@
+{
+  "packet_id": "349c820657971becfcc4374452c4c7e2",
+  "case_id": "349c820657971becfcc4374452c4c7e2",
+  "case_label": "349c820657971becfcc4374452c4c7e2.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/349c820657971becfcc4374452c4c7e2.xml",
+    "sha256": "676b2158e9ade0140b8a7c66e5fa303e001f29c8053ad167daf87d7bcf479007",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 233,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p233"
+    },
+    {
+      "text": "menimbang bahwa unsur barangsiapa dimaksudkan disini adalah orang atau manusia yang dianggap cakap dan mampu sebagai subjek hukum",
+      "line": 234,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 129,
+      "id": "p234"
+    },
+    {
+      "text": "menimbang bahwa dalam kaitan ini orang sebagai subyek hukum sebagaimana layaknya haruslah memenuhi kriteria kemampuan dan kecakapan bertanggung jawab secara hukum atau yang disebut sebagai syarat subyektif dan syarat obyektif",
+      "line": 235,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 225,
+      "id": "p235"
+    },
+    {
+      "text": "bahwa secara obyektif orang yang disangka atau didakwa melakukan tindak pidana haruslah sudah dewasa secara hukum serta cakap dan mampu dalam arti tidak terganggu akal pikirannya serta dapat memahami dan menyadari sepenuhnya akan apa yang diperbuat hingga akibat yang bakal ditimbulkan dari perbuatannya itu",
+      "line": 236,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 307,
+      "id": "p236"
+    },
+    {
+      "text": "menimbang bahwa sebagai kalimat yang menyatakan kata ganti orang sebagai subyek hukum pidana yang akan mempertanggungjawabkan secara pidana dalam perkara ini yaitu yang identitasnya telah dicocokan dengan identitas sebagaimana diuraikan penuntut umum dalam surat dakwaan nya beserta berkas perkara atas nama terdakwa i nurdin setiawan bin usep rukmana terdakwa ii muhamad ismail bin purwo suwarno terdakwa iii jaelani bin jajang dedi dan terdakwa iv sudarmono bin sulkan ternyata cocok antara satu dan lainnya sehingga dalam perkara ini tidak terdapat kesalahan orang error in persona yang diajukan ke muka persidangan",
+      "line": 237,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 618,
+      "id": "p237"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa dengan identitasnya di atas dan diakui oleh masing masing para terdakwa sebagai dirinya yang diajukan dalam perkara ini sehat jasmani dan rohani serta mampu mempertanggungjawabkan semua perbuatannya",
+      "line": 238,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 228,
+      "id": "p238"
+    },
+    {
+      "text": "menimbang bahwa di persidangan saksi saksi telah memberikan keterangan dibawah sumpah dan para terdakwa sendiri telah mengakui bahwa para terdakwa yang hadir dan diperiksa di persidangan adalah para terdakwa yang identitasnya sesuai dengan yang termuat dalam surat dakwaan penuntut umum",
+      "line": 239,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 286,
+      "id": "p239"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berkeyakinan unsur barangsiapa telah terpenuhi",
+      "line": 240,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "p240_1"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang",
+      "line": 240,
+      "section": "fakta_hukum",
+      "column_start": 93,
+      "column_end": 128,
+      "id": "p240_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil dapat diartikan sebagai memindahkan suatu barang dari tempatnya jadi dengan berpindahnya barang barang tersebut dari tempat semula sudah dapat dikategorikan perbuatan mengambil",
+      "line": 241,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 223,
+      "id": "p241"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan sesuatu barang adalah segala sesuatu yang berwujud maupun tidak berwujud termasuk pula barang yang mempunyai nilai ekonomis dimana barang tersebut belum dalam penguasaan para terdakwa kemudian menjadi dalam penguasaan para terdakwa karena perbuatannya",
+      "line": 242,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 288,
+      "id": "p242"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap selama di persidangan bahwa pada hari jumat tanggal 29 desember 2017 sekira pukul 11 30 wib dan pada hari selasa tanggal 20 januari 2018 sekira pukul 15 00 wib bertempat di gudang bahan baku pt bahtera laju nusantara yang beralamat di jalan industri 1 nomor 1 kelurahan utama kecamatan cimahi selatan kota cimahi pt bahtera laju nusantara kehilangan barang yang diambil para terdakwa yang merupakan karyawan pt bahtera laju nusantara sebanyak 9 sembilan roll kain twill",
+      "line": 243,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 524,
+      "id": "p243"
+    },
+    {
+      "text": "menimbang bahwa pada bulan september 2017 yang harinya sudah tidak diingat para terdakwa terdakwa i menunggu di mobil box sedangkan terdakwa iv masuk ke gudang melalui pintu yang tidak terkunci lalu membawa 2 dua roll kain twill warna merah dan 1 satu roll kain twill warna putih dan diangkut keluar pabrik menggunakan mobil box mitsubishi colt diesel menuju gerbang tol baros",
+      "line": 244,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 376,
+      "id": "p244"
+    },
+    {
+      "text": "menimbang bahwa pada bulan november 2017 yang harinya sudah tidak diingat para terdakwa terdakwa i menunggu di depan gudang persediaan bahan sedangkan terdakwa iii masuk ke gudang melalui lubang samping pintu yang hanya ditutup triplek yang dapat digeser lalu membawa 2 dua roll kain twill warna biru dan 1 satu roll kain twill warna hitam dan diangkut keluar pabrik menggunakan mobil box mitsubishi colt diesel menuju gerbang tol baros",
+      "line": 245,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 436,
+      "id": "p245"
+    },
+    {
+      "text": "menimbang bahwa pada tanggal 29 januari 2018 terdakwa ii menunggu di depan gudang persediaan bahan sedangkan terdakwa i masuk ke gudang melalui lubang samping pintu yang hanya ditutup triplek yang dapat digeser lalu membawa 3 tiga roll kain twill masing masing warna merah kuning dan biru dan diangkut keluar pabrik menggunakan mobil box mitsubishi colt diesel menuju gerbang tol baros",
+      "line": 246,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 385,
+      "id": "p246"
+    },
+    {
+      "text": "menimbang bahwa perbuatan para terdakwa yang membawa barang berupa kain twill yang tersimpan di gudang persediaan bahan baku pt bahtera laju nusantara menggunakan kendaraan roda empat ke luar area pabrik merupakan wujud perbuatan mengambil barang sesuatu",
+      "line": 247,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 254,
+      "id": "p247"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berkeyakinan unsur mengambil sesuatu barang telah terpenuhi",
+      "line": 248,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 105,
+      "id": "p248_1"
+    },
+    {
+      "text": "ad 3 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 248,
+      "section": "fakta_hukum",
+      "column_start": 106,
+      "column_end": 167,
+      "id": "p248_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur yang seluruhnya atau sebagian kepunyaan orang lain adalah barang tersebut baik sebagian atau seluruhnya adalah milik orang lain dan bukan milik para terdakwa",
+      "line": 249,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 200,
+      "id": "p249"
+    },
+    {
+      "text": "menimbang bahwa 9 sembilan roll kain twill yang awalnya tersimpan di gudang persediaan bahan baku pt bahtera laju nusantara tersebut baik sebagian maupun seluruhnya berdasarkan keterangan saksi saksi keterangan para terdakwa dan alat bukti adalah milik pt bahtera laju nusantara dan bukan milik para terdakwa",
+      "line": 250,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 308,
+      "id": "p250"
+    },
+    {
+      "text": "menimbang bahwa 9 sembilan kain twill tersebut oleh para terdakwa diperlakukan seakan akan adalah milik para terdakwa padahal diketahui baik sebagian maupun seluruhnya adalah milik pt bahtera laju nusantara",
+      "line": 251,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 206,
+      "id": "p251"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berkeyakinan unsur yang seluruhnya atau sebagian kepunyaan orang lain telah terpenuhi",
+      "line": 252,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "p252_1"
+    },
+    {
+      "text": "ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 252,
+      "section": "fakta_hukum",
+      "column_start": 132,
+      "column_end": 192,
+      "id": "p252_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur ini adalah seseorang dalam hal ini para terdakwa seolah olah sebagai pemilik dan perbuatan yang dilakukan oleh para terdakwa tersebut tidak ada izin atau wewenang yang diberikan kepadanya oleh pemilik barang",
+      "line": 253,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 250,
+      "id": "p253"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap selama di persidangan perbuatan para terdakwa membawa dan menjual 9 sembilan roll kain twill milik pt bahtera laju nusantara dilakukan tanpa seizin dan tanpa sepengetahuan pimpinan atau pihak yang berwenang di pt bahtera laju nusantara",
+      "line": 254,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 290,
+      "id": "p254"
+    },
+    {
+      "text": "menimbang bahwa pada bulan september 2017 yang harinya sudah tidak diingat para terdakwa terdakwa i dan terdakwa iv setelah membawa 2 dua roll kain twill warna merah dan 1 satu roll kain twill warna putih bertemu dengan saksi asep karmana yang sebelumnya terdakwa iv menelepon saksi asep kradenan nomor hp 08122148001 sekira pukul 21 30 wib untuk janjian bertemu di gerbang tol baros dan di lokasi tersebut 3 tiga roll kain twill dipindahkan ke mobil daihatsu grand max milik saksi asep karmana yang membayar sejumlah _unk_ 000 00 sembilan ratus ribu rupiah",
+      "line": 255,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 557,
+      "id": "p255"
+    },
+    {
+      "text": "menimbang bahwa pada bulan november 2017 yang harinya sudah tidak diingat para terdakwa terdakwa i dan terdakwa iii setelah membawa 2 dua roll kain twill warna biru dan 1 satu roll kain twill warna hitam bertemu saksi asep karmana yang sebelumnya terdakwa i menyuruh terdakwa iii menelepon terdakwa iv meminta nomor saksi asep karmana dan diberi nomor hp 08122148001 lalu terdakwa i menelepon saksi asep karmana untuk menjual kain serta janjian bertemu di gerbang tol baros dan di lokasi tersebut 3 tiga roll kain twill dipindahkan ke mobil daihatsu grand max milik saksi asep karmana yang membayar sejumlah _unk_ 000 00 sembilan ratus ribu rupiah",
+      "line": 256,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 647,
+      "id": "p256"
+    },
+    {
+      "text": "menimbang bahwa pada tanggal 29 januari 2018 terdakwa ii dan terdakwa i setelah membawa 3 tiga roll kain twill masing masing warna merah kuning dan biru bertemu saksi asep karmana yang sebelumnya terdakwa i menelepon nomor hp 08122148001 milik saksi asep karmana untuk menjual kain serta janjian bertemu di gerbang tol baros dan di lokasi tersebut 3 tiga roll kain twill dipindahkan ke mobil daihatsu grand max milik saksi asep karmana yang membayar sejumlah _unk_ 000 00 sembilan ratus ribu rupiah",
+      "line": 257,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 498,
+      "id": "p257"
+    },
+    {
+      "text": "menimbang bahwa perbuatan para terdakwa yang membawa barang tanpa izin pemilik kemudian menjualnya sendiri merupakan wujud perbuatan melawan hukum",
+      "line": 258,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "p258"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berkeyakinan unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 259,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "p259_1"
+    },
+    {
+      "text": "ad 5 yang dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tanpa sepengetahuannya atau bertentangan dengan kemauan orang yang berhak yang punya dilakukan oleh dua orang atau lebih dengan bersekutu yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 259,
+      "section": "fakta_hukum",
+      "column_start": 131,
+      "column_end": 621,
+      "id": "p259_2"
+    },
+    {
+      "text": "menimbang bahwa unsur ini terdiri dari beberapa elemen alternatif sehingga apabila salah satu elemen unsur terpenuhi maka unsur ini dianggap telah terbukti",
+      "line": 260,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 155,
+      "id": "p260"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur ini adalah perbuatan tersebut dilakukan pada waktu antara matahari terbenam dan matahari terbit ditempat kediaman orang atau dimana orang bertempat tinggal atau dalam sebidang tanah yang mempunyai tanda tanda batas nyata tanda tanda mana menunjukan bahwa tanah dapat dibedakan dari bidang bidang tanah sekelilingnya dimana perbuatan tersebut tidak diketahui oleh dilakukan tanpa izin dari yang berhak",
+      "line": 261,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 443,
+      "id": "p261"
+    },
+    {
+      "text": "menimbang bahwa merusak adalah membuat sesuatu barang menjadi tidak utuh atau tidak dalam keadaan yang seharusnya sehingga tidak dapat dipakai dengan baik sesuai fungsinya",
+      "line": 262,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 171,
+      "id": "p262"
+    },
+    {
+      "text": "menimbang bahwa perbuatan tersebut para terdakwa dilakukan pada malam hari sekira pukul 21 30 wib di gudang persediaan bahan baku pt bahtera laju nusantara yang yang pada saat kejadian pintu gudang tertutup dan dikunci sehingga para terdakwa tidak dapat masuk leluasa kemudian masuk melalui lubang samping pintu yang ditutup papan triplek sedangkan pada kejadian lain pintu tidak dikunci tetapi para terdakwa masuk ke gudang tanpa sepengetahuan atau bertentangan dengan kehendak pemilik",
+      "line": 263,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 486,
+      "id": "p263"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berkeyakinan unsur yang dilakukan dimalam hari dalam sebuah pekarangan tertutup tanpa sepengetahuannya atau bertentangan dengan kemauan orang yang berhak yang punya dilakukan oleh dua orang atau lebih dengan bersekutu telah terpenuhi",
+      "line": 264,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 279,
+      "id": "p264"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah dengan adanya fakta fakta yang terungkap di atas para terdakwa dapat dinyatakan bersalah atau tidak bersalah melakukan perbuatan seperti yang didakwakan oleh penuntut umum kepadanya",
+      "line": 225,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 252,
+      "id": "c225"
+    },
+    {
+      "text": "menimbang bahwa untuk ringkasnya putusan ini maka segala sesuatu yang tercatat dalam berita acara persidangan turut dipertimbangkan dan merupakan bagian yang tidak terpisahkan dari putusan ini",
+      "line": 226,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 192,
+      "id": "c226"
+    },
+    {
+      "text": "menimbang bahwa untuk menentukan para terdakwa terbukti bersalah atau tidak maka selanjutnya majelis akan mempertimbangkan kesesuaian antara unsur unsur dalam dakwaan penuntut umum dengan perbuatan para terdakwa maupun alat alat bukti lain sebagaimana yang telah ditentukan dalam pasal 184 ayat 1 huruf d kitab undang undang hukum acara pidana jo pasal 188 ayat 1 dan 2 kitab undang undang hukum acara pidana sebagaimana yang di dapat dalam pemeriksaan selama persidangan sebagai berikut",
+      "line": 227,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 487,
+      "id": "c227"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa dihadapkan ke muka sidang pengadilan negeri bale bandung kelas 1 dengan surat dakwaan penuntut umum surat dakwaan yang bersifat tunggal dimana perbuatan para terdakwa melanggar pasal ayat 1 ke 3 ke 4 dan ke 5 kitab undang undang hukum pidana yang unsur unsurnya sebagai berikut",
+      "line": 228,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 307,
+      "id": "c228"
+    },
+    {
+      "text": "barangsiapa",
+      "line": 229,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 11,
+      "id": "c229"
+    },
+    {
+      "text": "1 2 mengambil barang sesuatu",
+      "line": 230,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 28,
+      "id": "c230"
+    },
+    {
+      "text": "3 4 5",
+      "line": 231,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 5,
+      "id": "c231"
+    },
+    {
+      "text": "yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum yang dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tanpa sepengetahuannya atau bertentangan dengan kemauan orang yang berhak yang punya dilakukan oleh dua orang atau lebih dengan bersekutu yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 232,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 586,
+      "id": "c232"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-3, ke-4, dan ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 228,
+        "start_column": 0,
+        "end_line": 264,
+        "end_column": 279
+      },
+      "passage_ids": [
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238",
+        "p239",
+        "p240_1",
+        "p240_2",
+        "p241",
+        "p242",
+        "p243",
+        "p244",
+        "p245",
+        "p246",
+        "p247",
+        "p248_1",
+        "p248_2",
+        "p249",
+        "p250",
+        "p251",
+        "p252_1",
+        "p252_2",
+        "p253",
+        "p254",
+        "p255",
+        "p256",
+        "p257",
+        "p258",
+        "p259_1",
+        "p259_2",
+        "p260",
+        "p261",
+        "p262",
+        "p263",
+        "p264"
+      ],
+      "context_ids": [
+        "c228",
+        "c229",
+        "c230",
+        "c231",
+        "c232"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 233,
+            "start_column": 0,
+            "end_line": 240,
+            "end_column": 93
+          },
+          "passage_ids": [
+            "p233",
+            "p234",
+            "p235",
+            "p236",
+            "p237",
+            "p238",
+            "p239",
+            "p240_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 240,
+            "start_column": 93,
+            "end_line": 248,
+            "end_column": 106
+          },
+          "passage_ids": [
+            "p240_2",
+            "p241",
+            "p242",
+            "p243",
+            "p244",
+            "p245",
+            "p246",
+            "p247",
+            "p248_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 248,
+            "start_column": 106,
+            "end_line": 252,
+            "end_column": 132
+          },
+          "passage_ids": [
+            "p248_2",
+            "p249",
+            "p250",
+            "p251",
+            "p252_1"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 252,
+            "start_column": 132,
+            "end_line": 259,
+            "end_column": 131
+          },
+          "passage_ids": [
+            "p252_2",
+            "p253",
+            "p254",
+            "p255",
+            "p256",
+            "p257",
+            "p258",
+            "p259_1"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 yang dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tanpa sepengetahuannya atau bertentangan dengan kemauan orang yang berhak yang punya dilakukan oleh dua orang atau lebih dengan bersekutu yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 259,
+            "start_column": 131,
+            "end_line": 264,
+            "end_column": 279
+          },
+          "passage_ids": [
+            "p259_2",
+            "p260",
+            "p261",
+            "p262",
+            "p263",
+            "p264"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 225,
+    "end_line": 264,
+    "source_span": {
+      "start_line": 225,
+      "start_column": 0,
+      "end_line": 264,
+      "end_column": 279
+    },
+    "notes": [
+      "Baris 228 menyebut pasal tanpa nomor 363; baris 265 menyebut Pasal 363 ayat (1) ke-3, ke-4, dan ke-5."
+    ]
+  }
+}

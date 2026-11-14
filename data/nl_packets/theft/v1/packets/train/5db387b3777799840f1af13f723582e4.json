@@ -1,0 +1,386 @@
+{
+  "packet_id": "5db387b3777799840f1af13f723582e4",
+  "case_id": "5db387b3777799840f1af13f723582e4",
+  "case_label": "5db387b3777799840f1af13f723582e4.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/5db387b3777799840f1af13f723582e4.xml",
+    "sha256": "c5b2d037bb8be5431a5bd606b5d13a0246ee7ce0357b8daf8521c458a4b6ba5b",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 208,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p208"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah setiap orang pemegang hak dan kewajiban yang kepadanya dapat dibebankan pertanggungjawaban pidana",
+      "line": 209,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 154,
+      "id": "p209"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barang siapa disini adalah menunjuk kepada terdakwa dengan identitas sebagaimana dalam surat dakwaan penuntut umum",
+      "line": 210,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 144,
+      "id": "p210"
+    },
+    {
+      "text": "menimbang bahwa pada saat persidangan terdakwa membenarkan identitasnya sebagaimana dalam surat dakwaan penuntut umum tersebut dan selama persidangan terdakwa dapat mengikuti persidangan dengan lancar sehingga kepada terdakwa dapat dibebankan pertanggungjawaban pidana",
+      "line": 211,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 268,
+      "id": "p211"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur ke 1 barang siapa telah terpenuhi",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 76,
+      "id": "p212_1"
+    },
+    {
+      "text": "ad 2 mengambil sesuatu barang",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 77,
+      "column_end": 106,
+      "id": "p212_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah pelaku memegang barang dan kemudian barang tersebut akan dibawa sehingga berpindah tempat dari tempat semula ke tempat lain sedangkan barang diartikan benda yang berwujud ataupun tidak berwujud",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 247,
+      "id": "p213"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan pada hari rabu tanggal 26 juni 2019 sekitar pukul 04 30 wib terdakwa berhasil mengambil sepeda motor yamaha mio milik saksi dani warsih yang diparkir di teras depan rumah warung makan saksi dani warsih di jl urip sumoharjo rt 01 rw 02 kel potrobangsan kec magelang utara kota magelang dengan cara awalnya ketika terdakwa sedang menjadi petugas parkir di pasar kebonpolo jalan urip somoharjo kota magelang dan sekira pukul 04 30 wib terdakwa melihat sepeda motor yamaha mio terparkir di depan teras rumah saksi dani warsih kemudian terdakwa dekati dan langsung terdakwa dorong lalu dengan menggunakan kunci sock dan anak kunci sock yang sudah disiapkan terdakwa membuka paksa kunci kontak sepeda motor tersebut setelah sepeda motor di starter dan menyala kemudian sepeda motor yamaha mio warna hitam terdakwa bawa pergi dan sesampainya di rumah terdakwa melepas plat nomor spion dan lis warna biru sepeda motor tersebut biar warna sepeda motor berubah jadi warna hitam dan dengan tujuan biar susah dikenali lagi oleh pemiliknya",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1095,
+      "id": "p214"
+    },
+    {
+      "text": "menimbang bahwa dari uraian fakta hukum tersebut diatas majelis hakim menilai bahwa niat terdakwa untuk mengambil sepeda motor yamaha mio milik saksi dani warsih dengan diwujudkan oleh perbuatan terdakwa yang berhasil membuka paksa lubang kunci kontak sepeda motor yamaha mio dengan kunci berbentuk t yang sudah disiapkan oleh terdakwa dan setelah berhasil distarter dan menyala sepeda motor yamaha mio langsung dibawa lari ke rumah terdakwa sehingga sepeda motor yamaha mio milik saksi dani warsih yang diambil oleh terdakwa sudah berpindah tempat dari tempat asalnya",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 568,
+      "id": "p215"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur mengambil sesuatu barang telah terpenuhi",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 83,
+      "id": "p216_1"
+    },
+    {
+      "text": "ad 3 yang sama sekali atau sebagian kepunyaaan orang lain",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 84,
+      "column_end": 141,
+      "id": "p216_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud seluruh atau sebagian adalah barang tersebut seluruhnya bukan milik sendiri ataupun sebagian dari barang tersebut masih milik orang lain sehingga tidak mempunyai hak secara penuh atas barang tersebut",
+      "line": 217,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 229,
+      "id": "p217"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap di persidangan terdakwa mengambil sepeda motor yamaha mio milik saksi dani warsih tersebut tanpa ijin dari saksi dani warsih selaku pemilik dan akibat perbuatan terdakwa saksi dani warsih menderita kerugian sebesar rp 3 000 000 tiga juta rupiah",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 299,
+      "id": "p218"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum diatas majelis hakim menilai bahwa sepeda motor yamaha mio yang diambil oleh terdakwa tersebut adalah milik saksi dani warsih dan bukan milik terdakwa sehingga unsur yang sama sekali atau sebagian kepunyaaan orang lain telah terpenuhi",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 267,
+      "id": "p219_1"
+    },
+    {
+      "text": "ad 4 dengan maksud akan memiliki barang itu dengan melawan hukum",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 268,
+      "column_end": 332,
+      "id": "p219_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud akan memiliki barang secara melawan hukum adalah maksud memiliki barang tersebut dilakukan dengan cara yang bertentangan dengan pemiliknya melawan hukum",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 182,
+      "id": "p220"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap di persidangan terdakwa telah mengambil sepeda motor yamaha mio milik saksi dani warsih tanpa ijin dari saksi dani warsih selaku pemilik dan akibat perbuatan terdakwa saksi dani warsih menderita kerugian sebesar rp 3 000 000 tiga juta rupiah sedangkan tujuan terdakwa mengambil sepeda motor yamaha mio tersebut rencananya akan dijual dan ternyata sepeda motor yamaha mio tersebut sudah berhasil dijual oleh terdakwa seharga rp 900 000 sembilan ratus lima puluh ribu rupiah dan hasil penjualan sepeda motor yamaha mio tersebut sudah dinikmati oleh terdakwa seolah olah uang itu adalah miliknya sendiri yaitu digunakan untuk bayar kos sebesar rp 500 000 lima ratus ribu rupiah dan yang rp 400 000 empat ratus ribu rupiah habis untuk jajan",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 791,
+      "id": "p221"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum tersebut majelis hakim menilai perbuatan terdakwa yang telah berhasil menjual sepeda motor yamaha mio yang bukan miliknya sedangkan sebenarnya terdakwa tidak berhak terhadap sepeda motor yamaha mio tersebut dan kemudian uang hasil penjualannya telah terdakwa nikmati seolah olah uang tersebut adalah milik sah terdakwa adalah sudah termasuk dalam pengertian memiliki secara melawan hukum sebagaimana yang dimaksud dalam unsur ini",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 462,
+      "id": "p222"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur dengan maksud akan memiliki barang itu dengan melawan hukum telah terpenuhi",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 118,
+      "id": "p223_1"
+    },
+    {
+      "text": "ad 5 dilakukan dengan masuk ketempat kejahatan itu atau dapat mencapai barang untuk diambilnya dengan jalan membongkar merusak atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 119,
+      "column_end": 333,
+      "id": "p223_2"
+    },
+    {
+      "text": "menimbang bahwa dalam unsur ini terdapat beberapa elemen unsur yang kesemuanya tidak harus terpenuhi dalam perbuatan terdakwa akan tetapi dengan telah terpenuhinya salah satu elemen unsur dalam perbuatan terdakwa maka unsur ini dianggap telah terpenuhi",
+      "line": 224,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 252,
+      "id": "p224"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan anak kunci palsu adalah segala macam anak kunci yang tidak digunakan oleh yang berhak untuk membuka kunci dari sesuatu barang seperti lemari peti dan sebagainya anak kunci duplikat bila tidak digunakan oleh yang berhak masuk pula anak kunci palsu",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 283,
+      "id": "p225"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan terdakwa berhasil mengambil sepeda motor yamaha mio milik saksi dani warsih tanpa ijin dari pemiliknya dilakukan dengan cara awalnya ketika terdakwa sedang menjadi petugas parkir di pasar kebonpolo jalan urip sumoharjo kota magelang dan sekira pukul 04 30 wib terdakwa melihat sepeda motor yamaha mio terparkir di depan teras rumah saksi dani warsih kemudian terdakwa dekati dan langsung terdakwa dorong lalu dengan menggunakan kunci shock dan anak kunci shock yang sudah disiapkan terdakwa membuka paksa kunci kontak sepeda motor tersebut padahal kunci shock dan anakkunci shock tersebut fungsinya bukan untuk membuka lubang kunci kontak sepeda motor dan dengan cara tersebut terdakwa berhasil menyalakan sepeda motor yamaha mio yang diambilnya dan selanjutnya terdakwa bawa pergi lalu sesampainya di rumah terdakwa melepas plat nomor spion dan lis warna biru sepeda motor tersebut biar warna sepeda motor berubah jadi warna hitam dan dengan tujuan biar susah dikenali lagi oleh pemiliknya",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1054,
+      "id": "p226"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur dilakukan dengan masuk ketempat kejahatan itu atau dapat mencapai barang untuk diambilnya dengan jalan membongkar merusak atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan telah terpenuhi pula",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 273,
+      "id": "p227"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang majelis hakim bahwa selanjutnya akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 204,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c204"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal 363 ayat 1 ke 5 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 175,
+      "id": "c205"
+    },
+    {
+      "text": "barang siapa mengambil sesuatu barang yang sama sekali atau sebagian kepunyaan orang lain dengan maksud akan memiliki barang itu dengan melawan 1 2 3 4 hukum",
+      "line": 206,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 157,
+      "id": "c206"
+    },
+    {
+      "text": "dilakukan dengan masuk ketempat kejahatan itu atau dapat 5 mencapai barang untuk diambilnya dengan jalan membongkar memecah atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan",
+      "line": 207,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 211,
+      "id": "c207"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 204,
+        "start_column": 0,
+        "end_line": 227,
+        "end_column": 273
+      },
+      "passage_ids": [
+        "p208",
+        "p209",
+        "p210",
+        "p211",
+        "p212_1",
+        "p212_2",
+        "p213",
+        "p214",
+        "p215",
+        "p216_1",
+        "p216_2",
+        "p217",
+        "p218",
+        "p219_1",
+        "p219_2",
+        "p220",
+        "p221",
+        "p222",
+        "p223_1",
+        "p223_2",
+        "p224",
+        "p225",
+        "p226",
+        "p227"
+      ],
+      "context_ids": [
+        "c204",
+        "c205",
+        "c206",
+        "c207"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barang siapa",
+          "source_span": {
+            "start_line": 208,
+            "start_column": 0,
+            "end_line": 212,
+            "end_column": 76
+          },
+          "passage_ids": [
+            "p208",
+            "p209",
+            "p210",
+            "p211",
+            "p212_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 212,
+            "start_column": 77,
+            "end_line": 216,
+            "end_column": 83
+          },
+          "passage_ids": [
+            "p212_2",
+            "p213",
+            "p214",
+            "p215",
+            "p216_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 yang sama sekali atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 216,
+            "start_column": 84,
+            "end_line": 219,
+            "end_column": 267
+          },
+          "passage_ids": [
+            "p216_2",
+            "p217",
+            "p218",
+            "p219_1"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 dengan maksud akan memiliki barang itu dengan melawan hukum",
+          "source_span": {
+            "start_line": 219,
+            "start_column": 268,
+            "end_line": 223,
+            "end_column": 118
+          },
+          "passage_ids": [
+            "p219_2",
+            "p220",
+            "p221",
+            "p222",
+            "p223_1"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 dilakukan dengan masuk ke tempat kejahatan atau mencapai barang dengan cara tertentu",
+          "source_span": {
+            "start_line": 223,
+            "start_column": 119,
+            "end_line": 227,
+            "end_column": 273
+          },
+          "passage_ids": [
+            "p223_2",
+            "p224",
+            "p225",
+            "p226",
+            "p227"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 204,
+    "end_line": 227,
+    "source_span": {
+      "start_line": 204,
+      "start_column": 0,
+      "end_line": 227,
+      "end_column": 273
+    },
+    "notes": [
+      "Line 221 preserves the source discrepancy: Rp 900,000 is followed by sembilan ratus lima puluh ribu rupiah."
+    ]
+  }
+}

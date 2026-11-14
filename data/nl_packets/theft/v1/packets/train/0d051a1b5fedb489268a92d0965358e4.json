@@ -1,0 +1,543 @@
+{
+  "packet_id": "0d051a1b5fedb489268a92d0965358e4",
+  "case_id": "0d051a1b5fedb489268a92d0965358e4",
+  "case_label": "0d051a1b5fedb489268a92d0965358e4.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/0d051a1b5fedb489268a92d0965358e4.xml",
+    "sha256": "26d4bded3d97b998d69d57ab647d0a6dff068d6da619e2ecab58f361327e6912",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "tentang unsur 1 barangsiapa",
+      "line": 173,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 27,
+      "id": "p173"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa dalam unsur ini adalah menunjuk kepada subyek hukum sebagai pendukung hak dan kewajiban dan dalam ilmu hukum pidana subyek hukum tersebut selain manusia pribadi naturlijke persoon dan juga badan hukum recht persoon yang dapat dipertanggungjawabkan atas segala perbuatannya menurut hukum",
+      "line": 174,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 336,
+      "id": "p174"
+    },
+    {
+      "text": "subjek hukum menunjuk pada pelaku tindak pidana yang melakukan tindak pidana seperti yang didakwakan oleh jaksa penuntut umum dalam perkara yang sedang diadili dengan identitas sebagaimana dalam dakwaan jaksa penuntut umum maka pelaku tindak pidana tidaklah memerlukan suatu kriteria tertentu siapa saja dapat melakukannya",
+      "line": 175,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 322,
+      "id": "p175"
+    },
+    {
+      "text": "menimbang bahwa ternyata di depan persidangan dari keterangan saksi saksi telah membenarkan identitas terdakwa di samping terdakwa sendiri tidak menyangkal identitasnya yang tercantum dalam surat dakwaan sehingga tidak terjadi error in persona bahwa terdakwa lah tersangka dalam penyidikan yang diduga telah melakukan tindak pidana yang menjadi dasar dakwaan jaksa penuntut umum",
+      "line": 176,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 378,
+      "id": "p176"
+    },
+    {
+      "text": "menimbang bahwa menurut pengamatan majelis terdakwa sehat jasmani dan rohaninya dengan demikian terdakwa adalah orang yang dapat dipertanggungjawabkan atas segala perbuatan menurut hukum",
+      "line": 177,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 186,
+      "id": "p177"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian terdakwa agus bin alm ade adalah barang siapa yang dimaksud dengan pasal 363 ayat 2 kuhp",
+      "line": 178,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 120,
+      "id": "p178"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka unsur barang siapa telah terpenuhi",
+      "line": 179,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 96,
+      "id": "p179"
+    },
+    {
+      "text": "tentang unsur 2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 180,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 91,
+      "id": "p180"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur ini adalah bahwa harus ada perbuatan materil berupa tindakan mengambil yang dilakukan oleh terdakwa",
+      "line": 181,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 142,
+      "id": "p181"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil suatu barang adalah memindahkan barang tersebut dari tempat semula ke tempat lain dengan maksud agar barang tersebut berpindah dari tempat semula",
+      "line": 182,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 192,
+      "id": "p182"
+    },
+    {
+      "text": "menimbang bahwa untuk dapat melakukan tindakan mengambil suatu barang harus didahului oleh persiapan perbuatan pendahuluan dan baru melakukan perbuatan pelaksanaan",
+      "line": 183,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 163,
+      "id": "p183"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang adalah suatu yang berwujud maupun tidak berwujud yang bergerak maupun tidak bergerak dapat memiliki nilai ekonomis maupun tidak memiliki nilai ekonomis",
+      "line": 184,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 195,
+      "id": "p184"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan milik haruslah sesuai dengan title perdata dan menurut title perdata kepemilikan untuk barang bergerak berada pada beziter atau penguasanya",
+      "line": 185,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 176,
+      "id": "p185"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dimuka persidangan terdakwa dihadapkan dipersidangan sehubungan peristiwa pada hari sabtu tanggal 10 september 2017 sekira pukul 05 00 wib di kp babakan rt 001 004 desa gekbrong kecamatan gekbrong kabupaten cianjur terdakwa bersama sama dengan saksi yasfin telah mengambil barang berupa sepeda motor honda revo nomor polisi f 2482 yw warna hitam dengan cara berawal pada hari jumat tanggal 09 september 2016 sekira sore hari saksi yasfin merencanakan terlebih dahulu bersama terdakwa untuk mengambil atau mencari sepeda motor yang akan kami ambil atau curi sekira pada pukul 05 00 wib pada waktu itu saksi yasfin dan terdakwa melihat speda motor honda absolut revo tersebut di halaman rumah di kp babakan rt 001 004 desa gekbrong kab cianjur selanjutnya saksi yasfin menghampiri sepedamotor hinda revo tersebut dan setelah sampai saksi yasfin merusak kabel kunci kontak dan menyambungkan kabel tersebut hingga sepeda motor tersebut menyala atau on dan terdakwa nyalakan kemudian saksi yasfin pergi dengan membawa sepeda motor tersebut dan terdakwa menggunakan sepeda motor beat yang digunakan sebagai transfortasi menuju tempat tersebut dan kami pulang menuju rumah saksi yasfin di daerah cianjur selatan selanjutnya pada hari yang sama sekitar jam 16 00 wib kemudian 1 satu unit sepeda motor merk honda absolut revo dengan no polisi f 2482 yw warna hitam milik saksi dadang hikmat sudarni s sos tersebut oleh saksi yasfin dan terdakwa jual kepada saksi jaja dpo yang beralamat di kp",
+      "line": 186,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1538,
+      "id": "p186"
+    },
+    {
+      "text": "panglayungan desa kubang kecamatan pasir kuda kabupaten cianjur seharga rp 1 800 000 satu juta delapan ratus ribu rupiah dan selanjutnya uang hasil penjualan sepeda motor tersebut masing masing mendapat uang sebesar rp 900 000 sembilan ratus ribu rupiah",
+      "line": 187,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 253,
+      "id": "p187"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain telah terpenuhi",
+      "line": 188,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 134,
+      "id": "p188"
+    },
+    {
+      "text": "tentang unsur 3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 189,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "p189"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan dimiliki secara melawan hukum adalah bertentangan dengan hukum atau hak seseorang artinya bahwa seseorang tersebut dalam memliiki sesuatu barang tersebut tidak sesuai dengan hukum yang berlaku atau tanpa ijin dari pihak pemilik barang",
+      "line": 190,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 271,
+      "id": "p190"
+    },
+    {
+      "text": "bahwa berdasarkan fakta yang terungkap dimuka persidangan maksud pada hari sabtu tanggal 10 september 2017 sekira pukul 05 00 wib di kp babakan rt 001 004 desa gekbrong kecamatan gekbrong kabupaten cianjur terdakwa bersama sama dengan saksi yasfin telah mengambil barang berupa sepeda motor honda revo nomor polisi f 2482 yw warna hitam adalah agar barang tersebut dapat dijual dan hasilnya akan dipergunakan bagi keperluannya",
+      "line": 191,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 426,
+      "id": "p191"
+    },
+    {
+      "text": "bahwa maksud terdakwa tersebut bertentangan dengan hukum atau hak dari saksi dadang hikmat sudarni s sos dan saksi ny euis ayu trisna selaku pihak pemilik barang",
+      "line": 192,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 161,
+      "id": "p192"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 193,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 108,
+      "id": "p193"
+    },
+    {
+      "text": "tentang unsur 4 pencurian diwaktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 194,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "p194"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan malam hari menurut pasal 98 kuhp adalah waktu antara matahari terbenam dan terbit",
+      "line": 195,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 118,
+      "id": "p195"
+    },
+    {
+      "text": "bahwa yang dimaksud rumah adalah tempat yang dipergunakan untuk berdiam siang dan malam",
+      "line": 196,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 87,
+      "id": "p196"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dimuka persidangan perbuatan terdakwa dilakukan pada waktu malam hari di rumah saksi dadang hikmat sudarni s sos dan saksi ny euis ayu trisna yang terletak di kp babakan rt 001 004 desa gekbrong kecamatan gekbrong kabupaten cianjur",
+      "line": 197,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 286,
+      "id": "p197"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur pencurian diwaktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak telah terpenuhi",
+      "line": 198,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 242,
+      "id": "p198"
+    },
+    {
+      "text": "tentang unsur 5 yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 199,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 73,
+      "id": "p199"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap dimuka persidangan terdakwa melakukan perbuatannya bersama sama dengan saksi yasfin hilmi imani alias alpin bin sugiat relawan",
+      "line": 200,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 175,
+      "id": "p200"
+    },
+    {
+      "text": "bahwa awalnya terdakwa bersama saksi yasfin hilmi imani alias alpin bin sugiat relawan berkeliling hingga sampai ke daerah gekbrong dengan tujuan untuk mencari sepeda motor untuk di curi setelah itu terdakwa melihat sepeda motor terparkir di halaman rumah warga kemudian terdakwa menunggu di warung yang jarak nya dengan sepeda motor yang terparkir kurang lebih 15 lima belas meter dan saksi yasfin hilmi imani alias alpin bin sugiat relawan berjalan kaki kearah rumah yang di halamannya terparkir sepeda motor sekitar 7 tujuh menit saksi yasfin hilmi imani alias alpin bin sugiat relawan datang dengan membawa sepeda motor honda revo setelah itu terdakwa bersama saksi yasfin hilmi imani alias alpin bin sugiat relawan berangkat pulang dan saksi yasfin hilmi iman alias alpin bin sugiat relawan mengendarai sepeda motor yang di curi honda revo dan terdakwa mengendarai honda beat kemudian terdakwa menjualnya kepada saksi jaja dpo dengan harga rp 1 800 000 satu juta delapan ratus ribu rupiah dan terdakwa mendapat keuntungan sebesar rp 900 000 sembilan ratus ribu rupiah dan saksi yasfin hilmi imani alias alpin bin sugiat relawan mendapat keuntungan yang sama yaitu sebesar rp 900 000 sembilan ratus ribu rupiah",
+      "line": 201,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1214,
+      "id": "p201"
+    },
+    {
+      "text": "bahwa awalnya terdakwa bersama saksi yasfin hilmi imani alias alpin bin sugiat relawan berkeliling hingga sampai ke daerah gekbrong dengan tujuan untuk mencari sepeda motor untuk di curi setelah itu terdakwa melihat sepeda motor terparkir di halaman rumah warga kemudian terdakwa menunggu di warung yang jarak nya dengan sepeda motor yang terparkir kurang lebih 15 lima belas meter dan saksi yasfin hilmi imani alias alpin bin sugiat relawan berjalan kaki kearah rumah yang di halamannya terparkir sepeda motor sekitar 7 tujuh menit saksi yasfin hilmi imani alias alpin bin sugiat relawan datang dengan membawa sepeda motor honda revo setelah itu terdakwa bersama saksi yasfin hilmi imani alias alpin bin sugiat relawan berangkat pulang dan saksi yasfin hilmi imani alias alpin bin sugiat relawan mengendarai sepeda motor yang di curi honda revo dan terdakwa mengendarai honda beat kemudian terdakwa menjualnya kepada saksi jaja dpo dengan harga rp 1 800 000 satu juta delapan ratus ribu rupiah dan terdakwa mendapat keuntungan sebesar rp 900 000 sembilan ratus ribu rupiah dan saksi yasfin hilmi imani alias alpin bin sugiat relawan mendapat keuntungan yang sama yaitu sebesar rp 900 000 sembilan ratus ribu rupiah",
+      "line": 202,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1215,
+      "id": "p202"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu telah terpenuhi",
+      "line": 203,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 116,
+      "id": "p203"
+    },
+    {
+      "text": "tentang unsur 6 pencurian yang untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah atau pakaian jabatan palsu",
+      "line": 204,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 235,
+      "id": "p204"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dimuka persidangan terdakwa dan saksi yasfin berniat mengambil sepeda motor milik saksi dengan menggunakan kunci t akan tetapi kunci tersebut tidak dapat dipakai sehingga saksi yasfin berinisiatif membuka kabel dankemudian menyambungkannya satu dengan lainnya sehingga motor tersebut dapat menyala",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 352,
+      "id": "p205"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur pencurian yang untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah atau pakaian jabatan palsu telah terpenuhi",
+      "line": 206,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 278,
+      "id": "p206"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 164,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 190,
+      "id": "c164"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal 363 ayat 2 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 165,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 170,
+      "id": "c165"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 166,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c166"
+    },
+    {
+      "text": "2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 167,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "c167"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 168,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c168"
+    },
+    {
+      "text": "4 diwaktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 169,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 175,
+      "id": "c169"
+    },
+    {
+      "text": "5 yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 170,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "c170"
+    },
+    {
+      "text": "6 yang untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah atau pakaian jabatan palsu",
+      "line": 171,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 211,
+      "id": "c171"
+    },
+    {
+      "text": "menimbang bahwa apakah perbuatan terdakwa memenuhi unsur unsur tersebut atau tidak maka majelis hakim akan mempertimbangkan satu persatu unsur pasal tersebut diatas sebagaimana pertimbangan dibawah ini",
+      "line": 172,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 201,
+      "id": "c172"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 2 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 165,
+        "start_column": 0,
+        "end_line": 206,
+        "end_column": 278
+      },
+      "passage_ids": [
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204",
+        "p205",
+        "p206"
+      ],
+      "context_ids": [
+        "c165",
+        "c166",
+        "c167",
+        "c168",
+        "c169",
+        "c170",
+        "c171",
+        "c172"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "tentang unsur 1 barangsiapa",
+          "source_span": {
+            "start_line": 173,
+            "start_column": 0,
+            "end_line": 179,
+            "end_column": 96
+          },
+          "passage_ids": [
+            "p173",
+            "p174",
+            "p175",
+            "p176",
+            "p177",
+            "p178",
+            "p179"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "tentang unsur 2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 180,
+            "start_column": 0,
+            "end_line": 188,
+            "end_column": 134
+          },
+          "passage_ids": [
+            "p180",
+            "p181",
+            "p182",
+            "p183",
+            "p184",
+            "p185",
+            "p186",
+            "p187",
+            "p188"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "tentang unsur 3 dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 189,
+            "start_column": 0,
+            "end_line": 193,
+            "end_column": 108
+          },
+          "passage_ids": [
+            "p189",
+            "p190",
+            "p191",
+            "p192",
+            "p193"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "tentang unsur 4 pencurian diwaktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+          "source_span": {
+            "start_line": 194,
+            "start_column": 0,
+            "end_line": 198,
+            "end_column": 242
+          },
+          "passage_ids": [
+            "p194",
+            "p195",
+            "p196",
+            "p197",
+            "p198"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "tentang unsur 5 yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 199,
+            "start_column": 0,
+            "end_line": 203,
+            "end_column": 116
+          },
+          "passage_ids": [
+            "p199",
+            "p200",
+            "p201",
+            "p202",
+            "p203"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "tentang unsur 6 pencurian yang untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 204,
+            "start_column": 0,
+            "end_line": 206,
+            "end_column": 278
+          },
+          "passage_ids": [
+            "p204",
+            "p205",
+            "p206"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 164,
+    "end_line": 206,
+    "source_span": {
+      "start_line": 164,
+      "start_column": 0,
+      "end_line": 206,
+      "end_column": 278
+    },
+    "notes": [
+      "Element 5 reasoning repeats the same long factual paragraph on consecutive lines 201-202; both source occurrences are retained.",
+      "Date references in the reasoning include 10 September 2017, while earlier source passages state 10 September 2016; source wording is preserved."
+    ]
+  }
+}

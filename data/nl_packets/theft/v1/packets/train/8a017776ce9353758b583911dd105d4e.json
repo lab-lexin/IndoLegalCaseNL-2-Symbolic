@@ -1,0 +1,478 @@
+{
+  "packet_id": "8a017776ce9353758b583911dd105d4e",
+  "case_id": "8a017776ce9353758b583911dd105d4e",
+  "case_label": "8a017776ce9353758b583911dd105d4e.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/8a017776ce9353758b583911dd105d4e.xml",
+    "sha256": "95d8937932b16b5056686eb3255d27f386996a45bc5775ac4055af91e86b5620",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barangsiapa",
+      "line": 128,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 16,
+      "id": "p128"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah subyek hukum baik orang yang dapat dimintakan pertanggungjawaban tentang perbuatannya",
+      "line": 129,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 142,
+      "id": "p129"
+    },
+    {
+      "text": "menimbang bahwa di persidangan telah diajukan dua orang terdakwa yaitu terdakwa i paino alias copet bin slamet alm dan terdakwa ii agus setiyawan alias brenget dan benar identitasnya sesuai dengan dakwaan penuntut umum dengan demikian unsur ini telah terpenuhi",
+      "line": 130,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 260,
+      "id": "p130"
+    },
+    {
+      "text": "ad 2 melakukan pencurian",
+      "line": 131,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 24,
+      "id": "p131"
+    },
+    {
+      "text": "menimbang bahwa unsur pokok dari pasal 365 kuhp adalah pencurian sebagaimana diatur dalam pasal 362 kuhp pengertiannya adalah mengambil sesuatu barang yang sama sekali atau sebagian milik orang lain dengan maksud untuk dimiliki secara melawan hak",
+      "line": 132,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 246,
+      "id": "p132"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap di persidangan yaitu",
+      "line": 133,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 81,
+      "id": "p133"
+    },
+    {
+      "text": "bahwa pada hari sabtu tanggal 19 maret 2016 sekitar pukul 12 15 wib para terdakwa telah mengambil barang di rumah saksi di perum bsi rt 01 14 kelurahan karanggeneng kecamatan kabupaten boyolali",
+      "line": 134,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 193,
+      "id": "p134"
+    },
+    {
+      "text": "bahwa terdakwa i dan terdakwa ii membuka pintu gerbang rumah saksi korban dengan merusak gembok menggunakan drei lalu masuk ke pekarangan rumah selanjutnya para terdakwa mencongkel jendela menggunakan linggis dan membuka teralis jendela tersebut sehingga bisa masuk ke dalam rumah",
+      "line": 135,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 280,
+      "id": "p135"
+    },
+    {
+      "text": "bahwa para terdakwa mengambil barang yaitu satu buah hp merk samsung seharga rp 1 400 000 cincin emas seharga rp 1 600 000 gelang emas putih seharga rp 5 500 000 uang tunai rp 8 000 000 dan tas merk elizabeth seharga rp 450 000 yang kesemuanya awalnya diletakkan di dalam kamar",
+      "line": 136,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 277,
+      "id": "p136"
+    },
+    {
+      "text": "bahwa kemudian terdakwa i keluar dari dalam rumah lalu saksi korban bertanya siapa kamu setelah itu terdakwa i mengeluarkan clurit dan mengacungkannya di depan saksi korban sehingga saksi panik",
+      "line": 137,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 193,
+      "id": "p137"
+    },
+    {
+      "text": "bahwa kemudian terdakwa i berteriak memanggil terdakwa ii untuk keluar dari rumah lalu para terdakwa berboncengan naik sepeda motor keluar dari rumah saksi korban",
+      "line": 138,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 162,
+      "id": "p138"
+    },
+    {
+      "text": "bahwa para terdakwa membagi uang masing masing mendapat rp 4 000 000 lalu terdakwa ii mengambil hp sedangkan cincin dibuang oleh terdakwa i",
+      "line": 139,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 139,
+      "id": "p139"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian benar terdakwa i dan terdakwa ii telah mengambil barang milik saksi korban dengan tanpa seizin saksi korban dan kemudian hasil pencurian tersebut digunakan untuk kepentingan pribadi para terdakwa berdasarkan pertimbangan diatas majelis hakim berpendapat unsur ini telah terpenuhi",
+      "line": 140,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 311,
+      "id": "p140"
+    },
+    {
+      "text": "ad 3 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud akan menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan supaya ada kesempatan bagi dirinya sendiri atau bagi kawannya yang turut melakukan kejahatan itu akan melarikan diri atau supaya barang yang dicuri itu tetap ada di tangannya",
+      "line": 141,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 359,
+      "id": "p141"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan kekerasan berdasarkan pasal 89 kuhp adalah mempergunakan tenaga atau kekuatan jasmani yang tidak kecil secara tidak sah dan mengakibatkan orang menjadi pingsan atau tidak berdaya",
+      "line": 142,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 215,
+      "id": "p142"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap di persidangan ketika terdakwa i keluar dari rumah saksi korban berpapasan dengan saksi korban di halaman rumah lalu terdakwa i memanggil terdakwa ii untuk segera keluar dan selanjutnya terdakwa i mengeluarkan clurit dan diacung acungkan di depan saksi korban sehingga saksi korban merasa ketakutan setelah terdakwa ii keluar dari rumah saksi korban kemudian para terdakwa pergi melarikan diri dengan mengendarai sepeda motornya meninggalkan rumah saksi korban",
+      "line": 143,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 521,
+      "id": "p143"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian terdakwa i melakukan ancaman kekerasan dengan cara mengacungkan clurit di depan saksi korban dengan maksud agar para terdakwa bias melarikan diri dan pergi dari rumah saksi korban sehingga majelis hakim berpendapat bahwa unsur ini telah terpenuhi",
+      "line": 144,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 278,
+      "id": "p144"
+    },
+    {
+      "text": "ad 4 dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 145,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 53,
+      "id": "p145"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dalam unsur ini adalah bahwa perbuatan dilakukan oleh dua orang atau lebih dan kesemuanya harus bertindak sebagai pembuat atau turut melakukan seperti yang diuraikan dalam pasal 55 kuhp yaitu bahwa kedua pelaku harus bersama sama melakukan",
+      "line": 146,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 269,
+      "id": "p146"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan yaitu",
+      "line": 147,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 69,
+      "id": "p147"
+    },
+    {
+      "text": "bahwa pada hari sabtu tanggal 19 maret 2016 sekitar pukul 12 15 wib para terdakwa telah mengambil barang di rumah saksi di perum bsi rt 01 14 kelurahan karanggeneng kecamatan kabupaten boyolali",
+      "line": 148,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 193,
+      "id": "p148"
+    },
+    {
+      "text": "bahwa terdakwa i dan terdakwa ii membuka pintu gerbang rumah saksi korban dengan merusak gembok menggunakan drei lalu masuk ke pekarangan rumah selanjutnya para terdakwa mencongkel jendela menggunakan linggis dan membuka teralis jendela tersebut sehingga bisa masuk ke dalam rumah",
+      "line": 149,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 280,
+      "id": "p149"
+    },
+    {
+      "text": "bahwa para terdakwa mengambil barang yaitu satu buah hp merk samsung seharga rp 1 400 000 cincin emas seharga rp 1 600 000 gelang emas putih seharga rp 5 500 000 uang tunai rp 8 000 000 dan tas merk elizabeth seharga rp 450 000 yang kesemuanya awalnya diletakkan di dalam kamar",
+      "line": 150,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 277,
+      "id": "p150"
+    },
+    {
+      "text": "bahwa kemudian terdakwa i keluar dari dalam rumah lalu saksi korban bertanya siapa kamu setelah itu terdakwa i mengeluarkan clurit dan mengacungkannya di depan saksi korban sehingga saksi panik",
+      "line": 151,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 193,
+      "id": "p151"
+    },
+    {
+      "text": "bahwa kemudian terdakwa i berteriak memanggil terdakwa ii untuk keluar dari rumah lalu para terdakwa berboncengan naik sepeda motor keluar dari rumah saksi korban",
+      "line": 152,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 162,
+      "id": "p152"
+    },
+    {
+      "text": "bahwa para terdakwa membagi uang masing masing mendapat rp 4 000 000 lalu terdakwa ii mengambil hp sedangkan cincin dibuang oleh terdakwa i",
+      "line": 153,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 139,
+      "id": "p153"
+    },
+    {
+      "text": "dengan demikan antara terdakwa i dan terdakwa ii ada kerja sama yang saling pengertian sehingga unsur ini terpenuhi",
+      "line": 154,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 115,
+      "id": "p154"
+    },
+    {
+      "text": "ad 5 pelaku masuk ke tempat melakukan kejahatan itu dengan jalan membongkar atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 155,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 169,
+      "id": "p155"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum di persidangan para terdakwa masuk ke rumah saksi korban dengan cara membuka pintu gerbang rumah saksi korban dengan merusak gembok menggunakan drei lalu masuk ke pekarangan rumah selanjutnya para terdakwa mencongkel jendela menggunakan linggis dan membuka teralis jendela tersebut sehingga bisa masuk ke dalam rumah berdasarkan uraian fakta tersebut para terdakwa telah melakukan perbuatan membongkar dengan demikian unsur ini telah terpenuhi",
+      "line": 156,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 483,
+      "id": "p156"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum yaitu dari keterangan saksi saksi terdakwa serta barang bukti dan bukti surat yang diajukan di persidangan terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 119,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 289,
+      "id": "c119"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal yaitu melanggar pasal 365 ayat 1 2 ke 2 dan 3 kuhp",
+      "line": 120,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "c120"
+    },
+    {
+      "text": "menimbang bahwa untuk dapat dikenai pasal 365 ayat 1 2 ke 2 dan 3 kuhp perbuatan terdakwa harus memenuhi unsur unsur sebagai berikut",
+      "line": 121,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 132,
+      "id": "c121"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 122,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c122"
+    },
+    {
+      "text": "2 melakukan pencurian",
+      "line": 123,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 21,
+      "id": "c123"
+    },
+    {
+      "text": "3 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud akan menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan supaya ada kesempatan bagi dirinya sendiri atau bagi kawannya yang turut melakukan kejahatan itu akan melarikan diri atau supaya barang yang dicuri itu tetap ada di tangannya",
+      "line": 124,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 356,
+      "id": "c124"
+    },
+    {
+      "text": "4 dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 125,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 50,
+      "id": "c125"
+    },
+    {
+      "text": "5 pelaku masuk ke tempat melakukan kejahatan itu dengan jalan membongkar atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 126,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 166,
+      "id": "c126"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 127,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c127"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 365 ayat 1 2 ke 2 dan 3 kuhp"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 120,
+        "start_column": 0,
+        "end_line": 156,
+        "end_column": 483
+      },
+      "passage_ids": [
+        "p128",
+        "p129",
+        "p130",
+        "p131",
+        "p132",
+        "p133",
+        "p134",
+        "p135",
+        "p136",
+        "p137",
+        "p138",
+        "p139",
+        "p140",
+        "p141",
+        "p142",
+        "p143",
+        "p144",
+        "p145",
+        "p146",
+        "p147",
+        "p148",
+        "p149",
+        "p150",
+        "p151",
+        "p152",
+        "p153",
+        "p154",
+        "p155",
+        "p156"
+      ],
+      "context_ids": [
+        "c120",
+        "c121",
+        "c122",
+        "c123",
+        "c124",
+        "c125",
+        "c126",
+        "c127"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 barangsiapa",
+          "source_span": {
+            "start_line": 128,
+            "start_column": 0,
+            "end_line": 130,
+            "end_column": 260
+          },
+          "passage_ids": [
+            "p128",
+            "p129",
+            "p130"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 melakukan pencurian",
+          "source_span": {
+            "start_line": 131,
+            "start_column": 0,
+            "end_line": 140,
+            "end_column": 311
+          },
+          "passage_ids": [
+            "p131",
+            "p132",
+            "p133",
+            "p134",
+            "p135",
+            "p136",
+            "p137",
+            "p138",
+            "p139",
+            "p140"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud akan menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan supaya ada kesempatan bagi dirinya sendiri atau bagi kawannya yang turut melakukan kejahatan itu akan melarikan diri atau supaya barang yang dicuri itu tetap ada di tangannya",
+          "source_span": {
+            "start_line": 141,
+            "start_column": 0,
+            "end_line": 144,
+            "end_column": 278
+          },
+          "passage_ids": [
+            "p141",
+            "p142",
+            "p143",
+            "p144"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 dilakukan oleh dua orang bersama sama atau lebih",
+          "source_span": {
+            "start_line": 145,
+            "start_column": 0,
+            "end_line": 154,
+            "end_column": 115
+          },
+          "passage_ids": [
+            "p145",
+            "p146",
+            "p147",
+            "p148",
+            "p149",
+            "p150",
+            "p151",
+            "p152",
+            "p153",
+            "p154"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "ad 5 pelaku masuk ke tempat melakukan kejahatan itu dengan jalan membongkar atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 155,
+            "start_column": 0,
+            "end_line": 156,
+            "end_column": 483
+          },
+          "passage_ids": [
+            "p155",
+            "p156"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 119,
+    "end_line": 156,
+    "source_span": {
+      "start_line": 119,
+      "start_column": 0,
+      "end_line": 156,
+      "end_column": 483
+    },
+    "notes": []
+  }
+}

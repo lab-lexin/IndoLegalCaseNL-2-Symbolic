@@ -1,0 +1,391 @@
+{
+  "packet_id": "e2a11184fdb83fd949f7c230c4443c0f",
+  "case_id": "e2a11184fdb83fd949f7c230c4443c0f",
+  "case_label": "e2a11184fdb83fd949f7c230c4443c0f.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/e2a11184fdb83fd949f7c230c4443c0f.xml",
+    "sha256": "a8aad2df3eee61bd9bb40d7a178b9f8ad79ddd6b8cde351c70673b6120af34cf",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 158,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p158"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan pengertian barang siapa adalah setiap orang sebagai subyek hukum yang telah didakwa melakukan suatu tindak pidana dan memiliki kemampuan untuk bertanggung jawab atas setiap perbuatan yang dilakukannya",
+      "line": 159,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 237,
+      "id": "p159"
+    },
+    {
+      "text": "menimbang bahwa subjek hukum yang dimaksud adalah individu ataupun badan hukum yang memiliki hak dan kewajiban untuk dapat diminta pertanggungjawaban atas perbuatan yang dilakukan oleh setiap orang sebagai subjek hukum",
+      "line": 160,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "p160"
+    },
+    {
+      "text": "menimbang bahwa terdakwa efendik alias pepen bin marjui dipersidangan mengakui identitasnya didalam surat dakwaan penuntut umumyang diduga telah melakukan tindak pidana sebagaimana tercantum didalam surat dakwaan penuntut umum",
+      "line": 161,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 226,
+      "id": "p161"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi yang diajukan kedepan persidangan dan pengakuan terdakwa efendik alias pepen bin marjui telah bersesuaian dengan identitasnya didalam perkara a quo sehingga tidak terjadi error in persona terhadap siapa yang akan mempertanggungjawabkan atas suatu tindak pidana sehingga dari fakta fakta yang terungkap dipersidangan terbukti bahwa terdakwa adalah merupakan subyek hukum dalam kondisi sehat jasmani dan rohani sehingga dapat dipandang mampu bertanggung jawab atas setiap perbuatan yang dilakukannya oleh karena itu majelis hakim berpendapat bahwa unsur ad 1 barang siapa menurut hukum telah terpenuhi adapun apakah terdakwa benar telah melakukan perbuatan sebagaimana didakwakan tergantung dengan terpenuhinya unsur unsur lainnya yang akan dipertimbangkan kemudian",
+      "line": 162,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 814,
+      "id": "p162"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang sebagian atau seluruhnya kepunyaan orang lain",
+      "line": 163,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 81,
+      "id": "p163"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud mengambil sesuatu barang adalah mengambil untuk dikuasainya segala sesuatu yang berwujud serta mempunyai nilai ekonomis sedangkan sebagian atau seluruhnya barang barang tersebut adalah milik orang lain selain terdakwa memiliki atau menguasai ini jika dihubungkan dengan unsur maksud opzet yang didahului maka berarti bahwa opzet itu harus ditunjukkan kepada maksud atau kehendak untuk menguasai barang yang diambilnya baik untuk diri sendiri atau orang lain",
+      "line": 164,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 487,
+      "id": "p164"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum dipersidangan dengan mendengarkan keterangan para saksi dan pengakuan terdakwa dihubungkan dengan adanya barang bukti bahwa terdakwa efendik alias pepen bin marjui telah mengambil barang milik saksi marjui tanpa ijin dari pemiliknya tersebut yang mempunyai nilai ekonomis dan menguntungkan terdakwa berupa 1 satu unit sepeda honda vario 125 no pol n 4610 ur warna hitam tahun 2015 noka _unk_ nosin",
+      "line": 165,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 443,
+      "id": "p165"
+    },
+    {
+      "text": "_unk_",
+      "line": 166,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 5,
+      "id": "p166"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum tersebut diatas majelis berpendapat bahwa pada unsur ad 2 telah terpenuhi menurut hukum",
+      "line": 167,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 126,
+      "id": "p167"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 168,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p168"
+    },
+    {
+      "text": "menimbang bahwa pengertian melawan hukum adalah melanggar hak orang lain yang sebenarnya mempunyai hak berdasarkan keterangan saksi saksi dan pengakuan terdakwa dihubungkan dengan barang bukti dipersidangan bahwa terdakwa efendik alias pepen bin marjui tanpa ijin dari pemiliknya yaitu saksi korban marjui dengan cara",
+      "line": 169,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 317,
+      "id": "p169"
+    },
+    {
+      "text": "1 pada hari minggu tanggal 8 april 2018 sekira pukul 13 00 wib terdakwa pergi dari rumah orang tua dan menginap di rumah teman selanjutnya pada hari jumat tanggal 13 april 2018 sekira pukul 04 30 wib terdakwa pulang ke rumah dan kemudian masuk dalam rumah dengan cara membuka pintu yang pada waktu itu tidak di kunci dan terdakwa melihat ayah marjui sedang tidur",
+      "line": 170,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 362,
+      "id": "p170"
+    },
+    {
+      "text": "2 mengetahui ayah sedang tidur dan pada waktu itu terdakwa tidak punya uang kemudian terdakwa mengambil kunci kontak 1 satu unit sepeda motor honda vario 125 no pol n 4610 ur yang tergantung diatas pintu masuk rumah dan kemudian kunci terdakwa masukkan ke 1 satu unit sepeda motor honda vario 125 no pol n 4610 ur dan sepeda motor terdakwa bawa ke luar rumah",
+      "line": 171,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 358,
+      "id": "p171"
+    },
+    {
+      "text": "3 setelah sepeda motor berada di luar rumah sepeda motor terdakwa nyalakan dan terdakwa kendarai kearah timur dan pada waktu itu terdakwa berpapasan bertemu dengan ayah angkat terdakwa bapak rofii terdakwa ditegur namun terdakwa diam saja",
+      "line": 172,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 238,
+      "id": "p172"
+    },
+    {
+      "text": "4 setelah 1 satu unit sepeda motor honda vario 125 no pol n 4610 ur tersebut berhasil terdakwa ambil kemudian terdakwa gadaikan ke sdr slamet alamatnya di desa mlawang sebesar rp 1 500 000 satu juta lima ratus ribu rupiah",
+      "line": 173,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 221,
+      "id": "p173"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum tersebut diatas majelis berpendapat bahwa pada unsur ad 3 telah terpenuhi menurut hukum",
+      "line": 174,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 126,
+      "id": "p174"
+    },
+    {
+      "text": "ad 4 unsur jika dia adalah suami istri yang terpisah meja dan ranjang atau terpisah harta kekayaan atau jika dia adalah keluarga sedarah atau semenda baik dalam garis lurus maupun garis menyimpang derajat kedua maka terhadap orang itu hanya mungkin diadakan penuntutan jika ada pengaduan yang terkena kejahatan",
+      "line": 175,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 310,
+      "id": "p175"
+    },
+    {
+      "text": "menimbang bahwa jika yang melakukan atau membantu pencurian itu adalah sanak keluarga yang tersebut pada alinea dua dalam pasal ini maka si pembuat hanya dapat dituntut atas pengaduan dari orang yang memiliki barang itu delik aduan delik aduan artinya delik yang hanya bisa diproses apabila ada pengaduan atau laporan dari orang yang menjadi korban tindakpidana menurut mr drs e utrecht dalam bukunya hukum pidana ii dalam delik aduan penuntutan terhadap delik tersebut digantungkan pada persetujuan dari yang dirugikan korban pada delik aduan ini korban tindak pidana dapat mencabut laporannya kepada pihak yang berwenang apabila di antara mereka telah terjadi suatu perdamaian",
+      "line": 176,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 678,
+      "id": "p176"
+    },
+    {
+      "text": "menimbang bahwa awalnya pada hari minggu tanggal 08 april 2018 sekira pukul 13 00 wib terdakwa meninggalkan rumah orang tuanya dan berpindah pindah menginap dirumah temannya selanjutnya pada hari jumat tanggal 13 april 2018 sekira pukul 04 30 wib terdakwa pulang kerumah dan kemudian masuk dalam rumah dengan cara membuka pintu yang pada waktu itu tidak di kunci dan melihat orang tuanya sedang tidur karena terdakwa tidak mempunyai uang kemudian terdakwa mempunyai niatan untuk mengambil kunci kontak sepeda motor honda vario 125 nopol n 4610 ur yang tergantung ditembok atas pintu masuk rumah dan kemudian kunci dimasukkan ke sepeda motor tersebut dan sepeda motor dituntun ke luar rumah dan waktu itu terdakwa berpapasan dengan saksi rofii setelah itu sepeda motor motor tersebut berhasil diambil kemudian oleh terdakwa digadaikan ke sdr slamet sebesar rp 1 500 000 satu juta lima ratus ribu rupiah",
+      "line": 177,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 901,
+      "id": "p177"
+    },
+    {
+      "text": "menimbang bahwa pada hari minggu tanggal 25 april 2018 sekira pukul 11 00 wib terdakwa berhasil diamankan oleh saksi hadi saputro selaku anggota kepolisian sektor klakah kemudian terdakwa diamankan ke polsek klakah beserta barang bukti",
+      "line": 178,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 235,
+      "id": "p178"
+    },
+    {
+      "text": "menimbang bahwa terdakwa mengambil barang berupa 1 satu unit sepeda honda vario 125 no pol n 4610 ur warna hitam tahun 2015 noka _unk_ nosin _unk_ milik saksi korban marjui yang merupakan ayah kandung terdakwa tanpa ijin dah dari mengambil barang tersebut oleh terdakwa digadaikan kepada saudara slamet dengan harga rph 500 000 00 satu juta lima ratus ribu rupiah dan uang tersebut digunakan oleh terdakwa untuk kepentingan sendiri",
+      "line": 179,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 431,
+      "id": "p179"
+    },
+    {
+      "text": "bahwa perbuatan terdakwa tersebut mengambil sepeda motor yang merupakan ayah kandungnya dan ayah kandungnya sudah merasa lelah membina terdakwa sehingga saksi korban marjui selaku ayah kandungnya melaporkan perbuatannya anak tersebut agar terdakwa menjadi jera dan tidak diulangi lagi",
+      "line": 180,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 284,
+      "id": "p180"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum tersebut diatas majelis berpendapat bahwa pada unsur ad 4 telah terpenuhi menurut hukum",
+      "line": 181,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 126,
+      "id": "p181"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 152,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c152"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan yang berbentuk alternatif sehingga majelis hakim dengan memperhatikan fakta fakta hukum tersebut diatas memilih langsung dakwaan alternatif kedua sebagaimana diatur dalam pasal 367 ayat 2 kitab undang undang hukum pidana yang unsur unsurnya adalah sebagai berikut",
+      "line": 153,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 336,
+      "id": "c153"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 154,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c154"
+    },
+    {
+      "text": "2 mengambil sesuatu barang sebagian atau seluruhnya kepunyaan orang lain",
+      "line": 155,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 72,
+      "id": "c155"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum 4 jika dia adalah suami istri yang terpisah meja dan ranjang atau terpisah harta kekayaan atau jika dia adalah keluarga sedarah atau semenda baik dalam garis lurus maupun garis menyimpang derajat kedua maka terhadap orang itu hanya mungkin diadakan penuntutan jika ada pengaduan yang terkena kejahatan",
+      "line": 156,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 353,
+      "id": "c156"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 157,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c157"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 367 ayat 2 KUHP"
+      ],
+      "charge": "dakwaan alternatif kedua",
+      "source_span": {
+        "start_line": 153,
+        "start_column": 0,
+        "end_line": 181,
+        "end_column": 126
+      },
+      "passage_ids": [
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181"
+      ],
+      "context_ids": [
+        "c153",
+        "c154",
+        "c155",
+        "c156",
+        "c157"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 158,
+            "start_column": 0,
+            "end_line": 162,
+            "end_column": 814
+          },
+          "passage_ids": [
+            "p158",
+            "p159",
+            "p160",
+            "p161",
+            "p162"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 unsur mengambil sesuatu barang sebagian atau seluruhnya kepunyaan orang lain",
+          "source_span": {
+            "start_line": 163,
+            "start_column": 0,
+            "end_line": 167,
+            "end_column": 126
+          },
+          "passage_ids": [
+            "p163",
+            "p164",
+            "p165",
+            "p166",
+            "p167"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 168,
+            "start_column": 0,
+            "end_line": 174,
+            "end_column": 126
+          },
+          "passage_ids": [
+            "p168",
+            "p169",
+            "p170",
+            "p171",
+            "p172",
+            "p173",
+            "p174"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 unsur jika dia adalah suami istri yang terpisah meja dan ranjang atau terpisah harta kekayaan atau jika dia adalah keluarga sedarah atau semenda baik dalam garis lurus maupun garis menyimpang derajat kedua maka terhadap orang itu hanya mungkin diadakan penuntutan jika ada pengaduan yang terkena kejahatan",
+          "source_span": {
+            "start_line": 175,
+            "start_column": 0,
+            "end_line": 181,
+            "end_column": 126
+          },
+          "passage_ids": [
+            "p175",
+            "p176",
+            "p177",
+            "p178",
+            "p179",
+            "p180",
+            "p181"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 152,
+    "end_line": 181,
+    "source_span": {
+      "start_line": 152,
+      "start_column": 0,
+      "end_line": 181,
+      "end_column": 126
+    },
+    "notes": [
+      "Ad 4 line 179 states rph 500 000 00 and spells one million five hundred thousand rupiah; line 177 states rp 1 500 000."
+    ]
+  }
+}

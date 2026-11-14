@@ -1,0 +1,442 @@
+{
+  "packet_id": "88120a3bae76d1e274895c174d057270",
+  "case_id": "88120a3bae76d1e274895c174d057270",
+  "case_label": "88120a3bae76d1e274895c174d057270.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/88120a3bae76d1e274895c174d057270.xml",
+    "sha256": "ee79f94833c737caa7b8f6b29302ce60b53dfec2c2cdda05026ab464016b0500",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p219"
+    },
+    {
+      "text": "menimbang bahwa barang siapa yang mempunyai pengertian setiap orang yang sehat jasmani dan rohaninya sebagai subyek hukum yang dapat mempertanggungjawabkan atas semua perbuatan yang telah dilakukannya",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 200,
+      "id": "p220"
+    },
+    {
+      "text": "menimbang bahwa di persidangan penuntut umum telah menghadapkan seorang terdakwa yang bernama piping sendi widodo alias pipin sendi widodo bin sulaiman yang atas pertanyaan hakim ketua majelis terdakwa menyatakan dalam keadaan sehat jasmani maupun rohani dan terdakwa mengakui keterangan identitasnya yang terdapat dalam surat dakwaan adalah benar dirinya",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 355,
+      "id": "p221"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat unsur ini telah terpenuhi",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 83,
+      "id": "p222"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang sebagian atau seluruhnya kepunyaan orang lain",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 81,
+      "id": "p223"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud mengambil suatu barang adalah setiap perbuatan yang bertujuan untuk membawa atau mengalihkan memindahkan suatu barang atau benda dari tempat asal ke tempat lain sedangkan sebelumnya sesuatu itu berada diluar kekuasaannya perbuatan mengambil dikatakan telah selesai apabila barang tersebut sudah berpindah dari tempatnya semula",
+      "line": 224,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 356,
+      "id": "p224"
+    },
+    {
+      "text": "menimbang bahwa kepunyaan orang lain adalah barang barang yang ada dalam kekuasaan yang mempunyai barang pemilik dengan adanya title atas hak yang sah atau setidak tidaknya adanya tanda bukti kepemilikan secara hukum perdata sehingga dengan demikian barang tersebut tidak dapat digolongkan sebagai res nullius",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 309,
+      "id": "p225"
+    },
+    {
+      "text": "menimbang bahwa terdakwa piping sendi widodo alias pipin sendi widodo bin sulaiman pada hari jumat tanggal 13 juli 2017 sekira pukul 20 wib bertempat di jalan juanda no 78 kelurahan rogotrunan kecamatan lumajang kabupaten lumajang telah mengambil barang milik saksi muhamad sholehudin berupa 1 satu unit sepeda motor yamaha vega r warna hitam no pol l 4989 tk no rangka _unk_ no mesin",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 384,
+      "id": "p226"
+    },
+    {
+      "text": "_unk_ 712346",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 12,
+      "id": "p227"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat unsur ini telah terpenuhi",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 83,
+      "id": "p228"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 229,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p229"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan maksud untuk dimiliki secara melawan hukum adalah niat tujuan seseorang untuk mengambil dan menguasai suatu barang tersebut adalah sengaja untuk dimiliki sehingga dapat melakukan apa saja terhadap barang itu seperti halnya pemilik barang yang sebenarnya sedangkan hal itu dilakukan tanpa dikehendaki oleh pemilik barang atau dapat juga dikatakan bahwa perbuatan tersebut dilakukan dengan cara cara yang bertentangan dengan hukum dan undang undang",
+      "line": 230,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 483,
+      "id": "p230"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan melawan hukum adalah tanpa alas hak atau tanpa ijin",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 88,
+      "id": "p231"
+    },
+    {
+      "text": "menimbang bahwa terdakwa menuju ke arah sepeda motor yamaha vega r warna hitam no pol l 4989 tk no rangka _unk_ no mesin",
+      "line": 232,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 120,
+      "id": "p232"
+    },
+    {
+      "text": "_unk_ 712346 yang merupakan milik saksi muhamad sholehudin sementara saksi sanapi bin suwono terdakwa dalam perkara lain saksi muhammad rifal adifianto bin zainul arifin terdakwa dalam perkara lain sdr holis dpo dan 1 satu orang teman sdr holis dpo menunggu terdakwa dan tetap diam diatas sepeda motor masing masing untuk memantau atau mengawasi situasi sekitar terdakwa tanpa seizin dan tanpa sepengetahuan saksi korban lalu memasukkan kunci palsu merk tkd warna hitam yang sebelumnya sudah terdakwa bawa kedalam rumah kunci kontak sepeda motor",
+      "line": 233,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 545,
+      "id": "p233"
+    },
+    {
+      "text": "setelah mesin sepeda motor berhasil dinyalakan oleh terdakwa terdakwa langsung membawa sepeda motor tersebut ke arah desa boreng kecamatan lumajang sementara saksi sanapi bin suwono terdakwa dalam perkara lain saksi muhammad rifal adifianto bin zainul arifin terdakwa dalam perkara lain sdr holis dpo dan 1 satu orang teman sdr holis dpo mengikuti dari belakang",
+      "line": 234,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 361,
+      "id": "p234"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat unsur ini telah terpenuhi",
+      "line": 235,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 83,
+      "id": "p235"
+    },
+    {
+      "text": "ad 5 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 236,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p236"
+    },
+    {
+      "text": "menimbang berdasarkan fakta fakta yang terungkap dalam persidangan bahwa terdakwa menuju ke arah sepeda motor yamaha vega r warna hitam no pol l 4989 tk no rangka _unk_ no mesin",
+      "line": 237,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 177,
+      "id": "p237"
+    },
+    {
+      "text": "_unk_ 712346 yang merupakan milik saksi muhamad sholehudin sementara saksi sanapi bin suwono terdakwa dalam perkara lain saksi muhammad rifal adifianto bin zainul arifin terdakwa dalam perkara lain sdr holis dpo dan 1 satu orang teman sdr holis dpo menunggu terdakwa dan tetap diam diatas sepeda motor masing masing untuk memantau atau mengawasi situasi sekitar",
+      "line": 238,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 361,
+      "id": "p238"
+    },
+    {
+      "text": "terdakwa tanpa seizin dan tanpa sepengetahuan saksi korban lalu memasukkan kunci palsu merk tkd warna hitam yang sebelumnya sudah terdakwa bawa kedalam rumah kunci kontak sepeda motor setelah mesin sepeda motor berhasil dinyalakan oleh terdakwa terdakwa langsung membawa sepeda motor tersebut ke arah desa boreng kecamatan lumajang sementara saksi sanapi bin suwono terdakwa dalam perkara lain saksi muhammad rifal adifianto bin zainul arifin terdakwa dalam perkara lain sdr holis dpo dan 1 satu orang teman sdr holis dpo mengikuti dari belakang",
+      "line": 239,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 545,
+      "id": "p239"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat unsur ini telah terpenuhi",
+      "line": 240,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 83,
+      "id": "p240"
+    },
+    {
+      "text": "ad 5 unsur pencurian yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambilnya dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 241,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 240,
+      "id": "p241"
+    },
+    {
+      "text": "menimbang berdasarkan fakta fakta yang terungkap dalam persidangan bahwa terdakwa menuju ke arah sepeda motor yamaha vega r warna hitam no pol l 4989 tk no rangka _unk_ no mesin",
+      "line": 242,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 177,
+      "id": "p242"
+    },
+    {
+      "text": "_unk_ 712346 yang merupakan milik saksi muhamad sholehudin sementara saksi sanapi bin suwono terdakwa dalam perkara lain saksi muhammad rifal adifianto bin zainul arifin terdakwa dalam perkara lain sdr holis dpo dan 1 satu orang teman sdr holis dpo menunggu terdakwa dan tetap diam diatas sepeda motor masing masing untuk memantau atau mengawasi situasi sekitar terdakwa tanpa seizin dan tanpa sepengetahuan saksi korban lalu memasukkan kunci palsu merk tkd warna hitam yang sebelumnya sudah terdakwa bawa kedalam rumah kunci kontak sepeda motor setelah mesin sepeda motor berhasil dinyalakan oleh terdakwa terdakwa langsung membawa sepeda motor tersebut ke arah desa boreng kecamatan lumajang sementara saksi sanapi bin suwono terdakwa dalam perkara lain saksi muhammad rifal adifianto bin zainul arifin terdakwa dalam perkara lain sdr holis dpo dan 1 satu orang teman sdr holis dpo mengikuti dari belakang",
+      "line": 243,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 907,
+      "id": "p243"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum tersebut diatas majelis berpendapat bahwa pada unsur ini telah terpenuhi menurut hukum",
+      "line": 244,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 125,
+      "id": "p244"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 211,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c211"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana dimaksud pasal 363 ayat 1 ke 4 dan ke 5 kitab undang undang hukum pidana yang unsur unsurnya adalah sebagai berikut",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 208,
+      "id": "c212"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c213"
+    },
+    {
+      "text": "2 mengambil suatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 75,
+      "id": "c214"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c215"
+    },
+    {
+      "text": "4 yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "c216"
+    },
+    {
+      "text": "5 pencurian yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambilnya dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 217,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 231,
+      "id": "c217"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c218"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke 4 dan ke 5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 212,
+        "start_column": 0,
+        "end_line": 244,
+        "end_column": 125
+      },
+      "passage_ids": [
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238",
+        "p239",
+        "p240",
+        "p241",
+        "p242",
+        "p243",
+        "p244"
+      ],
+      "context_ids": [
+        "c212",
+        "c213",
+        "c214",
+        "c215",
+        "c216",
+        "c217",
+        "c218"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 219,
+            "start_column": 0,
+            "end_line": 222,
+            "end_column": 83
+          },
+          "passage_ids": [
+            "p219",
+            "p220",
+            "p221",
+            "p222"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu barang sebagian atau seluruhnya kepunyaan orang lain",
+          "source_span": {
+            "start_line": 223,
+            "start_column": 0,
+            "end_line": 228,
+            "end_column": 83
+          },
+          "passage_ids": [
+            "p223",
+            "p224",
+            "p225",
+            "p226",
+            "p227",
+            "p228"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 229,
+            "start_column": 0,
+            "end_line": 235,
+            "end_column": 83
+          },
+          "passage_ids": [
+            "p229",
+            "p230",
+            "p231",
+            "p232",
+            "p233",
+            "p234",
+            "p235"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 5 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 236,
+            "start_column": 0,
+            "end_line": 240,
+            "end_column": 83
+          },
+          "passage_ids": [
+            "p236",
+            "p237",
+            "p238",
+            "p239",
+            "p240"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur pencurian yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambilnya dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 241,
+            "start_column": 0,
+            "end_line": 244,
+            "end_column": 125
+          },
+          "passage_ids": [
+            "p241",
+            "p242",
+            "p243",
+            "p244"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 211,
+    "end_line": 244,
+    "source_span": {
+      "start_line": 211,
+      "start_column": 0,
+      "end_line": 244,
+      "end_column": 125
+    },
+    "notes": [
+      "Source repeats the Ad 5 label for the fourth and fifth discussions although the inventory numbers five elements; labels are preserved as written.",
+      "The Ad 2 factual account dates the taking to 13 July 2017, while the surrounding judgment identifies 13 July 2018."
+    ]
+  }
+}

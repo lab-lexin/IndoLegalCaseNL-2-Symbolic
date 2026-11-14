@@ -1,0 +1,371 @@
+{
+  "packet_id": "1ed31325568e0a34788dcd2b32adf188",
+  "case_id": "1ed31325568e0a34788dcd2b32adf188",
+  "case_label": "1ed31325568e0a34788dcd2b32adf188.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/1ed31325568e0a34788dcd2b32adf188.xml",
+    "sha256": "e7e92b059e6dcc0f988bfb3d256b181c4732656ca9faf763996fb1d00a507b09",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "1 barang siapa",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "p228"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barang siapa adalah setiap pendukung hak dan kewajiban yang mampu bertanggung jawab yang dalam perkara ini adalah terdakwa 1 arief rahman hakim siregar bin gusnar siregar dan terdakwa 2 dahrul syahrido ritonga bin lindung ritonga serta terdakwa 3 ramdani al dani bin asenih",
+      "line": 229,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 316,
+      "id": "p229"
+    },
+    {
+      "text": "menimbang oleh karena identitas para terdakwa yang terdapat dalam surat dakwaan penuntut umum adalah sesuai dengan identitas yang diakui terdakwa di persidangan dan lagi sepanjang pengamatan majelis di persidangan para terdakwa bukanlah termasuk ke dalam orang orang yang tidak dapat dipertanggungjawabkan menurut hukum maka unsur barang siapa dianggap telah terpenuhi",
+      "line": 230,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 368,
+      "id": "p230"
+    },
+    {
+      "text": "2 mengambil sesuatu barang",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "p231"
+    },
+    {
+      "text": "menimbang bahwa yang diamaksud dengan unsur mengambil adalah perbuatan menempatkan barang dibawah kekuasaan pelaku dan perbuatan ini dianggap selesai apabila barang sudah berpindah tempat sedangkan barang adalah segala sesuatu yang berwujud termasuk pula binatang seperti uang baju kalung dan sebagainya",
+      "line": 232,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 303,
+      "id": "p232"
+    },
+    {
+      "text": "menimbang di persidangan telah terungkap fakta bahwa pada hari jumat tanggal 15 september 2017 jam 22 00 wib bertempat di dusun butuh rt 01 06 desa pulutan kecamatan wonosari kabupaten gunungkidul dan hari sabtu tanggal 16 september 2017 sekitar jam 00 45 wib di dusun tawarsari rt 11 desa wonosari kecamatan wonosari kabupaten gunungkidul telah mengambil barang berupa 2 dua unit umpt dan 2 dua unit ubbp yang merupakan modul tower milik provider telepon seluler 3 pt mitra karsa utama dengan cara ketiga terdakwa mendatangi lokasi tower di dusun butuh rt 01 06 desa pulutan kecamatan wonosari kabupaten gunungkidul dengan menggunakan 1 satu unit spm yamaha vixion no b 3838 kmi dan 1 satu unit spm yamaha mio soul no z 6922 nt dan setelah sampai di lokasi tower kemudian terdakwa i arief rahman hakim siregar bin gusnar siregar 2 dahrul syahrido ritonga bin lindung ritonga masuk kedalam tower dengan cara melompati pagar sementara terdakwa 3 ramdani al dani bin asenih bertugas mengawasi situasi di dekat sepeda motor",
+      "line": 233,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1020,
+      "id": "p233"
+    },
+    {
+      "text": "setelah berada di dalam tower terdakwa 1 dan terdakwa 2 kemudian mengambil modul dengan cara membuka box bts dengan menggunakan kunci bts kemudian langsung membuka baut modul selanjutnya memotong kabel menggunakan tang dan selanjutnya mencabut modul dan memasukkannya kedalam tas ransel dan membawa pergi dari lokasi pertama kemudian terdakwa menuju lokasi kedua di dusun tawarsari rt 11 desa wonosari dan mengambil 2 modul dengan cara yang sama",
+      "line": 234,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 445,
+      "id": "p234"
+    },
+    {
+      "text": "menimbang oleh karena 2 dua unit umpt dan 2 dua unit ubbp adalah termasuk dalam pengertian barang dan 2 dua unit umpt dan 2 dua unit ubbp tersebut juga telah berpindah tempat yaitu dari tower provider 3 three yang berada di dusun butuh rt 01 06 desa pulutan kecamatan wonosari kabupaten gunungkidul dan dusun tawarsari rt 11 desa wonosari kecamatan wonosari kabupaten gunungkidul ke tempat kost para terdakwa di daerah condongcatur sleman yogyakarta maka unsur mengambil sesuatu barang telah terpenuhi",
+      "line": 235,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 501,
+      "id": "p235"
+    },
+    {
+      "text": "3 yang seluruhnya atau sebagiannya kepunyaan orang lain",
+      "line": 236,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "p236"
+    },
+    {
+      "text": "menimbang bahwa di persidangan telah terungkap fakta bahwa 2 dua unit umpt dan 2 dua unit ubbp yang diambil para terdakwa tersebut adalah adalah milik orang lain yakni milik pt mitra karsa utama provider telepon seluler 3 yang beralamat di jakarta dengan demikian unsur yang seluruhnya atau sebagiannya kepunyaan orang lain telah terpenuhi",
+      "line": 237,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 339,
+      "id": "p237"
+    },
+    {
+      "text": "4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 238,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "p238"
+    },
+    {
+      "text": "yang dimaksud dengan unsur melawan hukum adalah tidak adanya kewenangan tidak ada hak dan dapat juga diartikan tanpa ijin dari yang berhak",
+      "line": 239,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 138,
+      "id": "p239"
+    },
+    {
+      "text": "menimbang di persidangan juga telah terungkap fakta bahwa 2 dua unit umpt dan 2 dua unit ubbp yang diambil para terdakwa tersebut adalah untuk dijual dan uang hasil penjualannya akan dibagi tiga dan dipergunakan untuk kepentingan para terdakwa sendiri sementara para terdakwa tidak ada izin dari pemiliknya yaitu pt mitra karsa utama provider telepon seluler 3",
+      "line": 240,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 360,
+      "id": "p240"
+    },
+    {
+      "text": "menimbang dengan demikian unsur dengan maksud untuk dimiliki secara melawab hukum juga telah terpenuhi oleh perbuatan terdakwa",
+      "line": 241,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 126,
+      "id": "p241"
+    },
+    {
+      "text": "5 yang dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 242,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "p242"
+    },
+    {
+      "text": "menimbang bahwa dari fakta yang terungkap dipersidangan awalnya terdakwa i arief rahman hakim siregar bin gusnar siregar mengajak terdakwa ii dahrul syahrido ritonga bin lindung ritonga dan terdakwa iii ramdani al dani bin asenih untuk mengambil modul tower dan selanjutnya ketiga terdakwa menuju lokasi tower dengan menggunakan 2 unit sepeda motor dan mengambil modul dengan caraterdakwa i arief rahman hakim siregar bin gusnar siregar terdakwa ii dahrul syahrido ritonga bin lindung ritonga masuk kedalam tower dengan cara melompati pagar sementara terdakwa iii",
+      "line": 243,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 563,
+      "id": "p243"
+    },
+    {
+      "text": "ramdani al dani bin asenih bertugas mengawasi situasi di dekat sepeda motor setelah berada di dalam tower terdakwa i dan terdakwa ii kemudian mengambil modul dengan cara membuka box bts dengan menggunakan kunci bts kemudian langsung membuka baut modul selanjutnya memotong kabel menggunakan tang dan selanjutnya mencabut modul dan memasukkannya kedalam tas ransel dan membawa pergi dari lokasi pertama kemudian terdakwa menuju lokasi kedua di dusun tawarsari rt 11 desa wonosari dan mengambil 2 modul dengan cara yang sama",
+      "line": 244,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 522,
+      "id": "p244"
+    },
+    {
+      "text": "menimbang berdasarkan fakta ini terlihat adanya kerja sama yang erat antara para terdakwa dalam mengambil 2 dua unit umpt dan 2 dua unit ubbp tersebut",
+      "line": 245,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 150,
+      "id": "p245"
+    },
+    {
+      "text": "menimbang dengan demikian unsur yang dilakukan oleh dua orang bersama sama atau lebih telah terpenuhi",
+      "line": 246,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 101,
+      "id": "p246"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas para terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "c220"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal yaitu melanggar pasal 363 ayat 1 ke 4 kuhp dengan unsur unsur sebagai berikut",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 163,
+      "id": "c221"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c222"
+    },
+    {
+      "text": "2 mengambil sesuatu barang",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "c223"
+    },
+    {
+      "text": "3 yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 224,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "c224"
+    },
+    {
+      "text": "4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c225"
+    },
+    {
+      "text": "5 yang dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "c226"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya terhadap unsur unsur tersebut akan dipertimbangkan sebagai berikut",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 94,
+      "id": "c227"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke 4 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 221,
+        "start_column": 0,
+        "end_line": 246,
+        "end_column": 101
+      },
+      "passage_ids": [
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238",
+        "p239",
+        "p240",
+        "p241",
+        "p242",
+        "p243",
+        "p244",
+        "p245",
+        "p246"
+      ],
+      "context_ids": [
+        "c221",
+        "c222",
+        "c223",
+        "c224",
+        "c225",
+        "c226",
+        "c227"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "1 barang siapa",
+          "source_span": {
+            "start_line": 228,
+            "start_column": 0,
+            "end_line": 230,
+            "end_column": 368
+          },
+          "passage_ids": [
+            "p228",
+            "p229",
+            "p230"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "2 mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 231,
+            "start_column": 0,
+            "end_line": 235,
+            "end_column": 501
+          },
+          "passage_ids": [
+            "p231",
+            "p232",
+            "p233",
+            "p234",
+            "p235"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "3 yang seluruhnya atau sebagiannya kepunyaan orang lain",
+          "source_span": {
+            "start_line": 236,
+            "start_column": 0,
+            "end_line": 237,
+            "end_column": 339
+          },
+          "passage_ids": [
+            "p236",
+            "p237"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "4 dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 238,
+            "start_column": 0,
+            "end_line": 241,
+            "end_column": 126
+          },
+          "passage_ids": [
+            "p238",
+            "p239",
+            "p240",
+            "p241"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "5 yang dilakukan oleh dua orang bersama sama atau lebih",
+          "source_span": {
+            "start_line": 242,
+            "start_column": 0,
+            "end_line": 246,
+            "end_column": 101
+          },
+          "passage_ids": [
+            "p242",
+            "p243",
+            "p244",
+            "p245",
+            "p246"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 220,
+    "end_line": 246,
+    "source_span": {
+      "start_line": 220,
+      "start_column": 0,
+      "end_line": 246,
+      "end_column": 101
+    },
+    "notes": [
+      "Source wording retains diamaksud, melawab, caraterdakwa, and duplicated adalah adalah."
+    ]
+  }
+}

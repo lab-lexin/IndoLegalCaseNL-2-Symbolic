@@ -1,0 +1,433 @@
+{
+  "packet_id": "28bdf5f362fd7c9894e93f4a74fd55b5",
+  "case_id": "28bdf5f362fd7c9894e93f4a74fd55b5",
+  "case_label": "28bdf5f362fd7c9894e93f4a74fd55b5.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/28bdf5f362fd7c9894e93f4a74fd55b5.xml",
+    "sha256": "02480f1f4a7f2af49fc076684797987a5e28b6ad40fd8732d652be97c4665f95",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "1 unsur barang siapa",
+      "line": 193,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "p193"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah semua orang sebagai subjek hukum yang mampu bertanggung jawab atas perbuatannya",
+      "line": 194,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 136,
+      "id": "p194"
+    },
+    {
+      "text": "menimbang bahwa terdakwa jibran khoirummuna als jimbeng bin rahmat zainuri selama persidangan telah dapat menerangkan dengan jelas dan terang segala sesuatu yang berhubungan dengan dakwaan yang diajukan kepadanya dan dalam kenyataannnya terdakwa dalam keadaan sehat jasmani maupun rohani sehingga dapat dinyatakan bahwa terdakwa adalah subjek hukum sebagai pendukung hak dan kewajiban yang dapat mempertanggungjawabkan segala perbuatannya demikian pula identitas terdakwa sebagaimana dalam surat dakwaan tidak disangkal kebenarannya oleh terdakwa sendiri maupun oleh saksi saksi sehingga tidak terjadi kesalahan orang dengan demikian majelis hakim berpendapat unsur ini telah terpenuhi",
+      "line": 195,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 685,
+      "id": "p195"
+    },
+    {
+      "text": "unsur mengambil sesuatu barang yang seluruhnya 2 atau sebagian milik orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 196,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 129,
+      "id": "p196"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah setiap tindakan yang membuat sebagian harta kekayaan orang lain menjadi berada dalam penguasaannya tanpa bantuan atau tanpa seizin orang lain tersebut atau untuk memutuskan hubungan yang masih ada antara orang lain itu dengan bagian harta kekayaan yang dimaksud atau menurut r soesilo dalam kuhp yang dimaksud dengan mengambil adalah membuat barang berpindah dari tempatnya semula dengan maksud untuk dikuasainya",
+      "line": 197,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 466,
+      "id": "p197"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan kepunyaan orang lain sesuai dengan pendapat prof simons bahwa tidaklah perlu bahwa orang lain itu diketahui secara pasti melainkan cukup jika pelaku mengetahui bahwa benda benda yang diambilnya bukan kepunyaan pelaku",
+      "line": 198,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 253,
+      "id": "p198"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap di persidangan bahwa pada hari senin tanggal 29 oktober 2018 sekitar jam 03 00 wib terdakwa telah mengambil barang barang milik saksi sugiarto di rumah milik saksi sugiarto alamat di dk sidokerso rt 37 rw 16 ds troketon kec pedan kab klaten",
+      "line": 199,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 295,
+      "id": "p199"
+    },
+    {
+      "text": "menimbang bahwa sesuai keterangan terdakwa antara terdakwa dan kawan kawan terdakwa yaitu paulus dan septianto arifudin telah merencanakan perbuatan tersebut berangkat dari parkiran bima caf resto dipasar pedan menuju rumah sugiarto alamat di dk sidokerso rt 37 rw 16 ds troketon kec pedan kab klaten dengan mengendarai sepeda motor honda beat warna hitam honda beat warna hitam no pol ad 5729 afc milik saksi dinar mega wijayanti dan setelah sampai rumah saksi sugiarto bin alm darmo darus kemudian terdakwa bersama kawan kawannya berhasil masuk ke dalam rumah saksi sugiarto bin alm darmo darus dan mengambil barang barang yaitu uang tunai sejumlah rp 1 000 000 00 satu juta rupiah 3 tiga buah gelang emas jenis mrican silfi dengan berat masing masing gelang 5 1 gram 1 satu buah gelang emas putih jenis gaib krepyak btp dengan berat 7 5 gram 1 satu ring cincin emas jenis inb dengan berat 2 7 gram dan 1 satu buah gelang emas dengan berat 10 gram",
+      "line": 200,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 949,
+      "id": "p200"
+    },
+    {
+      "text": "menimbang bahwa pada tanggal 1 november 2018 sekira pukul 17 00 wib terdakwa bersama dengan paulus dan septianto arifudin dan harno membawa perhiasan perhiasan tersebut ke daerah boyolali dengan mengendarai mobil rental yang dikemudikan oleh saksi yoga pradana putra als tupong bin sutopo untuk kemudian dijual dengan bantuan saksi sugiyanto bin rejo sumarto",
+      "line": 201,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 358,
+      "id": "p201"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa yang telah mengambil barang barang dari tempat barang tersebut diletakkan oleh pemiliknya kemudian membawa pergi atau memindahkan dari tempat tersebut adalah bukti perbuatan mengambil sebagaimana dimaksud dalam pasal ini",
+      "line": 202,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 255,
+      "id": "p202"
+    },
+    {
+      "text": "menimbang bahwa barang barang yang diambil terdakwa tersebut diatas dalam kenyataannya adalah bukan milik dari terdakwa tetapi sebagian ataupun seluruhnya adalah milik dari saksi sugiarto dan saksi endang ariyani",
+      "line": 203,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 212,
+      "id": "p203"
+    },
+    {
+      "text": "menimbang bahwa terdakwa mengambil barang barang tersebut adalah dengan maksud untuk dimiliki dan kemudian terdakwa telah berhasil menjual dan mendapatkan uang sejumlah rph 500 000 00 tujuh juta liam ratus ribu rupiah",
+      "line": 204,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 217,
+      "id": "p204"
+    },
+    {
+      "text": "menimbang bahwa dari uang penjualan tersebut kemudian terdakwa mendapat bagian rp 2 000 000 00 dua juta rupiah paulus pamili als benjo mendapat bagian rp 2 000 000 00 dua juta rupiah dan septianto arifudin als udin als medeng mendapat bagian rp 2 000 000 00 dua juta rupiah untuk sopir rp 300 000 00 tiga ratus ribu rupiah dan rp 300 000 00 tiga ratus ribu rupiah untuk rental mobil selebihnya untuk kebutuhan terdakwa bersama dengan kawan kawannya",
+      "line": 205,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 448,
+      "id": "p205"
+    },
+    {
+      "text": "menimbang bahwa terdakwa sebelum mengambil barang barang tersebut telah mempunyai niat dan merencanakannya sedangkan sebelum atau saat mengambil barang barang tersebut terdakwa tidak ada ijin dari yang mempunyai barang barang tersebut dalam hal ini adalah saksi sugiarto dan saksi endang ariyani dan di persidangan terdakwa telah mengetahui bahwa perbuatannya tersebut adalah salah sehingga perbuatan terdakwa tersebut telah dilakukan dengan sengaja dan melawan hukum",
+      "line": 206,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 467,
+      "id": "p206"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan pertimbangan tersebut diatas majelis hakim berpendapat bahwa perbuatan terdakwa telah memenuhi unsur tindak pidana pencurian dan selanjutnya majelis hakim akan mempertimbangkan unsur pemberatannya sebagai berikut",
+      "line": 207,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 253,
+      "id": "p207"
+    },
+    {
+      "text": "unsur di waktu malam dalam sebuah rumah atau 3 pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 208,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 182,
+      "id": "p208"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap dipersidangan terdakwa jibran khoirummuna als jimbeng bin rahmat zainur i telah melakukan pencurian pada hari senin tanggal 29 oktober 2018 sekitar jam 03 00 wib di rumah milik saksi sugiarto alamat di dk sidokerso rt 37 rw 16 ds troketon kec pedan kabupaten klaten dimana dengan waktu pada tempat tersebut adalah waktu setelah matahari tenggelam dan juga sebelum matahari terbit sehingga masih termasuk waktu pada malam hari sedangkan keberadaan terdakwa di dalam rumah saksi sugiarto tersebut adalah tidak diketahui dan tidak dikehendaki oleh saksi sugiarto dan keluarganya sebagai orang yang berhak sehingga berdasarkan pertimbangan tersebut majelis hakim berpendapat bahwa unsur ini telah terpenuhi",
+      "line": 209,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 751,
+      "id": "p209"
+    },
+    {
+      "text": "dilakukan oleh dua orang atau lebih secara 4 bersekutu",
+      "line": 210,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "p210"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan terdakwa dan keadaan yang diperoleh selama persidangan ini berlangsung dikuatkan dengan keterangan saksi yoga pradana putra als tupong bin sutopo dan saksi sugiyanto bin rejo sumarto yang melihat terdakwa bersama sama dengan paulus pamili als benjo dan septianto arifudin als udin als medeng sewaktu menjual barang barang hasil curiannya tersebut sehingga majelis hakim berkeyakinan bahwa perbuatan terdakwa dilakukan secara bersama sama dengan dua orang atau lebih yaitu paulus pamili als benjo dan septianto arifudin als udin als medeng sehingga unsur ini telah terpenuhi",
+      "line": 211,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 605,
+      "id": "p211"
+    },
+    {
+      "text": "5 untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 212,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 213,
+      "id": "p212"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan faka fakta yang terungkap di persidangan bahwa dari pengakuan terdakwa dan barang bukti yang ditemukan dapat diambil keadaan bahwa perbuatan terdakwa melakukan pencurian tersebut dapat masuk ke dalam rumah dengan cara memanjat dan kemudian membuka atap mematahkan kayu reng dan menjebol plafon eternit sehingga dari hal tersebut majelis hakim bisa mengambil kesimpulan bahwa terdakwa bersama kawan kawannya untuk dapat sampai pada barang barang yang diambil dilakukan dengan cara merusak dan juga memanjat sehingga unsur ini telah terpenuhi",
+      "line": 213,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 568,
+      "id": "p213"
+    },
+    {
+      "text": "7 jika dia adalah suami istri yang terpisah meja dan ranjang atau terpisah harta kekayaan atau jika dia adalah keluarga sedarah atau semenda baik dalam garis lurus maupun garis menyamping derajat kedua",
+      "line": 214,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 201,
+      "id": "p214"
+    },
+    {
+      "text": "menimbang bahwa antara pelaku yaitu terdakwa dengan saksi korban yaitu saksi endang ariyani mempunyai hubungan kekerabatan yaitu antara terdakwa dengan saksi endang ariyani adalah bibi dan keponakan maka hubungan diantara keduanya ada hubungan keluarga sedarah garis menyamping derajat kedua sehingga unsur ini telah terpenuhi",
+      "line": 215,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 326,
+      "id": "p215"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa untuk menentukan seseorang terbukti bersalah melakukan tindak pidana haruslah terbukti semua unsur pasal yang didakwakan",
+      "line": 184,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 136,
+      "id": "c184"
+    },
+    {
+      "text": "menimbang bahwa terdakwa di ajukan ke persidangan oleh penuntut umum didakwa dengan dakwaan tunggal yaitu perbuatan terdakwa sebagaimana diatur dan diancam pidana dalam pasal 363 ayat 1 ke 3 ke 4 dan ke 5 jo pasal 367 ayat 2 yang mengandung unsur unsur sebagai berikut",
+      "line": 185,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 268,
+      "id": "c185"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 186,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c186"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang seluruhnya atau sebagian milik orang lain dengan maksud untuk di miliki secara melawan hukum",
+      "line": 187,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 124,
+      "id": "c187"
+    },
+    {
+      "text": "3 di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 188,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 176,
+      "id": "c188"
+    },
+    {
+      "text": "4 dilakukan oleh dua orang atau lebih secara bersekutu",
+      "line": 189,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "c189"
+    },
+    {
+      "text": "5 untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 190,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 213,
+      "id": "c190"
+    },
+    {
+      "text": "6 jika dia adalah suami istri yang terpisah meja dan ranjang atau terpisah harta kekayaan atau jika dia adalah keluarga sedarah atau semenda baik dalam garis lurus maupun garis menyamping derajat kedua",
+      "line": 191,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 201,
+      "id": "c191"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan unsur unsur tersebut sebagai berikut",
+      "line": 192,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 100,
+      "id": "c192"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-3, ke-4, dan ke-5 KUHP jo. Pasal 367 ayat (2) KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 185,
+        "start_column": 0,
+        "end_line": 215,
+        "end_column": 326
+      },
+      "passage_ids": [
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204",
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215"
+      ],
+      "context_ids": [
+        "c185",
+        "c186",
+        "c187",
+        "c188",
+        "c189",
+        "c190",
+        "c191",
+        "c192"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 193,
+            "start_column": 0,
+            "end_line": 195,
+            "end_column": 685
+          },
+          "passage_ids": [
+            "p193",
+            "p194",
+            "p195"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian milik orang lain dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 196,
+            "start_column": 0,
+            "end_line": 207,
+            "end_column": 253
+          },
+          "passage_ids": [
+            "p196",
+            "p197",
+            "p198",
+            "p199",
+            "p200",
+            "p201",
+            "p202",
+            "p203",
+            "p204",
+            "p205",
+            "p206",
+            "p207"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "3 unsur di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada di situ tidak diketahui atau tidak dikehendaki oleh yang berhak",
+          "source_span": {
+            "start_line": 208,
+            "start_column": 0,
+            "end_line": 209,
+            "end_column": 751
+          },
+          "passage_ids": [
+            "p208",
+            "p209"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "4 unsur dilakukan oleh dua orang atau lebih secara bersekutu",
+          "source_span": {
+            "start_line": 210,
+            "start_column": 0,
+            "end_line": 211,
+            "end_column": 605
+          },
+          "passage_ids": [
+            "p210",
+            "p211"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "5 unsur untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak, memotong atau memanjat, atau dengan memakai anak kunci palsu, perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 212,
+            "start_column": 0,
+            "end_line": 213,
+            "end_column": 568
+          },
+          "passage_ids": [
+            "p212",
+            "p213"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "7 jika dia adalah suami istri yang terpisah meja dan ranjang atau terpisah harta kekayaan atau jika dia adalah keluarga sedarah atau semenda baik dalam garis lurus maupun garis menyamping derajat kedua",
+          "source_span": {
+            "start_line": 214,
+            "start_column": 0,
+            "end_line": 215,
+            "end_column": 326
+          },
+          "passage_ids": [
+            "p214",
+            "p215"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 184,
+    "end_line": 215,
+    "source_span": {
+      "start_line": 184,
+      "start_column": 0,
+      "end_line": 215,
+      "end_column": 326
+    },
+    "notes": [
+      "The charge inventory enumerates six elements, but the final discussed element is numbered 7 after element 5; source numbering is retained.",
+      "The selected element-2 discussion records the sale total as 'rph 500 000 00' followed by 'tujuh juta liam ratus ribu rupiah'; source discrepancy is retained."
+    ]
+  }
+}

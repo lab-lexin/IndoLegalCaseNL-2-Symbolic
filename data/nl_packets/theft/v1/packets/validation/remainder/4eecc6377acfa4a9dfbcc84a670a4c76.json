@@ -1,0 +1,449 @@
+{
+  "packet_id": "4eecc6377acfa4a9dfbcc84a670a4c76",
+  "case_id": "4eecc6377acfa4a9dfbcc84a670a4c76",
+  "case_label": "4eecc6377acfa4a9dfbcc84a670a4c76.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/4eecc6377acfa4a9dfbcc84a670a4c76.xml",
+    "sha256": "94501c6ca8a075244527c2cb296b2c996265def0c9a71efe3a6c1feac75f2e18",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 173,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p173"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barangsiapa adalah setiap pelaku dader perbuatan pidana baik individu persoon maupun badan hukum recht persoon yang mampu mempertangungjawabkan perbuatannya yang dalam hukum pidana disebut sebagai subyek hukum",
+      "line": 174,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 252,
+      "id": "p174"
+    },
+    {
+      "text": "menimbang dalam perkara ini penuntut umum telah menghadapkan terdakwa sunarya alias yaim bin dayat ke persidangan dan setelah diteliti identitasnya bahwa identitas terdakwa telah sesuai dengan dakwaan penuntut umum sehingga tidak ada kesalahan dalam menghadapkan terdakwa oleh karena itu unsur barang siapa sudah terpenuhi menurut hukum",
+      "line": 175,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 336,
+      "id": "p175"
+    },
+    {
+      "text": "ad 2 mengambil sesuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain dengan maksud akan memiliki barang itu dengan melawan hak",
+      "line": 176,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 148,
+      "id": "p176"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah mengambil untuk dikuasainya maksudnya pencuri mengambil barang itu barang tersebut belum ada dalam kekuasaannya dan pengambilan itu sudah dapat dikatakan selesai apabila barang tersebut sudah pindah tempat",
+      "line": 177,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 259,
+      "id": "p177"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang adalah benda yang menurut memorie van toelichting mengenai pembentukan pasal 362 yang dimaksud dengan benda atau goed adalah benda berwujud yang menurut sifatnya dapat dipindahkan bergerak",
+      "line": 178,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 232,
+      "id": "p178"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan dengan sengaja atau dengan maksud untuk memiliki barang adalah pengambilan harus dengan sengaja dan bertujuan untuk dikuasai dan dimiliki sedangkan yang dimaksud dengan secara melawan hukum adalah berbuat sesuatu atau tidak berbuat sesuatu yang bertentangan dengan hak orang lain atau bertentangan dengan kewajiban hukum si pelaku atau bertentangan dengan kepatutan atau tata susila",
+      "line": 179,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 419,
+      "id": "p179"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap di dalam persidangan bahwa terdakwa sunarya alias yaim bin dayat bersama dengan saksi umar maulana alias komeng bin pardi terdakwa dalam berkas perkara terpisah pada hari sabtu tanggal 22 nopember 2014 kurang lebih pada pukul 00 30 wib bertempat di rumah saksi korban fasal elahi s pd m pfis dan isterinya yaitu saksi korban dinni hadiyani dengan alamat di jalan safir 9 nomor 171 perum baros rt 03 rw 11 kelurahan baros kecamatan baros kota sukabumi telah melakukan tindak pidana",
+      "line": 180,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 535,
+      "id": "p180"
+    },
+    {
+      "text": "menimbang bahwa kejadian tersebut berawal kurang lebih pada pukul 18 00 wib terlebih dahulu terdakwa mendatangi saksi umar alias komeng terdakwa dalam berkas perkara terpisah dirumahnya dikampung cibungur rt 04 rw 03 kelurahan sindang palay kecamatan cibeureum kota sukabumi kemudian setelah bertemu dengan saksi umar alias komeng terdakwa berkata meng hayang gawe meng pengen kerja melakukan perbuatan mengambil barang milik orang lain tanpa hak lalu dijawab oleh saksi umar alias komeng hayu tapi engke jam 10 maneh kadi you deui ayo tapi nanti kesini lagi pada pukul 22 00 wib selanjutnya setelah terdakwa dengan saksi umar alias komeng sepakat terdakwa pulang lagi kerumahnya untuk menunggu pukul 22 00 wib",
+      "line": 181,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 710,
+      "id": "p181"
+    },
+    {
+      "text": "menimbang bahwa kemudian dihari yang sama setelah sampai waktunya yaitu kurang lebih pada pukul 22 00 wib lalu terdakwa datang lagi kerumah saksi umar alias komeng selanjutnya terdakwa bersama dengan saksi umar alias komeng dengan berjalan kaki berangkat dengan tujuan mencari sasaran untuk melakukan kejahatan kemudian setelah beberapa lama terdakwa bersama dengan saksi umar alias komeng berjalan kaki mencari sasaran lalu kurang lebih pada pukul 00 30 wib sampai didaerah perumahan baros kelurahan baros kecamatan baros kota sukabumi terdakwa bersama dengan saksi umar alias komeng melihat ada salah 1 satu rumah yang sedang direnovasi dan terlihat disekitar rumah tersebut sepi tidak terlihat ada penghuninya yaitu milik saksi korban fasal elahi s pd m pfis dan saksi korban dinni hadiyani melihat hal tersebut lalu terdakwa disuruh oleh saksi umar alias komeng untuk memantau disekeliling rumah tersebut selanjutnya setelah terdakwa bersama dengan saksi umar alias komeng mengetahui disekitar rumah tersebut dalam keadaan sepi lalu tanpa berpikir panjang lagi saksi umar alias komeng langsung masuk kedalam rumah tersebut sedangkan tugas terdakwa menunggu tidak jauh dari rumah tersebut untuk mengawasi situasi disekitar rumah jangan sampai ada orang lain yang melihat perbuatan terdakwa bersama dengan saksi umar alias komeng selanjutnya tidak berapa lama kemudian saksi umar alias komeng terlihat oleh terdakwa keluar dari rumah tersebut dengan membawa 1 satu buah tas menghampiri terdakwa",
+      "line": 182,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1496,
+      "id": "p182"
+    },
+    {
+      "text": "menimbang bahwa setelahnya terdakwa bersama dengan saksi umar alias komeng berhasil mengambil 1 satu satu buah tas tanpa seijin pemiliknya yaitu saksi saksi korban fasal elahi s pd m pfis dan saksi korban dinni hadiyani selanjutnya terdakwa bersama dengan saksi umar langsung meninggalkan rumah tersebut dengan berjalan kaki untuk mencari tempat yang aman karena akan membuka isi tas yang berhasil mereka ambil tersebut kemudian setelah berjarak kurang lebih 100 meter dari rumah saksi korban fasal elahi s pd m pfis yang telah diambil tas nya tersebut lalu terdakwa bersama dengan saksi umar alias komeng membuka tas milik saksi fasal elahi s pd m pfis tersebut dan setelah dibuka didalam tas tersebut berisi",
+      "line": 183,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 709,
+      "id": "p183"
+    },
+    {
+      "text": "1 satu unit handphone merk samsung duos type gt _unk_ warna abu 1 satu unit handphone merk samsung galaxi warna putih 1 satu buah tas 1 satu buah kartu atm bank bni syariah atas nama dinni hadi andy 1 satu buah kartu atm bank panin atas nama dinni hadiyani 1 satu buah kartu atm bank bri atas nama dinni hadiyani 1 satu buah kartu atm bni atas nama dinni hadiyani 1 satu buah kartu e ktp atas nama dinni hadiyani 1 satu buah askes atas nama dinni hadiyani 1 satu buah sim golongan c atas nama dinni hadiyani 1 satu buah dompet yang berisi uang tunai kurang lebih rp 500 000 lima ratus ribu rupiah dan 1 satu buah kartu anggota pgri atas nama dinny hadiyani s pd kemudian terdakwa bersama dengan saksi umar alias komeng membuka 1 satu per 1 satu dari beberapa kartu atm tersebut dan setelah membuka 1 satu per 1 satu kartu atm nya kemudian ditemukan ada 1 satu kartu atm bank bni syariah yang ada tempelan kertas dengan tulisan beberapa angka setelah itu terdakwa langsung mengajak saksi umar alias komeng pergi dengan naik angkot dengan tujuan ke tempat atm bni syariah yang berada di jalan otista kota sukabumi dengan maksud menarik uang dengan kartu atm bni syariah yang terdapat tempelan kertas dengan tulisan beberapa jumlah angka",
+      "line": 184,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1234,
+      "id": "p184"
+    },
+    {
+      "text": "menimbang bahwa kemudian sesampainya ditempat mesin atm bni syariah di jalan otista kota sukabumi lalu terdakwa bersama dengan saksi umar alias komeng masuk ketempat atm tersebut dan berhasil menarik uang dengan kartu atm bni syariah milik saksi korban dinni hadiyani tersebut sebesar rp 5 700 000 lima juta tujuh ratus ribu rupiah selanjutnya setelah terdakwa bersama dengan saksi umar alias komeng berhasil mendapatkan uang dengan cara menarik dari mesin atm bni syariah sebesar rp 5 700 000 lima juta tujuh ratus ribu rupiah kemudian terdakwa dan saksi umar alias komeng langsung pulang menuju rumah terdakwa tetapi sebelum sampai dirumah terdakwa tas berikut beberapa kartu atm nya dibuang",
+      "line": 185,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 693,
+      "id": "p185"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya setelah sampai dirumah terdakwa lalu terdakwa bersama dengan saksi umar alias komeng membagikan uang sebesar sebesar rp 5 700 000 lima juta tujuh ratus ribu rupiah tersebut masing masing terdakwa mendapatkan sebesar rp 2 500 000 dua juta lima ratus ribu rupiah dan saksi umar alias komeng mendapatkan sebesar rp 2 500 000 dua juta lima ratus ribu rupiah berikut 1 satu buah hand phone yang tidak tahu mereknya apa sedangkan sisanya sebesar rp 700 000 tujuh ratus ribu rupiah digunakan oleh terdakwa bersama dengan saksi umar alias komeng untuk membeli makanan rokok dan ongkos angkot kemudian uang bagian berjumlah sebesar rp 2 500 000 dua juta lima ratus ribu rupiah tersebut oleh terdakwa dipergunakan oleh terdakwa sebesar rp 1 400 000 satu juta empat ratus ribu rupiah untuk membayar rumah kontrakan selama 2 dua bulan sisanya rp 1 100 000 satu juta seratus ribu rupiah telah habis dipergunakan oleh terdakwa untuk kebutuhan sehari hari namun tidak berapa lama kemudian terdakwa bersama dengan saksi umar maulana alias komeng bin pardi terdakwa dalam berkas perkara terpisah berhasil ditangkap untuk diproses lebih lanjut",
+      "line": 186,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1153,
+      "id": "p186"
+    },
+    {
+      "text": "menimbang bahwa akibat perbuatan yang dilakukan oleh terdakwa dan saksi umar maulana alias komeng bin pardi terdakwa dalam berkas perkara terpisah saksi korban fasal elahi s pd m pfis bin sapari ririn dan istrinya yaitu saksi korban dinni hadiyani mengalami kerugian kurang lebih rp 13 200 000 tiga belas juta dua ratus ribu rupiah",
+      "line": 187,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 331,
+      "id": "p187"
+    },
+    {
+      "text": "menimbang bahwa terdakwa sebelumnya sudah 2 dua kali melakukan tindak pidana dan sudah divonis penjara",
+      "line": 188,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 102,
+      "id": "p188"
+    },
+    {
+      "text": "menimbang bahwa sesuai dengan fakta hukum tersebut di atas majelis hakim berpendapat bahwa unsur mengambil sesuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain dengan maksud akan memiliki barang itu dengan melawan hak sudah terpenuhi menurut hukum",
+      "line": 189,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 270,
+      "id": "p189"
+    },
+    {
+      "text": "ad 3 diwaktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh orang yang berhak",
+      "line": 190,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 184,
+      "id": "p190"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap di dalam persidangan bahwa dalam mengambil barang milik saksi korban fasal elahi s pd m pfis dan isterinya yaitu saksi korban dinni hadiyani bertempat di rumah saksi korban fasal elahi s pd m pfis dan dengan alamat di jalan safir 9 nomor 171 perum baros rt 03 rw 11 kelurahan baros kecamatan baros kota sukabumi dilakukan pada hari sabtu tanggal 22 nopember 2014 kurang lebih pada pukul 00 30 wib",
+      "line": 191,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 451,
+      "id": "p191"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum tersebut maka majelis hakim berpendapat bahwa unsur diwaktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh orang yang berhak sudah terpenuhi menurut hukum",
+      "line": 192,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 301,
+      "id": "p192"
+    },
+    {
+      "text": "ad 4 dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 193,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 53,
+      "id": "p193"
+    },
+    {
+      "text": "menimbang bahwa agar unsur ini terpenuhi maka para pelaku harus bertindak sebagai pembuat yang dapat dilihat dari sifat perbuatannya dan dari maksud pelaku",
+      "line": 194,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 155,
+      "id": "p194"
+    },
+    {
+      "text": "menimbang bahwa sifat perbuatannya dapat tercermin dari keinginan pelaku tersebut yang ingin turut serta melakukan sesuatu perbuatan sedangkan maksud dari pelaku dapat tercermin dari diri pelaku yang ingin turut serta melakukan perbuatan yang memang bermaksud untuk turut serta melakukannya atas kemauannya sendiri",
+      "line": 195,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 314,
+      "id": "p195"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap di dalam persidangan bahwa dalam mengambil barang milik saksi korban fasal elahi s pd m pfis dan isterinya yaitu saksi korban dinni hadiyani bertempat di rumah saksi korban fasal elahi s pd m pfis dan dengan alamat di jalan safir 9 nomor 171 perum baros rt 03 rw 11 kelurahan baros kecamatan baros kota sukabumi dilakukan pada hari sabtu tanggal 22 nopember 2014 dilakukan dengancara dihari yang sama setelah sampai waktunya yaitu kurang lebih pada pukul 22 00 wib lalu terdakwa datang lagi kerumah saksi umar alias komeng selanjutnya terdakwa bersama dengan saksi umar alias komeng dengan berjalan kaki berangkat dengan tujuan mencari sasaran untuk melakukan kejahatan kemudian setelah beberapa lama terdakwa bersama dengan saksi umar alias komeng berjalan kaki mencari sasaran lalu kurang lebih pada pukul 00 30 wib sampai didaerah perumahan baros kelurahan baros kecamatan baros kota sukabumi terdakwa bersama dengan saksi umar alias komeng melihat ada salah 1 satu rumah yang sedang direnovasi dan terlihat disekitar rumah tersebut sepi tidak terlihat ada penghuninya yaitu milik saksi korban fasal elahi s pd m pfis dan saksi korban dinni hadiyani melihat hal tersebut lalu terdakwa disuruh oleh saksi umar alias komeng untuk memantau disekeliling rumah tersebut selanjutnya setelah terdakwa bersama dengan saksi umar alias komeng mengetahui disekitar rumah tersebut dalam keadaan sepi lalu tanpa berpikir panjang lagi saksi umar alias komeng langsung masuk kedalam rumah tersebut sedangkan tugas terdakwa menunggu tidak jauh dari rumah tersebut untuk mengawasi situasi disekitar rumah jangan sampai ada orang lain yang melihat perbuatan terdakwa bersama dengan saksi umar alias komeng selanjutnya tidak berapa lama kemudian saksi umar alias komeng terlihat oleh terdakwa keluar dari rumah tersebut dengan membawa 1 satu buah tas menghampiri terdakwa",
+      "line": 196,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1910,
+      "id": "p196"
+    },
+    {
+      "text": "menimbang bahwa setelahnya terdakwa bersama dengan saksi umar alias komeng berhasil mengambil 1 satu satu buah tas tanpa seijin pemiliknya yaitu saksi saksi korban fasal elahi s pd m pfis dan saksi korban dinni hadiyani selanjutnya terdakwa bersama dengan saksi umar langsung meninggalkan rumah tersebut dengan berjalan kaki untuk mencari tempat yang aman karena akan membuka isi tas yang berhasil mereka ambil tersebut kemudian setelah berjarak kurang lebih 100 meter dari rumah saksi korban fasal elahi s pd m pfis yang telah diambil tas nya tersebut lalu terdakwa bersama dengan saksi umar alias komeng membuka tas milik saksi fasal elahi s pd m pfis tersebut dan setelah dibuka didalam tas tersebut berisi",
+      "line": 197,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 709,
+      "id": "p197"
+    },
+    {
+      "text": "1 satu unit handphone merk samsung duos type gt _unk_ warna abu 1 satu unit handphone merk samsung galaxi warna putih 1 satu buah tas 1 satu buah kartu atm bank bni syariah atas nama dinni hadi andy 1 satu buah kartu atm bank panin atas nama dinni hadiyani 1 satu buah kartu atm bank bri atas nama dinni hadiyani 1 satu buah kartu atm bni atas nama dinni hadiyani 1 satu buah kartu e ktp atas nama dinni hadiyani 1 satu buah askes atas nama dinni hadiyani 1 satu buah sim golongan c atas nama dinni hadiyani 1 satu buah dompet yang berisi uang tunai kurang lebih rp 500 000 lima ratus ribu rupiah dan 1 satu buah kartu anggota pgri atas nama dinny hadiyani s pd kemudian terdakwa bersama dengan saksi umar alias komeng membuka 1 satu per 1 satu dari beberapa kartu atm tersebut dan setelah membuka 1 satu per 1 satu kartu atm nya kemudian ditemukan ada 1 satu kartu atm bank bni syariah yang ada tempelan kertas dengan tulisan beberapa angka setelah itu terdakwa langsung mengajak saksi umar alias komeng pergi dengan naik angkot dengan tujuan ke tempat atm bni syariah yang berada di jalan otista kota sukabumi dengan maksud menarik uang dengan kartu atm bni syariah yang terdapat tempelan kertas dengan tulisan beberapa jumlah angka",
+      "line": 198,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1234,
+      "id": "p198"
+    },
+    {
+      "text": "menimbang bahwa kemudian sesampainya ditempat mesin atm bni syariah di jalan otista kota sukabumi lalu terdakwa bersama dengan saksi umar alias komeng masuk ketempat atm tersebut dan berhasil menarik uang dengan kartu atm bni syariah milik saksi korban dinni hadiyani tersebut sebesar rp 5 700 000 lima juta tujuh ratus ribu rupiah selanjutnya setelah terdakwa bersama dengan saksi umar alias komeng berhasil mendapatkan uang dengan cara menarik dari mesin atm bni syariah sebesar rp 5 700 000 lima juta tujuh ratus ribu rupiah kemudian terdakwa dan saksi umar alias komeng langsung pulang menuju rumah terdakwa tetapi sebelum sampai dirumah terdakwa tas berikut beberapa kartu atm nya dibuang",
+      "line": 199,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 693,
+      "id": "p199"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya setelah sampai dirumah terdakwa lalu terdakwa bersama dengan saksi umar alias komeng membagikan uang sebesar sebesar rp 5 700 000 lima juta tujuh ratus ribu rupiah tersebut masing masing terdakwa mendapatkan sebesar rp 2 500 000 dua juta lima ratus ribu rupiah dan saksi umar alias komeng mendapatkan sebesar rp 2 500 000 dua juta lima ratus ribu rupiah berikut 1 satu buah hand phone yang tidak tahu mereknya apa sedangkan sisanya sebesar rp 700 000 tujuh ratus ribu rupiah digunakan oleh terdakwa bersama dengan saksi umar alias komeng untuk membeli makanan rokok dan ongkos angkot kemudian uang bagian berjumlah sebesar rp 2 500 000 dua juta lima ratus ribu rupiah tersebut oleh terdakwa dipergunakan oleh terdakwa sebesar rp 1 400 000 satu juta empat ratus ribu rupiah untuk membayar rumah kontrakan selama 2 dua bulan sisanya rp 1 100 000 satu juta seratus ribu rupiah telah habis dipergunakan oleh terdakwa untuk kebutuhan sehari hari namun tidak berapa lama kemudian terdakwa bersama dengan saksi umar maulana alias komeng bin pardi terdakwa dalam berkas perkara terpisah berhasil ditangkap untuk diproses lebih lanjut",
+      "line": 200,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1153,
+      "id": "p200"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum tersebut maka majelis hakim berpendapat bahwa perbuatan pencurian itu dilakukan oleh dua orang secara bersama sama yaitu terdakwa sunarya alias yaim bin dayat dan saksi umar maulana alias komeng bin pardi terdakwa dalam berkas perkara terpisah dengan demikian unsur dilakukan oleh dua orang bersama sama atau lebih sudah terpenuhi menurut hukum",
+      "line": 201,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 384,
+      "id": "p201"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 166,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 186,
+      "id": "c166"
+    },
+    {
+      "text": "menimbang bahwa untuk menyatakan seseorang telah melakukan suatu tindak pidana maka perbuatan orang tersebut haruslah memenuhi seluruh unsur unsur dari tindak pidana yang didakwakan kepadanya",
+      "line": 167,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "c167"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan berbentuk tunggal yaitu melanggar pasal 363 ayat 1 ke 3 dan ke 4 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 168,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 185,
+      "id": "c168"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 169,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c169"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain dengan maksud akan memiliki barang itu dengan melawan hak",
+      "line": 170,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 145,
+      "id": "c170"
+    },
+    {
+      "text": "3 diwaktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh orang yang berhak",
+      "line": 171,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 181,
+      "id": "c171"
+    },
+    {
+      "text": "4 dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 172,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 50,
+      "id": "c172"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke 3 dan ke 4 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 168,
+        "start_column": 0,
+        "end_line": 201,
+        "end_column": 384
+      },
+      "passage_ids": [
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201"
+      ],
+      "context_ids": [
+        "c168",
+        "c169",
+        "c170",
+        "c171",
+        "c172"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barang siapa",
+          "source_span": {
+            "start_line": 173,
+            "start_column": 0,
+            "end_line": 175,
+            "end_column": 336
+          },
+          "passage_ids": [
+            "p173",
+            "p174",
+            "p175"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil sesuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain dengan maksud akan memiliki barang itu dengan melawan hak",
+          "source_span": {
+            "start_line": 176,
+            "start_column": 0,
+            "end_line": 189,
+            "end_column": 270
+          },
+          "passage_ids": [
+            "p176",
+            "p177",
+            "p178",
+            "p179",
+            "p180",
+            "p181",
+            "p182",
+            "p183",
+            "p184",
+            "p185",
+            "p186",
+            "p187",
+            "p188",
+            "p189"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 diwaktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh orang yang berhak",
+          "source_span": {
+            "start_line": 190,
+            "start_column": 0,
+            "end_line": 192,
+            "end_column": 301
+          },
+          "passage_ids": [
+            "p190",
+            "p191",
+            "p192"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 dilakukan oleh dua orang bersama sama atau lebih",
+          "source_span": {
+            "start_line": 193,
+            "start_column": 0,
+            "end_line": 201,
+            "end_column": 384
+          },
+          "passage_ids": [
+            "p193",
+            "p194",
+            "p195",
+            "p196",
+            "p197",
+            "p198",
+            "p199",
+            "p200",
+            "p201"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 166,
+    "end_line": 201,
+    "source_span": {
+      "start_line": 166,
+      "start_column": 0,
+      "end_line": 201,
+      "end_column": 384
+    },
+    "notes": [
+      "Factual accounts differ on the stolen phone inventory; the selected source text is retained without normalization."
+    ]
+  }
+}

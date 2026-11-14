@@ -1,0 +1,261 @@
+{
+  "packet_id": "2ae5546184e660b1ff80fa8ac18d7f6a",
+  "case_id": "2ae5546184e660b1ff80fa8ac18d7f6a",
+  "case_label": "2ae5546184e660b1ff80fa8ac18d7f6a.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/2ae5546184e660b1ff80fa8ac18d7f6a.xml",
+    "sha256": "9d585423601f6d14f2aad0195551d3e267627aae979a9d4c2a38a441f3784f39",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa untuk menyatakan seseorang telah melakukan suatu tindak pidana maka perbuatan orang tersebut haruslah memenuhi seluruh unsur unsur dari tindak pidana yang didakwakan kepadanya",
+      "line": 126,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "p126"
+    },
+    {
+      "text": "ad 1 barang siapa",
+      "line": 128,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p128"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barang siapa yaitu siapa saja selaku subyek hukum pemangku hak dan kewajiban yang dapat mempertanggung jawabkan perbuatannya",
+      "line": 129,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 167,
+      "id": "p129"
+    },
+    {
+      "text": "menimbang bahwa dipersidangan telah dihadapkan oleh jaksa penuntut umum orang yang bernama abdil furqon bin abdul arif dan wasil bin adrei sebagai terdakwa sebagaimana identitas dalam surat dakwaan jaksa penuntut umum tersebut dalam kondisi sehat jasmani dan rohaninya sehingga dapat mempertanggung jawabkan segala perbuatannya sehingga menurut majelis tidak terjadi error in persona dalam perkara ini maka dengan demikian terhadap unsur ad 1 sebagaimana tersebut diatas majelis hakim berkesimpulan bahwa unsur barang siapa secara sah dan meyakinkan telah terbukt i",
+      "line": 130,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 565,
+      "id": "p130"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang yang sama sekali atau sebagian kepunyaan orang lain dengan maksud untuk memiliki barang itu dengan melawan hukum yang dilakukan oleh 2 dua orang atau lebih bersama sama",
+      "line": 131,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 196,
+      "id": "p131"
+    },
+    {
+      "text": "menimbang bahwa sesuai fakta fakta dipersidangan terungkap bahwa benar pada hari senin tanggal 21 maret 2016 sekitar pukul 09 30 wib di jl mandilaras 76 kelurahan barurambat kota kecamatan kota kabupaten pamekasan saksi eko susilo dan saksi mustofa telah melakukan penangkapan terhadap terdakwa wasil bin adrei dan terhadap terdakwa abdil furqon bin abdul arif saksi eko susilo dan mustofa telah melakukan penangkapan pada hari itu juga sekitar pukul 21 30 wib dirumahnya yaitu di dusun pesisir desa prenduan kecamatan pragaan kabupaten sumenep karena kasus pencurian mobil yang dilakukan oleh para terdakwa tersebut pada hari minggu tanggal 06 maret 2016 di rumah saksi dr h iri agus subaidi mm msi",
+      "line": 132,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 699,
+      "id": "p132"
+    },
+    {
+      "text": "menimbang bahwa terdakwa abdil furqon bin abdul arif sebelumnya memang sudah mempunyai niat untuk melakukan pencurian mobil tersebut dan mengajak terdakwa wasil bin adrei karena waktu itu terdakwa wasil bin adrei bekerja di rumah saksi dr h iri agus subaidi sebagai tukang cat",
+      "line": 133,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 276,
+      "id": "p133"
+    },
+    {
+      "text": "menimbang bahwa atas kejadian pencurian yang dilakukan oleh para terdakwa tersebut saksi dr h iri agus subaidi mengalami kerugian sebesar kurang lebih rp 3 000 000 tiga juta rupiah",
+      "line": 134,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 180,
+      "id": "p134"
+    },
+    {
+      "text": "menimbang bahwa tujuan para terdakwa melakukan perbuatan tersebut yaitu untuk dijual dan uangnya untuk bayar hutang sehingga unsur kedua ini secara sah dan meyakinkan telah terbukti",
+      "line": 135,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 181,
+      "id": "p135"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa sampailah kini majelis hakim akan mempertimbangkan serta mengkonstantir fakta fakta hukum yang terungkap dipersidangan setelah dilakukannya penilaian atas alat alat bukti yang sah berupa keterangan saksi saksi petunjuk dan keterangan para terdakwa dengan menghubungkannya satu sama lain yang saling berkaitan saling berkesesuaian dihubungkan dengan dakwaan jaksa penuntut umum",
+      "line": 116,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 392,
+      "id": "c116"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa diajukan di persidangan oleh penuntut umum dengan dakwaan alternatif yaitu sebagai berikut",
+      "line": 117,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 120,
+      "id": "c117"
+    },
+    {
+      "text": "kesatu melanggar pasal 363 ayat 1 ke",
+      "line": 118,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 36,
+      "id": "c118"
+    },
+    {
+      "text": "4 kuhp atau",
+      "line": 119,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 11,
+      "id": "c119"
+    },
+    {
+      "text": "kedua melanggar pasal 362 kuhp",
+      "line": 120,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 30,
+      "id": "c120"
+    },
+    {
+      "text": "menimbang bahwa oleh karena dakwaan penuntut umum disusun secara alternatif maka berdasarkan fakta hukum yang terungkap di persidangan majelis hakim akan memilik salah satu dari dakwaan tersebut untuk selanjutnya mempertimbangkan dan membuktikan unsur unsur dari dakwaannya tersebut",
+      "line": 121,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 282,
+      "id": "c121"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap di persidangan majelis hakim berpendapat akan mempertimbangkan dakwaan kesatu yaitu melanggar pasal 363 ayat 1 ke 4 kuhp yang unsur unsurnya sebagai berikut",
+      "line": 122,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 211,
+      "id": "c122"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 123,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c123"
+    },
+    {
+      "text": "2 mengambil barang yang sama sekali atau sebagian kepunyaan orang lain dengan maksud untuk memiliki barang itu dengan melawan hukum yang dilakukan oleh 2 dua orang atau lebih bersama sama",
+      "line": 124,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 187,
+      "id": "c124"
+    },
+    {
+      "text": "menimbang bahwa oleh karena terdakwa didakwa oleh penuntut umum melanggar pasal yang telah disebutkan di atas maka berdasarkan fakta hukum yang terungkap di persidangan majelis hakim akan mempertimbangkan apakah dengan fakta hukum tersebut perbuatan terdakwa dapat memenuhi semua unsur dari tindak pidana yang didakwakan kepadanya",
+      "line": 125,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 330,
+      "id": "c125"
+    },
+    {
+      "text": "menimbang bahwa terlebih dahulu majelis hakim akan mempertimbangkan unsur ke 1 satu yaitu barang siapa",
+      "line": 127,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 102,
+      "id": "c127"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 363 ayat 1 ke 4 kuhp"
+      ],
+      "charge": "dakwaan kesatu",
+      "source_span": {
+        "start_line": 117,
+        "start_column": 0,
+        "end_line": 135,
+        "end_column": 181
+      },
+      "passage_ids": [
+        "p126",
+        "p128",
+        "p129",
+        "p130",
+        "p131",
+        "p132",
+        "p133",
+        "p134",
+        "p135"
+      ],
+      "context_ids": [
+        "c117",
+        "c118",
+        "c119",
+        "c120",
+        "c121",
+        "c122",
+        "c123",
+        "c124",
+        "c125",
+        "c127"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 barang siapa",
+          "source_span": {
+            "start_line": 128,
+            "start_column": 0,
+            "end_line": 130,
+            "end_column": 565
+          },
+          "passage_ids": [
+            "p128",
+            "p129",
+            "p130"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 unsur mengambil barang yang sama sekali atau sebagian kepunyaan orang lain dengan maksud untuk memiliki barang itu dengan melawan hukum yang dilakukan oleh 2 dua orang atau lebih bersama sama",
+          "source_span": {
+            "start_line": 131,
+            "start_column": 0,
+            "end_line": 135,
+            "end_column": 181
+          },
+          "passage_ids": [
+            "p131",
+            "p132",
+            "p133",
+            "p134",
+            "p135"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 116,
+    "end_line": 135,
+    "source_span": {
+      "start_line": 116,
+      "start_column": 0,
+      "end_line": 135,
+      "end_column": 181
+    },
+    "notes": [
+      "The court examines only the primary alternative, Pasal 363 ayat 1 ke-4 KUHP; the listed secondary Pasal 362 is not analyzed. The selected element 2 states Rp 3,000,000 loss, while other portions of the judgment state different amounts. The following whole-charge conclusion begins at line 136 and is excluded."
+    ]
+  }
+}

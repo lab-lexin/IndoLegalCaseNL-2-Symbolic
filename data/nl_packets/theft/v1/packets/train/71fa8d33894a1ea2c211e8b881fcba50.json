@@ -1,0 +1,459 @@
+{
+  "packet_id": "71fa8d33894a1ea2c211e8b881fcba50",
+  "case_id": "71fa8d33894a1ea2c211e8b881fcba50",
+  "case_label": "71fa8d33894a1ea2c211e8b881fcba50.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/71fa8d33894a1ea2c211e8b881fcba50.xml",
+    "sha256": "b6636e944642459328853eb65ba8f6b45f8e42288d8f607f3118ff643dbd0f75",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 150,
+      "section": "pertimbangan_hukum",
+      "column_start": 93,
+      "column_end": 110,
+      "id": "p150"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barangsiapa menurut hukum pidana ialah setiap orang atau siapa saja sebagai subyek hukum yang melakukan suatu tindak pidana tidak terkecuali termasuk diri terdakwa yang dapat dituntut dan dimintai pertanggungjawaban dalam segala tindakannya",
+      "line": 151,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 283,
+      "id": "p151"
+    },
+    {
+      "text": "bahwa dipersidangan telah diajukan seorang terdakwa yang telah mengaku sehat jasmani dan rohani bernama drs hadi sianto batong bin daeng batong dimana dipersidangan ia membenarkan identitas dirinya sebagaimana tertera dalam surat dakwaan dan ia mampu menjawab seluruh pertanyaan hakim penuntut umum dengan baik dan lancar dapat mengingat serta menerangkan yang benar sesuai dengan perbuatan yang terdakwa telah lakukan maka hal tersebut menunjukkan bahwa terdakwa saat melakukan perbuatan maupun saat memberikan keterangan di muka persidangan adalah berada dalam kondisi sehat jasmani dan rohani serta tidak ditemukan adanya unsur pembenar dan atau unsur pemaaf sehingga kepada terdakwa dipandang mampu bertanggungjawab atas seluruh perbuatan pidana yang telah dilakukannya menurut hukum serta tidak terdapat adanya pengecualian sebagaimana yang dimaksud dalam pasal 44 kuhp",
+      "line": 152,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 874,
+      "id": "p152"
+    },
+    {
+      "text": "demikian juga saksi saksi membenarkan bahwa yang dihadapkan sebagai terdakwa dalam perkara ini adalah drs hadi sianto batong bin daeng batong sehingga tidak terjadi error in persona kekeliruan terhadap orang yang diajukan dipersidangan dalam perkara ini",
+      "line": 153,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 253,
+      "id": "p153"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis berpendapat bahwa unsur barangsiapa ini telah terpenuhi menurut hukum",
+      "line": 154,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 109,
+      "id": "p154_1"
+    },
+    {
+      "text": "ad 2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 154,
+      "section": "pertimbangan_hukum",
+      "column_start": 110,
+      "column_end": 190,
+      "id": "p154_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil yaitu memindahkan barang dari tempatnya semula ke tempat lain sehingga pemilik sulit menguasai dan sesuatu barang adalah segala sesuatu berwujud yang mempunyai nilai ekonomis",
+      "line": 155,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 221,
+      "id": "p155"
+    },
+    {
+      "text": "menimbang bahwa menurut arrest hoge raad tanggal 12 november 1894 w 6578 dan tanggal 4 maret 1935 n j",
+      "line": 156,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 101,
+      "id": "p156"
+    },
+    {
+      "text": "1935 681 w 12932 disebutkan bahwa perbuatan mengambil itu telah selesai apabila benda tersebut telahberada di tangan si pelaku walaupun seandainya benar bahwa ia kemudian telah melepaskan kembali benda itu karena ketahuan orang lain",
+      "line": 157,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 232,
+      "id": "p157"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang sesuatu adalah barang bergerak atau tidak bergerak yang mempunyai nilai ekonomis dan berharga bagi pemiliknya seluruhnya atau sebagian kepunyaan orang lain maksudnya adalah bahwa barang tersebut adalah mutlak milik orang lain tanpa ada hak kepemilikan oleh pelaku kejahatan terhadap barang itu",
+      "line": 158,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 337,
+      "id": "p158"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan yang seluruhnya atau sebagian kepunyaan orang lain yaitu pemiliknya seluruh atau sebagian bukan pelaku atau terdakwa dan kepemilikan dapat menurut hukum adat maupun hukum perdata",
+      "line": 159,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 215,
+      "id": "p159"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan dari keterangan saksi saksi dan keterangan terdakwa dihubungkan dengan barang bukti diperoleh fakta fakta hukum yaitu sebagai berikut",
+      "line": 160,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 202,
+      "id": "p160"
+    },
+    {
+      "text": "bahwa terdakwa pada hari senin tanggal 05 november 2018 sekitar pukul 07 30 wib di kantor kecamatan bayongbong kabupaten garut mengambil barang berupa 1 satu buah laptop merk lenovo warna hitam 1 satu buah hanphone merk evercross warna biru silver beserta 1 satu bundel skripsi beberapa lembar sppt rekening gaji bank bjb dan kesemuanya barang tersebut milik saksi korban mulyana munandar bin oyo yang disimpan di kursi pegawai tempat saksi korban bekerja serta untuk 1 satu buah hanphone android merk asus warna putih yang tersimpan di meja kerja milik saksi korban daim bin tarman",
+      "line": 161,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 582,
+      "id": "p161"
+    },
+    {
+      "text": "bahwa terdakwa mengambil barang tersebut tanpa seizin atau tanpa sepengetahuan dari pemiliknya yaitu saksi korban mulyana munandar bin oyo dan saksi korban daim bin tarman",
+      "line": 162,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 171,
+      "id": "p162"
+    },
+    {
+      "text": "bahwa cara terdakwa mengambil barang tersebut awalnya terdakwa menunggu pegawai kecamatan bayongbong melaksanakan apel pagi kemudian saat apel pagi sedang dilaksanakan pada hari senin tanggal 05 november 2018 sekitar pukul 07 30 wib terdakwa sambil berpura pura menelepon masuk ke ruangan kantor kecamatan tersebut melalui jalan belakang kemudian terdakwa melihat ada 1 satu buah handphone android merk asus warna putih yang tergeletak di meja pegawai selanjutnya terdakwa pun mengambil satu buah tas ransel yang tersimpan di kursi pegawai lainnya setelah itu terdakwa meninggalkan ruangan kantor kecamatan bayongbong melalui jalan yang sama selanjutnya terdakwamelarikan diri dan terdakwa jeiaskan bahwa setelahnya jauh dari kantor kecamatan bayongbong terdakwa membuka tas ransel tersebut dan dialam nya terdapat 1 satu buah laptop merk lenovo warna hitam 1 satu buah hanphone merk evercross warna biru silver beserta kertas kertas lainnya",
+      "line": 163,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 941,
+      "id": "p163"
+    },
+    {
+      "text": "bahwa barang yang diambil oleh terdakwa berupa 1 satu buah hanphone android merk asus warna putih terjatuh saat terdakwa melarikan diri dari kantor kecamatan bayongbong dan barang tersebut terjatuh sekitar 1 satu km dari kantor kecamatan bayongbong ke arah kota garut untuk kertas kertas yang berada didalam tas ransel tersebut terdakwa buah di jembatan andir bayongbong dan untuk 1 satu buah laptop merk lenovo warna hitam 1 satu buah hanphone merk evercross warna biru silver terdakwa bawa kerumah",
+      "line": 164,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 499,
+      "id": "p164"
+    },
+    {
+      "text": "bahwa barang barang yang diperlihatkan di depan persidangan tersebut merupakan barang barang yang terdakwa ambil atau curi di dalam kantor kecamatan bayongbong bahwa barang yang diperlihatkan tersebut merupakan barang yang terdakwa kenakan sewaktu melakukan pencurian tersebut",
+      "line": 165,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 276,
+      "id": "p165"
+    },
+    {
+      "text": "bahwa berdasarkan keterangan dari saksi korban mulyana munandar bin oyo dan daim bin tarman perkiraan kerugian dari barang yang telah diambil terdakwa adalah sejumlah rp 7 000 000 tujuh juta rupiah",
+      "line": 166,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 197,
+      "id": "p166"
+    },
+    {
+      "text": "menimbang bahwa barang berupa 1 satu buah laptop merk lenovo warna hitam 1 satu buah hanphone merk evercross warna biru silver beserta 1 satu bundel skripsi beberapa lembar sppt rekening gaji bank bjb serta 1 satu buah hanphone android merk asus warna putih secara keseluruhan dan bukan milik terdakwa",
+      "line": 167,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 301,
+      "id": "p167"
+    },
+    {
+      "text": "menimbang bahwa dari uraian fakta fakta tersebut diatas maka majelis hakim berpendapat bahwa unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain telah terpenuhi menurut hukum",
+      "line": 168,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 204,
+      "id": "p168_1"
+    },
+    {
+      "text": "ad 3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 168,
+      "section": "pertimbangan_hukum",
+      "column_start": 205,
+      "column_end": 259,
+      "id": "p168_2"
+    },
+    {
+      "text": "menimbang bahwa mengenai unsur ini mengacu pada arrest hoge raad tanggal 30 mei 1917 w",
+      "line": 169,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "p169"
+    },
+    {
+      "text": "10133 dan tanggal 25 juli 1930 nj",
+      "line": 170,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 33,
+      "id": "p170"
+    },
+    {
+      "text": "1930 w",
+      "line": 171,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 6,
+      "id": "p171"
+    },
+    {
+      "text": "12206 mengatakan maksud untuk menguasai secara melawan hukum itu harus dipandang tidak ada jika pelaku telah mengambil sesuatu benda seizin pemiliknya atau mengira bahwa izin tersebut telah diberikan kepadanya ataupun karena sesuatu alasan ia merasa berhak untuk mengambil benda tersebut",
+      "line": 172,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 287,
+      "id": "p172"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan maksud adalah kesengajaan opzet sebagai kesalahan dalam pencurian sedangkan unsuruntuk dimiliki adalah tujuan perbuatan mengambil barang agar menguasai memilikinya untuk diri sendiri maupun seolah olah sebagai pemilik barang tersebut",
+      "line": 173,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 270,
+      "id": "p173"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan secara melawan hukum adalah sebelum melakukan perbuatan mengambil barang terdakwa sudah mengetahui sudah sadar atas cara untuk menguasai memiliki seolah olah memiliki itu bertentangan dengan hukum nilai nilai asas asas hukum masyarakat",
+      "line": 174,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 272,
+      "id": "p174"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan dari keterangan saksi saksi dan keterangan terdakwa dihubungkan dengan barang bukti diperoleh fakta fakta hukum bahwa",
+      "line": 175,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 186,
+      "id": "p175"
+    },
+    {
+      "text": "bahwa terdakwa mengambil barang tanpa izin dari pemiliknya yaitu",
+      "line": 176,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 64,
+      "id": "p176"
+    },
+    {
+      "text": "1 satu buah laptop merk lenovo warna hitam 1 satu buah hanphone merk evercross warna biru silver beserta 1 satu bundel skripsi beberapa lembar sppt rekening gaji bank bjb dan kesemuanya barang tersebut milik saksi korban mulyana munandar bin oyo serta untuk 1 satu buah hanphone android merk asus warna putih milik saksi korban daim bin tarman",
+      "line": 177,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 343,
+      "id": "p177"
+    },
+    {
+      "text": "menimbang bahwa tindakan terdakwa mengambil barang barang tanpa izin tanpa hak dan tanpa sepengetahuan pemiliknya dengan sengaja dilakukan secara sembunyi sembunyi pada saaat dilaksanakan apel pagi di kantor kecamatan dengan cara memasuki ruangan kantor kecamatan kemudian barang yang diambil dan dikuasai oleh terdakwa berupa 1 satu buah handpone android merk asus warna putih terjatuh di kecamatan bayongbong serta barang berupa kertas kertas yang berada di dalam tas ransel di buang di jembatan andir bayongbong serta laptop dan handpone merk evercross warna biru silver terdakwa bawa ke rumah hingga terjadi penangkapan oleh kepolisian",
+      "line": 178,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 639,
+      "id": "p178"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis berpendapat bahwa unsur dengan maksud untuk dimiliki secara melawan hukum ini telah terpenuhi menurut hukum",
+      "line": 179,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 147,
+      "id": "p179"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 145,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c145"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal 362 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 146,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 163,
+      "id": "c146"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 147,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c147"
+    },
+    {
+      "text": "2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 148,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "c148"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 149,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c149"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 150,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c150"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 362 kuhp"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 146,
+        "start_column": 0,
+        "end_line": 179,
+        "end_column": 147
+      },
+      "passage_ids": [
+        "p150",
+        "p151",
+        "p152",
+        "p153",
+        "p154_1",
+        "p154_2",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168_1",
+        "p168_2",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179"
+      ],
+      "context_ids": [
+        "c146",
+        "c147",
+        "c148",
+        "c149",
+        "c150"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 barang siapa",
+          "source_span": {
+            "start_line": 150,
+            "start_column": 93,
+            "end_line": 154,
+            "end_column": 110
+          },
+          "passage_ids": [
+            "p150",
+            "p151",
+            "p152",
+            "p153",
+            "p154_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 154,
+            "start_column": 110,
+            "end_line": 168,
+            "end_column": 205
+          },
+          "passage_ids": [
+            "p154_2",
+            "p155",
+            "p156",
+            "p157",
+            "p158",
+            "p159",
+            "p160",
+            "p161",
+            "p162",
+            "p163",
+            "p164",
+            "p165",
+            "p166",
+            "p167",
+            "p168_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 168,
+            "start_column": 205,
+            "end_line": 179,
+            "end_column": 147
+          },
+          "passage_ids": [
+            "p168_2",
+            "p169",
+            "p170",
+            "p171",
+            "p172",
+            "p173",
+            "p174",
+            "p175",
+            "p176",
+            "p177",
+            "p178",
+            "p179"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 145,
+    "end_line": 179,
+    "source_span": {
+      "start_line": 145,
+      "start_column": 0,
+      "end_line": 179,
+      "end_column": 147
+    },
+    "notes": [
+      "The source contains joined wording 'terdakwamelarikan diri' within the second element; preserved as written."
+    ]
+  }
+}

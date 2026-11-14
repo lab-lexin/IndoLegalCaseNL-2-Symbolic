@@ -1,0 +1,724 @@
+{
+  "packet_id": "50246d294aff3498216492b2485dd418",
+  "case_id": "50246d294aff3498216492b2485dd418",
+  "case_label": "50246d294aff3498216492b2485dd418.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/50246d294aff3498216492b2485dd418.xml",
+    "sha256": "0596e663316770104d8fcfb2c9f241526b049860f4cc41b2ecbdc23eb7e24ed1",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 179,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p179"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah setiap subyek hukum yang mampu untuk mempertanggung jawabkan perbuatannya",
+      "line": 180,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "p180"
+    },
+    {
+      "text": "menimbang bahwa majelis hakim berpendapat mengenai istilah barang siapa sebagai unsur ketentuan pidana maka yang harus dipertimbangkan cukup apakah orang yang dihadapkan dipersidangan ini telah nyata dan sesuai dengan yang disebut dalam dakwaan dari penuntut umum",
+      "line": 181,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 263,
+      "id": "p181"
+    },
+    {
+      "text": "menimbang bahwa dalam hal ini oleh penuntut umum telah menghadirkan dipersidangan yaitu terdakwa remon ngawaro bin din ngawaro yang identitasnya sebagaimana tercantum dalam surat dakwaan telah di benarkan oleh terdakwa",
+      "line": 182,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "p182"
+    },
+    {
+      "text": "menimbang bahwa selama persidangan berlangsung menunjukkan baik secara fisik maupun secara kejiwaan adalah sehat sehingga dapat mempertanggung jawabkan perbuatannya sebagai subyek hukum",
+      "line": 183,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 185,
+      "id": "p183"
+    },
+    {
+      "text": "menimbang bahwa selama dalam persidangan majelis hakim tidak melihat adanya kemungkinan mengenai kekeliruan orang error in persona sebagai subyek atau pelaku tindak pidana yang sedang diperiksa dalam perkara ini maka berdasarkan uraian diatas maka majelis hakim berpendapat terhadap unsur setiap orang ini telah dapat dibuktikan secara sah dan meyakinkan",
+      "line": 184,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 354,
+      "id": "p184"
+    },
+    {
+      "text": "ad 2 mengambil sesuatu barang",
+      "line": 185,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 29,
+      "id": "p185"
+    },
+    {
+      "text": "menimbang bahwa menurut r soesilo mengambil diartikan sebagai mengambil untuk dikuasainya hal ini memiliki makna bahwa waktu pencuri mengambil barang tersebut barang tersebut belum ada dalam penguasaannya menurut r soesilo suatu pengambilan telah dapat dikatakan selesai apabila barang tersebut telah berpindah tempat dan selanjutnya menurut prof dr wirjono prodjodikoro sh mengambil salah satunya dapat diartikan dengan menggerakan tangan dan jari jari memegang barangnya dan mengalihkannya ke lain tempat",
+      "line": 186,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 506,
+      "id": "p186"
+    },
+    {
+      "text": "menimbang bahwa serupa dengan dua pengertian tersebut mr j m van bemmelen mengartikan mengambil sebagai setiap tindakan yang menyebabkan bahwa seseorang membawa sebagian dari harta kekayaan orang lain kedalam kekuasaannya tanpa bantuan atau izin orang lain itu atau memutuskan hubungan yang masih ada antara orang itu dengan bagian dari harta kekayaannya itu",
+      "line": 187,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 358,
+      "id": "p187"
+    },
+    {
+      "text": "menimbang bahwa pengertian suatu barang adalah segala sesuatu yang berwujud dan tidak berwujud misalnya listrik dan gas barang disini sebenarnya tidak selalu harus memiliki nilai ekonomis namun apabila barang itu memang ternyata memiliki nilai ekonomis maka jelas sekali barang tersebut termasuk ke dalam apa yang dimaksud oleh unsur ini",
+      "line": 188,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 337,
+      "id": "p188"
+    },
+    {
+      "text": "menimbang bahwa dari pengertian dan teori dari tindakan mengambil tersebut dihubungkan dengan fakta yang terungkap di persidangan jelas sekali bahwa terdakwa telah melakukan perbuatan mengambil yang dalam hal ini berupa 1 satu buah tas punggung warna hitam merk targus milik saksi bagus chris priambodo yang terdakwa lakukan dengan cara",
+      "line": 189,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 336,
+      "id": "p189"
+    },
+    {
+      "text": "bahwa para terdakwa melakukan tindak pidana pecurian dengan kekerasan pada hari selasa tanggal 8 oktober 2013 sekira pukul 22 30 wib di halaman parkir",
+      "line": 190,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 150,
+      "id": "p190"
+    },
+    {
+      "text": "bahwa terdakwa noerman djalaudin bin alm rusman djalaudin dan terdakwa risal samean bin omdin samean mengambil barang milik orang lain disertai dengan kekerasan bersama sama dengan saksi remon ngawaro bin din ngawaro terdakwa dalam perkara lain serta sdr jefri dpo",
+      "line": 191,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 264,
+      "id": "p191"
+    },
+    {
+      "text": "bahwa barang milik orang lain yang para terdakwa ambil dengan cara kekerasan tersebut berupa 1 satu buah tas punggung warna hitam merk targus yang berisi laptop mark asus milik saksi bagus chris priambodo sh bin bambang purnomo",
+      "line": 192,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 227,
+      "id": "p192"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur mengambil sesuatu barang telah terbukti secara sah dan meyakinkan",
+      "line": 193,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 103,
+      "id": "p193"
+    },
+    {
+      "text": "ad 3 yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 194,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "p194"
+    },
+    {
+      "text": "menimbang bahwa dalam unsur ini menyatakan bahwa barang yang dicuri tersebut sebagian atau seluruhnya haruslah kepunyaan orang lain",
+      "line": 195,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "p195"
+    },
+    {
+      "text": "menimbang dari fakta persidangan jelas sekali diketahui bahwa barang berupa",
+      "line": 196,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 75,
+      "id": "p196"
+    },
+    {
+      "text": "1 satu buah tas punggung warna hitam merk targus yang berisi laptop mark asus milik saksi bagus chris priambodo sh bin bambang purnomo",
+      "line": 197,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 134,
+      "id": "p197"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur yang seluruhnya atau sebagian kepunyaan orang lain telah terbukti secara sah dan meyakinkan pula",
+      "line": 198,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 134,
+      "id": "p198"
+    },
+    {
+      "text": "ad 4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 199,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "p199"
+    },
+    {
+      "text": "menimbang bahwa dalam unsur ini mensyaratkan bahwa pengambilan barang dimaksud haruslah dilakukan dengan maksud untuk dimiliki artinya terdakwa haruslah memang memiliki niat untuk memiliki barang tersebut menurut arrest hoge raad 16 oktober 1905 dan 26 maret 1906 yang dimaksud dengan memiliki adalah pemegang barang yang menguasai atau bertindak sebagai pemilik barang itu",
+      "line": 200,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 373,
+      "id": "p200"
+    },
+    {
+      "text": "menimbang bahwa adapaun yang dimaksud dengan unsur secara melawan hukum atau wederrechtelijk menurut prof dr wirjono prodjodikoro sh diartikan sebagai si pelaku harus tidak mempunyai hak kemudian van hammel juga mengatakan bahwa unsur ini diartikan sebagai tanpa hak sendiri dan vost mengartikan melawan hukum sebagai suatu perbuatan yang bertentangan dengan undang undang dan dipandang tidak patut dari sisi pergaulan masyarakat tanpa hak berarti terdakwa tidak mempunyai hak untuk memiliki barang barang yang terdakwa ambil dari saksi korban tersebut berisi laptop mark asus milik saksi bagus chris priambodo terdakwa memang telah berniat untuk memiliki barang tersebut dan hal itu terdakwa lakukan secara melawan hukum karena terdakwa sama sekali tidak memiliki hak atas barang barang tersebut hal ini dapat dibuktikan dengan adanya keterangan dari saksi bahwa barang yang terdakwa ambil tersebut terdakwa ambil secara paksa dari saksi bagus chris priambodo dengan cara memecah kaca mobil lalu mengambil tas laptop dan dibawa lari",
+      "line": 201,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1033,
+      "id": "p201"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur dengan maksud untuk dimiliki secara melawan hukum telah dapat dibuktikan dan terpenuhi",
+      "line": 202,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 124,
+      "id": "p202_1"
+    },
+    {
+      "text": "ad 5 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 202,
+      "section": "fakta",
+      "column_start": 125,
+      "column_end": 424,
+      "id": "p202_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan melakukan kekerasan berdasarkan pasal 89 kuhp adalah membuat orang menjadi pingsan atau tidak berdaya lagi dan berdasarkan penjelasan pasal 89 kuhp tersebut melakukan kekerasan ialah mempergunakan tenaga atau kekuatan jasmani yang tidak kecil secara tidak sah misalnya dengan memukul dengan tangan atau dengan segala macam senjata atau menendang",
+      "line": 203,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 382,
+      "id": "p203"
+    },
+    {
+      "text": "menimbang dari fakta yang terungkap di persidangan maka majelis akan mempertimbangkan sebagai berikut",
+      "line": 204,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 101,
+      "id": "p204"
+    },
+    {
+      "text": "bahwa terdakwa melakukan tindak pidana pecurian dengan kekerasan pada hari selasa tanggal 8 oktober 2013 sekira pukul 22 30 wib di halaman parkir toko safina dusun jambu lor desa jambu kec jambu kab semarang",
+      "line": 205,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 207,
+      "id": "p205"
+    },
+    {
+      "text": "bahwa terdakwa mengambil barang milik orang lain disertai dengan kekerasan bersama sama dengan saksi noerman djalaudin bin alm rusman djalaudin dan saksi risal samean bin omdin samean terdakwa dalam perkara lain serta sdr jefri",
+      "line": 206,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 227,
+      "id": "p206"
+    },
+    {
+      "text": "bahwa yang dilakukan saksi eko santoso pribadi amd bin sarwono saksi bagus chris priambodo sh bin bambang purnomo dan saksi husni fikri bin sana adalah saksi husni fikri bin sana mendekati terdakwa yang membawa tas pada saat merebut tas warna hitam terdakwa dengan menggunakan alat berupa obeng yang dipegang tangan kanan terdakwa dan melukai bagian perut di dua bagian saksi husni fikri bin sana dan membuat kaos yang saksi husni fikri bin sana pakai sobek saksi husni fikri bin sana merebut kembali tas bambang purnomo dan pada saat terdakwa akan membonceng sepeda motor yamaha vixion no pol aa 3459 jn saksi husni fikri bin sana lempar dengan batu dan mengenai bagian kepala kemudian saksi eko santoso pribadi amd bin sarwono berusaha menangkap terdakwa namun pada saat akan menangkap terdakwa secara tiba tiba terdakwa menusukkan obeng ke arah kepala saksi eko santoso pribadi amd bin sarwono dan melukai kelopak mata sebelah kanan saksi eko santoso pribadi amd bin sarwono kemudian saksi bagus chris priambodo sh bin bambang purnomo membantu saksi eko santoso pribadi amd bin sarwono dan saksi husni fikri bin sana menangkap terdakwa dengan memukul tubuh terdakwa",
+      "line": 207,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1168,
+      "id": "p207"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri telah terbukti secara sah dan meyakinkan",
+      "line": 208,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 373,
+      "id": "p208"
+    },
+    {
+      "text": "ad 6 dilakukan di jalan umum",
+      "line": 209,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 28,
+      "id": "p209"
+    },
+    {
+      "text": "menimbang bahwa dipersidangan terbukti dari keterangan para saksi dan keterangan terdakwa telah jelas sekali dengan apa yang dimaksudkan oleh unsur ini fakta fakta di persidangan memperlihatkan bahwa memang benar terdakwa ketika melakukan perampasan kalung emas tersebut terdakwa melakukannya di jalan umum yaitu",
+      "line": 210,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 312,
+      "id": "p210"
+    },
+    {
+      "text": "bahwa terdakwa melakukan tindak pidana pecurian dengan kekerasan pada hari selasa tanggal 8 oktober 2013 sekira pukul 22 30 wib di halaman parkir toko safina dusun jambu lor desa jambu kec jambu kab semarang",
+      "line": 211,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 207,
+      "id": "p211"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur dilakukan di jalan umum telah terbukti secara sah dan meyakinkan",
+      "line": 212,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 102,
+      "id": "p212"
+    },
+    {
+      "text": "ad 7 dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 213,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p213"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan para saksi dan keterangan terdakwa dipersidangan telah terlihat bahwa tindak pidana tersebut dilakukan oleh 2 dua orang dengan bersekutu hal ini terbukti dengan adanya 2 dua pelaku yaitu terdakwa bersama sama dengan saksi aziz keduanya memang melakukan tindak pidana tersebut secara bersekutu atau bersama sama yang mana hal ini dibuktikan dengan adanya kesepakatan terdakwa bersama sama dengan saksi aziz dengan mengendarai sepeda motor melihat saksi bagas",
+      "line": 214,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 489,
+      "id": "p214"
+    },
+    {
+      "text": "menimbang bahwa dari fakta dipersidangan maka majelis akan memberikan penekanan sebagai berikut",
+      "line": 215,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "p215"
+    },
+    {
+      "text": "bahwa terdakwa melakukan tindak pidana pecurian dengan kekerasan pada hari selasa tanggal 8 oktober 2013 sekira pukul 22 30 wib di halaman parkir toko safina dusun jambu lor desa jambu kec jambu kab semarang",
+      "line": 216,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 207,
+      "id": "p216"
+    },
+    {
+      "text": "bahwa terdakwa mengambil barang milik orang lain disertai dengan kekerasan bersama sama dengan saksi noerman djalaudin bin alm rusman djalaudin dan saksi risal samean bin omdin samean terdakwa dalam perkara lain serta sdr jefri dpo",
+      "line": 217,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 231,
+      "id": "p217"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur dilakukan oleh dua orang atau lebih dengan bersekutu telah terbukti secara sah dan meyakinkan",
+      "line": 218,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "p218"
+    },
+    {
+      "text": "ad 8 yang masuknya ke tempat melakukan kejahatan dengan merusak atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 219,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 156,
+      "id": "p219"
+    },
+    {
+      "text": "menimbang bahwa bersadarkan fakta dipersidangan maka majelis akan mempertimbangkan sebagai berikut",
+      "line": 220,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 98,
+      "id": "p220"
+    },
+    {
+      "text": "bahwa terdakwa melakukan tindak pidana pecurian dengan kekerasan pada hari selasa tanggal 8 oktober 2013 sekira pukul 22 30 wib di halaman parkir toko safina dusun jambu lor desa jambu kec jambu kab semarang",
+      "line": 221,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 207,
+      "id": "p221"
+    },
+    {
+      "text": "bahwa terdakwa mengambil barang milik orang lain disertai dengan kekerasan bersama sama dengan saksi noerman djalaudin bin alm rusman djalaudin dan saksi risal samean bin omdin samean terdakwa dalam perkara lain serta sdr jefri dpo",
+      "line": 222,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 231,
+      "id": "p222"
+    },
+    {
+      "text": "bahwa terdakwa bersama sama dengan saksi noerman djalaudin bin alm rusman djalaudin dan saksi risal samean bin omdin samean serta sdr jefri kemudian terdakwa bersama sdr jefri berhenti sedangkan untuk saksi noerman djalaudin bin alm rusman djalaudin dan saksi risal samean bin omdin samean menunggu agak jauh setelah itu terdakwa berjalan kearah mobil setelah itu terdakwa melihat ada tas di dalam mobil selanjutnya karena keadaan sepi selanjutnya terdakwa mengambil obeng dan terdakwa pukulkan di kaca mobil sebelah kiri setelah kaca mobil pecah setelah itu tas tersebut terdakwa ambil",
+      "line": 223,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 586,
+      "id": "p223"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur yang masuknya kekunci palsu perintah palsu atau pakaian jabatan palsu telah terbukti secara sah dan meyakinkan",
+      "line": 224,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 148,
+      "id": "p224"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa untuk menentukan dapat tidaknya terdakwa dipersalahkan",
+      "line": 167,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 70,
+      "id": "c167"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa dengan dakwaan tunggal yakni melanggar pasal 365 ayat 2 ke 1 2 3 kuhp",
+      "line": 168,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 108,
+      "id": "c168"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan dakwaan tersebut yaitu melanggar pasal 365 ayat 2 ke 1 2 dan ke 3 kuhp dengan kualifikasi kekerasan dengan dalam keadaan yang pencurian memberatkan yang mempunyai unsur unsur penting sebagai berikut",
+      "line": 169,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 262,
+      "id": "c169"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 170,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c170"
+    },
+    {
+      "text": "2 mengambil suatu barang",
+      "line": 171,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 24,
+      "id": "c171"
+    },
+    {
+      "text": "3 yang sebagian atau seluruhnya milik orang lain",
+      "line": 172,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 48,
+      "id": "c172"
+    },
+    {
+      "text": "4 dengan maksud untuk dimiliki dengan melawan hukum",
+      "line": 173,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c173"
+    },
+    {
+      "text": "5 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk menyiapkan atau memudahkan pencurian atau dalam hal tertangkap tangan supaya ada kesempatan atau untuk memungkinkan melarikan diri atau tetap menguasai barang yang dicuri tersebut",
+      "line": 174,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 293,
+      "id": "c174"
+    },
+    {
+      "text": "6 dilakukan di jalan umum",
+      "line": 175,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 25,
+      "id": "c175"
+    },
+    {
+      "text": "7 dilakukan bersama sama oleh 2 dua orang atau lebih",
+      "line": 176,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "c176"
+    },
+    {
+      "text": "8 yang masuknya ke tempat melakukan kejahatan dengan merusak atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 177,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 153,
+      "id": "c177"
+    },
+    {
+      "text": "menimbang bahwa apakah akan terbukti semua unsur yang terkandung dalam dakwaan pasal tersebut maka akan dibuktikan seperti uraian pertimbangan pertimbangan dalam setiap unsur dibawah ini",
+      "line": 178,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 186,
+      "id": "c178"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat (2) ke-1, 2, dan 3 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 168,
+        "start_column": 0,
+        "end_line": 224,
+        "end_column": 148
+      },
+      "passage_ids": [
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202_1",
+        "p202_2",
+        "p203",
+        "p204",
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224"
+      ],
+      "context_ids": [
+        "c168",
+        "c169",
+        "c170",
+        "c171",
+        "c172",
+        "c173",
+        "c174",
+        "c175",
+        "c176",
+        "c177",
+        "c178"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barang siapa",
+          "source_span": {
+            "start_line": 179,
+            "start_column": 0,
+            "end_line": 184,
+            "end_column": 354
+          },
+          "passage_ids": [
+            "p179",
+            "p180",
+            "p181",
+            "p182",
+            "p183",
+            "p184"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 185,
+            "start_column": 0,
+            "end_line": 193,
+            "end_column": 103
+          },
+          "passage_ids": [
+            "p185",
+            "p186",
+            "p187",
+            "p188",
+            "p189",
+            "p190",
+            "p191",
+            "p192",
+            "p193"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 194,
+            "start_column": 0,
+            "end_line": 198,
+            "end_column": 134
+          },
+          "passage_ids": [
+            "p194",
+            "p195",
+            "p196",
+            "p197",
+            "p198"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 199,
+            "start_column": 0,
+            "end_line": 202,
+            "end_column": 125
+          },
+          "passage_ids": [
+            "p199",
+            "p200",
+            "p201",
+            "p202_1"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan",
+          "source_span": {
+            "start_line": 202,
+            "start_column": 125,
+            "end_line": 208,
+            "end_column": 373
+          },
+          "passage_ids": [
+            "p202_2",
+            "p203",
+            "p204",
+            "p205",
+            "p206",
+            "p207",
+            "p208"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6 dilakukan di jalan umum",
+          "source_span": {
+            "start_line": 209,
+            "start_column": 0,
+            "end_line": 212,
+            "end_column": 102
+          },
+          "passage_ids": [
+            "p209",
+            "p210",
+            "p211",
+            "p212"
+          ]
+        },
+        {
+          "id": "a1_u7",
+          "heading": "Ad 7 dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 213,
+            "start_column": 0,
+            "end_line": 218,
+            "end_column": 131
+          },
+          "passage_ids": [
+            "p213",
+            "p214",
+            "p215",
+            "p216",
+            "p217",
+            "p218"
+          ]
+        },
+        {
+          "id": "a1_u8",
+          "heading": "Ad 8 yang masuknya ke tempat melakukan kejahatan dengan merusak atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 219,
+            "start_column": 0,
+            "end_line": 224,
+            "end_column": 148
+          },
+          "passage_ids": [
+            "p219",
+            "p220",
+            "p221",
+            "p222",
+            "p223",
+            "p224"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 167,
+    "end_line": 224,
+    "source_span": {
+      "start_line": 167,
+      "start_column": 0,
+      "end_line": 224,
+      "end_column": 148
+    },
+    "notes": [
+      "Pertimbangan unsur memuat rujukan yang tampak tidak selaras dengan perkara: Ad 6 menyebut perampasan kalung emas; Ad 7 menyebut saksi Aziz dan Bagas; Ad 8 menyimpulkan unsur dengan frasa yang tidak sama dengan rumusan unsur dan uraian sebelumnya. Teks sumber dipertahankan.",
+      "Heading Ad 5 muncul inline pada baris yang sama dengan kesimpulan Ad 4; batas dipisahkan pada posisi karakter heading tersebut."
+    ]
+  }
+}

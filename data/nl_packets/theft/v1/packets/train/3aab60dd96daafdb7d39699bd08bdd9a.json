@@ -1,0 +1,361 @@
+{
+  "packet_id": "3aab60dd96daafdb7d39699bd08bdd9a",
+  "case_id": "3aab60dd96daafdb7d39699bd08bdd9a",
+  "case_label": "3aab60dd96daafdb7d39699bd08bdd9a.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/3aab60dd96daafdb7d39699bd08bdd9a.xml",
+    "sha256": "cb908f1ede2402fe00c06f302ee07109c39b166dba67bc06fe499f0207ce9fe0",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 209,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p209"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan setiap orang adalah menunjuk pelaku tindak pidana yang didakwakan dalam hal ini adalah terdakwa bernama beni sulistyono bin sihrabingu",
+      "line": 210,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 171,
+      "id": "p210"
+    },
+    {
+      "text": "menimbang bahwa identitas pelaku yang disebutkan dalam dakwaan dipersidangan diakui terdakwa sebagai jati dirinya dan ternyata terdakwa adalah seseorang yang sudah dewasa sehat jasmani dan rohani sehingga secara hukum dapat dimintakan pertanggung jawabannya atas perbuatannya",
+      "line": 211,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 275,
+      "id": "p211"
+    },
+    {
+      "text": "menimbang bahwa dari uraian pertimbangan diatas unsur barang siapa telah terbukti",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 81,
+      "id": "p212"
+    },
+    {
+      "text": "ad 2 unsur jika antara beberapa perbuatan meskipun masing masing merupakan kejahatan atau pelanggaran ada hubungannya sedemikian rupa sehingga harus dipandang sebagai satu perbuatan berlanjut",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "p213"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi terdakwa serta barang bukti apabila dikaitkan satu dengan lainnya maka terdapat fakta hukum sebagai berikut",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 158,
+      "id": "p214"
+    },
+    {
+      "text": "bahwa pada bulan juni 2015 bertempat di pt buana putra perkasa jalan industri no 2 graha indonesia marine kel tanjung priok kec tanjung priok jakarta utara terdakwa bersama sama dengan saksi achmad fatah bin rotib dan sdr erik telah mengambil barang barang yang menempel atau terpasang di kamar mesin kapal dengan menggunakan perahu dayung atau sampan berwarna hijau merah dengan menggunakan alat alat berupa",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 408,
+      "id": "p215"
+    },
+    {
+      "text": "1 satu buah tang potong besar 1 satu buah palu martil 1 satu buah cuter 1 satu buah kunci l dan 3 tiga buah kunci pas atau kunci inggris yang telah dipersiapkan sebelumnya sebagai berikut",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 187,
+      "id": "p216"
+    },
+    {
+      "text": "kapal pantara vii berhasil mengambil 1 satu unit turbo mesin dan 2 dua unit pompa air laut yang terpasang di kamar mesin kapal tersebut",
+      "line": 217,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 135,
+      "id": "p217"
+    },
+    {
+      "text": "kapal matahari i berhasil mengambil 2 dua unit dinamo dan 2 dua unit pompa air laut yang terpasang di kamar mesin kapal tersebut",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 128,
+      "id": "p218"
+    },
+    {
+      "text": "kapal matahari iv berhasil mengambil 2 dua unit turbo mesin dan 2 dua unit",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 74,
+      "id": "p219"
+    },
+    {
+      "text": "pompa air laut yang terpasang di kamar mesin kapal tersebut",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "p220"
+    },
+    {
+      "text": "kapal matahari v berhasil mengambil 2 dua unit turbo mesin dan 2 dua unit",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 73,
+      "id": "p221"
+    },
+    {
+      "text": "pompa air laut yang terpasang di kamar mesin kapal tersebut",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "p222"
+    },
+    {
+      "text": "bahwa selanjutnya pada awal bulan juli 2015 terdakwa bersepakat dengan sdr bayu belum tertangkap dpo untuk mengambil barang barang di kamar mesin kapal pantara i masih dengan menggunakan perahu dayung atau sampan berwarna hijau dua unit dynamo 2 dua unit pompa air laut dan 1 satu unit turbo mesin yang terpasang di kamar mesin kapal pantara i tersebut",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 352,
+      "id": "p223"
+    },
+    {
+      "text": "bahwa pada pertengahan bulan juli 2015 terdakwa bersepakat dengan sdr eman belum tertangkap dpo untuk mengambil barang barang yang menempel atau terpasang di kamar mesin kapal rossa dengan menggunakan perahu dayung atau sampan berwarna hijau merah dan alat alat yang suidah dipakai pada pencurian sebelumnya terdakwa dan sdr eman berhasil mengambil 2 dua unit turbo mesin dan 2 dua unit pompa air laut yang terpasang di kamar mesin kapal rossa tersebut",
+      "line": 224,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 452,
+      "id": "p224"
+    },
+    {
+      "text": "bahwa barang barang hasil curian tersebut seluruhnya telah dijual oleh terdakwa",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 79,
+      "id": "p225"
+    },
+    {
+      "text": "bahwa akibat perbuatan terdakwa dan kawan kawannya pt buana putra",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "p226"
+    },
+    {
+      "text": "perkasa menderita kerugian sebesar rph 685 000 000 00 satu milyar enam ratus delapan puluh lima juta rupiah",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 107,
+      "id": "p227"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian pertimbangan diatas unsur ini telah terbukti",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 79,
+      "id": "p228"
+    },
+    {
+      "text": "3 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 229,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "p229"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi terdakwa serta barang bukti apabila dikaitkan satu dengan lainnya maka terdapat fakta hukum bahwa barang barang yang berhasil diambil oleh terdakwa dan kawan kawannya adalah milik pt buana putra perkasa dimana barang barang tersebut berada atau menempel pada kamar mesin kapal pantara vii kapal pantara i kapal matahari i kapal matahari iv kapal matahari v dan kapal rossa",
+      "line": 230,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 423,
+      "id": "p230"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian pertimbangan diatas unsur ini telah terbukti",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 79,
+      "id": "p231"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 204,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c204"
+    },
+    {
+      "text": "menimbang bahwa oleh karena dakwaan penuntut umum disusun bersifat dakwaan subsidaritas maka terlebih dahulu mempertimbangkan dakwaan primer sebagaimana diatur dalam pasal 363 ayat 1 ke 4 dan ke 5 jo pasal 64 ayat 1 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 263,
+      "id": "c205"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 206,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c206"
+    },
+    {
+      "text": "2 jika antara beberapa perbuatan meskipun masing masing merupakan kejahatan atau pelanggaran ada hubungannya sedemikian rupa sehingga harus dipandang sebagai satu perbuatan berlanjut",
+      "line": 207,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 182,
+      "id": "c207"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 208,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c208"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-4 dan ke-5 jo. Pasal 64 ayat (1) KUHP"
+      ],
+      "charge": "dakwaan primer",
+      "source_span": {
+        "start_line": 205,
+        "start_column": 0,
+        "end_line": 231,
+        "end_column": 79
+      },
+      "passage_ids": [
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231"
+      ],
+      "context_ids": [
+        "c205",
+        "c206",
+        "c207",
+        "c208"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 209,
+            "start_column": 0,
+            "end_line": 212,
+            "end_column": 81
+          },
+          "passage_ids": [
+            "p209",
+            "p210",
+            "p211",
+            "p212"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur jika antara beberapa perbuatan meskipun masing-masing merupakan kejahatan atau pelanggaran ada hubungannya sedemikian rupa sehingga harus dipandang sebagai satu perbuatan berlanjut",
+          "source_span": {
+            "start_line": 213,
+            "start_column": 0,
+            "end_line": 228,
+            "end_column": 79
+          },
+          "passage_ids": [
+            "p213",
+            "p214",
+            "p215",
+            "p216",
+            "p217",
+            "p218",
+            "p219",
+            "p220",
+            "p221",
+            "p222",
+            "p223",
+            "p224",
+            "p225",
+            "p226",
+            "p227",
+            "p228"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 229,
+            "start_column": 0,
+            "end_line": 231,
+            "end_column": 79
+          },
+          "passage_ids": [
+            "p229",
+            "p230",
+            "p231"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 204,
+    "end_line": 231,
+    "source_span": {
+      "start_line": 204,
+      "start_column": 0,
+      "end_line": 231,
+      "end_column": 79
+    },
+    "notes": [
+      "The opening element inventory lists only Ad 1 and Ad 2, but a separately labeled Ad 3 and its reasoning follow; all three examined discussions are retained.",
+      "The source wording in the primary analysis continuation on line 223 is malformed; the selected source text is preserved unchanged."
+    ]
+  }
+}

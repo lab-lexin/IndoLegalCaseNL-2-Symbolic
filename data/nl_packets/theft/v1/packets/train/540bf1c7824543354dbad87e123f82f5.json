@@ -1,0 +1,344 @@
+{
+  "packet_id": "540bf1c7824543354dbad87e123f82f5",
+  "case_id": "540bf1c7824543354dbad87e123f82f5",
+  "case_label": "540bf1c7824543354dbad87e123f82f5.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/540bf1c7824543354dbad87e123f82f5.xml",
+    "sha256": "5c27e07528243e47bbe367ddedb78a202ec6faa7d9f10276ec6b77553fb4699a",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 114,
+      "section": "pertimbangan_hukum",
+      "column_start": 93,
+      "column_end": 110,
+      "id": "p114"
+    },
+    {
+      "text": "bahwa yang dimaksud dengan unsur barang siapa adalah siapapun juga yang dapat menjadi subjek hukum dan mampu bertanggung jawab secara hukum dalam kaitan ini adalah pelaku dader dari suatu tindak pidana",
+      "line": 115,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 201,
+      "id": "p115"
+    },
+    {
+      "text": "bahwa berdasarkan keterangan saksi saksi barang bukti dan keterangan terdakwa telah menunjukkan bahwa pelaku dalam perkara ini adalah terdakwa aday permana bin ade",
+      "line": 116,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 163,
+      "id": "p116"
+    },
+    {
+      "text": "bahwa berdasarkan penjelasan tersebut dengan demikian unsur barang siapa telah terpenuhi",
+      "line": 117,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 88,
+      "id": "p117_1"
+    },
+    {
+      "text": "ad 2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki dengan melawan hokum",
+      "line": 117,
+      "section": "pertimbangan_hukum",
+      "column_start": 89,
+      "column_end": 219,
+      "id": "p117_2"
+    },
+    {
+      "text": "bahwa unsur dengan sengaja dapat diketahui sebagai perbuatan yang didasari atau dikehendaki dan dia akibatnya dapat diketahui atau diinginkan oleh orang yang melakukannya",
+      "line": 118,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 170,
+      "id": "p118"
+    },
+    {
+      "text": "bahwa berdasarkan keterangan saksi saksi yang kemudian dibenarkan oleh terdakwa bahwa pada hari kamis tanggal 26 juli 2018 sekira pukul 0 00 wib di jl cimanuk vi no 370 rt 007 002 kel bakti jaya kec sukmajaya kota depok terdakwa bersama rohadi alias rodi belum tertangkap telah mengambil tanpa ijin 1 satu unit sepeda motor yamaha n max no pol b 3403 eiq warna putih milik saksi rini hatifah",
+      "line": 119,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 391,
+      "id": "p119"
+    },
+    {
+      "text": "bahwa dengan demikian unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki dengan melawan hukum telah terpenuhi",
+      "line": 120,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 169,
+      "id": "p120_1"
+    },
+    {
+      "text": "ad 3 unsur di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang adanya di situ tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 120,
+      "section": "pertimbangan_hukum",
+      "column_start": 170,
+      "column_end": 359,
+      "id": "p120_2"
+    },
+    {
+      "text": "bahwa sesuai dengan keterangan saksi rini hatifah yang kemudian dibenarkan oleh terdakwa bahwa pada malam hari sekitar pukul 02 30 wib pada hari kamis tanggal 26 juli 2018 saksi keluar dan melihat sepeda motor yang disimpannya pada rabu 25 juli 2015 pada sekitar pukul 18 00 wib sudah hilang kemudian saksi membangunkan anak saksi yang kemudian melaporkan kejadian tersebut ke kantor polisi",
+      "line": 121,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 390,
+      "id": "p121"
+    },
+    {
+      "text": "bahwa pagar rumah saksi juga dalam kedaan dikunci dengan gembok yang kemudian dirusak oleh terdakwa",
+      "line": 122,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 99,
+      "id": "p122"
+    },
+    {
+      "text": "bahwa dengan demikian unsur di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang adanya di situ tidak diketahui atau tidak dikehendaki oleh yang berhak telah terpenuhi",
+      "line": 123,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 222,
+      "id": "p123"
+    },
+    {
+      "text": "ad 4 unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 124,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 63,
+      "id": "p124"
+    },
+    {
+      "text": "bahwa sesuai dengan keterangan terdakwa bahwa terdakwa mengambil tanpa ijin dari pemiliknya 1 satu unit sepeda motor yamaha n max no pol b 3403 eiq warna putih yang terparkir di halaman rumah saksi rini hatifah bersama sama dengan teman terdakwa rohadi",
+      "line": 125,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 252,
+      "id": "p125"
+    },
+    {
+      "text": "bahwa dengan demikian unsur dilakukan oleh dua orang atau lebih dengan bersekutu telah terpenuhi",
+      "line": 126,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 96,
+      "id": "p126_1"
+    },
+    {
+      "text": "ad 5 unsur yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambilnya dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 126,
+      "section": "pertimbangan_hukum",
+      "column_start": 97,
+      "column_end": 327,
+      "id": "p126_2"
+    },
+    {
+      "text": "menimbang bahwa sub unsur pada unsur ini bersifat alternatif sehingga sudah cukup apabila salah satu sub unsur yang terpenuhi maka unsur pasal ini telah terpenuhi",
+      "line": 127,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 162,
+      "id": "p127"
+    },
+    {
+      "text": "bahwa sesuai dengan keterangan terdakwa bahwa terdakwa telah mengambil tanpa ijin dari pemiliknya 1 satu unit sepeda motor yamaha n max no pol b 3403 eiq warna putih yang terparkir di halaman rumahsaksi rini hatifah dengan cara merusak gembok pagar rumah tersebut menggunakan kunci leter t kemudian terdakwa membuka kunci pengaman magnet dengan menggunakan kunci master magnet yang sudah di persiapkan terdakwa setelah itu terdakwa merusak lubang kunci kontak sepeda motor menggunakan kunci leter t setinggi kontak sepeda motor tersebut dalam keadaan on",
+      "line": 128,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 553,
+      "id": "p128"
+    },
+    {
+      "text": "bahwa berdasarkan penjelasan tersebut maka unsur yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambilnya dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu telah terpenuhi",
+      "line": 129,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 284,
+      "id": "p129"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 110,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 180,
+      "id": "c110"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal 363 ayat 1 ke 3 ke 4 ke 5 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 111,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 185,
+      "id": "c111"
+    },
+    {
+      "text": "1 barang siapa 2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki dengan melawan hukum 3 di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang adanya di situ tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 112,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 323,
+      "id": "c112"
+    },
+    {
+      "text": "4 dilakukan oleh dua orang atau lebih dengan bersekutu 5 yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambilnya dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 113,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 276,
+      "id": "c113"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 114,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c114"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-3, ke-4, ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 111,
+        "start_column": 0,
+        "end_line": 129,
+        "end_column": 284
+      },
+      "passage_ids": [
+        "p114",
+        "p115",
+        "p116",
+        "p117_1",
+        "p117_2",
+        "p118",
+        "p119",
+        "p120_1",
+        "p120_2",
+        "p121",
+        "p122",
+        "p123",
+        "p124",
+        "p125",
+        "p126_1",
+        "p126_2",
+        "p127",
+        "p128",
+        "p129"
+      ],
+      "context_ids": [
+        "c111",
+        "c112",
+        "c113",
+        "c114"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 barang siapa",
+          "source_span": {
+            "start_line": 114,
+            "start_column": 93,
+            "end_line": 117,
+            "end_column": 89
+          },
+          "passage_ids": [
+            "p114",
+            "p115",
+            "p116",
+            "p117_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki dengan melawan hokum",
+          "source_span": {
+            "start_line": 117,
+            "start_column": 89,
+            "end_line": 120,
+            "end_column": 170
+          },
+          "passage_ids": [
+            "p117_2",
+            "p118",
+            "p119",
+            "p120_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 unsur di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang adanya di situ tidak diketahui atau tidak dikehendaki oleh yang berhak",
+          "source_span": {
+            "start_line": 120,
+            "start_column": 170,
+            "end_line": 123,
+            "end_column": 222
+          },
+          "passage_ids": [
+            "p120_2",
+            "p121",
+            "p122",
+            "p123"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 124,
+            "start_column": 0,
+            "end_line": 126,
+            "end_column": 97
+          },
+          "passage_ids": [
+            "p124",
+            "p125",
+            "p126_1"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "ad 5 unsur yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambilnya dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 126,
+            "start_column": 97,
+            "end_line": 129,
+            "end_column": 284
+          },
+          "passage_ids": [
+            "p126_2",
+            "p127",
+            "p128",
+            "p129"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 110,
+    "end_line": 129,
+    "source_span": {
+      "start_line": 110,
+      "start_column": 0,
+      "end_line": 129,
+      "end_column": 284
+    },
+    "notes": [
+      "Element 3 states the vehicle was stored on 25 July 2015, while surrounding case facts identify July 2018."
+    ]
+  }
+}

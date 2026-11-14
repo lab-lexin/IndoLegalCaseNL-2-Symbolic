@@ -1,0 +1,474 @@
+{
+  "packet_id": "4e45817c7708273d91e8cd50c5ed880a",
+  "case_id": "4e45817c7708273d91e8cd50c5ed880a",
+  "case_label": "4e45817c7708273d91e8cd50c5ed880a.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/4e45817c7708273d91e8cd50c5ed880a.xml",
+    "sha256": "abdad860f4584fdd2d112e747181c7f5d62095df66eca06a5376897d032eee5d",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 97,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p97"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barang siapa adalah orang natuurlijke persoon yang dapat melakukan perbuatan pidana dan dapat dimintakan pertanggung jawaban pidana atas perbuatannya tersebut",
+      "line": 98,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 188,
+      "id": "p98"
+    },
+    {
+      "text": "menimbang bahwa dipersidangan penuntut umum telah mengajukan andik ahmad setyobudi bin absir selaku terdakwa dengan semua identitas sebagaimana surat dakwaan yang dibenarkan baik oleh saksi saksi maupun terdakwa sendiri",
+      "line": 99,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 219,
+      "id": "p99"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut unsur barang siapa telah terpenuhi",
+      "line": 100,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 84,
+      "id": "p100"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang",
+      "line": 101,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 35,
+      "id": "p101"
+    },
+    {
+      "text": "menimbang bahwa majelis hakim berpendapat dikatakan ada perbuatan mengambil apabila ada pemindahan suatu barang dari penguasaan pemiliknya baik itu berwujud maupun yang tidak berwujud yang mempunyai nilai ekonomis bagi pemiliknya",
+      "line": 102,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 229,
+      "id": "p102"
+    },
+    {
+      "text": "menimbang bahwa dipersidangan diperoleh fakta hukum pada hari kamis tanggal 14 april 2011 sekira jam 09 00 wib terdakwa pergi ke rumah m tholip als tolip bin suri dengan berjalan kaki setelah bertemu dengan m tholip als tolip bin suri kemudian m tholip als tolip bin suri mengatakan kepada terdakwa ayo kalau mau ikut mencuri sepeda motor dengan menggunakan bahasa madura akhirnya terdakwa dan m tholip als tolip bin suri bersepakat lalu terdakwa pergi bersama dengan m tholip als tolip bin suri berboncengan sepeda motor honda supra 125 dengan membawa alat berupa kunci t milik m tholip als tolip bin suri",
+      "line": 103,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 606,
+      "id": "p103"
+    },
+    {
+      "text": "bahwa sampai di perjalanan pinggir sawah sebelah barat masjid al quo jalan brantas kel kademangan kec kademangan kota probolinggo terdakwa berhenti karena terdakwa bersama dengan m tholip als tolip bin suri melihat sepeda motor yang sedang diparkir dan melihat kiri kanan dalam keadaan sepi pada saat itu m tholip als tolip bin suri turun dari atas sepeda motor sedangkan terdakwa bertugas berjaga jaga apabila ada orang yang mengetahui",
+      "line": 104,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 436,
+      "id": "p104"
+    },
+    {
+      "text": "menimbang bahwa benar setelah m tholip als tolip bin suri turun dari atas sepeda motor langsung menuju ketempat sepeda motor honda nf 125 tr no pol n 4241 qc warna hitam tahun 2009 dengan membawa kunci t dari rumah kemudian sepeda motor tersebut oleh terdakwa bersama m tholip als tolip bin suri dibawa ke rumah munasim als asim",
+      "line": 105,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 328,
+      "id": "p105"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut maka unsur mengambil sesuatu barang telah terpenuhi",
+      "line": 106,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 101,
+      "id": "p106"
+    },
+    {
+      "text": "ad 3 unsur seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 107,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 56,
+      "id": "p107"
+    },
+    {
+      "text": "menimbang bahwa dipersidangan diperoleh fakta hukum yaitu benar sepeda motor honda nf 125 tr no pol n 4241 qc warna hitam tahun 2009 adalah milik saksi korban masrai muksin",
+      "line": 108,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 172,
+      "id": "p108"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut maka unsur seluruhnya milik orang lain telah terpenuhi",
+      "line": 109,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 104,
+      "id": "p109"
+    },
+    {
+      "text": "ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 110,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p110"
+    },
+    {
+      "text": "menimbang bahwa yang dikehendaki dalam unsur ini tindakan terdakwa dalam mengambil suatu barang harus ditujukan atau dimaksudkan untuk dimiliki oleh dirinya dan kepemilikan tersebut dilakukan dengan melanggar hak si pemilik barang",
+      "line": 111,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 230,
+      "id": "p111"
+    },
+    {
+      "text": "menimbang bahwa dipersidangan diperoleh fakta hukum yaitu benar terdakwa telah mengambil sepeda motor jenis honda nf 125 tr no pol n 4241 qc warna hitam tahun 2009 milik masrai muksin bersama sama m tholip als tolip bin suri tanpa seijin yang bersangkutan kemudian tanpa sepengetahuan pemiliknya terdakwa telah membawa sepeda motor tersebut menuju rumah munasim als asim",
+      "line": 112,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 370,
+      "id": "p112"
+    },
+    {
+      "text": "bahwa sepeda motor tersebut kemudian dijual seharga rp 1 200 000 00 satu juta dua ratus ribu",
+      "line": 113,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "p113"
+    },
+    {
+      "text": "menimbang bahwa uang dari hasil penjualan sepeda motor tersebut m tholip als tolip bin suri mendapat bagian uang sebesar rp 800 000 00 delapan ratus ribu rupiah sedangkan terdakwa mendapat bagian rp 400 000 00 empat ratus ribu rupiah",
+      "line": 114,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 233,
+      "id": "p114"
+    },
+    {
+      "text": "bahwa oleh terdakwa uang dari pembagian hasil penjualan sepeda motor hasil curian tersebut dibelikan kaos warna hijau lumut muda merk colbus",
+      "line": 115,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 140,
+      "id": "p115"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut maka unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 116,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 126,
+      "id": "p116"
+    },
+    {
+      "text": "ad 5 unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 117,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 63,
+      "id": "p117"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yeng terungkap dipersidangan pada hari kamis tanggal 14 april 2011 sekira jam 09 00 wib terdakwa pergi ke rumah m tholip als tolip bin suri dengan berjalan kaki setelah bertemu dengan m tholip als tolip bin suri kemudian m tholip als tolip bin suri mengatakan kepada terdakwa ayo kalau mau ikut mencuri sepeda motor dengan menggunakan bahasa madura akhirnya terdakwa dan m tholip als tolip bin suri bersepakat lalu terdakwa pergi bersama dengan m tholip als tolip bin suri berboncengan sepeda motor honda supra 125 dengan membawa alat berupa kunci t milik m tholip als tolip bin suri",
+      "line": 118,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 617,
+      "id": "p118"
+    },
+    {
+      "text": "bahwa sampai di perjalanan pinggir sawah sebelah barat masjid al quo jalan brantas kel kademangan kec kademangan kota probolinggo terdakwa berhenti karena terdakwa bersama dengan m tholip als tolip bin suri melihat sepeda motor yang sedang diparkir turun dari atas sepeda motor sedangkan terdakwa bertugas berjaga jaga apabila ada orang yang mengetahui",
+      "line": 119,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 352,
+      "id": "p119"
+    },
+    {
+      "text": "menimbang bahwa benar setelah m tholip als tolip bin suri turun dari atas sepeda motor langsung menuju ketempat sepeda motor honda nf 125 tr no pol n 4241 qc warna hitam tahun 2009 dengan membawa kunci t dari rumah m tholip als tolip bin suri dan berhasil merusak kunci kontak sepeda motor tersebut kemudian sepeda motor tersebut oleh terdakwa bersama m tholip als tolip bin suri dibawa ke rumah munasim als asim",
+      "line": 120,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 412,
+      "id": "p120"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut maka unsur dilakukan oleh dua orang atau lebih dengan bersekutu telah terpenuhi",
+      "line": 121,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 129,
+      "id": "p121"
+    },
+    {
+      "text": "ad 6 unsur untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 122,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 222,
+      "id": "p122"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap dipersidangan sepeda motor honda nf 125 tr no pol n 4241 qc warna hitam tahun 2009 milik munasim als asim telah diambil oleh terdakwa dan m tholip als tolip bin suri dengan cara m tholip als tolip bin suri merusak kunci kontak sepeda motor tersebut dengan kunci t yang telah mereka persiapkan sebelumnya kemudian sepeda motor tersebut oleh",
+      "line": 123,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 388,
+      "id": "p123"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut maka unsur untuk sampai pada barang yang diambil dilakukan dengan memakai anak kunci palsu telah terpenuhi",
+      "line": 124,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 156,
+      "id": "p124"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut terdakwa dapat dinyatakan melakukan tindak pidana sebagaimana didakwakan",
+      "line": 89,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 182,
+      "id": "c89"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa penuntut umum dengan dakwaan tunggal melanggar pasal 363 ayat 1 ke 3 dan ke 5 yang unsur unsurnya adalah sebagai berikut",
+      "line": 90,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 159,
+      "id": "c90"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 91,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c91"
+    },
+    {
+      "text": "2 mengambil sesuatu barang",
+      "line": 92,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "c92"
+    },
+    {
+      "text": "3 seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 93,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 47,
+      "id": "c93"
+    },
+    {
+      "text": "5 dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 94,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "c94"
+    },
+    {
+      "text": "6 untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 95,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 213,
+      "id": "c95"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya majelis mempertimbangkan unsur unsur dakwaan tersebut sebagai berikut",
+      "line": 96,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 97,
+      "id": "c96"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke 3 dan ke 5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 90,
+        "start_column": 0,
+        "end_line": 124,
+        "end_column": 156
+      },
+      "passage_ids": [
+        "p97",
+        "p98",
+        "p99",
+        "p100",
+        "p101",
+        "p102",
+        "p103",
+        "p104",
+        "p105",
+        "p106",
+        "p107",
+        "p108",
+        "p109",
+        "p110",
+        "p111",
+        "p112",
+        "p113",
+        "p114",
+        "p115",
+        "p116",
+        "p117",
+        "p118",
+        "p119",
+        "p120",
+        "p121",
+        "p122",
+        "p123",
+        "p124"
+      ],
+      "context_ids": [
+        "c90",
+        "c91",
+        "c92",
+        "c93",
+        "c94",
+        "c95",
+        "c96"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 97,
+            "start_column": 0,
+            "end_line": 100,
+            "end_column": 84
+          },
+          "passage_ids": [
+            "p97",
+            "p98",
+            "p99",
+            "p100"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 101,
+            "start_column": 0,
+            "end_line": 106,
+            "end_column": 101
+          },
+          "passage_ids": [
+            "p101",
+            "p102",
+            "p103",
+            "p104",
+            "p105",
+            "p106"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 107,
+            "start_column": 0,
+            "end_line": 109,
+            "end_column": 104
+          },
+          "passage_ids": [
+            "p107",
+            "p108",
+            "p109"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 110,
+            "start_column": 0,
+            "end_line": 116,
+            "end_column": 126
+          },
+          "passage_ids": [
+            "p110",
+            "p111",
+            "p112",
+            "p113",
+            "p114",
+            "p115",
+            "p116"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 117,
+            "start_column": 0,
+            "end_line": 121,
+            "end_column": 129
+          },
+          "passage_ids": [
+            "p117",
+            "p118",
+            "p119",
+            "p120",
+            "p121"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6 unsur untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 122,
+            "start_column": 0,
+            "end_line": 124,
+            "end_column": 156
+          },
+          "passage_ids": [
+            "p122",
+            "p123",
+            "p124"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 89,
+    "end_line": 124,
+    "source_span": {
+      "start_line": 89,
+      "start_column": 0,
+      "end_line": 124,
+      "end_column": 156
+    },
+    "notes": [
+      "The article/element inventory at lines 90-95 lists numbering 1, 2, 3, 5, 6 while the body discusses Ad 1 through Ad 6; line 90 cites ke-3 dan ke-5, but the final whole-charge conclusion outside this selection cites ke-4 dan ke-5.",
+      "The last factual sentence in the Ad 6 discussion is visibly cut off at line 123; the selection preserves the source through its stated element conclusion at line 124."
+    ]
+  }
+}

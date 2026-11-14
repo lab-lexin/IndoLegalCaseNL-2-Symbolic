@@ -1,0 +1,762 @@
+{
+  "packet_id": "e021ba51e43e5790e4d07415ead69af0",
+  "case_id": "e021ba51e43e5790e4d07415ead69af0",
+  "case_label": "e021ba51e43e5790e4d07415ead69af0.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/e021ba51e43e5790e4d07415ead69af0.xml",
+    "sha256": "c4455e1443620ef577d722ec35753056c1ebdf3cdccd8dba121e9bd3a24dde18",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 152,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p152"
+    },
+    {
+      "text": "menimbang bahwa unsur barang siapa mengandung persyaratan subyek hukum yang dapat dan mampu bertanggung jawab secara hukum",
+      "line": 153,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 122,
+      "id": "p153"
+    },
+    {
+      "text": "menimbang bahwa sesuai fakta yang terungkap dipersidangan ini yang menjadi terdakwa adalah dedi daryanto bin sinun tidak dalam pengampuan tidak cacat mental dapat dan mampu bertanggung jawab atas perbuatannya",
+      "line": 154,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 208,
+      "id": "p154"
+    },
+    {
+      "text": "menimbang dari uraian tersebut majelis hakim berpendapat unsur ini telah dipenuhi",
+      "line": 155,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 81,
+      "id": "p155"
+    },
+    {
+      "text": "ad 2 mengambil suatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk memilikinya secara melawan hukum",
+      "line": 156,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "p156"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah untuk dikuasai maksudnya ketika pelaku mengambil barang tersebut barang tersebut belum berada dibawah kekuasaannya",
+      "line": 157,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 168,
+      "id": "p157"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan suatu barang adalah segala sesuatu yang berujud dan tidak berujud yang memiliki nilai ekonomis",
+      "line": 158,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "p158"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan melawan hukum adalah bertentangan dengan hukum atau tanpa ijin dari pemiliknya",
+      "line": 159,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 115,
+      "id": "p159"
+    },
+    {
+      "text": "bahwa pada hari kamis tanggal 23 juli 2015 sekitar pukul 09 00 wib sdr mirwan dan sdr joko bilang kepada terdakwa dedi daryanto bin sinun yang intinya menanyakan tentang calon korban yang sudah terdakwa gambarkan dengan sdr mirwan yaitu rumah sdr mulyat al amin",
+      "line": 160,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 261,
+      "id": "p160"
+    },
+    {
+      "text": "bahwa kemudian sdr jambul datang dan bertanya piye kondisine rumahnya itu gimana kondisi rumahnya itu dan dijelaskan oleh sdr mirwan jika rumah sdr mulyat al amin hanya dihuni ditempati oleh sdr mulyat al amin istrinya dan neneknya kemudian sdr mabuk dan sdr joko berunding",
+      "line": 161,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 273,
+      "id": "p161"
+    },
+    {
+      "text": "bahwa sekitar pukul 22 00 wib terdakwa memboncengkan sdr mirwan yang menggunakan spm suzuki satria f warna hitam dan sdr jambul memboncengkan sdr joko dengan menggunakan spm yamaha bison warna merah menuju kerumah sdr mulyat al amin yang berlamatkan di dsn gading rt 01 rw 02 ds tuntang kec tuntang kab semarang terdakwa dedi tepatnya dirumahnya sdr mulyat al amin dimana daryanto bin sinun yang didepan untuk menunjukkan jalan kerumah sdr mula al amin",
+      "line": 162,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 452,
+      "id": "p162"
+    },
+    {
+      "text": "bahwa sesampainya di dekat rumah sdr mulyat al amin yang berjarak sekitar 100 meter terdakwa dedi daryanto bin sinun bersama teman temannya berhenti dibawah pepohonan bambu",
+      "line": 163,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 172,
+      "id": "p163"
+    },
+    {
+      "text": "bahwa kemudian sdr mirwan turun dari sepeda motor lalu menemui sdr jambul dan sdr joko kemudian berbincang bincang setelah selesai berbincang kemudian sdr mirwan mengajak terdakwa dedi daryanto bin sinun pergi ke ds jetak kec getasan tepatnya di tempat permainan yamaha vixion no pol h 6065 k warna merah tahun 2013 noka _unk_ beserta kunci kontak an boby adhitya suganda 1 satu buah hp merk smartfren sim 085740803425 warna hitam imei",
+      "line": 164,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 435,
+      "id": "p164"
+    },
+    {
+      "text": "863020020607135 dan 1 satu buah tab merk advan t a warna putih imei",
+      "line": 165,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 67,
+      "id": "p165"
+    },
+    {
+      "text": "356476050660770",
+      "line": 166,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 15,
+      "id": "p166"
+    },
+    {
+      "text": "bahwa pada hari jumat tanggal 24 juli 2015 sekitar pukul 11 00 wib sdr joko menemui terdakwa dedi daryanto bin sinun dan sdr mirwan dan mengatakan bahwa hasil mengambil barang milik sdr mulyat al amin terdakwa mendapat bagian rp 200 000 dua ratus ribu rupiah dan sdr mirwan juga mendapat bagian rp 200 000 dua ratus ribu rupiah dan bagian terdakwa dedi daryanto bin sinun dipergunakan sehari hari",
+      "line": 167,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 396,
+      "id": "p167"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian terdakwa dan teman temannya telah mengambil barang berupa",
+      "line": 168,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 89,
+      "id": "p168"
+    },
+    {
+      "text": "1 satu unit sepeda motor yamaha vixion no pol h 6065 k warna merah tahun 2013 noka _unk_ beserta kunci kontak an boby adhitya suganda 1 satu buah hp merk smartfren sim 085740803425 warna hitam imei",
+      "line": 169,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 197,
+      "id": "p169"
+    },
+    {
+      "text": "863020020607135 dan 1 satu buah tab merk advan t a warna putih imei",
+      "line": 170,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 67,
+      "id": "p170"
+    },
+    {
+      "text": "356476050660770 yang seluruhnya bukan milik terdakwa maupun teman temannya dan untuk itu terdakwa mendapat bagian rp 200 000 dua ratus bin sinun ribu rupiah dan bagian terdakwa dedi daryanto dipergunakan sehari hari",
+      "line": 171,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 215,
+      "id": "p171"
+    },
+    {
+      "text": "menimbang dari uraian tersebut majelis hakim berpendapat bahwa unsure ini telah dipenuhi",
+      "line": 172,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 88,
+      "id": "p172"
+    },
+    {
+      "text": "ad 3 yang dilakukan pada waktu malam dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya dilakukan oleh orang yang ada disitu tiada dengan setahunya atau bertentangan dengan kemauannya orang yang berhak",
+      "line": 173,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 217,
+      "id": "p173"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi keterangan terdakwa dan barang bukti diajukan di persidangan diperoleh fakta bahwa pada hari kamis tanggal 23 juli 2015 sekitar pukul 09 00 wib sdr mirwan dan sdr joko bilang kepada terdakwa dedi daryanto bin sinun yang intinya menanyakan tentang calon korban yang sudah terdakwa gambarkan dengan sdr mirwan yaitu rumah sdr mulyat al amin",
+      "line": 174,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 389,
+      "id": "p174"
+    },
+    {
+      "text": "bahwa kemudian sdr jambul datang dan bertanya piye kondisine rumahnya itu gimana kondisi rumahnya itu dan dijelaskan oleh sdr mirwan jika rumah sdr mulyat al amin hanya dihuni ditempati oleh sdr mulyat al amin istrinya dan neneknya kemudian sdr mabuk dan sdr joko berunding",
+      "line": 175,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 273,
+      "id": "p175"
+    },
+    {
+      "text": "bahwa sekitar pukul 22 00 wib terdakwa memboncengkan sdr mirwan yang menggunakan spm suzuki satria f warna hitam dan sdr jambul memboncengkan sdr joko dengan menggunakan spm yamaha bison warna merah menuju kerumah sdr mulyat al amin yang berlamatkan di dsn gading rt 01 rw 02 ds tuntang kec tuntang kab semarang tepatnya dirumahnya sdr mulyat al amin dimana terdakwa dedi daryanto bin sinun yang didepan untuk menunjukkan jalan kerumah sdr mula al amin",
+      "line": 176,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 452,
+      "id": "p176"
+    },
+    {
+      "text": "bahwa sesampainya di dekat rumah sdr mulyat al amin yang berjarak sekitar 100 meter terdakwa dedi daryanto bin sinun bersama teman temannya berhenti dibawah pepohonan bambu",
+      "line": 177,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 172,
+      "id": "p177"
+    },
+    {
+      "text": "bahwa kemudian sdr mirwan turun dari sepeda motor lalu menemui sdr jambul dan sdr joko kemudian berbincang bincang setelah selesai berbincang kemudian sdr mirwan mengajak terdakwa dedi daryanto bin sinun pergi ke ds jetak kec getasan tepatnya di tempat permainan dadu sedangkan sdr jambul dan sdr joko pergi kerumah sdr mulyat al amin untuk melakukan aksinya yaitu mengambil",
+      "line": 178,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 374,
+      "id": "p178"
+    },
+    {
+      "text": "1 satu unit sepeda motor yamaha vixion no pol h 6065 k warna merah tahun 2013 noka _unk_ beserta kunci kontak an boby adhitya suganda 1 satu buah hp merk smartfren sim 085740803425 warna hitam imei",
+      "line": 179,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 197,
+      "id": "p179"
+    },
+    {
+      "text": "863020020607135 dan 1 satu buah tab merk advan t a warna putih imei",
+      "line": 180,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 67,
+      "id": "p180"
+    },
+    {
+      "text": "356476050660770",
+      "line": 181,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 15,
+      "id": "p181"
+    },
+    {
+      "text": "bahwa pada hari jumat tanggal 24 juli 2015 sekitar pukul 11 00 wib sdr joko menemui terdakwa dedi daryanto bin sinun dan sdr mirwan dan mengatakan bahwa hasil mengambil barang milik sdr mulyat al amin terdakwa mendapat bagian rp 200 000 dua ratus ribu rupiah dan sdr mirwan juga mendapat bagian rp 200 000 dua ratus ribu rupiah dan bagian terdakwa dedi daryanto bin sinun dipergunakan sehari hari",
+      "line": 182,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 396,
+      "id": "p182"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian perbuatan terdakwa dan rekan rekannya tersebut dilakukan pada hari jumat dini hari tanggal 24 juli 2014 antara pukul 21 30 wib sampai dengan pukul 04 15 wib",
+      "line": 183,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 188,
+      "id": "p183"
+    },
+    {
+      "text": "ad 4 yang dilakukan oleh dua orang atau lebih",
+      "line": 184,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 45,
+      "id": "p184"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan keterangan terdakwa serta barang bukti yang diajukan di persidangan telah terungkap fakta fakta sebagai berikut",
+      "line": 185,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 166,
+      "id": "p185"
+    },
+    {
+      "text": "bahwa pada hari kamis tanggal 23 juli 2015 sekitar pukul 09 00 wib sdr mirwan dan sdr joko bilang kepada terdakwa dedi daryanto bin sinun yang intinya menanyakan tentang calon korban yang sudah terdakwa gambarkan dengan sdr mirwan yaitu rumah sdr mulyat al amin",
+      "line": 186,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 261,
+      "id": "p186"
+    },
+    {
+      "text": "bahwa kemudian sdr jambul datang dan bertanya piye kondisine rumahnya itu gimana kondisi rumahnya itu dan dijelaskan oleh sdr mirwan jika rumah sdr mulyat al amin hanya dihuni ditempati oleh sdr mulyat al amin istrinya dan neneknya kemudian sdr mabuk dan sdr joko berunding",
+      "line": 187,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 273,
+      "id": "p187"
+    },
+    {
+      "text": "bahwa sekitar pukul 22 00 wib terdakwa memboncengkan sdr mirwan yang menggunakan spm suzuki satria f warna hitam dan sdr jambul memboncengkan sdr joko dengan menggunakan spm yamaha bison warna merah menuju kerumah sdr mulyat al amin yang berlamatkan di dsn gading rt 01 rw 02 ds tuntang kec tuntang kab semarang tepatnya dirumahnya sdr mulyat al amin dimana terdakwa dedi daryanto bin sinun yang didepan untuk menunjukkan jalan kerumah sdr mula al amin",
+      "line": 188,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 452,
+      "id": "p188"
+    },
+    {
+      "text": "bahwa sesampainya di dekat rumah sdr mulyat al amin yang berjarak sekitar 100 meter terdakwa dedi daryanto bin sinun bersama teman temannya berhenti dibawah pepohonan bambu",
+      "line": 189,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 172,
+      "id": "p189"
+    },
+    {
+      "text": "bahwa kemudian sdr mirwan turun dari sepeda motor lalu menemui sdr jambul dan sdr joko kemudian berbincang bincang setelah selesai berbincang kemudian sdr mirwan mengajak terdakwa dedi daryanto bin sinun pergi ke ds jetak kec getasan tepatnya di tempat permainan dadu sedangkan sdr jambul dan sdr joko pergi kerumah sdr mulyat al amin untuk melakukan aksinya yaitu mengambil",
+      "line": 190,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 374,
+      "id": "p190"
+    },
+    {
+      "text": "1 satu unit sepeda motor yamaha vixion no pol h 6065 k warna merah tahun 2013 noka _unk_ beserta kunci kontak an boby adhitya suganda 1 satu buah hp merk smartfren sim 085740803425 warna hitam imei",
+      "line": 191,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 197,
+      "id": "p191"
+    },
+    {
+      "text": "863020020607135 dan 1 satu buah tab merk advan t a warna putih imei",
+      "line": 192,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 67,
+      "id": "p192"
+    },
+    {
+      "text": "356476050660770",
+      "line": 193,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 15,
+      "id": "p193"
+    },
+    {
+      "text": "bahwa pada hari jumat tanggal 24 juli 2015 sekitar pukul 11 00 wib sdr joko menemui terdakwa dedi daryanto bin sinun dan sdr mirwan dan mengatakan bahwa hasil mengambil barang milik sdr mulyat al amin terdakwa mendapat bagian rp 200 000 dua ratus ribu rupiah dan sdr mirwan juga mendapat bagian rp 200 000 dua ratus ribu rupiah dan bagian terdakwa dedi daryanto bin sinun dipergunakan sehari hari",
+      "line": 194,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 396,
+      "id": "p194"
+    },
+    {
+      "text": "bahwa dengan demikian terdakwa telah melakukan perbuatan tersebut bersama sama dengan mirwan jambul dan joko",
+      "line": 195,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 108,
+      "id": "p195"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsure ini telah terpenuhi",
+      "line": 196,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "p196"
+    },
+    {
+      "text": "ad 5 yang untuk mencapai benda yang hendak diambilnya dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah atau pakaian jabatan palsu",
+      "line": 197,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 164,
+      "id": "p197"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan keterangan terdakwa serta barang bukti yang diajukan di persidangan telah terungkap fakta fakta sebagai berikut bahwa pada hari kamis tanggal 23 juli 2015 sekitar pukul 09 00 wib sdr mirwan dan sdr joko bilang kepada terdakwa dedi daryanto bin sinun yang intinya menanyakan tentang calon korban yang sudah terdakwa gambarkan dengan sdr mirwan yaitu rumah sdr mulyat al amin",
+      "line": 198,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 428,
+      "id": "p198"
+    },
+    {
+      "text": "bahwa kemudian sdr jambul datang dan bertanya piye kondisine rumahnya itu gimana kondisi rumahnya itu dan dijelaskan oleh sdr mirwan jika rumah sdr mulyat al amin hanya dihuni ditempati oleh sdr mulyat al amin istrinya dan neneknya kemudian sdr mabuk dan sdr joko berunding",
+      "line": 199,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 273,
+      "id": "p199"
+    },
+    {
+      "text": "bahwa sekitar pukul 22 00 wib terdakwa memboncengkan sdr mirwan yang menggunakan spm suzuki satria f warna hitam dan sdr jambul memboncengkan sdr joko dengan menggunakan spm yamaha bison warna merah menuju kerumah sdr mulyat al amin yang berlamatkan di dsn gading rt 01 rw 02 ds tuntang kec tuntang kab semarang tepatnya dirumahnya sdr mulyat al amin dimana terdakwa dedi daryanto bin sinun yang didepan untuk menunjukkan jalan kerumah",
+      "line": 200,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 435,
+      "id": "p200"
+    },
+    {
+      "text": "bahwa sesampainya di dekat rumah sdr mulyat al amin yang berjarak sekitar 100 meter terdakwa dedi daryanto bin sinun bersama teman temannya berhenti dibawah pepohonan bambu",
+      "line": 201,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 172,
+      "id": "p201"
+    },
+    {
+      "text": "bahwa kemudian sdr mirwan turun dari sepeda motor lalu menemui sdr jambul dan sdr joko kemudian berbincang bincang setelah selesai berbincang kemudian sdr mirwan mengajak terdakwa dedi daryanto bin sinun pergi ke ds jetak kec getasan tepatnya di tempat permainan dadu sedangkan sdr jambul dan sdr joko pergi kerumah sdr mulyat al amin untuk melakukan aksinya yaitu mengambil",
+      "line": 202,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 374,
+      "id": "p202"
+    },
+    {
+      "text": "1 satu unit sepeda motor yamaha vixion no pol h 6065 k warna merah tahun 2013 noka _unk_ beserta kunci kontak an boby adhitya suganda 1 satu buah hp merk smartfren sim 085740803425 warna hitam imei",
+      "line": 203,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 197,
+      "id": "p203"
+    },
+    {
+      "text": "863020020607135 dan 1 satu buah tab merk advan t a warna putih imei",
+      "line": 204,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 67,
+      "id": "p204"
+    },
+    {
+      "text": "356476050660770",
+      "line": 205,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 15,
+      "id": "p205"
+    },
+    {
+      "text": "bahwa alat alat yang digunakan adalah",
+      "line": 206,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 37,
+      "id": "p206"
+    },
+    {
+      "text": "1 satu buah gunting baja yang berukuran panjang sekitar 60 enam puluh cm",
+      "line": 207,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 72,
+      "id": "p207"
+    },
+    {
+      "text": "bahwa pada hari jumat tanggal 24 juli 2015 sekitar pukul 11 00 wib sdr joko menemui terdakwa dedi daryanto bin sinun dan sdr mirwan dan mengatakan bahwa hasil mengambil barang milik sdr mulyat al amin terdakwa mendapat bagian rp 200 000 dua ratus ribu rupiah dan sdr mirwan juga mendapat bagian rp 200 000 dua ratus ribu rupiah dan bagian terdakwa dedi daryanto bin sinun dipergunakan sehari hari",
+      "line": 208,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 396,
+      "id": "p208"
+    },
+    {
+      "text": "menimbang bahwa terdakwa dan rekan rekannya untuk mengambil barang barang tersebut dilakukan dengan cara masuk ke rumah saksi mulyat al amin melalui pintu belang rumah saksi mulyat al amin dengan cara mencongkel pintu belakang dengan menggunakan 1 satu buah gunting baja yang berukuran panjang sekitar 60 enam puluh cm",
+      "line": 209,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 318,
+      "id": "p209"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsure ini telah terpenuhi",
+      "line": 210,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "p210"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah kesimpulan yang didasarkan bukti bukti keterangan saksi saksi dan keterangan terdakwa serta adanya barang bukti dapat menjadikan terdakwa bersalah melakukan kejahatan sebagaimana didakwakan kepadanya",
+      "line": 145,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 270,
+      "id": "c145"
+    },
+    {
+      "text": "menimbang bahwa jaksa penuntut umum mendakwa terdakwa dengan dakwaan tunggal maka majelis hakim akan mempertimbangkan unsure unsure yang terdapat didalamnya yaitu pada pasal 363 ayat 1 ke 3 ke 4 dan ke 5 kuhp dengan unsur unsurnya sebagai berikut",
+      "line": 146,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 246,
+      "id": "c146"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 147,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c147"
+    },
+    {
+      "text": "2 mengambil suatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk memilikinya secara melawan hukum",
+      "line": 148,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 128,
+      "id": "c148"
+    },
+    {
+      "text": "3 yang dilakukan pada waktu malam dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya dilakukan oleh orang yang ada disitu tiada dengan setahunya atau bertentangan dengan kemauannya orang yang berhak",
+      "line": 149,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 214,
+      "id": "c149"
+    },
+    {
+      "text": "4 yang dilakukan oleh dua orang atau lebih",
+      "line": 150,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 42,
+      "id": "c150"
+    },
+    {
+      "text": "5 yang untuk mencapai benda yang hendak diambilnya dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah atau pakaian jabatan palsu",
+      "line": 151,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 161,
+      "id": "c151"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-3, ke-4, dan ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 146,
+        "start_column": 0,
+        "end_line": 210,
+        "end_column": 58
+      },
+      "passage_ids": [
+        "p152",
+        "p153",
+        "p154",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204",
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210"
+      ],
+      "context_ids": [
+        "c146",
+        "c147",
+        "c148",
+        "c149",
+        "c150",
+        "c151"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barang siapa",
+          "source_span": {
+            "start_line": 152,
+            "start_column": 0,
+            "end_line": 155,
+            "end_column": 81
+          },
+          "passage_ids": [
+            "p152",
+            "p153",
+            "p154",
+            "p155"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil suatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk memilikinya secara melawan hukum",
+          "source_span": {
+            "start_line": 156,
+            "start_column": 0,
+            "end_line": 172,
+            "end_column": 88
+          },
+          "passage_ids": [
+            "p156",
+            "p157",
+            "p158",
+            "p159",
+            "p160",
+            "p161",
+            "p162",
+            "p163",
+            "p164",
+            "p165",
+            "p166",
+            "p167",
+            "p168",
+            "p169",
+            "p170",
+            "p171",
+            "p172"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 yang dilakukan pada waktu malam dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya dilakukan oleh orang yang ada disitu tiada dengan setahunya atau bertentangan dengan kemauannya orang yang berhak",
+          "source_span": {
+            "start_line": 173,
+            "start_column": 0,
+            "end_line": 183,
+            "end_column": 188
+          },
+          "passage_ids": [
+            "p173",
+            "p174",
+            "p175",
+            "p176",
+            "p177",
+            "p178",
+            "p179",
+            "p180",
+            "p181",
+            "p182",
+            "p183"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 yang dilakukan oleh dua orang atau lebih",
+          "source_span": {
+            "start_line": 184,
+            "start_column": 0,
+            "end_line": 196,
+            "end_column": 58
+          },
+          "passage_ids": [
+            "p184",
+            "p185",
+            "p186",
+            "p187",
+            "p188",
+            "p189",
+            "p190",
+            "p191",
+            "p192",
+            "p193",
+            "p194",
+            "p195",
+            "p196"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 yang untuk mencapai benda yang hendak diambilnya dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 197,
+            "start_column": 0,
+            "end_line": 210,
+            "end_column": 58
+          },
+          "passage_ids": [
+            "p197",
+            "p198",
+            "p199",
+            "p200",
+            "p201",
+            "p202",
+            "p203",
+            "p204",
+            "p205",
+            "p206",
+            "p207",
+            "p208",
+            "p209",
+            "p210"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 145,
+    "end_line": 210,
+    "source_span": {
+      "start_line": 145,
+      "start_column": 0,
+      "end_line": 210,
+      "end_column": 58
+    },
+    "notes": [
+      "Unsur 3 menyebut kejadian pada 24 Juli 2014, sedangkan uraian fakta terkait menyebut 24 Juli 2015."
+    ]
+  }
+}

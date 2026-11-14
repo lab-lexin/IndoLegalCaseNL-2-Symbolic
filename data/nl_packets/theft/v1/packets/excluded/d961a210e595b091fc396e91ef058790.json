@@ -1,0 +1,422 @@
+{
+  "packet_id": "d961a210e595b091fc396e91ef058790",
+  "case_id": "d961a210e595b091fc396e91ef058790",
+  "case_label": "d961a210e595b091fc396e91ef058790.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/d961a210e595b091fc396e91ef058790.xml",
+    "sha256": "93ed30e3957b53c3e6a20fdc52e4bbd7e9f8b8959821df9f1d3a04981b25d3b8",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 125,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p125"
+    },
+    {
+      "text": "menimbang bahwa unsur barangsiapa adalah menunjuk pada subyek hukum yaitu seseorang yang memiliki hak dan kewajiban yang memiliki kemampuan bertanggung jawab yang didakwa sebagai pelaku dari tindak pidana yang didakwakan kepadanya",
+      "line": 126,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 230,
+      "id": "p126"
+    },
+    {
+      "text": "menimbang bahwa menurut keterangan anak anak adalah benar bernama anak yang identitasnya sebagaimana tersebut dalam surat dakwaan sehingga anak yang dihadirkan di persidangan adalah benar subyek hukum yang dimaksud dalam",
+      "line": 127,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 220,
+      "id": "p127"
+    },
+    {
+      "text": "menimbang bahwa anak dapat mengikuti keseluruhan proses persidangan dengan baik dan anak dapat menjawab semua pertanyaan yang diajukan kepadanya dengan jelas dan runtut serta selama persidangan tidak ada hal yang menunjukkan bahwa anak dalam keadaan terganggu akal maupun kejiwaannya sehingga hakim berkesimpulan anak memiliki kemampuan bertanggung jawab",
+      "line": 128,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 354,
+      "id": "p128"
+    },
+    {
+      "text": "menimbang maka dengan demikian unsur barangsiapa ini telah terpenuhi",
+      "line": 129,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p129"
+    },
+    {
+      "text": "ad 2 unsur mengambil suatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 130,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 84,
+      "id": "p130"
+    },
+    {
+      "text": "menimbang bahwa pengertian mengambil adalah perbuatan menempatkan barang dalam kekuasaannya dengan sesuatu cara untuk memutuskan ikatan antara orang lain dengan barang kekayaannya itu artinya dengan cara apapun ketika perbuatan seseorang itu telah membuat putus ikatan antara orang lain dengan harta kekayaannya dan menempatkan barang tersebut ke dalam kekuasaan pelaku maka perbuatan tersebut dapat dikatakan sebagai perbuatan mengambil",
+      "line": 131,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 437,
+      "id": "p131"
+    },
+    {
+      "text": "menimbang bahwa pengertian unsur suatu barang sebagai tiap barang baik berwujud maupun tidak berwujud yang dapat dikuasai oleh manusia dan dapat menjadi obyek hukum yang dapat dipindahkan yang memiliki nilai ekonomis atau secara subyektif diperlukan oleh pemiliknya",
+      "line": 132,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 265,
+      "id": "p132"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan seluruhnya kepunyaan orang lain adalah pada barang tersebut sama sekali tidak ada hak milik dari pelaku atas barang tersebut sedangkan yang dimaksud dengan yang sebagian adalah kepunyaan orang lain adalah dalam suatu barang tersebut terdapat hak kebendaan lebih dari satu orang yang diantaranya adalah hak milik pelaku sendiri tetapi karena didalamnya juga terdapat hak milik orang lain maka pelaku tidak berhak secara sepihak atau tanpa izin pemilik lainnya melakukan suatu tindakan hukum apapun terhadap suatu barang tersebut",
+      "line": 133,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 564,
+      "id": "p133"
+    },
+    {
+      "text": "menimbang bahwa pada hari kamis 4 februari 2015 sekitar jam 11 00 wib anak dalam perjalanan pulang sehabis bermain dengan teman temannya melewati rumah saksi bambang hariyanto di dk kebak jetis rt 03 rw ix ds nangsri kec kebakkramat kab karanganyar dan anak melihat rumah tingkat yang belum selesai pembangunannya lantai duanya baru di dak dicor dan suasananya sepi",
+      "line": 134,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 365,
+      "id": "p134"
+    },
+    {
+      "text": "menimbang bahwa pada malam harinya yaitu hari jumat tanggal 5 februari 2015 sekitar jam 01 00 wib anak masuk rumah tersebut dengan cara awalnya anak naik ke pagar rumah selanjutnya berjalan melalui genteng rumah sebelahnya yang menempel di pagar rumah saksi bambang hariyanto kemudian memanjat tower air tempat penampungan air di samping rumah dan melompat ke teras lantai dua yang belum jadi atau baru di dak kemudian anak turun melalui tangga yang tidak berpintu dan masuk ke ruang bawah lantai dasar dan mengambil barang berupa 1 satu tablet merk advance 1 satu hp merk lg magna warna hitam 1 satu hp samsung galaxy young warna silver dan uang sebesar rp 30 000 tiga puluh ribu rupah yang semula berada di dalam dompet",
+      "line": 135,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 721,
+      "id": "p135"
+    },
+    {
+      "text": "menimbang bahwa barang barang sebagaimana tersebut di atas adalah berwujud yang dapat dikuasai oleh manusia dan dapat menjadi obyek hukum yang dapat dipindahkan serta memiliki nilai ekonomis sehingga termasuk dalam pengertian hukum suatu barang dan barang barang tersebut seluruhnya adalah milik saksi bambang hariyanto",
+      "line": 136,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 319,
+      "id": "p136"
+    },
+    {
+      "text": "menimbang bahwa anak telah menempatkan barang tersebut dalam kekuasaannya sehingga memutuskan ikatan antara saksi saksi bambang hariyanto sebagai pemilik dengan barang barang miliknya dengan demikian unsur ini telah terpenuhi",
+      "line": 137,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 225,
+      "id": "p137"
+    },
+    {
+      "text": "menimbang bahwa unsur ini dapat diartikan bahwa tujuan pelaku melakukan perbuatan mengambil sesuatu barang yang sebagian atau seluruhnya kepunyaan orang lain itu adalah untuk menguasai suatu barang itu seolah olah ia sebagai pemiliknya yang dilakukan tanpa adanya izin dari pemilik yang berhak pemilik yang sah",
+      "line": 138,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 310,
+      "id": "p138"
+    },
+    {
+      "text": "menimbang bahwa anak telah mengambil 1 satu tablet merk advance 1 satu hp merk lg magna warna hitam 1 satu hp samsung galaxy young warna silver dan uang sebesar rp 30 000 tiga puluh ribu rupah milik saksi bambang hariyanto tanpa sepengetahuan dan seijin saksi bambang hariyanto kemudian menjual hp merk galaxi seri young warna putih dengan harga rp 180 000 seratus delapan puluh ribu rupiah sedangkan hp lain yang tidak laku terjual beserta uang sejumlah rp 30 000 tiga puluh ribu dipakai sendiri oleh anak",
+      "line": 139,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 506,
+      "id": "p139"
+    },
+    {
+      "text": "menimbang bahwa perbuatan anak yang mengambil menjual dan memakai sendiri barang barang tersebut adalah merupakan perbuatan menguasai suatu barang itu seolah olah ia sebagai pemiliknya yang dilakukan tanpa adanya izin dari pemilik yang berhak sehingga unsur ini telah terpenuhi",
+      "line": 140,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 277,
+      "id": "p140"
+    },
+    {
+      "text": "ad 4 unsur pada waktu malam di dalam sebuah rumah ataupun pekarangan tertutup yang ada rumahnya oleh orang yang ada di situ dengan tidak diketahui dan tidak dikehendaki oleh yang berhak",
+      "line": 141,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 185,
+      "id": "p141"
+    },
+    {
+      "text": "menimbang bahwa unsur ini bersifat alternatif apabila salah satu elemen unsur telah tepenuhi maka unsur ini telah terbukti",
+      "line": 142,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 122,
+      "id": "p142"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan waktu malam menurut pasal 98 kuhp adalah waktu antara matahari terbenam dan matahari terbit yang dapat dipahami sebagai alasan pemberatan pidana karena waktu malam adalah waktu dimana orang pada umumnya beristirahat sehingga membutuhkan suasana yang aman dan nyaman",
+      "line": 143,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 302,
+      "id": "p143"
+    },
+    {
+      "text": "menimbang bahwa anak masuk ke rumah saksi bambang hariyanto sekitar pukul 01 00 wib atau suatu waktu saat matahari sudah terbenam dengan demikian anak melakukan perbuatan tersebut pada malam hari",
+      "line": 144,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 195,
+      "id": "p144"
+    },
+    {
+      "text": "menimbang yang dimaksud sebuah rumah adalah tempat kediaman yang dihuni siang dan malam sementara tempat kejadian dari perkara ini adalah rumah milik saksi bambang hariyanto yang digunakan sebagai tempat tinggal kediaman dengan demikian tempat kejadian perkara ini adalah rumah sebagaimana yang dipersyaratkan dalam unsur pasal ini maka dengan demikian unsur ini telah terpenuhi",
+      "line": 145,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 378,
+      "id": "p145"
+    },
+    {
+      "text": "ad 5 untuk masuk ke tempat kejahatan dengan jalan membongkar atau merusak atau memanjat atau menggunakan kunci palsu atau perintah palsu atau seragam palsu",
+      "line": 146,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 155,
+      "id": "p146"
+    },
+    {
+      "text": "menimbang bahwa unsur ini bersifat alternatif apabila salah satu elemen unsur telah tepenuhi maka unsur ini telah terbukti",
+      "line": 147,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 122,
+      "id": "p147"
+    },
+    {
+      "text": "menimbang bahwa anak masuk dengan cara memanjat pagar rumah selanjutnya anak berjalan melalui genteng rumah sebelahnya yang menempel di pagar rumah saksi bambang hariyanto selanjutnya anak memanjat tower air kemudian melompat ke teras lantai dua yang belum jadi dan baru di dak kemudian anak turun melalui tangga yang tidak berpintu dan masuk ke ruang bawah lantai",
+      "line": 148,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 364,
+      "id": "p148"
+    },
+    {
+      "text": "menimbang dengan demikian unsur untuk masuk ke tempat kejahatan dengan jalan memanjat telah terpenuhi",
+      "line": 149,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 101,
+      "id": "p149"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas anak dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 118,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 186,
+      "id": "c118"
+    },
+    {
+      "text": "menimbang bahwa anak didakwa dengan dakwaan tunggal melakukan perbuatan sebagaimana diatur dan diancam pidana dalam pasal 363 ayat 1 ke 3 dan ke 5 kuhp jo undang undang republik indonesia no 11 tahun 2012 tentang sistem peradilan pidana anak yang unsur unsurnya adalah sebagai berikut",
+      "line": 119,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 284,
+      "id": "c119"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 120,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c120"
+    },
+    {
+      "text": "2 mengambil suatu barang yang sebagian atau seluruhnya kepunyaan orang lain",
+      "line": 121,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 75,
+      "id": "c121"
+    },
+    {
+      "text": "3 dengan maksud untuk memilikinya secara melawan hukum",
+      "line": 122,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "c122"
+    },
+    {
+      "text": "4 pada waktu malam di dalam sebuah rumah ataupun pekarangan tertutup yang ada rumahnya oleh orang yang ada di situ dengan tidak diketahui dan tidak dikehendaki oleh yang berhak",
+      "line": 123,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 176,
+      "id": "c123"
+    },
+    {
+      "text": "5 untuk masuk ke tempat kejahatan dengan jalan membongkar atau merusak atau memanjat atau menggunakan kunci palsu atau perintah palsu atau seragam palsu",
+      "line": 124,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 152,
+      "id": "c124"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke 3 dan ke 5 KUHP jo UU RI No. 11 Tahun 2012 tentang Sistem Peradilan Pidana Anak"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 119,
+        "start_column": 0,
+        "end_line": 149,
+        "end_column": 101
+      },
+      "passage_ids": [
+        "p125",
+        "p126",
+        "p127",
+        "p128",
+        "p129",
+        "p130",
+        "p131",
+        "p132",
+        "p133",
+        "p134",
+        "p135",
+        "p136",
+        "p137",
+        "p138",
+        "p139",
+        "p140",
+        "p141",
+        "p142",
+        "p143",
+        "p144",
+        "p145",
+        "p146",
+        "p147",
+        "p148",
+        "p149"
+      ],
+      "context_ids": [
+        "c119",
+        "c120",
+        "c121",
+        "c122",
+        "c123",
+        "c124"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 125,
+            "start_column": 0,
+            "end_line": 129,
+            "end_column": 68
+          },
+          "passage_ids": [
+            "p125",
+            "p126",
+            "p127",
+            "p128",
+            "p129"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil suatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 130,
+            "start_column": 0,
+            "end_line": 137,
+            "end_column": 225
+          },
+          "passage_ids": [
+            "p130",
+            "p131",
+            "p132",
+            "p133",
+            "p134",
+            "p135",
+            "p136",
+            "p137"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": null,
+          "source_span": {
+            "start_line": 138,
+            "start_column": 0,
+            "end_line": 140,
+            "end_column": 277
+          },
+          "passage_ids": [
+            "p138",
+            "p139",
+            "p140"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur pada waktu malam di dalam sebuah rumah ataupun pekarangan tertutup yang ada rumahnya oleh orang yang ada di situ dengan tidak diketahui dan tidak dikehendaki oleh yang berhak",
+          "source_span": {
+            "start_line": 141,
+            "start_column": 0,
+            "end_line": 145,
+            "end_column": 378
+          },
+          "passage_ids": [
+            "p141",
+            "p142",
+            "p143",
+            "p144",
+            "p145"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 untuk masuk ke tempat kejahatan dengan jalan membongkar atau merusak atau memanjat atau menggunakan kunci palsu atau perintah palsu atau seragam palsu",
+          "source_span": {
+            "start_line": 146,
+            "start_column": 0,
+            "end_line": 149,
+            "end_column": 101
+          },
+          "passage_ids": [
+            "p146",
+            "p147",
+            "p148",
+            "p149"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 118,
+    "end_line": 149,
+    "source_span": {
+      "start_line": 118,
+      "start_column": 0,
+      "end_line": 149,
+      "end_column": 101
+    },
+    "notes": [
+      "Dalam pembahasan unsur 2, tanggal perjalanan dan pencurian disebut sebagai 4 dan 5 Februari 2015, berbeda dengan kronologi perkara 2016 di bagian sebelumnya."
+    ]
+  }
+}

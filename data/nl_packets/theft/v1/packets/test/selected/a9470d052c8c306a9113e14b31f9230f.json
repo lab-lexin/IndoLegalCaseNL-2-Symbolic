@@ -1,0 +1,893 @@
+{
+  "packet_id": "a9470d052c8c306a9113e14b31f9230f",
+  "case_id": "a9470d052c8c306a9113e14b31f9230f",
+  "case_label": "a9470d052c8c306a9113e14b31f9230f.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/a9470d052c8c306a9113e14b31f9230f.xml",
+    "sha256": "977b1848830cbfe9146ef80399288e7c00bd6c91126ade1dc1915c2e5d75ca80",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa sedangkan yang dimaksud dengan pencurian diatur dalam pasal 362 kuhp yang berbunyi sebagai berikut",
+      "line": 294,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 114,
+      "id": "p294"
+    },
+    {
+      "text": "barangsiapa mengambil suatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk memilikinya secara melawan hukum diancam karena pencurian 3 dengan pidana penjara paling lama lima tahun atau pidana denda paling banyak sembilan ratus rupiah",
+      "line": 295,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 264,
+      "id": "p295"
+    },
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 304,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p304"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah menunjuk kepada unsur pelaku tindak pidana bisa siapa saja yang nanti kesalahannya baru akan dipertimbangkan setelah orang tersebut perbuatannya memenuhi unsur dari pasal yang didakwakan",
+      "line": 305,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 243,
+      "id": "p305"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara ini dipersidangan telah dihadapkan dengan yang ada dalam surat dakwaan dengan demikian unsur barang siapa ini telah terpenuhi",
+      "line": 306,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 155,
+      "id": "p306"
+    },
+    {
+      "text": "ad 2 menganjurkan orang lain untuk melakukan tindak pidana",
+      "line": 307,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "p307"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum yang terungkap dipersidangan ternyata bahwa terdakwa sumino bin padmorejo pada hari selasa tanggal 20 austus 2013 di parkiran candi prambanan bertemu dengan saksi yulianto kemudian terdakwa menghubungi saksi ardi hermawan supaya datang setelah saksi ardi hermawan datang bergabung kemudian terdakwa sumino bin padmorejo menanyakan kepada saksi yulianto dan saksi ardi hermawan piye arep kerjo po ra dan atas pertanyaan terdakwa tersebut saksi yulianto dan saksi ardi hermawan sudah tahu maksudnya adalah ajakan untuk melakukan pencurian lalu saksi ardi hermawan dan saksi yulianto diajak terdakwa sumino bin padmorejo untuk ditunjukkan rumah korban hj sri maryati sunaryo di dusun kepatihan rt 02 rw 01 tamantirto kalasan sleman yang menurut keterangan terdakwa sumino adalah orang kaya karena kalau pergi selalu mengenakan banyak perhiasan selanjutnya setelah sampai didekat rumah korban terdakwa mengatakan bahwa terdakwa tidak bisa ikut karena terdakwa kenal dengan para tetangga disitu lalu terdakwa pergi duluan berjalan kembali ke parkiran candi prambanan sedangkan saksi yulianto dan saksi ardi hermawan setelah ditunjukkan rumah korban lalu mengamati keadaan sekitar rumah tersebut tidak beberapa lama kemudian saksi yulianto dan saksi ardi hermawan kembali ke parkiran candi prambanan bertemu dengan terdakwa sumino bin padmorejo setelah bercakap cakap sampai sore sekitar pukul 17 00 wib terdakwa pulang ke rumahnya sedangkan saksi yulianto dan saksi ardi hermawan pergi ke pasar untuk membeli peralatan berupa 2 dua buah pisau stainless dan lakban untuk keperluan mencuri",
+      "line": 308,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 1615,
+      "id": "p308"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian terdakwa telah memberikan keterangan kepada saksi yulinato dan saksi ardi hermawan untuk melakukan pencurian di rumah korban hj sri maryati sunaryo di dusun kepatihan rt 02 rw 01 tamantirto kalasan sleman oleh karena itu unsur menganjurkan orang lain untuk melakukan tindak pidana telah terpenuhi",
+      "line": 309,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 328,
+      "id": "p309"
+    },
+    {
+      "text": "ad 3 unsur mengambil suatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk memilikinya secara melawan hukum",
+      "line": 310,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 137,
+      "id": "p310"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum yang terungkap dipersidangan atas anjuran dari terdakwa sumino bin padmorejo saksi yulianto bersama saksi ardi hermawan telah mengambil barang barang berupa uang perhiasan imitasi 2 dua buah kamera dan hp selanjutnya barang barang milik saksi korban hj sri umiyati sunaryo oleh saksi yulianto dan saksi ardi hermawan dibawa ke terminal solo lalu setelah dihitung hasilnya dibagi bertiga rp 1 000 000 00 untuk saksi yulianto rp 1 000 000 00 untuk saksi ardi hermawan sedangkan untuk terdakwa sumino sebesar rp 500 000 sedangkan barang 1 satu buah hp merek nokia bagian untuk saksi yulianto tetapi kemudian dijual kepada saksi ardi hermawan rp 50 000 berbagai acesoris perhiasan serta 2 dua camera dibawa saksi ardi hermawan rencananya akan dijual dan hasilnya nanti akan dibagi dua antara saksi yulianto dan saksi ardi hermawan dengan demikian unsur mengambil barang sesuatu yang seluruhnya kepunyaan orang lain dengan maksud dimiliki secara melawan hak telah terpenuhi",
+      "line": 311,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 1001,
+      "id": "p311"
+    },
+    {
+      "text": "ad 4 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian itu atau bila tertangkap tangan untuk memungkinkan diri sendiri atau peserta lainnya untuk melarikan diri atau untuk tetap menguasai barang yang dicuri",
+      "line": 312,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 309,
+      "id": "p312"
+    },
+    {
+      "text": "menimbang bahwa fakta fakta hukum yang terungkap dipersidangan bahwa pada saat di ruang utama rumah korban hj sri umiyati sunaryo saksi yulianto bersama saksi ardi hermawan mencari barang barang berharga yang dapat diambil saksi yulianto berhasil mendapat uang di dalam tas di atas kursi tamu serta di dalam amplop di tumpukan buku dan saat itu pisau stanles yang dibawa saksi yulianto diletakkan di meja yang ada di dekat situ ketika saksi ardi hermawan dan saksi yulianto masih sibuk mencari barang barang berharga tiba tiba korban hj sri umi yati 4 dan seketika itu saksi ardi hermawan dan saksi yulianto berusaha sembunyi di kamar sebelah kamar korban yang tidak terkunci saksi yulianto bersembunyi dibalik pintu sedangkan saksi ardi hermawan sembunyi di dekat lemari kemudian korban hj sri umiyati sunaryo masuk ke kamar tempat saksi yulianto dan saksi ardi hermawan bersembunyi lalu menyalakan lampunya dan korban melihat saksi ardi hermawan yang sedang bersembunyi di dekat lemari korban hj sri umiyati sunaryo langsung berteriak tulung tulung tulung sambil berusaha lari namun tersandung meja hingga terjatuh seketika itu saksi ardi hermawan mengejar korban hj sri umiyati sunaryo dan menindih tubuh korban hj sri umiyati sunaryo yang dalam keadaan tengkurap kemudian kedua tangan korban ditarik ke punggung dipegangi oleh saksi ardi hermawan",
+      "line": 313,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 1350,
+      "id": "p313"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya karena saat itu korban hj sri umiyati sunaryo masih berteriak teriak tulung tulung tulung saksi ardi hermawan kemudian mengambil taplak meja yang ada didekatnya digunakan untuk menyumbat mulut korban hj sri umiyati sunaryo namun korban hj sri umiyati sunaryo masih berteriak teriak serta memberontak saksi yulianto kemudian kebelakang mengambil palu dikotak peralatan yang kemudian palu tersebut dipukulkan pada kepala korban hj sri umiyati sunaryo sebanyak 5 lima kali dari arah belakang namun korban hj sri umiyati sunaryo masih berteriak teriak minta tolong kemudian saksi yulianto mengambil alih untuk mengatasi korban hj sri umiyati sunaryo sedangkan saksi ardi hermawan menuju jendela untuk melihat situasi di luar rumah memastikan tidak ada yang mendengar teriakan korban hj sri umiyati sunaryo",
+      "line": 314,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 829,
+      "id": "p314"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya saksi yulianto mengambil pisau stainless di atas meja dan menusuk korban hj sri umiyati sunaryo sebanyak 2 dua kali pada bagian punggung dan pinggang akhirnya korban hj sri umiyati sunaryo berhenti teriak teriak dan terdengar mengorok",
+      "line": 315,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 262,
+      "id": "p315"
+    },
+    {
+      "text": "menimbang bahwa setelah korban hj sri umiyati sunaryo diam tidak bergerak lagi saksi yulianto masuk ke dalam kamar korban yang diikuti oleh saksi ardi hermawan 4 untuk mencari barang barang berharga yang dapat diambil di dalam kamar korban hj",
+      "line": 316,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 242,
+      "id": "p316"
+    },
+    {
+      "text": "sri umiyati sunaryo tersebut saksi yulianto berhasil mendapatkan 1 satu buah hp merek nokia seri 3210 warna silver biru 2 dua buah camera serta berbagai macam acesoris perhiasan sedangkan saksi ardi hermawan tidak mendapatkan apa apa",
+      "line": 317,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 233,
+      "id": "p317"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum tersebut apakah perbuatan saksi yulianto dan saksi ardi hermawan dalam melakukan pencurian dan telah melakukan kekerasan terhadap saksi korban dapat dipertanggung jawabkan kepada terdakwa sumino bin padmorejo menimbang bahwa dalam hal penganjuran berlaku ketentuan dalam pasal 55 ayat 2 kuhp yang pada pokoknya terhadap penganjur hanya tindak pidana yang sengaja dianjurkan saja yang diperhitungkan beserta akibat akibatnya",
+      "line": 318,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 463,
+      "id": "p318"
+    },
+    {
+      "text": "menimbang bahwa terdakwa ketika bertemu dengan saksi yulianto dan saksi ardi hermawan tidak pernah membicarakan cara cara dan alat alat yang akan dipergunakan untuk melakukan pencurian terdakwa hanya menunjukkan rumah korban hj sri maryati sunaryo yang terdakwa katakan sebagai orang janda kaya yang hidup sendiri",
+      "line": 319,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 313,
+      "id": "p319"
+    },
+    {
+      "text": "menimbang bahwa oleh karena itu menurut majelis sebagai penganjur terdakwa tidak dapat dimintai pertanggung jawaban perbuatan saksi yulianto dan saksi ardi hermawan yang dalam melakukan pencurian dilakukan dengan kekerasan terhadap korban hj sri umiyati sunaryo",
+      "line": 320,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 261,
+      "id": "p320"
+    },
+    {
+      "text": "menimbang bahwa majelis sependapat dengan dalil pembelaan penasihat hukum terdakwa bahwa terdakwa tidak dapat dipertanggungjawabkan berdasarkan ketentuan pasal 365 ayat 4 kuhp jo pasal 55 ayat 1 ke 2 kuhp sebagaimana didakwakan oleh penuntut umum akan tetapi majelis tidak sependapat jika kemudian terdakwa harus dibebaskan oleh karena dari fakta dipersidangan perbuatan terdakwa sumino mengajurkan tersebut memenuhi unsur menganjurkan melakukan tindak pidana 4 menimbang bahwa dalam beberapa putusan mahkamah agung telah menjatuhkan putusan dengan menjatuhkan hukuman pidana terhadap terdakwa walaupun tindak pidana tersebut tidak didakwakan asalkan pasal yang dikenakan terhadap terdakwa tersebut adalah tindak pidana yang sejenis dan ancaman hukumannya lebih ringan misalnya didakwakan melanggar pasal 360 ayat 1 akan tetapi yang terbukti adalah pasal 360 ayat 2 vide putusan mahakamah agung ri no 693 k pid 1986 tanggal 12 juli 1986 dan putusan mahkamah agung ri no 675 k pid 1987 tanggal 21 maret 1989 didakwakan pasal 340 pasal 338 tetapi yang terbukti terdakwa hanya sebagai membantu melakukan walaupun tidak didakwakan akan tetapi terdakwa tetap dihukum sebagai pembantu melakukan tindak pidana pembunuhan berencana vide putusan mahkamah agung ri no 1671 k pid 1996 tanggal 18 maret 1997",
+      "line": 321,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 1295,
+      "id": "p321"
+    },
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 337,
+      "section": "fakta_hukum",
+      "column_start": 233,
+      "column_end": 255,
+      "id": "p337"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah menunjuk kepada unsur pelaku tindak pidana bisa siapa saja yang nanti kesalahannya baru akan dipertimbangkan setelah orang tersebut perbuatannya memenuhi unsur dari pasal yang didakwakan",
+      "line": 338,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 243,
+      "id": "p338"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara ini dipersidangan telah diperhadapkan seseorang yang mengaku bernama sumino bin padmorejo yang identitasnya cocok dengan yang ada dalam surat dakwaan dengan demikian unsur barang siapa ini telah terpenuhi",
+      "line": 339,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 234,
+      "id": "p339"
+    },
+    {
+      "text": "ad 2 menganjurkan orang lain untuk melakukan tindak pidana",
+      "line": 340,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "p340"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum yang terungkap dipersidangan ternyata bahwa terdakwa sumino bin padmorejo pada hari selasa tanggal 20 austus 2013 di parkiran candi prambanan bertemu dengan saksi yulianto kemudian terdakwa menghubungi saksi ardi hermawan supaya datang setelah saksi ardi hermawan datang bergabung kemudian terdakwa sumino bin padmorejo menanyakan kepada saksi yulianto dan saksi ardi hermawan piye arep kerjo po ra dan atas pertanyaan terdakwa tersebut saksi yulianto dan saksi ardi hermawan sudah tahu maksudnya adalah ajakan untuk melakukan pencurian lalu saksi ardi hermawan dan saksi yulianto 4 maryati sunaryo di dusun kepatihan rt 02 rw 01 tamantirto kalasan sleman yang menurut keterangan terdakwa sumino adalah orang kaya karena kalau pergi selalu mengenakan banyak perhiasan selanjutnya setelah sampai didekat rumah korban terdakwa mengatakan bahwa terdakwa tidak bisa ikut karena terdakwa kenal dengan para tetangga disitu lalu terdakwa pergi duluan berjalan kembali ke parkiran candi prambanan sedangkan saksi yulianto dan saksi ardi hermawan setelah ditunjukkan rumah korban lalu mengamati keadaan sekitar rumah tersebut tidak beberapa lama kemudian saksi yulianto dan saksi ardi hermawan kembali ke parkiran candi prambanan bertemu dengan terdakwa sumino bin padmorejo setelah bercakap cakap sampai sore sekitar pukul 17 00 wib terdakwa pulang ke rumahnya sedangkan saksi yulianto dan saksi ardi hermawan pergi ke pasar untuk membeli peralatan berupa 2 dua buah pisau stainless dan lakban untuk keperluan mencuri",
+      "line": 341,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 1542,
+      "id": "p341"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian terdakwa telah memberikan keterangan kepada saksi yulinato dan saksi ardi hermawan untuk melakukan pencurian di rumah korban hj sri maryati sunaryo di dusun kepatihan rt 02 rw 01 tamantirto kalasan sleman oleh karena itu unsur menganjurkan orang lain untuk melakukan tindak pidana telah terpenuhi",
+      "line": 342,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 328,
+      "id": "p342"
+    },
+    {
+      "text": "ad 3 unsur mengambil suatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk memilikinya secara melawan hukum",
+      "line": 343,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 137,
+      "id": "p343"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum yang terungkap dipersidangan atas anjuran dari terdakwa sumino bin padmorejo saksi yulianto bersama saksi ardi hermawan telah mengambil barang barang berupa uang perhiasan imitasi 2 dua buah kamera dan hp selanjutnya barang barang milik saksi korban hj sri umiyati sunaryo oleh saksi yulianto dan saksi ardi hermawan dibawa ke terminal solo lalu setelah dihitung hasilnya dibagi bertiga rp 1 000 000 00 untuk saksi yulianto rp 1 000 000 00 untuk saksi ardi hermawan sedangkan untuk terdakwa sumino sebesar rp 500 000 sedangkan barang 1 satu buah hp merek nokia bagian untuk saksi yulianto tetapi kemudian dijual kepada saksi ardi hermawan rp 50 000 berbagai acesoris perhiasan serta 2 dua camera dibawa saksi ardi hermawan 4 rencananya akan dijual dan hasilnya nanti akan dibagi dua antara saski yulianto dan saksi ardi hermawan dengan demikian unsur mengambil barang sesuatu yang seluruhnya kepunyaan orang lain dengan maksud dimiliki secara melawan hak telah terpenuhi",
+      "line": 344,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 1003,
+      "id": "p344"
+    },
+    {
+      "text": "ad 4 dilakukan pada waktu malam dalam sebuah rumah atau di pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada di situ tanpa diketahui atau tanpa dikehendaki oleh yang berhak",
+      "line": 345,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 195,
+      "id": "p345"
+    },
+    {
+      "text": "menimbang bahwa dari fakta yang terungkap dipersidangan bahwa terdakwa sumino bin padmorejo ketika bertemu dengan saksi yulinato dan saksi ardi hermawan di parkiran candi prambanan pada hari selasa tanggal 20 agustus 2013 dimulai sekitar pukul 09 00 wib kemudian terdakwa menunjukkan rumah korban kepada saksi yulianto dan saksi ardi hermawan kemudian kembali bertemu di parkiran candi prambanan sampai dengan sekitar pukul 17 00 wib terdakwa pulang ke rumah sedangkan saksi yuianto dan saksi ardi hermawan kemudian pergi membeli perlatan pisau stainless dan lakban di pasar sehingga terdakwa dapat memastikan waktu dilakukannya pencurian atas anjuran terdakwa dilakukan pada waktu malam hari dan sasaran yang ditunjukkan oleh terdakwa adalah rumah tinggal dari korban hj sri umiyati sunaryo dan ternyata saksi yulianto dan saksi ardi hermawan melakukan pencurian di rumah korban hj sri umiyati sunaryo antara pukul 20 00 wib sampai dengan pukul 04 00 wib sehingga menurut majelis unsur ini telah terpenuhi dalam perbuatan terdakwa",
+      "line": 346,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 1031,
+      "id": "p346"
+    },
+    {
+      "text": "ad 5 dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 347,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p347"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukm yang terungkap dipersidangan terdakwa dalam menganjurkan melakukan tidak pidana pencurian dilakukan kepada saksi yulianto dan saksi ardi hermawan dan atas anjuran tersebut saksi yulianto dan saksi 4 sama sedemikian eratnya sehingga perbuatan terdakwa telah memenuhi unsur dilakukan oleh dua orang dengan bersekutu",
+      "line": 348,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 345,
+      "id": "p348"
+    },
+    {
+      "text": "ad 6 yang untuk masuk ke tempat melakukan kejahatan atau untuk dapat mengambil barang yang hendak dicuri itu dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 349,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 235,
+      "id": "p349"
+    },
+    {
+      "text": "menimbang bahwa ketika terdakwa menunjukkan rumah korban kepada saksi yulianto dan saksi ardi hermawan terdakwa mengetahui bahwa rumah tersebut selalu dalam keadaan tertutup dengan keliling yang tinggi sehingga ketika terdakwa menganjurkan saksi yulianto dan saksi ardi hermawan untuk melakukan pencurian dirumah korban jelas terdakwa dapat membayangkan bahwa untuk dapat mengambil barang dari dalam rumah korban haruslah dilakukan dengan cara memanjat tembok pagar rumah tersebut dengan demikian ketika saksi yulianto dan saksi ardi hermawan dalam melakukan pencurian untuk memasuki pekarangan dan rumah korban dilakukan dengan cara memanjat tembok dan membuka genteng rumah korban adalah sesuai dengan anjuran yang dilakukan oleh terdakwa dengan demikian unsur inipun telah terpenuhi",
+      "line": 350,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 785,
+      "id": "p350"
+    },
+    {
+      "text": "menimbang bahwa oleh karena perbuatan terdakwa telah memenuhi unsur tindak pidana yang ancamannya lebih ringan dari pada yang didakwakan dan pasalnya sejenis dengan yang didakwakan maka sesuai yurisprudensi mahkamah agung kepada terdakwa tetap dihukum",
+      "line": 351,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 251,
+      "id": "p351"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa terdakwa didakwa dengan dakwaan alternatif yaitu kesatu melanggar pasal 55 ayat 1 ke 2 kuhp jo pasal 365 ayat 4 kuhp atau kedua akan langsung membuktikan dakwaan yang bersesuaian dengan fakta yang terungkap dipersidangan dimana pada awalnya saksi yulianto bertemu dengan terdakwa sumino dan terdakwa ardi hermawan di parkiran candi prambanan dan mereka bertiga merencanakan untuk melakukan pencurian di rumah korban hj sri umiyati sunaryo dengan demikian majelis memilih akan membuktikan dakwaan kesatu melanggar pasal 55 ayat 1 ke 2 kuhp jo pasal 365 ayat 4 kuhp",
+      "line": 278,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 579,
+      "id": "c278"
+    },
+    {
+      "text": "menimbang bahwa pasal 55 kuhp berbunyi sebagai berikut",
+      "line": 279,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "c279"
+    },
+    {
+      "text": "pasal 55",
+      "line": 280,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 8,
+      "id": "c280"
+    },
+    {
+      "text": "1 dipidana sebagai pelaku tindak pidana",
+      "line": 281,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 39,
+      "id": "c281"
+    },
+    {
+      "text": "1 mereka yang melakukan yang menyuruh melakukan dan yang turut serta melakukan tindak pidana itu",
+      "line": 282,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 96,
+      "id": "c282"
+    },
+    {
+      "text": "2 mereka yang dengan memberi atau menjanjikan sesuatu dengan menyalahgunakan kekuasaan atau martabat dengan kekerasan ancaman atau penyesatan atau dengan memberi kesempatan sarana atau keterangan sengaja menganjurkan orang lain supaya melakukan tindak pidana itu",
+      "line": 283,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 262,
+      "id": "c283"
+    },
+    {
+      "text": "2 terhadap penganjur hanya tindak pidana yang sengaja dianjurkan saja yang diperhitungkan beserta akibat akibatnya",
+      "line": 284,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 114,
+      "id": "c284"
+    },
+    {
+      "text": "menimbang bahwa pasal 365 kuhp berbunyi sebagai berikut",
+      "line": 285,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "c285"
+    },
+    {
+      "text": "1 diancam dengan pidana penjara paling lama sembilan tahun pencurian yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian itu atau bila tertangkap tangan untuk memungkinkan diri sendiri atau peserta lainnya untuk melarikan diri atau untuk tetap menguasai barang yang dicuri",
+      "line": 286,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 373,
+      "id": "c286"
+    },
+    {
+      "text": "2 diancam dengan pidana penjara paling lama dua belas tahun",
+      "line": 287,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "c287"
+    },
+    {
+      "text": "1 bila perbuatan dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya dijalan umum atau dalam kereta api atau trem yang sedang berjalan",
+      "line": 288,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 171,
+      "id": "c288"
+    },
+    {
+      "text": "2 bila perbuatan dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 289,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 69,
+      "id": "c289"
+    },
+    {
+      "text": "3 bila yang bersalah masuk ke tempat melakukan kejahatan dengan merusak atau memanjat ataa dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 290,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 164,
+      "id": "c290"
+    },
+    {
+      "text": "4 bila perbuatan mengakibatkan luka berat",
+      "line": 291,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 41,
+      "id": "c291"
+    },
+    {
+      "text": "3 bila perbuatan itu mengakibatkan kematian maka yang bersalah diancam dengan pidana penjara paling lama lima belas tahun kuhp 35 89 366",
+      "line": 292,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 136,
+      "id": "c292"
+    },
+    {
+      "text": "4 diancam dengan pidana mati atau pidana penjara seumur hidup atau pidana penjara selama waktu tertentu paling lama dua puluh tahun bila perbuatan itu mengakibatkan luka berat atau kematian dan dilakukan oleh dua orang atau lebih dengan bersekutu disertai pula oleh salah satu hal yang diterangkan dalam nomor 1 dan 3",
+      "line": 293,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 317,
+      "id": "c293"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur unsur dari pasal 55 ayat 1 ke 2 kuhp jo pasal 365 ayat 4 kuhp adalah sebagai berikut",
+      "line": 296,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 122,
+      "id": "c296"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 297,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c297"
+    },
+    {
+      "text": "2 menganjurkan orang lain untuk melakukan tindak pidana",
+      "line": 298,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "c298"
+    },
+    {
+      "text": "3 mengambil suatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk memilikinya secara melawan hukum",
+      "line": 299,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 128,
+      "id": "c299"
+    },
+    {
+      "text": "4 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian itu atau bila tertangkap tangan untuk memungkinkan diri sendiri atau peserta lainnya untuk melarikan diri atau untuk tetap menguasai barang yang dicuri",
+      "line": 300,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 306,
+      "id": "c300"
+    },
+    {
+      "text": "5 perbuatan itu mengakibatkan luka berat atau kematian",
+      "line": 301,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "c301"
+    },
+    {
+      "text": "6 dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 302,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "c302"
+    },
+    {
+      "text": "7 perbuatan tersebut dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya dijalan umum atau dalam kereta api atau trem yang sedang berjalan dan atau bila yang bersalah masuk ke tempat melakukan kejahatan dengan merusak atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 303,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 347,
+      "id": "c303"
+    },
+    {
+      "text": "menimbang bahwa bunyi pasal 363 kuhp adalah sebagai berikut",
+      "line": 322,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "c322"
+    },
+    {
+      "text": "pasal 363",
+      "line": 323,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 9,
+      "id": "c323"
+    },
+    {
+      "text": "1 diancam dengan pidana penjara paling lama tujuh tahun",
+      "line": 324,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "c324"
+    },
+    {
+      "text": "1 pencurian ternak",
+      "line": 325,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 18,
+      "id": "c325"
+    },
+    {
+      "text": "2 pencurian pada waktu terjadi kebakaran letusan banjir gempa bumi atau gempa laut gunung meletus kapal karam kapal terdampar kecelakaan kereta api huru hara pemberontakan atau bahaya perang",
+      "line": 326,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 190,
+      "id": "c326"
+    },
+    {
+      "text": "3 pencurian pada waktu malam dalam sebuah rumah atau di pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada di situ tanpa diketahui atau tanpa dikehendaki oleh yang berhak",
+      "line": 327,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 192,
+      "id": "c327"
+    },
+    {
+      "text": "4 pencurian yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 328,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 69,
+      "id": "c328"
+    },
+    {
+      "text": "5 pencurian yang untuk masuk ke tempat melakukan kejahatan atau untuk dapat mengambil barang yang hendak dicuri itu dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 329,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 242,
+      "id": "c329"
+    },
+    {
+      "text": "2 bila pencurian tersebut dalam nomor 3 disertai dengan salah satu hal dalam nomor 4 dan 5 maka perbuatan itu diancam dengan pidana penjara paling lama sembilan tahun",
+      "line": 330,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 166,
+      "id": "c330"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur dari pasal 55 ayat 1 ke 2 kuhp jo pasal 363 ayat 1 ke 3 4 5 adalah sebagai berikut",
+      "line": 331,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 120,
+      "id": "c331"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 332,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c332"
+    },
+    {
+      "text": "2 menganjurkan orang lain melakukan tindak pidana",
+      "line": 333,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 49,
+      "id": "c333"
+    },
+    {
+      "text": "3 mengambil barang sesuatu yang sebagian atau seluruhnya milik orang lain dengan maksud dimiliki secara melawan hukum",
+      "line": 334,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 117,
+      "id": "c334"
+    },
+    {
+      "text": "4 dilakukan pada waktu malam dalam sebuah rumah atau di pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada di situ tanpa diketahui atau tanpa dikehendaki oleh yang berhak",
+      "line": 335,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 192,
+      "id": "c335"
+    },
+    {
+      "text": "5 dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 336,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "c336"
+    },
+    {
+      "text": "6 yang untuk masuk ke tempat melakukan kejahatan atau untuk dapat mengambil barang yang hendak dicuri itu dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 337,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 232,
+      "id": "c337"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 55 ayat 1 ke 2 KUHP jo Pasal 365 ayat 4 KUHP"
+      ],
+      "charge": "dakwaan kesatu",
+      "source_span": {
+        "start_line": 278,
+        "start_column": 0,
+        "end_line": 321,
+        "end_column": 1295
+      },
+      "passage_ids": [
+        "p294",
+        "p295",
+        "p304",
+        "p305",
+        "p306",
+        "p307",
+        "p308",
+        "p309",
+        "p310",
+        "p311",
+        "p312",
+        "p313",
+        "p314",
+        "p315",
+        "p316",
+        "p317",
+        "p318",
+        "p319",
+        "p320",
+        "p321"
+      ],
+      "context_ids": [
+        "c278",
+        "c279",
+        "c280",
+        "c281",
+        "c282",
+        "c283",
+        "c284",
+        "c285",
+        "c286",
+        "c287",
+        "c288",
+        "c289",
+        "c290",
+        "c291",
+        "c292",
+        "c293",
+        "c296",
+        "c297",
+        "c298",
+        "c299",
+        "c300",
+        "c301",
+        "c302",
+        "c303"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 304,
+            "start_column": 0,
+            "end_line": 306,
+            "end_column": 155
+          },
+          "passage_ids": [
+            "p304",
+            "p305",
+            "p306"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 menganjurkan orang lain untuk melakukan tindak pidana",
+          "source_span": {
+            "start_line": 307,
+            "start_column": 0,
+            "end_line": 309,
+            "end_column": 328
+          },
+          "passage_ids": [
+            "p307",
+            "p308",
+            "p309"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 unsur mengambil suatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk memilikinya secara melawan hukum",
+          "source_span": {
+            "start_line": 310,
+            "start_column": 0,
+            "end_line": 311,
+            "end_column": 1001
+          },
+          "passage_ids": [
+            "p310",
+            "p311"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian itu atau bila tertangkap tangan untuk memungkinkan diri sendiri atau peserta lainnya untuk melarikan diri atau untuk tetap menguasai barang yang dicuri",
+          "source_span": {
+            "start_line": 312,
+            "start_column": 0,
+            "end_line": 317,
+            "end_column": 233
+          },
+          "passage_ids": [
+            "p312",
+            "p313",
+            "p314",
+            "p315",
+            "p316",
+            "p317"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "articles": [
+        "Pasal 55 ayat 1 ke 2 KUHP jo Pasal 363 ayat 1 ke 3, 4, 5 KUHP"
+      ],
+      "charge": "penerapan tindak pidana lebih ringan dari dakwaan kesatu",
+      "source_span": {
+        "start_line": 322,
+        "start_column": 0,
+        "end_line": 351,
+        "end_column": 251
+      },
+      "passage_ids": [
+        "p337",
+        "p338",
+        "p339",
+        "p340",
+        "p341",
+        "p342",
+        "p343",
+        "p344",
+        "p345",
+        "p346",
+        "p347",
+        "p348",
+        "p349",
+        "p350",
+        "p351"
+      ],
+      "context_ids": [
+        "c322",
+        "c323",
+        "c324",
+        "c325",
+        "c326",
+        "c327",
+        "c328",
+        "c329",
+        "c330",
+        "c331",
+        "c332",
+        "c333",
+        "c334",
+        "c335",
+        "c336",
+        "c337"
+      ],
+      "elements": [
+        {
+          "id": "a2_u1",
+          "heading": "ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 337,
+            "start_column": 233,
+            "end_line": 339,
+            "end_column": 234
+          },
+          "passage_ids": [
+            "p337",
+            "p338",
+            "p339"
+          ]
+        },
+        {
+          "id": "a2_u2",
+          "heading": "ad 2 menganjurkan orang lain untuk melakukan tindak pidana",
+          "source_span": {
+            "start_line": 340,
+            "start_column": 0,
+            "end_line": 342,
+            "end_column": 328
+          },
+          "passage_ids": [
+            "p340",
+            "p341",
+            "p342"
+          ]
+        },
+        {
+          "id": "a2_u3",
+          "heading": "ad 3 unsur mengambil suatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk memilikinya secara melawan hukum",
+          "source_span": {
+            "start_line": 343,
+            "start_column": 0,
+            "end_line": 344,
+            "end_column": 1003
+          },
+          "passage_ids": [
+            "p343",
+            "p344"
+          ]
+        },
+        {
+          "id": "a2_u4",
+          "heading": "ad 4 dilakukan pada waktu malam dalam sebuah rumah atau di pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada di situ tanpa diketahui atau tanpa dikehendaki oleh yang berhak",
+          "source_span": {
+            "start_line": 345,
+            "start_column": 0,
+            "end_line": 346,
+            "end_column": 1031
+          },
+          "passage_ids": [
+            "p345",
+            "p346"
+          ]
+        },
+        {
+          "id": "a2_u5",
+          "heading": "ad 5 dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 347,
+            "start_column": 0,
+            "end_line": 348,
+            "end_column": 345
+          },
+          "passage_ids": [
+            "p347",
+            "p348"
+          ]
+        },
+        {
+          "id": "a2_u6",
+          "heading": "ad 6 yang untuk masuk ke tempat melakukan kejahatan atau untuk dapat mengambil barang yang hendak dicuri itu dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 349,
+            "start_column": 0,
+            "end_line": 350,
+            "end_column": 785
+          },
+          "passage_ids": [
+            "p349",
+            "p350"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 278,
+    "end_line": 351,
+    "source_span": {
+      "start_line": 278,
+      "start_column": 0,
+      "end_line": 351,
+      "end_column": 251
+    },
+    "notes": [
+      "The source has OCR-like spelling and name inconsistencies and embedded numeric artifacts; all selected wording is retained verbatim.",
+      "The first article inventory lists seven items, but only Ad 1 through Ad 4 have separate discussions before the court turns to the lighter Article 363 offense."
+    ]
+  }
+}

@@ -1,0 +1,383 @@
+{
+  "packet_id": "205a43bcc04ca077ff9db3ecb27c817c",
+  "case_id": "205a43bcc04ca077ff9db3ecb27c817c",
+  "case_label": "205a43bcc04ca077ff9db3ecb27c817c.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/205a43bcc04ca077ff9db3ecb27c817c.xml",
+    "sha256": "6a49bac845fcd1097ca8d3fc51cb179601f8f0b5fc900510ccccd7006f216134",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa berdasarkan pasal 182 ayat 4 kuhap dasar majelis hakim untuk melakukan musyawarah dalam rangka menjatuhkan putusanan adalah surat dakwaan dan fakta hukum yang terungkap di persidangan karenanya yang harus dipertimbangkan lebih lanjut adalah apakah berdasarkan fakta fakta hukum tersebut terdakwa dapat dinyatakan telah melakukan tindak pidana sebagaimana yang didakwakan kepadanya",
+      "line": 102,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 396,
+      "id": "p102"
+    },
+    {
+      "text": "menimbang bahwa untuk dapat menyatakan seseorang telah melakukan suatu tindak pidana maka perbuatannya haruslah memenuhi seluruh rumusan unsur dari delik yang didakwakan kepadanya",
+      "line": 103,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 179,
+      "id": "p103"
+    },
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 111,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p111"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa menurut undang undang adalah setiap orang subyek hukum sebagai pendukung hak dan kewajiban yang dapat diminta pertanggungjawaban atas perbuatan toerekeningsvatbaar yang dilakukannya sehingga unsur ini mengacu kepada barang siapa setiap orang subyek hukum yang didakwa sebagai pelaku suatu tindak pidana",
+      "line": 112,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 352,
+      "id": "p112"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur tersebut di atas majelis hakim akan mempertimbangkan sebagai berikut",
+      "line": 113,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 99,
+      "id": "p113"
+    },
+    {
+      "text": "bahwa di depan persidangan penuntut umum telah menghadapkan seorang laki laki yang bernama jajang nurjaman alias uje bin nosin dengan segala identitasnya sebagaimana tertera dalam surat dakwaan penuntut umum dan bersesuaian dengan hasil pemeriksaan di depan persidangan",
+      "line": 114,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 269,
+      "id": "p114"
+    },
+    {
+      "text": "bahwa orang tersebut dihadapkan sebagai terdakwa yang diduga melakukan suatu tindak pidana sebagaimana isi dakwaan penuntut umum",
+      "line": 115,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 128,
+      "id": "p115"
+    },
+    {
+      "text": "bahwa selama proses persidangan terdakwa dapat mengikutinya dengan baik menjawab pertanyaan dan memberikan keterangan dengan lancar tanpa mengalami hambatan",
+      "line": 116,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 156,
+      "id": "p116"
+    },
+    {
+      "text": "bahwa dari pemeriksaan surat surat yang berhubungan dengan berkas perkara majelis hakim tidak menemukan bukti yang menerangkan bahwa terdakwa adalah orang yang tidak cakap atau tidak mampu bertindak dan tidak mampu mempertanggungjawabkan perbuatannya secara hukum",
+      "line": 117,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 263,
+      "id": "p117"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan pertimbangan tersebut di atas majelis hakim berkeyakinan bahwa unsur barang siapa telah terpenuhi secara sah menurut hukum",
+      "line": 118,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 163,
+      "id": "p118"
+    },
+    {
+      "text": "ad 2 unsur mengambil",
+      "line": 119,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "p119"
+    },
+    {
+      "text": "yang dimaksud dengan mengambil adalah memindahkan sesuatu dari tempat semula ketempat lain sehingga sesuatu yang diambil tersebut lepas dari kekuasaan pemiliknya",
+      "line": 120,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 161,
+      "id": "p120"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap dipersidangan pada mulanya sesuatu yang diambil tersebut berupa 1 satu unit sepeda motor honda scoopy warna merah nopol t 6105 ym yang beralamat di desa sukamandijaya kecamatan ciasem kabupaten subang namun kemudian barang tersebut dibawa oleh terdakwa kepada saksi away di kp cibeunying desa wantilan kecamatan cipeundeuy kabupaten subang dari hal tersebut diatas jelaslah terlihat bahwa sepeda motor tersebut telah berpindah dari tempat semula dan oleh karena perpindahan tersebut bukan dilakukan oleh pemiliknya maka pemiliknya sudah tidak menguasai lagi sepeda motor tersebut dengan kata lain 1 satu unit sepeda motor honda scoopy warna merah nopol t 6105 ym tersebut telah lepas dari kekuasaan pemiliknya dengan demikian unsur ini telah terpenuhi",
+      "line": 121,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 800,
+      "id": "p121"
+    },
+    {
+      "text": "ad 3 unsur barang",
+      "line": 122,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p122"
+    },
+    {
+      "text": "barang adalah suatu benda baik yang berwujud atau tidak berwujud baik benda tetap atau bergerak yang mempunyai nilai ekonomis dalam masyarakat",
+      "line": 123,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 142,
+      "id": "p123"
+    },
+    {
+      "text": "menimbang bahwa dari fakta yang terungkap di persidangan yang menjadi obyek dalam perkara ini adalah 1 satu unit sepeda motor honda scoopy warna merah nopol t 6105 ym tersebut adalah merupakan memiliki nilai ekonomis yang untuk mendapatkannya harus ditebus atau ditukar dengan sejumlah uang dengan demikian barang barang tersebut jelaslah merupakan benda yang berwujud yang biasa dipergunakan dan perolehannya harus memakai sejumlah uang dengan demikian unsur ini telah terpenuhi",
+      "line": 124,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 479,
+      "id": "p124"
+    },
+    {
+      "text": "ad 4 unsur yang seluruhnya atau sebagaian milik orang lain",
+      "line": 125,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "p125"
+    },
+    {
+      "text": "menimbang bahwa dari fakta yang terungkap dipersidangan baik keterangan para saksi maupun terdakwa yang saling bersesuaian 1 satu unit sepeda motor honda scoopy warna merah nopol t 6105 ym adalah kepunyaan saksi korban dan bukan kepunyaan terdakwa karenanya unsur barang tersebut seluruhnya milik orang lain juga telah terpenuhi",
+      "line": 126,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 328,
+      "id": "p126"
+    },
+    {
+      "text": "menimbang bahwa dari fakta yang terungkap dipersidangan ternyata maksud terdakwa mengambil 1 satu unit sepeda motor honda scoopy warna merah nopol t 6105 ym akan digunakan oleh terdakwa atau akan dijual nantinya",
+      "line": 127,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 211,
+      "id": "p127"
+    },
+    {
+      "text": "menimbang bahwa dalam hukum pidana perbuatan akan digunakan sendiri atau nantinya akan dijual mencerminkan kehendak untuk memiliki karena dengan menjual seolah olah si terdakwa sebagai pemilik sepeda motor suzuki smash warna biru hitam tersebut dengan demikian maksud terdakwa mengambil barang tersebut adalah untuk dimiliki",
+      "line": 128,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 324,
+      "id": "p128"
+    },
+    {
+      "text": "menimbang bahwa oleh karena dalam mengambil 1 satu unit sepeda motor honda scoopy warna merah nopol t 6105 ym tersebut terdakwa tidak meminta izin kepada pemiliknya dan sebaliknya pemilik sepeda motor suzuki smash warna biru hitam tersebut tidak pula memberi izin kepada terdakwa maka kehendak terdakwa untuk memiliki barang tersebut adalah bertentangan dengan hukum dengan demikian unsur ini telah terpenuhi",
+      "line": 129,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 408,
+      "id": "p129"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa terdakwa telah di dakwa oleh penuntut umum dengan dakwaan subsidair itas maka majelis hakim terlebih dahulu mempertimbangkan dakwaan primer sebagaimana diatur dalam pasal 363 kuhp yang unsur unsurnya sebagai berikut",
+      "line": 104,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 231,
+      "id": "c104"
+    },
+    {
+      "text": "1 unsur barang siapa",
+      "line": 105,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "c105"
+    },
+    {
+      "text": "2 unsur mengambil",
+      "line": 106,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "c106"
+    },
+    {
+      "text": "3 unsur barang",
+      "line": 107,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c107"
+    },
+    {
+      "text": "4 unsur yang seluruhnya atau sebagaian milik orang lain",
+      "line": 108,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "c108"
+    },
+    {
+      "text": "5 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 109,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "c109"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim akan mempertimbangkan sebagai berikut",
+      "line": 110,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 97,
+      "id": "c110"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 KUHP"
+      ],
+      "charge": "dakwaan primair",
+      "source_span": {
+        "start_line": 102,
+        "start_column": 0,
+        "end_line": 129,
+        "end_column": 408
+      },
+      "passage_ids": [
+        "p102",
+        "p103",
+        "p111",
+        "p112",
+        "p113",
+        "p114",
+        "p115",
+        "p116",
+        "p117",
+        "p118",
+        "p119",
+        "p120",
+        "p121",
+        "p122",
+        "p123",
+        "p124",
+        "p125",
+        "p126",
+        "p127",
+        "p128",
+        "p129"
+      ],
+      "context_ids": [
+        "c104",
+        "c105",
+        "c106",
+        "c107",
+        "c108",
+        "c109",
+        "c110"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 111,
+            "start_column": 0,
+            "end_line": 118,
+            "end_column": 163
+          },
+          "passage_ids": [
+            "p111",
+            "p112",
+            "p113",
+            "p114",
+            "p115",
+            "p116",
+            "p117",
+            "p118"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil",
+          "source_span": {
+            "start_line": 119,
+            "start_column": 0,
+            "end_line": 121,
+            "end_column": 800
+          },
+          "passage_ids": [
+            "p119",
+            "p120",
+            "p121"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur barang",
+          "source_span": {
+            "start_line": 122,
+            "start_column": 0,
+            "end_line": 124,
+            "end_column": 479
+          },
+          "passage_ids": [
+            "p122",
+            "p123",
+            "p124"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur yang seluruhnya atau sebagaian milik orang lain",
+          "source_span": {
+            "start_line": 125,
+            "start_column": 0,
+            "end_line": 126,
+            "end_column": 328
+          },
+          "passage_ids": [
+            "p125",
+            "p126"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": null,
+          "source_span": {
+            "start_line": 127,
+            "start_column": 0,
+            "end_line": 129,
+            "end_column": 408
+          },
+          "passage_ids": [
+            "p127",
+            "p128",
+            "p129"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 102,
+    "end_line": 129,
+    "source_span": {
+      "start_line": 102,
+      "start_column": 0,
+      "end_line": 129,
+      "end_column": 408
+    },
+    "notes": [
+      "Line 104 identifies the examined primary charge as Pasal 363 KUHP, while the indictment and later judgment references identify Pasal 362; the operative ruling calls it dakwaan tunggal.",
+      "The five-item inventory includes the intent-to-own-unlawfully discussion at lines 127-129, but it has no explicit Ad 5 heading.",
+      "Lines 128-129 refer to a Suzuki Smash, while this discussion and the case facts identify a Honda Scoopy; source wording is preserved."
+    ]
+  }
+}

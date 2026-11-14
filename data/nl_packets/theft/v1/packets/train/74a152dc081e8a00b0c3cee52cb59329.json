@@ -1,0 +1,443 @@
+{
+  "packet_id": "74a152dc081e8a00b0c3cee52cb59329",
+  "case_id": "74a152dc081e8a00b0c3cee52cb59329",
+  "case_label": "74a152dc081e8a00b0c3cee52cb59329.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/74a152dc081e8a00b0c3cee52cb59329.xml",
+    "sha256": "792dcde5689e5b8af4ea74d353f22a09cf8c25d4db0a558b313d6b8afa82c15b",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "unsur barang siapa",
+      "line": 154,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 18,
+      "id": "p154"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksudkan dengan unsur barangsiapa adalah adanya subyek hukum yang dalam hal ini orang sebagai pelaku tindak pidana dan atas tindak pidana yang dilakukannya orang tersebut secara jasmani maupun rohaninya mampu untuk bertanggung jawab",
+      "line": 155,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 256,
+      "id": "p155"
+    },
+    {
+      "text": "menimbang bahwa dalam persidangan perkara ini jaksa penuntut umum telah mengajukan terdakwa i ahmad ud bin suhawi dan terdakwa ii musaini bin muis sebagai subyek hukum selaku terdakwa mengingat peranannya dalam suatu peristiwa tindak pidana dimana berdasarkan keterangan saksi maupun keterangan terdakwa sendiri ternyata selama dalam pemeriksaan perkara ini terdakwa memiliki kemampuan untuk mengikuti jalannya persidangan dengan baik dan tidak pula ditemukan adanya perilaku jasmani maupun rohani dalam diri terdakwa yang berdasarkan alasan alasan pembenar dan pemaaf dalam hukum pidana dapat melepaskannya dari kemampuan untuk bertanggung jawab dengan kata lain terdakwa merupakan seorang pribadi yang memiliki kemampuan untuk bertanggung jawab atas perbuatannya baik secara jasmani maupun rohani",
+      "line": 156,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 798,
+      "id": "p156"
+    },
+    {
+      "text": "menimbang bahwa atas uraian tersebut diatas maka oleh majelis hakim berpenilaian unsur barang siapa telah terpenuhi",
+      "line": 157,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 115,
+      "id": "p157"
+    },
+    {
+      "text": "unsur mengambil suatu barang",
+      "line": 158,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 28,
+      "id": "p158"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah pelaku memegang barang dan kemudian barang tersebut untuk dibawa sehingga berpindah tempat dari tempat semula ke tempat lain yang mana barang diartikan sebagi benda yang berwujud ataupun tak berwujud",
+      "line": 159,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 253,
+      "id": "p159"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum mereka terdakwa bersama sama nuraini dan irul langsung mengambil udang jenis vanami udang putih dengan cara pertama tama menebarkan jaring kedalam kolam tambak lalu menarik jaring secara perlahan ke tepi kolam dan memasukkan udang udang hasil tangkapan ke dalam 3 tiga karung plastik warna putih seluruhnya seberat 130 kg sekitar pukul 04 00 wib dibawa terdakwa i ahmad ud bin suhawi ke pasar blambangan banyuwangi dan berhasil dijual per kilo sebesar rp 62 000 enam puluh dua ribu rupiah sehingga total keseluruhan sebesar rp 8 050 000 delapan juta lima puluh ribu rupiah atau sekitar jumlah itu sehingga majelis hakim berpendapat dengan berpindahnya 3 tiga karung plastik warna putih seluruhnya seberat 130 kg dari dalam kolam tambak kemudian dibawa keluar dengan cara memasukkan udang udang hasil tangkapan ke dalam 3 tiga karung plastik warna putih seluruhnya seberat 130 kg sekitar pukul 04 00 wib dibawa terdakwa i ahmad ud bin suhawi ke pasar blambangan banyuwangi merupakan perbuatan dari para terdakwa untuk mengambil udang udang tersebut",
+      "line": 160,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1087,
+      "id": "p160"
+    },
+    {
+      "text": "menimbang bahwa atas uraian tersebut diatas maka oleh hakim berpenilaian unsur mengambil suatu barang telah terpenuhi",
+      "line": 161,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 117,
+      "id": "p161"
+    },
+    {
+      "text": "unsur yang seluruhnya atu sebagian adalah kepunyaan orang lain",
+      "line": 162,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 62,
+      "id": "p162"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud seluruh atau sebagian milik orang lain adalah barang tersebut seluruhnya bukan milik sendiri atupun sebagian dari barang tersebut masih milik orang lain sehingga tidak mempunyai hak secara penuh atas barang tersebut",
+      "line": 163,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 245,
+      "id": "p163"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum di persidangan yang menyatakan benar udang udang hasil tangkapan sebanyak 3 tiga karung plastik warna putih seluruhnya seberat 130 kg adalah milik dari saksi yenti sehingga majelis hakim berpendapat udang udang hasil tangkapan sebanyak 3 tiga karung plastik warna putih seluruhnya seberat 130 kg tersebut bukan milik dari para terdakwa tetapi seluruhnya adalah milik dari saksi yenti",
+      "line": 164,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 423,
+      "id": "p164"
+    },
+    {
+      "text": "menimbang bahwa atas uraian tersebut diatas maka oleh hakim berpenilaian unsur yang seluruhnya atau sebagian adalah kepunyaan orang lain telah terpenuhi",
+      "line": 165,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 152,
+      "id": "p165"
+    },
+    {
+      "text": "unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 166,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "p166"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan maksud untuk memiliki secara melawan hukum adalah maksud memiliki tersebut dilakukan dengan cara yang bertentangan dengan pemiliknya melawan hukum",
+      "line": 167,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 183,
+      "id": "p167"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum di persidangan yang menyatakan benar perbuatan para terdakwa bersama sama nuraini saini irul serta ervin membawa udang udang hasil tangkapan sebanyak 3 tiga karung plastik warna putih seluruhnya seberat 130 kg dan menjualnya ke pasar blambangan tersebut tanpa sepengetahuan dan seijin yenti sehingga majelis hakim berpendapat para terdakwa yang dengan maksud membawa udang udang hasil tangkapan sebanyak 3 tiga karung plastik warna putih seluruhnya seberat 130 kg dan menjualnya ke pasar blambangan tersebut dilakukan dengan cara yang bertentangan dengan pemiliknya oleh karena tidak dikehendaki atau tanpa ijin dari pemiliknya yaitu saksi yenti",
+      "line": 168,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 685,
+      "id": "p168"
+    },
+    {
+      "text": "menimbang bahwa atas uraian tersebut diatas maka oleh majelis hakim berpenilaian unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 169,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 152,
+      "id": "p169"
+    },
+    {
+      "text": "unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 170,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 353,
+      "id": "p170"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum benar pada hari sabtu tanggal 30 januari 2016 sekitar pukul 00 30 wib sesampainya di sekitar lokasi tambak terdakwa i ahmad ud bin suhawi memotong pagar kawat tambak memakai 1 satu buah tang lalu mereka terdakwa bersama sama nuraini saini irul serta ervin seluruhnya belum tertangkap berjalan kaki masuk ke dalam lokasi tambak udang melalui gorong gorong sebelah utara timur karena situasi di dalam tambak tersebut ternyata dijaga oleh karyawan yenti kemudian saini belum tertangkap mendatangi saksi narno nur cholis bin jhono dan saksi pahrom bin asri sambil mengacungkan 1 satu buah senjata tajam jenis clurit mengatakan wes meneng ae ojo rame rame tak pateni sudah diam saja jangan rame rame saya bunuh sehingga dengan perasaan takut saksi narno nur cholis bin jhono dan saksi pahrom bin asri diam tidak melakukan perlawanan lalu terdakwa ii musaini bin muis serta ervin belum tertangkap membawa karyawan yenti masing masing atas nama saksi narno nur cholis bin jhono dan saksi pahrom bin asri ke dalam pos mengikat kedua tangan dan kedua kakinya menggunakan tali raffia sehingga majelis hakim berpendapat bahwa perbuatan para terdakwa bersama sama nuraini saini irul serta ervin melakukan pencurian udang udang sebanyak 3 tiga karung plastik warna putih seluruhnya seberat 130 kg tersebut sebelumnya oleh saini belum tertangkap mendatangi saksi narno nur cholis bin jhono dan saksi pahrom bin asri sambil mengacungkan 1 satu buah senjata tajam jenis clurit mengatakan wes meneng ae ojo rame rame tak pateni sudah diam saja jangan rame rame hal ini menunjukkan adanya kekerasan dan ancaman kekerasan terhadap saksi narno nur cholis bin jhono dan saksi pahrom bin asri",
+      "line": 171,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1710,
+      "id": "p171"
+    },
+    {
+      "text": "menimbang bahwa oleh karena pencurian tersebut dilakukan oleh bersama sama nuraini saini irul serta ervin maka majelis hakim berpendapat pencurian tersebut dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 172,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 208,
+      "id": "p172"
+    },
+    {
+      "text": "menimbang bahwa atas uraian tersebut diatas maka oleh majelis hakim berpenilaian unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri dilakukan oleh dua orang atau lebih dengan bersekutu telah terpenuhi",
+      "line": 173,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 450,
+      "id": "p173"
+    },
+    {
+      "text": "unsur di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya atau di jalan umum atau di dalam kereta api atau trem yang sedang berjalan",
+      "line": 174,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 157,
+      "id": "p174"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan malam adalah sebagaimana dimaksud dalam pasal 98 adalah waktu antara matahari terbenam dan terbit kembali sedangkan pekarangan tertutup adalah dataran tanah yang sekeliling ada pagar dan tanda tanda lain yang dapat dianggap batas",
+      "line": 175,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 266,
+      "id": "p175"
+    },
+    {
+      "text": "menimbang bahwa oleh karena berdasarkan fakta hukum tersebut diatas pencurian tersebut dilakukan sekira jam pukul 00 30 wib maka pencurian tersebut terjadi pada malam hari dan oleh karena pencurian tersebut dilakukan di dalam tambak yang ada pagarnya pencurian tersebut dilakukan dalam pekarangan tertutup",
+      "line": 176,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 305,
+      "id": "p176"
+    },
+    {
+      "text": "menimbang bahwa atas uraian tersebut diatas maka oleh majelis hakim berpenilaian unsur diwaktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya atau di jalan umum atau di dalam kereta api atau trem yang sedang berjalan telah terpenuhi",
+      "line": 177,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 253,
+      "id": "p177"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas para terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 145,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "c145"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa telah didakwa oleh penuntut umum dengan dakwaan subsideritas maka majelis hakim terlebih dahulu mempertimbangkan dakwaan primer sebagaimana diatur dalam pasal 365 ayat 2 ke 2 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 146,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 252,
+      "id": "c146"
+    },
+    {
+      "text": "1 unsur barang siapa",
+      "line": 147,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "c147"
+    },
+    {
+      "text": "2 unsur mengambil suatu barang",
+      "line": 148,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 30,
+      "id": "c148"
+    },
+    {
+      "text": "3 unsur seluruhnya atau sebagian adalah kepunyaan orang lain",
+      "line": 149,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "c149"
+    },
+    {
+      "text": "4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 150,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "c150"
+    },
+    {
+      "text": "5 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 151,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 355,
+      "id": "c151"
+    },
+    {
+      "text": "6 unsur di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya atau di jalan umum atau di dalam kereta api atau trem yang sedang berjalan",
+      "line": 152,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 159,
+      "id": "c152"
+    },
+    {
+      "text": "menimbang bahwa untuk membuktikan unsure unsur tersebut diatas apakah telah terpenuhi atau belum terpenuhi maka majelis hakim akan menguraikan unsure unsure tersebut diatas sebagai berikut",
+      "line": 153,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 188,
+      "id": "c153"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat 2 ke 2 KUHP"
+      ],
+      "charge": "dakwaan primer",
+      "source_span": {
+        "start_line": 146,
+        "start_column": 0,
+        "end_line": 177,
+        "end_column": 253
+      },
+      "passage_ids": [
+        "p154",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177"
+      ],
+      "context_ids": [
+        "c146",
+        "c147",
+        "c148",
+        "c149",
+        "c150",
+        "c151",
+        "c152",
+        "c153"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "unsur barang siapa",
+          "source_span": {
+            "start_line": 154,
+            "start_column": 0,
+            "end_line": 157,
+            "end_column": 115
+          },
+          "passage_ids": [
+            "p154",
+            "p155",
+            "p156",
+            "p157"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "unsur mengambil suatu barang",
+          "source_span": {
+            "start_line": 158,
+            "start_column": 0,
+            "end_line": 161,
+            "end_column": 117
+          },
+          "passage_ids": [
+            "p158",
+            "p159",
+            "p160",
+            "p161"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "unsur yang seluruhnya atu sebagian adalah kepunyaan orang lain",
+          "source_span": {
+            "start_line": 162,
+            "start_column": 0,
+            "end_line": 165,
+            "end_column": 152
+          },
+          "passage_ids": [
+            "p162",
+            "p163",
+            "p164",
+            "p165"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 166,
+            "start_column": 0,
+            "end_line": 169,
+            "end_column": 152
+          },
+          "passage_ids": [
+            "p166",
+            "p167",
+            "p168",
+            "p169"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 170,
+            "start_column": 0,
+            "end_line": 173,
+            "end_column": 450
+          },
+          "passage_ids": [
+            "p170",
+            "p171",
+            "p172",
+            "p173"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "unsur di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya atau di jalan umum atau di dalam kereta api atau trem yang sedang berjalan",
+          "source_span": {
+            "start_line": 174,
+            "start_column": 0,
+            "end_line": 177,
+            "end_column": 253
+          },
+          "passage_ids": [
+            "p174",
+            "p175",
+            "p176",
+            "p177"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 145,
+    "end_line": 177,
+    "source_span": {
+      "start_line": 145,
+      "start_column": 0,
+      "end_line": 177,
+      "end_column": 253
+    },
+    "notes": [
+      "The court examines the primary charge and states that the subsidiary charge need not be considered after finding the primary charge proved.",
+      "Pasal 98 is cited to define malam, not as a separately examined charge."
+    ]
+  }
+}

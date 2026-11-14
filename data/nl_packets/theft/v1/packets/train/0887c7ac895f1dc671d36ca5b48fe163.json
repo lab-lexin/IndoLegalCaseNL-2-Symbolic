@@ -1,0 +1,520 @@
+{
+  "packet_id": "0887c7ac895f1dc671d36ca5b48fe163",
+  "case_id": "0887c7ac895f1dc671d36ca5b48fe163",
+  "case_label": "0887c7ac895f1dc671d36ca5b48fe163.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/0887c7ac895f1dc671d36ca5b48fe163.xml",
+    "sha256": "fb014783e4908738a1832439e992945f846a40393144f6e4d41c6c10d0ef7ff9",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p218"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud disini adalah manusia selaku subyek hukum yang mampu melakukan perbuatan hukum dan mampu mempertanggungjawabkan perbuatannya secara hukum",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 167,
+      "id": "p219"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara ini yang menjadi subyek hukum sebagaimana surat dakwaan yang diajukan oleh penuntut umum adalah terdakwa sofwan bin tusirin dan dari hasil pemeriksaan dipersidangan terdakwa telah pula membenarkan nama dan identitas sebagaimana disebutkan dalam surat dakwaan sehingga terhadap diri terdakwa tersebut menurut majelis hakim tidak terjadi adanya kesalahan orang subyek hukum error in persona",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 418,
+      "id": "p220"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana teori pembuktian pidana untuk terpenuhinya suatu peristiwa pidana disamping adanya perbuatan yang dilarang dari perbuatan tersebut yang kepadanya dapat dimintakan pertanggungjawaban secara yuridis",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 224,
+      "id": "p221"
+    },
+    {
+      "text": "menimbang bahwa karenanya untuk membuktikan unsur ini tidaklah sebatas hanya pada pembenaran identitas terdakwa semata sebagaimana yang terdapat dalam surat dakwaan akan tetapi haruslah dibuktikan dahulu apakah perbuatan materil sebagaimana yang telah didakwakan telah terbukti menurut hukum dan selanjutnya harus pula dibuktikan bahwa terdakwa lah pelakunya",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 358,
+      "id": "p222"
+    },
+    {
+      "text": "menimbang bahwa sebelum majelis hakim mempertimbangkan terbukti atau tidaknya terdakwa yang melakukan tindak pidana sebagaimana yang didakwakan terlebih dahulu akan dibuktikan unsur unsur lainnya yang merupakan perbuatan materiil sebagaimana dalam dakwaan",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 255,
+      "id": "p223"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang",
+      "line": 224,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 35,
+      "id": "p224"
+    },
+    {
+      "text": "menimbang bahwa pengambilan yang diperlukan untuk pencurian adalah pengambilan bigen mahtig yaitu karena kehendak sendiri atau tanpa persetujuan yang menguasai barang hal ini sebagaimana dikemukakan oleh noyon langemeyer sedang menurut simons dan pompe bahwa mengambil berarti pelaku menarik barang itu dan menempatkan dalam penguasaannya",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 338,
+      "id": "p225"
+    },
+    {
+      "text": "menimbang bahwa sehingga dapat disimpulkan mengambil dalam unsur ini adalah memindahkan sesuatu barang yang diambil dari tempatnya semula ke tempat lain sehingga yang diambil tersebut berpindah tempat dan lepas dari penguasaan pemiliknya",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 237,
+      "id": "p226"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan sesuatu barang adalah suatu benda baik berwujud atau tidak berwujud baik bergerak maupun tidak bergerak dan mempunyai nilai ekonomis dalam masyarakat",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 186,
+      "id": "p227"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana fakta hukum yang dapat diyakini kebenarannya terdakwa sofwan bin tusirin pada hari senin tanggal 19 januari 2015 sekitar pukul 17 00 wib telah mengambil plat alumunium yang terdiri dari 77 tujuh puluh tujuh kotak suara pemilu dari alumunium dan 330 tiga ratus tiga puluh batang alumunium dari dalam gudang komisi pemilihan umum kpu kabupaten madiun yang terletak di jalan suhud nosingo nomor 6 kelurahan kejuron kecamatan taman kota madiun",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 467,
+      "id": "p228"
+    },
+    {
+      "text": "menimbang bahwa terdakwa sofwan bin tusirin mengambil barang barang tersebut dengan cara sebelumnya terdakwa sofwan bin tusirin terlebih dahulu menelepon saksi rudy candra alias hasan dan menawarkan kertas bekas selanjutnya meminta rudy candra alias hasan untuk datang di gudang kpu kab madiun dimana terdakwa sofwan bin tusirin telah menunggu di depan gudang kpu kabupaten madiun",
+      "line": 229,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 380,
+      "id": "p229"
+    },
+    {
+      "text": "menimbang bahwa tidak lama berselang saksi rudy candra bersama dengan saksi sumardi datang dengan mengendarai mobil pick up putih ae 8110 b milik saksi rudy candra selanjutnya terdakwa yang telah menunggu kedatangan meraka membuka pintu pagar lalu membuka pintu gudang kpu dengan menggunakan anak kunci palsu yang telah terdakwa buat di tukang kunci pada tahun 2009",
+      "line": 230,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 365,
+      "id": "p230"
+    },
+    {
+      "text": "menimbang bahwar saksi rudy candra alias hasan dan saksi sumardi kemudian memasukkan mobil pick up ke halaman gudang kpu selanjutnya turun dari mobil dan mengikuti terdakwa sofwan bin tusirin masuk ke dalam gudang kpu kabupaten madiun",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 234,
+      "id": "p231"
+    },
+    {
+      "text": "menimbang bahwa karena didalam gudang kpu kabupaten madiun terdakwa tidak menemukan kertas bekas selanjutnya terdakwa sofwan bin tusirin berkata kepada saksi rudy candra itu saja sambil menunjuk tumpukan plat aluminium dengan maksud untuk dijual kepada saksi rudy candra lalu terdakwa sofwan bin tusirin berkata kepada saksi rudy candra nggak apa apa itu sudah rusak yang baru sudah dipindah ke nglames sehingga saksi rudy candra alias hasan percaya dan mau membeli dengan kesepakatan harga _unk_ 000 00 per kilogram",
+      "line": 232,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 516,
+      "id": "p232"
+    },
+    {
+      "text": "menimbang bahwa plat alumunium yang terdiri dari 77 tujuh puluh tujuh kotak suara pemilu dari alumunium dan 330 tiga ratus tiga puluh batang alumunium kemudian terdakwa sofwan bin tusirin naikkan ke mobil pick up bersama dengan saksi sumardi selanjutnya ditutupi terpal dan dibawa pergi oleh saksi rudy candra bersama dengan saksi sumardi dan dititipkan di rumah saksi hasan basri",
+      "line": 233,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 380,
+      "id": "p233"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian fakta tersebut dapatlah diketahui bahwa perbuatan terdakwa sofwan bin tusirin tersebut telah masuk dalam kategori mengambil karena barang barang yang diambil oleh terdakwa sofwan bin tusirin telah berpindah tempat dan penguasaan dari sebelumnya berada dalam penguasaan pemiliknya kemudian berpindah menjualnya sedang berpindahnya barang barang tersebut adalah karena merupakan perbuatan terdakwa sofwan bin tusirin",
+      "line": 234,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 449,
+      "id": "p234"
+    },
+    {
+      "text": "menimbang bahwa dapat pula diketahui bahwa barang yang diambil oleh terdakwa sofwan bin tusirin merupakan benda berwujud serta mempunyai nilai ekonomis atau dapat dinilai dengan uang dimana untuk harga plat alumunium perkilogramnya laku terjual _unk_ 000 00",
+      "line": 235,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 257,
+      "id": "p235"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian cukup beralasan bagi majelis hakim untuk menyatakan unsur mengambil sesuatu barang telah terpenuhi menurut hukum oleh perbuatan terdakwa",
+      "line": 236,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 168,
+      "id": "p236"
+    },
+    {
+      "text": "ad 3 unsur seluruhnya atau sebagian milik orang lain",
+      "line": 237,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "p237"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan keterangan terdakwa sofwan bin tusirin yang satu dengan lainnya saling bersesuaian bahwa barang barang yang diambil oleh terdakwa yaitu plat alumunium yang terdiri dari 77 tujuh puluh tujuh kotak suara pemilu dari alumunium dan 330 tiga ratus tiga puluh batang alumunium seluruhnya adalah milik dari komisi pemilihan umum kabupaten madiun",
+      "line": 238,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 393,
+      "id": "p238"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian cukup beralasan bagi majelis hakim untuk menyatakan unsur seluruhnya atau sebagian milik orang lain telah terpenuhi menurut hukum oleh perbuatan terdakwa",
+      "line": 239,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 185,
+      "id": "p239"
+    },
+    {
+      "text": "ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 240,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p240"
+    },
+    {
+      "text": "menimbang bahwa yang dikehendaki oleh unsur ini adalah sipelaku atau terdakwa sofwan bin tusirin mempunyai niat atau kehendak dalam dirinya untuk mempunyai atau memiliki suatu benda atau barang yang bukan miliknya dimana terdakwa sofwan bin tusirin bukanlah orang yang berwenang untuk itu hal ini juga dikaitkan dengan apakah pemilik barang telah memberikan ijin pada tedakwa sofwan bin tusirin untuk membawa barang tersebut sehingga apa yang ia lakukan bertentangan dengan hukum atau bertentangan dengan kehendak orang lain",
+      "line": 241,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 524,
+      "id": "p241"
+    },
+    {
+      "text": "menimbang bahwa kehendak untuk memiliki tersebut selain dari kenyataan kehendak terdakwa sofwan bin tusirin untuk benar benar memakai mempergunakan juga dapat terlihat apabila kehendak tersebut berupa maksud untuk menjual atau menggadaikan karena hal ini mencerminkan bahwa seolah olah ia sebagai pemilik dari barang tersebut",
+      "line": 242,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 325,
+      "id": "p242"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap barang barang berupa plat alumunium yang terdiri dari 77 tujuh puluh tujuh kotak suara pemilu dari alumunium dan 330 tiga ratus tiga puluh batang alumunium yang telah diambil terdakwa sofwan bin tusirin langsung dijual kepada saksi rudy candra dengan harga _unk_ 000 00 perkilogramnya",
+      "line": 243,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 333,
+      "id": "p243"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa sofwan bin tusirin mengambil barang barang milik kpu kabupaten madiun adalah tanpa seijin dari pihak kpu kabupaten madiun",
+      "line": 244,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 156,
+      "id": "p244"
+    },
+    {
+      "text": "menimbang bahwa dari uraian pertimbangan diatas dapatlah disimpulkan perbuatan terdakwa sofwan bin tusirin dapatlah dikategorikan sebagai kehendak untuk memiliki dan oleh karena kehendaknya tanpa seizin dari pemilik barang disamping itu terdakwa sofwan bin tusirin bukan pula orang yang berwenang atas kekuasaannya sendiri untuk mengambil barang tersebut maka sudah tentu maksud atau kehendak terdakwa sofwan bin tusirin mengambil barang tersebut bertentangan dengan hukum dan kehendak orang lain",
+      "line": 245,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 496,
+      "id": "p245"
+    },
+    {
+      "text": "dengan demikian terhadap unsur ini telah terpenuhi menurut hukum oleh perbuatan terdakwa",
+      "line": 246,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 88,
+      "id": "p246"
+    },
+    {
+      "text": "ad 5 unsur untuk dapat masuk ketempat kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 247,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 217,
+      "id": "p247"
+    },
+    {
+      "text": "menimbang bahwa sesuai fakta yang terungkap dipersidangan berdasarkan persesuain keterangan para saksi dan pengakuan terdakwa sofwan bin tusirin barang barang yang hilang berupa plat alumunium yang terdiri dari 77 tujuh puluh tujuh kotak suara pemilu dari alumunium dan 330 tiga ratus tiga puluh batang alumunium sebelumnya disimpan di dalam gudang kpu kabupaten madiun dimana gudang tersebut berpagar dan dalam keadaan terkunci",
+      "line": 248,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 428,
+      "id": "p248"
+    },
+    {
+      "text": "menimbang bahwa terdakwa bisa masuk kedalam gudang kpu kabupaten madiun tempat dimana barang plat alumunium berada adalah dengan cara membuka kunci pintu dengan memakai anak kunci yang telah",
+      "line": 249,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 190,
+      "id": "p249"
+    },
+    {
+      "text": "menimbang bahwa cara yang dilakukan oleh terdakwa sofwan bin tusirin untuk dapat masuk gudang kpu kabupaten madiun dan mengambil barang merupakan cara yang diisyaratkan oleh unsur pasal ini dengan demikian terhadap unsur ini telah terpenuhi menurut hukum oleh perbuatan terdakwa",
+      "line": 250,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 278,
+      "id": "p250"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa berdasarkan pasal 182 ayat 4 kuhap yang menjadi dasar bagi hakim untuk bermusyawarah mengambil keputusan adalah surat dakwaan dan fakta fakta hukum yang terungkap selama persidangan karenanya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan sebagaimana termuat dalam surat dakwaan penuntut umum",
+      "line": 209,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 415,
+      "id": "c209"
+    },
+    {
+      "text": "menimbang bahwa untuk dapat menyatakan seseorang telah melakukan suatu tindak pidana maka perbuatannya haruslah memenuhi seluruh rumusan unsur dari delik yang didakwakan kepadanya",
+      "line": 210,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 179,
+      "id": "c210"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan melanggar pasal 363 ayat 1 ke 5 kitab undang undang hukum pidana yang mempunyai unsur unsur",
+      "line": 211,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 164,
+      "id": "c211"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c212"
+    },
+    {
+      "text": "2 mengambil sesuatu barang",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "c213"
+    },
+    {
+      "text": "3 seluruhnya atau sebagian milik orang lain",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 43,
+      "id": "c214"
+    },
+    {
+      "text": "4 dengan maksud untuk dimiliki dikuasai secara melawan hukum",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "c215"
+    },
+    {
+      "text": "5 untuk dapat masuk ketempat kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 208,
+      "id": "c216"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 217,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c217"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke 5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 211,
+        "start_column": 0,
+        "end_line": 250,
+        "end_column": 278
+      },
+      "passage_ids": [
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238",
+        "p239",
+        "p240",
+        "p241",
+        "p242",
+        "p243",
+        "p244",
+        "p245",
+        "p246",
+        "p247",
+        "p248",
+        "p249",
+        "p250"
+      ],
+      "context_ids": [
+        "c211",
+        "c212",
+        "c213",
+        "c214",
+        "c215",
+        "c216",
+        "c217"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 218,
+            "start_column": 0,
+            "end_line": 223,
+            "end_column": 255
+          },
+          "passage_ids": [
+            "p218",
+            "p219",
+            "p220",
+            "p221",
+            "p222",
+            "p223"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 unsur mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 224,
+            "start_column": 0,
+            "end_line": 236,
+            "end_column": 168
+          },
+          "passage_ids": [
+            "p224",
+            "p225",
+            "p226",
+            "p227",
+            "p228",
+            "p229",
+            "p230",
+            "p231",
+            "p232",
+            "p233",
+            "p234",
+            "p235",
+            "p236"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 unsur seluruhnya atau sebagian milik orang lain",
+          "source_span": {
+            "start_line": 237,
+            "start_column": 0,
+            "end_line": 239,
+            "end_column": 185
+          },
+          "passage_ids": [
+            "p237",
+            "p238",
+            "p239"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 240,
+            "start_column": 0,
+            "end_line": 246,
+            "end_column": 88
+          },
+          "passage_ids": [
+            "p240",
+            "p241",
+            "p242",
+            "p243",
+            "p244",
+            "p245",
+            "p246"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "ad 5 unsur untuk dapat masuk ketempat kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 247,
+            "start_column": 0,
+            "end_line": 250,
+            "end_column": 278
+          },
+          "passage_ids": [
+            "p247",
+            "p248",
+            "p249",
+            "p250"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 209,
+    "end_line": 250,
+    "source_span": {
+      "start_line": 209,
+      "start_column": 0,
+      "end_line": 250,
+      "end_column": 278
+    },
+    "notes": [
+      "The final element discussion line ends mid-sentence at \"dengan memakai anak kunci yang telah\"; line 250 gives a sufficiency conclusion without completing that sentence.",
+      "Several price values in the selected reasoning are retained as the source placeholder \"_unk_ 000 00\"."
+    ]
+  }
+}

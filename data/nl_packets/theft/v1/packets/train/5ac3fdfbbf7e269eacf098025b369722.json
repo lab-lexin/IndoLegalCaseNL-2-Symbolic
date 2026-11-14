@@ -1,0 +1,561 @@
+{
+  "packet_id": "5ac3fdfbbf7e269eacf098025b369722",
+  "case_id": "5ac3fdfbbf7e269eacf098025b369722",
+  "case_label": "5ac3fdfbbf7e269eacf098025b369722.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/5ac3fdfbbf7e269eacf098025b369722.xml",
+    "sha256": "44c143876bbb0047ecb9e6a246efb527e64affbcd99634994378cb8f2663f40e",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 212,
+      "section": "fakta_hukum",
+      "column_start": 206,
+      "column_end": 229,
+      "id": "p212"
+    },
+    {
+      "text": "menimbang bahwa apa yang dimaksud dengan barang siapa adalah siapa saja orang sebagai subjek hukum yang mampu untuk bertanggung jawab atas perbuatannya baik sendiri sendiri atau secara bersama sama",
+      "line": 213,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 197,
+      "id": "p213"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara ini diajukan telah diajukan terdakwa i suwito budi prasetyo als wito als mame bin sumitro dan terdakwa ii asep rudianto als asep bin hamil dan berdasarkan keterangan saksi saksi error in persona yang disangka telah melakukan tindak pidana tersebut adalah benar para terdakwa tersebut",
+      "line": 214,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 313,
+      "id": "p214"
+    },
+    {
+      "text": "menimbang bahwa unsur barang siapa hanya merupakan kata ganti orang dimana unsur ini baru mempunyai makna jika dikaitkan dengan unsur unsur pidana lainnya oleh karenanya haruslah dibuktikan secara bersamaan dengan unsur unsur lain dari perbuatan yang didakwakan",
+      "line": 215,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 261,
+      "id": "p215"
+    },
+    {
+      "text": "ad 2 mengambil barang sesuatu yang seluruhnya atau sebagian milik orang lain",
+      "line": 216,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 76,
+      "id": "p216"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah membawa sesuatu benda dibawah kekuasaannya secara mutlak dan nyata sedangkan yang dimaksud dengan barang adalah sesuatu yang berwujud",
+      "line": 217,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 187,
+      "id": "p217"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan keterangan para terdakwa sendiri di persidangan telah terungkap fakta bahwa terdakwa i dengan diantar terdakwa ii pada hari rabu tanggal 10 april 2013 sekitar pukul 05 00 wib telah mengambil sepeda motor yamaha yupiter mx no pol r 2279 he di daerah karangwangkal kec purwokerto utara kabupaten banyumas milik saksi kabul hilali kedua pada hari kamis tanggal 2 mei 2013 sekitar pukul 01 00 wib telah mengambil sepeda motor yamaha rxs warna hitam no pol r 4502 ta milik saksi suparman dan sebuah laptop merk accer warna hitam type ei 431 no sery _unk_ milik saksi ihda mufarida di perum griya satria bancar kembar kel bancar kembar kec purwokerto utara kabupaten banyumas dan ketiga pada hari jumat tanggal 3 mei 2013 sekitar pukul 03 00 wib telah mengambil sepeda motor yamaha mio tahun 2010 warna merah maron no pol r 2471 ba dan sebuah laptop merk accer aspire _unk_ warna hitam model no jati milik saksi febrianto adhi nugroho di jl gunung cermai kel bancar kembar kec purwokerto utara kabupaten banyumas",
+      "line": 218,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 1061,
+      "id": "p218"
+    },
+    {
+      "text": "menimbang bahwa barang barang tersebut adalah sama sekali bukan milik para terdakwa melainkan milik saksi korban kabul hilali saksi suparman saksi ihda mufarida dan saksi febrianto adhi nugroho yang semula disimpan di rumah masing masing saksi",
+      "line": 219,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 243,
+      "id": "p219"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur kedua telah terpenuhi oleh perbuatan para terdakwa",
+      "line": 220,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 88,
+      "id": "p220"
+    },
+    {
+      "text": "ad 3 unsur untuk dimiliki secara melawan hukum",
+      "line": 221,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 46,
+      "id": "p221"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan dimiliki adalah untuk dipergunakan diri sendiri ataupun untuk dialihkan kepada orang lain dengan cara apapun juga misalnya menjual menggadaikan dan lain sebagainya sedangkan yang dimaksud dengan melawan hukum adalah setiap tindakan yang bertentangan dengan peraturan perundang undangan yang beralaku ataupun setiap tindakan yang bertentangan dengan kepatutan didalam pergaulan hidup bermasyarakat",
+      "line": 222,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 433,
+      "id": "p222"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi yang dihubungkan dengan barang bukti yang diajukan dan diperkuat oleh keterangan para terdakwa dimuka persidangan maka diperoleh fakta yang bersesuaian yaitu bahwa benar terdakwa i dengan diantar terdakwa ii telah mengambil 1 satu unit sepeda motor yamaha yupiter mx no pol r 2279 he 1 satu unit sepeda motor yamaha rxs warna hitam no pol r 4502 ta dan sebuah laptop merk accer warna hitam type ei 431 dan telah mengambil 1 satu unit sepeda motor yamaha mio tahun 2010 warna merah maron no pol r 2471 ba serta sebuah laptop merk accer aspire _unk_ warna",
+      "line": 223,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 604,
+      "id": "p223"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa mengambil barang tersebut tanpa seijin pemiliknya dan mempunyai maksud untuk dipergunakan sendiri dan dijual kembali",
+      "line": 224,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "p224"
+    },
+    {
+      "text": "perbuatan para terdakwa tersebut adalah merupakan perbuatan yang melawan hukum",
+      "line": 225,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 78,
+      "id": "p225"
+    },
+    {
+      "text": "ad 4 unsur dilakukan pada waktu malam hari dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 226,
+      "section": "fakta_hukum",
+      "column_start": 73,
+      "column_end": 275,
+      "id": "p226"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud waktu malam yaitu pada saat terbenamnya matahari hingga saat terbitnya matahari dan berdasarkan keterangan para saksi dan keterangan terdakwa sendiri telah terungkap bahwa terdakwa i dalam mengambil barang barang di ketiga tempat tersebut diatas kesemuanya dilakukan pada hari malam hari antara pukul 01 00 sampai 05 00 wib atau waktu antara matahari terbenam dan sebelum matahari terbit",
+      "line": 227,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 417,
+      "id": "p227"
+    },
+    {
+      "text": "menimbang bahwa terdakwa i dalam mengambil 1 satu sepeda motor rxs 1 satu buah yamaha yupiter mx milik para saksi korban yang kesemuanya semula di dalam rumah saksi korban kemudian dibawa ke rumah terdakwa ii sedangkan 1 satu unit yamaha mio dan 1 satu buah laptop milik saksi korban febrianto adhi nugroho sudah dibawa keluar rumah dan dengan maksud yang sama akan dibawa ke rumah terdakwa ii berdasarkan keterangan para saksi korban saat kejadian mereka sedang tidur dan tidak pernah memberikan ijin kepada para terdakwa untuk mengambilnya",
+      "line": 228,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 541,
+      "id": "p228"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian dan pertimbangan tersebut diatas maka unsur keempat juga telah terpenuhi oleh perbuatan terdakwa i dan terdakwa ii",
+      "line": 229,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 149,
+      "id": "p229"
+    },
+    {
+      "text": "ad 5 dengan masuk ketempat kejahatan itu atau dapat mencapai barang untuk diambilnya dengan jalan membongkar memecah atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 230,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 210,
+      "id": "p230"
+    },
+    {
+      "text": "menimbang bahwa unsur ini terdiri dari beberapa sub unsur yang bersifat alternatif yang berarti jika perbuatan terdakwa memenuhi salah satu sub unsur saja maka unsur ini telah terpenuhi",
+      "line": 231,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 185,
+      "id": "p231"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi yang bersesuaian dengan keterangan para terdakwa telah diperoleh fakta bahwa dalam mengambil barang miliksaksi febrianto adhi nugroho di jl cermai kelurahan bancar kembar kec purwokerto kabupaten banyumas terdakwa i terlebih dahulu mencongkel jendela samping rumah kemudian masuk ke ruang tengah dan mengambil laptop yang terlebih dahulu disimpan di kebun serta masuk kembali untuk mengambil sepeda motor yamaha mio sedangkan dalam mengambil sebuah laptop milik saksi korban ihda mufarida yang disimpan di lemari di dalam kamar kos terdakwa i masuk dengan cara mencongkel pintu kamar dan dalam mengambil sepeda motor milik saksi suparman terdakwa i juga mencongkel jendela samping rumah terlebih dahulu",
+      "line": 232,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 753,
+      "id": "p232"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta tersebut maka unsur ini telah terpenuhi oleh perbuatan terdakwa",
+      "line": 233,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 97,
+      "id": "p233"
+    },
+    {
+      "text": "ad 6 dilakukan oleh dua orang atau lebih secara bersekutu",
+      "line": 234,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p234"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi yang saling bersesuaian dihubungkan dengan keterangan para terdakwa sendiri telah terbukti terdakwa i telah mengambil barang milik saksi korban abdul hilali saksi suparman saksi ihda mufarida dan saksi korban febrianto adhi nugroho",
+      "line": 235,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 282,
+      "id": "p235"
+    },
+    {
+      "text": "menimbang bahwa terdakwa i mengambil barang barang milik saksi korban dengan diboncengkan oleh terdakwa ii yang juga selaku orang yang memesan barang serta setelah berhasil mengambil barang barang milik saksi korban abdul hilali saksi suparman saksi ihda mufarida dibawa dan disimpan di rumah terdakwa ii di jl kapten piere tendean kelurahan purwokerto lor kec purwokerto timur kab banyumas",
+      "line": 236,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 390,
+      "id": "p236"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta tersebut maka telah nyata adanya kerjasama yang demikian erat antara para terdakwa dalam mewujudkan perbuatannya",
+      "line": 237,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "p237"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut maka unsur kelima ini telah",
+      "line": 238,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "p238_1"
+    },
+    {
+      "text": "ad 7 merupakan gabungan dari beberapa perbuatan yang masing masing harus dipandang sebagai perbuatan tersendiri sendiri dan yang masing masing menjadi kejahatan yang terancam dengan hukuman utama yang sejenis",
+      "line": 238,
+      "section": "fakta_hukum",
+      "column_start": 78,
+      "column_end": 286,
+      "id": "p238_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan seluruh fakta fakta yang telah dipertimbangkan diatas telah terbukti para terdakwa telah mengambil barang barang milik saksi suparman berupa 1 satu unit sepeda motor yamaha rxs warna hitam milik saksi ihda mufarida berupa 1 satu buah laptop merk accer warna hitam type yasir e 431 pada hari kamis tanggal 02 mei 2013 sekira jam 00 30 wib di kost kostan perum griya satria bancarkembar blok _unk_ rt 05 rw 06 kelurahan bancarkembar kecamatan purwokerto utara kabupaten banyumas barang barang milik saksi febrianto adhi nugroho berupa 1 satu buah laptop merk accer yasir _unk_ dan 1 satu unit sepeda motor yamaha mio tahun 2010 warna merah maroon no pol r 2471 ba 1 pada hari jumat tanggal 03 mei 2013 jam 03 15 wib di rumah di jln gunung cermai 3 no _unk_ rt 01 rw 05 kelurahan bancarkembar kecamatan purwokerto utara kabupaten banyumas dan sepeda motor sepeda motor yamaha yupiter mx no pol r 2279 he milik saksi kabul hilali di kel karang wangkal kec purwokerto timur kab banyumas",
+      "line": 239,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 1009,
+      "id": "p239"
+    },
+    {
+      "text": "menimbang bahwa perbuatan perbuatan para terdakwa tersebut adalah perbuatan yang terpisah tempat dan waktu kejadiannya jenis barang serta cara melakukannya sehungga masing masing perbuatan harus dipertanggung jawabkan secara mandiri akan tetapi terdapat kesamaan pelaku yaitu para terdakwa",
+      "line": 240,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 289,
+      "id": "p240"
+    },
+    {
+      "text": "menimbang bahwa dengan berdasarkan fakta tersebut maka perkara ini merupakan gabungan beberapa perbuatan yang dilakukan oleh pelaku yang sama dan perbuatan tersebut adalah merupakan kejahatan yang diancam dengan hukuman pokok yang sejenis",
+      "line": 241,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 238,
+      "id": "p241"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur ini telah terpenuhi oleh perbuatan para terdakwa",
+      "line": 242,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 91,
+      "id": "p242"
+    },
+    {
+      "text": "menimbang bahwa dipersidangan para terdakwa ternyata adalah orang yang mampu bertanggung jawab dan tidak alasan pembenar ataupun pemaaf sehingga jika dikaitkan dengan unsur kesatu maka unsur tersebut menjadi terpenuhi",
+      "line": 243,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 217,
+      "id": "p243"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan pertimbangan tersebut diatas maka semua unsur unsur yang terkandung dalam pasal 363 ayat 1 ke 3 ke 4 dan ke 4 kuhp jo pasal 65 kuhp telah terpenuhi oleh perbuatan para terdakwa",
+      "line": 244,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 217,
+      "id": "p244"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa untuk membuktikan dakwaan penuntut umum majelis hakim akan menghubungkan fakta hukum yang satu dengan yang lain dengan demikian dapat dibuktikan apakah terdakwa terbukti melakukan tindak pidana sebagaimana dakwaan penuntut umum",
+      "line": 204,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 243,
+      "id": "c204"
+    },
+    {
+      "text": "menimbang bahwa terdakwa diajukan ke persidangan oleh penuntut umum dengan dakwaan tunggal melanggar pasal 363 ayat 1 ke 3 ke 4 dan ke 5 kuhp jo pasal 65 kuhp yang unsur unsurnya sebagai berikut",
+      "line": 205,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 194,
+      "id": "c205"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 206,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c206"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 207,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "c207"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 208,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c208"
+    },
+    {
+      "text": "4 dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 209,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 188,
+      "id": "c209"
+    },
+    {
+      "text": "5 dengan masuk ketempat kejahatan itu atau dapat mencapai barang untuk diambilnya dengan jalan membongkar memecah atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 210,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 207,
+      "id": "c210"
+    },
+    {
+      "text": "6 dilakukan oleh dua orang atau lebih secara bersekutu",
+      "line": 211,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "c211"
+    },
+    {
+      "text": "7 merupakan gabungan dari beberapa perbuatan yang masing masing harus dipandang sebagai perbuatan tersendiri sendiri dan yang masing masing menjadi kejahatan yang terancam dengan hukuman utama yang sejenis",
+      "line": 212,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 205,
+      "id": "c212"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian dan pertimbangan tersebut diatas maka",
+      "line": 226,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 72,
+      "id": "c226"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-3, ke-4, dan ke-5 KUHP jo. Pasal 65 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 205,
+        "start_column": 0,
+        "end_line": 244,
+        "end_column": 217
+      },
+      "passage_ids": [
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238_1",
+        "p238_2",
+        "p239",
+        "p240",
+        "p241",
+        "p242",
+        "p243",
+        "p244"
+      ],
+      "context_ids": [
+        "c205",
+        "c206",
+        "c207",
+        "c208",
+        "c209",
+        "c210",
+        "c211",
+        "c212",
+        "c226"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 212,
+            "start_column": 206,
+            "end_line": 215,
+            "end_column": 261
+          },
+          "passage_ids": [
+            "p212",
+            "p213",
+            "p214",
+            "p215"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil barang sesuatu yang seluruhnya atau sebagian milik orang lain",
+          "source_span": {
+            "start_line": 216,
+            "start_column": 0,
+            "end_line": 220,
+            "end_column": 88
+          },
+          "passage_ids": [
+            "p216",
+            "p217",
+            "p218",
+            "p219",
+            "p220"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 221,
+            "start_column": 0,
+            "end_line": 225,
+            "end_column": 78
+          },
+          "passage_ids": [
+            "p221",
+            "p222",
+            "p223",
+            "p224",
+            "p225"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur dilakukan pada waktu malam hari dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+          "source_span": {
+            "start_line": 226,
+            "start_column": 73,
+            "end_line": 229,
+            "end_column": 149
+          },
+          "passage_ids": [
+            "p226",
+            "p227",
+            "p228",
+            "p229"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 dengan masuk ketempat kejahatan itu atau dapat mencapai barang untuk diambilnya dengan jalan membongkar memecah atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 230,
+            "start_column": 0,
+            "end_line": 233,
+            "end_column": 97
+          },
+          "passage_ids": [
+            "p230",
+            "p231",
+            "p232",
+            "p233"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6 dilakukan oleh dua orang atau lebih secara bersekutu",
+          "source_span": {
+            "start_line": 234,
+            "start_column": 0,
+            "end_line": 238,
+            "end_column": 78
+          },
+          "passage_ids": [
+            "p234",
+            "p235",
+            "p236",
+            "p237",
+            "p238_1"
+          ]
+        },
+        {
+          "id": "a1_u7",
+          "heading": "Ad 7 merupakan gabungan dari beberapa perbuatan yang masing masing harus dipandang sebagai perbuatan tersendiri sendiri dan yang masing masing menjadi kejahatan yang terancam dengan hukuman utama yang sejenis",
+          "source_span": {
+            "start_line": 238,
+            "start_column": 78,
+            "end_line": 242,
+            "end_column": 91
+          },
+          "passage_ids": [
+            "p238_2",
+            "p239",
+            "p240",
+            "p241",
+            "p242"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 204,
+    "end_line": 244,
+    "source_span": {
+      "start_line": 204,
+      "start_column": 0,
+      "end_line": 244,
+      "end_column": 217
+    },
+    "notes": [
+      "Line 238 labels the Ad 6 conclusion unsur kelima; line 244 repeats ke-4 in the statutory list. These source inconsistencies are preserved."
+    ]
+  }
+}

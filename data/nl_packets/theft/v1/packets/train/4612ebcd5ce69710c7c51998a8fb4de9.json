@@ -1,0 +1,567 @@
+{
+  "packet_id": "4612ebcd5ce69710c7c51998a8fb4de9",
+  "case_id": "4612ebcd5ce69710c7c51998a8fb4de9",
+  "case_label": "4612ebcd5ce69710c7c51998a8fb4de9.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/4612ebcd5ce69710c7c51998a8fb4de9.xml",
+    "sha256": "a9c46447f1b5d57d56740ab65b142df61d11107f11b1caf15e97aa83f04a93cb",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "unsur pertama barang siapa",
+      "line": 116,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "p116"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah menunjuk kepada manusia orang sebagai subyek hukum yang mempunyai hak dan kewajiban yang sehat jasmani maupun rohaninya sehingga dapat dimintai pertanggungjawaban secara pidana atas perbuatan yang dilakukannya",
+      "line": 117,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 266,
+      "id": "p117"
+    },
+    {
+      "text": "menimbang bahwa pada awal pemeriksaan dipersidangan oleh penuntut umum telah diajukan seorang laki laki yang mengaku bernama asep sulaeman bin udin dengan menerangkan tentang identitas dirinya secara jelas dan lengkap sebagaimana yang tercantum dalam surat dakwaan penuntut umum oleh karenanya orang inilah yang dimaksud oleh penuntut umum yang didudukkan sebagai terdakwa yang sehat jasmani dan rohaninya sehingga mampu mempertanggungjawabkan secara hukum atas perbuatan yang dilakukannya dengan demikian unsur pertama telah terpenuhi",
+      "line": 118,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 535,
+      "id": "p118"
+    },
+    {
+      "text": "unsur kedua mengambil suatu barang yang sebagian atau seluruhnya milik orang lain",
+      "line": 119,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 81,
+      "id": "p119"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi umi hasanah a ma pd binti m salim pada pokoknya menerangkan bahwa pada tanggal 29 april 2016 telah kehilangan sepeda motor jenis honda supra 125 no pol d 6716 kx yang disimpan di garasi dikunci dan kuncinya disimpan didalam tas saksi juga 1 unit handphone merk nokia warna biru 1 satu unit handphone merk samsung warna hitam kedua handphone tersebut ditaruh diatas meja uang tunai sebesar rp 170 000 seratus tujuh puluh ribu rupiah dan 1 satu lembar stnk asli sepeda motor honda supra 125 no pol d 6716 kx",
+      "line": 120,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 543,
+      "id": "p120"
+    },
+    {
+      "text": "menimbang bahwa menurut keterangan terdakwa bahwa terdakwa masuk kerumah saksi ummi dengan cara memanjat lewat pagar rumah kemudian naik keatas genting belakang rumah membongkar genting lalu terdakwa masuk keatap langit langit dan membuka tutup plafon kamar mandi lantai atas lalu terdakwa turun dan masuk ke kamar lantai dua terus mengambil barang barang tersebut yang keseluruhanya milik saksi ummi hasanah jadi bukan milik terdakwa",
+      "line": 121,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 434,
+      "id": "p121"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur kedua telah terpenuhi",
+      "line": 122,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "p122"
+    },
+    {
+      "text": "unsur ketiga dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 123,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 62,
+      "id": "p123"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana telah diuraikan dalam unsur kedua dimuka bahwa terdakwa mengambil barang barang milik saksi ummi hasanah adalah tanpa seijin dari saksi adapun sepeda motor jenis honda supra 125 no pol d 6716 kx warna coklat hitam beserta stnk asli oleh terdakwa rencananya akan dipakai untuk kerja sedangkan 2 dua unit hp merk nokia dan samsung dipakai untuk menelepon karena terdakwa tidak mempunyai hp sedangkan uang sebesar rp 170 000 oleh terdakwa dipergunakan untuk memenuhi kebutuhannya",
+      "line": 124,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 504,
+      "id": "p124"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ketiga telah terpenuhi pula",
+      "line": 125,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "p125"
+    },
+    {
+      "text": "unsur keempat untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 126,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 224,
+      "id": "p126"
+    },
+    {
+      "text": "menimbang bahwa unsur ke enam bersifat alternatif jika salah satu anasir perbuatan terbukti maka tidak perlu dibuktikan perbuatan yang lain dan unsur keenam telah terpenuhi",
+      "line": 127,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 172,
+      "id": "p127"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana telah dibuktikan dalam unsur unsur terdahulu bahwa pada hari jumat tanggal 29 april 2016 sekira jam 04 00 wib terdakwa mendatangi rumah saksi ummi hasanah yang terletak di komplek patra asi pertamina blok f no 02 rt 03 02 kel cipadung wetan kec panyileukan kota bandung dan melihat saksi ummi hasanah keluar rumah dan terdakwa masuk kerumah korban dengan cara memanjat pagar rumah terus naik keatas genting belakang rumah membongkar genting lalu terdakwa masuk keatap langit langit dan membuka tutup plafon kamar mandi lantai dua bagian atas terdakwa turun kekamar lantai dua mengambil handphone merk nokia warna biru dan merk samsung warna biru yang diletakkan diatas meja lalu terdakwa masuk kekamar sebelah mengambil uang tunai sebesar rp 170 000 dan 1 satu lembar stnk asli sepeda motor jenis honda supra 125 tahun 2014 no pol d 6716 kx selanjutnya terdakwa turun kelantai bawah mengambil kunci motor honda supra 125 tersebut yang terletak diatas meja dan kunci pintu gerbang dan kunci pintu rumah diatas kulkas lalu terdakwa membuka pintu rumah juga mengambil helm dan sepeda motor tersebut digarasi terus terdakwa keluar rumah diperjalanan helm dibuang terdakwa terus pulang kerumahnya",
+      "line": 128,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 1219,
+      "id": "p128"
+    },
+    {
+      "text": "menimbang bahwa pada tanggal 3 mei 2016 sekira pukul 02 00 wib terdakwa masuk kerumah saksi ummi dengan memanjat pintu gerbang depan rumah terus naik keatas genting membuka genting masuk melalui plafon kamar mandi terus turun ke kamar mandi lantai atas keluar melewati lubang ventilasi udara yang ada dipintu kamar mandi lalu terdakwa menuju keruang atas dan masuk keruang bawah setelah keadaan sepi terdakwa masuk kekamar yang tidak terkunci dan mengambil 2 dua buah dompet kosong milik saksi ummi yang ada didalam lemari lalu terdakwa turun kelantai bawah sambil membawa golok yang sudah terdakwa persiapkan dari rumah untuk berjaga jaga sekira pukul 05 00 wib terdakwa menuju keruang bawah disitu terdakwa sempat duduk dikursi mendengar pemilik rumah berteriak maling maling terus terdakwa naik keatas dan bersembunyi di plafon atas karena panik dan ketakutan maka terdakwa melukai lehernya hingga berdarah dan terdakwa pingsan terus dibawa kerumah sakit untuk pengobatan sampai dirawat selama 3 tiga hari",
+      "line": 129,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 1008,
+      "id": "p129"
+    },
+    {
+      "text": "menimbang bahwa dari uraian pertimbangan diatas maka telah terbukti jika terdakwa masuk kerumah saksi ummi dengan cara memanjat atap rumah membuka genting membuka tutup plafon kamar mandi terus turun menuju keruang bawah untuk mencari barang barang yang bisa diambil oleh terdakwa setelah berhasil mengambil sepeda motor handphone helm dompet dan uang tunai sebesar rp 170 000 terus terdakwa membuka pintu rumah garasi dan keluar melalui pintu gerbang terus terdakwa pulang kerumahnya",
+      "line": 130,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 484,
+      "id": "p130"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur keempat telah terpenuhi pula",
+      "line": 131,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 66,
+      "id": "p131"
+    },
+    {
+      "text": "unsur kelima jika antara beberapa perbuatan meskipun masing masing merupakan kejahatan atau pelanggaran ada hubungannya sedemikian rupa sehingga harus dipandang sebagai satu perbuatan berlanjut",
+      "line": 132,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 193,
+      "id": "p132"
+    },
+    {
+      "text": "menimbang bahwa agar dapat dipandang sebagai satu perbuatan yang diteruskan perbuatan yang berlanjut menurut pengetahuan dan praktek harus memenuhi syarat syarat a harus timbul dari satu niat b perbuatan perbuatan itu harus sama atau sama malamnya c waktu antaranya tidak boleh terlalu lama",
+      "line": 133,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 290,
+      "id": "p133"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana telah diuraikan dalam pertimbangan unsur unsur dimuka maka terdakwa dalam melakukan perbuatan mengambil barang barang milik saksi ummi hasanah sebanyak 2 dua kali yaitu pada tanggal 29 april 2016 dan tanggal 3 mei 2016 dengan cara yang sama yaitu memanjat pagar membongkar atap dan membuka plafon menuruni tangga keruang bawah guna menuju barang barang yang akan diambilnya",
+      "line": 134,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 401,
+      "id": "p134"
+    },
+    {
+      "text": "menimbang bahwa niat untuk melakukan kejahatan itu timbul dari diri terdakwa sendiri kembali ingin mengambil barang barang milik saksi ummi hasanah namun perbuatan yang kedua terdakwa belum sempat mengambil apapun sudah ketahuan oleh pemiliknya sehingga terdakwa panik terus bersembunyi diplafon atap rumah",
+      "line": 135,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 306,
+      "id": "p135"
+    },
+    {
+      "text": "menimbang bahwa selain itu antara perbuatan yang pertama yaitu pada tanggal 29 april 2016 dengan perbuatan yang kedua yaitu pada tanggal 3 mei 2016 jaraknya tidak terlalu lama yaitu hanya beberapa hari saja dan jenis perbuatannya adalah sama yaitu mengambil barang barang milik saksi umi hasanah",
+      "line": 136,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 295,
+      "id": "p136"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian pertimbangan diatas maka terhadap unsur kelima telah terpenuhi pula",
+      "line": 137,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 102,
+      "id": "p137"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian seluruh unsur unsur pasal 363 ayat 1 ke 3 dan ke 5 kuhp jo pasal 64 ayat 1 kuhp telah terpenuhi oleh karenanya terdakwa harus dinyatakan telah terbukti secara sah dan meyakinkan bersalah melakukan tindak pidana sebagaimana dalam dakwaan pertama penuntut umum",
+      "line": 138,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 290,
+      "id": "p138"
+    },
+    {
+      "text": "unsur pertama barang siapa",
+      "line": 143,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "p143"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur barang siapa telah dipertimbangkan dan telah terbukti terpenuhi dalam uraian pertimbangan pada dakwaan pertama oleh karenanya majelis hakim akan mengambil alih uraian pertimbangan tersebut untuk dijadikan sebagai pertimbangan dalam unsur pertama dalam dakwaan kedua ini dengan demikian unsur barang siapa telah terpenuhi",
+      "line": 144,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 351,
+      "id": "p144"
+    },
+    {
+      "text": "unsur kedua menguasai membawa mempunyai persediaan padanya atau mempunyai dalam miliknya menyimpan menyembunyikan mempergunakan sesuatu senjata penikam atau senjata penusuk",
+      "line": 145,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 172,
+      "id": "p145"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan bahwa pada hari selasa tanggal 3 mei 2016 sekira pukul 02 00 wib terdakwa mendatangi rumah saksi ummi hasanah bermaksud untuk melakukan pencurian terdakwa juga membawa sebilah golok yang akan digunakan untuk berjaga jaga apabila kepergok pemilik rumah atau orang lain namun demikian halnya ketika pemilik rumah keluar dari kamar dan melihat terdakwa langsung berteriak maling maling terdakwa merasa panik terus naik keatas plafon untuk bersembunyi karena merasa ketakutan dengan massa yang telah mengepung rumah ibu ummi hasanah lalu terdakwa menyayat lehernya dengan menggunakan golok tersebut dengan tujuan mau bunuh diri hingga leher terdakwa mengeluarkan darah yang pada akhirnya terdakwa pingsan dan sempat dibawa kerumah sakit untuk pengobatan hingga rawat inap selama 3 tiga hari",
+      "line": 146,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 855,
+      "id": "p146"
+    },
+    {
+      "text": "menimbang bahwa golok tersebut adalah milik terdakwa sendiri namun tidak dilengkapi dengan surat surat resmi sehingga terdakwa telah memiliki sebuah senjata penusuk tanpa ada ijin dari pihak yang berwenang oleh karenanya unsur kedua telah terpenuhi pula",
+      "line": 147,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 253,
+      "id": "p147"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya apakah terdakwa dapat dipersalahkan melakukan tindak pidana sebagaimana yang didakwakan kepadanya oleh penuntut umum oleh karena itu perlu terlebih dahulu dibuktikan dakwaan penuntut umum tersebut",
+      "line": 105,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 224,
+      "id": "c105"
+    },
+    {
+      "text": "menimbang bahwa terdakwa diajukan kepersidangan oleh penuntut umum dengan dakwaan yang disusun dalam bentuk dakwaan komulatif yaitu",
+      "line": 106,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "c106"
+    },
+    {
+      "text": "pertama melanggar pasal 363 ayat 1 ke 3 dan ke 5 kuhp jo pasal 64 ayat 1 kuhp",
+      "line": 107,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "c107"
+    },
+    {
+      "text": "dan kedua melanggar pasal 2 ayat 1 uu darurat nomor 12 drt 1951",
+      "line": 108,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 63,
+      "id": "c108"
+    },
+    {
+      "text": "menimbang bahwa oleh karena dakwaan penuntut umum berbentuk komulatip maka majelis hakim akan membuktikan seluruh dakwaan tersebut",
+      "line": 109,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "c109"
+    },
+    {
+      "text": "menimbang bahwa dalam dakwaan pertama melanggar pasal 363 ayat 1 ke 3 dan ke 5 kuhp jo pasal 64 ayat 1 kuhp mengandung unsur unsur delik sebagai berikut",
+      "line": 110,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 152,
+      "id": "c110"
+    },
+    {
+      "text": "1 unsur barang siapa",
+      "line": 111,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "c111"
+    },
+    {
+      "text": "2 unsur mengambil suatu barang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 112,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 76,
+      "id": "c112"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 113,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c113"
+    },
+    {
+      "text": "4 yang masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 114,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 211,
+      "id": "c114"
+    },
+    {
+      "text": "5 jika antara beberapa perbuatan meskipun masing masing merupakan kejahatan atau pelanggaran ada hubungannya sedemikian rupa sehingga harus dipandang sebagai satu perbuatan berlanjut",
+      "line": 115,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 182,
+      "id": "c115"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya akan dibuktikan dakwaan kedua melanggar pasal 2 ayat 1 undang undang nomor 12 drt 1951 yang mengandung unsur unsur delik sebagai berikut",
+      "line": 139,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 164,
+      "id": "c139"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 140,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c140"
+    },
+    {
+      "text": "2 secara tanpa hak",
+      "line": 141,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 18,
+      "id": "c141"
+    },
+    {
+      "text": "3 menguasai membawa mempunyai persediaan padanya atau mempunyai dalam miliknya menyimpan menyembunyikan mempergunakan sesuatu senjata penikam atau senjata penusuk",
+      "line": 142,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 162,
+      "id": "c142"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-3 dan ke-5 KUHP jo. Pasal 64 ayat (1) KUHP"
+      ],
+      "charge": "dakwaan pertama",
+      "source_span": {
+        "start_line": 106,
+        "start_column": 0,
+        "end_line": 138,
+        "end_column": 290
+      },
+      "passage_ids": [
+        "p116",
+        "p117",
+        "p118",
+        "p119",
+        "p120",
+        "p121",
+        "p122",
+        "p123",
+        "p124",
+        "p125",
+        "p126",
+        "p127",
+        "p128",
+        "p129",
+        "p130",
+        "p131",
+        "p132",
+        "p133",
+        "p134",
+        "p135",
+        "p136",
+        "p137",
+        "p138"
+      ],
+      "context_ids": [
+        "c106",
+        "c107",
+        "c108",
+        "c109",
+        "c110",
+        "c111",
+        "c112",
+        "c113",
+        "c114",
+        "c115"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "unsur pertama barang siapa",
+          "source_span": {
+            "start_line": 116,
+            "start_column": 0,
+            "end_line": 118,
+            "end_column": 535
+          },
+          "passage_ids": [
+            "p116",
+            "p117",
+            "p118"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "unsur kedua mengambil suatu barang yang sebagian atau seluruhnya milik orang lain",
+          "source_span": {
+            "start_line": 119,
+            "start_column": 0,
+            "end_line": 122,
+            "end_column": 59
+          },
+          "passage_ids": [
+            "p119",
+            "p120",
+            "p121",
+            "p122"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "unsur ketiga dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 123,
+            "start_column": 0,
+            "end_line": 125,
+            "end_column": 65
+          },
+          "passage_ids": [
+            "p123",
+            "p124",
+            "p125"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "unsur keempat untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak, memotong atau memanjat atau dengan memakai anak kunci palsu, perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 126,
+            "start_column": 0,
+            "end_line": 131,
+            "end_column": 66
+          },
+          "passage_ids": [
+            "p126",
+            "p127",
+            "p128",
+            "p129",
+            "p130",
+            "p131"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "unsur kelima jika antara beberapa perbuatan ... harus dipandang sebagai satu perbuatan berlanjut",
+          "source_span": {
+            "start_line": 132,
+            "start_column": 0,
+            "end_line": 137,
+            "end_column": 102
+          },
+          "passage_ids": [
+            "p132",
+            "p133",
+            "p134",
+            "p135",
+            "p136",
+            "p137"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "articles": [
+        "Pasal 2 ayat (1) UU Darurat Nomor 12 Drt 1951"
+      ],
+      "charge": "dakwaan kedua",
+      "source_span": {
+        "start_line": 139,
+        "start_column": 0,
+        "end_line": 147,
+        "end_column": 253
+      },
+      "passage_ids": [
+        "p143",
+        "p144",
+        "p145",
+        "p146",
+        "p147"
+      ],
+      "context_ids": [
+        "c139",
+        "c140",
+        "c141",
+        "c142"
+      ],
+      "elements": [
+        {
+          "id": "a2_u1",
+          "heading": "unsur pertama barang siapa",
+          "source_span": {
+            "start_line": 143,
+            "start_column": 0,
+            "end_line": 144,
+            "end_column": 351
+          },
+          "passage_ids": [
+            "p143",
+            "p144"
+          ]
+        },
+        {
+          "id": "a2_u2",
+          "heading": "unsur kedua menguasai, membawa, mempunyai persediaan padanya atau mempunyai dalam miliknya, menyimpan, menyembunyikan, mempergunakan sesuatu senjata penikam atau senjata penusuk",
+          "source_span": {
+            "start_line": 145,
+            "start_column": 0,
+            "end_line": 147,
+            "end_column": 253
+          },
+          "passage_ids": [
+            "p145",
+            "p146",
+            "p147"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 105,
+    "end_line": 147,
+    "source_span": {
+      "start_line": 105,
+      "start_column": 0,
+      "end_line": 147,
+      "end_column": 253
+    },
+    "notes": [
+      "In the first analysis, line 127 calls the alternative entry unsur ke enam although it is the fourth listed element; the source numbering is retained.",
+      "The second analysis inventories secara tanpa hak separately on line 141, while its next explicit discussion heading labels the weapon-possession discussion unsur kedua on line 145; source labels and boundaries are retained without inventing a separate discussion."
+    ]
+  }
+}

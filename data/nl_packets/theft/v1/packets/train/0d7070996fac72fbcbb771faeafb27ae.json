@@ -1,0 +1,677 @@
+{
+  "packet_id": "0d7070996fac72fbcbb771faeafb27ae",
+  "case_id": "0d7070996fac72fbcbb771faeafb27ae",
+  "case_label": "0d7070996fac72fbcbb771faeafb27ae.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/0d7070996fac72fbcbb771faeafb27ae.xml",
+    "sha256": "60c90fd1cb0d552ec37612f27e7504988b7130f5a1ce9668ef98f3d989b26132",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa untuk menyatakan seseorang telah melakukan suatu tindak pidana maka perbuatan orang tersebut haruslah memenuhi seluruh unsur unsur dari tindak pidana yang didakwakan kepadanya",
+      "line": 154,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "p154"
+    },
+    {
+      "text": "1 unsur barang siapa",
+      "line": 165,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "p165"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barangsiapa ialah orang yaitu siapa saja sebagai subyek hukum pendukung hak dan kewajiban yang dapat dipertanggungjawabkan atas perbuatan pidana yang didakwakan kepadanya",
+      "line": 166,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 207,
+      "id": "p166"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara ini penuntut umum telah menghadapkan seorang terdakwa ke persidangan yang atas pertanyaan majelis mengaku bernama terdakwa terdakwa mafiransyah panggah panandang al erwin windu aji bin sutar sutrisno serta identitas lainnya sama dengan yang tersebut dalam surat dakwaan",
+      "line": 167,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 299,
+      "id": "p167"
+    },
+    {
+      "text": "menimbang dengan demikian dalam perkara ini tidaklah terjadi kesalahan kekeliruan orang yang dihadapkan sebagai terdakwa oleh karena itu unsur barang siapa telah terpenuhi",
+      "line": 168,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 171,
+      "id": "p168"
+    },
+    {
+      "text": "2 unsur mengambil sesuatu barang",
+      "line": 169,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 32,
+      "id": "p169"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah memindahkan barang dari tempat semula ke tempat yang lain sedangkan barang adalah sesuatu yang mempunyai nilai",
+      "line": 170,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 164,
+      "id": "p170"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi saksi keterangan terdakwa dan memperhatikan barang bukti yang diajukan ke persidangan diperoleh fakta bahwa pada hari rabu tanggal 02 april 2014 sekira pukul 2 banyuraden gamping sleman terdakwa telah mengambil barang barang barang berupa 1 satu buah tas warna ungu yang bergambar bunga yang berisi",
+      "line": 171,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 336,
+      "id": "p171"
+    },
+    {
+      "text": "1 satu buah hp sony experia m warna putih beserta sarungnya warna biru muda kombinasi merah muda",
+      "line": 172,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 96,
+      "id": "p172"
+    },
+    {
+      "text": "1 satu buah ktp atas nama shendika wira setyaningsih",
+      "line": 173,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "p173"
+    },
+    {
+      "text": "uang tunai rp 35 000 tiga puluh lima ribu rupiah",
+      "line": 174,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 48,
+      "id": "p174"
+    },
+    {
+      "text": "1 satu buah flasdisk warna putih merk kingstone 8 gb",
+      "line": 175,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "p175"
+    },
+    {
+      "text": "menimbang bahwa sewaktu mengambil tas tersebut terdakwa mengendarai sepeda motor kawasaki ninja yang bodi belakangnya berwarna hitam nopolnya aa 5243 fp milik terdakwa",
+      "line": 176,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 167,
+      "id": "p176"
+    },
+    {
+      "text": "bahwa tas tersebut sebelum diambil terdakwa diletakkan oleh saksi shendika wirastyningtyas di pijakan kaki sepeda motor milik saksi shendika wirastyningtyas",
+      "line": 177,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 156,
+      "id": "p177"
+    },
+    {
+      "text": "bahwa saat itu saksi shendika wirastyningtyas sedang naik sepeda motor dengan kecepatan sedang kemudian tersangka menepuk tangan kanan saksi shendika wirastyningtyas sehingga saat saksi shendika wirastyningtyas menoleh terdakwa langsung mengambil tas saksi shendika wirastyningtyas tersebut",
+      "line": 178,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 290,
+      "id": "p178"
+    },
+    {
+      "text": "bahwa terdakwa mengambil tas tersebut tidak ada ijin dengan saksi shendika wirastyningtyas selaku pemiliknya",
+      "line": 179,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 108,
+      "id": "p179"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya setelah terdakwa berhasil mengambil tas saksi shendika wira setyaningsih lalu terdakwa melanjutkan perjalanan ke perempatan demak ijo atau jl ringroad barat gamping sleman pada hari itu juga sekira pukul 17 05 wib selanjutnya 2 terdakwa mengambil barang barang berupa 1 satu buah tas coklat muda cangklong yang isinya dompet berwarna biru merk furla yang berisi",
+      "line": 180,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 389,
+      "id": "p180"
+    },
+    {
+      "text": "1 satu atm mandiri",
+      "line": 181,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 18,
+      "id": "p181"
+    },
+    {
+      "text": "1 satu atm bca",
+      "line": 182,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "p182"
+    },
+    {
+      "text": "kartu mahasiswa apt atas nama saksi juliana suci ningrum",
+      "line": 183,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 56,
+      "id": "p183"
+    },
+    {
+      "text": "bahwa saat itu saksi juliana suci ningrum sedang naik sepeda motor dengan kecepatan sedang kemudian tersangka menepuk tangan kanan saksi juliana suci ningrum sehingga saat saksi menoleh terdakwa langsung mengambil tas saksi juliana suci ningrum yang diletakkan di pijakan kaki sepeda motor",
+      "line": 184,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 289,
+      "id": "p184"
+    },
+    {
+      "text": "bahwa terdakwa mengambil tas tersebut tidak ijin dengan saksi juliana suci ningrum selaku pemiliknya",
+      "line": 185,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 100,
+      "id": "p185"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya terdakwa melanjutkan perjalanannya dan pada pukul 17 00 wib terdakwa berhenti di dsn kronggahan iii trihanggo gamping sleman hendak memeriksa isi tas hasil kejahatan yang baru saja diambilnya kemudian saksi tri yunianto langsung menangkap terdakwa tersebut",
+      "line": 186,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 284,
+      "id": "p186"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur mengambil sesuatu barang telah terpenuhi",
+      "line": 187,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 78,
+      "id": "p187"
+    },
+    {
+      "text": "1 unsur seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 188,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 53,
+      "id": "p188"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi keterangan terdakwa dan memperhatikan barang bukti yang diajukan ke persidangan diperoleh fakta bahwa dua buah tas yang diambil oleh terdakwa yaitu 122",
+      "line": 189,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 202,
+      "id": "p189"
+    },
+    {
+      "text": "1 satu buah hp sony experia m warna putih beserta sarungnya warna biru muda kombinasi merah muda",
+      "line": 190,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 96,
+      "id": "p190"
+    },
+    {
+      "text": "1 satu buah ktp atas nama shendika wira setyaningsih",
+      "line": 191,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "p191"
+    },
+    {
+      "text": "uang tunai rp 35 000 tiga puluh lima ribu rupiah",
+      "line": 192,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 48,
+      "id": "p192"
+    },
+    {
+      "text": "1 satu buku catatan",
+      "line": 193,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "p193"
+    },
+    {
+      "text": "1 satu buah flasdisk warna putih merk kingstone 8 gb adalah milik saksi shendika wira setyaningsih dan 1 satu buah tas coklat muda cangklong yang isinya dompet berwarna biru merk furla yang berisi",
+      "line": 194,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 196,
+      "id": "p194"
+    },
+    {
+      "text": "1 satu atm mandiri",
+      "line": 195,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 18,
+      "id": "p195"
+    },
+    {
+      "text": "1 satu atm bca",
+      "line": 196,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "p196"
+    },
+    {
+      "text": "kartu mahasiswa apt atas nama saksi juliana suci ningrum",
+      "line": 197,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 56,
+      "id": "p197"
+    },
+    {
+      "text": "adalah milik saksi juliana suci ningrum",
+      "line": 198,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 39,
+      "id": "p198"
+    },
+    {
+      "text": "menimbang bahwa oleh karena itu unsur seluruhnya atau sebagian kepunyaan orang lain telah terpenuhi",
+      "line": 199,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 99,
+      "id": "p199"
+    },
+    {
+      "text": "1 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 200,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p200"
+    },
+    {
+      "text": "menimbang bahwa untuk membuktikan unsur ini ditujukan kepada maksud atau kehendak untuk menguasai barang yang diambilnya itu bagi dirinya sendiri",
+      "line": 201,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 145,
+      "id": "p201"
+    },
+    {
+      "text": "menimbang bahwa melawan hukum artinya bertentangan dengan hukum atau tanpa ijin atau tanpa sepengetahuan pemiliknya",
+      "line": 202,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 115,
+      "id": "p202"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi keterangan terdakwa dan memperhatikan barang bukti yang diajukan ke persidangan diperoleh fakta bahwa terdakwa dalam mengambil dua buah tas tangan 2 tersebut tersebut tidak ada ijin dari pemiliknya yaitu saksi shendika wirastyningtyas dan saksi juliana suci ningrum",
+      "line": 203,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 316,
+      "id": "p203"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian terdapat maksud atau kehendak terdakwa untuk menguasai barang yang diambilnya itu bagi dirinya sendiri tanpa adanya ijin dari para pemiliknya sehingga termasuk dalam keadaan melawan hukum karena bertentangan dengan hukum",
+      "line": 204,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 252,
+      "id": "p204"
+    },
+    {
+      "text": "menimbang bahwa oleh karena itu unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 205,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 103,
+      "id": "p205"
+    },
+    {
+      "text": "2 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan malarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 206,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 302,
+      "id": "p206"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi keterangan terdakwa dan memperhatikan barang bukti yang diajukan ke persidangan diperoleh fakta bahwa pada saat saksi shendika wirastyningtyas sedang naik sepeda motor dengan kecepatan sedang kemudian terdakwa yang mengendarai sepeda motor langsung menepuk tangan kanan saksi shendika wirastyningtyas sehingga saat saksi shendika wirastyningtyas menoleh dan terdakwa langsung mengambil tas saksi shendika wirastyningtyas tersebut selanjutnya setelah melakukan perbuatan tersebut terdakwa mengulang perbuatannya kepada saksi 2 kecepatan sedang kemudian terdakwa yang mengendarai sepeda motor menepuk tangan kanan saksi juliana suci ningrum sehingga saat saksi menoleh dan terdakwa langsung mengambil tas saksi juliana suci ningrum yang diletakkan di pijakan kaki sepeda motor",
+      "line": 207,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 825,
+      "id": "p207"
+    },
+    {
+      "text": "bahwa terdakwa mengambil tas tersebut tidak ada ijin dari saksi shendika wira setyaningsih dan saksi juliana suci ningrum selaku pemiliknya",
+      "line": 208,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 139,
+      "id": "p208"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian perbuatan terdakwa yang menepuk tangan para saksi korban tersebut termasuk dengan maksud untuk mempermudah pencurian tas tersebut",
+      "line": 209,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 161,
+      "id": "p209"
+    },
+    {
+      "text": "menimbang bahwa oleh karena itu unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan malarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri telah terpenuhi",
+      "line": 210,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 348,
+      "id": "p210"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 153,
+      "section": "fakta",
+      "column_start": 258,
+      "column_end": 450,
+      "id": "c153"
+    },
+    {
+      "text": "menimbang bahwa terdakwa oleh jaksa penuntut umum telah didakwa dengan dakwaan subsidairitas yaitu",
+      "line": 155,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 98,
+      "id": "c155"
+    },
+    {
+      "text": "primair yaitu melanggar pasal 365 ayat 1 kuhp idana",
+      "line": 156,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c156"
+    },
+    {
+      "text": "subsidair yaitu melanggar pasal 362 kuhp idana",
+      "line": 157,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 46,
+      "id": "c157"
+    },
+    {
+      "text": "menimbang bahwa oleh karena surat dakwaan jaksa penuntut umum disusun secara subsidairitas maka berdasarkan fakta yang terungkap dipersidangan yang dipandang berkaitan dengan perbuatan terdakwa maka majelis hakim mempertimbangkan dakwaan primair terlebih dahulu yang unsur unsurnya sebagai berikut",
+      "line": 158,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 297,
+      "id": "c158"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 159,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c159"
+    },
+    {
+      "text": "2 mengambil sesuatu barang",
+      "line": 160,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "c160"
+    },
+    {
+      "text": "3 seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 161,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 47,
+      "id": "c161"
+    },
+    {
+      "text": "4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 162,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c162"
+    },
+    {
+      "text": "5 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 163,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 296,
+      "id": "c163"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis akan memper timbangkannya sebagai berikut",
+      "line": 164,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "c164"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat (1) KUHP"
+      ],
+      "charge": "dakwaan primair",
+      "source_span": {
+        "start_line": 154,
+        "start_column": 0,
+        "end_line": 210,
+        "end_column": 348
+      },
+      "passage_ids": [
+        "p154",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204",
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210"
+      ],
+      "context_ids": [
+        "c155",
+        "c156",
+        "c157",
+        "c158",
+        "c159",
+        "c160",
+        "c161",
+        "c162",
+        "c163",
+        "c164"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "1 unsur barang siapa",
+          "source_span": {
+            "start_line": 165,
+            "start_column": 0,
+            "end_line": 168,
+            "end_column": 171
+          },
+          "passage_ids": [
+            "p165",
+            "p166",
+            "p167",
+            "p168"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "2 unsur mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 169,
+            "start_column": 0,
+            "end_line": 187,
+            "end_column": 78
+          },
+          "passage_ids": [
+            "p169",
+            "p170",
+            "p171",
+            "p172",
+            "p173",
+            "p174",
+            "p175",
+            "p176",
+            "p177",
+            "p178",
+            "p179",
+            "p180",
+            "p181",
+            "p182",
+            "p183",
+            "p184",
+            "p185",
+            "p186",
+            "p187"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "1 unsur seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 188,
+            "start_column": 0,
+            "end_line": 199,
+            "end_column": 99
+          },
+          "passage_ids": [
+            "p188",
+            "p189",
+            "p190",
+            "p191",
+            "p192",
+            "p193",
+            "p194",
+            "p195",
+            "p196",
+            "p197",
+            "p198",
+            "p199"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "1 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 200,
+            "start_column": 0,
+            "end_line": 205,
+            "end_column": 103
+          },
+          "passage_ids": [
+            "p200",
+            "p201",
+            "p202",
+            "p203",
+            "p204",
+            "p205"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "2 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan malarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+          "source_span": {
+            "start_line": 206,
+            "start_column": 0,
+            "end_line": 210,
+            "end_column": 348
+          },
+          "passage_ids": [
+            "p206",
+            "p207",
+            "p208",
+            "p209",
+            "p210"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 153,
+    "end_line": 210,
+    "source_span": {
+      "start_line": 153,
+      "start_column": 258,
+      "end_line": 210,
+      "end_column": 348
+    },
+    "notes": [
+      "The court lists subsidair Article 362 but proceeds to analyze the primair Article 365(1); no separate subsidiary analysis appears before the primary-charge conclusion."
+    ]
+  }
+}

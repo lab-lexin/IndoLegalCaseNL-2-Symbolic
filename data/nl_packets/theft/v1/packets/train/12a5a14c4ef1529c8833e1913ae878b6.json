@@ -1,0 +1,641 @@
+{
+  "packet_id": "12a5a14c4ef1529c8833e1913ae878b6",
+  "case_id": "12a5a14c4ef1529c8833e1913ae878b6",
+  "case_label": "12a5a14c4ef1529c8833e1913ae878b6.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/12a5a14c4ef1529c8833e1913ae878b6.xml",
+    "sha256": "e980d9bc8263fa91d3f3c20189ab3cb3b1a782cbe10149ed62963822206eab21",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 233,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p233"
+    },
+    {
+      "text": "menimbang bahwa pengertian mengenai setiap orang yang merupakan kekhususan didalam subyek hukum barang siapa yang biasanya diadopsi didalam kitab undang undang hukum pidana dijelaskan pula dalam kumpulan yurisprudensi mahkamah agung republik indonesia nomor _unk_ pid 1994 bahwa pengertian setiap orang mempunyai pengertian serta makna yang sama dengan barang siapa hijdie dari pengertian tersebut diatas maka unsur setiap orang ataupun barang siapa mengacu pada subyek pelaku tindak pidana subject strafbaar feit menurut ajaran simon vos pompe maupun hazewingkel suringa bahwa subject strafbaar feit adalah manusia natuurlijke personen disamping itu pula mengenai ajaran subyek hukum disampaikan pula oleh van hattum didalam bukunya hlm",
+      "line": 234,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 737,
+      "id": "p234"
+    },
+    {
+      "text": "139 no 105 van hattum mengatakan didalam hukum pidana negeri belanda hanya manusia dan badan hukum suatu kelompok manusia yang mempunyai tujuan tertentu dapat menjadi subject strafbaar feit satochid kartanegara pendapat para ahli terkemuka hukum pidana bagian satu balai lektur mahasiswa tanpa tahun hal",
+      "line": 235,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 303,
+      "id": "p235"
+    },
+    {
+      "text": "95 96 dari pendapat para sarjana tersebut dapat menempatkan manusia dan korporasi sebagai subyek hukum subyek pelaku tindak pidana dalam perkara ini merupakan subyek hukum yang menunjuk pada manusia",
+      "line": 236,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "p236"
+    },
+    {
+      "text": "menimbang bahwa secara obyektif terdakwa adalah manusia yang dengan segala kelengkapannya baik rohani maupun jasmani mempunyai fisik yang sehat daya penalaran dan daya tangkap untuk mampu menerima dan dapat mengerti serta merespon segala sesuatu yang terjadi di persidangan",
+      "line": 237,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 273,
+      "id": "p237"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barang siapa dalam perkara ini adalah siapa saja atau setiap orang yang didakwa dan dijadikan subyek hukum dalam surat dakwaan jaksa penuntut umum sebagai pendukung hak dan kewajiban yang dinyatakan dalam keadaan sehat jasmani maupun rohaninya serta dianggap memiliki kemampuan untuk bertanggung jawab toerekenings vaanbaarheid terhadap perbuatan pidana yang didakwakan kepada dirinya dikarenakan kedudukan unsur barang siapa sebagai subyek hukum yang dimaksud dalam surat dakwaan tersebut mempunyai korelasi yang sangat penting dan menentukan dalam hubunganya terhadap terjadinya suatu tindak pidana serta untuk menemukan dan menentukan siapa pelaku dader dari tindak pidana itu sendiri tanpa pelaku tidak mungkin ada tindak pidana no actor no crime actions",
+      "line": 238,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 788,
+      "id": "p238"
+    },
+    {
+      "text": "menimbang bahwa sampai saat sekarang pengertian tentang barang siapa masih diperdebatkan oleh banyak orang terutama oleh mereka para ahli hukum apakah barang siapa ini termasuk unsur atau bukan apakah dalam menguraikan barang siapa ini langsung menentukan orang yang diajukan kemuka persidangan ini sebagai orang yang terlibat dalam suatu tindak pidana atau tidak memang diakui ada dualisme pendapat yang saling berbeda perbedaan pendapat itu tidaklah meruncing untuk tidak menyelesaikan persoalan",
+      "line": 239,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 497,
+      "id": "p239"
+    },
+    {
+      "text": "menimbang bahwa menurut majelis hakim maksud barang siapa itu adalah mengarah pada orang yang diajukan kemuka persidangan undang undang tidak memberikan pengertian secara tegas apa yang dimaksud dengan barang siapa akan tetapi pengertian sebenarnya dapat dijumpai dalam doktrin dan dalam yurisprudensi mahkamah agung ri menurut doktrin dan yurisprudensi mari yang dimaksud dengan barang siapa adalah ditujukan kepada subjek hukum sebagai pemegang hak dan kewajiban",
+      "line": 240,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 464,
+      "id": "p240"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi saksi yang diberikan dibawah sumpah dan keterangan terdakwa sendiri serta surat perintah penyidikan surat perintah penahanan dan surat surat lainnya maka jelaslah pengertian setiap orang yang dimaksud dalam hal ini adalah samsul hadi tiada orang lain yang diajukan kemuka persidangan dan terdakwa ini mengakui jatidirinya sebagaimana pada surat dakwaan",
+      "line": 241,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 390,
+      "id": "p241"
+    },
+    {
+      "text": "menimbang bahwa samsul hadi telah diduga mengambil ikan nila dan fanami udang dalam kolam ikan milik saksi h fuad bersama sulaiman sdr m zainuril saksi moh sokheh dan saksi suwono keempatnya dalam berkas perkara terpisah serta riadi dan muhammad rifai dpo pada hari kamis tanggal 05 mei 2016 sekitar pukul 02 00 wib atau setidak tidaknya pada bulan mei 2016 bertempat di tambak pedaringan desa banjarpanji kecamatan tanggulangin kabupaten sidoarjo sehingga pengajuan terdakwa kemuka persidangan ini sudah tepat dan benar dengan demikian majelis hakim berpendapat unsur setiap orang telah terpenuhi",
+      "line": 242,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 597,
+      "id": "p242"
+    },
+    {
+      "text": "menimbang bahwa apakah benar terdakwa melakukan perbuatan sebagaimana yang didakwakan nanti akan dipertimbangkan dalam unsur berikutnya",
+      "line": 243,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 135,
+      "id": "p243"
+    },
+    {
+      "text": "ad 2 mengambil sesuatu barang",
+      "line": 244,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 29,
+      "id": "p244"
+    },
+    {
+      "text": "menimbang bahwa menurut kamus besar bahasa indonesia mengambil artinya memindahkan suatu barang dari suatu tempat ketempat yang berbeda sedangkan mengambil dalam pengertian hukum adalah tanpa sepengetahuan yang empunya barang sedang barang atau benda dapat diartikan sebagai benda hidup yang bernyawa atau benda mati baik yang berwujud maupun tidak berwujud",
+      "line": 245,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 357,
+      "id": "p245"
+    },
+    {
+      "text": "menimbang bahwa tambak yang ikannya diambil oleh terdakwa adalah terletak di tambak pedaringan desa banjarpanji kecamatan tanggulangin kabupaten sidoarjo adalah merupakan milik saksi h fuad beserta keluarga dengan berdasarkan bukti kepemilikan sebagai berikut",
+      "line": 246,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 259,
+      "id": "p246"
+    },
+    {
+      "text": "sertifikat hak milik no 41 atas nama kamin dan akta jual beli no 038 tga ix 1987 tanggal 21 september 1987 perihal akta jual beli antara sdra kamin als h ilmi hasan selaku penjual dengan sdri hj jamilah bertindak untuk atas nama cucunya yang dibawah umur yang bernama iwan efendi selaku pembeli",
+      "line": 247,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 294,
+      "id": "p247"
+    },
+    {
+      "text": "sertifikat hak milik no 42 atas nama h m fuad",
+      "line": 248,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 45,
+      "id": "p248"
+    },
+    {
+      "text": "sertifikat hak milik no 43 atas nama ny hj jamilah",
+      "line": 249,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 50,
+      "id": "p249"
+    },
+    {
+      "text": "sertifikat hak milik no 44 atas nama h m fuad",
+      "line": 250,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 45,
+      "id": "p250"
+    },
+    {
+      "text": "sertifikat hak milik no 45 atas nama ny hj jamilah",
+      "line": 251,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 50,
+      "id": "p251"
+    },
+    {
+      "text": "sertifikat hak milik no 46 atas nama umi kulsum",
+      "line": 252,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 47,
+      "id": "p252"
+    },
+    {
+      "text": "sertifikat hak milik no 47 atas nama umi kulsum",
+      "line": 253,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 47,
+      "id": "p253"
+    },
+    {
+      "text": "sertifikat hak milik no 48 atas nama h m fuad",
+      "line": 254,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 45,
+      "id": "p254"
+    },
+    {
+      "text": "sertifikat hak milik no 64 atas nama anang saifudin",
+      "line": 255,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "p255"
+    },
+    {
+      "text": "leter c nomor 31 persil 33 dt 3 luas 6 ha atas nama b munawaroh",
+      "line": 256,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 63,
+      "id": "p256"
+    },
+    {
+      "text": "bahwa dalam pengelolaan tambak pedaringan desa banjarpanji kecamatan tanggulangin kabupaten sidoarjo tersebut dikelola oleh saksi h m iwan efendi sh dan saksi h anang syaifuddin selaku anak kandung dari saksi h fuad dan kemudian dalam sehari hari yang melakukan penjagaan terhadap tambak tersebut adalah saksi moh",
+      "line": 257,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 313,
+      "id": "p257"
+    },
+    {
+      "text": "menimbang bahwa saksi h anang yang malam itu tanggal 5 mei 2016 jam 02 00 wib kebetulan sedang menjaga tambak h fuad berpatroli bersama saksi m muhajir yang letaknya bersebelahan dengan tambak yang dikelola oleh h iwan telah melihat secara remang remang orang yang sedang mengambil ikan dalam kolam namun saksi h anang tidak mengetahui siapa yang mengambilnya itu namun yang pasti saksi h anang meyakini ada gerakan beberapa orang yang sedang memindahkan ikan dari tambak ke suatu tempat dengan mempergunakan jaring atau pra yang a sawu keadaan ini lalu dilaporkan kepada saksi h iwan sebagai kuasa dari h fuad selanjutnya saksi h iwan melaporkan kepada polisi namun saat polisi datang dalam tambak tidak ditemukan kegiatan apapun dalam kolam",
+      "line": 258,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 742,
+      "id": "p258"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya pada pagi hari jam 06 00 wib saksi h anang melihat saksi shokeh saksi sulaiman saksi m zainuril dan h abu bakar sdr riyadi sdr mohammad rifai dpo dan terdakwa sedang melakukan kegiatan penimbangan ikan yang ditaruh dalam 11 keranjang dengan alat timbang lalu saksi h anang mengaitkan antara kegiatan tadi malam dengan ikan ikan yang ditaruh dalam keranjang sehingga menduga ikan tersebut berasal dari kolam h fuad yang dijaga oleh saksi moh sokheh ikan yang berhasil di ambil adalah udang fanami sebanyak 10 kg ikan mujaer sebanyak 400 kg ikan bandeng sebanyak 30 kg ikan adalah termasuk benda hidup yang berwujud",
+      "line": 259,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 641,
+      "id": "p259"
+    },
+    {
+      "text": "menimbang bahwa tugas dari masing masing orang yang terlibat dalam pengambilan ikan adalah sebagai berikut",
+      "line": 260,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 106,
+      "id": "p260"
+    },
+    {
+      "text": "saksi sulaiman berperan mengangkat ikan dari dalam tambak saksi h fuad ke atas tambak untuk ditimbang serta ikut menimbang ikan yang diambil dari tambak saksi h fuad",
+      "line": 261,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 165,
+      "id": "p261"
+    },
+    {
+      "text": "sdr m zainuril berperan mengangkat 2 dua buah engglek keranjang terbuat dari bambu berisikan ikan mujair dengan menggunakan sepeda motor dari lokasi tambak pendaringan ds banjarpanji kec tanggulangin kab sidoarjo lokasi tambak milik saksi h fuad menuju ke tpi tempat pelelangan ikan sidoarjo",
+      "line": 262,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 291,
+      "id": "p262"
+    },
+    {
+      "text": "saksi moh sokeh berperan mengangkat ikan dari dalam tambak saksi h fuad ke atas tambak untuk ditimbang",
+      "line": 263,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 102,
+      "id": "p263"
+    },
+    {
+      "text": "saksi suwono berperan mengangkat 2 dua buah engglek keranjang terbuat dari bambu berisikan ikan mujair dengan menggunakan sepeda motor dari lokasi tambak pendaringan ds banjarpanji kec tanggulangin kab sidoarjo lokasi tambak milik saksi h fuad menuju ke tpi tempat pelelangan ikan sidoarjo",
+      "line": 264,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 289,
+      "id": "p264"
+    },
+    {
+      "text": "sdr riyadi berperan mengangkat ikan dari dalam tambak saksi h fuad ke atas tambak untuk ditimbang serta ikut menimbang ikan yang diambil dari tambak saksi h fuad",
+      "line": 265,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 161,
+      "id": "p265"
+    },
+    {
+      "text": "terdakwa berperan mengangkat 3 tiga buah engglek keranjang terbuat dari bambu berisikan ikan mujair dengan menggunakan sepeda motor dari lokasi tambak pendaringan ds banjarpanji kec tanggulangin kab sidoarjo lokasi tambak milik saksi h fuad menuju ke tpi tempat pelelangan ikan sidoarjo",
+      "line": 266,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 286,
+      "id": "p266"
+    },
+    {
+      "text": "sdr muhammad rifai berperan mengangkat 2 dua buah engglek keranjang terbuat dari bambu berisikan ikan mujair dengan menggunakan sepeda motor dari lokasi tambak pendaringan ds banjarpanji kec tanggulangin kab sidoarjo lokasi tambak milik saksi h fuad menuju ke tpi tempat pelelangan ikan sidoarjo",
+      "line": 267,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 295,
+      "id": "p267"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya saksi h anang melaporkan kepada saksi h iwan lalu saksi h iwan memerintahkan kepada saksi h anang untuk terus mengikuti ikan tersebut akan dibawa kemana ternyata ikan ikan tersebut dimuat ke jok belakang motor yang disopiri oleh saksi suwono saksi sulaiman nuril samsul hadi dan m rifai dibawa ke pasar ikan untuk dijual selanjutnya hal ini dilaporkan kepada polisi oleh saksi h iwan",
+      "line": 268,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 411,
+      "id": "p268_1"
+    },
+    {
+      "text": "ad 3 unsur seluruh atau sebagian milik orang lain",
+      "line": 268,
+      "section": "pertimbangan_hukum",
+      "column_start": 412,
+      "column_end": 461,
+      "id": "p268_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi kanam yang menyatakan dimana saksi iwan dalam membeli bibit ikan tersebut kerap kali meminjam uang darinya tanpa dikenai bunga biasanya jika terjadi panen ikan dijual yang membeli ikan tersebut kadangkala saksi kanam dan pembayarannya dipotong dengan pinjaman saksi kanam pernah beberapa kali melihat tambak milik h fuad yang dikelola oleh saksi h iwan",
+      "line": 269,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 397,
+      "id": "p269"
+    },
+    {
+      "text": "menimbang bahwa disamping membeli bibit ikan dari upt kabupaten pasuruan saksi h iwan juga sejak bulan desember 2015 januari 2016 dan februari 2016 telah beberapa kali menebar benih ikan hasil pembelian dari toko sumber pakan sebagaimana nota yang tersebut dalam lampiran berkas perkara pen lebaran benih ikan ini dilakukan sendiri oleh h iwan bersama sokheh muhajir dan terkadang ikut juga saksi kanam",
+      "line": 270,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 402,
+      "id": "p270"
+    },
+    {
+      "text": "menimbang bahwa dengan uraian diatas dan sudah menjadi fakta hukum dalam kolam atau tambak yang dijaga oleh moh sokheh ikannya juga milik dari h iwan sehingga unsur sebagian ikan kepunyaan orang lain telah terpenuhi",
+      "line": 271,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 215,
+      "id": "p271"
+    },
+    {
+      "text": "ad 4 unsur dengan maksud akan dimiliki secara melawan hukum",
+      "line": 272,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "p272"
+    },
+    {
+      "text": "menimbang bahwa maksud melawan hukum adalah suatu perbuatan yang bertentangan dengan kaedah hukum atau bertentangan dengan norma agama norma kepantasan atau norma kepatutan yang berlaku dalam masyarakat setempat",
+      "line": 273,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 211,
+      "id": "p273"
+    },
+    {
+      "text": "menimbanng bahwa cara cara terdakwa mengambil ikan tentu bertentangan dengan ketentuan hukum yang berlaku sebab tanpa sepengetahuan h fuad sebagai orang yang telah lama mengelola tambak terdakwa sangat sadar dan mengetahui akibat hukum dari pengambilan ikan itu lagi pula terdakwa mengambil ikan mulai dari tengah malam sampai pagi jika benar tambak itu milik riyadi dan kawan kawannnya mengapa pada saat polisi datang kegiatan mengambil ikan menjadi berhenti hal ini menandakan terdakwa sadar dalam mengambil ikan itu telah menyalahi norma hukum atau menyalahi hukum positif yang berlaku sehingga unsure ini telah terpenuhi",
+      "line": 274,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 624,
+      "id": "p274"
+    },
+    {
+      "text": "ad 5 unsur dilakukan oleh dua orang atau lebih secara bersama sama",
+      "line": 275,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 66,
+      "id": "p275"
+    },
+    {
+      "text": "menimbang bahwa sdr samsul hadi berperan mengangkat 3 tiga buah engglek keranjang terbuat dari bambu berisikan ikan mujair dengan menggunakan sepeda motor dari lokasi tambak pendaringan ds banjarpanji kec tanggulangin kab sidoarjo lokasi tambak milik saksi h fuad menuju ke tpi tempat pelelangan ikan sidoarjo",
+      "line": 276,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 309,
+      "id": "p276"
+    },
+    {
+      "text": "menimbang bahwa dari perencanaan sampai dengan penjualan ikan ke pasar ikan pengambilan ikan itu tidak dilakukan sendiri melainkan dilakukan secara bersama sama dengan bekerja sama sehingga unsur ini telah terpenuhi",
+      "line": 277,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 215,
+      "id": "p277"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c225"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan subsidairitas maka majelis hakim terlebih dahulu mempertimbangkan dakwaan primer sebagaimana diatur dalam pasal 363 ayat 1 ke 4 kuhp",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 205,
+      "id": "c226"
+    },
+    {
+      "text": "menimbang bahwa jika membaca pasal 363 kuhp maka pembahasan y tidak lepas dari pasal 362 kuhp sebagai pasal induk perbuatan sehingga dengan demikian unsur unsurnya adalah sebagai berikut",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 186,
+      "id": "c227"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c228"
+    },
+    {
+      "text": "2 mengambil sesuatu barang",
+      "line": 229,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "c229"
+    },
+    {
+      "text": "3 seluruh atau sebagian kepunyaan orang lain",
+      "line": 230,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 44,
+      "id": "c230"
+    },
+    {
+      "text": "4 dengan maksud akan dimiliki secara melawan hukum",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 50,
+      "id": "c231"
+    },
+    {
+      "text": "5 dilakukan oleh dua orang atau lebih secara bersama sama",
+      "line": 232,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "c232"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke 4 KUHP"
+      ],
+      "charge": "dakwaan primair",
+      "source_span": {
+        "start_line": 226,
+        "start_column": 0,
+        "end_line": 277,
+        "end_column": 215
+      },
+      "passage_ids": [
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238",
+        "p239",
+        "p240",
+        "p241",
+        "p242",
+        "p243",
+        "p244",
+        "p245",
+        "p246",
+        "p247",
+        "p248",
+        "p249",
+        "p250",
+        "p251",
+        "p252",
+        "p253",
+        "p254",
+        "p255",
+        "p256",
+        "p257",
+        "p258",
+        "p259",
+        "p260",
+        "p261",
+        "p262",
+        "p263",
+        "p264",
+        "p265",
+        "p266",
+        "p267",
+        "p268_1",
+        "p268_2",
+        "p269",
+        "p270",
+        "p271",
+        "p272",
+        "p273",
+        "p274",
+        "p275",
+        "p276",
+        "p277"
+      ],
+      "context_ids": [
+        "c226",
+        "c227",
+        "c228",
+        "c229",
+        "c230",
+        "c231",
+        "c232"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 233,
+            "start_column": 0,
+            "end_line": 243,
+            "end_column": 135
+          },
+          "passage_ids": [
+            "p233",
+            "p234",
+            "p235",
+            "p236",
+            "p237",
+            "p238",
+            "p239",
+            "p240",
+            "p241",
+            "p242",
+            "p243"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 244,
+            "start_column": 0,
+            "end_line": 268,
+            "end_column": 411
+          },
+          "passage_ids": [
+            "p244",
+            "p245",
+            "p246",
+            "p247",
+            "p248",
+            "p249",
+            "p250",
+            "p251",
+            "p252",
+            "p253",
+            "p254",
+            "p255",
+            "p256",
+            "p257",
+            "p258",
+            "p259",
+            "p260",
+            "p261",
+            "p262",
+            "p263",
+            "p264",
+            "p265",
+            "p266",
+            "p267",
+            "p268_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur seluruh atau sebagian milik orang lain",
+          "source_span": {
+            "start_line": 268,
+            "start_column": 412,
+            "end_line": 271,
+            "end_column": 215
+          },
+          "passage_ids": [
+            "p268_2",
+            "p269",
+            "p270",
+            "p271"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur dengan maksud akan dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 272,
+            "start_column": 0,
+            "end_line": 274,
+            "end_column": 624
+          },
+          "passage_ids": [
+            "p272",
+            "p273",
+            "p274"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur dilakukan oleh dua orang atau lebih secara bersama sama",
+          "source_span": {
+            "start_line": 275,
+            "start_column": 0,
+            "end_line": 277,
+            "end_column": 215
+          },
+          "passage_ids": [
+            "p275",
+            "p276",
+            "p277"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 225,
+    "end_line": 277,
+    "source_span": {
+      "start_line": 225,
+      "start_column": 0,
+      "end_line": 277,
+      "end_column": 215
+    },
+    "notes": [
+      "The reasoning says dakwaan subsidairitas and identifies a primary charge at line 226, while line 278 calls it dakwaan tunggal; retained the actually examined Pasal 363 analysis only."
+    ]
+  }
+}

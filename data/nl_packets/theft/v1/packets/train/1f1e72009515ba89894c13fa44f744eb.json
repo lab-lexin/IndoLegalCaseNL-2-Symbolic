@@ -1,0 +1,462 @@
+{
+  "packet_id": "1f1e72009515ba89894c13fa44f744eb",
+  "case_id": "1f1e72009515ba89894c13fa44f744eb",
+  "case_label": "1f1e72009515ba89894c13fa44f744eb.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/1f1e72009515ba89894c13fa44f744eb.xml",
+    "sha256": "d301f72afed1fb9b95ca6083551a2784e4db5b6c8ca63ca9f18c199769b26004",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 176,
+      "section": "pertimbangan_hukum",
+      "column_start": 93,
+      "column_end": 116,
+      "id": "p176"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah siapa subyek hukum yang melakukan suatu tindak pidana in cassu terdakwa mat ropii als agung bin sahidi yang oleh jaksa penuntut umum diajukan ke persidangan karena didakwa telah melakukan suatu tindak pidana sebagaimana dakwaan tersebut diatas",
+      "line": 177,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 300,
+      "id": "p177"
+    },
+    {
+      "text": "menimbang bahwa dengan diajukannya terdakwa dalam perkara ini yang identitas lengkapnya sebagaimana tercantum secara jelas dan lengkap dalam surat dakwaan jaksa penuntut umum hal mana telah dibenarkan oleh saksi saksi maupun terdakwa sendiri di persidangan dengan demikian unsur barangsiapa telah terpenuhi",
+      "line": 178,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 306,
+      "id": "p178_1"
+    },
+    {
+      "text": "ad 2 unsur mengambil",
+      "line": 178,
+      "section": "pertimbangan_hukum",
+      "column_start": 307,
+      "column_end": 327,
+      "id": "p178_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah membawa sesuatu benda menjadi berada dibawah penguasaannya yang nyata pada waktu pelaku melakukan perbuatannya benda tersebut sebelumnya tidak berada dalam penguasaannya tetapi kemudian berada dalam kekuasaan pelaku barang sudah berpindah tempat",
+      "line": 179,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 299,
+      "id": "p179"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap di persidangan terdakwa mengambil 1 satu buah tas cangklong warna hitam merk jimhoney yang berisi sebuah dompet yang isinya surat surat penting berupa ktp sim c atm bri kartu bpjs dan uang tunai sebesar rp 520 000 lima ratus dua puluh ribu rupiah serta 1 satu buah handphone merk vivo _unk_ l warna putih dengan imei 1 861882035966133 imei 2 861882035966125 dari saksi anita oktaviani pada hari kamis tanggal 01 agustus 2019 sekitar jam 23 30 wib di jl kaliurang km 20 dsn purworejo hargobinangun pakem sleman",
+      "line": 180,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 564,
+      "id": "p180"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur mengambil telah terpenuhi",
+      "line": 181,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 63,
+      "id": "p181"
+    },
+    {
+      "text": "ad 3 unsur sesuatu barang",
+      "line": 182,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 25,
+      "id": "p182"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang ialah sesuatu yang berujud dan merupakan benda bergerak yang merupakan bagian harta benda seseorang yang mempunyai nilai ekonomis bagi seseorang",
+      "line": 183,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 188,
+      "id": "p183"
+    },
+    {
+      "text": "menimbang bahwa yang diambil terdakwa ialah 1 satu buah tas cangklong warna hitam merk jimhoney yang berisi sebuah dompet yang isinya surat surat penting berupa ktp sim c atm bri kartu bpjs dan uang tunai sebesar rp 520 000 lima ratus dua puluh ribu rupiah serta 1 satu buah handphone merk vivo _unk_ l warna putih dengan imei 1 861882035966133 imei 2 861882035966125 yang memiliki nilai ekonomis bagi seseorang",
+      "line": 184,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 411,
+      "id": "p184"
+    },
+    {
+      "text": "ad 4 unsur yang seluruhnya atau sebagian milik orang lain",
+      "line": 185,
+      "section": "pertimbangan_hukum",
+      "column_start": 67,
+      "column_end": 124,
+      "id": "p185"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap di persidangan 1 satu buah tas cangklong warna hitam merk jimhoney yang berisi sebuah dompet yang isinya surat surat penting berupa ktp sim c atm bri kartu bpjs dan uang tunai sebesar rp 520 000 lima ratus dua puluh ribu rupiah serta 1 satu buah handphone merk vivo _unk_ l warna putih dengan imei 1 861882035966133 imei 2 861882035966125 adalah milik saksi anita oktaviani bukan milik terdakwa",
+      "line": 186,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 449,
+      "id": "p186"
+    },
+    {
+      "text": "ad 5 unsur dengan maksud untuk memiliki barang tersebut secara melawan hukum",
+      "line": 187,
+      "section": "pertimbangan_hukum",
+      "column_start": 82,
+      "column_end": 158,
+      "id": "p187"
+    },
+    {
+      "text": "menimbang bahwa disyaratkan adanya maksud untuk secara melawan hukum menguasai barang yang diambilnya seolah olah sebagai miliknya sendiri hr 25 juli 1930",
+      "line": 188,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 154,
+      "id": "p188"
+    },
+    {
+      "text": "menimbang bahwa terdakwa mengambil 1 satu buah tas cangklong warna hitam merk jimhoney yang berisi sebuah dompet yang isinya surat surat penting berupa ktp sim c atm bri kartu bpjs dan uang tunai sebesar rp 520 000 lima ratus dua puluh ribu rupiah serta 1 satu buah handphone merk vivo _unk_ l warna putih dengan imei 1 861882035966133 imei 2 861882035966125 milik saksi anita oktaviani tanpa seijin pemiliknya lalu menggunakan uang dalam tas tersebut untuk makan dan mengisi bensin otor milik terdakwa",
+      "line": 189,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 502,
+      "id": "p189"
+    },
+    {
+      "text": "ad 6 unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 190,
+      "section": "pertimbangan_hukum",
+      "column_start": 96,
+      "column_end": 159,
+      "id": "p190"
+    },
+    {
+      "text": "menimbang bahwa keadaan yang memberatkan berupa dilakukan oleh dua orang lebih dengan bersekutu tidak dipersyaratkan harus telah ada persekutuan atau pembicaraan di antara mereka jauh sebelum tindakan tersebut yang penting di sini adalah bahwa pada saat tindakan itu dilakukan ada saling pengertian di antara mereka kendati pengertian itu tidak harus terperinci lalu terjadi kerjasama dengan suatu gerakan berupa isyarat tertentu saja kerjasama itu bisa terjadi",
+      "line": 191,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 461,
+      "id": "p191"
+    },
+    {
+      "text": "menimbang bahwa terdakwa mengambil 1 satu buah tas cangklong warna hitam merk jimhoney yang berisi sebuah dompet yang isinya surat surat penting berupa ktp sim c atm bri kartu bpjs dan uang tunai sebesar rp 520 000 lima ratus dua puluh ribu rupiah serta 1 satu buah handphone merk vivo _unk_ l warna putih dengan imei 1 861882035966133 imei 2 861882035966125 milik saksi anita oktaviani bekerjasama dengan saksi dahroni dengan cara saksi dahroni yang duduk di depan mengemudikan sepeda motor sedangkan terdakwa membonceng sebagai eksekutor terdakwa melihat saksi suparyanto mengendarai sepeda motor bersama dengan saksi anita oktaviani menuju ke arah utara atau kaliurang dengan posisi saksi suparyanto di depan dan posisi saksi anita oktaviani di belakang dan saat itu posisi saksi anita oktaviani sedang membawa sebuah tas cangklong yang diletakkan di bahu kanan selanjutnya dari pasar pakem terdakwa dan saksi dahroni mengikuti kedua saksi tersebut ke arah jalan kaliurang km 20 di ds",
+      "line": 192,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 987,
+      "id": "p192"
+    },
+    {
+      "text": "purworejo hargobinangun pakem sleman kemudian saksi dahroni memepet sepeda motornya ke sepeda motor korban lalu terdakwa yang duduk membonceng di belakang langsung mengambil tas dengan cara menarik dengan paksa tas milik saksi korban anita oktaviani sampai tali dari tas tersebut terputus",
+      "line": 193,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 288,
+      "id": "p193_1"
+    },
+    {
+      "text": "ad 7 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 193,
+      "section": "pertimbangan_hukum",
+      "column_start": 289,
+      "column_end": 594,
+      "id": "p193_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan kekerasan atau tindakan kekerasan pada dasarnya adalah melakukan suatu tindakan badaniah yangcukup berat sehingga menjadikan orang yang dikerasi itu kesakitan atau tidak berdaya pasal 89 kuhap",
+      "line": 194,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 229,
+      "id": "p194"
+    },
+    {
+      "text": "menimbang bahwa terdakwa mengambil tas milik saksi anita oktaviani dengan cara menarik tas tersebut secara paksa yang sedang di bawa di bahu saksi anita oktaviani hingga tali dari tas tersebut putus dengan sebelumnya terdakwa dan saksi dahroni berkas terpisah memepet motor yang dikendarai saksi oktaviani dan saksi suparyanto",
+      "line": 195,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 326,
+      "id": "p195"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur yang didahului dengan kekerasan telah terpenuhi",
+      "line": 196,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 85,
+      "id": "p196"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 169,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c169"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan subsidiaritas maka majelis hakim terlebih dahulu mempertimbangkan dakwaan primer sebagaimana diatur dalam pasal 365 ayat 2 ke 2 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 170,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 248,
+      "id": "c170"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 171,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c171"
+    },
+    {
+      "text": "2 mengambil 3 sesuatu barang 4 yang seluruhnya atau sebagian milik orang lain",
+      "line": 172,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "c172"
+    },
+    {
+      "text": "5 dengan maksud untuk memiliki barang tersebut secara melawan hukum",
+      "line": 173,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 67,
+      "id": "c173"
+    },
+    {
+      "text": "6 dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 174,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "c174"
+    },
+    {
+      "text": "7 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 175,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 296,
+      "id": "c175"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 176,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c176"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur suatu barang telah terpenuhi",
+      "line": 185,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 66,
+      "id": "c185"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur seluruhnya milik orang lain telah terpenuhi",
+      "line": 187,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 81,
+      "id": "c187"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur dengan dengan maksud secara melawan hukum telah terpenuhi",
+      "line": 190,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "c190"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat (2) ke-2 KUHP"
+      ],
+      "charge": "dakwaan primer",
+      "source_span": {
+        "start_line": 170,
+        "start_column": 0,
+        "end_line": 196,
+        "end_column": 85
+      },
+      "passage_ids": [
+        "p176",
+        "p177",
+        "p178_1",
+        "p178_2",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193_1",
+        "p193_2",
+        "p194",
+        "p195",
+        "p196"
+      ],
+      "context_ids": [
+        "c170",
+        "c171",
+        "c172",
+        "c173",
+        "c174",
+        "c175",
+        "c176",
+        "c185",
+        "c187",
+        "c190"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 176,
+            "start_column": 93,
+            "end_line": 178,
+            "end_column": 307
+          },
+          "passage_ids": [
+            "p176",
+            "p177",
+            "p178_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil",
+          "source_span": {
+            "start_line": 178,
+            "start_column": 307,
+            "end_line": 181,
+            "end_column": 63
+          },
+          "passage_ids": [
+            "p178_2",
+            "p179",
+            "p180",
+            "p181"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur sesuatu barang",
+          "source_span": {
+            "start_line": 182,
+            "start_column": 0,
+            "end_line": 184,
+            "end_column": 411
+          },
+          "passage_ids": [
+            "p182",
+            "p183",
+            "p184"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur yang seluruhnya atau sebagian milik orang lain",
+          "source_span": {
+            "start_line": 185,
+            "start_column": 67,
+            "end_line": 186,
+            "end_column": 449
+          },
+          "passage_ids": [
+            "p185",
+            "p186"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur dengan maksud untuk memiliki barang tersebut secara melawan hukum",
+          "source_span": {
+            "start_line": 187,
+            "start_column": 82,
+            "end_line": 189,
+            "end_column": 502
+          },
+          "passage_ids": [
+            "p187",
+            "p188",
+            "p189"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6 unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 190,
+            "start_column": 96,
+            "end_line": 193,
+            "end_column": 289
+          },
+          "passage_ids": [
+            "p190",
+            "p191",
+            "p192",
+            "p193_1"
+          ]
+        },
+        {
+          "id": "a1_u7",
+          "heading": "Ad 7 unsur yang didahului disertai atau diikuti dengan kekerasan",
+          "source_span": {
+            "start_line": 193,
+            "start_column": 289,
+            "end_line": 196,
+            "end_column": 85
+          },
+          "passage_ids": [
+            "p193_2",
+            "p194",
+            "p195",
+            "p196"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 169,
+    "end_line": 196,
+    "source_span": {
+      "start_line": 169,
+      "start_column": 0,
+      "end_line": 196,
+      "end_column": 85
+    },
+    "notes": [
+      "Only the primary charge under Pasal 365 ayat (2) ke-2 KUHP receives element-by-element consideration; the secondary Pasal 363 charge is not analyzed."
+    ]
+  }
+}

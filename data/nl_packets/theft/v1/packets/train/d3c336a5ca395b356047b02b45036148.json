@@ -1,0 +1,562 @@
+{
+  "packet_id": "d3c336a5ca395b356047b02b45036148",
+  "case_id": "d3c336a5ca395b356047b02b45036148",
+  "case_label": "d3c336a5ca395b356047b02b45036148.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/d3c336a5ca395b356047b02b45036148.xml",
+    "sha256": "efca26f455346ccac7276ec36853f820e98365b1c7a22722080cb0a402e140ca",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 146,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p146"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa yaitu menunjuk kata ganti orang",
+      "line": 147,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 81,
+      "id": "p147"
+    },
+    {
+      "text": "menimbang bahwa di muka persidangan telah dihadapkan terdakwa purwoko wahyu nugroho alias woko bin deden",
+      "line": 148,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 104,
+      "id": "p148"
+    },
+    {
+      "text": "menimbang bahwa dari proses pemeriksaan di tingkat penyidikan dan pra penuntutan sampai dihadapkan sebagai terdakwa ternyata terdakwa mengakui bahwa identitas sebagaimana tersebut dalam dakwaan penuntut umum adalah sebagai identitas dirinya",
+      "line": 149,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 240,
+      "id": "p149"
+    },
+    {
+      "text": "menimbang bahwa dengan identitas tersebut di atas majelis hakim berpendapat bahwa terdakwa adalah orang yang sedang diperiksa dan diadili dalam perkara ini dan dengan demikian majelis hakim berpendapat bahwa unsur",
+      "line": 150,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 213,
+      "id": "p150_1"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang",
+      "line": 150,
+      "section": "riwayat_dakwaan",
+      "column_start": 214,
+      "column_end": 249,
+      "id": "p150_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksudkan dengan barang majelis hakim menafsirkannya sebagai sesuatu yang mempunyai nilai di dalam kehidupan ekonomi dari seseorang",
+      "line": 151,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 154,
+      "id": "p151"
+    },
+    {
+      "text": "menimbang bahwa pengertian mengambil barang berarti telah berpindahnya sesuatu barang dari tempatnya semula",
+      "line": 152,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 107,
+      "id": "p152"
+    },
+    {
+      "text": "menimbang bahwa pada hari kamis tanggal 20 agustus 2015 sekitar jam 21 00 wib pada saat saksi 1 bayu prasetyo sedang duduk bersama dengan saksi 2 uswatun khasanah dipinggir jalan di sekitar bptu desa limpakuwus kecamatan sumbang kabupaten banyumas didatangi oleh 3 orang terdakwa saksi 4 beni hartono dan imam dpo yang mengendarai sepeda motor yamaha mio",
+      "line": 153,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 354,
+      "id": "p153"
+    },
+    {
+      "text": "menimbang bahwa ketiga orang tersebut menuduh saksi 1 dan saksi 2 telah berbuat mesum saksi 1 mengelak karena merasa tidak berbuat mesum terdakwa dan imam dpo lalu memukul saksi 1 beberapa kali ke bagian wajah sedangkan saksi 4 beni hartono mengalungkan celurit ke leher saksi 1 sambil minta handphone dan uang sebesar rp 15 000",
+      "line": 154,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 328,
+      "id": "p154"
+    },
+    {
+      "text": "menimbang bahwa saksi 1 dan saksi 2 lalu diajak pergi oleh terdakwa saksi 4 dan imam dpo yang katanya akan dibawa ke polsek",
+      "line": 155,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 123,
+      "id": "p155"
+    },
+    {
+      "text": "menimbang bahwa saksi 1 diboncengkan dengan sepeda motor mio dengan posisi terdakwa yang pegang kemudi saksi 1 ditengah dan yang dibelakang imam dpo sedangkan saksi 2 diboncengkan oleh terdakwa mengendarai sepeda motor honda supra milik saksi 1",
+      "line": 156,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 244,
+      "id": "p156"
+    },
+    {
+      "text": "menimbang bahwa setelah lewat polsek ternyata tidak berhenti saksi 4 yang memboncengkan saksi 2 lalu berpisah ke arah purbalingga sedangkan terdakwa saksi 1 dan imam dpo menuju arah desa kembaran",
+      "line": 157,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 195,
+      "id": "p157"
+    },
+    {
+      "text": "menimbang bahwa setelah perjalanan sekitar 10 km terdakwa berhenti ditengah sawah saksi 1 dipukul lagi oleh terdakwa dan imam dpo lalu terdakwa menyuruh saksi 1 untuk melepas pakaian sampai saksi 1 hanya memakai celana dalam kemudian terdakwa dan imam dpo pergi meninggalkan saksi 1 dengan membawa jaket kaos dan celana milik saksi 1",
+      "line": 158,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 333,
+      "id": "p158"
+    },
+    {
+      "text": "menimbang bahwa sesampainya di desa kalimanah purbalingga saksi 4 menyuruh saksi 2 turun dari boncengan namun pada saat turun ada seseorang yang naik sepeda motor menolong saksi 2 saksi 4 lalu kabur dengan",
+      "line": 159,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 205,
+      "id": "p159"
+    },
+    {
+      "text": "menimbang bahwa dengan berpindahnya penguasaan barang barang tersebut di atas dari saksi 1 kepada terdakwa saksi 4 beni hartono dan imam dpo majelis hakim berpendapat bahwa unsur mengambil barang telah terpenuhi",
+      "line": 160,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 211,
+      "id": "p160"
+    },
+    {
+      "text": "ad 3 unsur yang seluruhnya atau sebagian milik orang lain",
+      "line": 161,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p161"
+    },
+    {
+      "text": "menimbang bahwa barang barang tersebut di atas seluruhnya adalah milik saksi 1 bayu prasetyo",
+      "line": 162,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "p162"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat bahwa unsur ini telah terpenuhi",
+      "line": 163,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 89,
+      "id": "p163"
+    },
+    {
+      "text": "ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 164,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p164"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa adalah sebagaimana telah diuraikan dalam unsur ad 2 tersebut di atas",
+      "line": 165,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 103,
+      "id": "p165"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa saksi 4 beni hartono dan imam dpo mengambil barang barang tersebut di atas dilakukan dengan ancaman kepada pemiliknya yaitu saksi 1 bayu prasetyo",
+      "line": 166,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 180,
+      "id": "p166"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat bahwa unsur ini telah terpenuhi",
+      "line": 167,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 89,
+      "id": "p167"
+    },
+    {
+      "text": "ad 5 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud akan menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan supaya ada kesempatan bagi dirinya sendiri atau bagi kawannya yang turut melakukan kejahatan itu akan melarikan diri atau supaya barang yang dicuri itu tetap ada ditangannya",
+      "line": 168,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 364,
+      "id": "p168"
+    },
+    {
+      "text": "menimbang bahwa unsur tersebut bersifat alternatif sehingga apabila salah satu alternatif perbuatan tersebut dapat dibuktikan sesuai dengan fakta yang terungkap di persidangan maka unsur unsur tersebut sudah dapat dinyatakan terpenuhi",
+      "line": 169,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 234,
+      "id": "p169"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud kekerasan yaitu mempergunakan tenaga atau kekuatan jasmani tidak kecil secara tidak syah",
+      "line": 170,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 118,
+      "id": "p170"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa adalah sebagaimana telah diuraikan dalam unsur ad 2 tersebut di atas",
+      "line": 171,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 103,
+      "id": "p171"
+    },
+    {
+      "text": "menimbang bahwa pada saat saksi 1 bayu prasetyo menyerahkan meng alun kan clurit ke leher saksi 1 bayu prasetyo sedangkan terdakwa dan imam dpo memukul beberapa kali ke bagian muka saksi 1 bayu prasetyo",
+      "line": 172,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 202,
+      "id": "p172"
+    },
+    {
+      "text": "menimbang bahwa akibat perbuatan terdakwa saksi 4 beni hartono dan imam dpo tersebut saksi 1 bayu prasetyo mengalami luka sebagaimana tersebut dalam visum et repertum nomor 350 329 viii 2015 tanggal 26 agustus 2015 yang dibuat dan ditanda tangani oleh dr christina iskandar dokter pada puskesmas i sumbang",
+      "line": 173,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 305,
+      "id": "p173"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat bahwa unsur ini telah terpenuhi",
+      "line": 174,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 89,
+      "id": "p174"
+    },
+    {
+      "text": "ad 6 unsur dilakukan pada waktu malam didalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya atau dijalan umum atau didalam kereta api atau trem yang sedang berjalan",
+      "line": 175,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 179,
+      "id": "p175"
+    },
+    {
+      "text": "menimbang bahwa unsur tersebut bersifat alternatif sehingga apabila salah satu alternatif perbuatan tersebut dapat dibuktikan sesuai dengan fakta yang terungkap di persidangan maka unsur unsur tersebut sudah dapat dinyatakan terpenuhi",
+      "line": 176,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 234,
+      "id": "p176"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa adalah sebagaimana telah diuraikan dalam unsur ad 2 tersebut di atas",
+      "line": 177,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 103,
+      "id": "p177"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa saksi 4 beni hartono dan imam dpo tersebut dilakukan pada saat saksi 1 bayu prasetyo sedang duduk bersama dengan saksi 2 uswatun khasanah dipinggir jalan di sekitar bptu desa limpakuwus kecamatan sumbang kabupaten banyumas sekitar jam 21 00 wib",
+      "line": 178,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 279,
+      "id": "p178"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat bahwa unsur ini telah terpenuhi",
+      "line": 179,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 89,
+      "id": "p179"
+    },
+    {
+      "text": "ad 7 unsur dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 180,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "p180"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa adalah sebagaimana telah diuraikan dalam unsur ad 2 tersebut di atas",
+      "line": 181,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 103,
+      "id": "p181"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa tersebut dilakukan bersama sama dengan saksi 4 beni hartono dan imam dpo",
+      "line": 182,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 107,
+      "id": "p182"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat bahwa unsur ini telah terpenuhi",
+      "line": 183,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 89,
+      "id": "p183"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa dakwaan primair yaitu melanggar ketentuan pasal 365 ayat 2 ke 1 2 kuhp mengandung unsur unsur sebagai berikut",
+      "line": 142,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 125,
+      "id": "c142"
+    },
+    {
+      "text": "1 barang siapa 2 mengambil sesuatu barang 3 yang seluruhnya atau sebagian milik orang lain 4 dengan maksud untuk dimiliki secara melawan hukum 5 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud akan menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan supaya ada kesempatan bagi dirinya sendiri atau bagi kawannya yang turut melakukan kejahatan itu akan melarikan diri atau supaya barang yang dicuri itu tetap ada ditangannya",
+      "line": 143,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 498,
+      "id": "c143"
+    },
+    {
+      "text": "6 dilakukan pada waktu malam didalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya atau dijalan umum atau didalam kereta api atau trem yang sedang berjalan",
+      "line": 144,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 170,
+      "id": "c144"
+    },
+    {
+      "text": "7 dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 145,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 50,
+      "id": "c145"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 365 ayat 2 ke 1 2 kuhp"
+      ],
+      "charge": "dakwaan primair",
+      "source_span": {
+        "start_line": 142,
+        "start_column": 0,
+        "end_line": 183,
+        "end_column": 89
+      },
+      "passage_ids": [
+        "p146",
+        "p147",
+        "p148",
+        "p149",
+        "p150_1",
+        "p150_2",
+        "p151",
+        "p152",
+        "p153",
+        "p154",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183"
+      ],
+      "context_ids": [
+        "c142",
+        "c143",
+        "c144",
+        "c145"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 146,
+            "start_column": 0,
+            "end_line": 150,
+            "end_column": 214
+          },
+          "passage_ids": [
+            "p146",
+            "p147",
+            "p148",
+            "p149",
+            "p150_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 150,
+            "start_column": 214,
+            "end_line": 160,
+            "end_column": 211
+          },
+          "passage_ids": [
+            "p150_2",
+            "p151",
+            "p152",
+            "p153",
+            "p154",
+            "p155",
+            "p156",
+            "p157",
+            "p158",
+            "p159",
+            "p160"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur yang seluruhnya atau sebagian milik orang lain",
+          "source_span": {
+            "start_line": 161,
+            "start_column": 0,
+            "end_line": 163,
+            "end_column": 89
+          },
+          "passage_ids": [
+            "p161",
+            "p162",
+            "p163"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 164,
+            "start_column": 0,
+            "end_line": 167,
+            "end_column": 89
+          },
+          "passage_ids": [
+            "p164",
+            "p165",
+            "p166",
+            "p167"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 kekerasan atau ancaman kekerasan terhadap orang",
+          "source_span": {
+            "start_line": 168,
+            "start_column": 0,
+            "end_line": 174,
+            "end_column": 89
+          },
+          "passage_ids": [
+            "p168",
+            "p169",
+            "p170",
+            "p171",
+            "p172",
+            "p173",
+            "p174"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6 dilakukan pada waktu malam di tempat yang disebut dalam unsur",
+          "source_span": {
+            "start_line": 175,
+            "start_column": 0,
+            "end_line": 179,
+            "end_column": 89
+          },
+          "passage_ids": [
+            "p175",
+            "p176",
+            "p177",
+            "p178",
+            "p179"
+          ]
+        },
+        {
+          "id": "a1_u7",
+          "heading": "Ad 7 dilakukan oleh dua orang bersama sama atau lebih",
+          "source_span": {
+            "start_line": 180,
+            "start_column": 0,
+            "end_line": 183,
+            "end_column": 89
+          },
+          "passage_ids": [
+            "p180",
+            "p181",
+            "p182",
+            "p183"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 142,
+    "end_line": 183,
+    "source_span": {
+      "start_line": 142,
+      "start_column": 0,
+      "end_line": 183,
+      "end_column": 89
+    },
+    "notes": [
+      "Ad 1 runs directly into the inline Ad 2 heading; the source has no separate explicit Ad 1 fulfillment sentence.",
+      "Line 156 assigns the Honda Supra ride with saksi 2 to terdakwa, conflicting with the nearby account of saksi 4 carrying saksi 2; source wording is preserved.",
+      "Line 172 contains merged wording menyerahkan meng alun kan clurit; source wording is preserved."
+    ]
+  }
+}

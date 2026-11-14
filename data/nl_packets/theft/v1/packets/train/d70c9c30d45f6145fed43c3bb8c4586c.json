@@ -1,0 +1,359 @@
+{
+  "packet_id": "d70c9c30d45f6145fed43c3bb8c4586c",
+  "case_id": "d70c9c30d45f6145fed43c3bb8c4586c",
+  "case_label": "d70c9c30d45f6145fed43c3bb8c4586c.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/d70c9c30d45f6145fed43c3bb8c4586c.xml",
+    "sha256": "5331eb208644239db57d57ad55490474bfebeb9cf85be432b64d194b26b6a03e",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "unsur barang siapa",
+      "line": 169,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 18,
+      "id": "p169"
+    },
+    {
+      "text": "bahwa yang dimaksud dengan barangsiapa adalah siapa saja atau setiap orang sebagai subyek hukum yang dapat dimintai pertanggungjawaban atas perbuatan yang telah dilakukannya secara hukum khususnya hukum pidana serta tidak ada alasan pemaaf dan atau pembenar yang dapat menghapuskan pidananya",
+      "line": 170,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 291,
+      "id": "p170"
+    },
+    {
+      "text": "bahwa dari pemeriksaan didepan persidangan terungkap fakta setelah majelis menanyai tentang identitas terdakwa disesuaikan dengan berita acara dik kepolisian berdasarkan keterangan saksi saksi dan keterangan terdakwa sendiri ternyata memang benar terdakwa yaitu terdakwa yadi supriyadi bin eyo yang telah melakukan tindak pidana sebagaimana dalam dakwaan jaksa penuntut umum maka dengan demikian unsur pertama ini telah terbukti secara sah dan meyakinkan",
+      "line": 171,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 454,
+      "id": "p171"
+    },
+    {
+      "text": "unsur mengambil barang sesuatu",
+      "line": 172,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 30,
+      "id": "p172"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan dihubungkan dengan keterangan saksi terdakwa dan barang bukti bahwa terdakwa pada hari sabtu tanggal 03 nopember 2012 sekitar pukul 07 30 wib di toko maestro distro milik saksi murtadi bertempat komplek pertokoan pujasera kelurahan kuningan kabupaten kuningan telah melakukan pencurian berupa 1 satu buah jaket cardigan 3 tiga buah celana jeans panjang merk onfire dan reefline 1 satu tas merk blind bandit 2 dua buah jaket parasit cewe warna coklat satu buah jaket levis merk boris 1 satu buah jas blazer merk honor rvln warna hitam 1 satu buah celana levis merk onfire 1 satu buah celana levis merk protector 1 satu buah celana levis merk five one 2 dua buah celana jeans panjang merk reefline warna coklat dan 1 satu buah celana jeans merk onfire warna hitam",
+      "line": 173,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 825,
+      "id": "p173"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas unsur ini telah terpenuhi",
+      "line": 174,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "p174"
+    },
+    {
+      "text": "unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 175,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 56,
+      "id": "p175"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan dihubungkan dengan keterangan saksi terdakwa dan barang bukti bahwa terdakwa pada hari sabtu tanggal 03 nopember 2012 sekitar pukul 07 30 wib di toko maestro distro milik saksi murtadi bertempat komplek pertokoan pujasera kelurahan kuningan kabupaten kuningan telah melakukan pencurian berupa 1 satu buah jaket cardigan 3 tiga buah celana jeans panjang merk onfire dan reefline 1 satu tas merk blind bandit 2 dua buah jaket parasit cewe warna coklat satu buah jaket levis merk boris 1 satu buah jas blazer merk honor rvln warna hitam 1 satu buah celana levis merk onfire 1 satu buah celana levis merk protector 1 satu buah celana levis merk five one 2 dua buah celana jeans panjang merk reefline warna coklat dan 1 satu buah celana jeans merk onfire warna hitam tersebut adalah kepunyaan saksi murtadi",
+      "line": 176,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 865,
+      "id": "p176"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas unsur ini telah terpenuhi",
+      "line": 177,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "p177"
+    },
+    {
+      "text": "unsur dengan maksud hendak dimiliki secara melawan hukum",
+      "line": 178,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 56,
+      "id": "p178"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan dihubungkan dengan keterangan saksi terdakwa dan barang bukti bahwa terdakwa pada hari sabtu tanggal 03 nopember 2012 sekitar pukul 07 30 wib di toko maestro distro milik saksi murtadi bertempat komplek pertokoan pujasera kelurahan kuningan kabupaten kuningan telah melakukan pencurian berupa 1 satu buah jaket cardigan 3 tiga buah celana jeans panjang merk onfire dan reefline 1 satu tas merk blind bandit 2 dua buah jaket parasit cewe warna coklat satu buah jaket levis merk boris 1 satu buah jas blazer merk honor rvln warna hitam 1 satu buah celana levis merk onfire 1 satu buah celana levis merk protector 1 satu buah celana levis merk five one 2 dua buah celana jeans panjang merk reefline warna coklat dan 1 satu buah celana jeans merk onfire warna hitam tersebut adalah kepunyaan saksi murtadi tersebut untuk dinikmati sendiri",
+      "line": 179,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 898,
+      "id": "p179"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas unsur ini telah terpenuhi",
+      "line": 180,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "p180"
+    },
+    {
+      "text": "unsur yang untuk masuk ketempat kejahatan atau sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 181,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 205,
+      "id": "p181"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan dihubungkan dengan keterangan saksi terdakwa dan barang bukti bahwa terdakwa pada hari sabtu tanggal 03 nopember 2012 sekitar pukul 07 30 wib di toko maestro distro milik saksi murtadi bertempat komplek pertokoan pujasera kelurahan kuningan kabupaten kuningan telah melakukan pencurian",
+      "line": 182,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 349,
+      "id": "p182"
+    },
+    {
+      "text": "menimbang bahwa pencurian tersebut dilakukan terdakwa dengan cara terlebih dahulu memanjat bangunan wc sebelah selatan dan menaiki atap genting terus masuk ke dalam dengan terlebih dahulu menjebol plafon dengan mempergunakan tangan lalu terdakwa masuk dengan cara melompat dan setelah di dalam terdakwa mengambil beberapa barang yang ada di dalamnya kemudian keluar lagi melalui jalan semula",
+      "line": 183,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 391,
+      "id": "p183"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas unsur ini telah terpenuhi",
+      "line": 184,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "p184"
+    },
+    {
+      "text": "unsur beberapa perbuatan yang masing masing dipandang sebagai perbuatan tersendiri sendiri",
+      "line": 185,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 90,
+      "id": "p185"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan dihubungkan dengan keterangan saksi terdakwa dan barang bukti bahwa terdakwa pada hari sabtu tanggal 03 nopember 2012 sekitar pukul 07 30 wib di toko maestro distro milik saksi murtadi bertempat komplek pertokoan pujasera kelurahan kuningan kabupaten kuningan telah melakukan pencurian",
+      "line": 186,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 349,
+      "id": "p186"
+    },
+    {
+      "text": "menimbang bahwa pencurian tersebut dilakukan terdakwa dengan cara terlebih dahulu memanjat bangunan wc sebelah selatan dan menaiki atap genting terus masuk ke dalam dengan terlebih dahulu menjebol plafon dengan mempergunakan tangan lalu terdakwa masuk dengan cara melompat dan setelah di dalam terdakwa mengambil beberapa barang yang ada di dalamnya kemudian keluar lagi melalui jalan semula",
+      "line": 187,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 391,
+      "id": "p187"
+    },
+    {
+      "text": "menimbang bahwa terdakwa mengakui telah melakukan pencurian di toko distro maestro tersebut dua kali yaitu pertama pada hari selasa tanggal 30 oktober 2012 sekira pukul 21 00 wib kedua pada hari jumat tanggal 02 nopember 2012 sekira pukul 21 00 wib dan yang ketiganya tertangkap",
+      "line": 188,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 278,
+      "id": "p188"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas unsur ini telah terpenuhi",
+      "line": 189,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "p189"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa terdakwa diajukan ke persidangan oleh penuntut umum dengan dakwaan yang disusun secara tunggal sebagaimana tersebut diatas",
+      "line": 166,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 138,
+      "id": "c166"
+    },
+    {
+      "text": "menimbang bahwa untuk itu majelis hakim akan membuktikan lebih dahulu apakah perbuatan terdakwa memenuhi unsur unsur dari dakwaan tunggal penuntut umum yaitu melanggar pasal 363 ayat 1 ke 5 kuhp jo pasal 65 ayat 1 kuhp",
+      "line": 167,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "c167"
+    },
+    {
+      "text": "yang unsur unsurnya sebagai berikut",
+      "line": 168,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 35,
+      "id": "c168"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke 5 KUHP jo Pasal 65 ayat 1 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 166,
+        "start_column": 0,
+        "end_line": 189,
+        "end_column": 82
+      },
+      "passage_ids": [
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189"
+      ],
+      "context_ids": [
+        "c166",
+        "c167",
+        "c168"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "unsur barang siapa",
+          "source_span": {
+            "start_line": 169,
+            "start_column": 0,
+            "end_line": 171,
+            "end_column": 454
+          },
+          "passage_ids": [
+            "p169",
+            "p170",
+            "p171"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "unsur mengambil barang sesuatu",
+          "source_span": {
+            "start_line": 172,
+            "start_column": 0,
+            "end_line": 174,
+            "end_column": 82
+          },
+          "passage_ids": [
+            "p172",
+            "p173",
+            "p174"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 175,
+            "start_column": 0,
+            "end_line": 177,
+            "end_column": 82
+          },
+          "passage_ids": [
+            "p175",
+            "p176",
+            "p177"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "unsur dengan maksud hendak dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 178,
+            "start_column": 0,
+            "end_line": 180,
+            "end_column": 82
+          },
+          "passage_ids": [
+            "p178",
+            "p179",
+            "p180"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "unsur yang untuk masuk ketempat kejahatan atau sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 181,
+            "start_column": 0,
+            "end_line": 184,
+            "end_column": 82
+          },
+          "passage_ids": [
+            "p181",
+            "p182",
+            "p183",
+            "p184"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "unsur beberapa perbuatan yang masing masing dipandang sebagai perbuatan tersendiri sendiri",
+          "source_span": {
+            "start_line": 185,
+            "start_column": 0,
+            "end_line": 189,
+            "end_column": 82
+          },
+          "passage_ids": [
+            "p185",
+            "p186",
+            "p187",
+            "p188",
+            "p189"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 166,
+    "end_line": 189,
+    "source_span": {
+      "start_line": 166,
+      "start_column": 0,
+      "end_line": 189,
+      "end_column": 82
+    },
+    "notes": [
+      "Element reasoning at lines 173, 176, 179, 182, and 186 dates the conduct to 3 November 2012 at about 07:30 WIB, while the narrative and the two-theft account at lines 136, 159, and 188 give 30 October and 2 November at about 21:00 WIB; source wording is retained."
+    ]
+  }
+}

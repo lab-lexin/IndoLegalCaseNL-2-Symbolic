@@ -1,0 +1,503 @@
+{
+  "packet_id": "6a70fb7e0044322e816f745cedfe23f8",
+  "case_id": "6a70fb7e0044322e816f745cedfe23f8",
+  "case_label": "6a70fb7e0044322e816f745cedfe23f8.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/6a70fb7e0044322e816f745cedfe23f8.xml",
+    "sha256": "a95fd75a9336408666e3ad5b371fb8194800d52c9ae27e9299affb4c6a0d85eb",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 423,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p423"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barangsiapa dalam ketentuan ini adalah setiap orang sebagai subjek hukum yang diajukan ke persidangan karena adanya dakwaan jaksa penuntut umum dan berdasarkan fakta yang terungkap di persidangan bahwa terdakwa mohamad edy safari alias ayam bin safii adalah benar orang yang identitasnya sebagaimana tersebut dalam surat dakwaan",
+      "line": 424,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 365,
+      "id": "p424"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta tersebut maka majelis hakim berpendapat bahwa tidak ditemukan adanya eror in persona pada identitas terdakwa in casu sehingga terdakwa adalah benar sebagai orang yang didakwa melakukan perbuatan sebagaimana tersebut dalam surat dakwaan jaksa penuntut umum dalam",
+      "line": 425,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 295,
+      "id": "p425"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut maka majelis hakim berpendapat bahwa unsur barangsiapa telah terpenuhi",
+      "line": 426,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 120,
+      "id": "p426"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang dengan maksud akan memiliki barang itu dengan melawan hak",
+      "line": 427,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 93,
+      "id": "p427"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah memindahkan suatu barang dari satu tempat ke tempat lain yang dimaksud dengan barang adalah sesuatu benda baik yang terwujud maupun tidak berwujud baik bernilai ekonomis maupun tidak bernilai ekonomis yang dimaksud dengan sebagian atau seluruhnya kepunyaan orang lain dalam hal ini adalah sebagian atau sama sekali bukan miliknya tetapi milik orang lain",
+      "line": 428,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 407,
+      "id": "p428"
+    },
+    {
+      "text": "menimbang bahwa sebelumnya telah diuraikan fakta bahwa pada hari senin tanggal 21 juli 2014 sekitar pukul 00 30 wib terdakwa bersama saksi abdul rohman alias rom bin jumadi diperiksa dalam berkas perkara lain untung dpo joko dpo yajid dpo widodo dpo urip dpo tuyul dpo dan solikin alias sol alias lohan tertangkap lalu meninggal dunia saat rekonstruksi telah datang ke rumah saksi puguh sucipto di desa bulu kecamatan sukomoro kabupaten magetan",
+      "line": 429,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 444,
+      "id": "p429"
+    },
+    {
+      "text": "menimbang bahwa terdakwa dan teman temannya datang ke rumah saksi puguh sucipto mengambil barang barang yang ada di rumah saksi puguh sucipto yaitu perhiasan emas seberat 1 3 satu koma tiga ons 2 dua unit sepeda motor masing masing kawasaki ninja dan honda tiger 9 sembilan unit handphone 2 dua buah laptop uang sekitar rp 20 000 000 00 dua puluh juta rupiah bpkb sepeda motor kawasaki ninja bpkb sepeda motor honda tiger bpkb mobil honda city bpkb mobil gemini bpkb sepeda motor moge bpkb sepeda motor spin stnk mobil toyota camry yang mana uang dan barang barang tersebut bukan milik terdakwa dan teman temannya melainkan milik saksi puguh sucipto saksi sri supadmi istri saksi puguh sucipto saksi septian dwi s anak laki laki saksi puguh sucipto saksi yosita eka yuliana anak perempuan saksi puguh sucipto dan saksi faisal mochdianto keponakan laki laki saksi puguh sucipto",
+      "line": 430,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 876,
+      "id": "p430"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta tersebut maka majelis hakim berpendapat bahwa terdakwa bersama teman temannya telah mengambil barang barang milik saksi puguh sucipto berserta keluarganya dengan demikian perbuatan terdakwa telah memenuhi definisi sub unsur mengambil barang dan yang sama sekali atau sebagian kepunyaan orang lain dengan demikian unsurmengambil sesuatu barang yang sama sekali atau sebagian kepunyaan orang lain telah terpenuhi",
+      "line": 431,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 444,
+      "id": "p431"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud akan memiliki barang itu dengan melawan hak",
+      "line": 432,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p432"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur melawan hukum dalam ketentuan ini adalah melawan hak dan atau di luar dari kehendak dari pemilik barang",
+      "line": 433,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "p433"
+    },
+    {
+      "text": "menimbang bahwa sebelumnya telah diuraikan fakta tujuan terdakwa dan teman temannya mengambil barang barang di rumah saksi puguh sucipto adalah untuk dimiliki dan mendapatkan uang dari penjualan barang barang tersebut yang mana saksi abdul rohman alias rom bin jumadi mendapat bagian rp 3 700 000 00 tiga juta tujuh ratus ribu rupiah sedangkan terdakwa dijanjikan oleh untung dpo mendapat bagian sebesar rp 3 500 000 00 tiga juta lima ratus ribu rupiah namun bagian terdakwa belum diberikan oleh untung dpo",
+      "line": 434,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 506,
+      "id": "p434"
+    },
+    {
+      "text": "menimbang bahwa cara terdakwa dan teman temannya mengambil barang barang di rumah saksi puguh sucipto dengan melukai dan mengancam saksi puguh sucipto dan saksi sri supadmi serta mengancam saksi septian dwi s saksi yosita eka yuliana dan saksi faisal mochdianto",
+      "line": 435,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 261,
+      "id": "p435"
+    },
+    {
+      "text": "menimbang bahwa cara terdakwa dan teman temannya masuk ke halaman rumah saksi puguh sucipto dengan cara memanjat melompat pagar rumah saksi puguh sucipto setinggi 2 dua meter dan masuk ke dalam rumah saksi puguh sucipto melalui jendela depan rumah yang sebelumnya telah dicongkel oleh widodo dpo dan joko dpo menggunakan linggis dan obeng",
+      "line": 436,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 338,
+      "id": "p436"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta tersebut maka majelis hakim berpendapat bahwa tujuan terdakwa dan teman temannya mengambil barang barang tersebut yaitu untuk mendapatkan uang saksi puguh sucipto baik secara langsung maupun dengan menjual barang barang milik saksi puguh sucipto yang mana cara yang digunakan terdakwa dan teman temannya tersebut dengan cara cara yang melawan hukum dan atau tidak dikehendaki oleh pemilik barang tersebut yaitu saksi puguh sucipto dengan demikian unsur dengan maksud akan memiliki barang itu dengan melawan hak telah terpenuhi",
+      "line": 437,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 560,
+      "id": "p437"
+    },
+    {
+      "text": "ad 4 unsur didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud akan menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan terpergok supaya ada kesempatan bagi dirinya sendiri atau bagi kawannya yang turut melakukan kejahatan itu akan melarikan diri atau supaya barang",
+      "line": 438,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 331,
+      "id": "p438"
+    },
+    {
+      "text": "menimbang bahwa sebelumnya telah diuraikan fakta bahwa sebelum terdakwa dan teman temannya mengambil uang dan barang barang milik saksi puguh sucipto dan keluarganya terdakwa dan teman temannya terlebih dahulu melukai saksi puguh sucipto dan saksi sri supadmi dengan cara menyabet membacok kepala saksi puguh sucipto dan kepala saksi sri supadmi dengan menggunakan clurit demikian pula terdakwa dan teman temannya juga mengeluarkan kata kata terhadap saksi puguh sucipto saksi sri supadmi saksi septian dwi s saksi yosita eka yuliana dan saksi faisal mochdianto agar tidak bergerak dan atau jangan macam macam sebab akan dibunuh dan saksi yosita eka yuliana akan diperkosa kemudian terdakwa dan teman temannya mengikat tangan serta kaki dan menyumpal mulut saksi puguh sucipto saksi sri supadmi saksi septian dwi s saksi yosita eka yuliana dan saksi faisal mochdianto kemudian terdakwa dan teman temannya mengambil uang dan barang barang saksi puguh sucipto sekeluarga",
+      "line": 439,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 968,
+      "id": "p439"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta tersebut maka majelis hakim berpendapat bahwa terdakwa dan teman temannya telah melakukan kekerasan terhadap saksi puguh sucipto dan saksi sri supadmi dengan cara melukainya dengan senjata tajam di samping itu terdakwa dan teman temannya juga melakukan kekerasan dan ancaman kekerasan terhadap saksi puguh sucipto saksi sri supadmi saksi septian dwi s saksi yosita eka yuliana dan saksi faisal mochdianto dengan cara mengikat tangan dan kaki serta menyumpal mulut mereka juga mereka akan dibunuh oleh terdakwa dan teman temannya yang mana kekerasan dan ancaman kekerasan tersebut digunakan oleh terdakwa dan teman temannya agar bisa mengambil uang dan barang barang milik saksi puguh sucipto sekeluarga",
+      "line": 440,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 736,
+      "id": "p440"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut maka unsur didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud akan menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan terpergok supaya ada kesempatan bagi dirinya sendiri atau bagi kawannya yang turut melakukan kejahatan itu akan melarikan diri atau supaya barang yang dicuri itu tetap ada di tangannya telah terpenuhi",
+      "line": 441,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 436,
+      "id": "p441"
+    },
+    {
+      "text": "ad 5 unsur dilakukan pada waktu malam di dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya atau di jalan umum atau di dalam kereta api atau trem yang sedang berjalan",
+      "line": 442,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 182,
+      "id": "p442"
+    },
+    {
+      "text": "menimbang bahwa sebelumnya telah diuraikan fakta bahwa terdakwa dan teman temannya datang ke rumah saksi puguh sucipto pada hari senin tanggal 21 juli 2014 sekitar pukul 00 30 wib yang mana terdakwa dan teman temannya masuk ke halaman rumah saksi puguh sucipto dengan cara memanjat melompat pagar rumah saksi puguh sucipto setinggi 2 dua meter",
+      "line": 443,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 343,
+      "id": "p443"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta tentang waktu kejadian perkara tempus delicti yaitu sekitar pukul 00 30 wib dan fakta tentang rumah saksi puguh sucipto terdapat pagar setinggi 2 dua meter maka majelis hakim berpendapat bahwa perbuatan terdakwa dan teman temannya telah memenuhi sub unsur dilakukan pada waktu malam hari dan sub unsur dilakukan sebuah rumah atau pekarangan yang tertutup yang ada rumahnya dan oleh karena sub unsur di dalam sebuah rumah pekarangan yang tertutup yang ada rumahnya di jalan umum dan di dalam kereta api atau trem yang sedang berjalan bersifat alternatif maka unsur dilakukan pada waktu malam di dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya atau di jalan umum atau di dalam kereta api atau trem yang sedang berjalan telah terpenuhi",
+      "line": 444,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 785,
+      "id": "p444"
+    },
+    {
+      "text": "ad 6 unsur dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 445,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "p445"
+    },
+    {
+      "text": "menimbang bahwa sebelumnya telah diuraikan fakta bahwa uang dan barang barang milik saksi puguh sucipto diambil oleh terdakwa dan teman temannya dengan peranan masing masing diantaranya saksi mulriyadi muhammad ilham bin sariono dan untung dpo melakukan survey solikin alias sol alias lohan tertangkap dan meninggal dunia saat rekonstruksi mengemudikan mobil terios yang digunakan untuk datang ke rumah saksi puguh sucipto untung dpo dan widodo dpo mencongkel jendela saksi abdul rohman alias rom bin jumadi mengambil barang di kamar saksi septian dwi s terdakwa dan tuyul dpo mengikat tangan dan kaki saksi faisal mochdianto",
+      "line": 446,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 625,
+      "id": "p446"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta tersebut maka majelis hakim berpendapat bahwa uang dan barang barang milik saksi puguh sucipto diambil oleh terdakwa dan teman temannya yang berjumlah lebih dari 2 dua orang yang mempunyai peranan masing masing sehingga berdasarkan pertimbangan tersebut maka unsur dilakukan oleh dua orang bersama sama atau lebih telah terpenuhi",
+      "line": 447,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 363,
+      "id": "p447"
+    },
+    {
+      "text": "ad 7 unsur masuk ke tempat melakukan kejahatan itu dengan jalan membongkar atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan",
+      "line": 448,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 162,
+      "id": "p448"
+    },
+    {
+      "text": "menimbang bahwa sebelumnya telah diuraikan fakta bahwa terdakwa dan teman temannya masuk ke halaman rumah saksi puguh sucipto dengan cara memanjat melompat pagar rumah saksi puguh sucipto setinggi 2 dua meter selanjutnya terdakwa serta teman temannya masuk ke dalam rumah saksi puguh sucipto melalui jendela depan rumah yang dicongkel menggunakan linggis dan obeng oleh teman teman terdakwa yaitu widodo dpo dan joko dpo",
+      "line": 449,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 420,
+      "id": "p449"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta tersebut maka majelis hakim berpendapat bahwa perbuatan terdakwa telah memenuhi definsi sub unsur memanjat serta membongkar dan oleh karena sub unsur yang dipertimbangkan dalam unsur ini bersifat alternatif maka unsur masuk ke tempat melakukan kejahatan itu dengan jalan membongkar atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu telah terpenuhi",
+      "line": 450,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 425,
+      "id": "p450"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut di atas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 413,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "c413"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal yaitu pasal 365 ayat 2 ke 1 ke 2 dan ke 3 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 414,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 170,
+      "id": "c414"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 415,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c415"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang sama sekali atau sebagian kepunyaan orang lain",
+      "line": 416,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 78,
+      "id": "c416"
+    },
+    {
+      "text": "3 dengan maksud akan memiliki barang itu dengan melawan hak",
+      "line": 417,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "c417"
+    },
+    {
+      "text": "4 didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud akan menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan terpergok supaya ada kesempatan bagi dirinya sendiri atau bagi kawannya yang turut melakukan kejahatan itu akan melarikan diri atau supaya barang yang dicuri itu tetap ada di tangannya",
+      "line": 418,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 361,
+      "id": "c418"
+    },
+    {
+      "text": "5 dilakukan pada waktu malam di dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya atau di jalan umum atau di dalam kereta api atau trem yang sedang berjalan",
+      "line": 419,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 173,
+      "id": "c419"
+    },
+    {
+      "text": "6 dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 420,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 50,
+      "id": "c420"
+    },
+    {
+      "text": "7 masuk ke tempat melakukan kejahatan itu dengan jalan membongkar atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 421,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 159,
+      "id": "c421"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 422,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c422"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat 2 ke 1 ke 2 dan ke 3 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 414,
+        "start_column": 0,
+        "end_line": 450,
+        "end_column": 425
+      },
+      "passage_ids": [
+        "p423",
+        "p424",
+        "p425",
+        "p426",
+        "p427",
+        "p428",
+        "p429",
+        "p430",
+        "p431",
+        "p432",
+        "p433",
+        "p434",
+        "p435",
+        "p436",
+        "p437",
+        "p438",
+        "p439",
+        "p440",
+        "p441",
+        "p442",
+        "p443",
+        "p444",
+        "p445",
+        "p446",
+        "p447",
+        "p448",
+        "p449",
+        "p450"
+      ],
+      "context_ids": [
+        "c414",
+        "c415",
+        "c416",
+        "c417",
+        "c418",
+        "c419",
+        "c420",
+        "c421",
+        "c422"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 423,
+            "start_column": 0,
+            "end_line": 426,
+            "end_column": 120
+          },
+          "passage_ids": [
+            "p423",
+            "p424",
+            "p425",
+            "p426"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 unsur mengambil sesuatu barang dengan maksud akan memiliki barang itu dengan melawan hak",
+          "source_span": {
+            "start_line": 427,
+            "start_column": 0,
+            "end_line": 431,
+            "end_column": 444
+          },
+          "passage_ids": [
+            "p427",
+            "p428",
+            "p429",
+            "p430",
+            "p431"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 unsur dengan maksud akan memiliki barang itu dengan melawan hak",
+          "source_span": {
+            "start_line": 432,
+            "start_column": 0,
+            "end_line": 437,
+            "end_column": 560
+          },
+          "passage_ids": [
+            "p432",
+            "p433",
+            "p434",
+            "p435",
+            "p436",
+            "p437"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 unsur didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan",
+          "source_span": {
+            "start_line": 438,
+            "start_column": 0,
+            "end_line": 441,
+            "end_column": 436
+          },
+          "passage_ids": [
+            "p438",
+            "p439",
+            "p440",
+            "p441"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "ad 5 unsur dilakukan pada waktu malam di dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya atau di jalan umum atau di dalam kereta api atau trem yang sedang berjalan",
+          "source_span": {
+            "start_line": 442,
+            "start_column": 0,
+            "end_line": 444,
+            "end_column": 785
+          },
+          "passage_ids": [
+            "p442",
+            "p443",
+            "p444"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "ad 6 unsur dilakukan oleh dua orang bersama sama atau lebih",
+          "source_span": {
+            "start_line": 445,
+            "start_column": 0,
+            "end_line": 447,
+            "end_column": 363
+          },
+          "passage_ids": [
+            "p445",
+            "p446",
+            "p447"
+          ]
+        },
+        {
+          "id": "a1_u7",
+          "heading": "ad 7 unsur masuk ke tempat melakukan kejahatan itu dengan jalan membongkar atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan",
+          "source_span": {
+            "start_line": 448,
+            "start_column": 0,
+            "end_line": 450,
+            "end_column": 425
+          },
+          "passage_ids": [
+            "p448",
+            "p449",
+            "p450"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 413,
+    "end_line": 450,
+    "source_span": {
+      "start_line": 413,
+      "start_column": 0,
+      "end_line": 450,
+      "end_column": 425
+    },
+    "notes": [
+      "Dalam uraian unsur 3, bagian terdakwa disebut Rp 3.500.000 pada baris 434, sedangkan keterangan saksi sebelumnya menyebut Rp 3.100.000 pada baris 273."
+    ]
+  }
+}

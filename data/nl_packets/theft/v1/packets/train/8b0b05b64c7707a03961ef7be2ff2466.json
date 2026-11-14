@@ -1,0 +1,205 @@
+{
+  "packet_id": "8b0b05b64c7707a03961ef7be2ff2466",
+  "case_id": "8b0b05b64c7707a03961ef7be2ff2466",
+  "case_label": "8b0b05b64c7707a03961ef7be2ff2466.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/8b0b05b64c7707a03961ef7be2ff2466.xml",
+    "sha256": "d9909ed2ba890654db71b00bbe97c586ee2c86e4ec2b9c9619f173b4630d9b99",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa untuk dapat mempersalahkan seseorang telah melakukan tindak pidana semua unsur dari tindak pidana yang didakwakan kepadanya haruslah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 103,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 197,
+      "id": "p103"
+    },
+    {
+      "text": "menimbang bahwa oleh karena terdakwa didakwa dengan dakwaan alternatif maka majelis akan langsung mempertimbangkan dakwaan yang berdasarkan fakta fakta tersebut diatas paling mendekati dapat terbukti yaitu dakwaan kedua melanggar pasal 362 kuhp sesuai dengan tuntutan penuntut umum",
+      "line": 106,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 281,
+      "id": "p106"
+    },
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 110,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p110"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah subyek hukum yang dalam kuhp merupakan manusia alamiah yang diduga telah melakukan perbuatan pidana dan diajukan sebagai terdakwa",
+      "line": 111,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 186,
+      "id": "p111"
+    },
+    {
+      "text": "menimbang bahwa didalam perkara ini yang diajukan oleh penuntut umum sebagai terdakwa adalah terdakwa ahmat riyanto bin jumaidi dimana setelah majelis menanyakan identitas terdakwa dipersidangan ternyata cocok dengan identitas terdakwa dalam surat dakwaan penuntut umum karenanya unsur barang siapa telah terpenuhi",
+      "line": 112,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 314,
+      "id": "p112"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang yang sebagian atau seluruhnya milik orang lain dengan maksud untuk dimiliki secara melawan hak",
+      "line": 113,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "p113"
+    },
+    {
+      "text": "menimbang bahwa unsur ini bila dihubungkan dengan fakta yang terungkap dipersidangan diperoleh fakta hukum bahwa benar terdakwa telah mengambil tanpa ijin 10 batang pohon kelapa milik saksi hj siti mariyam pada hari rabu tanggal 27 juni 2012 sekira jam 08 00 wib bertempat di kebun milik saksi hj siti mariyam masuk lingkungan gombeng rt 05 rw 01 kelurahan gombengsari kecamatan kalipuro kabupaten banyuwangi dan dijual kepada saksi sanan oleh saksi sanan pohon kelapa tersebut dipotong potong dijadikan bentuk balok usuk",
+      "line": 114,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 521,
+      "id": "p114"
+    },
+    {
+      "text": "menimbang bahwa dengan fakta yang terungkap tersebut maka menurut majelis unsur ke 2 ini telah terpenuhi oleh perbuatan terdakwa",
+      "line": 115,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 128,
+      "id": "p115"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta tersebut di atas selanjutnya majelis akan tindak pidana telah melakukan terdakwa meneliti dan mempertimbangkan apakah sebagaimana dakwaan penuntut umum",
+      "line": 102,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "c102"
+    },
+    {
+      "text": "menimbang bahwa terdakwa oleh penuntut umum telah didakwa dengan dakwaan alternatif yaitu melanggar pasal 362 kuhp jo 367 2 kuhp",
+      "line": 104,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 128,
+      "id": "c104"
+    },
+    {
+      "text": "kesatu atau kedua melanggar pasal 362 kuhp",
+      "line": 105,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 42,
+      "id": "c105"
+    },
+    {
+      "text": "menimbang bahwa dakwaan kedua adalah pasal 362 kuhp yang unsur unsurnya adalah",
+      "line": 107,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 78,
+      "id": "c107"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 108,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c108"
+    },
+    {
+      "text": "7 2 mengambil barang yang sama sekali atau sebagian milik orang lain dengan maksud untuk dimiliki secara melawan hak",
+      "line": 109,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 116,
+      "id": "c109"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 362 KUHP"
+      ],
+      "charge": "dakwaan kedua",
+      "source_span": {
+        "start_line": 103,
+        "start_column": 0,
+        "end_line": 115,
+        "end_column": 128
+      },
+      "passage_ids": [
+        "p103",
+        "p106",
+        "p110",
+        "p111",
+        "p112",
+        "p113",
+        "p114",
+        "p115"
+      ],
+      "context_ids": [
+        "c104",
+        "c105",
+        "c107",
+        "c108",
+        "c109"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 110,
+            "start_column": 0,
+            "end_line": 112,
+            "end_column": 314
+          },
+          "passage_ids": [
+            "p110",
+            "p111",
+            "p112"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu barang yang sebagian atau seluruhnya milik orang lain dengan maksud untuk dimiliki secara melawan hak",
+          "source_span": {
+            "start_line": 113,
+            "start_column": 0,
+            "end_line": 115,
+            "end_column": 128
+          },
+          "passage_ids": [
+            "p113",
+            "p114",
+            "p115"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 102,
+    "end_line": 115,
+    "source_span": {
+      "start_line": 102,
+      "start_column": 0,
+      "end_line": 115,
+      "end_column": 128
+    },
+    "notes": [
+      "The selected charge is identified as dakwaan kedua in the charge-selection passage; the separate whole-charge conclusion on the next line refers to dakwaan primair and is excluded."
+    ]
+  }
+}

@@ -1,0 +1,572 @@
+{
+  "packet_id": "759cddaed1331f278ca5c0ef6c0f2f9c",
+  "case_id": "759cddaed1331f278ca5c0ef6c0f2f9c",
+  "case_label": "759cddaed1331f278ca5c0ef6c0f2f9c.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/759cddaed1331f278ca5c0ef6c0f2f9c.xml",
+    "sha256": "4a21b54af31a75c9ec118b4c4e8aced68b74773cb2f7f8e0a2d3c514e77e3cc6",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 180,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p180"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barang siapa yaitu orang atau subyek hukum yang memiliki kemampuan atau kecakapan untuk mempertanggung jawabkan perbuatan pidana dalam perkara ini terdakwa i",
+      "line": 181,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 200,
+      "id": "p181"
+    },
+    {
+      "text": "ade aulia fatkhurrohman alias mentok alias gareng bin jumadi dan terdakwa ii swesty permataningrum binti h rusmanto yang diajukan ke depan persidangan identitasnya telah diperiksa dan sesuai dengan identitas yang tercantum dalam surat dakwaan dalam persidangan para terdakwa telah mampu menjawab setiap pertanyaan yang diajukan kepadanyadengan baik sehingga menunjukkan bahwa para terdakwa adalah orang yang sehat jasmani dan rohani serta tidak terganggu jiwanya sehingga dapat mempertanggungjawabkan perbuatannya",
+      "line": 182,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 513,
+      "id": "p182"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ini telah terpenuhi",
+      "line": 183,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p183"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang",
+      "line": 184,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 35,
+      "id": "p184"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah apabila barang yang diambil sudah berpindah tempat sedangkan sesuatu barang adalah segala sesuatu yang berwujud atau segala sesuatu yang mempunyai harga nilai ekonomis",
+      "line": 185,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 221,
+      "id": "p185"
+    },
+    {
+      "text": "bahwa berdasarkan fakta fakta yang diperoleh di depan persidangan berupa keterangan saksi petunjuk keterangan para terdakwa maupun barang bukti dapat disimpulkan bahwa para terdakwa pada hari pada hari sabtu tanggal 24 juni sekitar pukul 21 30 wib bertempat di rumah salon tix tox yang terletak di jalan jagran lor no 22 kec gedongtengan yogyakarta telah mengambil sesuatu barang berupa jam tangan kulit merk gc uang yang berada di dalam celengan kaleng dan tv merk toshiba",
+      "line": 186,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 473,
+      "id": "p186"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ini telah terpenuhi",
+      "line": 187,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p187"
+    },
+    {
+      "text": "ad 3 unsur yang sebagian atau seluruhnya milik orang lain",
+      "line": 188,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p188"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang diperoleh di depan persidangan berupa keterangan saksi petunjuk keterangan para terdakwa maupun barang bukti dapat disimpulkan bahwa barang berupa jam tangan kulit merk gc dan uang yang berada di dalam celengan kaleng adalah milik sdri novi indriani sedangkan barang berupa tv merk toshiba adalah milik saksi supodo dan bukan milik para terdakwa sendiri",
+      "line": 189,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 398,
+      "id": "p189"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ini telah terpenuhi",
+      "line": 190,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p190"
+    },
+    {
+      "text": "ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 191,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p191"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang diperoleh di depan persidangan berupa keterangan saksi petunjuk keterangan para terdakwa maupun barang bukti dapat disimpulkan bahwa dalam mengambil barang berupa jam tangan kulit merk gc uang yang berada di dalam celengan kaleng dan tv merk toshiba tersebut dilakukan para terdakwa tanpa sepengetahuan dan seijin pemiliknya yaitu saksi novi indriani dan saksi supodo",
+      "line": 192,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 412,
+      "id": "p192"
+    },
+    {
+      "text": "bahwa tujuan para terdakwa mengambil barang berupa tv merk toshiba tersebutadalah untuk di jual lalu uang dari hasil penjualan tv merk toshiba dan uang yang berada di dalam celengan kaleng digunakan untuk membiayai kebutuhan hidup para terdakwa sehari hari sedangkan jam tangan kulit merk gc dipakai terdakwa sendiri",
+      "line": 193,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 316,
+      "id": "p193"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ini telah terpenuhi",
+      "line": 194,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p194"
+    },
+    {
+      "text": "ad 5 unsur dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 195,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "p195"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang diperoleh di depan persidangan berupa keterangan saksi petunjuk keterangan para terdakwa maupun barang bukti sebagai berikut",
+      "line": 196,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 169,
+      "id": "p196"
+    },
+    {
+      "text": "bahwa terdakwa i dan terdakwa ii dengan menggunakan mobil daihatsu xenia warna silver no pol ab 1793 hu yang terdakwa i sewa dari saksi y sumarjo datang ke daerah jlagran gedongtengen yogyakarta",
+      "line": 197,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 194,
+      "id": "p197"
+    },
+    {
+      "text": "bahwa kemudian terdakwa i memarkirkan mobil daihatsu xenia tersebut di tengah tengah antara gang rumah kontrakan salon tik tok dengan toko kios herbal",
+      "line": 198,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 150,
+      "id": "p198"
+    },
+    {
+      "text": "bahwa terdakwa i menyuruh terdakwa ii supaya tetap berada menunggu di dalam mobil untuk mengawas awasi kalau pemilik rumah datang",
+      "line": 199,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 129,
+      "id": "p199"
+    },
+    {
+      "text": "bahwa terdakwa i mengambil obeng yang ada di dalam mobil dan kemudian menuju ke rumah kontrakan salon tix tox",
+      "line": 200,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 109,
+      "id": "p200"
+    },
+    {
+      "text": "bahwa selanjutnya dengan menggunakan obeng tersebut terdakwa i mencongkel pintu depan rumah kontrakan salon tix tox sehingga pintu dapat terbuka",
+      "line": 201,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 144,
+      "id": "p201"
+    },
+    {
+      "text": "bahwa setelah terdakwa i masuk didalam rumah kontrakan salon tix tox selanjutnya terdakwa i mengambil barang berupa jam tangan kulit merk gc uang yang berada di dalam celengan kaleng dan tv merk toshiba",
+      "line": 202,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 202,
+      "id": "p202"
+    },
+    {
+      "text": "bahwa setelah terdakwa i mengambil barang berupa jam tangan kulit merk gc uang yang berada di dalam celengan kaleng dan tv merk toshiba kemudian terdakwa menuju ke mobil dan memasukkannya barang berupa jam tangan kulit merk gc uang yang berada di dalam celengan kaleng serta tv merk toshiba tersebut ke dalam bagasi mobil dan selanjutnya bergegas meninggalkan tempat tersebut",
+      "line": 203,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 375,
+      "id": "p203"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan tersebut dapat disimpulkan bahwa para terdakwa telah secara bersama sama mengambil barang berupa jam tangan kulit merk gc uang yang berada didalam celengan kaleng serta tv merk toshiba dengan cara menggunakan obeng terdakwa i mencongkel pintu depan rumah kontrakan salon tix tox sehingga pintu dapat terbuka lalu terdakwa i masuk ke dalam rumah kontrakan salon tix tox dan selanjutnya mengambil jam tangan kulit merk gc uang yang berada di dalam celengan kaleng serta tv merk toshiba sementara terdakwa ii tetap berada menunggu di dalam mobil untuk mengawas awasi kalau pemilik rumah datang",
+      "line": 204,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 654,
+      "id": "p204"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ini telah terpenuhi",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p205"
+    },
+    {
+      "text": "ad 6 unsur untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 206,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 221,
+      "id": "p206"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang diperoleh di depan persidangan berupa keterangan saksi petunjuk keterangan para terdakwa maupun barang bukti sebagai berikut",
+      "line": 207,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 169,
+      "id": "p207"
+    },
+    {
+      "text": "bahwa terdakwa i dan terdakwa ii dengan menggunakan mobil daihatsu xenia warna silver no pol ab 1793 hu yang terdakwa i sewa dari saksi y sumarjo datang ke daerah jlagran g e d o n g t e g e n yogyakarta",
+      "line": 208,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "p208"
+    },
+    {
+      "text": "bahwa kemudian terdakwa i memarkirkan mobil daihatsu xenia tersebut di tengah tengah antara gang rumah kontrakan salon tik tok dengan toko kios herbal",
+      "line": 209,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 150,
+      "id": "p209"
+    },
+    {
+      "text": "bahwa terdakwa i menyuruh terdakwa ii supaya tetap berada menunggu di dalam mobil untuk mengawas awasi kalau pemilik rumah datang",
+      "line": 210,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 129,
+      "id": "p210"
+    },
+    {
+      "text": "bahwa terdakwa i mengambil obeng yang ada di dalam mobil dan kemudian menuju ke rumah kontrakan salon tix tox",
+      "line": 211,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 109,
+      "id": "p211"
+    },
+    {
+      "text": "bahwa selanjutnya dengan menggunakan obeng tersebut terdakwa i mencongkel pintu depan rumah kontrakan salon tix tox sehingga pintu dapat terbuka",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 144,
+      "id": "p212"
+    },
+    {
+      "text": "bahwa setelah terdakwa i masuk didalam rumah kontrakan salon tix tox selanjutnya terdakwa i mengambil barang berupa jam tangan kulit merk gc uang yang berada di dalam celengan kaleng dan tv merk toshiba",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 202,
+      "id": "p213"
+    },
+    {
+      "text": "bahwa setelah terdakwa i mengambil barang berupa jam tangan kulit merk gc uang yang berada di dalam celengan kaleng dan tv merk toshiba kemudian terdakwa menuju ke mobil dan memasukkannya barang berupa jam tangan kulit merk gc uang yang berada di dalam celengan kaleng serta tv merk toshiba tersebut ke dalam bagasi mobil dan selanjutnya bergegas meninggalkan tempat tersebut",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 375,
+      "id": "p214"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan tersebut dapat disimpulkan bahwa untuk sampai pada barang yang akan diambil terdakwa i merusak pintu depan rumah kontrakan salon tix tox dengan cara mencongkel pintu depan rumah kontrakan salon tix tox dengan menggunakan obeng sampai gembok pintu rusak sehingga pintu dapat terbuka",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 345,
+      "id": "p215"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ini juga telah terpenuhi",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 62,
+      "id": "p216"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas para terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 171,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "c171"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal 363 ayat 2 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 172,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 175,
+      "id": "c172"
+    },
+    {
+      "text": "1 unsur barang siapa",
+      "line": 173,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "c173"
+    },
+    {
+      "text": "2 unsur mengambil sesuatu barang",
+      "line": 174,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 32,
+      "id": "c174"
+    },
+    {
+      "text": "3 unsur yang sebagian atau seluruhnya milik orang lain",
+      "line": 175,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "c175"
+    },
+    {
+      "text": "4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 176,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "c176"
+    },
+    {
+      "text": "5 unsur dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 177,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 56,
+      "id": "c177"
+    },
+    {
+      "text": "6 unsur untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang di ambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 178,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 220,
+      "id": "c178"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 179,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c179"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 2 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 172,
+        "start_column": 0,
+        "end_line": 216,
+        "end_column": 62
+      },
+      "passage_ids": [
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204",
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216"
+      ],
+      "context_ids": [
+        "c172",
+        "c173",
+        "c174",
+        "c175",
+        "c176",
+        "c177",
+        "c178",
+        "c179"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 180,
+            "start_column": 0,
+            "end_line": 183,
+            "end_column": 57
+          },
+          "passage_ids": [
+            "p180",
+            "p181",
+            "p182",
+            "p183"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 unsur mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 184,
+            "start_column": 0,
+            "end_line": 187,
+            "end_column": 57
+          },
+          "passage_ids": [
+            "p184",
+            "p185",
+            "p186",
+            "p187"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 unsur yang sebagian atau seluruhnya milik orang lain",
+          "source_span": {
+            "start_line": 188,
+            "start_column": 0,
+            "end_line": 190,
+            "end_column": 57
+          },
+          "passage_ids": [
+            "p188",
+            "p189",
+            "p190"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 191,
+            "start_column": 0,
+            "end_line": 194,
+            "end_column": 57
+          },
+          "passage_ids": [
+            "p191",
+            "p192",
+            "p193",
+            "p194"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "ad 5 unsur dilakukan oleh dua orang bersama sama atau lebih",
+          "source_span": {
+            "start_line": 195,
+            "start_column": 0,
+            "end_line": 205,
+            "end_column": 57
+          },
+          "passage_ids": [
+            "p195",
+            "p196",
+            "p197",
+            "p198",
+            "p199",
+            "p200",
+            "p201",
+            "p202",
+            "p203",
+            "p204",
+            "p205"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "ad 6 unsur untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 206,
+            "start_column": 0,
+            "end_line": 216,
+            "end_column": 62
+          },
+          "passage_ids": [
+            "p206",
+            "p207",
+            "p208",
+            "p209",
+            "p210",
+            "p211",
+            "p212",
+            "p213",
+            "p214",
+            "p215",
+            "p216"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 171,
+    "end_line": 216,
+    "source_span": {
+      "start_line": 171,
+      "start_column": 0,
+      "end_line": 216,
+      "end_column": 62
+    },
+    "notes": [
+      "The analysis identifies Pasal 363 ayat 2 KUHP; the excluded whole-charge conclusion at source line 217 cites Pasal 363 ayat 1 ke 4 dan 5."
+    ]
+  }
+}

@@ -1,0 +1,458 @@
+{
+  "packet_id": "7902f0e65815c3781eb7d72ec3cbea7c",
+  "case_id": "7902f0e65815c3781eb7d72ec3cbea7c",
+  "case_label": "7902f0e65815c3781eb7d72ec3cbea7c.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/7902f0e65815c3781eb7d72ec3cbea7c.xml",
+    "sha256": "5198e777deb374953aed35ca35313debb1f3b3a0b0a89eff1dd23a684f6285ac",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "6 menimbang bahwa tentang unsur pertama barang siapa",
+      "line": 238,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "p238"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barang siapa adalah siapa saja setiap orang sebagai subyek hukum yang didakwa sebagai pelaku tindak pidana",
+      "line": 239,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 136,
+      "id": "p239"
+    },
+    {
+      "text": "menimbang bahwa penuntut umum telah menghadapkan seorang bernama gandhi indriyanto bin darmadi yang setelah melalui pemeriksaan di tingkat penyidikan dan pra penuntutan selanjutnya dihadapkan di persidangan sebagai terdakwa yang berdasarkan keterangan saksi saksi serta keterangan terdakwa sendiri dapat disimpulkan bahwa orang yang dihadapkan di persidangan tersebut adalah benar terdakwa orang yang dimaksud oleh penuntut umum dengan identitas sesuai dengan identitas terdakwa sebagaimana tersebut dalam surat dakwaan",
+      "line": 240,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 519,
+      "id": "p240"
+    },
+    {
+      "text": "menimbang bahwa dalam hal ini",
+      "line": 241,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 29,
+      "id": "p241"
+    },
+    {
+      "text": "secara obyektif terdakwa adalah manusia yang dengan segala kelengkapannya baik rohani maupun jasmani mempunyai fisik yang sehat daya penalaran dan daya tangkap untuk mampu menerima dan dapat mengerti serta merespon segala sesuatu yang terjadi di persidangan secara subyektif terdakwa mampu bertanggung jawab atas perbuatan yang dilakukannya",
+      "line": 242,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 340,
+      "id": "p242"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut majelis hakim berpendapat unsur pertama barang siapa telah terpenuhi",
+      "line": 243,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 118,
+      "id": "p243"
+    },
+    {
+      "text": "menimbang bahwa tentang unsur ke dua mengambil",
+      "line": 244,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 46,
+      "id": "p244"
+    },
+    {
+      "text": "menimbang bahwa pengertian mengambil di sini adalah mengambil sesuatu barang untuk dikuasai dan pengambilan itu sudah dapat dikatakan selesai apabila barang tersebut sudah pindah tempat",
+      "line": 245,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 185,
+      "id": "p245"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian untuk mempertimbangkan terbukti tidaknya unsur mengambil ini harus terlebih dahulu dibuktikan adanya sesuatu barang atau dengan kata lain unsur ke tiga sesuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain harus dipertimbangkan terlebih dahulu",
+      "line": 246,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 297,
+      "id": "p246"
+    },
+    {
+      "text": "menimbang bahwa tentang unsur ke tiga seuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain",
+      "line": 247,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 112,
+      "id": "p247"
+    },
+    {
+      "text": "menimbang bahwa pengertian sesuatu barang di sini adalah segala sesuatu yang berwujud",
+      "line": 248,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 85,
+      "id": "p248"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum yang terungkap di persidangan telah terbukti adanya barang yang dimaksud berupa 1 satu unit printer merk epson _unk_ 1 satu buah dompet kecil berwarna merah berisi uang sekitar kurang lebih rph 200 000 00 satu juta dua ratus ribu rupiah dan 1 satu buah helm merek ink warna pink yang kesemuanya adalah inventaris rumah sakit gunung sawo bukan milik terdakwa atau pun sdr jack",
+      "line": 249,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 408,
+      "id": "p249"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum tersebut majelis hakim berpendapat unsur ke tiga sesuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain telah terpenuhi",
+      "line": 250,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 186,
+      "id": "p250"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya akan dipertimbangkan tentang unsur ke dua mengambil yang pengertiannya sebagaimana telah disebutkan di muka",
+      "line": 251,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 135,
+      "id": "p251"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum yang terungkap di persidangan telah terbukti benar dengan maksud mendapatkan uang guna membeli minuman beralkohol pada hari selasa tanggal 9 juli 2019 sekitar pukul 02 00 wib terdakwa bersama dengan sdr jack bertolak dari alun alun temanggung mengendarai sepeda motor suzuki smash warna biru menuju ke arah barat dan setelah sampai di rumah sakit gunung sawo yang terletak di jalan gatot subroto km 2 manding temanggung sdr jack menghentikan sepeda motornya melihat situasi sepi terdakwa disuruh oleh sdr jack untuk masuk ke dalam rumah sakit tersebut dan sdr jack stand by di halaman rumah sakit untuk memonitor situasi di sekitar rumah sakit tersebut selanjutnya terdakwa masuk ke rumah sakit gunung sawo berjalan melewati pintu lobi depan hingga pertigaan lalu belok kiri dan mendapati sebuah ruangan yang tertutup namun tidak dikunci kemudian terdakwa masuk dan mengambil 1 satu unit printer merk epson _unk_ dengan cara mencabut kabel yang berada di belakang printer setelah itu printer ditaruh di meja lalu mengambil 1 satu buah dompet kecil berwarna merah inventaris ruang laboratorium rumah sakit umum gunung sawo berisi uang sekitar kurang lebih rph 200 000 00 satu juta dua ratus ribu rupiah selanjutnya terdakwa pindah ke ruang yang lain dan melihat 1 satu buah helm merek ink warna pink yang terletak di dekat almari pojok kemudian terdakwa mengambil helm tersebut setelah itu terdakwa kembali ke ruang tempat menaruh printer dan mengambil printer sedangkan helm diletakkan di atas printer lalu terdakwa keluar membawa barang barang tersebut menuju ke tempat sdr jack yang sedang menunggu di luar kemudian terdakwa berboncengan dengan sdr jack pergi menuju ke rumah terdakwa untuk meletakkan printer sedangkan untuk helmnya dipakai oleh sdr jack setelah itu mereka mampir ke pom bensin untuk mengisi bensin kemudian dompet warna merah yang terdakwa ambil dari rumah sakit gunung sawo dibuka dan dihitung oleh sdr jack",
+      "line": 252,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1962,
+      "id": "p252"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum tersebut telah terbukti bahwa barang barang inventaris rumah sakit gunung sawo tersebut sudah berada dalam penguasaan terdakwa dan pengambilan itu sudah dapat dikatakan selesai karena keberadaannya sudah pindah tempat",
+      "line": 253,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 256,
+      "id": "p253"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan pertimbangan tersebut majelis hakim berpendapat unsur ke dua mengambil telah terpenuhi",
+      "line": 254,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "p254"
+    },
+    {
+      "text": "menimbang bahwa tentang unsur ke empat dengan maksud akan memiliki barang itu dengan melawan hak maksudnya pengambilan itu harus dilakukan dengan sengaja dan dengan maksud untuk memiliki secara melawan hak",
+      "line": 255,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 205,
+      "id": "p255"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum yang terungkap di persidangan telah terbukti adanya kesengajaan dan maksud dari terdakwa bersama sdr jack untuk memiliki barang barang yang diambilnya tersebut dengan melawanhak karena dilakukan tanpa seiijin yang berhak yakni pengelola rumah sakit gunung sawo",
+      "line": 256,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 293,
+      "id": "p256"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan pertimbangan tersebut majelis hakim berpendapat unsur ke empat dengan maksud akan memiliki barang itu dengan melawan hak telah terpenuhi",
+      "line": 257,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 177,
+      "id": "p257"
+    },
+    {
+      "text": "menimbang bahwa dengan terpenuhinya unsur ke satu sampai dengan unsur ke empat tersebut maka terdakwa harus dinyatakan telah terbukti secara sah menurut hukum dan meyakinkan berdasarkan fakta fakta hukum yang terungkap di persidangan telah melakukan tindak pidana pencurian",
+      "line": 258,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 273,
+      "id": "p258"
+    },
+    {
+      "text": "menimbang bahwa tentang unsur ke lima pencurian pada waktu malam dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya dilakukan oleh orang yang ada di situ tiada dengan setahunya atau bertentangan dengan kemauannya orang yang berhak yang punya",
+      "line": 259,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 257,
+      "id": "p259"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum yang terungkap di persidangan telah terbukti pencurian tersebut dilakukan oleh terdakwa bersama sdr jack pada pukul 02 00 wib adalah pada malam hari dengan pembagian tugas sdr jack stand by di halaman rumah sakit untuk memonitor situasi di sekitar rumah sakit sedangkan terdakwa masuk ke dalam rumah sakit gunung sawo sementara keberadaan terdakwa dan sdr jack di tempat tersebut adalah tanpa setahu dan bertentangan gan dengan kemauan pengelola rumah sakit gunung sawo",
+      "line": 260,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 502,
+      "id": "p260"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan pertimbangan tersebut majelis hakim berpendapat unsur ke lima pencurian pada waktu malam dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya dilakukan oleh orang yang ada di situ tiada dengan setahunya atau bertentangan dengan kemauannya orang yang berhak yang punya telah terpenuhi",
+      "line": 261,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 338,
+      "id": "p261"
+    },
+    {
+      "text": "menimbang bahwa tentang unsur ke enam pencurian dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 262,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 96,
+      "id": "p262"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum yang terungkap di persidangan telah terbukti benar perbuatan tersebut dilakukan oleh terdakwa bekerja sama dengan sdr jack",
+      "line": 263,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 155,
+      "id": "p263"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan pertimbangan tersebut majelis hakim berpendapat unsur ke enam pencurian dilakukan oleh dua orang bersama sama atau lebih telah terpenuhi",
+      "line": 264,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 177,
+      "id": "p264"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya akan dipertimbangkan apakah fakta fakta hukum tersebut memenuhi unsur unsur dari pasal yang didakwakan",
+      "line": 232,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "c232"
+    },
+    {
+      "text": "menimbang bahwa tentang dakwaan primair",
+      "line": 233,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 39,
+      "id": "c233"
+    },
+    {
+      "text": "menimbang bahwa unsur unsur pasal 363 ayat 1 ke 3 dan ke 4 kuhp adalah sebagai berikut",
+      "line": 234,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "c234"
+    },
+    {
+      "text": "barang siapa mengambil sesuatu barang yang sama sekali atau sebagian termasuk pencurian dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 235,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 136,
+      "id": "c235"
+    },
+    {
+      "text": "1 2 3 kepunyaan orang lain dengan maksud akan memiliki barang itu dengan melawan hak",
+      "line": 236,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 84,
+      "id": "c236"
+    },
+    {
+      "text": "4 pencurian pada waktu malam dalam sebuah rumah atau 5 pekarangan yang tertutup yang ada rumahnya dilakukan oleh orang yang ada di situ tiada dengan setahunya atau bertentangan dengan kemauannya orang yang berhak yang punya",
+      "line": 237,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 223,
+      "id": "c237"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke 3 dan ke 4 KUHP"
+      ],
+      "charge": "Dakwaan primair",
+      "source_span": {
+        "start_line": 233,
+        "start_column": 0,
+        "end_line": 264,
+        "end_column": 177
+      },
+      "passage_ids": [
+        "p238",
+        "p239",
+        "p240",
+        "p241",
+        "p242",
+        "p243",
+        "p244",
+        "p245",
+        "p246",
+        "p247",
+        "p248",
+        "p249",
+        "p250",
+        "p251",
+        "p252",
+        "p253",
+        "p254",
+        "p255",
+        "p256",
+        "p257",
+        "p258",
+        "p259",
+        "p260",
+        "p261",
+        "p262",
+        "p263",
+        "p264"
+      ],
+      "context_ids": [
+        "c233",
+        "c234",
+        "c235",
+        "c236",
+        "c237"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Unsur pertama barang siapa",
+          "source_span": {
+            "start_line": 238,
+            "start_column": 0,
+            "end_line": 243,
+            "end_column": 118
+          },
+          "passage_ids": [
+            "p238",
+            "p239",
+            "p240",
+            "p241",
+            "p242",
+            "p243"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Unsur ke dua mengambil",
+          "source_span": {
+            "start_line": 244,
+            "start_column": 0,
+            "end_line": 246,
+            "end_column": 297
+          },
+          "passage_ids": [
+            "p244",
+            "p245",
+            "p246"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Unsur ke tiga sesuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain",
+          "source_span": {
+            "start_line": 247,
+            "start_column": 0,
+            "end_line": 250,
+            "end_column": 186
+          },
+          "passage_ids": [
+            "p247",
+            "p248",
+            "p249",
+            "p250"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Unsur ke dua mengambil",
+          "source_span": {
+            "start_line": 251,
+            "start_column": 0,
+            "end_line": 254,
+            "end_column": 127
+          },
+          "passage_ids": [
+            "p251",
+            "p252",
+            "p253",
+            "p254"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Unsur ke empat dengan maksud akan memiliki barang itu dengan melawan hak",
+          "source_span": {
+            "start_line": 255,
+            "start_column": 0,
+            "end_line": 257,
+            "end_column": 177
+          },
+          "passage_ids": [
+            "p255",
+            "p256",
+            "p257"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Unsur ke lima pencurian pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya dilakukan tanpa sepengetahuan atau bertentangan dengan kemauan yang berhak",
+          "source_span": {
+            "start_line": 259,
+            "start_column": 0,
+            "end_line": 261,
+            "end_column": 338
+          },
+          "passage_ids": [
+            "p259",
+            "p260",
+            "p261"
+          ]
+        },
+        {
+          "id": "a1_u7",
+          "heading": "Unsur ke enam pencurian dilakukan oleh dua orang bersama sama atau lebih",
+          "source_span": {
+            "start_line": 262,
+            "start_column": 0,
+            "end_line": 264,
+            "end_column": 177
+          },
+          "passage_ids": [
+            "p262",
+            "p263",
+            "p264"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 232,
+    "end_line": 264,
+    "source_span": {
+      "start_line": 232,
+      "start_column": 0,
+      "end_line": 264,
+      "end_column": 177
+    },
+    "notes": [
+      "Pembahasan unsur ke dua mengambil terputus oleh pembahasan unsur ke tiga; kedua bagian unsur ke dua dicatat terpisah dalam urutan sumber agar seluruh spans tidak tumpang tindih.",
+      "Rentang berakhir setelah kesimpulan unsur ke enam pada baris 264. Kesimpulan akhir dakwaan pada baris 265 berada di luar rentang.",
+      "Teks sumber menampilkan angka 6 di awal baris 238 sebelum pembahasan unsur pertama; angka dan urutan yang tidak konsisten dalam sumber dipertahankan."
+    ]
+  }
+}

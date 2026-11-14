@@ -1,0 +1,950 @@
+{
+  "packet_id": "20b702aef900a3e0b2d5b50ab9eb6787",
+  "case_id": "20b702aef900a3e0b2d5b50ab9eb6787",
+  "case_label": "20b702aef900a3e0b2d5b50ab9eb6787.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/20b702aef900a3e0b2d5b50ab9eb6787.xml",
+    "sha256": "4c99daae11ffc271bea2f035b6282179d8c38bfe618254fc9232ba7fdcf524f7",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 174,
+      "section": "fakta",
+      "column_start": 56,
+      "column_end": 73,
+      "id": "p174"
+    },
+    {
+      "text": "menimbang unsur barang siapa unsur ini menunjuk adanya subyek hukum sebagai pendukung hak dan kewajiban meliputi orang atau badan hukum mampu bertanggung jawab dan dapat dipertanggungjawabkan secara hukum dari segala bentuk perbuatan dan peristiwa hukum yang dilakukannya",
+      "line": 175,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 271,
+      "id": "p175"
+    },
+    {
+      "text": "menimbang bahwa dipersidangan setelah ditanyakan nama para terdakwa dengan segala identitasnya dan dibenarkan oleh para saksi ternyata adalah sama dengan identitas para terdakwa yang tertuang dalam surat dakwaan jadi tidak terdapat error in persona pada diri terdakwa 1 aef syaefudin bin dedi dan terdakwa 2 akhmad hanafi als ade hanafi bin aryono c raharjo",
+      "line": 176,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 357,
+      "id": "p176"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta dipersidangan tidak ditemukan adanya bukti bahwa para terdakwa tidak dapat dipertanggung jawabkan dan tidak ditemukan alasan pembenar maupun alasan pemaaf bagi diri para terdakwa oleh karena itu para terdakwa harus bertanggung jawab atas perbuatan hukum yang telah dilakukannya",
+      "line": 177,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 311,
+      "id": "p177"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan atas pertimbangan tersebut majelis hakim berpendapat unsur barang siapa ini telah terpenuhi",
+      "line": 179,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 119,
+      "id": "p179"
+    },
+    {
+      "text": "ad 2 mengambil sesuatu barang",
+      "line": 180,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 29,
+      "id": "p180"
+    },
+    {
+      "text": "menimbang bahwa yang dikehendaki oleh unsur ini adalah adanya suatu keadaan dan tempat yang menunjuk adanya sesuatu barang yang kemudian bergeser atau berpindah tempat dari tempat dan keadaan semula",
+      "line": 181,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "p181"
+    },
+    {
+      "text": "bahwa dari keterangan saksi yaitu 1 rinawati binti suryadi",
+      "line": 182,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "p182"
+    },
+    {
+      "text": "2 warsiti binti darham",
+      "line": 183,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p183"
+    },
+    {
+      "text": "3 deni raja bisa dipersidangan dihubungkan dengan barang bukti berupa",
+      "line": 184,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 69,
+      "id": "p184"
+    },
+    {
+      "text": "1 satu lembar klain asuransi yang dikeluarkan dari pt wom finance 1 satu lembar stnk sepeda motor merk type honda vario techno no pol e 4015 qw",
+      "line": 185,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 143,
+      "id": "p185"
+    },
+    {
+      "text": "1 satu unit sepeda motor merk type honda vario techno warna hitam no pol e 4015 qw",
+      "line": 186,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "p186"
+    },
+    {
+      "text": "1 satu unit sepeda motor merk type honda vario techno tanpa plat nomor polisi beserta kunci kontaknya yang diakui dan dibenarkan oleh para terdakwa",
+      "line": 187,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 147,
+      "id": "p187"
+    },
+    {
+      "text": "bahwa pada hari selasa tanggal 26 april 2016 sekira jam 09 00 wib terdakwa 2",
+      "line": 188,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 76,
+      "id": "p188"
+    },
+    {
+      "text": "akhmad hanafi als ade hanafi bin aryono c raharjo minta diantar oleh terdakwa 1 aef syaefudin bin dedi ke majalengka untuk menemui temannya kemudian terdakwa 1 aef syaefudin bin dedi menyetujui ajakan terdakwa 2",
+      "line": 189,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 211,
+      "id": "p189"
+    },
+    {
+      "text": "akhmad hanafi als ade hanafi bin aryono c raharjo untuk pergi mengantarkan ke majalengka dengan menggunakan 1 satu unit sepeda motor merk honda vario techno warna hitam tanpa nomor polisi milik terdakwa 2 akhmad hanafi als ade hanafi bin aryono c raharjo dengan posisi terdakwa yang membawa kendaraan sedangkan terdakwa 1 aef syaefudin bin dedi yang membonceng",
+      "line": 190,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 360,
+      "id": "p190"
+    },
+    {
+      "text": "bahwa sesampainya di majalengka ternyata teman terdakwa 2 akhmad hanafi als ade hanafi bin aryono c raharjo yang akan ditemuinya lagi tidak ada ditempat dikarenakan tidak ada tujuan yang jelas kemudian terdakwa 1 dan terdakwa 2 pergi menuju ke desa jati barang kec jatibarang kab indramayu",
+      "line": 191,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 289,
+      "id": "p191"
+    },
+    {
+      "text": "bahwa pada saat melintas di jl raya letnan joni desa jatibarang baru kec jatibarang kab indramayu diwaktu yang bersamaan dengan saksi rina wati sepulang dari menjemput anaknya dari sekolah dengan menggunakan 1 satu unit sepeda motor merk honda vario techno warna hitam dengan nomor polisi e 4025 qw berhenti dipinggir warung milik saksi warsiti di pinggir jalan raya jl letnan joni desa jatibarang baru kec jatibarang kab indramayu kemudian saksi rina wati masuk kedalam warung milik saksi warsiti sedangkan sepeda motor miliknya terparkir dipinggir jalan dengan kondisi kunci kontaknya masih tergantung disepeda motor honda vario techno tersebut",
+      "line": 192,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 646,
+      "id": "p192"
+    },
+    {
+      "text": "bahwa melihat ada sepeda motor merk honda vario techno tersebut terparkir dipinggir jalan kemudian terdakwa 2 akhmad hanafi als ade hanafi bin aryono c raharjo langsung menghentikan kendaraan sepeda motor yang dikendarainya tersebut tepat di depan sepeda motor vario techno milik saksi rina wati kemudian terdakwa 2",
+      "line": 193,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 315,
+      "id": "p193"
+    },
+    {
+      "text": "akhmad hanafi als ade hanafi bin aryono c raharjo langsung turun dari sepeda motor yang dikemudikannya tersebut lalu berjalan menghampiri sepeda motor vario techno milik saksi rina wati yang sedang terparkir dipinggir jalan dengan kondisi kunci kontaknya masih tergantung pada sepeda motor vario techno tersebut dan dikarenakan kondisi disekitar dalam keadaan sepi kemudian langsung menaiki sepeda motor milik honda vario milik saksi rina wati dan menyalakan mesin sepeda motor tersebut dan kemudian membawanya ke arah desa jatibarang",
+      "line": 194,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 534,
+      "id": "p194"
+    },
+    {
+      "text": "bahwa terdakwa 1 aef syaefudin bin dedi menggantikan posisi terdakwa 2",
+      "line": 195,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 70,
+      "id": "p195"
+    },
+    {
+      "text": "akhmad hanafi als ade hanafi bin aryono c raharjo untuk membawa kendaraan yang semula dibawa oleh terdakwa 2 dan kemudian terdakwa 1 aef syaefudin bin dedi mengikuti terdakwa 2 dari belakang ke arah desa jatibarang lalu pada saat sepeda motor merk honda vario techno tersebut dibawa pergi oleh terdakwa 2 ada yang berteriak maling maling lalu pada jarak 50 meter lima puluh meter sepeda motor milik saksi rina wati yang terdakwa 2 kemudikan menabrak sepeda motor milik saksi maman juliaman yang pada saat itu berusaha untuk menghalangi atau memberhentikan sepeda motor yang dikemudikan oleh terdakwa 2 tersebut hingga terdakwa 2 dan saksi maman juliaman terjatuh dan tidak lama kemudian massa berdatangan dan langsung menghakimi terdakwa 2 ketika terdakwa 2 sedang dihakimi oleh massa tidak lama kemudian terdakwa 1 melintas didekat terdakwa 2 kemudian terdakwa 2 langsung kabur mengejar terdakwa 1 dan langsung menaiki sepeda motoryang dikemudikan oleh terdakwa 1 pada saat posisi terdakwa 2 sudah menaiki sepeda motor yang dikemudikan oleh terdakwa 1 kemudian saksi maman juliaman dengan cepat mencabut kunci kontak sepeda motor tersebut hingga akhirnya terdakwa 2 kembali dihakimi massa tidak lama kemudian datang anggota kepolisian dengan menggunakan mobil patroli mengamankan terdakwa 1 dan terdakwa 2",
+      "line": 196,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1306,
+      "id": "p196"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan atas pertimbangan tersebut majelis hakim berpendapat unsur ini telah terpenuhi",
+      "line": 197,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 106,
+      "id": "p197"
+    },
+    {
+      "text": "ad 3 barang tersebut seluruhya atau sebagian milik orang lain",
+      "line": 198,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "p198"
+    },
+    {
+      "text": "menimbang bahwa yang dikehendaki oleh unsur ini adalah adanya sesuatu barang yang baik sebagian atau seluruhnya berpindah tempat dari tempat dan keadaan semula",
+      "line": 199,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 159,
+      "id": "p199"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi yaitu 1 rinawati binti suryadi",
+      "line": 200,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p200"
+    },
+    {
+      "text": "2 warsiti binti darham",
+      "line": 201,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p201"
+    },
+    {
+      "text": "3 deni raja bisa dipersidangan dihubungkan dengan barang bukti berupa",
+      "line": 202,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 69,
+      "id": "p202"
+    },
+    {
+      "text": "1 satu lembar klain asuransi yang dikeluarkan dari pt wom finance 1 satu lembar stnk sepeda motor merk type honda vario techno no pol e 4015 qw",
+      "line": 203,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 143,
+      "id": "p203"
+    },
+    {
+      "text": "1 satu unit sepeda motor merk type honda vario techno warna hitam no pol e 4015 qw",
+      "line": 204,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "p204"
+    },
+    {
+      "text": "1 satu unit sepeda motor merk type honda vario techno tanpa plat nomor polisi beserta kunci kontaknya yang diakui dan dibenarkan oleh para terdakwa",
+      "line": 205,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 147,
+      "id": "p205"
+    },
+    {
+      "text": "bahwa pada hari selasa tanggal 26 april 2016 sekira jam 09 00 wib terdakwa 2",
+      "line": 206,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 76,
+      "id": "p206"
+    },
+    {
+      "text": "akhmad hanafi als ade hanafi bin aryono c raharjo minta diantar oleh terdakwa 1 aef syaefudin bin dedi ke majalengka untuk menemui temannya kemudian terdakwa 1 aef syaefudin bin dedi menyetujui ajakan terdakwa 2",
+      "line": 207,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 211,
+      "id": "p207"
+    },
+    {
+      "text": "akhmad hanafi als ade hanafi bin aryono c raharjo untuk pergi mengantarkan ke majalengka dengan menggunakan 1 satu unit sepeda motor merk honda vario techno warna hitam tanpa nomor polisi milik terdakwa 2 akhmad hanafi als ade hanafi bin aryono c raharjo dengan posisi terdakwa yang membawa kendaraan sedangkan terdakwa 1 aef syaefudin bin dedi yang membonceng",
+      "line": 208,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 360,
+      "id": "p208"
+    },
+    {
+      "text": "bahwa sesampainya di majalengka ternyata teman terdakwa 2 akhmad hanafi als ade hanafi bin aryono c raharjo yang akan ditemuinya lagi tidak ada ditempat dikarenakan tidak ada tujuan yang jelas kemudian terdakwa 1 dan terdakwa 2 pergi menuju ke desa jati barang kec jatibarang kab indramayu",
+      "line": 209,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 289,
+      "id": "p209"
+    },
+    {
+      "text": "bahwa pada saat melintas di jl raya letnan joni desa jatibarang baru kec jatibarang kab indramayu diwaktu yang bersamaan dengan saksi rina wati sepulang dari menjemput anaknya dari sekolah dengan menggunakan 1 satu unit sepeda motor merk honda vario techno warna hitam dengan nomor polisi e 4025 qw berhenti dipinggir warung milik saksi warsiti di pinggir jalan raya jl letnan joni desa jatibarang baru kec jatibarang kab indramayu kemudian saksi rina wati masuk kedalam warung milik saksi warsiti sedangkan sepeda motor miliknya terparkir dipinggir jalan dengan kondisi kunci kontaknya masih tergantung disepeda motor honda vario techno tersebut",
+      "line": 210,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 646,
+      "id": "p210"
+    },
+    {
+      "text": "bahwa melihat ada sepeda motor merk honda vario techno tersebut terparkir dipinggir jalan kemudian terdakwa 2 akhmad hanafi als ade hanafi bin aryono c raharjo langsung menghentikan kendaraan sepeda motor yang dikendarainya tersebut tepat di depan sepeda motor vario techno milik saksi rina wati kemudian terdakwa 2",
+      "line": 211,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 315,
+      "id": "p211"
+    },
+    {
+      "text": "akhmad hanafi als ade hanafi bin aryono c raharjo langsung turun dari sepeda motor yang dikemudikannya tersebut lalu berjalan menghampiri sepeda motor vario techno milik saksi rina wati yang sedang terparkir dipinggir jalan dengan kondisi kunci kontaknya masih tergantung pada sepeda motor vario techno tersebut dan dikarenakan kondisi disekitar dalam keadaan sepi kemudian langsung menaiki sepeda motor milik honda vario milik saksi rina wati dan menyalakan mesin sepeda motor tersebut dan kemudian membawanya ke arah desa jatibarang",
+      "line": 212,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 534,
+      "id": "p212"
+    },
+    {
+      "text": "bahwa terdakwa 1 aef syaefudin bin dedi menggantikan posisi terdakwa 2",
+      "line": 213,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 70,
+      "id": "p213"
+    },
+    {
+      "text": "akhmad hanafi als ade hanafi bin aryono c raharjo untuk membawa kendaraan yang semula dibawa oleh terdakwa 2 dan kemudian terdakwa 1 aef syaefudin bin dedi mengikuti terdakwa 2 dari belakang ke arah desa jatibarang lalu pada saat sepeda motor merk honda vario techno tersebut dibawa pergi oleh terdakwa 2 ada yang berteriak maling maling lalu pada jarak 50 meter lima puluh meter sepeda motor milik saksi rina wati yang terdakwa 2 kemudikan menabrak sepeda motor milik saksi maman juliaman yang pada saat itu berusaha untuk menghalangi atau memberhentikan sepeda motor yang dikemudikan oleh terdakwa 2 tersebut hingga terdakwa 2 dan saksi maman juliaman terjatuh dan tidak lama kemudian massa berdatangan dan langsung menghakimi terdakwa 2 ketika terdakwa 2 sedang dihakimi oleh massa tidak lama kemudian terdakwa 1 melintas didekat terdakwa 2 kemudian terdakwa 2 langsung kabur mengejar terdakwa 1 dan langsung menaiki sepeda motor yang dikemudikan oleh terdakwa 1 pada saat posisi terdakwa 2 sudah menaiki sepeda motor yang dikemudikan oleh terdakwa 1 kemudian saksi maman juliaman dengan cepat mencabut kunci kontak sepeda motor tersebut hingga akhirnya terdakwa 2 kembali dihakimi massa tidak lama kemudian datang anggota kepolisian dengan menggunakan mobil patroli mengamankan terdakwa 1 dan terdakwa 2",
+      "line": 214,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1307,
+      "id": "p214"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan atas pertimbangan tersebut majelis hakim berpendapat unsur ini telah terpenuhi",
+      "line": 215,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 106,
+      "id": "p215"
+    },
+    {
+      "text": "ad 4 dilakukan dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 216,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 64,
+      "id": "p216"
+    },
+    {
+      "text": "menimbang bahwa yang dikehendaki oleh unsur ini adalah adanya suatu keadaan dan tempat yang menunjuk adanya sesuatu barang yang kemudian bergeser atau berpindah tempat dari tempat dan keadaan semula tanpa seijin dan sepengetahuan pemiliknya",
+      "line": 217,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 240,
+      "id": "p217"
+    },
+    {
+      "text": "bahwa dari keterangan saksi yaitu 1 rinawati binti suryadi",
+      "line": 218,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "p218"
+    },
+    {
+      "text": "2 warsiti binti darham",
+      "line": 219,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p219"
+    },
+    {
+      "text": "3 deni raja bisa dipersidangan dihubungkan dengan barang bukti berupa",
+      "line": 220,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 69,
+      "id": "p220"
+    },
+    {
+      "text": "1 satu lembar klain asuransi yang dikeluarkan dari pt wom finance 1 satu lembar stnk sepeda motor merk type honda vario techno no pol e 4015 qw",
+      "line": 221,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 143,
+      "id": "p221"
+    },
+    {
+      "text": "1 satu unit sepeda motor merk type honda vario techno warna hitam no pol e 4015 qw",
+      "line": 222,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "p222"
+    },
+    {
+      "text": "1 satu unit sepeda motor merk type honda vario techno tanpa plat nomor polisi beserta kunci kontaknya yang diakui dan dibenarkan oleh para terdakwa",
+      "line": 223,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 147,
+      "id": "p223"
+    },
+    {
+      "text": "bahwa pada hari selasa tanggal 26 april 2016 sekira jam 09 00 wib terdakwa 2",
+      "line": 224,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 76,
+      "id": "p224"
+    },
+    {
+      "text": "akhmad hanafi als ade hanafi bin aryono c raharjo minta diantar oleh terdakwa 1 aef syaefudin bin dedi ke majalengka untuk menemui temannya kemudian terdakwa 1 aef syaefudin bin dedi menyetujui ajakan terdakwa 2",
+      "line": 225,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 211,
+      "id": "p225"
+    },
+    {
+      "text": "akhmad hanafi als ade hanafi bin aryono c raharjo untuk pergi mengantarkan ke majalengka dengan menggunakan 1 satu unit sepeda motor merk honda vario techno warna hitam tanpa nomor polisi milik terdakwa 2 akhmad hanafi als ade hanafi bin aryono c raharjo dengan posisi terdakwa yang membawa kendaraan sedangkan terdakwa 1 aef syaefudin bin dedi yang membonceng",
+      "line": 226,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 360,
+      "id": "p226"
+    },
+    {
+      "text": "bahwa sesampainya di majalengka ternyata teman terdakwa 2 akhmad hanafi als ade hanafi bin aryono c raharjo yang akan ditemuinya lagi tidak ada ditempat dikarenakan tidak ada tujuan yang jelas kemudian terdakwa 1 dan terdakwa 2 pergi menuju ke desa jati barang kec jatibarang kab indramayu",
+      "line": 227,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 289,
+      "id": "p227"
+    },
+    {
+      "text": "bahwa pada saat melintas di jl raya letnan joni desa jatibarang baru kec jatibarang kab indramayu diwaktu yang bersamaan dengan saksi rina wati sepulang dari menjemput anaknya dari sekolah dengan menggunakan 1 satu unit sepeda motor merk honda vario techno warna hitam dengan nomor polisi e 4025 qw berhenti dipinggir warung milik saksi warsiti di pinggir jalan raya jl letnan joni desa jatibarang baru kec jatibarang kab indramayu kemudian saksi rina wati masuk kedalam warung milik saksi warsiti sedangkan sepeda motor miliknya terparkir dipinggir jalan dengan kondisi kunci kontaknya masih tergantung disepeda motor honda vario techno tersebut",
+      "line": 228,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 646,
+      "id": "p228"
+    },
+    {
+      "text": "bahwa melihat ada sepeda motor merk honda vario techno tersebut terparkir dipinggir jalan kemudian terdakwa 2 akhmad hanafi als ade hanafi bin aryono c raharjo langsung menghentikan kendaraan sepeda motor yang dikendarainya tersebut tepat di depan sepeda motor vario techno milik saksi rina wati kemudian terdakwa 2",
+      "line": 229,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 315,
+      "id": "p229"
+    },
+    {
+      "text": "akhmad hanafi als ade hanafi bin aryono c raharjo langsung turun dari sepeda motor yang dikemudikannya tersebut lalu berjalan menghampiri sepeda motor vario techno milik saksi rina wati yang sedang terparkir dipinggir jalan dengan kondisi kunci kontaknya masih tergantung pada sepeda motor vario techno tersebut dan dikarenakan kondisi disekitar dalam keadaan sepi kemudian langsung menaiki sepeda motor milik honda vario milik saksi rina wati dan menyalakan mesin sepeda motor tersebut dan kemudian membawanya ke arah desa jatibarang",
+      "line": 230,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 534,
+      "id": "p230"
+    },
+    {
+      "text": "bahwa terdakwa 1 aef syaefudin bin dedi menggantikan posisi terdakwa 2",
+      "line": 231,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 70,
+      "id": "p231"
+    },
+    {
+      "text": "akhmad hanafi als ade hanafi bin aryono c raharjo untuk membawa kendaraan yang semula dibawa oleh terdakwa 2 dan kemudian terdakwa 1 aef syaefudin bin dedi mengikuti terdakwa 2 dari belakang ke arah desa jatibarang lalu pada saat sepeda motor merk honda vario techno tersebut dibawa pergi oleh terdakwa 2 ada yang berteriak maling maling lalu pada jarak 50 meter lima puluh meter sepeda motor milik saksi rina wati yang terdakwa 2 kemudikan menabrak sepeda motor milik saksi maman juliaman yang pada saat itu berusaha untuk menghalangi atau memberhentikan sepeda motor yang dikemudikan oleh terdakwa 2 tersebut hingga terdakwa 2 dan saksi maman juliaman terjatuh dan tidak lama kemudian massa berdatangan dan langsung menghakimi terdakwa 2 ketika terdakwa 2 sedang dihakimi oleh massa tidak lama kemudian terdakwa 1 melintas didekat terdakwa 2 kemudian terdakwa 2 langsung kabur mengejar terdakwa 1 dan langsung menaiki sepeda motor yang dikemudikan oleh terdakwa 1 pada saat posisi terdakwa 2 sudah menaiki sepeda motor yang dikemudikan oleh terdakwa 1 kemudian saksi maman juliaman dengan cepat mencabut kunci kontak sepeda motor tersebut hingga akhirnya terdakwa 2 kembali dihakimi massa tidak lama kemudian datang anggota kepolisian dengan menggunakan mobil patroli mengamankan terdakwa 1 dan terdakwa 2",
+      "line": 232,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1307,
+      "id": "p232"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan atas pertimbangan tersebut majelis hakim berpendapat unsur ini telah terpenuhi",
+      "line": 233,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 106,
+      "id": "p233"
+    },
+    {
+      "text": "ad 5 dilakukan oleh 2 orang atau lebih secara bersama sama",
+      "line": 234,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "p234"
+    },
+    {
+      "text": "menimbang bahwa yang dikehendaki oleh unsur ini adalah adanya suatu keadaan dan tempat yang menunjuk adanya sesuatu barang yang kemudian bergeser atau berpindah tempat dari tempat dan keadaan semula dilakukan oleh 2 dua orang atau lebih",
+      "line": 235,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 236,
+      "id": "p235"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi yaitu 1 rinawati binti suryadi",
+      "line": 236,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p236"
+    },
+    {
+      "text": "2 warsiti binti darham",
+      "line": 237,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p237"
+    },
+    {
+      "text": "3 deni raja bisa dipersidangan dihubungkan dengan barang bukti berupa",
+      "line": 238,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 69,
+      "id": "p238"
+    },
+    {
+      "text": "1 satu lembar klain asuransi yang dikeluarkan dari pt wom finance 1 satu lembar stnk sepeda motor merk type honda vario techno no pol e 4015 qw",
+      "line": 239,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 143,
+      "id": "p239"
+    },
+    {
+      "text": "1 satu unit sepeda motor merk type honda vario techno warna hitam no pol e 4015 qw",
+      "line": 240,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "p240"
+    },
+    {
+      "text": "1 satu unit sepeda motor merk type honda vario techno tanpa plat nomor polisi beserta kunci kontaknya yang diakui dan dibenarkan oleh para terdakwa",
+      "line": 241,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 147,
+      "id": "p241"
+    },
+    {
+      "text": "bahwa pada hari selasa tanggal 26 april 2016 sekira jam 09 00 wib terdakwa 2",
+      "line": 242,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 76,
+      "id": "p242"
+    },
+    {
+      "text": "akhmad hanafi als ade hanafi bin aryono c raharjo minta diantar oleh terdakwa 1 aef syaefudin bin dedi ke majalengka untuk menemui temannya kemudian terdakwa 1 aef syaefudin bin dedi menyetujui ajakan terdakwa 2",
+      "line": 243,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 211,
+      "id": "p243"
+    },
+    {
+      "text": "akhmad hanafi als ade hanafi bin aryono c raharjo untuk pergi mengantarkan ke majalengka dengan menggunakan 1 satu unit sepeda motor merk honda vario techno warna hitam tanpa nomor polisi milik terdakwa 2 akhmad hanafi als ade hanafi bin aryono c raharjo dengan posisi terdakwa yang membawa kendaraan sedangkan terdakwa 1 aef syaefudin bin dedi yang membonceng",
+      "line": 244,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 360,
+      "id": "p244"
+    },
+    {
+      "text": "bahwa sesampainya di majalengka ternyata teman terdakwa 2 akhmad hanafi als ade hanafi bin aryono c raharjo yang akan ditemuinya lagi tidak ada ditempat dikarenakan tidak ada tujuan yang jelas kemudian terdakwa 1 dan terdakwa 2 pergi menuju ke desa jati barang kec jatibarang kab indramayu",
+      "line": 245,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 289,
+      "id": "p245"
+    },
+    {
+      "text": "bahwa pada saat melintas di jl raya letnan joni desa jatibarang baru kec jatibarang kab indramayu diwaktu yang bersamaan dengan saksi rina wati sepulang dari menjemput anaknya dari sekolah dengan menggunakan 1 satu unit sepeda motor merk honda vario techno warna hitam dengan nomor polisi e 4025 qw berhenti dipinggir warung milik saksi warsiti di pinggir jalan raya jl letnan joni desa jatibarang baru kec jatibarang kab indramayu kemudian saksi rina wati masuk kedalam warung milik saksi warsiti sedangkan sepeda motor miliknya terparkir dipinggir jalan dengan kondisi kunci kontaknya masih tergantung disepeda motor honda vario techno tersebut",
+      "line": 246,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 646,
+      "id": "p246"
+    },
+    {
+      "text": "bahwa melihat ada sepeda motor merk honda vario techno tersebut terparkir dipinggir jalan kemudian terdakwa 2 akhmad hanafi als ade hanafi bin aryono c raharjo langsung menghentikan kendaraan sepeda motor yang dikendarainya tersebut tepat di depan sepeda motor vario techno milik saksi rina wati kemudian terdakwa 2",
+      "line": 247,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 315,
+      "id": "p247"
+    },
+    {
+      "text": "akhmad hanafi als ade hanafi bin aryono c raharjo langsung turun dari sepeda motor yang dikemudikannya tersebut lalu berjalan menghampiri sepeda motor vario techno milik saksi rina wati yang sedang terparkir dipinggir jalan dengan kondisi kunci kontaknya masih tergantung pada sepeda motor vario techno tersebut dan dikarenakan kondisi disekitar dalam keadaan sepi kemudian langsung menaiki sepeda motor milik honda vario milik saksi rina wati dan menyalakan mesin sepeda motor tersebut dan kemudian membawanya ke arah desa jatibarang",
+      "line": 248,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 534,
+      "id": "p248"
+    },
+    {
+      "text": "bahwa terdakwa 1 aef syaefudin bin dedi menggantikan posisi terdakwa 2",
+      "line": 249,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 70,
+      "id": "p249"
+    },
+    {
+      "text": "akhmad hanafi als ade hanafi bin aryono c raharjo untuk membawa kendaraan yang semula dibawa oleh terdakwa 2 dan kemudian terdakwa 1 aef syaefudin bin dedi mengikuti terdakwa 2 dari belakang ke arah desa jatibarang lalu pada saat sepeda motor merk honda vario techno tersebut dibawa pergi oleh terdakwa 2 ada yang berteriak maling maling lalu pada jarak 50 meter lima puluh meter sepeda motor milik saksi rina wati yang terdakwa 2 kemudikan menabrak sepeda motor milik saksi maman juliaman yang pada saat itu berusaha untuk menghalangi atau memberhentikan sepeda motor yang dikemudikan oleh terdakwa 2 tersebut hingga terdakwa 2 dan saksi maman juliaman terjatuh dan tidak lama kemudian massa berdatangan dan langsung menghakimi terdakwa 2 ketika terdakwa 2 sedang dihakimi oleh massa tidak lama kemudian terdakwa 1 melintas didekat terdakwa 2 kemudian terdakwa 2 langsung kabur mengejar terdakwa 1 dan langsung menaiki sepeda motor yang dikemudikan oleh terdakwa 1 pada saat posisi terdakwa 2 sudah menaiki sepeda motor yang dikemudikan oleh terdakwa 1 kemudian saksi maman juliaman dengan cepat mencabut kunci kontak sepeda motor tersebut hingga akhirnya terdakwa 2 kembali dihakimi massa tidak lama kemudian datang anggota kepolisian dengan menggunakan mobil patroli mengamankan terdakwa 1 dan terdakwa 2",
+      "line": 250,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1307,
+      "id": "p250"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan atas pertimbangan tersebut majelis hakim berpendapat unsur ini telah terpenuhi",
+      "line": 251,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 106,
+      "id": "p251"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa setelah majelis memperoleh fakta fakta tersebut di atas selanjutnya majelis akan mempertimbangkan apakah berdasarkan fakta fakta yang terungkap di persidangan para terdakwa dapat dipersalahkan melakukan tindak pidana sebagaimana yang didakwakan oleh penuntut umum",
+      "line": 167,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 279,
+      "id": "c167"
+    },
+    {
+      "text": "menimbang bahwa untuk menyatakan seseorang melakukan suatu tindak pidana maka perbuatan orang tersebut haruslah memenuhi seluruh unsur dari pasal yang didakwakan kepadanya",
+      "line": 168,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 171,
+      "id": "c168"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan dakwaan penuntut umum para terdakwa telah didakwa dengan jenis dakwaan tunggal melanggar pasal 363 ayat 1 ke 4 dan ke 5 kuhp idana",
+      "line": 169,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 158,
+      "id": "c169"
+    },
+    {
+      "text": "menimbang bahwa jaksa penuntut umum dalam tuntutannya menyatakan terdakwa telah terbukti melakukan perbuatan yang didakwakan dalam dakwaan tunggal maka majelis langsung akan mempertimbangkan dakwaan tunggal jaksa penuntut umum dan apabila tidak terbukti maka para terdakwa harus dibebaskan dari dakwaan penuntut umum tersebut yang diatur dan diancam pidana dalam pasal 363 bis ayat 1 ke 4 dan ke 5 kuhp idana dengan unsur unsurnya sebagai berikut",
+      "line": 170,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 446,
+      "id": "c170"
+    },
+    {
+      "text": "1 barang siapa 2 mengambil sesuatu barang",
+      "line": 171,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 41,
+      "id": "c171"
+    },
+    {
+      "text": "3 barang tersebut seluruhya atau sebagian milik orang lain",
+      "line": 172,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "c172"
+    },
+    {
+      "text": "4 dilakukan dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 173,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "c173"
+    },
+    {
+      "text": "5 dilakukan oleh 2 orang atau lebih secara bersama sama",
+      "line": 174,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "c174"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-4 dan ke-5 KUHPidana"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 169,
+        "start_column": 0,
+        "end_line": 251,
+        "end_column": 106
+      },
+      "passage_ids": [
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204",
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238",
+        "p239",
+        "p240",
+        "p241",
+        "p242",
+        "p243",
+        "p244",
+        "p245",
+        "p246",
+        "p247",
+        "p248",
+        "p249",
+        "p250",
+        "p251"
+      ],
+      "context_ids": [
+        "c169",
+        "c170",
+        "c171",
+        "c172",
+        "c173",
+        "c174"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barang siapa",
+          "source_span": {
+            "start_line": 174,
+            "start_column": 56,
+            "end_line": 179,
+            "end_column": 119
+          },
+          "passage_ids": [
+            "p174",
+            "p175",
+            "p176",
+            "p177",
+            "p179"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 180,
+            "start_column": 0,
+            "end_line": 197,
+            "end_column": 106
+          },
+          "passage_ids": [
+            "p180",
+            "p181",
+            "p182",
+            "p183",
+            "p184",
+            "p185",
+            "p186",
+            "p187",
+            "p188",
+            "p189",
+            "p190",
+            "p191",
+            "p192",
+            "p193",
+            "p194",
+            "p195",
+            "p196",
+            "p197"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 barang tersebut seluruhnya atau sebagian milik orang lain",
+          "source_span": {
+            "start_line": 198,
+            "start_column": 0,
+            "end_line": 215,
+            "end_column": 106
+          },
+          "passage_ids": [
+            "p198",
+            "p199",
+            "p200",
+            "p201",
+            "p202",
+            "p203",
+            "p204",
+            "p205",
+            "p206",
+            "p207",
+            "p208",
+            "p209",
+            "p210",
+            "p211",
+            "p212",
+            "p213",
+            "p214",
+            "p215"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 dilakukan dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 216,
+            "start_column": 0,
+            "end_line": 233,
+            "end_column": 106
+          },
+          "passage_ids": [
+            "p216",
+            "p217",
+            "p218",
+            "p219",
+            "p220",
+            "p221",
+            "p222",
+            "p223",
+            "p224",
+            "p225",
+            "p226",
+            "p227",
+            "p228",
+            "p229",
+            "p230",
+            "p231",
+            "p232",
+            "p233"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 dilakukan oleh 2 orang atau lebih secara bersama-sama",
+          "source_span": {
+            "start_line": 234,
+            "start_column": 0,
+            "end_line": 251,
+            "end_column": 106
+          },
+          "passage_ids": [
+            "p234",
+            "p235",
+            "p236",
+            "p237",
+            "p238",
+            "p239",
+            "p240",
+            "p241",
+            "p242",
+            "p243",
+            "p244",
+            "p245",
+            "p246",
+            "p247",
+            "p248",
+            "p249",
+            "p250",
+            "p251"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 167,
+    "end_line": 251,
+    "source_span": {
+      "start_line": 167,
+      "start_column": 0,
+      "end_line": 251,
+      "end_column": 106
+    },
+    "notes": [
+      "Baris 169 menyebut Pasal 363 ayat (1) ke-4 dan ke-5; baris 170 serta 253 menyebut Pasal 363 bis. Label analisis mengikuti pengenalan dakwaan pada baris 169."
+    ]
+  }
+}

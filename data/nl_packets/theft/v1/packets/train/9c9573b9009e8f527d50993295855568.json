@@ -1,0 +1,170 @@
+{
+  "packet_id": "9c9573b9009e8f527d50993295855568",
+  "case_id": "9c9573b9009e8f527d50993295855568",
+  "case_label": "9c9573b9009e8f527d50993295855568.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/9c9573b9009e8f527d50993295855568.xml",
+    "sha256": "00a29a851d30654eba4dbbe4f585aba860e617985bca49c487b5836b2aa1e991",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 72,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p72"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah menunjukkan pada subyek hukum yaitu setiap orang yang harus bertanggung jawab atas perbuatan yang didakwakan setidak tidaknya mengenai siapa orang yang didakwa melakukan tindak pidana dan dapat mempertanggung jawabkan atas perbuatannya bahwa pada setiap subyek hukum melekat serta kemampuan bertanggung jawab atas hak hak atau keadaan yang dapat mengakibatkan orang telah melakukan sesuatu yang secara tegas dilarang dan diancam dengan hukum dan undang undang memperhatikan pengertian diatas dengan fakta yang terjadi dalam persidangn berdasarkan keterangan saksi saksi dan terdakwa yang dimaksud dengan barang siapa adalah terdakwa tulus widiarto bin wido utomo membenarkan bahwa keseluruhan identitas yang tercantum dalam dakwaan jaksa penuntut umum adalah benar diri terdakwa yang sehat jasmani dan rohani yang secara hukum dapat mempertanggung jawabkan perbuatannya didepan persidangan",
+      "line": 73,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 946,
+      "id": "p73"
+    },
+    {
+      "text": "menimbang bahwa dari uraian tersebut diatas unsur ke 1 telah terpenuhi dan telah dapat dibuktikan secara syah dan meyakinkan",
+      "line": 74,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 124,
+      "id": "p74_1"
+    },
+    {
+      "text": "ad 2 mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 74,
+      "section": "fakta",
+      "column_start": 125,
+      "column_end": 205,
+      "id": "p74_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang teruangkap dipersidangan terdakwa bersama sama dengan sigit pada hari jumat tanggal 26 juni 2015 sekitar pukul 15 00 wib di jalan kestalan banjarsari kota surakarta telah melakukan pencurian sebuah handphone galaxy grand warna putih milik saksi nining karningsih dengan cara bermula dengan mempergunakan sepeda motor yamaha mio j warna putih biru no pol tidak tahu milik sigit dimana terdakwa sebagai joki atau yang memboncengkan sigit pada saat melintas di jalan kestalan banjarsari kota surakarta terdakwa melihat anak anak sedang bermain hand phone kemudian terdakwa menghentikan sepeda motor dan selanjutnya sigit turun dan mendekati anak kecil tersebut yang sedang membawa hp dan kemudian hp yang di bawa oleh anak kecil tersebut langsung di rebut dan selanjutnya terdakwa dan sigit melarikan diri",
+      "line": 75,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 841,
+      "id": "p75"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ke 2 telah terpenuhi dan telah dapat dibuktikan secara syah dan meyakinkan",
+      "line": 76,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 112,
+      "id": "p76"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa terdakwa didakwa dengan dakwaan tunggal yaitu melanggar pasal 363 ayat 1 ke 4 kuhp yang mempunyai unsur unsur sebagai berikut",
+      "line": 68,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 141,
+      "id": "c68"
+    },
+    {
+      "text": "2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 69,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 83,
+      "id": "c69"
+    },
+    {
+      "text": "3 dengan maksud akan memilikinya dengan melawan hukum",
+      "line": 70,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 53,
+      "id": "c70"
+    },
+    {
+      "text": "4 dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 71,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "c71"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-4 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 68,
+        "start_column": 0,
+        "end_line": 76,
+        "end_column": 113
+      },
+      "passage_ids": [
+        "p72",
+        "p73",
+        "p74_1",
+        "p74_2",
+        "p75",
+        "p76"
+      ],
+      "context_ids": [
+        "c68",
+        "c69",
+        "c70",
+        "c71"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 72,
+            "start_column": 0,
+            "end_line": 74,
+            "end_column": 125
+          },
+          "passage_ids": [
+            "p72",
+            "p73",
+            "p74_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 74,
+            "start_column": 125,
+            "end_line": 76,
+            "end_column": 113
+          },
+          "passage_ids": [
+            "p74_2",
+            "p75",
+            "p76"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 68,
+    "end_line": 76,
+    "source_span": {
+      "start_line": 68,
+      "start_column": 0,
+      "end_line": 76,
+      "end_column": 113
+    },
+    "notes": [
+      "Inventaris pada awal analisis menyebut unsur 2 sampai 4, tetapi teks hanya memuat pembahasan dan kesimpulan Ad 1 serta Ad 2; setelah kesimpulan Ad 2 hanya muncul heading Ad 3 tanpa pembahasan unsur. Unsur 3 dan 4 tidak ditambahkan."
+    ]
+  }
+}

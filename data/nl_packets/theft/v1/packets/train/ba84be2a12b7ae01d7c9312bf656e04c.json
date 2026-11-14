@@ -1,0 +1,390 @@
+{
+  "packet_id": "ba84be2a12b7ae01d7c9312bf656e04c",
+  "case_id": "ba84be2a12b7ae01d7c9312bf656e04c",
+  "case_label": "ba84be2a12b7ae01d7c9312bf656e04c.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/ba84be2a12b7ae01d7c9312bf656e04c.xml",
+    "sha256": "e9938b55c20f04a6d59d8701f93f660074e51bb52bfeb3d9b3a9a628cbb7eb70",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 126,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p126"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud unsur barang siapa dalam perkara ini adalah subyek hukum sebagai pendukung hak dan kewajiban yang mampu mempertanggungjawabkan perbuatannya secara hukum",
+      "line": 127,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 182,
+      "id": "p127"
+    },
+    {
+      "text": "menimbang bahwa dipersidangan telah dihadapkan seseorang yang bernama mardi bin rapii sebagai subyek pendukung hak dan kewajiban yang mampu mempertanggungjawabkan perbuatannya secara hukum hal ini terlihat dari fakta fakta yaitu terdakwa sehat jasmani dan rohani terdakwa di persidangan telah dapat memberikan keterangan dengan lancar dan jelas tentang apa yang di perbuatnya dengan tanpa ada tekanan phisik atau psykis",
+      "line": 128,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 419,
+      "id": "p128"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi serta keterangan terdakwa di persidangan terdakwa adalah subyek yang benar benar dimaksud dalam persidangan yang dapat dipertanggungjawabkan atas perbuatannya berdasarkan hukum sehingga dalam perkara ini tidak terdapat adanya eror in persona",
+      "line": 129,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 292,
+      "id": "p129"
+    },
+    {
+      "text": "menimbang bahwa dengan berdasarkan uraian hukum diatas majelis berkesimpulan unsur barang siapa dalam pasal ini telah terpenuhi add",
+      "line": 130,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "p130"
+    },
+    {
+      "text": "2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 131,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 133,
+      "id": "p131"
+    },
+    {
+      "text": "menimbang bahwa untuk membuktikan unsur kedua ini terlebih dahulu majelis akan menguraikan sebagai berikut",
+      "line": 132,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 106,
+      "id": "p132"
+    },
+    {
+      "text": "yang dimaksud dengan perbuatan mengambil daad van wegneming adalah segala rupa tindakan untuk menguasai barang itu sedangkan pada waktu sebelumnya barang itu sama sekali tidak ada di dalam atau di bawah kekuasaan si terdakwa tetapi dikuasai oleh orang lain yang jadi pemiliknya yang syah",
+      "line": 133,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 287,
+      "id": "p133"
+    },
+    {
+      "text": "yang dimaksud dengan barang goed yang dapat menjadi obyek pencurian adalah semua barang yang berharga yang mempunyai harga secara ekonomis barang disini juga harus seluruhnya atau sebagian kepunyaan orang lain sebab barang yang tidak ada pemiliknya tidak dapat menjadi obyek pencurian",
+      "line": 134,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 284,
+      "id": "p134"
+    },
+    {
+      "text": "yang dimaksud unsur dengan maksud untuk dimiliki secara melawan hak adalah adanya suatu kehendak keinginan atau tujuan dari pelaku untuk memiliki barang secara melawan hukum atau dengan kata lain perbuatan memiliki yang dikehendaki tanpa hak dan kekuasaan sendiri dari pelaku",
+      "line": 135,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 275,
+      "id": "p135"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pengertian pengertian tersebut di atas dihubungkan dengan fakta hukum dipersidangan yangdiperoleh dari keterangan saksi saksi keterangan terdakwa dan barang bukti yang diajukan dipersidangan bahwa pada hari selasa tanggal 21 oktober 2015 sekira pukul 11 30 wita di jalan setapak dsn sumbersuko ds plososari kec grati kab pasuruan dimana terdakwa mardi bin rapii bersama sama dengan lelaki suhit yang masih belum tertangkap dan masuk dalam dpo telah mengambil barang barang milik saksi korban setiyawati tanpa seijin saksi korban barang barang berupa 1 satu unit sepeda motor honda vario warna putih tahun 2014 nopol n 6572 tae dimana barang barang tersebut adalah kepunyaan saksi korban setiyawati",
+      "line": 136,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 725,
+      "id": "p136"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa mengambil barang barang berupa 1 satu unit sepeda motor honda vario warna putih tahun 2014 nopol n 6572 tae adalah merupakan barang yang sepenuhnya milik saksi korban setiyawati dan terdakwa tidak pernah meminta ijin atau diberikan ijin oleh saksi korban setiyawati untuk mengambil barang barang tersebut",
+      "line": 137,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 339,
+      "id": "p137"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan yang telah diuraikan diatas majelis berkesimpulan unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum dalam pasal ini telah terpenuhi add",
+      "line": 138,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 258,
+      "id": "p138"
+    },
+    {
+      "text": "3 unsur didahului atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud akan menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan terpergok supaya ada kesempatan bagi dirinya sendiri atau bagi kawannya yang turut melakukan kejahatan itu akan melarikan diri atau supaya barang yang dicuri itu tetap ditangannya",
+      "line": 139,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 353,
+      "id": "p139"
+    },
+    {
+      "text": "menimbang bahwa sebelum menguraikan fakta yang menjadi dasar untuk membuktikan unsur ketiga tersebut di atas maka majelis berpendapat untuk terlebih dahulu menguraikan makna dan arti kata dari unsur tersebut yang dapat terbukti dipersidangan",
+      "line": 140,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 241,
+      "id": "p140"
+    },
+    {
+      "text": "menimbang bahwa pada makna dari unsur ketiga tersebut di atas pada pokoknya yaitu adanya kekerasan atau ancaman kekerasan yang dilakukan oleh terdakwa dengan tujuan untuk mempermudah bagi terdakwa untuk melarikan diri apabila tertangkap tangan atau untuk mempertahankan agar barang yang dicuri tersebut tetap dalam penguasaan terdakwa",
+      "line": 141,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 334,
+      "id": "p141"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian tersebut di atas maka yang menjadi pokok permasalahan dalam unsur tersebut adalah adanya kekerasan maka terlebih dahulu majelis akan mempertimbangkan arti kata kekerasan sehingga membuat menjadi terang maknanya arti kata kekerasan yang dimaksud yaitu perbuatan seseorang atau kelompok orang yang menyebabkan cedera atau matinya orang lain atau menyebabkan kerusakan fisik atau barang orang lain",
+      "line": 142,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 429,
+      "id": "p142"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pengertian tersebut di atas maka yang menjadi permasalahan adalah apakah terdakwa melakukan kekerasan atau ancaman kekerasan dalam melakukan tindak pidana pencurian terhadap saksi korban untuk mempermudah bagi terdakwa untuk melarikan diri apabila tertangkap tangan atau untuk mempertahankan agar barang yang dicuri tersebut tetap dalam penguasaan terdakwa",
+      "line": 143,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 384,
+      "id": "p143"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan hal tersebut di atas dihubungkan dengan fakta hukum yang terjadi dipersidangan yang diperoleh dari keterangan saksi saksi keterangan terdakwa dan barang bukti yang diajukan dipersidangan bahwa terdakwa mengambil sesuatu barang berupa 1 satu unit sepeda motor honda vario warna putih tahun 2014 nopol n 6572 tae yang seluruhnya atau sebagian kepunyaan orang lain yaitu milik saksi setiyawati dengan cara yaitu berawal ketika terdakwa bersama sama dengan lel suhit yang masih belum tertangkap dan masuk dalam dpo mengejar sepeda motor yang dibawa saksi setiyawati dimana setelah ketemu dan dekat sepeda motor tersebut langsung terdakwa pepet lalu terdakwa menendang sepeda motor tersebut hingga pengendaranya jatuh kemudian terdakwa turun mendekati sepeda motor dan korban setiyawati yang masih terjatuh dan terdakwa kemudian mengeluarkan clurit kemudian memukulkan clurit tersebut kepada lengan kiri korban setiyawati yang terjatuh dan setelah korban setiyawati berdiri terdakwa memukul lagi menggunakan clurit pada bagian pinggangnya sambil mengancam korban dengan mengarahkan clurit ke arah pundak korban terdakwa berkata mate kakek mati kamu dan korban sempat menjawab saya orang plososari adiknya pak tik lalu oleh terdakwa dijawab kalipang sepak pancoran desa kalipang mau dihancurkan dan setelah itu terdakwa langsung mendorong korban dan membawa lari sepeda motor milik korban ke arah timur",
+      "line": 144,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1424,
+      "id": "p144"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan yang telah diuraikan diatas majelis berkesimpulan unsur didahului atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud akan menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan terpergok supaya ada kesempatan bagi dirinya sendiri atau bagi kawannya yang turut melakukan kejahatan itu akan melarikan diri atau supaya barang yang dicuri itu tetap ditangannya dalam pasal ini telah terpenuhi add",
+      "line": 145,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 478,
+      "id": "p145"
+    },
+    {
+      "text": "5 unsur dilakukan oleh dua orang bersama sama atau lebih dengan bersekutu",
+      "line": 146,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 73,
+      "id": "p146"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dalam pasal ini yaitu dua orang atau lebih itu semua harus bertindak sebagai pembuat atau turut melakukan terhadap tindak pidana pencurian tidak memerlukan atau memperhitungkan bagian tindakan dari masing masing orang tetapi yang perlu mendapat penekanan yaitu bahwa jelas perbuatan tindak pidana tersebut telah dilakukan dan mereka secara langsung berperan untuk mewujudkan terjadinya hal tersebut dalam hal ini berawal ketika terdakwa bersama sama dengan lel suhit masih belum tertangkap dan masuk dalam dpo dengan menggunakan motor kawazaki blitz warna hitam slebor depan warna merah tahun 2004 dimana setelah ketemu dan dekat sepeda motor tersebut langsung terdakwa pepet lalu terdakwa menendang sepeda motor tersebut hingga pengendaranya jatuh kemudian terdakwa turun mendekati sepeda motor dan korban setiyawati yang masih terjatuh dan terdakwa kemudian mengeluarkan clurit kemudian memukulkan clurit tersebut kepada lengan kiri korban setiyawati yang terjatuh dan setelah korban setiyawati berdiri terdakwa memukul lagi menggunakan clurit pada bagian pinggangnya sambil mengancam korban dengan mengarahkan clurit ke arah pundak korban terdakwa berkata mate kakek mati kamu dan korban sempat menjawab saya orang plososari adiknya pak tik lalu oleh terdakwa dijawab kalipang sepak pancoran desa kalipang mau dihancurkan dan setelah itu terdakwa langsung mendorong korban dan membawa lari sepeda motor milik korban ke arah timur",
+      "line": 147,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1462,
+      "id": "p147"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang diperoleh di persidangan apakah sudah dapat dijadikan dasar untuk membuktikan kesalahan terdakwa yang didakwakan oleh penuntut umum untuk itu perlu dipertimbangkan unsur unsur dalam dakwaan penuntut umum",
+      "line": 118,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 248,
+      "id": "c118"
+    },
+    {
+      "text": "menimbang bahwa terdakwa diajukan dipersidangan dengan dakwaan sebagai berikut melanggar pasal 365 ayat 2 ke 2 kuhp",
+      "line": 119,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 115,
+      "id": "c119"
+    },
+    {
+      "text": "menimbang bahwa dengan memperhatikan surat dakwaan penuntut umum yang bersifat tunggal tersebut di atas maka majelis hakim akan mempertimbangkan yang unsur unsur pokoknya sebagai berikut",
+      "line": 120,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 186,
+      "id": "c120"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 121,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c121"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 122,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "c122"
+    },
+    {
+      "text": "3 didahului atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud akan menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan terpergok supaya ada kesempatan bagi dirinya sendiri atau bagi kawannya yang turut melakukan kejahatan itu akan melarikan diri atau supaya barang yang dicuri itu tetap ditangannya",
+      "line": 123,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 347,
+      "id": "c123"
+    },
+    {
+      "text": "4 dilakukan oleh dua orang bersama sama atau lebih dengan bersekutu",
+      "line": 124,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 67,
+      "id": "c124"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim akan mempertimbangkan sebagai berikut",
+      "line": 125,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 97,
+      "id": "c125"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat (2) ke-2 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 119,
+        "start_column": 0,
+        "end_line": 147,
+        "end_column": 1462
+      },
+      "passage_ids": [
+        "p126",
+        "p127",
+        "p128",
+        "p129",
+        "p130",
+        "p131",
+        "p132",
+        "p133",
+        "p134",
+        "p135",
+        "p136",
+        "p137",
+        "p138",
+        "p139",
+        "p140",
+        "p141",
+        "p142",
+        "p143",
+        "p144",
+        "p145",
+        "p146",
+        "p147"
+      ],
+      "context_ids": [
+        "c119",
+        "c120",
+        "c121",
+        "c122",
+        "c123",
+        "c124",
+        "c125"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 126,
+            "start_column": 0,
+            "end_line": 130,
+            "end_column": 131
+          },
+          "passage_ids": [
+            "p126",
+            "p127",
+            "p128",
+            "p129",
+            "p130"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Unsur 2 mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 131,
+            "start_column": 0,
+            "end_line": 138,
+            "end_column": 258
+          },
+          "passage_ids": [
+            "p131",
+            "p132",
+            "p133",
+            "p134",
+            "p135",
+            "p136",
+            "p137",
+            "p138"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Unsur 3 didahului atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk menyiapkan atau memudahkan pencurian",
+          "source_span": {
+            "start_line": 139,
+            "start_column": 0,
+            "end_line": 145,
+            "end_column": 478
+          },
+          "passage_ids": [
+            "p139",
+            "p140",
+            "p141",
+            "p142",
+            "p143",
+            "p144",
+            "p145"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Unsur 5 dilakukan oleh dua orang bersama-sama atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 146,
+            "start_column": 0,
+            "end_line": 147,
+            "end_column": 1462
+          },
+          "passage_ids": [
+            "p146",
+            "p147"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 118,
+    "end_line": 147,
+    "source_span": {
+      "start_line": 118,
+      "start_column": 0,
+      "end_line": 147,
+      "end_column": 1462
+    },
+    "notes": [
+      "The opening element inventory labels the joint-action element as 4, while its discussion heading on line 146 labels it 5.",
+      "Line 136 states the incident date as 21 October 2015; the surrounding account gives 21 October 2014."
+    ]
+  }
+}

@@ -1,0 +1,659 @@
+{
+  "packet_id": "69a97f51801095d38b250edb5112f2cc",
+  "case_id": "69a97f51801095d38b250edb5112f2cc",
+  "case_label": "69a97f51801095d38b250edb5112f2cc.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/69a97f51801095d38b250edb5112f2cc.xml",
+    "sha256": "e2778f2e86dade4d98e4f42b4e0a14851503c842005a3d1a2f48940de4a6db91",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 283,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "p283"
+    },
+    {
+      "text": "menimbang bahwa untuk menyatakan seseorang telah melakukan suatu tindak pidana maka perbuatan orang tersebut haruslah memenuhi seluruh unsur unsur dari tindak pidana yang didakwakan kepadanya",
+      "line": 284,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "p284"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan subsidairtas yaitu primair perbuatan terdakwa sebagaimana diatur dan diancam pidana dalam pasal 365 ayat 1 ayat 2 ke 1 dan ke 2 kuhp",
+      "line": 285,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 205,
+      "id": "p285"
+    },
+    {
+      "text": "subsidair perbuatan terdakwa sebagaimana diatur dan diancam pidana dalam pasal 363 ayat 1 ke 3 dan ke 4 kuhp",
+      "line": 286,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 108,
+      "id": "p286"
+    },
+    {
+      "text": "menimbang bahwa oleh karena dakwaan disusun secara subsidairtas maka majelis hakim akan mempertimbangkan dakwaan primair terlebih dahulu dan apabila dakwaan primair sudah terbukti maka dakwaan subsidair tidak perlu dibuktikan lagi akan tetapi apabila dakwan primair tidak terbukti selanjutnya majelis hakim akan mempertimbangkan dakwaan subsidair",
+      "line": 287,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 346,
+      "id": "p287"
+    },
+    {
+      "text": "menimbang bahwa dakwaan primair yaitu perbuatan terdakwa sebagaimana diatur dan diancam pidana dalam pasal 365 ayat 1 ayat 2 ke 1 dan ke 2 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 288,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 186,
+      "id": "p288"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 289,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "p289"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain dengan maksud akan memiliki barang itu dengan melawan hak 3 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud akan menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan terpergok supaya ada kesempatan bagi dirinya sendiri atau bagi kawannya yang turut melakukan kejahatan itu akan melarikan diri atau supaya barang yang dicurinya itu tetap ada ditangannya 4 jika perbuatan dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau didalam kereta api atau trem yang sedang berjalan 5 dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 290,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 740,
+      "id": "p290"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 291,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "p291"
+    },
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 292,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p292"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah siapa saja sebagai subyek hukum yaitu penyandang hak dan kewajiban hukum yang didakwa melakukan tindak pidana sebagaimana dimaksud dalam dakwaan penuntut umum",
+      "line": 293,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 215,
+      "id": "p293"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara ini penuntut umum telah mengajukan 1 satu orang terdakwa yaitu terdakwa naryoko alias yoko bin mulyono hadi yang atas pertanyaan majelis hakim pada awal persidangan telah menerangkan bahwa benar terdakwa adalah orangyang identitasnya secara lengkap telah disebutkan di dalam dakwaan penuntut umum",
+      "line": 294,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 326,
+      "id": "p294"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi saksi telah ternyata benar pula bahwa saksi saksi tersebut mengenal terdakwa sebagai orang yang dimaksudkan dalam dakwaan penuntut umum sehingga oleh karenanya tidak terjadi adanya kesalahan subyek hukum pelaku tindak pidana error in persona antara orang yang dimaksudkan sebagai terdakwa dalam dakwaan penuntut umum dengan orang yang diajukan sebagai terdakwa di persidangan",
+      "line": 295,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 413,
+      "id": "p295"
+    },
+    {
+      "text": "menimbang bahwa di persidangan terdakwa dalam keadaan sehat jasmani dan rohani serta mampu menjawab seluruh pertanyaan yang diajukan kepadanya dengan jelas dan tanggap dan selama pemeriksaan perkara ini berlangsung majelis tidak melihat adanya hal hal yang dapat menghapus kesalahannya sehingga terdakwa dipandang sebagai orang yang mampu mempertanggung jawabkan perbuatannya yang telah didakwakan dalam perkara ini",
+      "line": 296,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 415,
+      "id": "p296"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan pertimbangan hukum tersebut maka unsur pertama dakwaan kesatu penuntut umum harus dipandang telah cukup terpenuhi dalam diri terdakwa",
+      "line": 297,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 174,
+      "id": "p297"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain dengan maksud akan memiliki barang itu dengan melawan hak",
+      "line": 298,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 154,
+      "id": "p298"
+    },
+    {
+      "text": "menimbang bahwa mengambil menurut van bemmelen van hattum adalah setiap tindakan yang membuat sebagian harta kekayaan orang lain menjadi berada dalam penguasaannya tanpa bantuan atau tanpa seijin orang lain tersebut ataupun untuk memutuskan hubungan yang masih ada antara orang lain itu dengan bagian harta kekayaan yang dimaksud p a f lamintang delik delik khusus kejahatan kejahatan terhadap harta kekayaan 1989",
+      "line": 299,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 413,
+      "id": "p299"
+    },
+    {
+      "text": "14 menimbang bahwa dengan maksud untuk dimiliki secara melawan hukum menurut drs paf lamintang sh yang mengacu pada arrest hoge raad tanggal 30 mei 1917 nj 1917 halaman 788 w",
+      "line": 300,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 174,
+      "id": "p300"
+    },
+    {
+      "text": "10133 dan tanggal 25 juli 1930 nj 1930 halaman 1546 w 12206 mengatakan maksud untuk menguasai secara melawan hukum itu harus dipandang tidak ada jika terdakwa telah mengambil sesuatu benda seizin pemiliknya atau mengira bahwa izin tersebut telah diberikan kepadanya ataupun karena sesuatu alasan ia merasa berhak untuk mengambil benda tersebut delik delik khusus kejahatan kejahatan terhadap harta kekayaan drs paf lamintang sh sinar baru bandung cetakan pertama 1989 halaman 30",
+      "line": 301,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 478,
+      "id": "p301"
+    },
+    {
+      "text": "dari rumusan tersebut dapat disimpulkan bahwa adanya izin adalah suatu keharusan dan seandainya tidak ada izin maka si terdakwa harus mampu menunjukkan alasan kenapa ia merasa berhak",
+      "line": 302,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 182,
+      "id": "p302"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan berdasarkan keterangan saksi keterangan terdakwa serta barang bukti maka diperoleh fakta fakta sebagai berikut",
+      "line": 303,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 138,
+      "id": "p303"
+    },
+    {
+      "text": "bahwa pada hari rabu tanggal 07 februari 2018 sekira pukul 22 00 wib bertempat di hotel grand manira baturraden desa karangmangu kec baturraden kabupaten banyumas terdakwa bersama sama dengan sdr slamet riyadi belum tertangkap dan sdr wasis safaat alias wasis belum tertangkap bersepakat mengambil kendaraan 1 satu unit toyota avanza 1 3 type g no pol b 2552 tkw tahun pembuatan 2017 warna hitam mobil avanza yang dibawa saksi rifandi milik saksi masdari",
+      "line": 304,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 454,
+      "id": "p304"
+    },
+    {
+      "text": "bahwa perbuatan terdakwa dilakukan dengan cara sdr slamet riyadi belum tertangkap mengajak saksi rifandi ke hotel grand manira baturraden kamar nomor 10 untuk minum minuman keras jenis ciu kemudian terdakwa yang membelikan minuman keras jenis ciu tersebut dan anggur merah dibelikan oleh sdr wasis",
+      "line": 305,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 297,
+      "id": "p305"
+    },
+    {
+      "text": "bahwa kemudian terdakwa membawa saksi lisna alias amel binti dayat pl pemandu lagu plus dari baturaden ke hotel grand manira baturraden kamar nomor 10 untuk menemani sdr slamet riyadi belum tertangkap dan saksi rifandi",
+      "line": 306,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "p306"
+    },
+    {
+      "text": "bahwa sebelumnya minuman ciu tersebut sudah dicampuri dengan 2 dua butir pil alparzolam oleh wasis sehingga setelah meminum minuman keras tersebut saksi rifandi alias ifan menjadi tidak sadarkan diri",
+      "line": 307,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "p307"
+    },
+    {
+      "text": "bahwa kemudian sdr slamet mengambil kunci kontak mobil toyota avanza dari saksi rifandi kemudian saksi rifandi alias ifan yang dalam keadaan tidak sadarkan diri dimasukkan kedalam mobil avanza dengan cara digotong bersama sama oleh terdakwa sdr slamet dan sdr wasis",
+      "line": 308,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 265,
+      "id": "p308"
+    },
+    {
+      "text": "bahwa selanjutnya mobil berserta saksi rifandi alias ifan dibawa oleh sdr slamet dan sdr wasis ke sebuah hotel salsa lila di bumiayu lalu saksi rifandi alias ifan ditinggalkan di kamar hotel tersebut dalam keadaan tidak sadarkan diri",
+      "line": 309,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 233,
+      "id": "p309"
+    },
+    {
+      "text": "bahwa kemudian sdr slamet dpo dan sdr wasis dpo membawa pergi mobil toyota avanza tersebut dan mengambil sebuah dompet berisi uang dan 1 satu unit handphone merk nokia milik saksi rifandi ardiansyah alias ifan",
+      "line": 310,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 209,
+      "id": "p310"
+    },
+    {
+      "text": "bahwa akibat dari perbuatan terdakwa yang bersama sama dengan sdr slamet riyadi dan sdr wasis syafaat tersebut saksi rifandi ardiansyah alias ifan mengalami pusing pusing dan tidak sadarkan diri dan saksi masdari selaku pemilik mobil toyota avanza warna hitam mengalami kerugian kurang lebih sekira sebesar rp 190 000 000 seratus sembilah puluh juta rupiah dan saksi rifandi ardiansyah alias ifan selaku pemilik sebuah dompet berisi uang dan 1 satu unit handphone merk nokia yang hilang mengalami kerugian kurang lebih sekira sebesar rp 4 000 000 empat juta rupiah",
+      "line": 311,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 564,
+      "id": "p311"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta tersebut di atas bahwa terdakwa bersama sama dengan teman temannya tersebut diatas telah mengambil barang barang milik korban dan bermaksud memiliki barang barang korban tersebut dan proses memiliki barang barang milik korban dengan jalan yang bertentangan dengan hukum yakni berdasarkan fakta yang diperoleh di persidangan perbuatan terdakwa mengambil barang barang milik saksi korban tanpa persetujuan saksi korban sehingga dengan demikian berdasarkan uraian tersebut di atas terhadap unsur mengambil sesuatu barang yang sebagian atau seluruhnya kepunyaan orang lain dengan maksud memiliki barang itu dengan melawan hak telah terpenuhi",
+      "line": 312,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 677,
+      "id": "p312_1"
+    },
+    {
+      "text": "ad 3 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud akan menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan terpergok supaya ada kesempatan bagi dirinya sendiri atau bagi kawannya yang turut melakukan kejahatan itu akan melarikan diri atau supaya barang yang dicurinya itu tetap ada ditangannya",
+      "line": 312,
+      "section": "pertimbangan_hukum",
+      "column_start": 678,
+      "column_end": 1055,
+      "id": "p312_2"
+    },
+    {
+      "text": "menimbang bahwa pengertian kekerasan atau geweld dalam pasal ini berdasarkan doktrin adalah setiap perbuatan yang mempergunakan tenaga badan yang tidak ringan sedangkan pengertian kekerasan dalam pasal 89 kuhp tidaklah memberikan pengertian kekerasan melainkan menyamakan perbuatan membawa seseorang dalam keadaan pingsan atau tidak berdaya itu sebagai suatu kekerasan",
+      "line": 313,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 368,
+      "id": "p313"
+    },
+    {
+      "text": "menimbang bahwa kekerasan itu sendiri tidak dimaksudkan terhadap benda melainkan terhadap orang sehingga yang menjadi objek dalam pasal ini adalah ditujukan bukan saja semata mata bagi pemilik juga ditujukan terhadap orang lain",
+      "line": 314,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 227,
+      "id": "p314"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap di muka persidangan ternyata",
+      "line": 315,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 83,
+      "id": "p315"
+    },
+    {
+      "text": "bahwa pada hari rabu tanggal 07 februari 2018 sekira pukul 22 00 wib bertempat di hotel grand manira baturraden desa karangmangu kec baturraden kabupaten banyumas terdakwa bersama sama dengan sdr slamet riyadi belum tertangkap dan sdr wasis safaat alias wasis belum tertangkap bersepakat mengambil kendaraan 1 satu unit toyota avanza 1 3 type g no pol b 2552 tkw tahun pembuatan 2017 warna hitam mobil avanza yang dibawa saksi rifandi milik saksi masdari",
+      "line": 316,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 454,
+      "id": "p316"
+    },
+    {
+      "text": "bahwa perbuatan terdakwa dilakukan dengan cara sdr slamet riyadi belum tertangkap mengajak saksi rifandi ke hotel grand manira baturraden kamar nomor 10 untuk minum minuman keras jenis ciu kemudian terdakwa yang membelikan minuman keras jenis ciu tersebut dan anggur merah dibelikan oleh sdr wasis",
+      "line": 317,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 297,
+      "id": "p317"
+    },
+    {
+      "text": "bahwa kemudian terdakwa membawa saksi lisna alias amel binti dayat pl pemandu lagu plus dari baturaden ke hotel grand manira baturraden kamar nomor 10 untuk menemani sdr slamet riyadi belum tertangkap dan saksi rifandi",
+      "line": 318,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "p318"
+    },
+    {
+      "text": "bahwa sebelumnya minuman ciu tersebut sudah dicampuri dengan 2 dua butir pil alparzolam oleh wasis sehingga setelah meminum minuman keras tersebut saksi rifandi alias ifan menjadi tidak sadarkan diri",
+      "line": 319,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "p319"
+    },
+    {
+      "text": "bahwa kemudian sdr slamet mengambil kunci kontak mobil toyota avanza dari saksi rifandi kemudian saksi rifandi alias ifan yang dalam keadaan tidak sadarkan diri dimasukkan kedalam mobil avanza dengan cara digotong bersama sama oleh terdakwa sdr slamet dan sdr wasis",
+      "line": 320,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 265,
+      "id": "p320"
+    },
+    {
+      "text": "bahwa selanjutnya mobil berserta saksi rifandi alias ifan dibawa oleh sdr slamet dan sdr wasis ke sebuah hotel salsa lila di bumiayu lalu saksi rifandi alias ifan ditinggalkan di kamar hotel tersebut dalam keadaan tidak sadarkan diri",
+      "line": 321,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 233,
+      "id": "p321"
+    },
+    {
+      "text": "bahwa kemudian sdr slamet dpo dan sdr wasis dpo membawa pergi mobil toyota avanza tersebut dan mengambil sebuah dompet berisi uang dan 1 satu unit handphone merk nokia milik saksi rifandi ardiansyah alias ifan",
+      "line": 322,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 209,
+      "id": "p322"
+    },
+    {
+      "text": "bahwa akibat dari perbuatan terdakwa yang bersama sama dengan sdr slamet riyadi dan sdr wasis syafaat tersebut saksi rifandi ardiansyah alias ifan mengalami pusing pusing dan tidak sadarkan diri dan saksi masdari selaku pemilik mobil toyota avanza warna hitam mengalami kerugian kurang lebih sekira sebesar rp 190 000 000 seratus sembilah puluh juta rupiah dan saksi rifandi ardiansyah alias ifan selaku pemilik sebuah dompet berisi uang dan 1 satu unit handphone merk nokia yang hilang mengalami kerugian kurang lebih sekira sebesar rp 4 000 000 empat juta rupiah",
+      "line": 323,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 564,
+      "id": "p323"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta persidangan maka perbuatan terdakwa bersama sama temannya yang membawa saksi rifandi alis ifan dalam keadaan tidak sadarkan diri pingsan adalah termasuk kategori kekerasan sehingga dengan demikian berdasarkan pertimbangan tersebut di atas unsur didahului disertai atau diikuti dengan kekerasan harus dipandang telah cukup terpenuhi dalam perbuatan terdakwa",
+      "line": 324,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 396,
+      "id": "p324"
+    },
+    {
+      "text": "ad 5 unsur jika perbuatan dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau didalam kereta api atau trem yang sedang berjalan",
+      "line": 325,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 183,
+      "id": "p325"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap di muka persidangan ternyata",
+      "line": 326,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 83,
+      "id": "p326"
+    },
+    {
+      "text": "bahwa pada hari rabu tanggal 07 februari 2018 sekira pukul 22 00 wib bertempat di hotel grand manira baturraden desa karangmangu kec baturraden kabupaten banyumas terdakwa bersama sama dengan sdr slamet riyadi belum tertangkap dan sdr wasis safaat alias wasis belum tertangkap bersepakat mengambil kendaraan 1 satu unit toyota avanza 1 3 type g no pol b 2552 tkw tahun pembuatan 2017 warna hitam mobil avanza yang dibawa saksi rifandi milik saksi masdari",
+      "line": 327,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 454,
+      "id": "p327"
+    },
+    {
+      "text": "bahwa perbuatan terdakwa dilakukan dengan cara sdr slamet riyadi belum tertangkap mengajak saksi rifandi ke hotel grand manira baturraden kamar nomor 10 untuk minum minuman kerasjenis ciu kemudian terdakwa yang membelikan minuman keras jenis ciu tersebut dan anggur merah dibelikan oleh sdr wasis",
+      "line": 328,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 296,
+      "id": "p328"
+    },
+    {
+      "text": "bahwa kemudian terdakwa membawa saksi lisna alias amel binti dayat pl pemandu lagu plus dari baturaden ke hotel grand manira baturraden kamar nomor 10 untuk menemani sdr slamet riyadi belum tertangkap dan saksi rifandi",
+      "line": 329,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "p329"
+    },
+    {
+      "text": "bahwa sebelumnya minuman ciu tersebut sudah dicampuri dengan 2 dua butir pil alparzolam oleh wasis sehingga setelah meminum minuman keras tersebut saksi rifandi alias ifan menjadi tidak sadarkan diri",
+      "line": 330,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "p330"
+    },
+    {
+      "text": "bahwa kemudian sdr slamet mengambil kunci kontak mobil toyota avanza dari saksi rifandi kemudian saksi rifandi alias ifan yang dalam keadaan tidak sadarkan diri dimasukkan kedalam mobil avanza dengan cara digotong bersama sama oleh terdakwa sdr slamet dan sdr wasis",
+      "line": 331,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 265,
+      "id": "p331"
+    },
+    {
+      "text": "bahwa selanjutnya mobil berserta saksi rifandi alias ifan dibawa oleh sdr slamet dan sdr wasis ke sebuah hotel salsa lila di bumiayu lalu saksi rifandi alias ifan ditinggalkan di kamar hotel tersebut dalam keadaan tidak sadarkan diri",
+      "line": 332,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 233,
+      "id": "p332"
+    },
+    {
+      "text": "bahwa kemudian sdr slamet dpo dan sdr wasis dpo membawa pergi mobil toyota avanza tersebut dan mengambil sebuah dompet berisi uang dan 1 satu unit handphone merk nokia milik saksi rifandi ardiansyah alias ifan",
+      "line": 333,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 209,
+      "id": "p333"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta persidangan maka perbuatan terdakwa bersama sama temannya dilakukan pada hari rabu tanggal 07 februari 2018 sekira pukul 22 00 wib bertempat di hotel grand manira kamar no 10 baturraden desa karangmangu kec baturraden kabupaten banyumas termasuk perbuatan yang dilakukan pada waktu malam dalam sebuah rumah sehingga dengan demikian berdasarkan pertimbangan tersebut di atas unsur ini harus dipandang telah cukup terpenuhi dalam perbuatan terdakwa",
+      "line": 334,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 486,
+      "id": "p334_1"
+    },
+    {
+      "text": "ad 4 unsur dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 334,
+      "section": "pertimbangan_hukum",
+      "column_start": 487,
+      "column_end": 546,
+      "id": "p334_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap di muka persidangan ternyata terdakwa bersama sama dengan sdr slamet dan sdr wasit dengan cara peran terdakwa yaitu menyerahkan minuman keras jenis ciu kepada sdr wasis safaat yang tujuannya untuk dicampur dengan pil koplo apa kolam lalu diminumkan kepada saksi rifandi ardiansyah alias ifan sehingga tidak berdaya dan tidak sadarkan diri selain itu terdakwa juga yang menyiapkan dan mengantar perempuan psk pekerja seks komersil ke hotel grand manira baturraden membayar kekurangan biaya hotel sebesar rp 9 000 sembilan ribu rupiah dimana setelah saksi rifandi menjadi tidak sadarkan diri terdakwa juga bersama sama dengan sdr wasis dsn sdr slamet mengangkat badan saksi rifandi dari kamar hotel sampai ke dalam mobil toyota avansa warna hitam",
+      "line": 335,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 799,
+      "id": "p335"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta persidangan maka perbuatan terdakwa bersama sama temannya dilakukan secara bersekutu bersama sama sehingga dengan demikian berdasarkan pertimbangan tersebut di atas unsur dilakukan oleh dua orang bersama sama atau lebih harus dipandang telah cukup terpenuhi dalam perbuatan terdakwa",
+      "line": 336,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 322,
+      "id": "p336"
+    }
+  ],
+  "context": [],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat (1), ayat (2) ke-1 dan ke-2 KUHP"
+      ],
+      "charge": "dakwaan primair",
+      "source_span": {
+        "start_line": 283,
+        "start_column": 0,
+        "end_line": 336,
+        "end_column": 322
+      },
+      "passage_ids": [
+        "p283",
+        "p284",
+        "p285",
+        "p286",
+        "p287",
+        "p288",
+        "p289",
+        "p290",
+        "p291",
+        "p292",
+        "p293",
+        "p294",
+        "p295",
+        "p296",
+        "p297",
+        "p298",
+        "p299",
+        "p300",
+        "p301",
+        "p302",
+        "p303",
+        "p304",
+        "p305",
+        "p306",
+        "p307",
+        "p308",
+        "p309",
+        "p310",
+        "p311",
+        "p312_1",
+        "p312_2",
+        "p313",
+        "p314",
+        "p315",
+        "p316",
+        "p317",
+        "p318",
+        "p319",
+        "p320",
+        "p321",
+        "p322",
+        "p323",
+        "p324",
+        "p325",
+        "p326",
+        "p327",
+        "p328",
+        "p329",
+        "p330",
+        "p331",
+        "p332",
+        "p333",
+        "p334_1",
+        "p334_2",
+        "p335",
+        "p336"
+      ],
+      "context_ids": [],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 292,
+            "start_column": 0,
+            "end_line": 297,
+            "end_column": 174
+          },
+          "passage_ids": [
+            "p292",
+            "p293",
+            "p294",
+            "p295",
+            "p296",
+            "p297"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil barang milik orang lain dengan maksud memiliki secara melawan hak",
+          "source_span": {
+            "start_line": 298,
+            "start_column": 0,
+            "end_line": 312,
+            "end_column": 678
+          },
+          "passage_ids": [
+            "p298",
+            "p299",
+            "p300",
+            "p301",
+            "p302",
+            "p303",
+            "p304",
+            "p305",
+            "p306",
+            "p307",
+            "p308",
+            "p309",
+            "p310",
+            "p311",
+            "p312_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur kekerasan atau ancaman kekerasan",
+          "source_span": {
+            "start_line": 312,
+            "start_column": 678,
+            "end_line": 324,
+            "end_column": 396
+          },
+          "passage_ids": [
+            "p312_2",
+            "p313",
+            "p314",
+            "p315",
+            "p316",
+            "p317",
+            "p318",
+            "p319",
+            "p320",
+            "p321",
+            "p322",
+            "p323",
+            "p324"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 5 unsur waktu malam dan tempat tertentu",
+          "source_span": {
+            "start_line": 325,
+            "start_column": 0,
+            "end_line": 334,
+            "end_column": 487
+          },
+          "passage_ids": [
+            "p325",
+            "p326",
+            "p327",
+            "p328",
+            "p329",
+            "p330",
+            "p331",
+            "p332",
+            "p333",
+            "p334_1"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 4 unsur dilakukan dua orang atau lebih",
+          "source_span": {
+            "start_line": 334,
+            "start_column": 487,
+            "end_line": 336,
+            "end_column": 322
+          },
+          "passage_ids": [
+            "p334_2",
+            "p335",
+            "p336"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 283,
+    "end_line": 336,
+    "source_span": {
+      "start_line": 283,
+      "start_column": 0,
+      "end_line": 336,
+      "end_column": 322
+    },
+    "notes": [
+      "The court discusses Ad 5 before Ad 4 in the source; selections preserve that source order. The subsidair Pasal 363 charge is not analyzed because the court finds the primair charge proved and says it will not consider the subsidair charge."
+    ]
+  }
+}

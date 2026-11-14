@@ -1,0 +1,472 @@
+{
+  "packet_id": "ff6832e9cf6f4e846c675878f7874839",
+  "case_id": "ff6832e9cf6f4e846c675878f7874839",
+  "case_label": "ff6832e9cf6f4e846c675878f7874839.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/ff6832e9cf6f4e846c675878f7874839.xml",
+    "sha256": "fc1f9b084454d82a233fb9f9f59e85ffc15c8f7399e4d8afb677665771edf8f2",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 181,
+      "section": "pertimbangan_hukum",
+      "column_start": 93,
+      "column_end": 116,
+      "id": "p181"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah orang sebagai subyek hukum yang didakwa melakukan tindak pidana dan diajukan sebagai terdakwa maka pelakunya tidaklah memerlukan kriteria tertentu siapa saja dapat melakukannya dan kepadanya dapat dipertanggung jawabkan atas tindak pidana yang dilakukannya",
+      "line": 182,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 313,
+      "id": "p182"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara ini telah diajukan oleh penuntut umum terdakwa yang bernama jumal yang dalam persidangan identitas terdakwa tersebut telah dibenarkan oleh terdakwa dan saksi saksi sehingga tidak terjadi error in person dan menurut pengamatan majelis hakim terdakwa tersebut dalam keadaan sehat jasmani dan rohani sehingga kepadanyadapat dibebani tanggung jawab atas perbuatannya tersebut",
+      "line": 183,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 401,
+      "id": "p183"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur barang siapa tersebut telah terpenuhi",
+      "line": 184,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 75,
+      "id": "p184"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang sesuatu",
+      "line": 185,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 35,
+      "id": "p185"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud mengambil adalah mengambil untuk dikuasai dan memindahkan barang dari tempat semula sedangkan pengertian barang adalah semua benda yang berwujud maupun tidak berwujud yang bernilai uang atau tidak bernilai uang",
+      "line": 186,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 240,
+      "id": "p186"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap dipersidangan yaitu persesuaian antara keterangan saksi keterangan terdakwa serta barang bukti yang diajukan dipersidangan bahwa pada hari sabtu tanggal 02 maret 2019 sekitar pukul 00 15 wib di counter handphone mitra plaza celular di jl ambulu desa balung lor kecamatan balung kabupaten jember terdakwa telah mengambil 12 dua belas handphone milik saksi abdullah",
+      "line": 187,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 412,
+      "id": "p187"
+    },
+    {
+      "text": "menimbang bahwa akibat perbuatan terdakwa mengalami kerugian sebesar rp 30 000 000 tiga puluh juta rupiah",
+      "line": 188,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 105,
+      "id": "p188"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian dimaksud diatas maka majelis hakim berpendapat bahwa unsur tersebut diatas telah terbukti",
+      "line": 189,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 124,
+      "id": "p189"
+    },
+    {
+      "text": "ad 3 unsur seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 190,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 56,
+      "id": "p190"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan yaitu dari keterangan para saksi keterangan terdakwa dan barang bukti yang diajukan dipersidangan yang saling bersesuaian yaitu benar bahwa 12 dua belas buah hp yang diambil oleh terdakwa tersebut keseluruhannya adalah milik saksi abdullah",
+      "line": 191,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 308,
+      "id": "p191"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian dimaksud diatas maka majelis hakim berpendapat bahwa unsur tersebut diatas telah terbukti",
+      "line": 192,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 124,
+      "id": "p192"
+    },
+    {
+      "text": "ad 4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 193,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "p193"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap dipersidangan yaitu dari keterangan para saksi keterangan terdakwa dan barang bukti yang diajukan dipersidangan yang saling bersesuaian yaitu",
+      "line": 194,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 190,
+      "id": "p194"
+    },
+    {
+      "text": "bahwa pada hari sabtu tanggal 02 maret 2019 sekitar pukul 00 15 wib di counter handphone mitra plaza celular di jl ambulu desa balung lor kecamatan balung kabupaten jember terdakwa telah mengambil handphone milik saksi abdullah",
+      "line": 195,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 227,
+      "id": "p195"
+    },
+    {
+      "text": "menimbang bahwa kejadian tersebut berawal ketika terdakwa datang ke counter handphone tersebut dengan mengendarai kendaraan umum dan sesampainya di counter tersebut terdakwa langsung melihat lihat situasi dan ketika situasi dirasa aman terdakwa langsung masuk kedalam counter dengan cara memanjat pohon belimbing yang ada dibelakang counter dan langsung menuju keatas genteng counter dan selanjutnya terdakwa membuka 4 empat buah genteng counter dan langsung menjebol plafon counter selanjutnya terdakwa langsung turun dan masuk kedalam counter dan melihat ada beberapa handphone dietalase kemudian terdakwa langsung mengambil handphone tersebut sebanyak 12 dua belas buah",
+      "line": 196,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 672,
+      "id": "p196"
+    },
+    {
+      "text": "menimbang bahwa perbuatan yang telah terdakwa lakukan adalah perbuatan melanggar hukum karena terdakwa pada saat mengambil 12 dua belas buah hp milik saksi abdullah tersebut tanpa ada ijin terlebih dahulu kepada saksi abdullah",
+      "line": 197,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 226,
+      "id": "p197"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian pertimbangan tersebut diatas majelis hakim berpendapat bahwa unsur inipun telah terbukti",
+      "line": 198,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 123,
+      "id": "p198"
+    },
+    {
+      "text": "ad 5 unsur yang dilakukan pada malam hari dalam suatu rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang adanya disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 199,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "p199"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan malam hari adalah waktu antara matahari terbenam dan matahari terbit menurut pasal 98 kuhp dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya dapat dijelaskan bahwa pekarangan tertutup tidak memerlukan adanya pagar yang seluruhnya mengelilingi pekarangan tetapi cukup apabila pekarangan yang bersangkutan tampak terpisah dari sekelilingnya sedangkan tiada dengan setahunya atau bertentangan dengan kemauannya orang yang berhak adalah bahwa keberadaan seseorang di suatu rumah atau pekarangan tertutup yang ada rumahnya itu tanpa sepengetahuan pemilik rumah atau orang yang berhak atau dapat juga diketahui oleh yang berhak namun kemudian ada kehendak dari yang berhak yang jelas jelas menentang keberadaan seseorang disana menurut prof dr wirjono prodjodikoro",
+      "line": 200,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 807,
+      "id": "p200"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap dipersidangan bahwa terdakwa bahwa",
+      "line": 201,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 83,
+      "id": "p201"
+    },
+    {
+      "text": "bahwa pada hari sabtu tanggal 02 maret 2019 sekitar pukul 00 15 wib di counter handphone mitra plaza celular di jl ambulu desa balung lor kecamatan balung kabupaten jember terdakwa telah mengambil handphone milik saksi abdullah",
+      "line": 202,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 227,
+      "id": "p202"
+    },
+    {
+      "text": "menimbang bahwa setelah melihat waktu kejadian pada saat terdakwa mengambil hp milik saksi korban yaitu pada pukul 00 15 wib majelis hakim berpendapat bahwa waktu tersebut masih termasuk malam hari",
+      "line": 203,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 197,
+      "id": "p203"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian tersebut diatas majelis hakim berpendapat unsur inipun telah terpenuhi",
+      "line": 204,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 105,
+      "id": "p204"
+    },
+    {
+      "text": "ad 6 yang untuk masuk melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau jabatan palsu",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "p205"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan yaitu dari keterangan para saksi keterangan terdakwa dan barang bukti yang diajukan dipersidangan yang saling bersesuaian yaitu bahwa terdakwa mengambil barang milik saksi korban dengan cara memanjat pohon belimbing yang ada dibelakang counter dan langsung menuju keatas genteng counter dan selanjutnya terdakwa membuka 4 empat buah genteng counter dan langsung menjebol plafon counter selanjutnya terdakwa langsung turun dan masuk kedalam counter danmelihat ada beberapa handphone dietalase kemudian terdakwa langsung mengambil handphone tersebut sebanyak 12 dua belas buah",
+      "line": 206,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 643,
+      "id": "p206"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian tersebut diatas majelis hakim berpendapat unsur tersebut diatas telah terpenuhi",
+      "line": 207,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 114,
+      "id": "p207"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 173,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c173"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal 363 ayat 1 ke 3 5 yang unsur unsurnya adalah sebagai berikut",
+      "line": 174,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 172,
+      "id": "c174"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 175,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c175"
+    },
+    {
+      "text": "2 mengambil barang sesuatu",
+      "line": 176,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "c176"
+    },
+    {
+      "text": "3 seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 177,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 47,
+      "id": "c177"
+    },
+    {
+      "text": "4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 178,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c178"
+    },
+    {
+      "text": "5 yang dilakukan pada malam hari dalam suatu rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang adanya disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 179,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 194,
+      "id": "c179"
+    },
+    {
+      "text": "6 yang untuk masuk melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dnegan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau jabatan palsu",
+      "line": 180,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 200,
+      "id": "c180"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 181,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c181"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-3 dan ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 174,
+        "start_column": 0,
+        "end_line": 207,
+        "end_column": 114
+      },
+      "passage_ids": [
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204",
+        "p205",
+        "p206",
+        "p207"
+      ],
+      "context_ids": [
+        "c174",
+        "c175",
+        "c176",
+        "c177",
+        "c178",
+        "c179",
+        "c180",
+        "c181"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 181,
+            "start_column": 93,
+            "end_line": 184,
+            "end_column": 75
+          },
+          "passage_ids": [
+            "p181",
+            "p182",
+            "p183",
+            "p184"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil barang sesuatu",
+          "source_span": {
+            "start_line": 185,
+            "start_column": 0,
+            "end_line": 189,
+            "end_column": 124
+          },
+          "passage_ids": [
+            "p185",
+            "p186",
+            "p187",
+            "p188",
+            "p189"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 190,
+            "start_column": 0,
+            "end_line": 192,
+            "end_column": 124
+          },
+          "passage_ids": [
+            "p190",
+            "p191",
+            "p192"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 193,
+            "start_column": 0,
+            "end_line": 198,
+            "end_column": 123
+          },
+          "passage_ids": [
+            "p193",
+            "p194",
+            "p195",
+            "p196",
+            "p197",
+            "p198"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur yang dilakukan pada malam hari dalam suatu rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang adanya di situ tidak diketahui atau tidak dikehendaki oleh yang berhak",
+          "source_span": {
+            "start_line": 199,
+            "start_column": 0,
+            "end_line": 204,
+            "end_column": 105
+          },
+          "passage_ids": [
+            "p199",
+            "p200",
+            "p201",
+            "p202",
+            "p203",
+            "p204"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6 yang untuk masuk melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau jabatan palsu",
+          "source_span": {
+            "start_line": 205,
+            "start_column": 0,
+            "end_line": 207,
+            "end_column": 114
+          },
+          "passage_ids": [
+            "p205",
+            "p206",
+            "p207"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 173,
+    "end_line": 207,
+    "source_span": {
+      "start_line": 173,
+      "start_column": 0,
+      "end_line": 207,
+      "end_column": 114
+    },
+    "notes": [
+      "Court examines one dakwaan tunggal under Pasal 363 ayat (1) ke-3 and ke-5 KUHP; six element discussions are present."
+    ]
+  }
+}

@@ -1,0 +1,436 @@
+{
+  "packet_id": "e159c048493a79efffe7bf4253e8a238",
+  "case_id": "e159c048493a79efffe7bf4253e8a238",
+  "case_label": "e159c048493a79efffe7bf4253e8a238.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/e159c048493a79efffe7bf4253e8a238.xml",
+    "sha256": "a3c4c73a5e68ac8dd7e5ac31c76367cb46cb99067a3453909c8e3e1acbbefefb",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa oleh karena dakwaan penuntut umum disusun dalam bentuk dakwaan subsidaritas maka majelis hakim akan membuktikan dakwaan primair terlebih dahulu dan apabila unsur dalam dakwaan primair terpenuhi maka dakwaan subsidair tidak perlu dipertimbangkan lagi selanjutnya apabila unsur dalam dakwaan primair tidak terbukti maka barulah dibuktikan dakwaan subsidair",
+      "line": 217,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 370,
+      "id": "p217"
+    },
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 224,
+      "section": "pertimbangan_hukum",
+      "column_start": 93,
+      "column_end": 115,
+      "id": "p224"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barangsiapa dalam hukum pidana adalah subjek atau manusia natuurlijke person yang mewujudkan terjadinya suatu tindak pidana sebagaimana yang didakwakan dalam hal ini adalah terdakwa yaitu yang bernama ahmad zaenal arifin bin bakrin yang setelah diperiksa dan diteliti identitasnya oleh hakim ternyata sama dengan identitas terdakwa yang termuat dalam surat dakwaan penuntut umum disamping itu dalam persidangan terdakwa mampu menjawab seluruh pertanyaan hakim penuntut umum dengan baik dan lancar kemudian dapat mengenali dan mengingat serta membenarkan barang bukti yang diajukan penuntut umum dalam persidangan maka hal tersebut menunjukkan terdakwa saat melakukan perbuatan maupun saat memberikan keterangan di muka persidangan berada dalam kondisi sehat jasmani dan rohani serta tidak ditemukan adanya alasan pembenar dan atau pemaaf sehingga terdakwa dipandang mampu bertanggungjawab atas perbuatan pidana yang telah dilakukannya",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 971,
+      "id": "p225"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur barangsiapa telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 104,
+      "id": "p226_1"
+    },
+    {
+      "text": "mengambil sesuatu barang yang seluruhnya atau sebagian ad 2 unsur kepunyaan orang lain",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 105,
+      "column_end": 191,
+      "id": "p226_2"
+    },
+    {
+      "text": "menimbang bahwa unsur mengambil sesuatu barang adalah perbuatan seseorang untuk memindahkan sesuatu barang yang menjadi objek pencurian dari satu tempat ke tempat lain sehingga berada dalam kekuasaan yang mengambil barang tersebut dan barang disini harus ditafsirkan sebagai sesuatu yang mempunyai nilai ekonomis dalam kehidupan seseorang",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 338,
+      "id": "p227"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan yang sebagian atau seluruhnya milik orang lain adalah bahwa seseorang melaksanakan suatu niat untuk memiliki sesuatu barang baik sebagian atau keseluruhan yang mana barang tersebut adalah milik orang lain dengan melawan hukum dilakukan dengan sepenuh kesadaran termasuk akibat yang akan timbul apabila niat tersebut jadi dilaksanakan telah mengambil sesuatu barang berupa",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 408,
+      "id": "p228"
+    },
+    {
+      "text": "menimbang bahwa dalam persidangan telah didengar keterangan saksi saksi keterangan terdakwa serta telah diperlihatkan barang bukti sehingga diperoleh fakta fakta yaitu bahwa benar pada hari senin tanggal 22 oktober 2018 sekitar pukul 02 30 wib didalam rumah milik saksi dwi kunaeni bertempat di desa tulis kecamatan tulis kabupaten batang terdakwa sebuah handphone telepon genggam merek vivo tipe vivo 1606 seri _unk_ warna coklat emas dengan nomor imei 867211030601194 867211030601186 sebuah handphone telepon genggam merek samsung galaxy warna putih keramik dengan nomor imei 358936067897093 358937067897091 dan sebuah uang tunai sebesar rp 47 000 empat puluh tujuh ribu rupiah milik saksi dwi kunaeni tanpa sepengetahuan dan seizin pemiliknya yang sah",
+      "line": 229,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 754,
+      "id": "p229"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain telah terpenuhi secara sah dan meyakinkan menurut hukum",
+      "line": 230,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 195,
+      "id": "p230_1"
+    },
+    {
+      "text": "dengan maksud untuk memiliki barang tersebut dengan ad 3 unsur melawan hukum",
+      "line": 230,
+      "section": "pertimbangan_hukum",
+      "column_start": 196,
+      "column_end": 272,
+      "id": "p230_2"
+    },
+    {
+      "text": "menimbang bahwa menurut hoge raad dalam arrestnya mengatakan bahwa menguasai benda secara melawan hukum berarti penguasaan secara sepihak oleh pemegang sebuah benda seolah olah ia adalah pemiliknya dan berten tangan dengan hak yang membuat benda tersebut berada padanya",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 269,
+      "id": "p231"
+    },
+    {
+      "text": "menimbang bahwa dalam unsur ini harus dibuktikan bahwa pelaku mempunyai maksud untuk menguasai barang yang diambil pelaku harus mengetahui barang yang diambilnya adalah milik orang lain sehingga pelaku tidak berhak untuk memiliki barang tersebut",
+      "line": 232,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 245,
+      "id": "p232"
+    },
+    {
+      "text": "menimbang bahwa perbuatan yang dilakukan secara aktif dengan berbuat yang tidak sesuai aturan maupun pasif dengan tidak berbuat terhadap sesuatu yang berakibat melanggar aturan atau norma",
+      "line": 233,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 187,
+      "id": "p233"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana telah diuraikan dalam fakta fakta yang terungkap dalam persidangan yang didukung oleh keterangan saksi saksi keterangan terdakwa serta telah diperlihatkan barang bukti 867211030601186 kepada saksi _unk_ warna coklat emas dengan nomor yang telah disita secara sah maka diperoleh fakta fakta yaitu bahwa benar terdakwa ditangkap oleh pihak kepolisian sehubungan dengan terdakwa telah mengambil barang milik orang lain pada hari senin tanggal 22 oktober 2018 sekitar pukul 02 30 wib bertempat didalam sebuah rumah milik saksi dwi kunaeni yang berada di desa tulis kecamatan tulis kabupaten batang yang dilakukan terdakwa sendirian dan barang yang berhasil diambil terdakwa ialah sebuah handphone telepon genggam merek vivo tipe vivo 1606 seri _unk_ warna coklat emas dengan nomor imei 867211030601194 867211030601186 sebuah handphone telepon genggam merek samsung galaxy warna putih keramik dengan nomor imei 358936067897093 358937067897091 dan sebuah uang tunai sebesar rp 47 000 empat puluh tujuh ribu rupiah dengan menggunakan alat berupa sebuah sabit yang sudah terpotong pada bagian ujungnya yang pemiliknya terdakwa tidak tahu yang ditemukan di belakang rumah saksi dwi kunaeni dan dengan cara mencongkel jendela samping rumah saksi korban dwi kunaeni binti soari dengan sabit yang ujungnya sudah terpotong hingga jendela terbuka lalu terdakwa berpijak pada sebuah kursi dan memanjat hingga dapat mencapai jendela sambal kedua tangan terdakwa memegang bambu yang diarahkan pada bagian hanger yang sudah diberi kaos kaki hingga seperti kantung ke barang barang yang ada didalam kamar dari mulai handphone hingga tas yang berisi uang tunai dan stnk secara bergantian dan setelah barang barang terambil semua kemudian terdakwa membuang bambu berikut sabit dibelakang rumah saksi dwi kunaeni dan terdakwa pulang menuju kos di limpung batang kemudian pada hari senin tanggal 22 oktober 2018 sekira jam 14 00 wib terdakwa menyerahkan 1 satu buah handphone merek vivo tipe vivo 1606 seri _unk_ warna coklat emas dengan nomor imei fanni firman zat di tempat kerja saksi fanni firman zat sebagai pelayan jamu yang ada di desa limpung kecamatan limpung kabupaten batang untuk diperbaiki karena tidak bisa membuka pola sandi dari handphone merek vivo tipe vivo 1606 seri _unk_ warna coklat emas dengan nomor imei 867211030601194 867211030601186 lalu oleh saksi fanni firman zat kemudian 1 satu buah handphone merek vivo tipe vivo 1606 seri imei 867211030601194 867211030601186 diserahkan kepada saksi irfan widyatmoko alias ifan di ifan cell di area alun alun limpung kec limpung kab batang pada hari hari senin tanggal 22 oktober 2018 sekirajam 15 00 wib selanjutnya terdakwa mengakui memang benar terdakwa mengambil sebuah handphone telepon genggam merek vivo tipe vivo 1606 seri _unk_ warna coklat emas dengan nomor imei 867211030601194 867211030601186 sebuah handphone telepon genggam merek samsung galaxy warna putih keramik dengan nomor imei 358936067897093 358937067897091 dan sebuah uang tunai sebesar rp 47 000 empat puluh tujuh ribu rupiah tersebut tanpa ijin kepada pemiliknya yang sah yaitu saksi dwi kunaeni dan atas kejadian tersebut saksi dwi kunaeni mengalami kerugian sejumlah sekitar rp 3 000 000 tiga juta rupiah selanjutnya terdakwa mengaku menyesal dan berjanji tidak akan mengulangi perbuatannya lagi tersebut diatas dengan demikian jelaslah barang barang milik saksi dwi kunaeni yang diambil oleh terdakwa telah berpindah dari tempatnya semula dan beralih berada dibawah penguasaan atau kekuasaannya terdakwa",
+      "line": 234,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 3551,
+      "id": "p234"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat unsur dengan maksud untuk memiliki barang tersebut dengan melawan hukum telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 235,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 184,
+      "id": "p235_1"
+    },
+    {
+      "text": "dilakukan pada malam hari dalam pekarangan tertutup ad 4 unsur atau dalam rumah",
+      "line": 235,
+      "section": "pertimbangan_hukum",
+      "column_start": 185,
+      "column_end": 264,
+      "id": "p235_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud malam hari dalam pasal 98 kuhp yaitu waktu antara matahari terbenam dan terbit",
+      "line": 236,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 108,
+      "id": "p236"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana telah diuraikan dalam fakta fakta yang terungkap dalam persidangan yang didukung oleh keterangan saksi saksi keterangan terdakwa serta telah diperlihatkan barang bukti yang telah disita secara sah maka diperoleh fakta fakta yaitu bahwa benar terdakwa ditangkap oleh pihak kepolisian sehubungan dengan terdakwa telah mengambil sebuah handphone telepon genggam merek vivo tipe vivo 1606 seri _unk_ warna coklat emas dengan nomor imei 867211030601194 867211030601186 sebuah handphone telepon genggam merek samsung galaxy warna putih keramik dengan nomor imei 358936067897093 358937067897091 dan sebuah uang tunai sebesar rp 47 000 empat puluh tujuh ribu rupiah milik saksi dwi kunaeni tanpa sepengetahuan dan seizin pemiliknya yang sah yang mana kejadian tersebut terjadi pada hari senin tanggal 22 oktober 2018 sekitar pukul 02 30 wib bertempat didalam sebuah rumah milik saksi dwi kunaeni yang berada di desa tulis kecamatan tulis kabupaten batang dengan demikian jelaslah perbuatan terdakwa mengambil barang milik saksi dwi kunaeni dilakukan pada sekitar pukul 02 30 wib merupakan waktu dimana saat antara matahari sudah terbenam dan terbit",
+      "line": 237,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1168,
+      "id": "p237"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat unsur dilakukan pada malam hari dalam pekarangan tertutup atau dalam rumah telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 238,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 187,
+      "id": "p238_1"
+    },
+    {
+      "text": "dilakukan dengan merusak memotong atau memanjat atau ad 5 unsur dengan memakai anak kunci palsu atau jabatan palsu",
+      "line": 238,
+      "section": "pertimbangan_hukum",
+      "column_start": 188,
+      "column_end": 302,
+      "id": "p238_2"
+    },
+    {
+      "text": "menimbang bahwa unsur ini terdiri dari beberapa sub unsur yang bersifat alternatif artinya memberikan opsi pada majelis hakim untuk menentukan perbuatan terdakwa yang paling cocok dengan salah satu sub unsur pasal tersebut dan dengan terpenuhi salah satu sub unsur tersebut maka terpenuhilah semua unsur pasal ini",
+      "line": 239,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 313,
+      "id": "p239"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana telah diuraikan dalam fakta fakta yang terungkap dalam persidangan yang didukung oleh keterangan saksi saksi keterangan terdakwa serta telah diperlihatkan barang bukti yang telah disita secara sah maka diperoleh fakta fakta yaitu bahwa benar terdakwa ditangkap oleh pihak kepolisian sehubungan dengan terdakwa telah mengambil barang milik orang lain pada hari senin tanggal 22 oktober 2018 sekitar pukul 02 30 wib bertempat didalam sebuah rumah milik saksi dwi kunaeni yang berada di desa tulis kecamatan tulis kabupaten batang dengan cara mencongkel jendela samping rumah saksi korban dwi kunaeni binti soari dengan sabit yang ujungnya sudah terpotong hingga jendela terbuka lalu terdakwa berpijak pada sebuah kursi dan memanjat hingga dapat mencapai jendela sambal kedua tangan terdakwa memegang bambu yang diarahkan pada bagian hanger yang sudah diberi kaos kaki hingga seperti kantung ke barang barang yang ada didalam kamar dari mulai handphone hingga tas yang berisi uang tunai dan stnk secara bergantian dan setelah barang barang terambil semua kemudian terdakwa membuang bambu berikut sabit dibelakang rumah saksi dwi kunaeni dan terdakwa pulang menuju kos di limpung batang",
+      "line": 240,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1210,
+      "id": "p240"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat unsur dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu atau jabatan palsu telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 241,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 222,
+      "id": "p241"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya bahwa selanjutnya",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 216,
+      "id": "c214"
+    },
+    {
+      "text": "menimbang majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 180,
+      "id": "c215_1"
+    },
+    {
+      "text": "dakwaan primair perbuatan terdakwa sebagaimana diatur dan diancam pidana dalam pasal 363 ayat 1 huruf 3 dan 5 kuhp",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 181,
+      "column_end": 295,
+      "id": "c215_2"
+    },
+    {
+      "text": "subsidair perbuatan terdakwa sebagaimana diatur dan diancam pidana dalam pasal 362 kuhp",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 87,
+      "id": "c216"
+    },
+    {
+      "text": "menimbang bahwa oleh karena dakwaan penuntut umum berbentuk subsidair itas maka majelis hakim terlebih dahulu akan mempertimbangkan dakwaan primair yaitu melanggar pasal 363 ayat 1 huruf 3 dan 5 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 242,
+      "id": "c218"
+    },
+    {
+      "text": "1 unsur barangsiapa",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "c219"
+    },
+    {
+      "text": "2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 83,
+      "id": "c220"
+    },
+    {
+      "text": "3 unsur dengan maksud untuk memiliki barang tersebut dengan melawan hukum",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 73,
+      "id": "c221"
+    },
+    {
+      "text": "4 unsur dilakukan pada malam hari dalam pekarangan tertutup atau dalam rumah",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 76,
+      "id": "c222"
+    },
+    {
+      "text": "5 unsur dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu atau jabatan palsu",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 111,
+      "id": "c223"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 224,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c224"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) huruf 3 dan 5 KUHP"
+      ],
+      "charge": "dakwaan primair",
+      "source_span": {
+        "start_line": 215,
+        "start_column": 181,
+        "end_line": 241,
+        "end_column": 222
+      },
+      "passage_ids": [
+        "p217",
+        "p224",
+        "p225",
+        "p226_1",
+        "p226_2",
+        "p227",
+        "p228",
+        "p229",
+        "p230_1",
+        "p230_2",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235_1",
+        "p235_2",
+        "p236",
+        "p237",
+        "p238_1",
+        "p238_2",
+        "p239",
+        "p240",
+        "p241"
+      ],
+      "context_ids": [
+        "c215_2",
+        "c216",
+        "c218",
+        "c219",
+        "c220",
+        "c221",
+        "c222",
+        "c223",
+        "c224"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 224,
+            "start_column": 93,
+            "end_line": 226,
+            "end_column": 105
+          },
+          "passage_ids": [
+            "p224",
+            "p225",
+            "p226_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 226,
+            "start_column": 105,
+            "end_line": 230,
+            "end_column": 196
+          },
+          "passage_ids": [
+            "p226_2",
+            "p227",
+            "p228",
+            "p229",
+            "p230_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur dengan maksud untuk memiliki barang tersebut dengan melawan hukum",
+          "source_span": {
+            "start_line": 230,
+            "start_column": 196,
+            "end_line": 235,
+            "end_column": 185
+          },
+          "passage_ids": [
+            "p230_2",
+            "p231",
+            "p232",
+            "p233",
+            "p234",
+            "p235_1"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur dilakukan pada malam hari dalam pekarangan tertutup atau dalam rumah",
+          "source_span": {
+            "start_line": 235,
+            "start_column": 185,
+            "end_line": 238,
+            "end_column": 188
+          },
+          "passage_ids": [
+            "p235_2",
+            "p236",
+            "p237",
+            "p238_1"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur dilakukan dengan merusak, memotong atau memanjat atau dengan memakai anak kunci palsu atau jabatan palsu",
+          "source_span": {
+            "start_line": 238,
+            "start_column": 188,
+            "end_line": 241,
+            "end_column": 222
+          },
+          "passage_ids": [
+            "p238_2",
+            "p239",
+            "p240",
+            "p241"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 214,
+    "end_line": 241,
+    "source_span": {
+      "start_line": 214,
+      "start_column": 0,
+      "end_line": 241,
+      "end_column": 222
+    },
+    "notes": [
+      "Teks sumber menyisipkan penanda Ad 2 sampai Ad 5 di tengah frasa unsur dan kesimpulan unsur sebelumnya; batas mempertahankan teks apa adanya. Dakwaan subsidair Pasal 362 hanya disebut sebagai alternatif dan tidak dianalisis setelah dakwaan primair dinyatakan terbukti."
+    ]
+  }
+}

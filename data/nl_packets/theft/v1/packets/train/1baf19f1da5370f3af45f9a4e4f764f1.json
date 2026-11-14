@@ -1,0 +1,432 @@
+{
+  "packet_id": "1baf19f1da5370f3af45f9a4e4f764f1",
+  "case_id": "1baf19f1da5370f3af45f9a4e4f764f1",
+  "case_label": "1baf19f1da5370f3af45f9a4e4f764f1.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/1baf19f1da5370f3af45f9a4e4f764f1.xml",
+    "sha256": "87a06904f5ede508e810adfe47035a930ba1370b7ef6df8adbbf83480e132f06",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 203,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p203"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barangsiapa adalah menunjuk kepada manusia sebagai subyek hukum yang merupakan pendukung hak dan kewajiban baik laki laki atau perempuan yang mampu bertanggungjawab toerekeningsvatbaar person atas setiap tindakan atau perbuatan perbuatan materiale daden yang dilakukannya",
+      "line": 204,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 314,
+      "id": "p204"
+    },
+    {
+      "text": "menimbang bahwa unsur barangsiapa menunjuk pada terdakwa i solihin bin ajun dan terdakwa ii eman sulaeman bin abas yang telah diduga melakukan tindak pidana sebagaimana didakwakan oleh penuntut umum dalam surat dakwaannya",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 221,
+      "id": "p205"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan hasil pemeriksaan identitas terhadap para terdakwa yang dilakukan oleh majelis hakim para terdakwa telah membenarkan identitasnya secara lengkap sebagaimana dalam surat dakwaan dari penuntut umum sehingga majelis hakim berpendapat para terdakwa adalah benar orang yang diduga melakukan tindak pidana sebagaimana dalam surat dakwaan penuntut umum",
+      "line": 206,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 373,
+      "id": "p206"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur barangsiapa telah terpenuhi secara hukum",
+      "line": 207,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 78,
+      "id": "p207"
+    },
+    {
+      "text": "ad 2 unsur dengan sengaja dan melawan hukum memiliki sesuatu barang",
+      "line": 208,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 67,
+      "id": "p208"
+    },
+    {
+      "text": "menimbang bahwa pengertian sub unsur dengan sengaja dalam perkara ini merujuk pada konsep kesengajaan opzettelijke yang secara umum maknanya meliputi arti dalam istilah menghendaki willen dan mengetahui wettens dalam arti bahwa pelaku memang menghendaki terjadinya perbuatan melawan hukum serta mengetahui akibat yang timbul dari perbuatan tersebut sedangkan menurut teori hukum pidana pengertian unsur dengan sengaja dibagi dalam 3 tiga tingkatan yaitu a sengaja sebagai suatu maksud oogmerk",
+      "line": 209,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 492,
+      "id": "p209"
+    },
+    {
+      "text": "yaitu bahwa kesengajaan yang dilakukan oleh si pelaku itu memang benar benar dimaksudkan untuk menimbulkan akibat sebagaimana yang dikehendaki oleh pelaku bersangkutan dan memang akibat itulah yang menjadi tujuan perbuatan pelaku b sengaja sebagai kesadaran pasti opzet bij zekerheidsbewustzijn",
+      "line": 210,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 294,
+      "id": "p210"
+    },
+    {
+      "text": "yaitu apabila si pelaku berkeyakinan bahwa ia tidak akan mencapai tujuannya jika tidak dengan menimbulkan akibat atau kejadian yang lain yang sebenarnya tidak menjadi tujuannya akan tetapi ia mengetahui secara pasti bahwa akibat atau kejadian lain yang tidak menjadi tujuannya itu akan terjadi c sengaja berkesadaran kemungkinan opzet bij mogelijkheidsbewustzijn",
+      "line": 211,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 362,
+      "id": "p211"
+    },
+    {
+      "text": "yaitu adalah apabila si pelaku dalam melakukan perbuatannya tidak secara pasti mengetahui akan terjadinya akibat atau kejadian lain yang tidak menjadi tujuannya dengan kata lain si pelaku hanya dapat membayangkan bahwa kemungkinannya akan terjadi peristiwa lain yang sebenarnya tidak dikehendaki mengikuti perbuatannya itu",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 322,
+      "id": "p212"
+    },
+    {
+      "text": "menimbang bahwa menurut pendapat majelis hakim sub unsur melawan hukum dalam perkara ini haruslah ditafsirkan bahwa perbuatan tersebut dilakukan tanpa izin dari pemilik hak in casu pt subur jaya abadi farm dan perbuatan tersebut secara materiil bertentangan dengan hak subyektif orang lain atas barang tersebut in casu saksi anton dan bertentangan dengan kewajiban hukum pelaku sendiri in casu para terdakwa terdakwa i solihin bin ajun dan terdakwa ii eman sulaeman bin abas",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 474,
+      "id": "p213"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap dipersidangan diketahui",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 84,
+      "id": "p214"
+    },
+    {
+      "text": "menimbang bahwa menurut majelis hakim yang dimaksud dengan sub memiliki sebagai bentuk pengembangan lain sub unsur untuk dimiliki adalah menguasai sepenuhnya sesuatu barang termasuk didalamnya hak untuk mempergunakan atau mengalihkan barang tersebut kepada pihak lain",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 267,
+      "id": "p215"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan sub unsur sesuatu barang zaak adalah segala apapun yang merupakan obyek suatu hak milik yang dapat berupa barang berwujud baik barang bergerak maupun tidak bergerak dan barang tidak berwujud yan pramadya puspa kamus hukum aneka llmu semarang 1977 hal 105",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 291,
+      "id": "p216"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap dalam persidangan diketahui terdakwa i menerangkan telah dengan sengaja menambahkan berat timbangan dari ketentuan perusahaan seberat 15 lima belas kilogram per peti telur menjadi 16 enam belas kilogram di tiap peti telur ayam digudang telor ayam broiler di pabrik pt subur jaya abadi farm untuk kemudian terdakwa ii jual ke agen telur terdakwa i menerangkan menambahkan telur rata rata 15 lima belas kilogram sampai 30 tiga puluh kilogram tapi itupun kalau yang memesannya saksi sukandar dan saksi dodi karena kedua orang tersebut memesan antara 100 seratus sampai dengan 200 dua ratus peti terdakwa mendapat bagian kadang rp 100 000 00 seratus ribu rupiah sampai rp 150 000 00 seratus lima puluh ribu rupiah karena uangnya dibagi 3 dengan terdakwa ii dan sopir",
+      "line": 217,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 823,
+      "id": "p217"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur dengan sengaja dan melawan hukum memiliki sesuatu barang telah terpenuhi secara hukum",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 123,
+      "id": "p218"
+    },
+    {
+      "text": "ad 3 unsur yang seluruhnya atau sebagian kepunyaan orang lain barang itu ada dalam tangannya berhubungan dengan pekerjaannya atau jabatannya atau karena ia mendapat upah uang",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 174,
+      "id": "p219"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan sub unsur yang seluruhnya atau sebagian kepunyaan orang lain adalah bahwa barang a quo sebagiannya atau bahkan seluruhnya adalah milik orang lain secara sah menurut hukum",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 207,
+      "id": "p220"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap dalam persidangan diketahui telur telur yang telah dijual para terdakwa adalah milik pt subur jaya abadi farm",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 170,
+      "id": "p221"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan sub unsur barang itu ada dalam tangannya berhubungan dengan pekerjaannya atau jabatannya atau karena ia mendapat upah uang bersifat alternatif dilihat dari kata atau sebagai kata penghubungnya maka majelis hakim hanya akan mempertimbangkan salah satu dari sub unsur barang itu ada dalam tangannya berhubungan dengan pekerjaannya atau jabatannya atau karena ia mendapat upah uang",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 415,
+      "id": "p222"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan hubungan pekerjaannya persoonlijke dienstbetrekking adalah ketika pelaku diserahi tanggungjawab untuk menyimpan barang yang digelapkan itu karena hubungan pekerjaannya dalam suatu hubungan majikan dan buruh",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 243,
+      "id": "p223"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap dalam persidangan diketahui terdakwa i bekerja di pt subur jaya abadi farm sebagai kepala gudang yang bertugas menimbang dan menyiapkan pesanan telur dari agen penjual telur sedangkan terdakwa ii bekerja di pt subur jaya abadi farm sebagai kernet yang bertugas mengantarkan telur ke agen penjual telur sekaligus menerima pembayaran dari agen telur",
+      "line": 224,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 408,
+      "id": "p224"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur yang seluruhnya atausebagian kepunyaan orang lain barang itu ada dalam tangannya berhubungan dengan pekerjaannya",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 150,
+      "id": "p225"
+    },
+    {
+      "text": "a d 4 unsur orang yang melakukan yang menyuruh melakukan atau turut melakukan kejahatan",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 87,
+      "id": "p226"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan sub unsur orang yang melakukan yang menyuruh melakukan atau turut melakukan kejahatan bersifat alternatif dengan adanya kata atau sebagai kata penghubungnya maka majelis hakim berpendapat hanya akan mempertimbangkan salah satu unsur dari sub unsur dakwaan penuntut umum",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 306,
+      "id": "p227"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud orang yang melakukan dalam pasal 55 ayat 1 ke 1 kitab undang undang hukum pidana memberikan pengertian bahwa perbuatan tersebut tidak dilakukan oleh terdakwa seorang diri akan tetapi memperoleh bantu ian dari dader lainnya dalam hal mempersiapkan ataupun melakukan perbuatan tersebut untuk mencapai satu tujuan bersama",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 348,
+      "id": "p228"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap dalam persidangan diketahui terdakwa i telah dengan sengaja menambahkan berat timbangan dari ketentuan perusahaan seberat 15 lima belas kilogram per peti telur menjadi 16 enam belas kilogram di tiap peti telur ayam digudang telor ayam broiler di pabrik pt subur jaya abadi farm untuk kemudian terdakwa ii jual ke agen telur dan hasil dari penjualan telur tersebut para terdakwa pergunakan untuk keperluan sehari hari",
+      "line": 229,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 477,
+      "id": "p229"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur orang yang melakukan yang menyuruh melakukan atau turut melakukan kejahatan telah terpenuhi secara hukum",
+      "line": 230,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 142,
+      "id": "p230"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas para terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 197,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "c197"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa telah didakwa oleh penuntut umum dengan dakwaan yang berbentuk alternatif sehingga majelis hakim dengan memperhatikan fakta fakta hukum tersebut diatas memilih langsung dakwaan alternatif kedua sebagaimana diatur dalam pasal 374 kitab undang undang hukum pidana jo pasal 55 ayat 1 ke 1 kitab undang undang hukum pidana yang unsur unsurnya adalah sebagai berikut",
+      "line": 198,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 391,
+      "id": "c198"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 199,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c199"
+    },
+    {
+      "text": "2 dengan sengaja dan melawan hukum memiliki sesuatu barang 3 yang seluruhnya atau sebagian kepunyaan orang lain barang itu ada dalam tangannya berhubungan dengan pekerjaannya atau jabatannya atau karena ia mendapat upah uang",
+      "line": 200,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 224,
+      "id": "c200"
+    },
+    {
+      "text": "4 orang yang melakukan yang menyuruh melakukan atau turut melakukan kejahatan",
+      "line": 201,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "c201"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 202,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c202"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 374 KUHP jo Pasal 55 ayat (1) ke-1 KUHP"
+      ],
+      "charge": "dakwaan alternatif kedua",
+      "source_span": {
+        "start_line": 198,
+        "start_column": 0,
+        "end_line": 230,
+        "end_column": 142
+      },
+      "passage_ids": [
+        "p203",
+        "p204",
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230"
+      ],
+      "context_ids": [
+        "c198",
+        "c199",
+        "c200",
+        "c201",
+        "c202"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 203,
+            "start_column": 0,
+            "end_line": 207,
+            "end_column": 78
+          },
+          "passage_ids": [
+            "p203",
+            "p204",
+            "p205",
+            "p206",
+            "p207"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur dengan sengaja dan melawan hukum memiliki sesuatu barang",
+          "source_span": {
+            "start_line": 208,
+            "start_column": 0,
+            "end_line": 218,
+            "end_column": 123
+          },
+          "passage_ids": [
+            "p208",
+            "p209",
+            "p210",
+            "p211",
+            "p212",
+            "p213",
+            "p214",
+            "p215",
+            "p216",
+            "p217",
+            "p218"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur yang seluruhnya atau sebagian kepunyaan orang lain barang itu ada dalam tangannya berhubungan dengan pekerjaannya atau jabatannya atau karena ia mendapat upah uang",
+          "source_span": {
+            "start_line": 219,
+            "start_column": 0,
+            "end_line": 225,
+            "end_column": 150
+          },
+          "passage_ids": [
+            "p219",
+            "p220",
+            "p221",
+            "p222",
+            "p223",
+            "p224",
+            "p225"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur orang yang melakukan yang menyuruh melakukan atau turut melakukan kejahatan",
+          "source_span": {
+            "start_line": 226,
+            "start_column": 0,
+            "end_line": 230,
+            "end_column": 142
+          },
+          "passage_ids": [
+            "p226",
+            "p227",
+            "p228",
+            "p229",
+            "p230"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 197,
+    "end_line": 230,
+    "source_span": {
+      "start_line": 197,
+      "start_column": 0,
+      "end_line": 230,
+      "end_column": 142
+    },
+    "notes": [
+      "Hanya dakwaan alternatif kedua diperiksa; kesimpulan seluruh unsur di baris 231 berada di luar blok.",
+      "Judul unsur keempat tercetak sebagai \"a d 4\" pada sumber."
+    ]
+  }
+}

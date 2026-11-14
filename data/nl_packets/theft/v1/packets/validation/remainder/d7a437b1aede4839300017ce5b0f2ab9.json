@@ -1,0 +1,138 @@
+{
+  "packet_id": "d7a437b1aede4839300017ce5b0f2ab9",
+  "case_id": "d7a437b1aede4839300017ce5b0f2ab9",
+  "case_label": "d7a437b1aede4839300017ce5b0f2ab9.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/d7a437b1aede4839300017ce5b0f2ab9.xml",
+    "sha256": "9b1b0f9b4216f97ac8dc4f58391c26a4eb9e9c6738b3f989008c39207a432f65",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa sesuai dengan pengakuan terdakwa dan dikuatkan dengan kekuatan saksi saksi maka pengadilan berkesimpulan bahwa terdakwa terbukti secara sah dan meyakinkan telah terbukti melakukan tindak pidana sebagaimana didakwakan oleh penuntut umum dalam dakwaan sehingga terdakwa harus dinyatakan bersalah tentang perbuatan yang telah terbukti itu dan oleh karenanya harus dijatuhi pidana",
+      "line": 351,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 392,
+      "id": "p351"
+    },
+    {
+      "text": "menimbang bahwa perbuatan pidana dari terdakwa dapat dipertanggung jawabkan sesuai dengan fakta fakta yang terungkap dipersidangan dan tidak diketemukan adanya alasan alasan pemaaf dan pembenar yang dapat menghapuskan sifat melawan hukum atas perbuatan terdakwa tersebut",
+      "line": 353,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 270,
+      "id": "p353"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa dari fakta fakta yang terungkap dipersidangan tersebut pengadilan akan meneliti apakah terdakwa tersebut telah terbukti secara sah dan meyakinkan melakukan perbuatan sebagaimana didakwakan oleh penuntut umum",
+      "line": 336,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 223,
+      "id": "c336"
+    },
+    {
+      "text": "menimbang bahwa terdakwa oleh penuntut umum telah telah didakwa melakukan perbuatan sebagaimana diatur dan diancam pidana dalam",
+      "line": 338,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "c338"
+    },
+    {
+      "text": "pasal 365 ayat 1 ke 3 kuhp",
+      "line": 340,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "c340"
+    },
+    {
+      "text": "menimbang bahwa pasal 365 ayat 1 ke 3 kuhp mengandung unsur unsur sebagai berikut",
+      "line": 342,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 81,
+      "id": "c342"
+    },
+    {
+      "text": "unsur barang siapa",
+      "line": 344,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 18,
+      "id": "c344"
+    },
+    {
+      "text": "unsur mengambil barang sesuatu",
+      "line": 346,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 30,
+      "id": "c346"
+    },
+    {
+      "text": "unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 348,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "c348"
+    },
+    {
+      "text": "unsur yang didahului disertai dan diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk tetap menguasai barang dicuri",
+      "line": 350,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "c350"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 365 ayat 1 ke 3 kuhp"
+      ],
+      "charge": null,
+      "source_span": {
+        "start_line": 338,
+        "start_column": 0,
+        "end_line": 353,
+        "end_column": 270
+      },
+      "passage_ids": [
+        "p351",
+        "p353"
+      ],
+      "context_ids": [
+        "c338",
+        "c340",
+        "c342",
+        "c344",
+        "c346",
+        "c348",
+        "c350"
+      ],
+      "elements": []
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 336,
+    "end_line": 353,
+    "source_span": {
+      "start_line": 336,
+      "start_column": 0,
+      "end_line": 353,
+      "end_column": 270
+    },
+    "notes": [
+      "The selected analysis inventories four elements but gives no separate element discussions; the court states a blanket finding and criminal responsibility conclusion."
+    ]
+  }
+}

@@ -1,0 +1,470 @@
+{
+  "packet_id": "3bea01dc453f00fd2e7d847b5a316708",
+  "case_id": "3bea01dc453f00fd2e7d847b5a316708",
+  "case_label": "3bea01dc453f00fd2e7d847b5a316708.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/3bea01dc453f00fd2e7d847b5a316708.xml",
+    "sha256": "5620e97a804b951c3307027198cd06a07f73b8d79ae441f888a5c9e4449373e8",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa untuk menyatakan seseorang telah melakukan suatu tindak pidana maka perbuatan orang tersebut haruslah memenuhi seluruh unsur unsur dari tindak pidana yang didakwakan kepadanya",
+      "line": 136,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "p136"
+    },
+    {
+      "text": "ad 1 tentang unsur kesatu barang siapa",
+      "line": 145,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 38,
+      "id": "p145"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barangsiapa menurut hukum pidana ialah setiap orang atau siapa saja sebagai subyek hukum yang melakukan suatu tindak pidana tidak terkecuali termasuk diri terdakwa yang dapat dituntut dan dimintai pertanggungjawaban dalam segala tindakannya",
+      "line": 146,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 283,
+      "id": "p146"
+    },
+    {
+      "text": "bahwa dipersidangan telah diajukan seorang terdakwa yang telah mengaku sehat jasmani dan rohani bernama irfan tri eka kurniadi bin budi haryadi dimana dipersidangan ia membenarkan identitas dirinya sebagaimana tertera dalam surat dakwaan dan ia mampu menjawab seluruh pertanyaan hakim penuntut umum dengan baik dan lancar dapat mengingat serta menerangkan yang benar sesuai dengan perbuatan yang terdakwatelah lakukan maka hal tersebut menunjukkan bahwa terdakwa saat melakukan perbuatan maupun saat memberikan keterangan dimuka persidangan adalah berada dalam kondisi sehat jasmani dan rohani serta tidak ditemukan adanya unsur pembenar dan atau unsur pemaaf sehingga kepada terdakwa dipandang mampu bertanggungjawab atas seluruh perbuatan pidana yang telah dilakukannya menurut hukum serta tidak terdapat adanya pengecualian sebagaimana yang dimaksud dalam pasal 44 kuhp",
+      "line": 147,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 872,
+      "id": "p147"
+    },
+    {
+      "text": "demikian juga saksi saksi membenarkan bahwa yang dihadapkan sebagai terdakwa dalamperkara ini adalah irfan tri eka kurniadi bin budi haryadi sehingga tidak terjadi error in persona kekeliruan terhadap orang yang diajukan dipersidangan dalam perkara ini",
+      "line": 148,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 252,
+      "id": "p148"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan hal hal yang diuraikan tersebut maka unsur barangsiapa telah terpenuhi",
+      "line": 149,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 98,
+      "id": "p149"
+    },
+    {
+      "text": "ad 2 tentang unsur kedua mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 150,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 150,
+      "id": "p150"
+    },
+    {
+      "text": "menimbang bahwa arti mengambil menurut kamus besar bahasa indonesia adalah memegang sesuatu lalu dibawa diangkat digunakan disimpan dsb menurut r soesilo dalam bukunya kuhp serta komentarnya mengartikan mengambil sebagai sesuatu untuk dikuasai yang mana barang tersebut sebelumnya tidak berada dalam kekuasaannya dan dapat dikatakan selesai apabila barang sudah pindah tempat sedangkan yang dimaksud dengan sesuatu barang adalah segala sesuatu yang berwujud",
+      "line": 151,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 457,
+      "id": "p151"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan yang seluruhnya atau sebagian kepunyaan orang lain adalah bahwa barang tersebut adalah bukan milik terdakwa melainkan barang tersebut seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 152,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 216,
+      "id": "p152"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan melawan hak hukum adalah bertentangan dengan hukum atau peraturan perundang undangan yang berlaku",
+      "line": 153,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 134,
+      "id": "p153"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dalam hubungan dan persesuaian satu dengan yang lainnya dan dari keterangan terdakwa diperoleh fakta bahwa terdakwa bersama sama dengan anak hadi solehadin bin ajang sumpena dalam berkas perkara terpisah dan dian dpo telah mengambil barang barang berupa",
+      "line": 154,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 304,
+      "id": "p154"
+    },
+    {
+      "text": "1 satu pack djarum coklat 1 satu pack dji sam soe magnum filter 1 satu pack darum super 2 dua bungkus lucky strike 2 dua bungkus djarum super mld 2 dua bungkus dji sam soe super premium 2 dua bungkus la bold 2 dua bungkus malboro black 2 dua bungkus esse pop berry pop 1 satu dus kosong gudang garam internasional 1 satu dus kosong dji sam soe super premium 2 dua buah kunci r mitsubishi colt 1 satu lembar stnk asli mitsubishi nopol z 1423 db an susi sapitri kampung munjul kln rt 01 rw 12 desa mangkurakyat kecamatan cilawu kabupaten garut 1 satu buah helm warna merah muda merk ink 1 satu buah celengan plastik warna hijau 1 satu buah kotak plastik warna putih bertuliskan campina neapolitan 23 lembar voucher kartu 3 nominal 1 000 sebesar rp 23 000 dua puluh tiga ribu rupiah 1 satu buah ktp an oja 3 tiga lembar photo pelapor ukuran 4 x 6 4 empat lembar photo pelapor ukuran 3 x 4 1 satu buah jaket kulit warna hitam merk pawwaz 1 satu unit sepeda motor merk yamaha f tanpa identitas dan dokumen dan uang sejumlah rp 106 700 seratus enam ribu tujuh ratus rupiah",
+      "line": 155,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 1066,
+      "id": "p155"
+    },
+    {
+      "text": "menimbang bahwa semua barang barang yang telah diambil oleh terdakwa bersama sama dengan anak hadi solehadin bin ajang sumpena dalam berkas perkara terpisah dan dian dpo di dalam ruko saat itu adalah barang barang milik saksi oja binti wari alm dan bukan barang barang milik terdakwa maupun milik anak hadi solehadin bin ajang sumpena atau milik saudara dian dan saat terdakwa anak hadi solehadin bin ajang sumpena dan saudara dian mengambil barang barang tersebut tanpa seijin dari saksi oja binti wari alm dengan maksud serta tujuan untuk dimilikinya secara melawan hukum kemudian akan dijual dan uang hasil penjualannya akan dibagi bagi dengan anak hadi solehadin bin ajang sumpena dan saudara dian",
+      "line": 156,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 701,
+      "id": "p156"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan hal hal yang diuraikan tersebut maka unsur tersebut diatas telah terpenuhi",
+      "line": 157,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 102,
+      "id": "p157"
+    },
+    {
+      "text": "ad 3 tentang unsur ketiga dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya",
+      "line": 158,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 114,
+      "id": "p158"
+    },
+    {
+      "text": "menimbang bahwa dalam pasal 98 kuhp yang disebut waktu malam adalah waktu antara matahari tenggelam dan matahari terbit",
+      "line": 159,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 119,
+      "id": "p159"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap dipersidangan diperoleh fakta bahwa benar terdakwa bersama sama dengan anak hadi solehadin bin ajang sumpena dalam berkas perkara terpisah dan dian dpo telah masuk kedalam warung saksi oja binti wari alm tanpa ijin pada hari senin tanggal 05 juni 2017 sekitar pukul 04 00 wib dengan cara terdakwa dan anak hadi solehadin memanjat pagar besi dan naik ke lantai atas loteng warung yang merupakan bangunan rumah lalu anak hadi solehadin mencongkel daun jendela rumah yang terkunci menggunakan golok yang dibawanya dan setelah jendela dapat dibuka kemudian anak hadi solehadin masuk ke dalam rumah diikuti oleh terdakwa lalu terdakwabersama anak hadi solehadin turun dan masuk ke dalam warung lalu mengambil barang barang milik saksi oja binti wari alm",
+      "line": 160,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 797,
+      "id": "p160"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan hal hal yang diuraikan tersebut maka unsur tersebut diatas telah terpenuhi",
+      "line": 161,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 102,
+      "id": "p161"
+    },
+    {
+      "text": "ad 4 tentang unsur keempat perbuatan tersebut dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 162,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 94,
+      "id": "p162"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur ini adalah sedikitnya ada dua orang atau lebih yang mempunyai kesatuan maksud untuk mengambil barang",
+      "line": 163,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 143,
+      "id": "p163"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dalam hubungan dan persesuaian satu dengan yang lainnya dan dari keterangan terdakwa di dapat fakta bahwa pada hari senin tanggal 05 juni 2017 sekitar pukul 04 00 wib bertempat di kampung munjul kulon desa mangkurakyat kecamatan cilawu kabupaten garut terdakwa bersama sama dengan anak hadi solehadin bin ajang sumpena dan dian dpo dalam melakukan pencurian di rumah warung milik saksi oja binti wari alm awalnya telah dibagi peran dan tugas masing masing yang mana awalnya terdakwa dan anak hadi solehadin memanjat pagar besi rumah milik saksi oja binti wari alm dan naik ke lantai atas loteng warung kemudian anak hadi solehadin bertugas mencongkel daun jendela rumah atas yang terkunci dengan menggunakan golok yang dibawanya dan setelahnya terbuka anak hadi solehadin langsung masuk dan turun kebawah kedalam warung dan terdakwa bertugas mengawasi keadaan sekitar namun setelahnya jendela atas terbuka terdakwapun ikut masuk dan ikut mengambil barang barang yang berada didalam warung tersebut sedangkan saudara dian menunggu di kostan",
+      "line": 164,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 1090,
+      "id": "p164"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan hal tersebut terdakwa bersama sama dengan anak hadi solehadin bin ajang sumpena dan dian dpo dalam melakukan perbuatannya tersebut dilakukan secara bersama sama dan diantara mereka terdapat kerja sama yang aktif untuk melakukan tindak pidana",
+      "line": 165,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 269,
+      "id": "p165"
+    },
+    {
+      "text": "bahwa dengan demikian terdakwa anak hadi solehadin bin ajang sumpena dan dian dpo dapat dikategorikan sebagai orang yang bersama sama melakukan suatu tindak pidana",
+      "line": 166,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 163,
+      "id": "p166"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur tersebut diatas telah terpenuhi",
+      "line": 167,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 69,
+      "id": "p167"
+    },
+    {
+      "text": "ad 5 tentang unsur kelima dilakukan dengan cara membongkar memecah atau memanjat atau memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 168,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 147,
+      "id": "p168"
+    },
+    {
+      "text": "menimbang bahwa unsur ini bersifat alternatif atau pilihan artinya hakim dapat memilih salah satu unsur yang sesuai dengan fakta yang terjadi di persidangan sehingga apabila salah satu unsur telah terpenuhi maka unsur ini dianggap telah terpenuhi dan unsur yang lain tidak perlu dipertimbangkan lagi",
+      "line": 169,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 299,
+      "id": "p169"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dalam hubungan dan persesuaian satu dengan yang lainnya dan dari keterangan terdakwa diperoleh fakta bahwa benar terdakwa bersama sama dengan anak hadi solehadin bin ajang sumpena dan dian dpo saat melakukan pencurian tersebut dengan cara terdakwa dan anak hadi solehadin memanjat pagar besi rumah milik saksi oja binti wari alm dan naik ke lantai atas loteng warung kemudian anak hadi solehadin bertugas mencongkel daun jendela rumah atas yang terkunci dengan menggunakan golok yang dibawanya dan setelahnya terbuka anak hadi solehadin langsung masuk dan turun kebawah kedalam warung dan setelah itu terdakwapun ikut masuk dan ikut mengambil barang barang yang berada didalam warung tersebut dan setelah berhasil mengambil barang barang milik saksi oja binti wari alm terdakwa dan anak hadi solehadin langsung kembali ke kos kosannya yang mana sudah ada saudara dian disana",
+      "line": 170,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 925,
+      "id": "p170"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur dengan cara membongkar atau memanjat tersebut diatas telah terpenuhi",
+      "line": 171,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 106,
+      "id": "p171"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum tersebut diatas majelis hakim selanjutnya akan mempertimbangkan apakah perbuatan terdakwa tersebut telah memenuhi unsur unsur dakwaan penuntut umum yang didakwakan kepadanya",
+      "line": 135,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 219,
+      "id": "c135"
+    },
+    {
+      "text": "menimbang bahwa terdakwa diajukan dipersidangan dan telah didakwa oleh penuntut umum dengan dakwaan yang disusun secara",
+      "line": 137,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 119,
+      "id": "c137"
+    },
+    {
+      "text": "menimbang bahwa benar diajukan dipersidangan dan telah didakwa oleh penuntut umum dengan dakwaan yang disusun secara tunggal yaitu diatur dan diancam pidana dalam pasal 363 ayat 1 ke 3 ke 4 ke 5 kuhp yang mengandung unsur unsur sebagai berikut",
+      "line": 138,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 243,
+      "id": "c138"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 139,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c139"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 140,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "c140"
+    },
+    {
+      "text": "3 dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya",
+      "line": 141,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 90,
+      "id": "c141"
+    },
+    {
+      "text": "4 perbuatan tersebut dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 142,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 69,
+      "id": "c142"
+    },
+    {
+      "text": "5 dilakukan dengan cara membongkar memecah atau memanjat atau memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 143,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 123,
+      "id": "c143"
+    },
+    {
+      "text": "menimbang bahwa majelis hakim akan mengkaji apakah perbuatan yang didakwakan kepada terdakwa telah memenuhi unsur unsur tersebut diatas ataukah tidak untuk itu majelis hakim akan mempertimbangkan sebagai berikut",
+      "line": 144,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 211,
+      "id": "c144"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-3, ke-4, dan ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 135,
+        "start_column": 0,
+        "end_line": 171,
+        "end_column": 106
+      },
+      "passage_ids": [
+        "p136",
+        "p145",
+        "p146",
+        "p147",
+        "p148",
+        "p149",
+        "p150",
+        "p151",
+        "p152",
+        "p153",
+        "p154",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171"
+      ],
+      "context_ids": [
+        "c135",
+        "c137",
+        "c138",
+        "c139",
+        "c140",
+        "c141",
+        "c142",
+        "c143",
+        "c144"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 tentang unsur kesatu barang siapa",
+          "source_span": {
+            "start_line": 145,
+            "start_column": 0,
+            "end_line": 149,
+            "end_column": 98
+          },
+          "passage_ids": [
+            "p145",
+            "p146",
+            "p147",
+            "p148",
+            "p149"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 tentang unsur kedua mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 150,
+            "start_column": 0,
+            "end_line": 157,
+            "end_column": 102
+          },
+          "passage_ids": [
+            "p150",
+            "p151",
+            "p152",
+            "p153",
+            "p154",
+            "p155",
+            "p156",
+            "p157"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 tentang unsur ketiga dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya",
+          "source_span": {
+            "start_line": 158,
+            "start_column": 0,
+            "end_line": 161,
+            "end_column": 102
+          },
+          "passage_ids": [
+            "p158",
+            "p159",
+            "p160",
+            "p161"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 tentang unsur keempat perbuatan tersebut dilakukan oleh dua orang bersama sama atau lebih",
+          "source_span": {
+            "start_line": 162,
+            "start_column": 0,
+            "end_line": 167,
+            "end_column": 69
+          },
+          "passage_ids": [
+            "p162",
+            "p163",
+            "p164",
+            "p165",
+            "p166",
+            "p167"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 tentang unsur kelima dilakukan dengan cara membongkar memecah atau memanjat atau memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 168,
+            "start_column": 0,
+            "end_line": 171,
+            "end_column": 106
+          },
+          "passage_ids": [
+            "p168",
+            "p169",
+            "p170",
+            "p171"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 135,
+    "end_line": 171,
+    "source_span": {
+      "start_line": 135,
+      "start_column": 0,
+      "end_line": 171,
+      "end_column": 106
+    },
+    "notes": [
+      "Dakwaan tunggal introduction repeats and is malformed across lines 137-138; source wording is retained."
+    ]
+  }
+}

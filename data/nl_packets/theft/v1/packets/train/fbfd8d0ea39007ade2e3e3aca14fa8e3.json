@@ -1,0 +1,331 @@
+{
+  "packet_id": "fbfd8d0ea39007ade2e3e3aca14fa8e3",
+  "case_id": "fbfd8d0ea39007ade2e3e3aca14fa8e3",
+  "case_label": "fbfd8d0ea39007ade2e3e3aca14fa8e3.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/fbfd8d0ea39007ade2e3e3aca14fa8e3.xml",
+    "sha256": "9436f6dce2c96505cffd57a764b9a4720481a59e5d7a7617b4ad7472248c7225",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 162,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p162"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barang siapa dalam rumusan delik pasal tersebut diatas adalah subyek hukum yang dapat diajukan ke untuk diperiksa di hadapan persidangan dan secara hukum mampu bertanggung jawab dan atau dapat dipertanggung jawabkan atas perbuatan sebagaimana yang didakwakan kepadanya apabila dakwaan tersebut dinyatakan terbukti",
+      "line": 163,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 343,
+      "id": "p163"
+    },
+    {
+      "text": "menimbang bahwa subjek hukum perkara ini jelas menunjuk kepada terdakwa bambang hermawan bin prasojo yang dihadapkan di persidangan dimana tidak adanya terjadi error in persona dalam pemeriksaan atas perkara ini dan terdakwa tersebut telah memenuhi syarat sebagai subjek hukum yang dapat diperiksa di hadapan persidangan",
+      "line": 164,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 320,
+      "id": "p164"
+    },
+    {
+      "text": "menimbang bahwa mengenai terbukti atau tidaknya terdakwa melakukan delik dan dapat atau tidaknya terdakwa dipersalahkan dalam melakukan perbuatan pidana tidaklah terlepas dari fakta fakta hukum yang akan dibuktikan dan ada atau tidaknya alasan penghapus pidana dalam pembuktian unsur pasal yang didakwakan",
+      "line": 165,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 305,
+      "id": "p165"
+    },
+    {
+      "text": "menimbang bahwa terhadap pertimbangan tersebut maka unsur ini telah terpenuhi",
+      "line": 166,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "p166"
+    },
+    {
+      "text": "ad 2 dengan sengaja memakai surat palsu atau yang dipalsukan seolah olah sejati",
+      "line": 167,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 79,
+      "id": "p167"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan sengaja orang yang melakukan suatu perbuatan menghendaki perbuatan itu dan disamping itu mengetahui atau menyadari tentang apa yang dilakukan",
+      "line": 168,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 178,
+      "id": "p168"
+    },
+    {
+      "text": "bahwa membuat surat palsu ini dapat berupa",
+      "line": 169,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 42,
+      "id": "p169"
+    },
+    {
+      "text": "membuat sebuah surat yang seolah olah surat itu berasal dari orang lain selain si pembuat surat pemalsuan materiil palsunya surat atau tidak benarnya surat terletak pada asalnya atau si pembuat surat",
+      "line": 170,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "p170"
+    },
+    {
+      "text": "di samping isinya dan asalnya surat yang tidak benar dari membuat surat palsu dapat juga tanda tangannya yang tidak benar",
+      "line": 171,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 121,
+      "id": "p171"
+    },
+    {
+      "text": "hal ini dapat terjadi dalam hal misalnya a membuat dengan meniru tanda tangan seseorang yang tidak ada orangnya seperti orang yang telah meninggal dunia atau secara fiktif dikarang karang b membuat dengan meniru tanda tangan orang lain baik dengan persetujuannya atau tidak menimbang bahwa berdasarkan fakta yang terungkap dipersidangan telah jelas bahwa benar pada hari kamis tanggal 18 oktober 2013 sekira jam 10 00 wib di bank danamon simpan pinjam unit mranggen berdasarkan keterangan saksi imam mochtar saksi bintang rahmad dan saksi taufiq ahmad yang memberikan keterangan dibawah sumpah bahwa terdakwa datang ke kantor bank danamon simpan pinjam unit mranggen dengan membawa buku tabungan dan ktp milik saksi imam mochtari didepan saksi bintang dan saksi taufiq teller bank danamon terdakwa mnegaku seolah olah terdakwa adalah saksi imam mochtari pemilik asli buku tabungan dengan no rek 003558116160 selanjutnya terdakwa langsung meminta teller untuk membantu terdakwa melakukan penarikan tunai sejumlah rp 25 000 000 selanjutnya terdakwa foto terdakwa",
+      "line": 172,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 1060,
+      "id": "p172"
+    },
+    {
+      "text": "bahwa karena untuk melakukan penarikan tunai lewat teller harus menunjukan ktp asli dan copy ktp maka terdakwa menunjukan ktp milik saksi imam dimana dalam ktp tersebut terpasang juga membubuhkan tanda tangan yang seolah olah itu tanda tangan saksi imam",
+      "line": 173,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 253,
+      "id": "p173"
+    },
+    {
+      "text": "menimbang bahwa kemudian teller meyiapkan slip penarikan dan terdakwa kembali membubuhkan tanda tangan imam mochtari di slip penarikan tanda tangan tersebut terdakwa buat sedemikian rupa sehingga mirip tanda tangan saksi imam setelah selesai proses penarikan tunai di teller lalu teller menyerahkan uang rp 25 000 000 lalu terdakwa pergi meninggalkan bank danamon",
+      "line": 174,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 363,
+      "id": "p174"
+    },
+    {
+      "text": "danamon dan meminta untuk ddilakukan pemblokiran atas rekening milik bapak imam",
+      "line": 175,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 79,
+      "id": "p175"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian tersebut majelis hakim berpendapat unsur ini telah terpenuhi",
+      "line": 176,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "p176"
+    },
+    {
+      "text": "ad 3 yang menimbulkan kerugian bagi orang lain",
+      "line": 177,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 46,
+      "id": "p177"
+    },
+    {
+      "text": "menimbang bahwa pertimbangan pertimbangan unsur sebelumnya merupakan satu kesatuan yang tidak terpisahkan dari pertimbangan unsur ini sehingga rangkaian dari pertimbangan pertimbangan tersebut merupakan rangkaian yang telah turut dipertimbangkan dalam uraian pertimbangan unsur ini",
+      "line": 178,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 281,
+      "id": "p178"
+    },
+    {
+      "text": "menimbang bahwa uang sebesar rp 25 000 000 hasil dari perbuatan terdakwa sebagaimana terurai diatas telah habis karena terdakwa gunakan untuk bersenang senang di bandungan kab semarang",
+      "line": 179,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 184,
+      "id": "p179"
+    },
+    {
+      "text": "menimbang bahwa akibat dari perbuatan terdakwa sebagaimana yang telah terurai dalam pembuktian unsur sebelumnya saksi imam mochtari menderita kerugian kurang lebih _unk_ 000 000 sedangkan pihak bank danamon juga dirugikan secara immateriil karena hal tersebut menyangkut nama besar bank danamon yang sudah dipercaya oleh masyarakat",
+      "line": 180,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 331,
+      "id": "p180"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian tersebut maka majelis hakim berpendapat unsur ini terpenuhi",
+      "line": 181,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 94,
+      "id": "p181"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang selanjutnya akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 157,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 178,
+      "id": "c157"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan yang berbentuk alternatif sehingga majelis hakim dengan memperhatikan fakta fakta hukum tersebut diatas memilih langsung dakwaan alternatif ke tiga sebagaimana diatur dalam pasal 263 ayat 2 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 158,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 310,
+      "id": "c158"
+    },
+    {
+      "text": "2 dengan sengaja memakai surat palsu atau yang dipalsukan seolah olah sejati",
+      "line": 159,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 76,
+      "id": "c159"
+    },
+    {
+      "text": "3 yang menimbulkan kerugian bagi orang lain",
+      "line": 160,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 43,
+      "id": "c160"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 161,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c161"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 263 ayat 2 kuhp"
+      ],
+      "charge": "dakwaan alternatif ketiga",
+      "source_span": {
+        "start_line": 157,
+        "start_column": 0,
+        "end_line": 181,
+        "end_column": 94
+      },
+      "passage_ids": [
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181"
+      ],
+      "context_ids": [
+        "c157",
+        "c158",
+        "c159",
+        "c160",
+        "c161"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 barang siapa",
+          "source_span": {
+            "start_line": 162,
+            "start_column": 0,
+            "end_line": 166,
+            "end_column": 77
+          },
+          "passage_ids": [
+            "p162",
+            "p163",
+            "p164",
+            "p165",
+            "p166"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 dengan sengaja memakai surat palsu atau yang dipalsukan seolah olah sejati",
+          "source_span": {
+            "start_line": 167,
+            "start_column": 0,
+            "end_line": 176,
+            "end_column": 95
+          },
+          "passage_ids": [
+            "p167",
+            "p168",
+            "p169",
+            "p170",
+            "p171",
+            "p172",
+            "p173",
+            "p174",
+            "p175",
+            "p176"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 yang menimbulkan kerugian bagi orang lain",
+          "source_span": {
+            "start_line": 177,
+            "start_column": 0,
+            "end_line": 181,
+            "end_column": 94
+          },
+          "passage_ids": [
+            "p177",
+            "p178",
+            "p179",
+            "p180",
+            "p181"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 157,
+    "end_line": 181,
+    "source_span": {
+      "start_line": 157,
+      "start_column": 0,
+      "end_line": 181,
+      "end_column": 94
+    },
+    "notes": [
+      "Putusan memilih dakwaan alternatif ketiga; dakwaan kesatu dan kedua tidak dipertimbangkan setelah dakwaan ketiga terbukti."
+    ]
+  }
+}

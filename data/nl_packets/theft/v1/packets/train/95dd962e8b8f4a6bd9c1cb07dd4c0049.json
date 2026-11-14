@@ -1,0 +1,266 @@
+{
+  "packet_id": "95dd962e8b8f4a6bd9c1cb07dd4c0049",
+  "case_id": "95dd962e8b8f4a6bd9c1cb07dd4c0049",
+  "case_label": "95dd962e8b8f4a6bd9c1cb07dd4c0049.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/95dd962e8b8f4a6bd9c1cb07dd4c0049.xml",
+    "sha256": "705ea0b652682457e43df97301d91b0fc71403381da67f5b9f9aa9d02059f9d8",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "unsur barang siapa",
+      "line": 121,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 18,
+      "id": "p121"
+    },
+    {
+      "text": "bahwa yang diajukan kedalam persidangan adalah terdakwa mujahidin aliasterdakwa adalah seorang yang mampu bertanggung jawab sehingga apabila perbuatannya telah memenuhi semua unsur tindak pidana maka terhadap perbuatannya haruslah dipertanggungjawabkan secara hukum",
+      "line": 122,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 265,
+      "id": "p122"
+    },
+    {
+      "text": "demikian juga fakta hukum yang terungkap dipersidangan berdasarkan alat bukti berupa keterangan saksi saksi dan terdakwa yang menerangkan bahwa dialah terdakwa yang melakukan perbuatannya dan apabila hal ini dihubungkan dengan keterangan terdakwa sendiri dipersidangan yang membenarkan identitas dirinya dalam surat dakwaan sehingga hal ini tidak terjadi error in persona dengan demikian unsur ini terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 124,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 446,
+      "id": "p124_1"
+    },
+    {
+      "text": "unsur mengambil sesuatu barang",
+      "line": 124,
+      "section": "riwayat_dakwaan",
+      "column_start": 447,
+      "column_end": 477,
+      "id": "p124_2"
+    },
+    {
+      "text": "bahwa fakta yang terungkap dipersidangan berdasarkan alat bukti berupa keterangan saksi saksi dan keterangan terdakwa yang pada pokoknya menerangkan bahwa terdakwa telah mengambil sesuatu barang berupa 1 satu unit sepeda motor suzuki satria fu warna hitam dengan no pol e 2258 tr tahun 2012 warna hitam milik saksi ucup supriyanto pada hari minggu tanggal 04 oktober 2015 sekitar jam 19 00 wib bertempat di jalan raya arah indramayu menuju karangampel tepatnya di desa juntinyuat blok buyut kunir kecamatan juntinyuat kabupaten indramayu tanpa ijin dan sepengetahuan pemiliknya",
+      "line": 125,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 577,
+      "id": "p125"
+    },
+    {
+      "text": "bahwa yang dimaksud sesuatu barang dalam unsur ini adalah barang yang mempunyai nilai jual berharga atau setidak tidaknya bernilai lebih dari rp 250 dua ratus lima puluh rupiah dan 1 satu unit sepeda motor suzuki satria fu warna hitam dengan no pol e 2258 tr tahun 2012 warna hitam milik saksi terdakwa merupakan barang yang ucup supriyanto yang diambil mempunyai nilai jual sehingga dengan perbuatan terdakwa saksi ucup supriyanto mengalami kerugian materil dengan demikian unsur ini telah terbukti secara sah dan menyakinkan menurut hukum",
+      "line": 126,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 540,
+      "id": "p126"
+    },
+    {
+      "text": "unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 127,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 56,
+      "id": "p127"
+    },
+    {
+      "text": "bahwa fakta yang terungkap dipersidangan berdasarkan alat bukti berupa keterangan saksi saksi yang dibawah sumpah dimana keterangan saksi saksi dibenarkan terdakwa dan juga keterangan terdakwa sendiri di persidangan yang menerangkan bahwa 1 satu unit sepeda motor suzuki satria fu warna hitam seijin sepengetahuan dari pemiliknya adalah saksi ucup supriyanto bukan milik terdakwa dengan demikian unsur ini telah terbukti secara sah dan menyakinkan menurut hukum",
+      "line": 128,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 461,
+      "id": "p128"
+    },
+    {
+      "text": "unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 129,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "p129"
+    },
+    {
+      "text": "bahwa fakta yang terungkap dipersidangan terdakwa mengambil 1 satu unit sepeda motor suzuki satria fu warna hitam dengan no pol e 2258 tr tahun 2012 warna hitam milik saksi ucup supriyanto pada hari minggu tanggal 04 oktober 2015 sekitar jam 19 00 wib bertempat di jalan raya arah indramayu menuju karangampel tepatnya di desa juntinyuat blok buyut kunir kecamatan juntinyuat kabupaten indramayu tersebut tanpa seijin sepengetahuan dari pemiliknya dan dengan maksud untuk dimiliki dijual dan mendapatkan uang untuk kebutuhan terdakwa dan terdakwa tahu bahwa perbuatan tersebut adalah melanggar dan tidak dibenarkan menurut hukum dengan demikian unsur ini telah terbukti secara sah dan menyakinkan menurut hukum",
+      "line": 130,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 710,
+      "id": "p130"
+    },
+    {
+      "text": "unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhaadap orang dengan maksud untuk mempersiapkan atau tertangkap dalam pencurian atau hal tangan mempermudah memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 131,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 295,
+      "id": "p131"
+    },
+    {
+      "text": "bahwa fakta yang terungkap dipersidangan yaitu terdakwa melakukan perbuatan tersebut dengan cara awalnya pada hari minggu tanggal 04 oktober 2015 sekira pukul 18 30 wib terdakwa bersama sdr dobil berangkat menuju wilayah desa srengseng blok sekar membe kecamatan krangkeng kabupaten indramayu dengan mengendarai sepeda motor honda cb dan setelah keduanya tiba ditempat yang dimaksud lalu keduanya bertemu dengan sdr suridi dan sdr baok yang mengedarai sepeda motor yamaha vixion dan saat itu masing masing membawa senjata tajam jenis golok kemudian terdakwa bersama sdr dobil sdr suridi serta sdr baok berkumpul lalu merencanakan untuk mengambil sepeda motor milik orang alin di jalan raya dan selanjutnya terdakwa bersama sama sdr dobil sdr suridi serta sdr baok berangkat dengan mengendarai sepeda motor untuk mencari sasaran dimana sdr dobil mengemudikan sepeda mengemudikan sepeda motor yamaha vixion sambil membawa golok dengan membonceng sdr baok yang juga membawa senjata tajam jenis golok kemudian menuju arah desa lombang kecamatan juntinyuat kabupaten indramayu",
+      "line": 132,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 1071,
+      "id": "p132"
+    },
+    {
+      "text": "bahwa selanjutnya sekira pukul 19 00 wib terdakwa bersama sdr dobil sdr suridi serta sdr baok tiba ditempat yang dimaksud dan berhenti di sebuah spbu yang berada di wilayah tersebut setelah tidak menemukan sasaran sepeda motor lalu terdakwa bersama sdr dobil sdr suridi serta sdr baok kembali memutar arah menuju jalan raya desa juntinyuat kecamatan juntinyuat kabupaten indramayu dan pada saat melintas di jalan raya desa juntinyuat blok buyut kunir kecamatan juntinyuat kabupaten indramayu terdakwa bersama sdr dobil sdr suridi serta sdr baok melihat saksi ucup supriyanto yang sedang mengendarai 1 satu unit sepeda motor suzuki satria warna hitam nopol e 2258 tr tahun 2012 noka _unk_ nosin _unk_ melihat hal tersebut lalu sdr dobil menambah kecepatan sepeda motor yang dikemudikannya dan mengejar sepeda motor yang dikemudikan saksi ucup supriyanto yang di susul oleh sdr suradi bersama sdr baok dan setelah sepeda motor yang dikemudikan saksi ucup supriyanto berhasil dikejar lalu sdr dobil memepetkan sepeda motor yang dikemudikannya ke sepeda motor yang dikendarai saksi ucup supriyanto dari sebelah kanan sedangkan sdr suradi memepetkan sepeda motor yang dikemudikannya dari arah belakang lalu sdr dobil mengulurkan tangan kirinya kearah kunci kontak sepeda motor yang dikemudikan saksi ucup supriyanto kemudian sdr dobil memegang kunci kontak tersebut lalu dik letakkan menjadi posisi off lalu sdr dobil mencabut kunci kontak tersebut sambil menyuruh saksi ucup supriyanto untuk berhenti dengan perkataan berhenti berhenti kemudian sdr suridi bersama sdr baok yang berhasil mengejar sepeda motor saksi ucup supriyanto langsung turun dari sepeda motor yang ditumpanginya kemudian mengancam saksi ucup supriyanto sambil mengacung acungkan golok yang dibawanya kearah saksi ucup supriyanto melihat hal tersebut saksi ucup supriyanto menjadi ketakutan kemudian menjatuhkan sepeda motornya ke sebelah kanan lalu saksi ucup supriyanto lari dari tempat tersebut menuju kantor dengan demikian unsur ini telah terbukti secara sah dan menyakinkan menurut hukum",
+      "line": 133,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 2059,
+      "id": "p133"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa dari fakta fakta yang terungkap dipersidangan tersebut majelis hakim akan meneliti apakah terdakwa tersebut telah terbukti secara sah dan meyakinkan melakukan perbuatan sebagaimana didakwakan oleh penuntut umum",
+      "line": 118,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 226,
+      "id": "c118"
+    },
+    {
+      "text": "menimbang bahwa terdakwa oleh penuntut umum telah didakwa melakukan perbuatan sebagaimana diatur dan diancam dalam pasal 365 ayat 2 ke 1 dan ke 2 kuhp idana",
+      "line": 119,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 156,
+      "id": "c119"
+    },
+    {
+      "text": "menimbang bahwa pasal 365 ayat 2 ke 1 dan ke 2 kuhp idana mengandung unsur unsur sebagai berikut",
+      "line": 120,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 96,
+      "id": "c120"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat 2 ke 1 dan ke 2 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 119,
+        "start_column": 0,
+        "end_line": 133,
+        "end_column": 2059
+      },
+      "passage_ids": [
+        "p121",
+        "p122",
+        "p124_1",
+        "p124_2",
+        "p125",
+        "p126",
+        "p127",
+        "p128",
+        "p129",
+        "p130",
+        "p131",
+        "p132",
+        "p133"
+      ],
+      "context_ids": [
+        "c119",
+        "c120"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "unsur barang siapa",
+          "source_span": {
+            "start_line": 121,
+            "start_column": 0,
+            "end_line": 124,
+            "end_column": 447
+          },
+          "passage_ids": [
+            "p121",
+            "p122",
+            "p124_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "unsur mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 124,
+            "start_column": 447,
+            "end_line": 126,
+            "end_column": 540
+          },
+          "passage_ids": [
+            "p124_2",
+            "p125",
+            "p126"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 127,
+            "start_column": 0,
+            "end_line": 128,
+            "end_column": 461
+          },
+          "passage_ids": [
+            "p127",
+            "p128"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 129,
+            "start_column": 0,
+            "end_line": 130,
+            "end_column": 710
+          },
+          "passage_ids": [
+            "p129",
+            "p130"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang ...",
+          "source_span": {
+            "start_line": 131,
+            "start_column": 0,
+            "end_line": 133,
+            "end_column": 2059
+          },
+          "passage_ids": [
+            "p131",
+            "p132",
+            "p133"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 118,
+    "end_line": 133,
+    "source_span": {
+      "start_line": 118,
+      "start_column": 0,
+      "end_line": 133,
+      "end_column": 2059
+    },
+    "notes": [
+      "Malformed and joined wording within the selected reasoning is preserved as written."
+    ]
+  }
+}

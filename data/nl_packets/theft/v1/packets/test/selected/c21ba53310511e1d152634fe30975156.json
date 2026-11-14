@@ -1,0 +1,232 @@
+{
+  "packet_id": "c21ba53310511e1d152634fe30975156",
+  "case_id": "c21ba53310511e1d152634fe30975156",
+  "case_label": "c21ba53310511e1d152634fe30975156.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/c21ba53310511e1d152634fe30975156.xml",
+    "sha256": "767970c01a45c5a5d7237667cc67654b69ca1c085c70045441828e3c5af90070",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 94,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p94"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barang siapa dalam unsur ini adalah subyek hukum yang didakwa melakukan tindak pidana dan pada dirinya mempunyai kemampuan bertanggung jawab secara hukum pidana",
+      "line": 95,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 190,
+      "id": "p95"
+    },
+    {
+      "text": "menimbang bahwa penuntut umum dipersidangan telah menghadirkan terdakwa gojali bin ijar yang dipersidangan identitas lengkapnya sesuai dengan surat dakwaan penuntut umum sehingga dalam perkara in casu tidak terdapat error in persona",
+      "line": 96,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 232,
+      "id": "p96"
+    },
+    {
+      "text": "menimbang bahwa selain itu selama persidangan terdakwa dalam keadaan sehat jasmani dan rohani dan tidak ditemukan pula sesuatu alasan pemaaf atau alasan pembenar yang dapat menghapus pertanggungjawaban hukum terhadap terdakwa dengan demikian terdakwa adalah orang yang mampu bertanggungjawab menurut hukum",
+      "line": 97,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 305,
+      "id": "p97"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ke 1 telah terpenuhi",
+      "line": 98,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "p98"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang yang sebagian atau seluruhnya milik orang lain",
+      "line": 99,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "p99"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan diketahui bahwa pada hari rabu tanggal 26 november 2014 sekira pukul 12 00 wib di kp kertajadi desa kertajadi kecamatan cidaun kecamatan cianjur terdakwa telah mengambil sepeda motor 1 satu unit sepeda motor honda supra t warna hitam tahun 2005 tanpa plat motor dengan nomer mesin _unk_ no ka _unk_ milik saksi ajan yang disimpan di sebuah rumah kosong ketika saksi sahrul sedang bersekolah di smpn 1 cidaun yang dilakukan dengan cara dinyalakan dengan cara diselah lalu langsung terdakwa membawa kabur sepeda motor tersebut berikut 1 satu unit handphone merk croos warna hitam yang di simpan saksi sahrul di bagasi motor dan membawanya ke rumahnya tanpa sepengetahuan pemiliknya yaitu saksi ajan bin udin",
+      "line": 100,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 774,
+      "id": "p100"
+    },
+    {
+      "text": "menimbang bahwa pada hari kamis tanggal 4 desember 2014 ketika pulang sekolah saksi sahrul melihat ada sepeda motor honda supra t milik saksi ajan orang tua yang hilang yang saksi sahrul kenali dari beberapa bagian sepeda motor yang masih ada lalu saksi sahrul memberitahukan kepada saksi ajan selanjutnya saksi ajan bersama saksi sahrul kembali ke bengkel tersebut sambil membawa stnk ternyata nomor mesinnya sudah rusak dan setelah diperiksa nomor rangkanya sesuai dengan no rangka supra t milik saksi ajan yang hilang lalu saksi ajan melaporkan ke pihak kepolisian",
+      "line": 101,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 567,
+      "id": "p101"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ke 2 telah terpenuhi",
+      "line": 102,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "p102"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum depan dan knalpot milik terdakwa supaya tidak mudah dikenali kemudian nomor mesinnya terdakwa rusak dengan cara dirampas dengan menggunakan mata gerindra yang terdakwa ambil dari bengkel tempat terdakwa bekerja dan akibat perbuatan terdakwa saksi ajan bin udin mengalami kerugian sebesar rp 5 100 000 lima juta seratus ribu rupiah",
+      "line": 103,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 391,
+      "id": "p103"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ke 3 telah terpenuhi",
+      "line": 104,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "p104"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa terdakwa di dakwa oleh jaksa penuntut umum dengan dakwaan tunggal yaitu melanggar ketentuan pasal 362 kuhp yang unsur unsurnya sebagai berikut",
+      "line": 90,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 158,
+      "id": "c90"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 91,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c91"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang sebagian atau seluruhnya milik orang lain",
+      "line": 92,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 73,
+      "id": "c92"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 93,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c93"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 362 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 90,
+        "start_column": 0,
+        "end_line": 104,
+        "end_column": 58
+      },
+      "passage_ids": [
+        "p94",
+        "p95",
+        "p96",
+        "p97",
+        "p98",
+        "p99",
+        "p100",
+        "p101",
+        "p102",
+        "p103",
+        "p104"
+      ],
+      "context_ids": [
+        "c90",
+        "c91",
+        "c92",
+        "c93"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 94,
+            "start_column": 0,
+            "end_line": 98,
+            "end_column": 58
+          },
+          "passage_ids": [
+            "p94",
+            "p95",
+            "p96",
+            "p97",
+            "p98"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu barang yang sebagian atau seluruhnya milik orang lain",
+          "source_span": {
+            "start_line": 99,
+            "start_column": 0,
+            "end_line": 102,
+            "end_column": 58
+          },
+          "passage_ids": [
+            "p99",
+            "p100",
+            "p101",
+            "p102"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 103,
+            "start_column": 0,
+            "end_line": 104,
+            "end_column": 58
+          },
+          "passage_ids": [
+            "p103",
+            "p104"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 90,
+    "end_line": 104,
+    "source_span": {
+      "start_line": 90,
+      "start_column": 0,
+      "end_line": 104,
+      "end_column": 58
+    },
+    "notes": [
+      "Source line 103 starts mid-sentence with the words depan dan knalpot; the selection preserves this wording and the Ad 3 application as recorded."
+    ]
+  }
+}

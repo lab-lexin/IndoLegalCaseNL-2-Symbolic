@@ -1,0 +1,411 @@
+{
+  "packet_id": "4ee5122a64272c5eb4f8044a2d4e8991",
+  "case_id": "4ee5122a64272c5eb4f8044a2d4e8991",
+  "case_label": "4ee5122a64272c5eb4f8044a2d4e8991.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/4ee5122a64272c5eb4f8044a2d4e8991.xml",
+    "sha256": "84c6cf74c7f11fea95bc1b1dc5f786feb24d8444d9f6105483b10d59ff72c2b4",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 134,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p134"
+    },
+    {
+      "text": "menimbang bahwa tentang unsur ke 1 barang siapa di persidangan telah dihadapkan seorang bernama imron als ilon als enyeng bin alm rubai yang setelah melalui pemeriksaan pendahuluan dan pra penuntutan selanjutnya dihadapkan sebagai terdakwa dalam perkara ini dan ternyata setelah diteliti identitasnya sesuai dengan identitas terdakwa sebagaimana tertuang dalam dakwaan",
+      "line": 135,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 368,
+      "id": "p135"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian menurut majelis unsur barang siapa telah terpenuhi",
+      "line": 136,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "p136"
+    },
+    {
+      "text": "ad 2 mengambil sesuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain",
+      "line": 137,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 90,
+      "id": "p137"
+    },
+    {
+      "text": "menimbang bahwa mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain adalah untuk dikuasai dan pengambilan itu sudah dapat dikatakan selesai apabila barang tersebut sudah pindah tempat",
+      "line": 138,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 207,
+      "id": "p138"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap dipersidangan telah nyata pada hari rabu tanggal 3 agustus 2016 sekitar jam 20 00 wib di halaman rumah di kedung krisik utara rt 03 rw 05 kel argasunya kec harjamukti kota cirebon terdakwa telah mengambil 1 satu unit sepeda motor honda gls 200 sport tiger 2000 warna biru no pol e 5780 vo tahun 1994 milik kakak saksi jaelani bin alm jamhari",
+      "line": 139,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 390,
+      "id": "p139"
+    },
+    {
+      "text": "menimbang bahwa perbuatan tersebut terdakwa lakukan bersama teman terdakwa yang bernama paijun alias emplo alias tople",
+      "line": 140,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 118,
+      "id": "p140"
+    },
+    {
+      "text": "menimbang bahwa cara terdakwa mengambil sepeda motor tersebut adalah awalnya terdakwa naik motor bersama teman terdakwa paijun als emplo als tople dari krangkeng indramayu menuju kota cirebon dengan tujuan hendak mengambil motor kunci letter t pun sudah terdakwa persiapkan setibanya di kp kedung krisik utara kel argasunya kec harjamukti kota cirebon terdakwa melihat sepeda motor diparkir di halaman rumah tanpa pagar lalu terdakwa turun dari motor dan mendekati sepeda motor honda tiger tersebut sedangkan paijun als emplo als tople tetap berada diatas sepeda motor sambil mengawasi keadaan kemudian terdakwa merusak kunci kontak dengan memasukkan kunci leter t ke lubang kunci kontak kemudian sepeda motor dibawa keluar halaman setelah agak jauh motor dihidupkan dengan cara dislah lalu motor langsung terdakwa bawa pergi",
+      "line": 141,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 825,
+      "id": "p141"
+    },
+    {
+      "text": "menimbang bahwa terdakwa tidak izin terlebih dahulu kepada pemiliknya dan langsung membawa pergi sepeda motor tersebut",
+      "line": 142,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 118,
+      "id": "p142"
+    },
+    {
+      "text": "menimbang bahwa 1 satu unit sepeda motor honda gls 200 sport tiger 2000 warna biru no pol e 5780 vo tahun 1994 milik kakak saksi jaelani seluruhnya adalah milik kakak saksi jaelani bin alm jamhari dan bukan milik terdakwa terdakwa tidak ada izin dalam melakukan perbuatannya sehingga unsur sesuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain terpenuhi",
+      "line": 143,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 375,
+      "id": "p143"
+    },
+    {
+      "text": "ad 3 dengan maksud akan memiliki barang itu dengan melawan hak",
+      "line": 144,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 62,
+      "id": "p144"
+    },
+    {
+      "text": "menimbang bahwa hoge raad dalam arrestnya mengatakan bahwa menguasai benda secara melawan hukum zich toeetgenen berati penguasaan secara sepihak oleh pemegang sebuah benda seolah olah ia adalah pemiliknya bertentangan dengan hak yang membuat benda tersebut berada padanya",
+      "line": 145,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 271,
+      "id": "p145"
+    },
+    {
+      "text": "menimbang bahwa hal itu berarti karena pelaku bukan merupakan pemilik dari benda yang diambilnya dari orang lain dengan sendirinya ia tidakberhak untuk melakukan perbuatan perbuatan tertentu yang berkenaan dengan benda tersebut seolah olah ia adalah pemiliknya",
+      "line": 146,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 260,
+      "id": "p146"
+    },
+    {
+      "text": "menimbang bahwa oleh karena terdakwa bukanlah pemilik dari 1 satu unit sepeda motor honda gls 200 sport tiger 2000 warna biru no pol e 5780 vo tahun 1994 tersebut dengan sendirinya terdakwa tidak berhak mengambilnya dan membawanya seolah olah adalah pemiliknya apalagi perbuatan tersebut terdakwa lakukan tanpa seizin saksi jaelani bin alm jamhari dengan demikian unsur ini telah terpenuhi",
+      "line": 147,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 389,
+      "id": "p147"
+    },
+    {
+      "text": "ad 4 dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 148,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 53,
+      "id": "p148"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan dua orang bersama sama atau lebih dalam pasal ini menunjukkan adanya semacam kerjasama samen werking dimana kerjasama tersebut tidak perlu telah diperjanjikan sebelum para pelaku melakukan tindak pidana ini melainkan cukup jika mereka pada waktu melakukan tindak pidana ini mereka menyadari bahwa mereka telah bekerja sama secara fisik",
+      "line": 149,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 372,
+      "id": "p149"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap dipersidangan telah nyata pada hari rabu tanggal 3 agustus 2016 sekitar jam 20 00 wib di halaman rumah di kedung krisik utara rt 03 rw 05 kel argasunya kec harjamukti kota cirebon terdakwa telah mengambil 1 satu unit sepeda motor honda gls 200 sport tiger 2000 warna biru no pol e 5780 vo tahun 1994 milik kakak saksi jaelani bin alm jamhari",
+      "line": 150,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 390,
+      "id": "p150"
+    },
+    {
+      "text": "menimbang bahwa cara terdakwa mengambil sepeda motor tersebut adalah awalnya terdakwa naik motor bersama teman terdakwa paijun als emplo als tople dari krangkeng indramayu menuju kota cirebon dengan tujuan hendak mengambil motor kunci letter t pun sudah terdakwa persiapkan setibanya di kp kedung krisik utara kel argasunya kec harjamukti kota cirebon terdakwa melihat sepeda motor diparkir di halaman rumah tanpa pagar lalu terdakwa turun dari motor dan mendekati sepeda motor honda tiger tersebut sedangkan paijun als emplo als tople tetap berada diatas sepeda motor sambil mengawasi keadaan kemudian terdakwa merusak kunci kontak dengan memasukkan kunci leter t ke lubang kunci kontak kemudian sepeda motor dibawa keluar halaman setelah agak jauh motor dihidupkan dengan cara dislah lalu motor langsung terdakwa bawa pergi",
+      "line": 151,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 825,
+      "id": "p151"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa dan paijun alias emplo alias tople alias tople merupakan suatu kerjasama secara fisik dan dengan kesadaran yaitu melakukan perbuatan pidana sebagaimana pertimbangan diatas dengan demikian unsur ini telah terpenuhi",
+      "line": 152,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 248,
+      "id": "p152"
+    },
+    {
+      "text": "ad 5 dilakukan oleh tersalah dengan masuk ke tempat kejahatan itu atau dapat mencapai barang untuk diambilnya dengan jalan membongkar memecah atau memanjat atau dengan memakai kunci palsu perintah palsu atau pakaian jabatan",
+      "line": 153,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 223,
+      "id": "p153"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap dipersidangan telah nyata pada hari rabu tanggal 3 agustus 2016 sekitar jam 20 00 wib di halaman rumah di kedung krisik utara rt 03 rw 05 kel argasunya kec harjamukti kota cirebon terdakwa telah mengambil 1 satu unit sepeda motor honda gls 200 sport tiger 2000 warna biru no pol e 5780 vo tahun 1994 milik kakak saksi jaelani bin alm jamhari",
+      "line": 154,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 390,
+      "id": "p154"
+    },
+    {
+      "text": "menimbang bahwa cara terdakwa mengambil sepeda motor tersebut adalah awalnya terdakwa naik motor bersama teman terdakwa paijun als emplo als tople dari krangkeng indramayu menuju kota cirebon dengan tujuan hendak mengambil motor kunci letter t pun sudah terdakwa persiapkan setibanya di kp kedung krisik utara kel argasunya kec harjamukti kota cirebon terdakwa melihat sepeda motor diparkir di halaman rumah tanpa pagar lalu terdakwa turun dari motor dan mendekati sepeda motor honda tiger tersebut sedangkan paijun als emplo als tople tetap berada diatas sepeda motor sambil mengawasi keadaan kemudian terdakwa merusak kunci kontak dengan memasukkan kunci leter t ke lubang kunci kontak kemudian sepeda motor dibawa keluar halaman setelah agak jauh motor dihidupkan dengan cara dislah lalu motor langsung terdakwa bawa pergi",
+      "line": 155,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 825,
+      "id": "p155"
+    },
+    {
+      "text": "menimbang bahwa untuk dapat mengambil 1 satu unit sepeda motor honda gls 200 sport tiger 2000 warna biru no pol e 5780 vo tahun 1994 tersebut terdakwa terlebih dahulu merusak dibagian kunci kontak dengan demikian unsur ini telah terpenuhi",
+      "line": 156,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 238,
+      "id": "p156"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 126,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c126"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal 363 ayat 1 ke 4 5 kitab undang undang hukum pidana yang unsur unsurnya adalah sebagai berikut",
+      "line": 127,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 205,
+      "id": "c127"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 128,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c128"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain",
+      "line": 129,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 87,
+      "id": "c129"
+    },
+    {
+      "text": "3 dengan maksud akan memiliki barang itu dengan melawan hak",
+      "line": 130,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "c130"
+    },
+    {
+      "text": "4 dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 131,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 50,
+      "id": "c131"
+    },
+    {
+      "text": "5 dilakukan oleh tersalah dengan masuk ke tempat kejahatan itu atau dapat mencapai barang untuk diambilnya dengan jalan membongkar memecah atau memanjat atau dengan memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 132,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 226,
+      "id": "c132"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 133,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c133"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 363 ayat 1 ke 4 dan ke 5 kuhp"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 127,
+        "start_column": 0,
+        "end_line": 156,
+        "end_column": 238
+      },
+      "passage_ids": [
+        "p134",
+        "p135",
+        "p136",
+        "p137",
+        "p138",
+        "p139",
+        "p140",
+        "p141",
+        "p142",
+        "p143",
+        "p144",
+        "p145",
+        "p146",
+        "p147",
+        "p148",
+        "p149",
+        "p150",
+        "p151",
+        "p152",
+        "p153",
+        "p154",
+        "p155",
+        "p156"
+      ],
+      "context_ids": [
+        "c127",
+        "c128",
+        "c129",
+        "c130",
+        "c131",
+        "c132",
+        "c133"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barang siapa",
+          "source_span": {
+            "start_line": 134,
+            "start_column": 0,
+            "end_line": 136,
+            "end_column": 82
+          },
+          "passage_ids": [
+            "p134",
+            "p135",
+            "p136"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil sesuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain",
+          "source_span": {
+            "start_line": 137,
+            "start_column": 0,
+            "end_line": 143,
+            "end_column": 375
+          },
+          "passage_ids": [
+            "p137",
+            "p138",
+            "p139",
+            "p140",
+            "p141",
+            "p142",
+            "p143"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 dengan maksud akan memiliki barang itu dengan melawan hak",
+          "source_span": {
+            "start_line": 144,
+            "start_column": 0,
+            "end_line": 147,
+            "end_column": 389
+          },
+          "passage_ids": [
+            "p144",
+            "p145",
+            "p146",
+            "p147"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 dilakukan oleh dua orang bersama sama atau lebih",
+          "source_span": {
+            "start_line": 148,
+            "start_column": 0,
+            "end_line": 152,
+            "end_column": 248
+          },
+          "passage_ids": [
+            "p148",
+            "p149",
+            "p150",
+            "p151",
+            "p152"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 dilakukan oleh tersalah dengan masuk ke tempat kejahatan itu atau dapat mencapai barang untuk diambilnya dengan jalan membongkar memecah atau memanjat atau dengan memakai kunci palsu perintah palsu atau pakaian jabatan",
+          "source_span": {
+            "start_line": 153,
+            "start_column": 0,
+            "end_line": 156,
+            "end_column": 238
+          },
+          "passage_ids": [
+            "p153",
+            "p154",
+            "p155",
+            "p156"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 126,
+    "end_line": 156,
+    "source_span": {
+      "start_line": 126,
+      "start_column": 0,
+      "end_line": 156,
+      "end_column": 238
+    },
+    "notes": [
+      "The Ad 5 source heading ends with 'pakaian jabatan' and omits 'palsu'."
+    ]
+  }
+}

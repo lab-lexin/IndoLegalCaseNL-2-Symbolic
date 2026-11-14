@@ -1,0 +1,786 @@
+{
+  "packet_id": "37448099b7d2ee8c193700de49dfaab2",
+  "case_id": "37448099b7d2ee8c193700de49dfaab2",
+  "case_label": "37448099b7d2ee8c193700de49dfaab2.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/37448099b7d2ee8c193700de49dfaab2.xml",
+    "sha256": "e896fe271f87e5a05ff706a6d4b5c018de6f1f63a9c0d24bb96e73747823962f",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "1 unsur barangsiapa",
+      "line": 140,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "p140"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan kata barangsiapa dalam ketentuan hukum pidana adalah setiap orang baik manusia sebagai individu perorangan ataupun badan hukum yang menjadi subyek hukum dan yang diduga sebagai pelaku tindak pidana",
+      "line": 141,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 234,
+      "id": "p141"
+    },
+    {
+      "text": "menimbang bahwa penuntut umum telah menghadapkan ke persidangan terdakwa imam syafii sebagai orang selaku subyek hukum yang diduga telah melakukan tindak pidana sebagaimana yang didakwakan penuntut umum dalam surat dakwaannya",
+      "line": 142,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 225,
+      "id": "p142"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur barangsiapa telah terpenuhi ad",
+      "line": 143,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p143"
+    },
+    {
+      "text": "2 unsur mengambil suatu barang",
+      "line": 144,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 30,
+      "id": "p144"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil dalam teori hukum pidana adalah perbuatan yang menyebabkan berpindahnya sesuatu dari tempat asalnya sedangkan yang dimaksud dengan barang adalah segala sesuatu yang berujud maupun tak berujud yang mempunyai nilai ekonomis atau memiliki kegunaan bagi pemiliknya",
+      "line": 145,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 307,
+      "id": "p145"
+    },
+    {
+      "text": "menimbang bahwa di persidangan telah terungkap fakta bahwa benar pada hari senin tanggal 28 desember 2015 sekira jam 21 30 wib terdakwa bersama dengan hobil telah melakukan perampasan atas sepeda motor honda vario tahun 2009 no pol n 6328 za yang dikendarai oleh saksi muhamad danang maulana ishak di dusun gaplek desa pasirian kecamatan pasirian kabupaten lumajang yang dilakukan dengan cara cara sebagai berikut",
+      "line": 146,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 413,
+      "id": "p146"
+    },
+    {
+      "text": "bahwa pada awalnya terdakwa hobil dan topa meminum minuman keras di taman pasirian setelah itu terdakwa mengendarai sepeda motor honda beat dengan membonceng hobil pergi meninggalkan taman pasirian",
+      "line": 147,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 197,
+      "id": "p147"
+    },
+    {
+      "text": "bahwa saat berada di dusun gaplek desa pasirian kecamatan pasirian kabupaten lumajang terdakwa dan hobil melihat saksi muhamad danang maulana ishak dan slamet hariyadi sedang berbincang di atas sepeda motor honda vario tahun 2009 no pol n 6328 za",
+      "line": 148,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 246,
+      "id": "p148"
+    },
+    {
+      "text": "bahwa terdakwa dan hobil menghampiri saksi muhamad danang maulana ishak dan slamet hariyadi lalu hobil mengeluarkan senjata tajam jenis clurit dan mengancam saksi muhamad danang maulana ishak dengan cara mengalungkan clurit ke arah leher saksi muhamad danang maulana ishak sambil meminta saksi muhamad danang maulana ishak untuk membawa sepeda motor pelan dan lurus terus menuju ke arah dusun karang anyar",
+      "line": 149,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 405,
+      "id": "p149"
+    },
+    {
+      "text": "bahwa sesampainya di sebuah pertigaan hobil meminta saksi muhamad danang maulana ishak untuk menghentikan sepeda motor setelah sepeda motor berhenti slamet hariyadi turun dari sepeda motor dan pergi menyelamatkan diri",
+      "line": 150,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 217,
+      "id": "p150"
+    },
+    {
+      "text": "bahwa hobil menyuruh saksi muhamad danang maulana ishak untuk turun dari sepeda motor saksi muhamad danang maulana ishak melakukan perlawanan dengan cara memukul terdakwa namun hobil berusaha membacok saksi muhamad danang maulana ishak dengan menggunakan clurit sehingga saksi muhamad danang maulana ishak menghindar dan lari menyelamatkan diri",
+      "line": 151,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 344,
+      "id": "p151"
+    },
+    {
+      "text": "bahwa setelah saksi muhamad danang maulana ishak meninggalkan lokasi kejadian terdakwa menaiki sepeda motor milik saksi muhamad danang maulana ishak dan selanjutnya terdakwa bersama dengan hobil membawa kabur sepeda motor saksi muhamad danang maulana ishak ke arah dusun karang anyar desa pasirian kecamatan pasirian kabupaten lumajang",
+      "line": 152,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 335,
+      "id": "p152"
+    },
+    {
+      "text": "bahwa di perjalanan sepeda motor honda vario yang dikendarai oleh terdakwa kehabisan bensin setelah itu terdakwa mengendarai sepeda motor honda beat milik hobil sedangkan hobil mengendarai sepeda motor honda vario hasil rampasan mereka",
+      "line": 153,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 235,
+      "id": "p153"
+    },
+    {
+      "text": "bahwa akhirnya terdakwa berhasil ditangkap dan sepeda motor merek honda beat warna putih no pol n 3565 gx yang dikendarai oleh terdakwa dibawa ke polsek pasirian untuk diamankan",
+      "line": 154,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 177,
+      "id": "p154"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian di atas majelis hakim berpendapat perbuatan terdakwa bersama dengan hobil sebagaimana terurai di atas merupakan perbuatan yang mengakibatkan berpindahnya sepeda motor honda vario tahun 2009 no pol n 6328 za milik saksi muhamad danang maulana ishak yang semula berada dalam penguasaan saksi muhamad danang maulana ishak tetapi beralih menjadi berada dalam penguasaan terdakwa dan hobil oleh karena itu perbuatan terdakwa dan hobil tersebut dapat digolongkan sebagai perbuatan mengambil",
+      "line": 155,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 519,
+      "id": "p155"
+    },
+    {
+      "text": "menimbang bahwa menurut hemat majelis hakim sepeda motor honda vario tahun 2009 no pol n 6328 za yang diambil oleh terdakwa dan hobil tersebut adalah sesuatu yang berujud dan bernilai ekonomis bagi pemiliknya sehingga dapat digolongkan sebagai suatu barang",
+      "line": 156,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 256,
+      "id": "p156"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur mengambil barang telah terpenuhi ad",
+      "line": 157,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 78,
+      "id": "p157"
+    },
+    {
+      "text": "3 unsur yang sama sekali atau sebagiannya termasuk kepunyaan orang lain",
+      "line": 158,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 71,
+      "id": "p158"
+    },
+    {
+      "text": "menimbang bahwa untuk dapat memenuhi unsur ini maka barang yang dimiliki oleh pelaku tidak perlu harus sama sekali milik orang lain tapi walaupun sebagian dari barang tersebut adalah milik pelaku namun barang tersebut tidak dapat diambil utuh seluruhnya oleh pelaku",
+      "line": 159,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 265,
+      "id": "p159"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan ternyata barang berupa sepeda motor honda vario tahun 2009 no pol n 6328 za bukanlah milik terdakwa ataupun hobil melainkan seutuhnya adalah milik saksi muhamad danang maulana ishak sehingga perbuatan terdakwa dan hobil mengambil sepeda motor tersebut telah mengakibatkan kerugian materiil bagi saksi muhamad danang",
+      "line": 160,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 379,
+      "id": "p160"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur yang sama sekali atau sebagiannya termasuk kepunyaan orang lain telah terpenuhi ad",
+      "line": 161,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 125,
+      "id": "p161"
+    },
+    {
+      "text": "4 unsur dengan maksud untuk memiliki dengan melawan hak",
+      "line": 162,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "p162"
+    },
+    {
+      "text": "menimbang bahwa agar terpenuhi unsur ini maka harus ada niat dari pelaku untuk memiliki barang yang diambilnya tersebut dan perbuatan itu haruslah bertentangan dengan hak subyektif orang lain",
+      "line": 163,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "p163"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan maksud terdakwa dan hobil mengambil sepeda motor honda vario tahun 2009 no pol n 6328 za tersebut adalah untuk dijual ke daerah kencong jember",
+      "line": 164,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 206,
+      "id": "p164"
+    },
+    {
+      "text": "menimbang bahwa oleh karena maksud terdakwa mengambil sepeda motor tersebut untuk dijual seolah terdakwa dan hobil adalah pemilik sepeda motor tersebut padahal terdakwa bukanlah pemilik sah dari sepeda motor tersebut sehingga majelis hakim berpendapat perbuatan terdakwa dan hobil tersebut dimaksudkan untuk memilikinya",
+      "line": 165,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 319,
+      "id": "p165"
+    },
+    {
+      "text": "menimbang bahwa oleh karena terdakwa dan hobil mengambil sepeda motor tersebut tanpa ada izin dari pemiliknya yang sah yaitu saksi muhamad danang maulana ishak maka perbuatan terdakwa tersebut telah bertentangan dengan hak subyektif saksi muhamad danang maulana ishak sehingga dapat dinyatakan sebagai perbuatan yang melawan hak",
+      "line": 166,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 328,
+      "id": "p166"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian di atas majelis hakim berkesimpulan bahwa maksud terdakwa mengambil sepeda motor tersebut untuk memiliki dengan melawan hak",
+      "line": 167,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 158,
+      "id": "p167"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur dengan maksud untuk memiliki dengan melawan hak telah terpenuhi",
+      "line": 168,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 106,
+      "id": "p168"
+    },
+    {
+      "text": "ad 5 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicurinya",
+      "line": 169,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 308,
+      "id": "p169"
+    },
+    {
+      "text": "menimbang bahwa unsur ini bersifat alternatif sehingga apabila salah satu dari perbuatan yang terdapat dalam unsur ini terbukti dilakukan maka unsur ini dianggap telah terpenuhi dan perbuatan lainnya tidak perlu dipertimbangkan lagi",
+      "line": 170,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 232,
+      "id": "p170"
+    },
+    {
+      "text": "menimbang bahwa di persidangan terungkap fakta bahwa terdakwa dan hobil mengambil sepeda motor milik saksi muhamad danang maulana ishak dengan cara terlebih dahulu terdakwa dan hobil menghampiri saksi muhamad danang maulana ishak dan slamet hariyadi yang sedang duduk di atas sepeda motor lalu hobil mengeluarkan senjata tajam jenis clurit dan mengancam saksi muhamad danang maulana ishak dengan cara mengalungkan clurit ke arah leher saksi muhamad danang maulana ishak sambil meminta saksi muhamad danang maulana ishak untuk membawa sepeda motor pelan dan lurus terus menuju ke arah dusun karang anyar kemudian sesampainya di sebuah pertigaan hobil menyuruh saksi muhamad danang maulana ishak untuk turun dari sepeda motor saksi muhamad danang maulana ishak melakukan perlawanan dengan cara memukul terdakwa namun hobil berusaha membacok saksi muhamad danang maulana ishak dengan menggunakan clurit sehingga saksi muhamad danang maulana ishak menghindar dan lari menyelamatkan diri setelah itu terdakwa dan hobil berhasil membawa sepeda motor milik saksi muhamad danang maulana ishak",
+      "line": 171,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1084,
+      "id": "p171"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta tersebut di atas majelis hakim berpendapat bahwa perbuatan hobil mengalungkan senjata tajam jenis clurit ke arah leher saksi muhamad danang maulana ishak dan selanjutnya berusaha membacok saksi muhamad danang maulana ishak merupakan perbuatan yang menimbulkan rasa takut pada diri muhamad danang maulana ishak karena dirinya merasa terancam hingga akhirnya saksi muhamad danang maulana ishak melarikan diri sehingga terdakwa dan hobil dapat mengambil sepeda motor milik saksi muhamad danang maulana ishak dengan lebih mudah",
+      "line": 172,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 563,
+      "id": "p172"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian di atas majelis hakim berkesimpulan untuk mempermudah terdakwa dan hobil menguasai sepeda motor milik saksi muhamad danang maulana ishak tersebut terdakwa dan hobil mendahuluinya dengan ancaman kekerasan terhadap saksi muhamad danang maulana ishak",
+      "line": 173,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 282,
+      "id": "p173"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur yang didahului dengan ancaman kekerasan terhadap orang dengan maksud untuk mempermudah pencurian telah terpenuhi",
+      "line": 174,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 155,
+      "id": "p174"
+    },
+    {
+      "text": "ad 6 unsur dilakukan pada malam hari di dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya atau di jalan umum atau di dalam kereta api atau",
+      "line": 175,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 155,
+      "id": "p175"
+    },
+    {
+      "text": "menimbang bahwa unsur ini bersifat alternatif sehingga apabila salah satu ketentuan tempat yang terdapat dalam unsur ini terpenuhi dalam perbuatan yang dilakukan oleh terdakwa maka ketentuan tempat lainnya yang terdapat dalam unsur ini tidak perlu dipertimbangkan lagi",
+      "line": 176,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 268,
+      "id": "p176"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pasal 98 kuhp yang dimaksud dengan malam adalah masa antara matahari terbenam dan matahari terbit",
+      "line": 177,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 125,
+      "id": "p177"
+    },
+    {
+      "text": "menimbang bahwa di persidangan telah terungkap fakta bahwa perbuatan mengambil sepeda motor milik saksi muhamad danang maulana ishak dilakukan oleh terdakwa dan hobil pada hari senin tanggal 28 desember 2015 sekira jam 21 30 wib di jalan dekat gedung futsal dusun gaplek dusun gaplek desa pasirian kecamatan pasirian kabupaten lumajang",
+      "line": 178,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 335,
+      "id": "p178"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta tersebut di atas majelis hakim berpendapat sebagai berikut",
+      "line": 179,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "p179"
+    },
+    {
+      "text": "bahwa waktu sekira jam 21 30 wib masuk dalam masa antara matahari terbenam dan matahari terbit sehingga masih dalam waktu malam hari",
+      "line": 180,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 132,
+      "id": "p180"
+    },
+    {
+      "text": "bahwa di jalan dekat gedung futsal dusun gaplek dusun gaplek desa pasirian kecamatan pasirian kabupaten lumajang merupakan jalan yang dapat dilalui oleh siapa saja sehingga dapat dikategorikan sebagai jalan umum",
+      "line": 181,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 211,
+      "id": "p181"
+    },
+    {
+      "text": "menimbang bahwa oleh karena itu majelis hakim berkesimpulan bahwa perbuatan mengambil sepeda motor milik saksi muhamad danang maulana ishak dilakukan oleh terdakwa dan hobil pada malam hari di jalan umum",
+      "line": 182,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "p182"
+    },
+    {
+      "text": "menimbang bahwa oleh karena di jalan umum sebagai salah satu dari ketentuan tempat yang terdapat dalam unsur ini telah terpenuhi maka ketentuan tempat lainnya tidak perlu dipertimbangkan lagi",
+      "line": 183,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "p183"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur dilakukan pada malam hari di jalan umum telah terpenuhi",
+      "line": 184,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 98,
+      "id": "p184"
+    },
+    {
+      "text": "ad 7 unsur dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 185,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "p185"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan dilakukan oleh dua orang atau lebih adalah adanya kerjasama antara pelaku yang satu dengan yang lainnya dan para pelaku tindak pidana tersebut berperan aktif hingga tindak pidana tersebut selesai",
+      "line": 186,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 232,
+      "id": "p186"
+    },
+    {
+      "text": "menimbang bahwa di persidangan telah terungkap fakta perbuatan mengambil sepeda motor milik saksi muhamad danang maulana ishak dilakukan oleh terdakwa dan hobil dengan cara sebagai berikut",
+      "line": 187,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 188,
+      "id": "p187"
+    },
+    {
+      "text": "bahwa pada awalnya terdakwa hobil dan topa meminum minuman keras di taman pasirian setelah itu terdakwa mengendarai sepeda motor honda beat dengan membonceng hobil pergi meninggalkan taman pasirian dengan maksud akan mencari sepeda motor",
+      "line": 188,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 237,
+      "id": "p188"
+    },
+    {
+      "text": "bahwa saat berada di dusun gaplek desa pasirian kecamatan pasirian kabupaten lumajang terdakwa dan hobil melihat saksi muhamad danang maulana ishak dan slamet hariyadi sedang berbincang di atas sepeda motor honda vario tahun 2009 no pol n 6328 za",
+      "line": 189,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 246,
+      "id": "p189"
+    },
+    {
+      "text": "bahwa terdakwa dan hobil menghampiri saksi muhamad danang maulana ishak dan slamet hariyadi lalu hobil mengeluarkan senjata tajam jenis clurit dan mengancam saksi muhamad danang maulana ishak dengan cara mengalungkan clurit ke arah leher saksi muhamad danang maulana ishak sambil meminta saksi muhamad danang maulana ishak untuk membawa sepeda motor pelan dan lurus terus menuju ke arah dusun karang anyar",
+      "line": 190,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 405,
+      "id": "p190"
+    },
+    {
+      "text": "bahwa sesampainya di sebuah pertigaan hobil meminta saksi muhamad danang maulana ishak untuk menghentikan sepeda motor setelah sepeda motor berhenti slamet hariyadi turun dari sepeda motor dan pergi menyelamatkan diri",
+      "line": 191,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 217,
+      "id": "p191"
+    },
+    {
+      "text": "bahwa hobil menyuruh saksi muhamad danang maulana ishak untuk turun dari sepeda motor saksi muhamad danang maulana ishak melakukan perlawanan dengan cara memukul terdakwa namun hobil berusaha membacok saksi muhamad danang maulana ishak danang maulana ishak menghindar dan lari menyelamatkan diri",
+      "line": 192,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 295,
+      "id": "p192"
+    },
+    {
+      "text": "bahwa setelah saksi muhamad danang maulana ishak meninggalkan lokasi kejadian terdakwa menaiki sepeda motor milik saksi muhamad danang maulana ishak dan selanjutnya terdakwa bersama dengan hobil membawa kabur sepeda motor saksi muhamad danang maulana ishak ke arah dusun karang anyar desa pasirian kecamatan pasirian kabupaten lumajang",
+      "line": 193,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 335,
+      "id": "p193"
+    },
+    {
+      "text": "bahwa di perjalanan sepeda motor honda vario yang dikendarai oleh terdakwa kehabisan bensin setelah itu terdakwa mengendarai sepeda motor honda beat milik hobil sedangkan hobil mengendarai sepeda motor honda vario hasil rampasan mereka",
+      "line": 194,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 235,
+      "id": "p194"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta tersebut di atas majelis hakim berpendapat bahwa sebelum mengambil sepeda motor milik saksi muhamad danang maulana ishak terdakwa dan hobil telah merencanakan terlebih dahulu untuk mengambil sebuah sepeda motor untuk mereka miliki saat mereka berada di taman pasirian dan pergi dengan menggunakan sepeda motor milik hobil dimana terdakwa sebagai pengendara sepeda motor dan hobil yang akan bertugas untuk mengancam korban karena hobil membawa sebuah senjata tajam jenis clurit selanjutnya setelah melihat korban saksi muhamad danang maulana ishak hobil menjalankan perannya sebagai orang yang mengancam dan mengambil sepeda motor korban sedangkan terdakwa tetap berada di atas sepeda motor sehingga terdakwa dan hobil akhirnya sama sama mengendarai sepeda motor 1 satu unit sepeda motor sebagai alat melakukan tindak pidana sedangkan 1 satu unit sepeda motor lainnya sebagai hasil dari tindak pidana yang dilakukan oleh terdakwa dan hobil",
+      "line": 195,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 972,
+      "id": "p195"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian di atas terlihat adanya kerjasama antara terdakwa dengan hobil di mana dalam melakukan tindak pidana terdakwa dan hobil mempunyai peran yang aktif hingga akhirnya tindak pidana tersebut selesai dilakukan sehingga majelis hakim berkesimpulan perbuata mengambil sepeda motor milik saksi muhamad danang maulana ishak dilakukan oleh dua orang bersama sama",
+      "line": 196,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 386,
+      "id": "p196"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur dilakukan oleh dua orang bersama sama telah terpenuhi",
+      "line": 197,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 96,
+      "id": "p197"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut di atas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 132,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "c132"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal 365 ayat 2 ke 1 ke 2 kitab undang undang hukum pidana yang unsur unsurnya adalah sebagai berikut",
+      "line": 133,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 208,
+      "id": "c133"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 134,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c134"
+    },
+    {
+      "text": "2 mengambil suatu barang yang sama sekali atau sebagian kepunyaan orang lain",
+      "line": 135,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 76,
+      "id": "c135"
+    },
+    {
+      "text": "3 dengan maksud memiliki barang itu dengan melawan hak",
+      "line": 136,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "c136"
+    },
+    {
+      "text": "4 5 didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicurinya",
+      "line": 137,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 296,
+      "id": "c137"
+    },
+    {
+      "text": "6 dilakukan pada malam hari di dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya atau di jalan umum atau di dalam kereta api atau trem yang sedang berjalan",
+      "line": 138,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 172,
+      "id": "c138"
+    },
+    {
+      "text": "7 dilakukan oleh dua orang bersama sama atau lebih ad",
+      "line": 139,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 53,
+      "id": "c139"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 365 ayat 2 ke 1 ke 2 kuhp"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 133,
+        "start_column": 0,
+        "end_line": 197,
+        "end_column": 96
+      },
+      "passage_ids": [
+        "p140",
+        "p141",
+        "p142",
+        "p143",
+        "p144",
+        "p145",
+        "p146",
+        "p147",
+        "p148",
+        "p149",
+        "p150",
+        "p151",
+        "p152",
+        "p153",
+        "p154",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197"
+      ],
+      "context_ids": [
+        "c133",
+        "c134",
+        "c135",
+        "c136",
+        "c137",
+        "c138",
+        "c139"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 140,
+            "start_column": 0,
+            "end_line": 143,
+            "end_column": 68
+          },
+          "passage_ids": [
+            "p140",
+            "p141",
+            "p142",
+            "p143"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "2 unsur mengambil suatu barang",
+          "source_span": {
+            "start_line": 144,
+            "start_column": 0,
+            "end_line": 157,
+            "end_column": 78
+          },
+          "passage_ids": [
+            "p144",
+            "p145",
+            "p146",
+            "p147",
+            "p148",
+            "p149",
+            "p150",
+            "p151",
+            "p152",
+            "p153",
+            "p154",
+            "p155",
+            "p156",
+            "p157"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "3 unsur yang sama sekali atau sebagiannya termasuk kepunyaan orang lain",
+          "source_span": {
+            "start_line": 158,
+            "start_column": 0,
+            "end_line": 161,
+            "end_column": 125
+          },
+          "passage_ids": [
+            "p158",
+            "p159",
+            "p160",
+            "p161"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "4 unsur dengan maksud untuk memiliki dengan melawan hak",
+          "source_span": {
+            "start_line": 162,
+            "start_column": 0,
+            "end_line": 168,
+            "end_column": 106
+          },
+          "passage_ids": [
+            "p162",
+            "p163",
+            "p164",
+            "p165",
+            "p166",
+            "p167",
+            "p168"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "ad 5 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicurinya",
+          "source_span": {
+            "start_line": 169,
+            "start_column": 0,
+            "end_line": 174,
+            "end_column": 155
+          },
+          "passage_ids": [
+            "p169",
+            "p170",
+            "p171",
+            "p172",
+            "p173",
+            "p174"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "ad 6 unsur dilakukan pada malam hari di dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya atau di jalan umum atau di dalam kereta api atau",
+          "source_span": {
+            "start_line": 175,
+            "start_column": 0,
+            "end_line": 184,
+            "end_column": 98
+          },
+          "passage_ids": [
+            "p175",
+            "p176",
+            "p177",
+            "p178",
+            "p179",
+            "p180",
+            "p181",
+            "p182",
+            "p183",
+            "p184"
+          ]
+        },
+        {
+          "id": "a1_u7",
+          "heading": "ad 7 unsur dilakukan oleh dua orang bersama sama atau lebih",
+          "source_span": {
+            "start_line": 185,
+            "start_column": 0,
+            "end_line": 197,
+            "end_column": 96
+          },
+          "passage_ids": [
+            "p185",
+            "p186",
+            "p187",
+            "p188",
+            "p189",
+            "p190",
+            "p191",
+            "p192",
+            "p193",
+            "p194",
+            "p195",
+            "p196",
+            "p197"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 132,
+    "end_line": 197,
+    "source_span": {
+      "start_line": 132,
+      "start_column": 0,
+      "end_line": 197,
+      "end_column": 96
+    },
+    "notes": [
+      "Unsur 5 to 7 headings are introduced with ad on their source lines; original wording and truncation are preserved.",
+      "XML line 192 repeats danang maulana ishak and line 196 reads perbuata; both source forms are retained."
+    ]
+  }
+}

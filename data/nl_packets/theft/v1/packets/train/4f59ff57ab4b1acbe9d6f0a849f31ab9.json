@@ -1,0 +1,230 @@
+{
+  "packet_id": "4f59ff57ab4b1acbe9d6f0a849f31ab9",
+  "case_id": "4f59ff57ab4b1acbe9d6f0a849f31ab9",
+  "case_label": "4f59ff57ab4b1acbe9d6f0a849f31ab9.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/4f59ff57ab4b1acbe9d6f0a849f31ab9.xml",
+    "sha256": "f270ca9125fced45552f1769ac8bc31f704c51f0f87bbe93a8bdc5aca41ac3d5",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 244,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p244"
+    },
+    {
+      "text": "menimbang bahwa unsur barang siapa disini menunjuk pada subjek hukum pidana yaitu setiap orang yang dapat mempertanggungjawabkan perbuatannya",
+      "line": 245,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 141,
+      "id": "p245"
+    },
+    {
+      "text": "menimbang bahwa didalam perkara ini penuntut umum telah menghadapkan terdakwa ujang sartiwa bin atam terdakwa eka suhanda bin rohidin terdakwa komara bin kosasih persidangan dan setelah ditanyakan identitasnya yang juga dibenarkan oleh saksi saksi ternyata pertanyaan dengan baik sehingga majelis hakim berkesimpulan para terdakwa dalam keadaan sehat dan dapat dipertanggungjawabkan atas perbuatan yang dilakukannya dengan demikian majelis hakim berpendapat unsur pertama barangsiapa telah terpenuhi menurut hukum",
+      "line": 246,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 513,
+      "id": "p246"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 247,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 136,
+      "id": "p247"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan barang bukti di persidangan yang saling bersesuaian serta dihubungkan pula dengan keterangan para terdakwa pada hari selasa tanggal 09 pebruari 2016 atau pada suatu waktu dalam tahun 2016 bertempat di jalan raya cileunyi kecamatan cileunyi kabupaten bandung para terdakwa telah mengambil beras raskin yang dikirim dari kantor bulog ke desa linggar dan desa cangkuang yang pada saat mengambil beras raskin tersebut tanpa seijin pemiliknya yaitu pihak bulog desa linggar dan desa cangkuang kecamatan rancaekek kab bandung",
+      "line": 248,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 574,
+      "id": "p248"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi dan terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 249,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 232,
+      "id": "p249"
+    },
+    {
+      "text": "ad 3 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 250,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p250"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan keterangan para terdakwa dan barang bukti di persidangan yang saling bersesuaian serta dihubungkan pula dengan keterangan para terdakwa maka diperoleh fakta bahwa perbuatan mengambil beras raskin yang dikirim dari kantor bulog ke desa linggar dan desa cangkuang yang pada saat mengambil beras raskin tersebut tanpa seizin pemiliknya yaitu pihak bulog desa linggar dan desa cangkuang kecamatan rancaekek kab bandung telah dilakukan oleh lebih dari satu orang yaitu terdakwa ujang sartiwa bin atam terdakwa eka suhanda bin rohidin terdakwa komara bin kosasih",
+      "line": 251,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 611,
+      "id": "p251"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur yang dilakukan oleh dua",
+      "line": 252,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "p252"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan tersebut diatas terdakwa dapat fakta fakta hukum apakah berdasarkan dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 238,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c238"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa telah diajukan dipersidangan dengan dakwaan alternatif kesatu melanggar pasal 363 ayat 1 ke 4 kuhp atau kedua melanggar pasal 372 kuhp jo pasal 55 ayat 1 ke 1 kuhp",
+      "line": 239,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 193,
+      "id": "c239"
+    },
+    {
+      "text": "menimbang bahwa majelis hakim memilih dakwaan kedua yaitu melanggar melanggar pasal 363 ayat 1 ke 4 kuhp karena lebih dekat dengan fakta fakta yang terungkap dipersidangan tersebut yang unsur unsurnya adalah sebagai berikut",
+      "line": 240,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 223,
+      "id": "c240"
+    },
+    {
+      "text": "1 unsur barang siapa",
+      "line": 241,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "c241"
+    },
+    {
+      "text": "2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 242,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 133,
+      "id": "c242"
+    },
+    {
+      "text": "3 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 243,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "c243"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke 4 KUHP"
+      ],
+      "charge": "dakwaan kedua",
+      "source_span": {
+        "start_line": 239,
+        "start_column": 0,
+        "end_line": 252,
+        "end_column": 61
+      },
+      "passage_ids": [
+        "p244",
+        "p245",
+        "p246",
+        "p247",
+        "p248",
+        "p249",
+        "p250",
+        "p251",
+        "p252"
+      ],
+      "context_ids": [
+        "c239",
+        "c240",
+        "c241",
+        "c242",
+        "c243"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 244,
+            "start_column": 0,
+            "end_line": 246,
+            "end_column": 513
+          },
+          "passage_ids": [
+            "p244",
+            "p245",
+            "p246"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 247,
+            "start_column": 0,
+            "end_line": 249,
+            "end_column": 232
+          },
+          "passage_ids": [
+            "p247",
+            "p248",
+            "p249"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 250,
+            "start_column": 0,
+            "end_line": 252,
+            "end_column": 61
+          },
+          "passage_ids": [
+            "p250",
+            "p251",
+            "p252"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 238,
+    "end_line": 252,
+    "source_span": {
+      "start_line": 238,
+      "start_column": 0,
+      "end_line": 252,
+      "end_column": 61
+    },
+    "notes": [
+      "At line 240, the court calls the selected charge dakwaan kedua but identifies Pasal 363 ayat 1 ke 4 KUHP; line 239 lists that article under dakwaan kesatu and Pasal 372 jo Pasal 55 ayat 1 ke 1 KUHP under dakwaan kedua. The inconsistency is preserved.",
+      "The final element discussion ends with the incomplete text at line 252; the whole-charge conclusion begins at line 253 and is excluded."
+    ]
+  }
+}

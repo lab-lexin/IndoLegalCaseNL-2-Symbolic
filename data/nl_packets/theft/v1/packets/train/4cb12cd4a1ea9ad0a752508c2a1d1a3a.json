@@ -1,0 +1,471 @@
+{
+  "packet_id": "4cb12cd4a1ea9ad0a752508c2a1d1a3a",
+  "case_id": "4cb12cd4a1ea9ad0a752508c2a1d1a3a",
+  "case_label": "4cb12cd4a1ea9ad0a752508c2a1d1a3a.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/4cb12cd4a1ea9ad0a752508c2a1d1a3a.xml",
+    "sha256": "be6a3ff61daf752840c738755f279fcf915115355268a9429eb99b568a3cc8e0",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 145,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p145"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan pengertian barangsiapa adalah siapa saja selaku subjek pelaku tindak pidana yang dapat dimintakan pertanggung jawabannya",
+      "line": 146,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 157,
+      "id": "p146"
+    },
+    {
+      "text": "menimbang bahwa terdakwa oleh penuntut umum telah didakwa melakukan tindak pidana sebagaimana diuraikan dalam surat dakwaanya seperti diuraikan diatas",
+      "line": 147,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 150,
+      "id": "p147"
+    },
+    {
+      "text": "menimbang bahwa dipersidangan terdakwa telah membenarkan identitasnya sebagaimana dalam dakwaan penuntut umum tersebut sehingga tidak terdapat kekeliruan terhadap orang yang dihadapkan dalam persi dangan ini serta yang dimaksud dengan barangsiapa disini adalah terdakwa rismawan alias aris bin dana",
+      "line": 148,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 298,
+      "id": "p148"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ini telah terpenuhi",
+      "line": 149,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p149_1"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebahagian kepunyaan orang lain",
+      "line": 149,
+      "section": "pertimbangan_hukum",
+      "column_start": 58,
+      "column_end": 146,
+      "id": "p149_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud mengambil barang sesuatu yang seluruhnya atau sebahagian kepunyaan orang lain adalah memindahkan sesuatu yang dapat dinilai dengan uang dari penguasaan orang lain ke penguasaan sendiri atau orang lain",
+      "line": 150,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 230,
+      "id": "p150"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan yang tidak disangkal oleh terdakwa pada hari sabtu tanggal 8 agustus 2016 sekitar pukul 02 00 wib dari warung di kampung sunda jaya kelurahan jayaraksa kota sukabumi terdakwa berama dengan saksi iwan sutiawan dan iwan kurniawan beberapa bungkus rokok dan uang rp 1 000 000 satu juta rupiah milik saksi moh sulton alamsyah",
+      "line": 151,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 390,
+      "id": "p151"
+    },
+    {
+      "text": "menimbang bahwa fakta dipersidangan rokok dan uang tersebut adalah milik saksi moh sulton alamsyah fakta mana tidak disangkal oleh terdakwa",
+      "line": 152,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 139,
+      "id": "p152"
+    },
+    {
+      "text": "menimbang bahwa oleh karena terdakwa bersama dengan saksi iwan sutiawan dan saksi iwan kurniawan telah mengambil beberapa bungkus rokok dan uang milik saksi moh sulton alamsyah serta maksud terdakwa bersama dengan saksi iwan sutiawan dan saksi iwan kurniawan mengambil adalah untuk dijual dan hasilnya dibagi bagi bersama maka majelis hakim berpendapat terdakwa telah memindahkan beberapa bungkus rokok dan uang tersebut dari penguasaan orang yang berhak ke penguasaan sendiri",
+      "line": 153,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 476,
+      "id": "p153"
+    },
+    {
+      "text": "menimbang bahwa oleh karena terdakwa bersama dengan saksi iwan sutiawan dan saksi iwan kurniawan telah memindahkan beberapa bungkus rokok dan uang tersebut dari penguasaan orang yang berhak ke penguasaan sendiri maka majelis hakim berpendapat terdakwa telah mengambil barang sesuatu yang seluruhnya atau sebahagian kepunyaan orang lain",
+      "line": 154,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 335,
+      "id": "p154"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ini telah terpenuhi",
+      "line": 155,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p155"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 156,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p156"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan maksud untuk dimiliki secara melawan hukum adalah memindahkan sesuatu dari penguasaan orang lain kepada penguasaan sendiri atau penguasaan bersama yang dilakukan tanpa hak atau tanpa sepengetahuan dan ijin dari orang yang berhak",
+      "line": 157,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 265,
+      "id": "p157"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum dipersidangan pada waktu dan tempat sebagaimana telah diuraikan dalam unsur sebelumnya dan fakta mana tidak disangkal terdakwa bahwa terdakwa bersama dengan saksi iwan sutiawan dan saksi iwan kurniawan mengambil beberapa bungkus rokok dan uang milik saksi moh sulton alamsyah tidak sepengetahuan atau tidak ada ijin dari saksi moh sulton alamsyah",
+      "line": 158,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 386,
+      "id": "p158"
+    },
+    {
+      "text": "menimbang bahwa maksud terdakwa bersama dengan saksi iwan sutiawan dan saksi iwan kurniawan mengambil beberapa bungkus rokok dan uang tersebut adalah untuk dijual dan hasilnya dibagi bagi bersama sama",
+      "line": 159,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 200,
+      "id": "p159"
+    },
+    {
+      "text": "menimbang bahwa oleh karena terdakwa bersama dengan saksi iwan sutiawan dan saksi iwan kurniawan mengambil beberapa bungkus rokok tersebut untuk djual dan hasilnya dibagi bagi bersama serta tidak ada ijin dari pemilik yang sah yaitu saksi moh sulton alamsyah maka majelis hakim berpendapat perbuatan terdakwa telah memindahkan sesuatu dari penguasaan orang lain kepada penguasaan sendiri atau penguasaan bersama yang dilakukan tanpa hak atau tanpa sepengetahuan dan ijin dari yang berhak",
+      "line": 160,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 487,
+      "id": "p160"
+    },
+    {
+      "text": "menimbang bahwa oleh karena terdakwa bersama dengan saksi iwan sutiawan dan saksi iwan kurniawan telah memindahkan sesuatu dari penguasaan orang lain kepada penguasaan sendiri atau penguasaan bersama yang dilakukan tanpa hak atau tidak ada ijin dari yang berhak maka majelis hakim berpendapat terdakwa telah mengambil beberapa bungkus rokok dan uang tersebut dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 161,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 408,
+      "id": "p161"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ini telah terpenuhi",
+      "line": 162,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p162"
+    },
+    {
+      "text": "ad 4 unsur dilakukan oleh 2 dua orang atau lebih",
+      "line": 163,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 48,
+      "id": "p163"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dilakukan oleh 2 dua orang atau lebih adalah perbuatan tersebut dilakukan oleh beberapa orang secara bersama sama",
+      "line": 164,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 143,
+      "id": "p164"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta dipersidangan pada waktu dan tempat sebagaimana diuraikan sebelumnya terdakwa dan saksi iwan sutiawan dan saksi iwan kurniawan mengambil beberapa bungkus rokok dan uang tersebut adalah bersama sama",
+      "line": 165,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 231,
+      "id": "p165"
+    },
+    {
+      "text": "menimbang bahwa oleh karena terdakwa bersama dengan saksi iwan sutiawan dan saksi iwan kurniawan mengambil beberapa bungkus rokok dan uang tersebut bersama sama maka majelis hakim berpendapat terdakwa telah melakukan perbuatan tersebut dengan 2 dua orang atau lebih",
+      "line": 166,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 265,
+      "id": "p166"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ini telah terpenuhi",
+      "line": 167,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p167"
+    },
+    {
+      "text": "ad 5 unsur yang masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 168,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 215,
+      "id": "p168"
+    },
+    {
+      "text": "menimbang bahwa unsur ini adalah bersifat alternative dan majelis akan langusng mempertimbangkan sub unsur yang menurut majelis lebih sesuai dengan perbuatan terdakwa yaitu yang masuk ketempat melakukan kejahatan dilakukan dengan merusak",
+      "line": 169,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 237,
+      "id": "p169"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum dipersidangan pada waktu dan tempat sebagaimana telah diuraikan dalam unsur sebelumnya dan fakta mana tidak disangkal terdakwa bahwa terdakwa bersama dengan saksi iwan sutiawan dan saksi iwan kurniawan telah mengambil beberapa bungkus rokok dan uang milik saksi moh sulton alamsyah dari warung saksi moh sulton alamsyah adalah dengan cara saksi iwan sutiawan merusak teralis pintu dan kaca dengan menggunakan obeng kemudian mengambil rokok dan uang tersebut dimana rokok rokok diserahkan kepada saksi iwan kurnia untuk selanjutnya diantar ke dalam mobil yang telah standby dengan terdakwa berada didalam mobil mengawasi situasi",
+      "line": 170,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 667,
+      "id": "p170"
+    },
+    {
+      "text": "menimbang bahwa oleh karena terdakwa bersama dengan saksi iwan sutiawan dan saksi iwan kurniawan mengambil beberapa bungkus rokok dan uang tersebut dengan cara merusak teralis pintu dan kaca dengan menggunakan obeng maka majelis hakim berpendapat terdakwa telah mengambil beberapa bungkus rokok dan uang tersebut dengan cara melakukan kejahatan dengan merusak",
+      "line": 171,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 359,
+      "id": "p171"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ini telah terpenuhi",
+      "line": 172,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p172"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 137,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c137"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal 363 ayat 1 ke 4 dan ke 5 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 138,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 184,
+      "id": "c138"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 139,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c139"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang seluruhnya atau sebahagian kepunyaan orang lain",
+      "line": 140,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 79,
+      "id": "c140"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 141,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c141"
+    },
+    {
+      "text": "4 dilakukan oleh 2 dua orang atau lebih",
+      "line": 142,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 39,
+      "id": "c142"
+    },
+    {
+      "text": "5 yang masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 143,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 206,
+      "id": "c143"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 144,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c144"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 363 ayat 1 ke 4 dan ke 5 kuhp"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 138,
+        "start_column": 0,
+        "end_line": 172,
+        "end_column": 57
+      },
+      "passage_ids": [
+        "p145",
+        "p146",
+        "p147",
+        "p148",
+        "p149_1",
+        "p149_2",
+        "p150",
+        "p151",
+        "p152",
+        "p153",
+        "p154",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172"
+      ],
+      "context_ids": [
+        "c138",
+        "c139",
+        "c140",
+        "c141",
+        "c142",
+        "c143",
+        "c144"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 145,
+            "start_column": 0,
+            "end_line": 149,
+            "end_column": 57
+          },
+          "passage_ids": [
+            "p145",
+            "p146",
+            "p147",
+            "p148",
+            "p149_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebahagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 149,
+            "start_column": 58,
+            "end_line": 155,
+            "end_column": 57
+          },
+          "passage_ids": [
+            "p149_2",
+            "p150",
+            "p151",
+            "p152",
+            "p153",
+            "p154",
+            "p155"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 156,
+            "start_column": 0,
+            "end_line": 162,
+            "end_column": 57
+          },
+          "passage_ids": [
+            "p156",
+            "p157",
+            "p158",
+            "p159",
+            "p160",
+            "p161",
+            "p162"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 unsur dilakukan oleh 2 dua orang atau lebih",
+          "source_span": {
+            "start_line": 163,
+            "start_column": 0,
+            "end_line": 167,
+            "end_column": 57
+          },
+          "passage_ids": [
+            "p163",
+            "p164",
+            "p165",
+            "p166",
+            "p167"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "ad 5 unsur yang masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 168,
+            "start_column": 0,
+            "end_line": 172,
+            "end_column": 57
+          },
+          "passage_ids": [
+            "p168",
+            "p169",
+            "p170",
+            "p171",
+            "p172"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 137,
+    "end_line": 172,
+    "source_span": {
+      "start_line": 137,
+      "start_column": 0,
+      "end_line": 172,
+      "end_column": 57
+    },
+    "notes": [
+      "Tanggal perbuatan disebut 8 Agustus 2015 dalam dakwaan dan keterangan saksi, tetapi 8 Agustus 2016 dalam fakta hukum dan pertimbangan unsur."
+    ]
+  }
+}

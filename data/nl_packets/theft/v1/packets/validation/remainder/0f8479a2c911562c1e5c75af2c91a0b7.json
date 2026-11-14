@@ -1,0 +1,139 @@
+{
+  "packet_id": "0f8479a2c911562c1e5c75af2c91a0b7",
+  "case_id": "0f8479a2c911562c1e5c75af2c91a0b7",
+  "case_label": "0f8479a2c911562c1e5c75af2c91a0b7.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/0f8479a2c911562c1e5c75af2c91a0b7.xml",
+    "sha256": "d07aed110d43ebec556cf12b5a09619ea19c25e7e353c5f6f118d9daf6c0a4dd",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 120,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p120"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa ialah siapa saja yang saat ini sedang diajukan sebagai terdakwa karena melakukan suatu tindak pidana yang harus di pertanggung jawabkan olehnya",
+      "line": 121,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 193,
+      "id": "p121"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi dan keterangan terdakwa diperoleh fakta hukum bahwa benar terdakwa dedi kuswana als dedi dengan identitas sebagaimana tercantum dalam surat dakwaan no perk pdm 185 jktps 05 2018 tertanggal 01 september 2018 maka dengan demikian unsur pertama telah terpenuhi namun apakah terdakwa dapat dipersalahkan melakukan tindak pidana sebagaimana tercamtum dalam surat dakwaan jaksa penuntut umum hal ini akan di pertimbangkan dalam unsur berikutnya",
+      "line": 122,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 483,
+      "id": "p122"
+    },
+    {
+      "text": "ad 2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri jika perbuatan dilakukan oleh dua orang atau lebih dengan bersekutu berdasarkan fakta fakta yang terungkap dalam persidangan dari keterangan saksi saksi serta keterangan terdakwa sendiri dan adanya barang bukti dapat diperoleh kesimpulan bahwa unsur ini telah dapat dibuktikan bahwa pada hari rabu tanggal 14 maret 2018 sekira pukul 22 30 wib di jl pegangsaan dua dekat perumahan gading griya jakarta utara terdakwa bersama sama dengan sdr jambul belum tertangkap sdr yudi belum tertangkap sdr jefri belum tertangkap sdr rama belum tertangkap dan sdr ricard belum tertangkap berkumpul dan dengan menggunakan mobil berkeliling di jl gading griya lestari kelapa gading jakarta utara melihat saksi winda hasiba sedang berjalan lalu timbul niat terdakwa dan sdr jambul sdr yudi sdr jefri sdr rama dan sdr ricard kemudian terdakwa turun dari mobil dengan membawa senjata api memaksa saksi winda hasiba masuk kedalam mobil dan langsung menutup wajah dengan menggunakan masker lalu dibawa ke parkir timur senayan tanah abang jakarta pusat sesampainya diparkir timur saksi winda hasiba langsung digeledah dan dimabil barang barang berupa 1 satu buah dompet warna bau abu yang berisi ktp npwp kartu atm bca 1 satu lembar stnk mobil totota yaris 1 satu lembar stnk sepeda motor honda cbr uang tunai sebesar rp 800 000 delapan ratus ribu rupiah 1 satu kalung liontin emas bulat 1 satu hp iphone 6 warna hitam 1 satu unit hp iphone 7 warna hitam 1 satu unit hp samsung j prem warna hitam lalu terdakwa meminta pin atm kepada saksi winda hasiba m setelah mendapatkan no pin atm bca terdakwa langsung menuju atm dan langsung mengambil uang sebanyak rp 30 000 000 tiga puluh juta rupiah kemudian terdakwa meminta tebusan untuk bisa membebaskan saksi winda hasiba kepada saksi rosid hutahuruk dan setelah terdakwa mendapatkan tebusan langsung menurunkan saksi winda hasiba di daerah sekitar jl ahmad yani jakarta pusat dan langsung pergi dengan menggunakan mobil toyota yaris tahun 2017 warna silver dengan no pol b 1893 fzn milik saksi winda hasiba namun pada hari senin tanggal 26 maret 2018 sekira pukul 08 00 wib pada saat terdakwa sedang berada di rumah sususn dakota 2 no 102 rt 002 011 kel kebon kosong kec kemayoran jakarta pusat datang saksi riska dima s dan saksi aba mba n fauzi muklis anggota polri langsung melakukan pengkapan terhadap terdakwa selanjutnya terdakwa diabwa ke polres metro jakarta pusat guna penyidikan lebih lanjut dengan demikian unsur ini telah terbukti secara sah dan yakin menurut hukum",
+      "line": 123,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 2930,
+      "id": "p123"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa majelis hakim akan mempertimbang unsur unsur yang terkandung dalam dakwaan primair yaitu pasal 365 ayat 2 ke 2 kuhp adalah sebagai berikut",
+      "line": 117,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 154,
+      "id": "c117"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 118,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c118"
+    },
+    {
+      "text": "2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri jika perbuatan dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 119,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 490,
+      "id": "c119"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat 2 ke 2 KUHP"
+      ],
+      "charge": "dakwaan primair",
+      "source_span": {
+        "start_line": 117,
+        "start_column": 0,
+        "end_line": 123,
+        "end_column": 2930
+      },
+      "passage_ids": [
+        "p120",
+        "p121",
+        "p122",
+        "p123"
+      ],
+      "context_ids": [
+        "c117",
+        "c118",
+        "c119"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 120,
+            "start_column": 0,
+            "end_line": 122,
+            "end_column": 483
+          },
+          "passage_ids": [
+            "p120",
+            "p121",
+            "p122"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri jika perbuatan dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 123,
+            "start_column": 0,
+            "end_line": 123,
+            "end_column": 2930
+          },
+          "passage_ids": [
+            "p123"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 117,
+    "end_line": 123,
+    "source_span": {
+      "start_line": 117,
+      "start_column": 0,
+      "end_line": 123,
+      "end_column": 2930
+    },
+    "notes": []
+  }
+}

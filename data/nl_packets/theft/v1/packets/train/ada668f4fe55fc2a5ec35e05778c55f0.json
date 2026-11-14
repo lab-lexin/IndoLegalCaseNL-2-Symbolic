@@ -1,0 +1,1293 @@
+{
+  "packet_id": "ada668f4fe55fc2a5ec35e05778c55f0",
+  "case_id": "ada668f4fe55fc2a5ec35e05778c55f0",
+  "case_label": "ada668f4fe55fc2a5ec35e05778c55f0.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/ada668f4fe55fc2a5ec35e05778c55f0.xml",
+    "sha256": "c2dd78b86e0cf05c1c1d2e961e1a44b464bc8cff23b6445565214a04c3301486",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 219,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p219"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah subyek hukum baik perseorangan persoonlijke atau badan hukum rechtpersoon sebagai pendukung hak dan kewajiban yang melakukantindak pidana dan mampu bertanggung jawab atas perbuatan pidana yang dilakukan tersebut secara hukum",
+      "line": 220,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 281,
+      "id": "p220"
+    },
+    {
+      "text": "menimbang bahwa dalam persidangan ini penuntut umum telah mengajukan seseorang sebagai terdakwa yang mengaku bernama supriyanto alias suprek bin sutrisno yang identitasnya seperti diuraikan di atas sesuai dengan yang disebutkan dalam surat dakwaan maupun berita acara pemeriksaan bap sehat fisik dan mentalnya terbukti dari sikap dan pernyataan pernyataan yang disampaikan dalam persidangan dan didakwa telah melakukan tindak pidana sebagaimana diuraikan dalam dakwaan tersebut di atas maka majelis hakim berpendapat bahwa yang dimaksud dengan barangsiapa tidak lain adalah terdakwa supriyanto alias suprek bin sutrisno tersebut",
+      "line": 221,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 628,
+      "id": "p221"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian berdasar pertimbangan hukum di atas unsur barang siapa dalam perkara ini telah terpenuhi",
+      "line": 222,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 120,
+      "id": "p222"
+    },
+    {
+      "text": "ad 2 dengan sengaja dan direncanakan terlebih dahulu",
+      "line": 223,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "p223"
+    },
+    {
+      "text": "menimbang bahwa kuhp tidak memberikan batasan tentang apa yang dimaksud dengan kesengajaan namun dalam penjelasan undang undang ini sendiri disebutkan bahwa seseorang yang melakukan perbuatan dengan sengaja haruslah dikehendaki dan diketahui atau diinsyafi akan akibat perbuatan itu bahwa di dalam hukum pidana ada 2 dua teori tentang kesengajaan yakni teori kehendak dan teori pengetahuan",
+      "line": 224,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 389,
+      "id": "p224"
+    },
+    {
+      "text": "menimbang bahwa pada umumnya teori pengetahuan yang banyak mengetahui menginsyafi atau mengerti perbuatannya yaitu tindakan yang dilakukan maupun akibat dan keadaan yang menyertainya bahwa selanjutnya kesengajan terdakwa harus ditujukan kepada hilangnya nyawa orang lain atau dengan kata lain matinya orang lain memang menjadi tujuan niat atau yang dimaksud oleh terdakwa",
+      "line": 225,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 371,
+      "id": "p225"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya terkait dengan kesengajaan menurut pendapat drs p a f lamintang sh dalam bukunya delik delik khusus kejahatan terhadap nyawa tubuh dan kesehatan dalam halaman 27 telah ditentukan unsur unsur yang dibuktikan yaitu",
+      "line": 226,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 240,
+      "id": "p226"
+    },
+    {
+      "text": "1 bahwa terdakwa mengetahui atau menghendaki tindakannya itu bertujuan untuk menghilangkan nyawa orang lain",
+      "line": 227,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 107,
+      "id": "p227"
+    },
+    {
+      "text": "2 bahwa terdakwa telah menghendaki yang akan dihilangkan itu adalah nyawa",
+      "line": 228,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 73,
+      "id": "p228"
+    },
+    {
+      "text": "3 bahwa terdakwa telah mengetahui yang hendak ia hilangkan itu ialah nyawa orang lain",
+      "line": 229,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 85,
+      "id": "p229"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum yang terungkap di persidangan bahwa",
+      "line": 230,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 74,
+      "id": "p230"
+    },
+    {
+      "text": "pada hari kamis tanggal 18 juli 2012 sekira pukul 14 00 wib terdakwa supriyanto als suprek bin sutrisno mempunyai rencana niat untuk melakukan pencurian truck dengan cara melumpuhkan korbannya sopirnya atau membuat pingsan terlebih dahulu yaitu dengan cara memberi racun apotas kemudian niat tersebut disampaikan kepada saksi sri puji subekti als iput binti karto utomo",
+      "line": 231,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 369,
+      "id": "p231"
+    },
+    {
+      "text": "bahwa racun apotas tersebut sudah dipersiapkan oleh terdakwa supriyanto alias suprek bin sutrisno jauh hari sebelumnya dengan membeli di pasar ampel boyolali seharga rp 4000 dan dibuat menjadi serbuk setelah kembali ke magelang terdakwa menyuruh saksi sri puji subekti als iput membeli 2 kapsul hemaviton selanjutnya pada waktu terdakwa bersama saksi sri puji subekti di pemakaman nambangan kota magelang oleh terdakwa 1 satu kapsul hemaviton dibuang isinya dan diganti serbuk racun apotas tersebut",
+      "line": 232,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 498,
+      "id": "p232"
+    },
+    {
+      "text": "bahwa terdakwa menyadari pemakaian apotas dalam jumlah banyak bisa menimbulkan kematian untuk anjing butuh 6 butir maka dengan jumlah sedikit setengah kapsul hemaviton tidak ada satu butir terdakwa berpikir hanya akan memuat pingsan atau tidak berdaya",
+      "line": 233,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 251,
+      "id": "p233"
+    },
+    {
+      "text": "bahwa setelah siap kemudian terdakwa membagi tugas dengan saksi sri puji subekti alias iput satu kapsul hemaviton yang sudah diganti isinya dengan serbuk racun apotas dan telah ditandai kemasannya dengan cara dilipat bagian ujungnya diserahkan kepada saksi sri puji subekti als iput yang nantinya agar diberikan kepada sesorang yang menjadi sasaran sbg korbannya dan satu kapsul lagi yang tidak diganti isinya agar diminum oleh saksi puji pada waktu t di truk bersama sasaran akan menjadi korban agar korban yang menjadi sasaran tertarik",
+      "line": 234,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 537,
+      "id": "p234"
+    },
+    {
+      "text": "bahwa terdakwa menyampaikan kepada saksi sri puji subekti alias iput agar mencari korban sopir truk yang sudah agak tua tidak ada kernetnya dan dibuat tidak sadar kira kira pas sampai daerah canguk",
+      "line": 235,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 197,
+      "id": "p235"
+    },
+    {
+      "text": "bahwa selanjutnya kira kira pada hari kamis tanggal 18 juli 2013 pukul 16 00 wib saksi sri puji subekti als iput dengan kriteria tersebut mencari korban di dekat lampu lalu lintas trafig light daerah canguk dekat pom bensin dan setelah melihat calon korban yang sesuai kriteria saksi si puji subekti alias iput melongok agar diperhatikan sopir korban",
+      "line": 236,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 350,
+      "id": "p236"
+    },
+    {
+      "text": "bahwa selanjutnya korban muh yahya mengatakan pada saksi sri puji subekti alias iput piye mbak melu po bagaimana mbak ikut apa dan dijawab oleh saksi sri puji subekti als iput yo ya",
+      "line": 237,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 181,
+      "id": "p237"
+    },
+    {
+      "text": "bahwa selanjutnya saksi sri puji subekti alias iput ikut naik truk bersama korban muh yahya mengambil pasir di muntilan",
+      "line": 238,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 119,
+      "id": "p238"
+    },
+    {
+      "text": "bahwa setelah mengambil pasir pada saat perjalanan sampai daerah blondo sekitar pukul 23 30 wib saksi sri puji subekti alias iput meminum kapsul hemaviton yang asli yang tidak diganti isinya dengan serbuk apotas untuk memancing korban muh yahya agar tertarik dan untuk minta hemaviton kepada saksi sri puji subekti als iput",
+      "line": 239,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 323,
+      "id": "p239"
+    },
+    {
+      "text": "bahwa selanjutnya korban muh yahya terpancing kemudian tertarik minta satu kapsul hemaviton yang masih ada dan dibawa oleh saksi sri puji subekti als iput",
+      "line": 240,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 154,
+      "id": "p240"
+    },
+    {
+      "text": "bahwa selanjutnya sesampai di depan gudang dolog mertoyudan saksi sri puji subekti memberikan satu kapsul hemaviton yang isinya telah diganti dengan serbuk racun apotas yang sebelumya telah dipersiapkan oleh terdakwa dan diberikan kepada saksi sri puji subekti",
+      "line": 241,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 260,
+      "id": "p241"
+    },
+    {
+      "text": "bahwa saksi sri puji subekti mengetahui dari awal kapsul hemaviton tersebut isinya telah diganti oleh terdakwa dengan serbuk racun apotas",
+      "line": 242,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 137,
+      "id": "p242"
+    },
+    {
+      "text": "bahwa pada saat sampai dekat gudang rosok kasio kota magelang korban merasakan tenggorokannya kering dan meminta saksi sri puji subekti untuk dicarikan aqua yang tidak dingin",
+      "line": 243,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 174,
+      "id": "p243"
+    },
+    {
+      "text": "bahwa sampai di depan pom bensin sukarno hatta sebelah utara terminal bus tidar kota magelang korban menghentikan truknya selanjutnya saksi sri puji subekti als iput turun untuk ke kamar mandi dan setelah kembali ke truk mendapati korban sudah tersungkur di belakang bak truk",
+      "line": 244,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 275,
+      "id": "p244"
+    },
+    {
+      "text": "bahwa selanjutnya saksi sri puji subekti als iput meminta saputro untuk mengangkat korban agar tidak tergeletak di tempat yang basah",
+      "line": 245,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 132,
+      "id": "p245"
+    },
+    {
+      "text": "bahwa selanjutnya saksi tri joko saputro bersama dengan saksi sri puji subekti meng angka korban ke bagian depan truk tersebut dan disandarkan disamping roda ban sebelah kiri",
+      "line": 246,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 174,
+      "id": "p246"
+    },
+    {
+      "text": "bahwa setelah mengetahui korban tidak sadarkan diri saksi sri puji subekti mendatangi terdakwa yang berada tidak jauh dari pom bensin dan mengatakan kae wonge wis semaput itu orangnya sudah pinsan",
+      "line": 247,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 196,
+      "id": "p247"
+    },
+    {
+      "text": "bahwa selanjutnya terdakwa menyuruh saksi sri puji subekti kembali ke pom bensin dan menunggui korban sedangkan terdakwa mencari bantuan kepada joko teman terdakwa untuk meng ang angkat dan membawa korban ke rumah sakit dan selanjutnya korban dibawa ke rst magelang",
+      "line": 248,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 265,
+      "id": "p248"
+    },
+    {
+      "text": "bahwa kemudian dari pemeriksaan dr guntur korban dinyatakan meninggal dalam perjalanan",
+      "line": 249,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "p249"
+    },
+    {
+      "text": "bahwa tujuan terdakwa menambil truk milik orang lain tanpa ijin untuk mendapatkan uang guna menebus sertifikat dan operasi usus buntu saksi sri puji subekti als iput",
+      "line": 250,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 165,
+      "id": "p250"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum tersebut niat terdakwa dan saksi sri puji subekti terdakwa dalam perkara terpisah dengan memberi racun apotas kepada korban adalah untuk membuat korban pingsan atau tidak berdaya maka terdakwa menggunakan serbuk racun apotas dalamjumlah sedikit setengah kapsul hemaviton yang menurut pikiran terdakwa hanya akan membuat pingsan korban dan fakta tersebut diperkuat dengan fakta begitu korban pingsan terdakwa menyuruh saksi sri puji subekti untuk segera dibawa ke rumah sakit agar segera mendapat pertolongan medis",
+      "line": 251,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 546,
+      "id": "p251"
+    },
+    {
+      "text": "sehingga berdasar fakta hukum dan pertimbangan hukum tersebut majelis hakim berkesimpulan dan berkeyakinan terdakwa tidak mempunyai niat untuk menghilangkan nyawa korban karenanya unsur dengan sengaja dan dengan rencana menghilangkan nyawa orang lain dalam pasal 340 kuhp dalam dakwaan primair jaksa penuntut tidak terpenuhi",
+      "line": 252,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 324,
+      "id": "p252"
+    },
+    {
+      "text": "ad 1 unsur pembunuhan",
+      "line": 258,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 21,
+      "id": "p258"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan pembunuhan sesuai dengan pasal 338 kuhp adalah dengan sengaja menghilangkan nyawa orang lain",
+      "line": 259,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 129,
+      "id": "p259"
+    },
+    {
+      "text": "menimbang bahwa oleh karenanya untuk terpenuhinya unsur ini unsur pembunuhan harus ada kesengajaan untuk menghilangkan nyawa orang lain",
+      "line": 260,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 135,
+      "id": "p260"
+    },
+    {
+      "text": "menimbang bahwa tentang kesengajaan sudah dipertimbangkan dalam mempertimbangkan dakwaan primair jaksa penuntut umum yang telah dinyatakan unsur kesengajaan tidak terpenuhi oleh karenanya pertimbangan majelis mengenai unsur kesengajaan dalam dakwaan primair jaksa penuntut umum tersebut diambil alih sebagai pertimbangan pula dalam mempertimbangkan unsur pembunuhan dalam dakwaan subsidair jaksa penuntut umum",
+      "line": 261,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 409,
+      "id": "p261"
+    },
+    {
+      "text": "menimbang bahwa oleh karena unsur kesengajaan tidak terpenuhi dengan demikian unsur pembunuhan dalam dakwaan subsidair jaksa penuntut umum juga tidak terpenuhi",
+      "line": 262,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 159,
+      "id": "p262"
+    },
+    {
+      "text": "menimbang bahwa oleh karena salah satu unsur dalam dakwaan subsidair jaksa penuntut umum melanggar pasal 339 kuhp tidak terpenuhi maka unsur selanjutnya tidak perlu dipertimbangkan lagi oleh karenanya dakwaan susidair jaksa penuntut haruslahdinyatakan tidak terbukti dan terdakwa haruslah dibebaskan dari dakwaan susidair",
+      "line": 263,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 321,
+      "id": "p263"
+    },
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 272,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p272"
+    },
+    {
+      "text": "menimbang bahwa mengenai unsur barang siapa telah dipertimbangkan majelis hakim dalam mempertimbangkan dakwaan primair jaksa penuntut yang unsur barang siapa tersebut telah siapa dalam mempertimbangkan dakwaan primair jaksa diambil alih dalam pertimbangan unsur barang siapa dalam dakwaan lebih subsidair jaksa penuntuk umum",
+      "line": 273,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 324,
+      "id": "p273"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian berdasar pertimbangan di atas unsur barang siapa dalam dakwaan lebih subsidair telah terpenuhi",
+      "line": 274,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 126,
+      "id": "p274"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang",
+      "line": 275,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 35,
+      "id": "p275"
+    },
+    {
+      "text": "menimbang bahwa pengertian mengambil adalah memindahkan sesuatu dari kekuasaan orang lain ke dalam kekuasaan pelaku dalam arti an penguasan secara nyata yaitu sesuatu itu harus sudah pindah dari tempat asalnya berada",
+      "line": 276,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 216,
+      "id": "p276"
+    },
+    {
+      "text": "menimbang bahwa pengertian sesuatu barang adalah segala sesuatu benda berwujud atau tidak berwujud yang dapat dipindahkan atau dikuasai dimana segala sesuatu benda itu mempunyai nilai bagi kehidupan seseorang baik yang bernilai emosional sentimental maupun yang bernilai ekonomis yaitu dapat ditentukan dinyatakan dengan sejumlah uang",
+      "line": 277,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 334,
+      "id": "p277"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum yang terungkap di persidangan",
+      "line": 278,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 62,
+      "id": "p278"
+    },
+    {
+      "text": "pada hari kamis tanggal 18 juli 2012 sekira pukul 14 00 wib terdakwa supriyanto als suprek bin sutrisno mempunyai rencana niat untuk melakukan pencurian truck dengan cara melumpuhkan korbannya sopirnya terlebih dahulu yaitu dengan cara memberi racun apotas kemudian niat terebut disampaikan kepada saksi sri puji subekti als iput binti karto utomo",
+      "line": 279,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 347,
+      "id": "p279"
+    },
+    {
+      "text": "bahwa selanjutnya saksi sri puji subekti mencari korban sopir truk dengan kriteria sudah agak tua sendiri tidak ada kernet dan setelah saksi sri puji subekti mendapatkan korban yaitu muh yahya saksi sri puji subekti atas ajakan korban naik ke truk dyna yang dikendarai oleh korban muh yahya dan duduk disamping korban",
+      "line": 280,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 317,
+      "id": "p280"
+    },
+    {
+      "text": "bahwa di perjalanan saksi sri puji subekti memberikan kapsul hemaviton yang isinya telah diganti dengan serbuk apotas oleh terdakwa kepada korban muh yahya yang kemudian diminum oleh korban selanjutnya sesampai di dekat pom bensin sukarno hatta sebelah utara terminal magelang korban tersungkur dan tidak sadarkan diri yang kemudian dibawa ke rst magelang oleh saksi sri puji subekti bersama dengan joko teman terdakwa sedangkan terdakwa mengambil dan mengendarai truk toyota dyna warna merah nopol ad 1803 ad yang semula dikendarai oleh korban",
+      "line": 281,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 544,
+      "id": "p281"
+    },
+    {
+      "text": "bahwa selanjutnya terdakwa bersama saksi sri puji subekti membawa truk tersebut ke boyolali dan dirubah cat bak truk tersebut menjadi warna hitam dan kemudian plat nomor polisinya juga diganti oleh terdakwa menjadi nopol l 1804 wk dan seseorang yang mengaku slamet seharga rp 4 500 000 dan truk dibawa kembali oleh terdakwa ke boyolali",
+      "line": 282,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 335,
+      "id": "p282"
+    },
+    {
+      "text": "bahwa akibat perbuatan terdakwa selain korban meninggal juga merugikan orang lain sebesar rp 130 000 000 menimbang bahwa dari fakta hukum tersebut terdakwa telah mengambil barang berupa truk toyota dyna yang semula dikendarai oleh korban muh yahya berpindah dalam kekuasaan terdakwa sehingga merugikan orang lain sebesar rp 130 000 000",
+      "line": 283,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 335,
+      "id": "p283"
+    },
+    {
+      "text": "menimbang bahwa berdasar pertimbangan hukum tersebut unsur mengambil sesuatu barang dalam perkara ini telah terpenuhi",
+      "line": 284,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 117,
+      "id": "p284"
+    },
+    {
+      "text": "ad 3 unsur yang seluruhnya sebagian kepunyaan orang lain",
+      "line": 285,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 56,
+      "id": "p285"
+    },
+    {
+      "text": "menimbang bahwa pengertian yang sebagian atau seluruhnya kepunyaan orang lain adalah segala sesuatu benda tersebut dimiliki oleh seseorang secara sah dilihat dari segi hukum maupun dari segi haknya baik itu secara utuh menyeluruh benda itu atau hanya secara tidak utuh sebagian benda itu jadi dalam hal ini segala sesuatu benda tersebut bukanlah milik dari pelaku baik seluruhnya maupun sebagian",
+      "line": 286,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 395,
+      "id": "p286"
+    },
+    {
+      "text": "menimbang bahwa truk toyota dyna warna merah nopol ad 1803 ad yang dikendarai dan dikuasai oleh korban muh yahya yang kemudian diambil oleh terdakwa diganti plat nopolnya menjadi l 1804 wk adalah milik saksi guntoro yang memang diserahkan kepada korban muh yahya untuk mengambil pasir bukan milik terdakwa tapi milik orang lain",
+      "line": 287,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 327,
+      "id": "p287"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum tersebut unsur yang seluruhnya atau sebagian kepunyaan orang lain dalam perkara ini telah terpenuhi",
+      "line": 288,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 132,
+      "id": "p288"
+    },
+    {
+      "text": "ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 289,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p289"
+    },
+    {
+      "text": "menimbang bahwa pengertian untuk dimiliki secara melawan hukum juga berarti untuk dimiliki secara melawan hak artinya perbuatan seseorang dilakukan dengan maksud untuk menguasai dan memiliki suatu barang tanpa ijin dari pemiliknya",
+      "line": 290,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 230,
+      "id": "p290"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum yang terungkap di persidangan terdakwa mengambil truk bersama dengan saksi sri puji subekti dari yang semula dikendarai oleh korban muh yahya setelah korban dibuat pingsan atau tidak berdaya setelah korban oleh saksi sri puji subekti diberi kapsul hemaviton yang isinya telah diganti dengan serbuk racun apotas oleh saksi sri puji yang telah dipersiapkan oleh terdakwa",
+      "line": 291,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 401,
+      "id": "p291"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya oleh terdakwa terhadap truk tersebut dirubah warna baknya menjadi hitam dan mengganti plat nopol dengan ad 1804 wk yang kemudian bak truk dijual kepada seseorang yang mengaku bernama slamet seharga rp 4 500 000 tanpa seijin korban muh yahya ataupun pemiliknya saksi guntoro",
+      "line": 292,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 301,
+      "id": "p292"
+    },
+    {
+      "text": "menimbang bahwa uang hasil penjualan bak truk telah digunakan untuk operasi usus buntu saksi sri puji subekti dan kebutuhan sehar hari",
+      "line": 293,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 134,
+      "id": "p293"
+    },
+    {
+      "text": "menimbang bahwa berdasar pertimbangan tersebut unsur dengan maksud untuk dimiliki secara melawan hukum dalam perkara ini telah terpenuhi",
+      "line": 294,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 136,
+      "id": "p294"
+    },
+    {
+      "text": "ad 5 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud akan menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan terpergok supaya ada kesempatan bagi dirinya sendiri atau bagi kawannya yang turut melakukan kejahatan itu akan melarikan diri atau supaya barang yang dicurinya tetap ada di tangannya",
+      "line": 295,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 374,
+      "id": "p295"
+    },
+    {
+      "text": "menimbang bahwa melakukan kekerasan artinya mempergunakan tenaga atau kekuatan jasmani tidak kecil secara tidak syah misalnya memukul dengan tangan atau dengan segala macam senjata menyepak menendang dan sebagainya",
+      "line": 296,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 214,
+      "id": "p296"
+    },
+    {
+      "text": "meimbang bahwa yang disamakan dengan kekerasan menurut pasal 89 kuhp ini adalah membuat orang menjadi pingsan atau tidak berdaya pingsan artinya tidak ingat atau tidak sadarkan diri upaya memberi racun kecubung atau lain lain obat sehingga orangnya tidak ingat lagi orang yang pingsan tidak mengetahui akan apa yang terjadi pada dirinya",
+      "line": 297,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 336,
+      "id": "p297"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum di persidangan untuk mempermudah terdakwa mengambil truk yang akan dijadikan sasaran telah mempersiapkan 2 kapsul hemaviton yang dibeli olehsaksi sri puji subekti als iput terdakwa dalam perkara terpisah yang salah satunya isinya telah diganti dengan serbuk racun apotas dan diberi tanda dengan dilipat ujung kemasannya dan satu lagi tidak diganti isinya untuk diminum saksi sri puji subekti guna memancing korban untuk meminta hemaviton kepada saksi sri puji sub bekti",
+      "line": 298,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 502,
+      "id": "p298"
+    },
+    {
+      "text": "bahwa setelah saksi sri puji subekti mendapatkan korban yang menjadi sasaran untuk diambil truknya sesuai kriteria yang telah ditentukan oleh terdakwa dimana saksi sri puji subekti ikut naik truk bersama korban muh yahya dan dalam perjalanan setelah mengambil pasir atas permintaan korban muh yahya yang terpancing saat saksi sri puji subekti meminum hemaviton yang tidak diganti isinya telah memberikan kapsul hemaviton yang isinya telah diganti dengan serbuk apotas setelah meminum hemaviton yang isinya telah diganti racun apotas korban merasakan tenggorokannya panas dan meminta kepada saksi untuk dibelikan aqua dan sesampai di dekat pom bensin sukarno hatta daerah canguk sebelah utara terminal magelang sewaktu ditinggal saksi sri puji subekti ke kamar mandi korban tersungkur pingsan di belakang bak truk",
+      "line": 299,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 812,
+      "id": "p299"
+    },
+    {
+      "text": "bahwa setelah saksi sri puji subekti kembali dari kamar mandi dan mendapati korban pingsan kemudian minta kepada saksi tri joko saputro untuk membantu mengangkat korban stelah saksi tri joko saputro sampai dekat truk warna merah mendapati korban dalam keadaan tidak sadar pingsan badan lemas dan masih han mengangkat korban untuk dipindah ke tempat yang tidak basah kemudian disandarkan pada ban depan seblah kiri",
+      "line": 300,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 413,
+      "id": "p300"
+    },
+    {
+      "text": "menimbang setelah korban pingsan saksi sri puji subekti mendatangi terdakwa yang berada di canguk dekat trafig light dan mengatakan kalau korban sudah pingsan",
+      "line": 301,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 158,
+      "id": "p301"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya terdakwa datang dan mendapati korban tidak sadarkan diri menyuruh saksi sri puji subekti membawa ke rst magelang bersama joko teman terdakwa dengan mobil colt dan terdakwa mengambil truk toyota dyna yang semula dikemudikan moh yahya korban yang kemudian bak truk dijual oleh terdakwa seharga rp 4 500 000 sedangkan truk masih ada pada terdakwa",
+      "line": 302,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 371,
+      "id": "p302"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum tersebut korban yang semula sehat dan tidak ada keluhan penyakit sebagaimana keterangan saksi yulianto bin mardi menantu korban setelah diberi serbuk racun apotas dalam kemasan hemaviton oleh saksi sri puji subekti sebagaimana keterangan saksi sri puji subekti merasakan tenggorokannya panas dan akhirnya tidak sadarkan diri",
+      "line": 303,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 357,
+      "id": "p303"
+    },
+    {
+      "text": "menimbang bahwa terdakwa dan saksi sri puji subekti memberi racun apotas kepada korban muh yahya supaya tidak sadarkan diri agar terdakwa mudah untuk mengambil truk toyota dyna tersebut",
+      "line": 304,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 185,
+      "id": "p304"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud akan menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan terpergok supaya ada kesempatan bagi dirinya sendiri atau bagi kawannya yang turut melakukan kejahatan itu akan melarikan diri atau supaya barang yang dicurinya tetap ada di tangannya dalam perkara ini telah terpenuhi",
+      "line": 305,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 453,
+      "id": "p305"
+    },
+    {
+      "text": "ad 6 unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 306,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 63,
+      "id": "p306"
+    },
+    {
+      "text": "menimbang bahwa pengertian dilakukan oleh dua orang atau lebih dengan bersekutu perbuatan tersebut dilakukan oleh dua orang atau lebih dengan kerjasama dan pembagian tugas dan peran masing masing dan dilaksanakan oleh para pelaku",
+      "line": 307,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 229,
+      "id": "p307"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum yang terungkap di persidangan terdakwa sudah menyampaikan niat dan idenya kepada saksi sri puji subekti untuk melakukan pencurian dengan menggunakan racun apotas selanjutnya atas ide tersebut terdakwa menyuruh saksi sri puji subekti membeli kapsul hemaviton yang kemudian salah satunya isinya diganti dengan serbuk apotas dan yang sebelumnya telah dibeli terdakwa di boyolali kemudian diberi tanda pada ujung kemasannya sedangkan yang satuya isinya tidak diganti",
+      "line": 308,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 495,
+      "id": "p308"
+    },
+    {
+      "text": "menimbang bahwa selanjutya terdakwa menyampaikan kepada saksi sri puji subekti agar mencari sopir truk dengan kriteria yang sudah agak tua dan sendiri tidak ada kernetnya kemudian saksi sri puji subekti mencari sasaran yang akan dijadikan korban denganwarna merah dengan sopir sebagaimana kriteria yang disampaikan oleh terdakwa saksi sri puji subekti menegakkan kepala untuk menarik perhatian korban muh yahya yang kemudian mengatakan melu po mbak ikut apa mbak dan dijawab saksi sri puji subekti dengan mengatakan yo ya yang selanjutnya saksi sri puji subekti masuk ke mobil truk duduk disamping korban ikut mengambil pasir ke muntilan dalam perjalanan kembali ke magelang setelah mengambil pasir saksi sri puji subekti minum hemaviton yang tidak diganti isinya untuk memancing korban dan korban terpancing dan meminta hemaviton kepada saksi sri puji subekti kemudian diberikan satu hemaviton yang isinya telah diganti oleh terdakwa dan ditandai dengan dilipat ujung kemasan hemaviton",
+      "line": 309,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 986,
+      "id": "p309"
+    },
+    {
+      "text": "selanjutnya beberapa saat setelah minum hemaviton tersebut saksi merasakan panas pada kerongkongan dan sesampai dekat pom bensin soekarno hatta korban tidak sadarkan diri dan jatuh tersungkur sewaktu ditinggal saksi sri puji subekti ke toilet setelah korban jatuh saksi memberitahukan kepada terdakwa yang sudah menunggu dekat trafig light canguk memberitahu tahu terdakwa bahwa korban telah pingsan",
+      "line": 310,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 399,
+      "id": "p310"
+    },
+    {
+      "text": "bahwa selanjutnya korban dibawa ke rst magelang oleh saksi sri puji subekti dan joko teman terdakwa dan terdakwa langsung mengambil truk yang pada akhirnya bak truk dijual oleh terdakwa seharga rp 4 500 000 dan truk ditaruh di boyolali karena belum laku dijual",
+      "line": 311,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 260,
+      "id": "p311"
+    },
+    {
+      "text": "menimbang bahwa tujuan terdakwa mengambil truk tersebut guna mendapatkan uang untuk menebus sertikat dan operasi usus buntu saksi sri puji subekti",
+      "line": 312,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "p312"
+    },
+    {
+      "text": "menimbang bahwa dari rangkaian fakta hukum tersebut telah secara nyata terdapat kerjasama dan pembagian tugas diantara terdakwa dengan saksi sri puji subekti terdakwa dalam perkara terpisah sehingga truk dapat diambil dengan mudah tanpa ijin dari korban yang sudah dibuat tidak berdaya atau pingsan oleh terdakwa dan saksi sri puji subekti",
+      "line": 313,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 339,
+      "id": "p313"
+    },
+    {
+      "text": "menimbang bahwa berdasar pertimbangan hukum tersebut unsur dilakukan oleh 2 dua orang dengan bersekutu dalam perkara ini telah terpenuhi",
+      "line": 314,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 136,
+      "id": "p314"
+    },
+    {
+      "text": "ad 3 unsur mengakibatkan matinya orang",
+      "line": 315,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 38,
+      "id": "p315"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum yang terungkap di persidangan korban muh yahya beberapa saat setelah diberikan hemaviton oleh saksi sri puji subekti yang isinya telah diganti dengan serbuk apotas oleh terdakwa kerongkongannya terasa panas dan akhirnya jatuh tersungkur tidak sadarkan diri pingsan di dekat pom bensin soekarno hatta yang kemudian dibawa ke rumah sakit tentara magelang oleh saksi sri puji subekti dan joko teman terdakwa yang kemudian ditangani oeh dr guntur heri putranto namun ternyata sudah meninggal dalam perjalanan ke rst sebagaimana surat keterangan kematian atas nama muh yahya",
+      "line": 316,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 602,
+      "id": "p316"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan ahli dr guntur heri putranto akibat dari minum jenis racun apotas dalam bentuk serbuk yang dimasukkan dalam kapsul dalam perkara ini kapsul hemaviton memang reaksi tubuh tidak langsung muntah karena dibalut kapsul maka efeknya langsung ke dasar lambung dan akibatnya korban tidak sadarkan diri atau pingsan yang kemudian meninggal",
+      "line": 317,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 362,
+      "id": "p317"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum tersebut unsur mengakibatkan matinya orang dalam perkara ini telah terpenuhi",
+      "line": 318,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 109,
+      "id": "p318"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum tersebut di atas majelis hakim akan mempertimbangkan tentang terbukti tidaknya terdakwa melakukan tindak pidana sebagaimana yang didakwakan oleh jaksa penuntut umum dan apakah terdakwa mampu mempertanggungjawabkan perbuatannya",
+      "line": 207,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 272,
+      "id": "c207"
+    },
+    {
+      "text": "menimbang bahwa untuk mempersingkat uraian pertimbangan dalam putusan ini maka segala sesuatu yang terjadi dalam pemeriksaan persidangan dan belum termuat dalam putusan ini akan menunjuk pada berita acara persidangan dan dianggap telah termuat secara lengkap dan menjadi satu kesatuan dengan putusan ini",
+      "line": 208,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 303,
+      "id": "c208"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah perbuatan terdakwa telah memenuhi unsur unsur tindak pidana yang didakwakan kepadanya",
+      "line": 209,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 156,
+      "id": "c209"
+    },
+    {
+      "text": "menimbang bahwa terdakwa diajukan dipersidangan dengan dakwaan subsidair itas",
+      "line": 210,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "c210"
+    },
+    {
+      "text": "primair melanggar pasal 340 kuhp",
+      "line": 211,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 32,
+      "id": "c211"
+    },
+    {
+      "text": "subsidair",
+      "line": 212,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 9,
+      "id": "c212"
+    },
+    {
+      "text": "lebih subsidair melanggar pasal 365 ayat 2 ke 2 dan ayat 3 kuhp",
+      "line": 213,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 63,
+      "id": "c213"
+    },
+    {
+      "text": "lebih subsidair lagi melanggar pasal 363 ayat 1 ke 4 sehingga majelis hakim berdasarkan fakta fakta hukum yang terungkap di persidangan majelis hakim akan membuktikan tentang terbukti tidaknya terdakwa atas dakwaan jaksa penuntut umum tersebut",
+      "line": 214,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 243,
+      "id": "c214"
+    },
+    {
+      "text": "menimbang bahwa oleh karena terdakwa didakwa oleh jaksa penuntut umum dengan dakwaaan berbentuk subsidair itas maka majelis akan membuktikan dakwaan primair terlebih dahulu apabila dakwaan primair tidak terbukti selanjutnya akan dibuktikan dakwaan subsidair dan seterusnya sampai dakwaan dinyatakan terbukti atau keseluruhan dakwaan tidak terbukti",
+      "line": 215,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 347,
+      "id": "c215"
+    },
+    {
+      "text": "menimbang bahwa terdakwa didakwa dengan dakwaan primair melanggar pasal 340 kuhp yang unsur unsurnya",
+      "line": 216,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 100,
+      "id": "c216"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 217,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c217"
+    },
+    {
+      "text": "2 dengan sengaja dan direncanakan terlebih dahulu 3 menghilangkan nyawa orang lain",
+      "line": 218,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "c218"
+    },
+    {
+      "text": "menimbang bahwa oleh karenanya salah satu unsur dalam dakwaan primair jaksa penuntut umum tidak terpenuhi maka dakwaan primair jaksa penuntut umum haruslah dinyatakan tidak terbukti dan terdakwa harus dibebaskan dari dakwaan primair",
+      "line": 253,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 232,
+      "id": "c253"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya majelis akan membuktikan dan mempertimbangkan dakwaan subsidair jaksa penuntut umum melanggar pasal 339 kuhp yang unsur unsurnya",
+      "line": 254,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 156,
+      "id": "c254"
+    },
+    {
+      "text": "1 unsur pembunuhan",
+      "line": 255,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 18,
+      "id": "c255"
+    },
+    {
+      "text": "2 unsur diikuti disertai atau didahului dengan tindak pidana",
+      "line": 256,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "c256"
+    },
+    {
+      "text": "3 unsur dengan maksud untuk memudahkan perbuatan itu 4 unsur melepaskan diri sendiri atau kawannya jika tertangkap tangan",
+      "line": 257,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 121,
+      "id": "c257"
+    },
+    {
+      "text": "menimbang bahwa selajutnya majelis hakim akan mempertimbangkan dakwaan lebih subsidair jaksa penuntut umum melanggar pasal 365 ayat 2 ke 2 dan ayat 3 kuhp yang unsur unsurnya",
+      "line": 264,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 174,
+      "id": "c264"
+    },
+    {
+      "text": "1 unsur barang siapa",
+      "line": 265,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "c265"
+    },
+    {
+      "text": "2 unsur mengambil sesuatu barang",
+      "line": 266,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 32,
+      "id": "c266"
+    },
+    {
+      "text": "3 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 267,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "c267"
+    },
+    {
+      "text": "4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 268,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "c268"
+    },
+    {
+      "text": "5 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud akan menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan terpergok supaya ada kesempatan bagi dirinya sendiri atau bagi kawannya yang turut melakukan kejahatan itu akan melarikan diri atau supaya barang yang dicurinya tetap ada di tangannya",
+      "line": 269,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 371,
+      "id": "c269"
+    },
+    {
+      "text": "6 unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 270,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "c270"
+    },
+    {
+      "text": "7 unsur mengakibatkan orang mati",
+      "line": 271,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 32,
+      "id": "c271"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 340 KUHP"
+      ],
+      "charge": "dakwaan primair",
+      "source_span": {
+        "start_line": 216,
+        "start_column": 0,
+        "end_line": 253,
+        "end_column": 232
+      },
+      "passage_ids": [
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238",
+        "p239",
+        "p240",
+        "p241",
+        "p242",
+        "p243",
+        "p244",
+        "p245",
+        "p246",
+        "p247",
+        "p248",
+        "p249",
+        "p250",
+        "p251",
+        "p252"
+      ],
+      "context_ids": [
+        "c216",
+        "c217",
+        "c218",
+        "c253"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 barang siapa",
+          "source_span": {
+            "start_line": 219,
+            "start_column": 0,
+            "end_line": 222,
+            "end_column": 120
+          },
+          "passage_ids": [
+            "p219",
+            "p220",
+            "p221",
+            "p222"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 dengan sengaja dan direncanakan terlebih dahulu",
+          "source_span": {
+            "start_line": 223,
+            "start_column": 0,
+            "end_line": 252,
+            "end_column": 324
+          },
+          "passage_ids": [
+            "p223",
+            "p224",
+            "p225",
+            "p226",
+            "p227",
+            "p228",
+            "p229",
+            "p230",
+            "p231",
+            "p232",
+            "p233",
+            "p234",
+            "p235",
+            "p236",
+            "p237",
+            "p238",
+            "p239",
+            "p240",
+            "p241",
+            "p242",
+            "p243",
+            "p244",
+            "p245",
+            "p246",
+            "p247",
+            "p248",
+            "p249",
+            "p250",
+            "p251",
+            "p252"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "articles": [
+        "Pasal 339 KUHP"
+      ],
+      "charge": "dakwaan subsidair",
+      "source_span": {
+        "start_line": 254,
+        "start_column": 0,
+        "end_line": 263,
+        "end_column": 321
+      },
+      "passage_ids": [
+        "p258",
+        "p259",
+        "p260",
+        "p261",
+        "p262",
+        "p263"
+      ],
+      "context_ids": [
+        "c254",
+        "c255",
+        "c256",
+        "c257"
+      ],
+      "elements": [
+        {
+          "id": "a2_u1",
+          "heading": "ad 1 unsur pembunuhan",
+          "source_span": {
+            "start_line": 258,
+            "start_column": 0,
+            "end_line": 262,
+            "end_column": 159
+          },
+          "passage_ids": [
+            "p258",
+            "p259",
+            "p260",
+            "p261",
+            "p262"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "articles": [
+        "Pasal 365 ayat 2 ke-2 dan ayat 3 KUHP"
+      ],
+      "charge": "dakwaan lebih subsidair",
+      "source_span": {
+        "start_line": 264,
+        "start_column": 0,
+        "end_line": 318,
+        "end_column": 109
+      },
+      "passage_ids": [
+        "p272",
+        "p273",
+        "p274",
+        "p275",
+        "p276",
+        "p277",
+        "p278",
+        "p279",
+        "p280",
+        "p281",
+        "p282",
+        "p283",
+        "p284",
+        "p285",
+        "p286",
+        "p287",
+        "p288",
+        "p289",
+        "p290",
+        "p291",
+        "p292",
+        "p293",
+        "p294",
+        "p295",
+        "p296",
+        "p297",
+        "p298",
+        "p299",
+        "p300",
+        "p301",
+        "p302",
+        "p303",
+        "p304",
+        "p305",
+        "p306",
+        "p307",
+        "p308",
+        "p309",
+        "p310",
+        "p311",
+        "p312",
+        "p313",
+        "p314",
+        "p315",
+        "p316",
+        "p317",
+        "p318"
+      ],
+      "context_ids": [
+        "c264",
+        "c265",
+        "c266",
+        "c267",
+        "c268",
+        "c269",
+        "c270",
+        "c271"
+      ],
+      "elements": [
+        {
+          "id": "a3_u1",
+          "heading": "ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 272,
+            "start_column": 0,
+            "end_line": 274,
+            "end_column": 126
+          },
+          "passage_ids": [
+            "p272",
+            "p273",
+            "p274"
+          ]
+        },
+        {
+          "id": "a3_u2",
+          "heading": "ad 2 unsur mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 275,
+            "start_column": 0,
+            "end_line": 284,
+            "end_column": 117
+          },
+          "passage_ids": [
+            "p275",
+            "p276",
+            "p277",
+            "p278",
+            "p279",
+            "p280",
+            "p281",
+            "p282",
+            "p283",
+            "p284"
+          ]
+        },
+        {
+          "id": "a3_u3",
+          "heading": "ad 3 unsur yang seluruhnya sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 285,
+            "start_column": 0,
+            "end_line": 288,
+            "end_column": 132
+          },
+          "passage_ids": [
+            "p285",
+            "p286",
+            "p287",
+            "p288"
+          ]
+        },
+        {
+          "id": "a3_u4",
+          "heading": "ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 289,
+            "start_column": 0,
+            "end_line": 294,
+            "end_column": 136
+          },
+          "passage_ids": [
+            "p289",
+            "p290",
+            "p291",
+            "p292",
+            "p293",
+            "p294"
+          ]
+        },
+        {
+          "id": "a3_u5",
+          "heading": "ad 5 unsur kekerasan atau ancaman kekerasan untuk memudahkan pencurian atau melarikan diri atau menguasai barang",
+          "source_span": {
+            "start_line": 295,
+            "start_column": 0,
+            "end_line": 305,
+            "end_column": 453
+          },
+          "passage_ids": [
+            "p295",
+            "p296",
+            "p297",
+            "p298",
+            "p299",
+            "p300",
+            "p301",
+            "p302",
+            "p303",
+            "p304",
+            "p305"
+          ]
+        },
+        {
+          "id": "a3_u6",
+          "heading": "ad 6 unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 306,
+            "start_column": 0,
+            "end_line": 314,
+            "end_column": 136
+          },
+          "passage_ids": [
+            "p306",
+            "p307",
+            "p308",
+            "p309",
+            "p310",
+            "p311",
+            "p312",
+            "p313",
+            "p314"
+          ]
+        },
+        {
+          "id": "a3_u7",
+          "heading": "ad 3 unsur mengakibatkan matinya orang",
+          "source_span": {
+            "start_line": 315,
+            "start_column": 0,
+            "end_line": 318,
+            "end_column": 109
+          },
+          "passage_ids": [
+            "p315",
+            "p316",
+            "p317",
+            "p318"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 207,
+    "end_line": 318,
+    "source_span": {
+      "start_line": 207,
+      "start_column": 0,
+      "end_line": 318,
+      "end_column": 109
+    },
+    "notes": [
+      "Source labels the final death-result discussion as ad 3 after ad 6, although the charge inventory lists it as element 7; original heading retained."
+    ]
+  }
+}

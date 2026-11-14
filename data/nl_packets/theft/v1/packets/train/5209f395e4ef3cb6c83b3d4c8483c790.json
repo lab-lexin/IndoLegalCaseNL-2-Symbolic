@@ -1,0 +1,669 @@
+{
+  "packet_id": "5209f395e4ef3cb6c83b3d4c8483c790",
+  "case_id": "5209f395e4ef3cb6c83b3d4c8483c790",
+  "case_label": "5209f395e4ef3cb6c83b3d4c8483c790.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/5209f395e4ef3cb6c83b3d4c8483c790.xml",
+    "sha256": "a1d610f5278c5219c3177c1d5664b4fa12ab8d8716588449f18413eb57446141",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa berdasarkan praktek peradilan dan doktrin hukum acara pidana yang diikuti hingga sekarang ini bahwa apabila surat dakwaan penuntut umum disusun secara alternatif maka dapat memberikan pilihan kepada majelis hakim untuk mempertimbangkan dakwaan mana yang dianggap sesuai dengan fakta fakta hukum yang terungkap dipersidangan",
+      "line": 120,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 339,
+      "id": "p120"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim akan mempertimbangkan dakwaan kedua sebagaimana diatur dan diancam pidana dalam pasal",
+      "line": 121,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "p121"
+    },
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 130,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p130"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksudkan dengan barangsiapa dalam hal ini adalah orang perseorangan selaku subyek hukum yang didakwa melakukan suatu tindak pidana dimana yang bersangkutan sedang dihadapkan ke persidangan dan apabila perbuatannya memenuhi unsur unsur dari tindak pidana yang didakwakan maka orang tersebut akan dinyatakan sebagai pelaku tindak pidana",
+      "line": 131,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 358,
+      "id": "p131"
+    },
+    {
+      "text": "menimbang bahwa dalam persidangan terdakwa imron bin muhajir telah membenarkan identitas dirinya sebagaimana yang termuat dalam surat dakwaan penuntut umum dan pengakuan terdakwa sepanjang mengenai identitas dirinya tersebut didukung oleh keterangan para saksi diantaranya saksi mukhlason dan saksi humaidi maka majelis berpendapat dalam perkara ini tidak terdapat error in persona kekeliruan dalam mengadili orang sehingga yang dimaksudkan dengan barangsiapa dalam perkara ini adalah terdakwa imron bin muhajir yang lebih lanjut akan diteliti apakah perbuatan terdakwa tersebut memenuhi seluruh unsur dari tindak pidana yang didakwakan kepadanya",
+      "line": 132,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 646,
+      "id": "p132"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur barangsiapa telah terpenuhi",
+      "line": 133,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "p133"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 134,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "p134"
+    },
+    {
+      "text": "menimbang bahwa unsur ini mengandung tiga elemen antara lain elemen mengambil barang sesuatu dan barang tersebut seluruhnya atau sebagian adalah kepunyaan orang lain",
+      "line": 135,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 165,
+      "id": "p135"
+    },
+    {
+      "text": "menimbang bahwa untuk membuktikan unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain maka majelis hakim akan menguraikan satu demi satu elemen yang terdapat dalam unsur ini sebagai berikut",
+      "line": 136,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 219,
+      "id": "p136"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan elemen mengambil yakni memindahkan barang sesuatu yang belum ada dalam kekuasaannya pelaku ke sesuatu tempat dari tempat semula barang tersebut berada sehingga barang tersebut menjadi ada dalam kekuasaannya pelaku",
+      "line": 137,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 250,
+      "id": "p137"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi keterangan terdakwa dan barang bukti dipersidangan terungkap fakta hukum sebagai berikut",
+      "line": 138,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 139,
+      "id": "p138"
+    },
+    {
+      "text": "bahwa benar kejadiannya pada hari minggu tanggal 17 april 2016 sekitar pukul 20 15 wib di jalan raya dusun rejoso lor desa rejoso kecamatan rejoso kabupaten pasuruan",
+      "line": 139,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 165,
+      "id": "p139"
+    },
+    {
+      "text": "bahwa benar barang yang diambil adalah 1 satu unit sepeda motor yamaha vixion warna putih tahun 2014 nopol n 3905 tai milik korban mukhlason",
+      "line": 140,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 140,
+      "id": "p140"
+    },
+    {
+      "text": "bahwa benar terdakwa melakukan pencurian dengan kekerasan bersama teman yang bernama habibur rahman iwan dan adi",
+      "line": 141,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 112,
+      "id": "p141"
+    },
+    {
+      "text": "bahwa benar awalnya terdakwa bersama dengan habibur rahman iwan dan adi mempunyai niat untuk melakukan pencurian sepeda motor di daerah rejoso selanjutnya dengan menumpang mobil pick up milik orang yang terdakwa tidak kenal kami berempat berangkat dari rumah dan turun di perempatan warung dowo",
+      "line": 142,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 294,
+      "id": "p142"
+    },
+    {
+      "text": "bahwa benar setelah turun kami menumpang lagi truck sapi ke arah pasar kebonagung pasuruan sesampai di pasar kebonagung pasuruan kami jalan menuju ke terminal lama pasuruan dan sesampainya di terminal lama pasuruan kami menghentikan truck gandeng dan menaikinya hingga sampai daerah rejoso sekitar pukul 18 00 wib selanjutnya kami berempat turun di daerah rejoso",
+      "line": 143,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 362,
+      "id": "p143"
+    },
+    {
+      "text": "bahwa benar selanjutnya terdakwa dan teman teman masuk ke jalan rejoso lor kasuran termasuk ds rejoso lor kecamatan rejoso kabupaten pasuruan kemudian sekitar jam 20 00 wib terdakwa melihat ada 2 dua orang mengendarai sepeda motor yamaha vixion melintas di depan terdakwa langsung terdakwa menyenteri ke dua orang tersebut hingga membuat sepeda motor berhenti",
+      "line": 144,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 359,
+      "id": "p144"
+    },
+    {
+      "text": "bahwa benar selanjutnya terdakwa dan teman teman mendatangi korban dengan membawa senjata tajam dan menyuruh korban menyerahkan sepeda motornya akan tetapi korban yang mengemudikan sepeda motor melawan hingga akhirnya teman terdakwa yang bernama iwan membacok leher korban menggunakan pedang miliknya hingga tewas sedangkan penumpang yang dibelakang berteriak minta tolong",
+      "line": 145,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 372,
+      "id": "p145"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian perbuatan terdakwa bersama sama teman temannya yang mengambil barang barang tersebut milik saksi mukhlason dan membawanya pergi menurut majelis hakim haruslah dipandang barang barang tersebut yang sebelumnya tidak berada dalam kekuasaannya menjadi berada dalam kekuasaannya terdakwa dengan demikian elemen mengambil dalam unsur ini telah terpenuhi",
+      "line": 146,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 379,
+      "id": "p146"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya yang dimaksud dengan elemen barang sesuatu yakni segala jenis barang yang berwujud maupun tidak berwujud yang mempunyai nilai ekonomis",
+      "line": 147,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 162,
+      "id": "p147"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan sebagaimana telah dipertimbangkan dimuka bahwa barang yang diambil oleh terdakwa bersama teman temannya apabila dinilai dengan sejumlah uang adalah sekitar rp 24 000 000 000 dua puluh empat juta rupiah",
+      "line": 148,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 270,
+      "id": "p148"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian dapatlah disimpulkan bahwa barang barang sebagaimana diuraikan dimuka adalah barang yang mempunyai nilai ekonomis sehingga elemen barang sesuatu telah terpenuhi",
+      "line": 149,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 192,
+      "id": "p149"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan elemen barang tersebut sebagian atau seluruhnya adalah kepunyaan orang lain mengandung arti bahwa barang tersebut haruslah nyata merupakan hak milik orang lain dan berada dalam kekuasaannya orang itu",
+      "line": 150,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 236,
+      "id": "p150"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan bahwa barang tersebut diatas adalah milik saksi khusnul hasan sehingga dengan demikian elemen barang tersebut sebagian atau seluruhnya adalah kepunyaan orang lain telah terpenuhi pula",
+      "line": 151,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 252,
+      "id": "p151"
+    },
+    {
+      "text": "menimbang bahwa oleh karena semua elemen dalam unsur ini telah terpenuhi berdasarkan pertimbangan tersebut diatas maka majelis berpendapat unsur ke 2 ini telah terpenuhi",
+      "line": 152,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 169,
+      "id": "p152"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 153,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p153"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum dipersidangan terungkap bahwa terdakwa bersama teman temannya tersebut saat mengambil barang barang tersebut adalah secara melawan hukum karena dilakukan dengan kekerasan dan tanpa persetujuan dari pemiliknya dan adapun maksud dan niat terdakwa mengambil barang tersebut adalah untuk dijual dan uang hasil penjualannya akan dibagi bagi dan digunakan untuk memenuhi kebutuhan hidupnya sehari hari",
+      "line": 154,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 435,
+      "id": "p154"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan dan fakta hukum tersebut diatas maka memberikan keyakinan kepada majelis hakim bahwa unsur ini telah terpenuhi",
+      "line": 155,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 151,
+      "id": "p155"
+    },
+    {
+      "text": "ad 4 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau untuk mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 156,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 311,
+      "id": "p156"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum dipersidangan dari keterangan saksi mukhlason dan saksi humaidi dan keterangan terdakwa sendiri bahwa terdakwa dan teman temannya ada melakukan kekerasan dengan cara menyenteri ke dua orang tersebut hingga membuat sepeda motor berhenti selanjutnya terdakwa dan teman teman mendatangi korban dengan membawa senjata tajam dan menyuruh korban menyerahkan sepeda motornya akan tetapi korban yang mengemudikan sepeda motor melawan hingga akhirnya teman terdakwa yang bernama iwan membacok leher korban menggunakan pedang miliknya hingga tewas sedangkan penumpang yang dibelakang berteriak minta tolong",
+      "line": 157,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 636,
+      "id": "p157"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian fakta hukum diatas maka hakim berkesimpulan bahwa perbuatan terdakwa telah memenuhi unsur ini sehingga dengan demikian unsur ini telah terpenuhi dan terbukti menurut hukum",
+      "line": 158,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 206,
+      "id": "p158"
+    },
+    {
+      "text": "ad 5 unsur perbuatan dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya dijalan umum atau dalam kereta api atau trem yang sedang berjalan",
+      "line": 159,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 175,
+      "id": "p159"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya menurut ketentuan pasal 98 kuhp yang dikatakan malam yaitu masa diantara matahari terbenam dan matahari terbit sedangkan frasa dalam sebuah rumah atau pekarangan tertutup merupakan unsur alternatif sehingga cukuplah dibuktikan salah satunya apakah pelaku mengambil barang didalam sebuah rumah atau di suatu pekarangan tertutup",
+      "line": 160,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 354,
+      "id": "p160"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan sebagaimana telah diuraikan dimuka bahwa pada hari minggu tanggal 17 april 2016 sekitar pukul 20 15 wib terdakwa bersama teman temannya telah mengambil barang barang milik saksi mukhlason di jalan raya dusun rejoso lor desa rejoso kecamatan rejoso kabupaten pasuruan",
+      "line": 161,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 335,
+      "id": "p161"
+    },
+    {
+      "text": "menimbang bahwa memperhatikan waktu dan tempat kejadian diatas maka majelis berkesimpulan bahwa perbuatan terdakwa telah memenuhi unsurini sehingga dengan demikian unsur ini telah terpenuhi dan terbukti menurut hukum",
+      "line": 162,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 216,
+      "id": "p162"
+    },
+    {
+      "text": "ad 6 unsur perbuatan dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 163,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 73,
+      "id": "p163"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana telah disinggung sebelumnya dalam melakukan perbuatannnya terdakwa bersama sama yaitu habibur rahman iwan dan adi",
+      "line": 164,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 141,
+      "id": "p164"
+    },
+    {
+      "text": "menimbang bahwa sebelum melakukan perbuatannya terdakwa bersama teman temannya mempunyai niat untuk melakukan pencurian sepeda motor di daerah rejoso selanjutnya dengan menumpang mobil pick up milik orang yang terdakwa tidak kenal kami berempat berangkat dari rumah dan turun di perempatan warung dowo setelah turun kami menumpang lagi truck sapi ke arah pasar kebonagung pasuruan sesampai di pasar kebonagung pasuruan kami jalan menuju ke terminal lama pasuruan dan sesampainya di terminal lama pasuruan kami menghentikan truck gandeng dan menaikinya hingga sampai daerah rejoso sekitar pukul 18 00 wib selanjutnya kami berempat turun di daerah rejoso",
+      "line": 165,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 652,
+      "id": "p165"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya terdakwa dan teman teman masuk ke jalan rejoso lor kasuran termasuk ds rejoso lor kecamatan rejoso kabupaten pasuruan kemudian sekitar jam 20 00 wib terdakwa melihat ada 2 dua orang mengendarai sepeda motor yamaha vixion melintas di depan terdakwa langsung terdakwa menyenteri ke dua orang tersebut hingga membuat sepeda motor berhenti sebagaimana telah diuraikan dalam unsur sebelumnya",
+      "line": 166,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 414,
+      "id": "p166"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian diatas majelis hakim berpendapat bahwa unsur ini pun telah terpenuhi dan terbukti menurut hukum",
+      "line": 167,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "p167"
+    },
+    {
+      "text": "ad 7 mengakibatkan korban meninggal dunia",
+      "line": 168,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 41,
+      "id": "p168"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana telah diuraikan sebelumnya terdakwa bersama teman temannya terdakwa mendatangi korban dengan membawa senjata tajam dan menyuruh korban menyerahkan sepeda motornya akan tetapi korban yang mengemudikan sepeda motor melawan hingga akhirnya teman terdakwa yang bernama iwan membacok leher korban m tohir menggunakan pedang miliknya hingga tewas sedangkan penumpang yang dibelakang berteriak minta tolong",
+      "line": 169,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 427,
+      "id": "p169"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian diatas majelis hakim berpendapat unsur ini pun telah terpenuhi dan terbukti menurut hukum",
+      "line": 170,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 124,
+      "id": "p170"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah perbuatan terdakwa telah terbukti memenuhi unsur unsur pasal sebagaimana dalam dakwaan penuntut umum",
+      "line": 116,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 171,
+      "id": "c116"
+    },
+    {
+      "text": "menimbang bahwa terdakwa dihadapkan kepersidangan dengan dakwaan berbentuk alternatif sebagai berikut",
+      "line": 117,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 101,
+      "id": "c117"
+    },
+    {
+      "text": "kesatu melanggar pasal 365 ayat 1 2 ke 1 ke 2 dan ayat 3 kuhp",
+      "line": 118,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "c118"
+    },
+    {
+      "text": "atau kedua melanggar pasal 53 ayat 1 kuhp jo pasal 365 ayat 1 2 ke 1 ke 2 dan ayat 3 kuhp",
+      "line": 119,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 89,
+      "id": "c119"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal 365 ayat 1 2 ke 1 ke 2 dan ayat 3 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 122,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 193,
+      "id": "c122"
+    },
+    {
+      "text": "1 unsur barangsiapa",
+      "line": 123,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "c123"
+    },
+    {
+      "text": "2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 124,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 83,
+      "id": "c124"
+    },
+    {
+      "text": "3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 125,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "c125"
+    },
+    {
+      "text": "4 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau untuk mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 126,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 308,
+      "id": "c126"
+    },
+    {
+      "text": "5 unsur perbuatan dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya dijalan umum atau dalam kereta api atau trem yang sedang berjalan",
+      "line": 127,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 172,
+      "id": "c127"
+    },
+    {
+      "text": "6 unsur perbuatan dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 128,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 70,
+      "id": "c128"
+    },
+    {
+      "text": "7 unsur mengakibatkan korban meninggal dunia",
+      "line": 129,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 44,
+      "id": "c129"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat (1), ayat (2) ke-1 dan ke-2, serta ayat (3) KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 117,
+        "start_column": 0,
+        "end_line": 170,
+        "end_column": 124
+      },
+      "passage_ids": [
+        "p120",
+        "p121",
+        "p130",
+        "p131",
+        "p132",
+        "p133",
+        "p134",
+        "p135",
+        "p136",
+        "p137",
+        "p138",
+        "p139",
+        "p140",
+        "p141",
+        "p142",
+        "p143",
+        "p144",
+        "p145",
+        "p146",
+        "p147",
+        "p148",
+        "p149",
+        "p150",
+        "p151",
+        "p152",
+        "p153",
+        "p154",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170"
+      ],
+      "context_ids": [
+        "c117",
+        "c118",
+        "c119",
+        "c122",
+        "c123",
+        "c124",
+        "c125",
+        "c126",
+        "c127",
+        "c128",
+        "c129"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 130,
+            "start_column": 0,
+            "end_line": 133,
+            "end_column": 65
+          },
+          "passage_ids": [
+            "p130",
+            "p131",
+            "p132",
+            "p133"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 134,
+            "start_column": 0,
+            "end_line": 152,
+            "end_column": 169
+          },
+          "passage_ids": [
+            "p134",
+            "p135",
+            "p136",
+            "p137",
+            "p138",
+            "p139",
+            "p140",
+            "p141",
+            "p142",
+            "p143",
+            "p144",
+            "p145",
+            "p146",
+            "p147",
+            "p148",
+            "p149",
+            "p150",
+            "p151",
+            "p152"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 153,
+            "start_column": 0,
+            "end_line": 155,
+            "end_column": 151
+          },
+          "passage_ids": [
+            "p153",
+            "p154",
+            "p155"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau untuk mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+          "source_span": {
+            "start_line": 156,
+            "start_column": 0,
+            "end_line": 158,
+            "end_column": 206
+          },
+          "passage_ids": [
+            "p156",
+            "p157",
+            "p158"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur perbuatan dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya dijalan umum atau dalam kereta api atau trem yang sedang berjalan",
+          "source_span": {
+            "start_line": 159,
+            "start_column": 0,
+            "end_line": 162,
+            "end_column": 216
+          },
+          "passage_ids": [
+            "p159",
+            "p160",
+            "p161",
+            "p162"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6 unsur perbuatan dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 163,
+            "start_column": 0,
+            "end_line": 167,
+            "end_column": 130
+          },
+          "passage_ids": [
+            "p163",
+            "p164",
+            "p165",
+            "p166",
+            "p167"
+          ]
+        },
+        {
+          "id": "a1_u7",
+          "heading": "Ad 7 mengakibatkan korban meninggal dunia",
+          "source_span": {
+            "start_line": 168,
+            "start_column": 0,
+            "end_line": 170,
+            "end_column": 124
+          },
+          "passage_ids": [
+            "p168",
+            "p169",
+            "p170"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 116,
+    "end_line": 170,
+    "source_span": {
+      "start_line": 116,
+      "start_column": 0,
+      "end_line": 170,
+      "end_column": 124
+    },
+    "notes": [
+      "The court refers to considering the second alternative at lines 121 and 119, but line 122 calls the charge singular and states Article 365 without Article 53; the seven ensuing element discussions and line 171 conclusion address Article 365."
+    ]
+  }
+}

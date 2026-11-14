@@ -1,0 +1,858 @@
+{
+  "packet_id": "348c0c9936e218dec054b82c81e2fd73",
+  "case_id": "348c0c9936e218dec054b82c81e2fd73",
+  "case_label": "348c0c9936e218dec054b82c81e2fd73.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/348c0c9936e218dec054b82c81e2fd73.xml",
+    "sha256": "ff5f269787b0bba23fc860d790f8f8a05e6e0b8805ef4b11c20b7f27af86498d",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 198,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p198"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah setiap subyek hukum atau orang siapa saja baik laki laki atau perempuan yang diduga melakukan perbuatan sebagaimana tersebut dalam dakwaan penuntut umum diajukan ke muka sidang dan dituntut pertangungjawaban pidana atas perbuatan yang dilakukannya tersebut dan tidak termasuk dalam pengertian pasal 44 kuhp dalam subyek hukum tersebut diajukan ke persidangan karena suatu tindak pidana yang didakwakan kepadanya",
+      "line": 199,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 468,
+      "id": "p199"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara ini orang yang diajukan sebagai para terdakwa adalah bernama 1 imam khambali dan 2 tohari masing masing adalah seorang laki laki yang sampai saat ini belum ada indikasi bahwa para terdakwa tersebut sedang terganggu jiwanya sehingga terhadap apa yang didakwakan atas dirinya dapat dipertanggungjawabkan",
+      "line": 200,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 331,
+      "id": "p200"
+    },
+    {
+      "text": "menimbang bahwa di persidangan ketua majelis hakim telah membacakan identitas masing masing para terdakwa sebagaimana termuat dalam surat dakwaan penuntut umum dan para terdakwa tersebut telah membenarkannya serta tidak keberatan dengan demikian unsur barang siapa ini telah terpenuhi menurut hukum",
+      "line": 201,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 298,
+      "id": "p201"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 202,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 79,
+      "id": "p202"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah memindahkan barang dari suatu tempat ke tempat lain yang seluruhnya atau sebagian orang lain milik orang lain tanpa sepengetahuan dan seijin pemiliknya dengan maksud untuk dikuasai dan dimiliki secara",
+      "line": 203,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 254,
+      "id": "p203"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi yakni",
+      "line": 204,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "p204"
+    },
+    {
+      "text": "keterangan saksi sugiati dan sujianto",
+      "line": 205,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 37,
+      "id": "p205"
+    },
+    {
+      "text": "bahwa telah terjadi pencurian pada hari rabu tanggal 30 januari 2013 sekira jam 03 30 wib di toko saksi di jl raya dsn bobot rt 01 02 desa sukoraharjo kec kepanjen kabupaten malang",
+      "line": 206,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 180,
+      "id": "p206"
+    },
+    {
+      "text": "bahwa barang yang hilang berupa rokok sampoerna mild 9 slop dunhil 10 slop diplomat 2 slop jie samsu refil 2 slop jie samsu magnum 3 slop la sebanyak 9 slop clas mild 2 slop diplomat mild 10 slop diplomat biasa 2 slop u mild 10 slop counter 2 slop black mild 2 slop serta uang tunai rp 250 000 dua ratus lima puluh ribu rupiah",
+      "line": 207,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 326,
+      "id": "p207"
+    },
+    {
+      "text": "bahwa saksi tahunya pada pagi hari saat akan membuka toko saksi lewat pintu belakang yang biasa saksi lewati saksi baru tahu bahwa pintu sudah terbuka dan kunci gembok rusak karena dicongkel",
+      "line": 208,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 190,
+      "id": "p208"
+    },
+    {
+      "text": "bahwa kerugian akibat kehilangan barang dagangan rokok kurang lebih rp 8 100 000",
+      "line": 209,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 80,
+      "id": "p209"
+    },
+    {
+      "text": "bahwa saksi tidak tahu siapa yang mencuri barang dagangan milik saksi",
+      "line": 210,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 69,
+      "id": "p210"
+    },
+    {
+      "text": "bahwa setelah kejadian kurang lebih 1 minggu kemudian tohari datang kerumah saksi untuk minta maaf dan mengembalikan uang rp 1 000 000 hp merk cross katanya uang dan hp tersebut hasil pencurian ditoko saksi",
+      "line": 211,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 206,
+      "id": "p211"
+    },
+    {
+      "text": "bahwa saat itu ada pertemuan di rumah saksi yang hadir pada saat itu p baikuni tohari perangkat desa setempat serta disaksikan anggota polsek yakni pak gatot",
+      "line": 212,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 157,
+      "id": "p212"
+    },
+    {
+      "text": "bahwa maksud pengembalian uang tersebut adalah tindak lanjut dari pertemuan dengan perangkat desa",
+      "line": 213,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 97,
+      "id": "p213"
+    },
+    {
+      "text": "bahwa pada hari rabu tanggal 30 januari 2013 sekira jam 03 30 pada saat akan membakar batu bata merah di belakang rumah saksi melihat tohari membawa zak diatas bahunya sambil berjalan terburu buru",
+      "line": 214,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 196,
+      "id": "p214"
+    },
+    {
+      "text": "bahwa saat itu suasana remang remang tapi saksi tahu betul bahwa yang dilihat adalah tohari karena sebelumnya tohari bekerja pada saksi membantu membuat batu bata",
+      "line": 215,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 162,
+      "id": "p215"
+    },
+    {
+      "text": "bahwa saat itu jarak antara saksi dengan tohari kurang lebih 20 meter",
+      "line": 216,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 69,
+      "id": "p216"
+    },
+    {
+      "text": "bahwa saksi melihat tohari keluar dari toko sugiati",
+      "line": 217,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "p217"
+    },
+    {
+      "text": "bahwa saksi hanya melihat tohari dan tidak melihat imam khambali",
+      "line": 218,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 64,
+      "id": "p218"
+    },
+    {
+      "text": "keterangan terdakwa tohari",
+      "line": 219,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "p219"
+    },
+    {
+      "text": "bahwa terdakwa tidak tahu siapa yang melakukan pencurian",
+      "line": 220,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 56,
+      "id": "p220"
+    },
+    {
+      "text": "bahwa pada malam kejadian pencurian terdakwa tidak bertemu dengan baikuni",
+      "line": 221,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 73,
+      "id": "p221"
+    },
+    {
+      "text": "bahwa keterangan terdakwa di berita acara penyidikan bap adalah tidak benar karena keterangan terdakwa di bap ikut keterangan bu sugiati dan ada polisi yang mengarahkan",
+      "line": 222,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 168,
+      "id": "p222"
+    },
+    {
+      "text": "bahwa terdakwa pada saat memberikan keterangan tidak dipaksa tapi polisi bilang jika tidak mengaku akan dimasukkan kedalam sumur",
+      "line": 223,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 128,
+      "id": "p223"
+    },
+    {
+      "text": "bahwa pada hari jumat tanggal 6 februari 2013 sekitar jam 11 00 wib terdakwa bertemu dengan baikuni dan disuruh ke rumah bu sugiati untuk minta maaf dan mengakui pencurian dirumah bu sugiati katanya didalam handphone ada foto terdakwa berdasarkan informasi dukun dari jember dan terdakwa bertahan tetap tidak mengaku lalu baikuni bilang kalau tidak mau mengaku terdakwa mau diusir dari desa bobot akhirnya terdakwa mau mengaku tapi dengan cara kekeluargaan terdakwa diminta kepada bu sugiati rp 1 000 000 uang tersebut terdakwa pinjam dari istri imam khambali",
+      "line": 224,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 559,
+      "id": "p224"
+    },
+    {
+      "text": "bahwa siapa yang melaporkan kejadian pencurian di rumah bu sugiati terdakwa tidak tahu",
+      "line": 225,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "p225"
+    },
+    {
+      "text": "bahwa terdakwa kenal dengan baikuni sejak 3 tahun yang lalu dan terdakwa pernah bekerja di baikuni membantu membakar batu bata",
+      "line": 226,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 126,
+      "id": "p226"
+    },
+    {
+      "text": "bahwa pada malam hingga pagi kejadian pencurian di toko bu sugiati terdakwa tidak pernah bertemu dengan baikuni",
+      "line": 227,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 111,
+      "id": "p227"
+    },
+    {
+      "text": "bahwa keterangan terdakwa di bap adalah tidak benar yang benar adalah keterangan terdakwa yang disampaikan dipersidangan",
+      "line": 228,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 120,
+      "id": "p228"
+    },
+    {
+      "text": "bahwa terdakwa mencabut keterangannya di bap",
+      "line": 229,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 44,
+      "id": "p229"
+    },
+    {
+      "text": "bahwa pada saat ditangkap oleh polisi sekitar jam 22 00 wib terdakwa tidak dibawa kekantor polisi tapi dibawa ke terminal talang agung oleh pak heriyanto sigit teguh dan karmin disana terdakwa dihajar oleh mereka supaya mau mengakui pencurian di toko bu sugiati",
+      "line": 230,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 261,
+      "id": "p230"
+    },
+    {
+      "text": "keterangan terdakwa imam khambali",
+      "line": 231,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 33,
+      "id": "p231"
+    },
+    {
+      "text": "bahwa terdakwa tidak melakukan pencurian di toko bu sugiati",
+      "line": 232,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "p232"
+    },
+    {
+      "text": "bahwa terdakwa tidak tahu pencurian di bu sugiati tahunya dari mendengar pembicaraan para tetangga",
+      "line": 233,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 98,
+      "id": "p233"
+    },
+    {
+      "text": "bahwa pada malam kejadian pencurian terdakwa ada dirumah dan tidur",
+      "line": 234,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 66,
+      "id": "p234"
+    },
+    {
+      "text": "bahwa terdakwa telah dituduh melakukan pencurian ditoko bu sugiati",
+      "line": 235,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 66,
+      "id": "p235"
+    },
+    {
+      "text": "bahwa keterangan terdakwa di bap adalah tidak benar dan terdakwa mencabut keterangannya yang ada di bap",
+      "line": 236,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 103,
+      "id": "p236"
+    },
+    {
+      "text": "bahwa keterangan terdakwa di bap adalah tidak benar yang benar adalah keterangan terdakwa yang disampaikan dipersidangan",
+      "line": 237,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 120,
+      "id": "p237"
+    },
+    {
+      "text": "bahwa terdakwa mencabut keterangannya di bap",
+      "line": 238,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 44,
+      "id": "p238"
+    },
+    {
+      "text": "bahwa pada saat ditangkap oleh polisi sekitar jam 22 00 wib terdakwa tidak dibawa kekantor polisi tapi dibawa ke terminal talang agung oleh pak heriyanto sigit teguh dan karmin disana terdakwa dihajar oleh mereka supaya mau mengakui pencurian di toko bu sugiati",
+      "line": 239,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 261,
+      "id": "p239"
+    },
+    {
+      "text": "menimbang bahwa terhadap keterangan para terdakwa tersebut terlebih dahulu majelis hakim akan mempertimbangkan pencabutan berita acara penyidikan oleh para terdakwa dan mereka menyampaikan bahwa keterangan yang benar adalah apa yang para terdakwa sampaikan dipersidangan",
+      "line": 240,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 270,
+      "id": "p240"
+    },
+    {
+      "text": "menimbang bahwa ditinjau dari segi yuridis terdakwa berhak dan dibenarkan untuk mencabut kembali keterangan pengakuan yang diberikan dalam pemeriksaan penyidikan undang undang tidak membatasi hak terdakwa untuk mencabut kembali keterangan yang demikian asalkan pencabutan itu mempunyai landasan alasan yang mendasar dan logis sehingga alasan pencabutan tersebut benar benar mampu mendukung tindakan pencabutan",
+      "line": 241,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 409,
+      "id": "p241"
+    },
+    {
+      "text": "menimbang bahwa terhadap perkara incasu terdakwa telah mencabut keterangannya dipersidangan dengan alasan pada saat pemeriksaan penyidikan para terdakwa telah dipukul oleh petugas polisi yang melakukan penangkapan dan diancam jika tidak mau mengaku akan",
+      "line": 242,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 253,
+      "id": "p242"
+    },
+    {
+      "text": "menimbang untuk membuktikan penyangkalan para terdakwa tersebut majelis hakim telah memanggil saksi verbalisan yang melakukan pemeriksaan dan petugas kepolisian yang melakukan penangkapan yakni",
+      "line": 243,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 193,
+      "id": "p243"
+    },
+    {
+      "text": "1 saksi karmin dibawah sumpah menerangkan pada pokoknya",
+      "line": 244,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "p244"
+    },
+    {
+      "text": "bahwa pada saat penyidikan para terdakwa mengakui telah mengambil rokok di toko bu sugiati kemudian menjualnya di pasar cempokomulyo",
+      "line": 245,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 132,
+      "id": "p245"
+    },
+    {
+      "text": "bahwa setelah penangkapan para terdakwa di bawa kepasar cempokomulyo tapi mereka tidak dapat menunjukkan tokonya karena tutup saat itu jam 22 00 wib dan keesokan paginya para terdakwa dibawa lagi ke pasar pokok mulyo tapi mereka tetap tidak dapat menunjukkan toko yang dimaksud",
+      "line": 246,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 277,
+      "id": "p246"
+    },
+    {
+      "text": "bahwa selama proses penyelidikan dan penyidikan tidak ada pemaksaan atau dilakukan kekerasan tekanan kepada para terdakwa",
+      "line": 247,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 121,
+      "id": "p247"
+    },
+    {
+      "text": "2 saksi imron sh mhum",
+      "line": 248,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 21,
+      "id": "p248"
+    },
+    {
+      "text": "bahwa saksi memberikan petunjuk pemeriksaan kepada gatot eko hariyanto dan agus sugeng perihal petunjuk pemeriksaan dalam memeriksa tidak mengejar pengakuan tetapi penjelasan",
+      "line": 249,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 174,
+      "id": "p249"
+    },
+    {
+      "text": "bahwa yang memeriksa terdakwa imam khambali adalah penyidik agus sugeng",
+      "line": 250,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 71,
+      "id": "p250"
+    },
+    {
+      "text": "bahwa pemeriksaan dilakukan dengan cara para terdakwa cerita kemudian diketik setelah selesai kemudian dibacakan penyidik kemudian para terdakwa diberi kesempatan untuk membaca setelah itu para terdakwa tanda tangan",
+      "line": 251,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 215,
+      "id": "p251"
+    },
+    {
+      "text": "3 agus sugeng santoso",
+      "line": 252,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 21,
+      "id": "p252"
+    },
+    {
+      "text": "bahwa para terdakwa ditangkap dan diperiksa karena kasus pencurian berdasarkan pengakuan dari para terdakwa pada saat dilakukan pemeriksaan oleh babinsa pak bahwa selain pengakuan para terdakwa tidak ditemukan bukti bukti yang lain",
+      "line": 253,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 231,
+      "id": "p253"
+    },
+    {
+      "text": "bahwa hasil pemeriksaan dalam bap berdasarkan keterangan terdakwa sendiri",
+      "line": 254,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 73,
+      "id": "p254"
+    },
+    {
+      "text": "bahwa pemeriksaan dilakukan 1 hari setelah terdakwa ditangkap",
+      "line": 255,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "p255"
+    },
+    {
+      "text": "bahwa saat pemeriksaan dengan sistem tanya jawab dan terdakwa memberikan keterangan lalu diketik kepada terdakwa diberi kesempatan untuk membacanya",
+      "line": 256,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 147,
+      "id": "p256"
+    },
+    {
+      "text": "bahwa pemeriksaan terhadap para terdakwa dilakukan satu persatu mulai dari tohari kemudian imam khambali",
+      "line": 257,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 104,
+      "id": "p257"
+    },
+    {
+      "text": "bahwa terhadap para terdakwa dilakukan pemeriksaan pada tanggal 18 februari 2013",
+      "line": 258,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 80,
+      "id": "p258"
+    },
+    {
+      "text": "bahwa saat melakukan pemeriksaan tidak ada paksaan atau kekerasan saksi melakukan pendekatan secara pribadi dan tohari menyesali perbuatannya karena sebelumnya ia sebagai pema niat pohon kelapa",
+      "line": 259,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 193,
+      "id": "p259"
+    },
+    {
+      "text": "bahwa saat pemeriksaan kondisi para terdakwa dalam keadaan sehat",
+      "line": 260,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 64,
+      "id": "p260"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi verbalisan tersebut mereka melakukan pemeriksaan berdasarkan tindak lanjut hasil dari pemeriksaan babinsa para terdakwa telah mengakui melakukan pencurian di toko bu sugiati selain pengakuan para terdakwa sendiri para saksi verbalisan juga mendasarkan pada keterangan dari saksi baikuni selain itu tidak ditemukan bukti yang lain",
+      "line": 261,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 379,
+      "id": "p261"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi verbalisan mereka mendapatkan pengakuan dari para terdakwa bahwa merekalah yang melakukan pencurian di toko bu sugiati selanjutnya para saksi melakukan penangkapan terhadap diri para terdakwa dan minta kepada para terdakwa untuk menunjukkan dimana tempat para terdakwa menjual hasil curiannya di pasar cempokomulyo namun para terdakwa kebingungan dan tidak dapat menunjukkannya",
+      "line": 262,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 427,
+      "id": "p262"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi verbalisan bahwa para terdakwa tidak dapat menunjukkan kepada siapa mereka melakukan penjualan hasil pencurian setelah saja mereka menjual barang barang curian mereka justru kebingungan dan tidak dapat menunjukkannya majelis hakim berpendapat bahwa sesungguhnya pengakuan yang disampaikan kepada para petugas kepolisian yang melakukan penangkapan adalah pengakuan dalam keadaan terpaksa apalagi menurut pengakuan para terdakwa mereka terlebih dahulu telah dihajar sehingga mereka tidak tahan",
+      "line": 263,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 541,
+      "id": "p263"
+    },
+    {
+      "text": "menimbang bahwa dipersidangan para terdakwa telah menunjukkan bekas luka luka penganiayaan dan pemukulan pada tubuh para terdakwa",
+      "line": 264,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 129,
+      "id": "p264"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum dan pertimbangan hukum tersebut diatas saksi verbalisan juga tidak dapat menemukan bukti lain selain pengakuan para terdakwa majelis hakim berpendapat pencabutan bap oleh para terdakwa adalah cukup beralasan sehingga dikabulkan",
+      "line": 265,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 267,
+      "id": "p265"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pasal 189 ayat 1 kuhap keterangan terdakwa sebagai alat bukti yang berbunyi keterangan terdakwa ialah apa yang terdakwa nyatakan disidang pengadilan tentang perbuatan yang ia lakukan atau yang ia ketahui sendiri atau alami sendiri",
+      "line": 266,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 258,
+      "id": "p266"
+    },
+    {
+      "text": "menimbang bahwa oleh karena pencabutan berita acara penyidikan oleh para terdakwa dikabulkan untuk itu keterangan terdakwa yang akan dipakai untuk pertimbangan majelis hakim adalah keterangan para terdakwa yang disampaikan dipersidangan",
+      "line": 267,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 236,
+      "id": "p267"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya dipertimbangkan unsur ke 2 mengambil suatu barang yang seluruhnya atau sebagian kepunyaan orang lain sebagai berikut",
+      "line": 268,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 144,
+      "id": "p268"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi tersebut diatas yakni sugiati dan sujianto selaku korban pencurian mereka korban pencurian namun tidak melihat siapa yang melakukan pencurian di tokonya berdasarkan keterangan saksi baikuni pada malam kejadian tersebut ia melihat terdakwa tohari membawa zak warna putih di bahunya keluar dari toko bu sugiati melihat dari jarak kurang lebih 20 meter sedangkan keterangan saksi yang lain mendengar dari keterangan saksi baikuni sehingga keterangan para saksi tersebut adalah keterangan yang diperoleh dari mendengar pemberitahuan orang lain yang dapat dikualifikasikan testimonium de auditu sedangkan testimonium de audit tidak memiliki nilai pembuktian yang sah sepanjang tidak didukung oleh alat bukti yang sah",
+      "line": 269,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 761,
+      "id": "p269"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum dan pertimbangan pertimbangan hukum diatas kesalahan terdakwa hanya didukung oleh salah satu alat bukti yakni keterangan saksi baikuni saja sehingga satu orang saksi bukan saksi unus testis nullus testis vide pasal 185 ayat 2 kuhap sedangkan menurut ketentuan pasal 183 kuhap agar cukup membuktikan kesalahan seseorang harus dibuktikan dengan sekurang kurangnya dua alat bukti yang sah untuk memenuhi batas minimum pembuktian untuk itu majelis hakim berpendapat bahwa bahwa unsur ke 2 mengambil sesuatu yang seluruhnya atau sebagian kepunyaan orang lain tidak terbukti secara sah dan meyakinkan",
+      "line": 270,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 640,
+      "id": "p270"
+    },
+    {
+      "text": "menimbang bahwa oleh karena unsur ke 2 tidak terbukti oleh karenanya unsur yang lain tidak perlu dibuktikan dan dipertimbangkan lagi",
+      "line": 271,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 132,
+      "id": "p271"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa terdakwa dipersidangan oleh penuntut umum didakwa secara tunggal yaitu melakukan tindak pidana sebagaimana diatur dalam pasal 363 1 ke 3 4 dan 51 barang siapa",
+      "line": 193,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 174,
+      "id": "c193"
+    },
+    {
+      "text": "2 mengambil sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 194,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 70,
+      "id": "c194"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 195,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c195"
+    },
+    {
+      "text": "4 dilakukan oleh 2 orang atau lebih secara bersama sama",
+      "line": 196,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "c196"
+    },
+    {
+      "text": "5 untuk masuk ketempat kejahatanatau untuk sampai pada barang yang diambilnya dilakukan dengan merusak memotong atau mamanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 197,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 204,
+      "id": "c197"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-3, ke-4, dan ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 193,
+        "start_column": 0,
+        "end_line": 271,
+        "end_column": 132
+      },
+      "passage_ids": [
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204",
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238",
+        "p239",
+        "p240",
+        "p241",
+        "p242",
+        "p243",
+        "p244",
+        "p245",
+        "p246",
+        "p247",
+        "p248",
+        "p249",
+        "p250",
+        "p251",
+        "p252",
+        "p253",
+        "p254",
+        "p255",
+        "p256",
+        "p257",
+        "p258",
+        "p259",
+        "p260",
+        "p261",
+        "p262",
+        "p263",
+        "p264",
+        "p265",
+        "p266",
+        "p267",
+        "p268",
+        "p269",
+        "p270",
+        "p271"
+      ],
+      "context_ids": [
+        "c193",
+        "c194",
+        "c195",
+        "c196",
+        "c197"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 198,
+            "start_column": 0,
+            "end_line": 201,
+            "end_column": 298
+          },
+          "passage_ids": [
+            "p198",
+            "p199",
+            "p200",
+            "p201"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 202,
+            "start_column": 0,
+            "end_line": 270,
+            "end_column": 640
+          },
+          "passage_ids": [
+            "p202",
+            "p203",
+            "p204",
+            "p205",
+            "p206",
+            "p207",
+            "p208",
+            "p209",
+            "p210",
+            "p211",
+            "p212",
+            "p213",
+            "p214",
+            "p215",
+            "p216",
+            "p217",
+            "p218",
+            "p219",
+            "p220",
+            "p221",
+            "p222",
+            "p223",
+            "p224",
+            "p225",
+            "p226",
+            "p227",
+            "p228",
+            "p229",
+            "p230",
+            "p231",
+            "p232",
+            "p233",
+            "p234",
+            "p235",
+            "p236",
+            "p237",
+            "p238",
+            "p239",
+            "p240",
+            "p241",
+            "p242",
+            "p243",
+            "p244",
+            "p245",
+            "p246",
+            "p247",
+            "p248",
+            "p249",
+            "p250",
+            "p251",
+            "p252",
+            "p253",
+            "p254",
+            "p255",
+            "p256",
+            "p257",
+            "p258",
+            "p259",
+            "p260",
+            "p261",
+            "p262",
+            "p263",
+            "p264",
+            "p265",
+            "p266",
+            "p267",
+            "p268",
+            "p269",
+            "p270"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 193,
+    "end_line": 271,
+    "source_span": {
+      "start_line": 193,
+      "start_column": 0,
+      "end_line": 271,
+      "end_column": 132
+    },
+    "notes": [
+      "The analysis introduction at line 193 merges the final article number and first inventory item as '51'; the indictment and closing citation give ke-5. Source text is retained unchanged."
+    ]
+  }
+}

@@ -1,0 +1,565 @@
+{
+  "packet_id": "6977ab368a7cfede64936292721aad16",
+  "case_id": "6977ab368a7cfede64936292721aad16",
+  "case_label": "6977ab368a7cfede64936292721aad16.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/6977ab368a7cfede64936292721aad16.xml",
+    "sha256": "c93a44815eaad73fda360ee80ff10c3c6985f9fec262317fa86d6880672ce071",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 153,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p153"
+    },
+    {
+      "text": "menimbang bahwa yang kami maksud dengan barangsiapa adalah orang atau manusia sebagai subjek hukum yang mampu bertanggung jawab atas perbuatan yang dilakukannya",
+      "line": 154,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 160,
+      "id": "p154"
+    },
+    {
+      "text": "menimbang bahwa dalam hal ini yang dimaksud dengan setiap orang adalah terdakwa wahyu bin wartaka dimana berdasarkan pengamatan di persidangan ternyata terdakwa telah membenarkan semua identitasnya sebagaimana diuraikan penuntut umum didalam surat dakwaannya dan disamping itu berdasarkan pengamatan majelis selama persidangan ternyata terdakwa dapat berkomunikasi dengan baik dan menjawab semua pertanyaan pertanyaan yang diajukan kepadanya sehingga dianggap sebagai orang yang mampu bertanggung jawab atas perbuatan yang telah dilakukannya",
+      "line": 155,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 541,
+      "id": "p155"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur barangsiapa telah terpenuhi",
+      "line": 156,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "p156"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 157,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "p157"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil dalam hal ini adalah membuat barang itu berada dalam kekuasaannya terhadap barang tersebut sebelumnya berada bukan pada pelakunya selesainya perbuatan mengambil ini apabila barang yang diambil sudah berpindah tempat dari tempatnya yang semula",
+      "line": 158,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 289,
+      "id": "p158"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan yang sama sekali atau sebagiannya termasuk kepunyaan orang lain yaitu barang tersebut bukanlah milik terdakwa melainkan milik orang lain",
+      "line": 159,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 173,
+      "id": "p159"
+    },
+    {
+      "text": "menimbang bahwa melawan hukum berarti bertentangan dengan hak orang lain tanpa seizin dan sepengetahuan dari si pemilik barang",
+      "line": 160,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 126,
+      "id": "p160"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta dipersidangan diketahui bahwa terdakwa pada hari selasa tanggal 10 mei 2016 sekira pukul 19 30 wib di jalan umum dekat sd negeri 01 pengabean masuk wilayah desa pengabean kec losari kab brebes telah mengambil barang milik saksi mulkiyatun nufus binti kosim berupa sebuah tas berwarna pink ungu terbuat dari kain merk toples yang di dalammya berisi",
+      "line": 161,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 387,
+      "id": "p161"
+    },
+    {
+      "text": "1 satu buah hp samsung galaxy grand prime warna gray 1 satu buah hp advan vandroid spa warna white 1 satu buah charger warna putih merk samsung 1 satu buah headset merk samsung 1 satu buah tongsis warnahitam putih dan 1 satu buah dompet warna coklat yang di dalamnya terdapat",
+      "line": 162,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 275,
+      "id": "p162"
+    },
+    {
+      "text": "1 satu buah sim c 1 satu buah stnk sepeda motor honda beat warna putih tahun 2014 no pol g 7421 mu an kosim 1 satu buah ktp uang tunai sebesar rp 350 000 seperangkat alat make up dan sepasang softlens",
+      "line": 163,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 200,
+      "id": "p163"
+    },
+    {
+      "text": "menimbang bahwa diketahui bahwa barang barang tersebut bukanlah milik terdakwa melainkan milik saksi mulkiyatun nufus dan terdakwa mengambil barang barang tersebut tanpa seijin dari saksi mulkiyatun nufus selaku pemilik barang",
+      "line": 164,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 226,
+      "id": "p164"
+    },
+    {
+      "text": "menimbang bahwa barang barang hasil curian tersebut kemudian terdakwa jual dan uang hasil penjualan barang barang milik saksi mulkiyatun nufus tersebut terdakwa gunakan untuk membayar hutang terdakwa dan sisanya digunakan oleh terdakwa untuk membeli baju kaos dan celana panjang",
+      "line": 165,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 278,
+      "id": "p165"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur mengambil sesuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 166,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 189,
+      "id": "p166"
+    },
+    {
+      "text": "ad 3 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 167,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 305,
+      "id": "p167"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta dipersidangan diketahui bahwa pada hari selasa tanggal 10 mei 2016 sekitar jam 19 30 wib di jalan umum dekat sd negeri 01 pengabean masuk wilayah desa pengabean kec losari kab brebes terdakwa telah melakukan pencurian dengan cara awalnya saksi mulkiyatun nufus pulang kerja dari kantor notaris soleh di kecamatan tanjung kabupaten brebes dengan mengendarai sepeda motor honda beat warna putih tahun 2014 no pol g 7421 mu kemudian sesampainya di tikungan dekat dengan sd negeri 01 pengabean kecamatan losari kabupaten brebes tiba tiba dari arah belakang sebelah kiri datang terdakwa dengan mengendarai sepeda motor yamaha mio m warna lupa tanpa plat nopol kemudian terdakwa menarik tas milik saksi mulkiyatun nufus hingga saksi mulkiyatun nufus terjatuh dari sepeda motor dan tali slempang tas saksi mulkiyatun nufus putus lalu tas tersebut di bawa oleh terdakwa ke arah utara menuju ke arah desa tawangsari kab cirebon",
+      "line": 168,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 958,
+      "id": "p168"
+    },
+    {
+      "text": "menimbang bahwa akibat perbuatan terdakwa yang menarik tas slempang milik saksi mulkiyatun nufus tersebut menyebabkan saksi mulkiyatun nufus terjatuh dari sepeda motor yang dikendarainya",
+      "line": 169,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 186,
+      "id": "p169"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ini telah terpenuhi",
+      "line": 170,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p170"
+    },
+    {
+      "text": "ad 4 unsur dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang berjalan",
+      "line": 171,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 166,
+      "id": "p171"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan diketahui bahwa terdakwa melakukan pencurian tersebut di sebuah jalan umum yang terletak di dekat sd negeri 01 pengabean masuk wilayah desa pengabean kec losari kab brebes",
+      "line": 172,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 240,
+      "id": "p172"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ini juga telah terpenuhi",
+      "line": 173,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 62,
+      "id": "p173"
+    },
+    {
+      "text": "menimbang bahwa oleh karena semua unsur dari pasal 365 ayat 2 ke 1 kuhp telah terpenuhi maka terdakwa haruslah dinyatakan telah terbukti secara sah dan meyakinkan melakukan tindak pidana sebagaimana didakwakan dalam dakwaan kesatu",
+      "line": 174,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 230,
+      "id": "p174"
+    },
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 180,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p180"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur barang siapa telah dipertimbangkan dalam dakwaan pertama dan unsur tersebut telah terpenuhi pada perbuatan terdakwa maka majelis hakim secara mutatis mutandis mengambil alih pertimbangan unsur ini",
+      "line": 181,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 227,
+      "id": "p181"
+    },
+    {
+      "text": "ad 2 unsur mencoba mengambil sesuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 182,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 154,
+      "id": "p182"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan percobaan sebagaimana ketentuan pasal 53 kuhp yaitu adanya niat dan adanya permulaan pelaksanaan akan tetapi tidak selesainya pelaksanaan itu bukan semata mata bukan kehendaknya sendiri",
+      "line": 183,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 222,
+      "id": "p183"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta dipersidangan diketahui bahwa pada hari kamis tanggal 29 september 2016 sekira pukul 11 30 wib di jalan umum masuk desa pengabean kec losari kab brebes awalnya saksi daroah sedang mengendarai sepeda motor yamaha mio gt no pol g 4088 ju warna putih dari arah utara ke arah selatan dengan tujuan dari desa karangdempel menuju desa losari lor dengan maksud akan membayar angsuran bpkb di kantor primkoveri setelah saksi sampai di jalan umum desa pengabean kec losari kab brebes tiba tiba di pepet oleh terdakwa dari samping kiri dengan mengendarai sepeda motor honda vario memakai helm warna hitam kemudian terdakwa berusaha mengambil dompet milik saksi daroah yang ditaruh di bagasi rak penyimpanan depan sepeda motor sebelah kiri dengan menggunakan tangan kanannya lalu saksi terkejut sehingga sepeda motor yang saksi kendarai oleng jatuh dan menyenggol mengenai sepeda motor yang dikendarai terdakwa sehingga terdakwa dan sepeda motor yang dikendarainya terjatuh selanjutnya saksi menjerit meminta tolong lalu terdakwa ditangkap warga",
+      "line": 184,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1074,
+      "id": "p184"
+    },
+    {
+      "text": "menimbang bahwa terdakwa tidak berhasil mengambil dompet milik saksi daroah karena saksi daroah pada saat kejadian menjerit minta tolong sehingga terdakwa ditangkap oleh warga",
+      "line": 185,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 175,
+      "id": "p185"
+    },
+    {
+      "text": "menimbang berdasarkan pertimbangan diatas dengan demikian unsur ini telah terpenuhi",
+      "line": 186,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 83,
+      "id": "p186"
+    },
+    {
+      "text": "ad 3 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 187,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 305,
+      "id": "p187"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta dipersidangan diketahui bahwa akibat perbuatan terdakwa yang memepet kendaraan saksi daroah sehingga tangan terdakwa mengenai tangan kiri saksi daroah yang menyebabkan saksi daroah terjatuh dari sepeda motornya dan mengalami luka lecet pada bagian lengan dan lutut",
+      "line": 188,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 304,
+      "id": "p188"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan diatas dengan demikian unsur ini juga telah terpenuhi",
+      "line": 189,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 94,
+      "id": "p189"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 146,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c146"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan kumulatif maka majelis hakim terlebih dahulu mempertimbangkan dakwaan kesatu sebagaimana diatur dalam pasal 365 ayat 2 ke 1 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 147,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 244,
+      "id": "c147"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 148,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c148"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 149,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 137,
+      "id": "c149"
+    },
+    {
+      "text": "3 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 150,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 296,
+      "id": "c150"
+    },
+    {
+      "text": "4 dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang berjalan",
+      "line": 151,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 157,
+      "id": "c151"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 152,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c152"
+    },
+    {
+      "text": "menimbang bahwa oleh karena dakwaan penuntut umum disusun secara kumulatif maka selanjutnya majelis hakim mempertimbangkan dakwaan kedua sebagaimana diatur dalam pasal 365 ayat 1 kuhp jo pasal 53 ayat 1 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 175,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 250,
+      "id": "c175"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 176,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c176"
+    },
+    {
+      "text": "2 mencoba mengambil sesuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 177,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 145,
+      "id": "c177"
+    },
+    {
+      "text": "3 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 178,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 296,
+      "id": "c178"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 179,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c179"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat 2 ke 1 KUHP"
+      ],
+      "charge": "dakwaan kesatu",
+      "source_span": {
+        "start_line": 147,
+        "start_column": 0,
+        "end_line": 174,
+        "end_column": 230
+      },
+      "passage_ids": [
+        "p153",
+        "p154",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174"
+      ],
+      "context_ids": [
+        "c147",
+        "c148",
+        "c149",
+        "c150",
+        "c151",
+        "c152"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 153,
+            "start_column": 0,
+            "end_line": 156,
+            "end_column": 65
+          },
+          "passage_ids": [
+            "p153",
+            "p154",
+            "p155",
+            "p156"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 157,
+            "start_column": 0,
+            "end_line": 166,
+            "end_column": 189
+          },
+          "passage_ids": [
+            "p157",
+            "p158",
+            "p159",
+            "p160",
+            "p161",
+            "p162",
+            "p163",
+            "p164",
+            "p165",
+            "p166"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+          "source_span": {
+            "start_line": 167,
+            "start_column": 0,
+            "end_line": 170,
+            "end_column": 57
+          },
+          "passage_ids": [
+            "p167",
+            "p168",
+            "p169",
+            "p170"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang berjalan",
+          "source_span": {
+            "start_line": 171,
+            "start_column": 0,
+            "end_line": 173,
+            "end_column": 62
+          },
+          "passage_ids": [
+            "p171",
+            "p172",
+            "p173"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "articles": [
+        "Pasal 365 ayat 1 KUHP jo Pasal 53 ayat 1 KUHP"
+      ],
+      "charge": "dakwaan kedua",
+      "source_span": {
+        "start_line": 175,
+        "start_column": 0,
+        "end_line": 189,
+        "end_column": 94
+      },
+      "passage_ids": [
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189"
+      ],
+      "context_ids": [
+        "c175",
+        "c176",
+        "c177",
+        "c178",
+        "c179"
+      ],
+      "elements": [
+        {
+          "id": "a2_u1",
+          "heading": "Ad 2 unsur mencoba mengambil sesuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 182,
+            "start_column": 0,
+            "end_line": 186,
+            "end_column": 83
+          },
+          "passage_ids": [
+            "p182",
+            "p183",
+            "p184",
+            "p185",
+            "p186"
+          ]
+        },
+        {
+          "id": "a2_u2",
+          "heading": "Ad 3 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+          "source_span": {
+            "start_line": 187,
+            "start_column": 0,
+            "end_line": 189,
+            "end_column": 94
+          },
+          "passage_ids": [
+            "p187",
+            "p188",
+            "p189"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 146,
+    "end_line": 189,
+    "source_span": {
+      "start_line": 146,
+      "start_column": 0,
+      "end_line": 189,
+      "end_column": 94
+    },
+    "notes": [
+      "For dakwaan kesatu, Ad 4 heading lists nighttime and several location alternatives; the finding on line 172 identifies a public road. Both are preserved as written."
+    ]
+  }
+}

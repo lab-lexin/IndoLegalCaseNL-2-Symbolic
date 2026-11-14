@@ -1,0 +1,609 @@
+{
+  "packet_id": "9847fa77d88fa69f78322b4a20eb3ccb",
+  "case_id": "9847fa77d88fa69f78322b4a20eb3ccb",
+  "case_label": "9847fa77d88fa69f78322b4a20eb3ccb.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/9847fa77d88fa69f78322b4a20eb3ccb.xml",
+    "sha256": "26b12240db7fc10c5b42def12cdb185d66c7f3bc5515369d620f22acfe06ab3a",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 307,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p307"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barang siapa adalah subyek hukum baik orang atau badan hukum yang telah didakwa melakukan tindak pidana dan kepadanya dapat dimintakan pertanggungjawaban secara hukum pidana",
+      "line": 308,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "p308"
+    },
+    {
+      "text": "dalam perkara ini subyek hukum yang juga telah didakwa oleh penuntut umum melakukan tindak pidana adalah terdakwa pendik susilo bin kadiran almarhum dengan identitas sebagaimana disebutkan dalam surat dakwaan dan terdakwa membenarkan identitasnya tersebut selama pemeriksaan atas diri terdakwa tidak ada pihak yang membantah atau menyangkalnya sebagai terdakwa dalam perkara ini dan majelis tidak menemukan adanya alasan pemaaf untuk tidak dapat dipidananya diri terdakwa karenanya atas diri terdakwa dapat dipertanggungjawabkan secara hukum pidana oleh karena itu unsur barang siapa telah terpenuhi",
+      "line": 309,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 599,
+      "id": "p309"
+    },
+    {
+      "text": "menimbang tentang unsur dengan sengaja dan melawan hukum memiliki barang sesuatu yang sebagian adalah kepunyaan orang lain tetapi yang ada dalam kekuasaannya bukan karena kejahatan",
+      "line": 310,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 180,
+      "id": "p310"
+    },
+    {
+      "text": "menimbang bahwa dalam unsur ini terdapat 2 dua kualifikasi yang berbeda yang disusun secara kumulatif sehingga keduanya harus ada dan terbukti ada suatu perbuatan secara bersama sama yaitu kualifikasi sengaja dan melawan hukum",
+      "line": 311,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 226,
+      "id": "p311"
+    },
+    {
+      "text": "menimbang bahwa unsur sengaja dan melawan hukum ini menerangkan atas perbuatan memiliki barang sesuatu yang sebagian adalah kepunyaan orang lain tetapi ada dalam kekuasaannya bukan karena kejahatan",
+      "line": 312,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 197,
+      "id": "p312"
+    },
+    {
+      "text": "bahwa mengenai kualifikasi sengaja dalam bukunya hukum pidana 1 mr j m van bemmelen mengutip bahwa yang dimaksud dengan sengaja adalah kemauan untuk melakukan atau tidak melakukan perbuatan perbuatan yang dilarang atau diperintahkan oleh undang undang terminologi sengaja seringkali dikaitkan dengan terminologi menghendaki dan mengetahui yaitu bahwa seorang pelaku tindak pidana telah menghendaki dan mengetahui adanya suatu akibat dari perbuatannya",
+      "line": 313,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 450,
+      "id": "p313"
+    },
+    {
+      "text": "bahwa dalam perkara ini yang memberikan indikasi adanya kesengajaan adalah terdapat dalam perbuatan terdakwa dalam memiliki barang sesuatu yang sebagian atau seluruhnya adalah milik orang lain",
+      "line": 314,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 192,
+      "id": "p314"
+    },
+    {
+      "text": "bahwa mengenai kualifikasi melawan hukum menurut van hattum sebagaimana dikutip p a f lamintang dalam bukunya dasar dasar hukum pidana indonesia ada dua jenis melawan hukum yaitu materiil dan formil materielle wederrechtelijk en formele wederrechtelijk yang dimaksud melawan hukum formil adalah bahwa suatu perbuatan disebut melawan hukum apabila perbuatan tersebut memenuhi unsur dalam rumusan perundang undangan bentuk sedangkan melawan hukum materiil adalah perbuatan tersebut menurut hukum yang tertulis maupun tidak tertulis merupakan suatu perbuatan melawan hukum akibat",
+      "line": 315,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 576,
+      "id": "p315"
+    },
+    {
+      "text": "bahwa dalam perkara ini perbuatan yang dinilai sebagai perbuatan yang melawan hukum atau tidak adalah perbuatan memiliki barang sesuatu yang sebagian atau seluruhnya adalah milik orang lain",
+      "line": 316,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 189,
+      "id": "p316"
+    },
+    {
+      "text": "bahwa mengenai perbuatan memiliki arrest hoge raad 16 oktober 1905 dan 26 maret 1906 sebagaimana dikutip oleh r soesilo dalam bukunya kitab undang undang hukum pidana kuhp serta komentar komentarnya lengkap pasal demi pasal menjelaskan yang dimaksud dengan memiliki adalah pemegang barang yang menguasai atau bertindak sebagai pemilik barang itu misalnya menjual memakan membuang menggadaikan membelanjakan menggunakan dan sebagainya",
+      "line": 317,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 433,
+      "id": "p317"
+    },
+    {
+      "text": "bahwa mengenai barang sesuatu menurut r soesilo yang dimaksud dengan barang sesuatu adalah segala sesuatu yang berwujud termasuk pula binatang tidak termasuk manusia misal uang baju dan sebagainya termasuk pula yang tidak berwujud seperti listrik dan gas dan barang ini tidak perlu mempunyai nilai ekonomis barang sesuatu disini haruslah sebagian atau seluruhnya adalah milik orang lain",
+      "line": 318,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 386,
+      "id": "p318"
+    },
+    {
+      "text": "bahwa mengenai keadaan ada dalam kekuasaannya bukan karena kejahatan menerangkan tentang proses beralihnya sesuatu barang dari korban kepada pelaku tindak pidana yang terjadi bukan karena suatu kejahatan",
+      "line": 319,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "p319"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya dari ketentuan ketentuan diatas akan dipertimbangkan apakah perbuatan terdakwa memenuhi unsur kedua ini",
+      "line": 320,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "p320"
+    },
+    {
+      "text": "menimbang bahwa fakta fakta persidangan mengungkap hal hal berikut",
+      "line": 321,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 66,
+      "id": "p321"
+    },
+    {
+      "text": "bahwa pada hari selasa tanggal 27 maret 2018 sekitar pukul 07 30 wib pada saat saksi h sugini dan saksi hj sainah membuka toko bangunan miliknya yaitu toko usaha tiga yang beralamat di rt 004 rw 001 desa bendoagung kecamatan kampak kabupaten trenggalek saksi ririn karyawan toko usaha tiga melaporkan hilangnya barang dagangan toko berupa lampu merek philips dan sugi yang sebelumnya tersimpan di dalam etalase toko yang ada kuncinya namun tidak dikunci",
+      "line": 322,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 453,
+      "id": "p322"
+    },
+    {
+      "text": "bahwa toko usaha tiga merupakan toko yang menjual bahan bangunan dan peralatan listrik termasuk lampu",
+      "line": 323,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 101,
+      "id": "p323"
+    },
+    {
+      "text": "bahwa barang dagangan berupa lampu yang dijual oleh toko usaha tiga sama jenisnya seperti lampu lainnya namun dapat dikenali dari label harga berwarna kuning yang ditempelkan pada kemasan kotak lampu yang bertuliskan harga tulisan tangan saksi ririn",
+      "line": 324,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 249,
+      "id": "p324"
+    },
+    {
+      "text": "bahwa karena sebelumnya pernah ada kejadian pencurian di toko usaha tiga sehingga setelah adanya laporan kehilangan barang dagangan oleh karyawannya tersebut saksi h sugini dan saksi hj sainah melaporkan hilangnya barang dagangan lampu tersebut ke polsek kampak dan pihak polsek kampak yang menangani kasusnya mulai melakukan penyelidikan pada bulan agustus 2018",
+      "line": 325,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 362,
+      "id": "p325"
+    },
+    {
+      "text": "bahwa saksi h sugini atau saksi hj sainah sebagai pemilik toko usaha tiga yang memegang sendiri kunci toko dan melakukan sendiri buka dan tutup toko dengan tanpa menitipkan kunci toko pada karyawan toko",
+      "line": 326,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 202,
+      "id": "p326"
+    },
+    {
+      "text": "bahwa toko usaha tiga tutup setiap harinya pukul 16 00 wib",
+      "line": 327,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "p327"
+    },
+    {
+      "text": "bahwa toko usaha tiga menjadi satu dengan rumah pemilik toko saksi h sugini atau saksi hj sainah yang bangunannya terdiri dari dua lantai dan hanya lantai satu yang digunakan sebagai tempat usaha sedangkan lantai dua kosong tidak digunakan",
+      "line": 328,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 239,
+      "id": "p328"
+    },
+    {
+      "text": "bahwa ketika diketahui ada barang dagangan berupa lampu yang hilang dari toko jendela yang terletak di lantai dua daun jendelanya jatuh ke tanah belakang toko yang berupa hutan dan ditemukan bekas kaki di lantai dua yang berdebu yang mengarah ke lantai bawah",
+      "line": 329,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 258,
+      "id": "p329"
+    },
+    {
+      "text": "bahwa terdakwa memiliki usaha bengkel jok mobil dan sepeda motor yang lokasi bengkelnya berseberangan dengan toko usaha tiga dan terdakwa juga sering berbelanja kebutuhan bengkel di toko usaha tiga",
+      "line": 330,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 197,
+      "id": "p330"
+    },
+    {
+      "text": "bahwa pada hari senin tanggal 26 maret 2018 setelah terdakwa lembur mengerjakan jok mobil suzuki elf pada pukul 17 00 wib sampai dengan 22 00 wib pada perjalanan pulang ke rumah karena rumah terdakwa tidak menjadi satu dengan bengkelnya di pinggir jalan bendoagung timahan terdakwa melihat ada tiga bungkusan plastik warna merah yang setelah terdakwa mendekati dan melihat isinya ternyata lampu yang masih ada dalam kemasan kotaknya setelah itu terdakwa meninggalkannya",
+      "line": 331,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 469,
+      "id": "p331"
+    },
+    {
+      "text": "bahwa keesokan pagi hari selasa tanggal 27 maret 2018 sekitar pukul 05 30 wib ketika terdakwa berangkat menuju bengkel terdakwa masih melihat tiga bungkusan plastik berisi lampu yang tergeletak di pinggir jalan bendoagung timahan tersebut kemudian mengambil dan menyimpannya di bengkel selanjutnya tiga hari kemudian terdakwa berpikiran untuk menjualnya",
+      "line": 332,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 353,
+      "id": "p332"
+    },
+    {
+      "text": "bahwa pada pertengahan bulan april 2018 terdakwa menghubungi saksi fajar ampuh untuk meminta tolong menjualkan lampu tersebut dengan harga setengah dari harga yang tertera pada label harga yang menempel di kotak lampu terdakwa juga mengatakan kepada saksi fajar ampuh kalau lampu tersebut merupakan barang cuci gudang titipan temannya yang merupakan sales lampu dari surabaya",
+      "line": 333,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 375,
+      "id": "p333"
+    },
+    {
+      "text": "bahwa walaupun saksi fajar ampuh sempat curiga dan tidak percaya kepada terdakwa ketika ia menyampaikan kalau lampu yang dititipkannya kepada saksi fajar ampuh untuk dijualkan adalah berasal dari temannya sales lampu di surabaya karena saksi fajar ampuh mengenal siapa teman teman terdakwa namun karena berteman baik saksi fajar ampuh mau menjualkannya",
+      "line": 334,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 352,
+      "id": "p334"
+    },
+    {
+      "text": "bahwa selanjutnya pada pertengahan april itu juga saksi fajar ampuh telah menjualkan lampu yang dititipkan terdakwa sebagai berikut",
+      "line": 335,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "p335"
+    },
+    {
+      "text": "1 kepada saksi samsudin sebanyak 2 dua buah lampu merek matsugi 12 w dan 8 w dengan harga _unk_ 000 00",
+      "line": 336,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 102,
+      "id": "p336"
+    },
+    {
+      "text": "2 kepada saksi rohmat sebanyak dua buah lampu merek matsugi 18 w dengan harga masing masing _unk_ 000 00 tiga puluh ribu rupiah sehingga _unk_ 000 00 enam puluh ribu rupiah untuk dua buah lampu",
+      "line": 337,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 193,
+      "id": "p337"
+    },
+    {
+      "text": "3 kepada saksi gagas sebanyak 10 sepuluh buah lampu merek matsugi 28 w dengan harga _unk_ 000 00 tiga puluh ribu rupiah per buah sehingga _unk_ 000 00 tiga ratus ribu rupiah untuk 10 sepuluh buah lampu",
+      "line": 338,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 201,
+      "id": "p338"
+    },
+    {
+      "text": "4 kepada saksi sulistyowati sebanyak 2 dua buah lampu merek philips tornado 5 dan 8 dengan harga _unk_ 000 00 dua puluh ribu rupiah per buah sehingga _unk_ 000 00 empat ribu rupiah untuk 2 dua buah lampu",
+      "line": 339,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "p339"
+    },
+    {
+      "text": "bahwa terdakwa sendiri juga menjual kepada saksi siti aspiyah sebanyak 13 tiga belas lampu merek philips yang saksi lupa ukuran whats nya hanya berupa lampu kecil dengan harga semuanya _unk_ 000 00 dua ratus tujuh puluh lima ribu rupiah",
+      "line": 340,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 236,
+      "id": "p340"
+    },
+    {
+      "text": "bahwa saksi fajar ampuh mengatakan kepada pembelinya kalau harga lampu murah karena sedang cuci gudang karena kalau saksi fajar ampuh tidak mengatakan sedang cuci gudang kemungkinan tidak ada pembeli yang mau membelinya",
+      "line": 341,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 219,
+      "id": "p341"
+    },
+    {
+      "text": "bahwa total hasil penjualan lampu yang saksi fajar ampuh dapatkan sebesar _unk_ 000 00 empat ratus enam puluh lima ribu rupiah yang selanjutnya saksi fajar ampuh menyerahkan uangnya kepada terdakwa dan saksi fajar ampuh mendapatkan upah sebesar _unk_ 000 00 lima puluh ribu rupiah",
+      "line": 342,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 280,
+      "id": "p342"
+    },
+    {
+      "text": "bahwa terdakwa menggunakan uang hasil penjualan lampu untuk kebutuhan sehari hari dan membayar hutang",
+      "line": 343,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 101,
+      "id": "p343"
+    },
+    {
+      "text": "bahwa setelah terdakwa mendengar dari polisi yang datang ke bengkel terdakwa untuk membetulkan jok dan menceritakan kalau toko usaha tiga milik saksi h sugini kehilangan barang dagangannya berupa lampu lalu meminta terdakwa untuk memberi tahu kalau ada yang menjual lampu agar menginformasikannya kepada polisi tersebut terdakwa membuang sisa lampu yang belum terjual",
+      "line": 344,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 367,
+      "id": "p344"
+    },
+    {
+      "text": "bahwa pada hari jumat tanggal 7 september 2018 sekitar pukul 17 00 wib terdakwa ditangkap karena pihak kepolisian telah mengamankan saksi fajar ampuh yang menjual lampu yang berasal dari terdakwa sedangkan lampu yang dijual tersebut dikenali saksi h sugini dan saksi hj sainah adalah barang dagangan toko usaha tiga yang hilang yang terlihat dari label harga yang tertulis pada kemasan kotak lampu yang merupakan tulisan tangan saksi ririn",
+      "line": 345,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 439,
+      "id": "p345"
+    },
+    {
+      "text": "bahwa barang dagangan berupa lampu milik toko usaha tiga yang hilang diperkirakan berjumlah 90 sembilan puluh dengan kerugian yang dialami toko kurang lebih sebesar rph 700 000 00 lima juta tujuh ratus ribu rupiah",
+      "line": 346,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 213,
+      "id": "p346"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta diatas telah terbukti bahwa yang dimaksud barang sesuatu disini tiada lain berupa 90 sembilan puluh buah lampu merek philips dan sugi barang dagangan toko usaha tiga milik saksi h sugini dan hj sainah yang bernilai kurang lebih sebesar rph 700 000 00 lima juta tujuh ratus ribu rupiah",
+      "line": 347,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 317,
+      "id": "p347"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya fakta fakta persidangan diatas pada pokoknya hanya mengungkap bagaimana lampu lampu tersebut berada di tangan terdakwa penuntut umum di dalam surat tuntutan pada pokoknya berpendapat kalau keberadaan lampu lampu tersebut di tangan terdakwa karena terdakwa yang mengambilnya dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 348,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 351,
+      "id": "p348"
+    },
+    {
+      "text": "menimbang bahwa saksi saksi yang dihadirkan penuntut umum di persidangan pada pokoknya hanya menerangkan tentang hilangnya lampu lampu barang dagangan dari toko usaha tiga dan ditemukannya sebagian lampu yang hilang tersebut pada saksi samsudin saksi rohmat saksi gagas saksi sulistyowati dan saksi siti aspiyah yang memilikinya karena membeli melalui saksi fajar ampuh sedangkan saksi fajar ampuh sendiri mendapatkan lampu tersebut karena dimintai terdakwa untuk menjualkannya",
+      "line": 349,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 477,
+      "id": "p349"
+    },
+    {
+      "text": "menimbang bahwa walaupun persidangan juga mengungkap fakta ditemukannya daun jendela lantai dua toko usaha tiga yang jatuh dan bekas jejak kaki di lantai dua yang berdebu yang mengarah ke lantai bawah namun tidak ada fakta lain yang mendukung fakta tersebut untuk menunjuk pada pelaku yang mengambil barang dagangan lampu dari toko usaha tiga dan bagaimana lampu yang hilang tersebut ada pada terdakwa",
+      "line": 350,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 401,
+      "id": "p350"
+    },
+    {
+      "text": "menimbang bahwa di persidangan terdakwa membantah telah mengambil barang dagangan lampu dari toko usaha tiga terdakwa menerangkan kalau ia menemukan lampu di pinggir jalan bendoagung timahan saksi fajar ampuh dan saksi sukirno penyidik yang menangani kasus terdakwa juga menerangkan kalau terdakwa menerangkan kepada mereka terdakwa mendapatkan lampu karena menemukannya di pinggir jalan bendoagung timahan terdakwa mengakui di persidangan kalau setelah ia menemukan lampu tersebut kemudian mengambil dan menyimpannya di bengkel jok miliknya terdakwa tidak melaporkan temuannya karena beranggapan sebagai rejeki yang menemukan sehingga ia berpikiran untuk menjual dan diwujudkannya dengan menghubungi saksi fajar ampuh untuk menjualkan lampu temuannya dan selanjutnya kepada saksi samsudin saksi rohmat saksi gagas saksi sulistyowati dan saksi siti aspiyah lah sebagian lampu tersebut terjual",
+      "line": 351,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 892,
+      "id": "p351"
+    },
+    {
+      "text": "menimbang bahwa dari pengakuan terdakwa di persidangan tersebutlah yang menurut majelis perlu dipertimbangkan apakah perbuatan yang dilakukan terdakwa dapat dibenarkan atau tidak atau dengan kata lain kalaulah benar terdakwa mendapatkan lampu yang ternyata adalah milik toko usaha tiga yang hilang karena menemukannya di pinggir jalan dan terdakwa memang tidak mengetahui kalau lampu tersebut adalah barang dagangan milik toko usaha tiga sehingga apakah dapat dibenarkan terdakwa yang tidak mengetahui kalau lampu ditemukannya tersebut adalah barang dagangan milik toko usaha tiga kemudian mengambil menyimpan dan menjualnya dengan dalih karena merupakan barang temuan di jalan",
+      "line": 352,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 677,
+      "id": "p352"
+    },
+    {
+      "text": "menimbang bahwa majelis berpendapat terhadap pengakuan terdakwa di persidangan yang pada pokoknya menyatakan mendapatkan lampu karena menemukannya di pinggir jalan bendoagung timahan dihubungkan dengan pengakuan terdakwa selanjutnya bahwa setelah ia menemukan lampu tersebut lalu diambil dan disimpannya di bengkel lalu terdakwa menjualnya dengan meminta tolong saksi fajar ampuh telah ada perbuatan sengaja memiliki lampu yang dilakukan terdakwa secara melawan hukum karena terdakwa sudah menyadari lampu lampu tersebut bukanlah miliknya sebagaimana diterangkan terdakwa ia menemukannya di pinggir jalan bendoagung timahan artinya pada saat itu disadari oleh terdakwa kalau ia sendiri pun tidak mengetahui siapa pemilik lampu tersebut ketika pertama kali terdakwa melihat lampu berada di dalam tiga kantong plastik warna merah tergeletak di pinggir jalan bendoagung timahan pada hari selasa tanggal 26 maret 2018 sekitar pukul 22 00 wib setelah ia pulang lembur dari bengkelnya terdakwa sempat meninggalkannya kalau terdakwa merasa lampu tersebut miliknya terdakwa tentu akan mengambilnya namun sebagaimana diterangkan sendiri oleh terdakwa kalau ia baru mengambil lampu tersebut keesokan hari yaitu pada hari rabu tanggal 27 maret 2018 sekitar pukul 05 30 wib lalu menyimpannya",
+      "line": 353,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 1279,
+      "id": "p353"
+    },
+    {
+      "text": "pada keadaan ini terdakwa sudah merasa seolah olah sebagai pemilik barang",
+      "line": 354,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 73,
+      "id": "p354"
+    },
+    {
+      "text": "bahkan selanjutnya menjual lampu tersebut artinya terdakwa sudah beranggapan kalau terdakwa lah sebagai pemilik lampu yang ditemukannya tersebut dengan demikian ada perbuatan sengaja memiliki lampu yang dilakukan terdakwa dengan melawan hukum dan pengakuan terdakwa yang mendapatkan lampu tersebut karena menemukannya di pinggir jalan menunjukkan tidak ada kejahatan yang dilakukan terdakwa sehingga lampu tersebut dapat berada di dalam kekuasaannya seandainya pada saat terdakwa pertama kali menemukan lampu di pinggir jalan dan terdakwa membiarkannya atau kalaupun terdakwa kemudian mengambil dan menyerahkannya ke pihak berwajib tentunya tidak ada yang perlu dipertanggungjawabkan oleh terdakwa atas ditemukannya lampu lampu tersebut namun terdakwa mengakui kalau setelah terdakwa menemukan lampu ia mengambil menyimpan dan menjualnya",
+      "line": 355,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 837,
+      "id": "p355"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta tersebut majelis berpendapat terdakwa telah terbukti dengan sengaja dan melawan hukum memiliki barang sesuatu yang sebagian adalah kepunyaan orang lain tetapi yang ada dalam kekuasaannya bukan karena kejahatan sehingga unsur kedua ini pun terpenuhi",
+      "line": 356,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 281,
+      "id": "p356"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya berdasarkan fakta fakta tersebut majelis akan mempertimbangkan apakah terdakwa dapat dinyatakan bersalah atau tidak telah melakukan tindak pidana sebagaimana didakwakan oleh penuntut umum",
+      "line": 303,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 215,
+      "id": "c303"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan yang berbentuk alternatif sehingga majelis hakim dengan memperhatikan fakta fakta hukum tersebut diatas memilih langsung dakwaan alternatif kedua sebagaimana diatur dalam pasal 372 kuhp yang unsur unsurnya sebagai berikut",
+      "line": 304,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 294,
+      "id": "c304"
+    },
+    {
+      "text": "1 2 barang siapa dengan sengaja dan melawan hukum memiliki barang sesuatu yang sebagian adalah kepunyaan orang lain tetapi yang ada dalam kekuasaannya bukan karena kejahatan",
+      "line": 305,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 173,
+      "id": "c305"
+    },
+    {
+      "text": "menimbang bahwa masing masing unsur tersebut telah dipertimbangkan berikut ini",
+      "line": 306,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 78,
+      "id": "c306"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 372 KUHP"
+      ],
+      "charge": "dakwaan alternatif kedua",
+      "source_span": {
+        "start_line": 304,
+        "start_column": 0,
+        "end_line": 356,
+        "end_column": 281
+      },
+      "passage_ids": [
+        "p307",
+        "p308",
+        "p309",
+        "p310",
+        "p311",
+        "p312",
+        "p313",
+        "p314",
+        "p315",
+        "p316",
+        "p317",
+        "p318",
+        "p319",
+        "p320",
+        "p321",
+        "p322",
+        "p323",
+        "p324",
+        "p325",
+        "p326",
+        "p327",
+        "p328",
+        "p329",
+        "p330",
+        "p331",
+        "p332",
+        "p333",
+        "p334",
+        "p335",
+        "p336",
+        "p337",
+        "p338",
+        "p339",
+        "p340",
+        "p341",
+        "p342",
+        "p343",
+        "p344",
+        "p345",
+        "p346",
+        "p347",
+        "p348",
+        "p349",
+        "p350",
+        "p351",
+        "p352",
+        "p353",
+        "p354",
+        "p355",
+        "p356"
+      ],
+      "context_ids": [
+        "c304",
+        "c305",
+        "c306"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 307,
+            "start_column": 0,
+            "end_line": 309,
+            "end_column": 599
+          },
+          "passage_ids": [
+            "p307",
+            "p308",
+            "p309"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": null,
+          "source_span": {
+            "start_line": 310,
+            "start_column": 0,
+            "end_line": 356,
+            "end_column": 281
+          },
+          "passage_ids": [
+            "p310",
+            "p311",
+            "p312",
+            "p313",
+            "p314",
+            "p315",
+            "p316",
+            "p317",
+            "p318",
+            "p319",
+            "p320",
+            "p321",
+            "p322",
+            "p323",
+            "p324",
+            "p325",
+            "p326",
+            "p327",
+            "p328",
+            "p329",
+            "p330",
+            "p331",
+            "p332",
+            "p333",
+            "p334",
+            "p335",
+            "p336",
+            "p337",
+            "p338",
+            "p339",
+            "p340",
+            "p341",
+            "p342",
+            "p343",
+            "p344",
+            "p345",
+            "p346",
+            "p347",
+            "p348",
+            "p349",
+            "p350",
+            "p351",
+            "p352",
+            "p353",
+            "p354",
+            "p355",
+            "p356"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 303,
+    "end_line": 356,
+    "source_span": {
+      "start_line": 303,
+      "start_column": 0,
+      "end_line": 356,
+      "end_column": 281
+    },
+    "notes": [
+      "In the second-element reasoning, the court dates the first sighting to Tuesday 26 March 2018, while earlier source accounts state Monday 26 March; source wording is preserved."
+    ]
+  }
+}

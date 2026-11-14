@@ -1,0 +1,695 @@
+{
+  "packet_id": "c64c1c5462b4c46f6248ff1600ce0889",
+  "case_id": "c64c1c5462b4c46f6248ff1600ce0889",
+  "case_label": "c64c1c5462b4c46f6248ff1600ce0889.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/c64c1c5462b4c46f6248ff1600ce0889.xml",
+    "sha256": "a0142b9b257a0d3d0692a19507a3801ad8117f25c1beea62237be5f89d3ae075",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 313,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p313"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barang siapa disini pada prisipnya menunjuk pada setiap orang pribadi atau persoon sebagai pelaku dari suatu tindak pidana yang merupakan subyek hukum yang memiliki hak dan kewajiban",
+      "line": 314,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 212,
+      "id": "p314"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara a quo penuntut umum telah menghadapkan seorang terdakwa yang mengaku bernama bernadus subroto hari cahyo nugroho als cahyo als yoyok als roni bin ign hariyanto sujito dengan segala identitasnya dimana identitas terdakwa tersebut adalah benar identitas yang tercantum dalam surat dakwaan penuntut umum dan tidak terdapat keberatan atas identitas dalam surat dakwaan tersebut sehingga majelis hakim berkesimpulan bahwa identitas yang tercantum dalam surat dakwaan adalah benar identitas terdakwa",
+      "line": 315,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 523,
+      "id": "p315"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur barang siapa telah terpenuhi secara sah dan meyakinkan terpenuhi secara sah dan meyakinkan",
+      "line": 316,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 128,
+      "id": "p316"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang sesuatu",
+      "line": 317,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 35,
+      "id": "p317"
+    },
+    {
+      "text": "menimbang bahwa dalam memorie van toelichting mv t kuhp dijelaskan mengenai arti mengambil yakni memindahkan sesuatu dari tempat semula ke tempat lain dengan kata lain membawa sesuatu ke dalam kekuasaan terdakwa secara nyata ya ng mengakibatkan barang berada diluar kekuasaan pemiliknya",
+      "line": 318,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 286,
+      "id": "p318"
+    },
+    {
+      "text": "menimbang bahwa mengenai cara pengambilan atau pemindahan kekuasaan nyata tersebut secara garis besar dapat dibagi menjadi 3 sebagai berikut",
+      "line": 319,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 140,
+      "id": "p319"
+    },
+    {
+      "text": "memindahkan suatu barang dari satu tempat ke tempat lain dengan berpindahnya barang tersebut sekaligus juag berpindah penguasaannya terhadap barang itu",
+      "line": 320,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 151,
+      "id": "p320"
+    },
+    {
+      "text": "menyalurkan barang itu melalui suatu alat penyalur karena sifat dari barang itu sedemikian rupa tidak harus selalu dapat dipisahkan secara tegas barang yang telah dipindahkan dari yang belum dipindahkan",
+      "line": 321,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 202,
+      "id": "p321"
+    },
+    {
+      "text": "pelaku hanya sekedar menunggui atau memegang barang saja tetapi dengan ucapan atau gerakan mengisyaratkan bahwa barang itu adalah kepunyaannya atau setidak tidaknya orang menyangka demikian",
+      "line": 322,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 189,
+      "id": "p322"
+    },
+    {
+      "text": "menimbang bahwa menurut memorie van toelichting yang dapat",
+      "line": 323,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "p323"
+    },
+    {
+      "text": "menimbang bahwa menurut memorie van toelichting yang dapat dijadikan objek dari kejahatan pencurian ini hanyalah terbatas pada benda benda yang berwujud dan dapat bergerak akan tetapi dalam pertimbangannya hoge raad memberikan penafsiran yang lebih luas sehingga meliputi juga benda benda tidak berwujud seperti tenaga listrik gas dan lain lain",
+      "line": 324,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 344,
+      "id": "p324"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian yang dimaksud barang adalah segala sesuatu yang mempunyai nilai ekonomis dalam kehidupan masyarakat baik yang berwujud maupun tidak berwujud",
+      "line": 325,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 172,
+      "id": "p325"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap di persidangan",
+      "line": 326,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 75,
+      "id": "p326"
+    },
+    {
+      "text": "bahwa pada hari minggu tanggal 14 april 2019 sekira pukul 16 30 wib terdakwa masuk ke dalam kamar terdakwa mengambil kunci sepeda motor dan 1 satu buah hp merk oppo seri f 11 yang ada di saku celana saksi korban sewaktu saksi korban tertidur",
+      "line": 327,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 241,
+      "id": "p327"
+    },
+    {
+      "text": "bahwa pada hari minggu tanggal 14 april 2019 sekira pukul 21 00 wib terdakwa membangunkan saksi korban mengajak saksi korban keluar kamar dan duduk di ruang tengah lalu menanyakan dimana hp yang mau dijual lalu saksi korban mengatakan bahwa hp berada di jok motor saksi korban korban",
+      "line": 328,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 283,
+      "id": "p328"
+    },
+    {
+      "text": "bahwa setelah itu terdakwa mengambil hp tersebut dari jok sepeda motor saksi korban yaitu 2 dua buah hp merk oppo seri a 3 dan seri a 5 dan terdakwa perlihatkan kepada saksi korban",
+      "line": 329,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 180,
+      "id": "p329"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah mengambil barang berupa kunci sepeda motor 1 satu buah hp merk oppo seri f 11 1 satu buah hp merk oppo seri a 3 dan 1 satu buah hp oppo seri a 5",
+      "line": 330,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 175,
+      "id": "p330"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur mengambil barang sesuatu telah terpenuhi secara sah dan meyakinkan",
+      "line": 331,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 104,
+      "id": "p331"
+    },
+    {
+      "text": "ad 3 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 332,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "p332"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap di persidangan barang barang yang telah diambil oleh terdakwa berupa 1 satu buah hp merk oppo seri a 3 dan seri a 5 adalah milik counter tempat dimana saksi korban bekerja serta 1 satu buah hp merk oppo seri f 11 dan 1 satu unit sepeda motor honda beat no pol aa 2961 ut adalah milik saksi korban",
+      "line": 333,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 357,
+      "id": "p333"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur yang seluruhnya atau sebagian kepunyaan orang lain telah terpenuhi secara sah dan meyakinkan",
+      "line": 334,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "p334"
+    },
+    {
+      "text": "ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 335,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p335"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pendapat dari prof dr jur andi",
+      "line": 336,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "p336"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pendapat dari prof dr jur andi hamzah s h dalam bukunya asas asas hukum pidana penerbit pt yarsif watampone pada halaman 125 bahwa sengaja dibagi tiga jenis yaitu",
+      "line": 337,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 190,
+      "id": "p337"
+    },
+    {
+      "text": "sengaja sebagai maksud",
+      "line": 338,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p338"
+    },
+    {
+      "text": "sengaja dengan kesadaran tentang kepastian dan sengaja dengan kesadaran kemungkinan sekali terjadi",
+      "line": 339,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 98,
+      "id": "p339"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap di persidangan barang barang yang telah diambil oleh terdakwa berupa 1 satu buah hp merk oppo seri a 3 1 satu buah hp merk oppo seri a 5 1 satu buah hp merk oppo seri f 11 dan 1 satu unit sepeda motor honda beat no pol aa 2961 ut dengan tanpa izin dari pemiliknya",
+      "line": 340,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 324,
+      "id": "p340"
+    },
+    {
+      "text": "menimbang bahwa pada hari rabu tanggal 17 april 2019 ketika terdakwa mengantarkan saksi korban dan menye rahkan ke rumah orang tuanya barang barang tersebut tidak dikembalikan",
+      "line": 341,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 175,
+      "id": "p341"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan pertimbangan di atas telah nampak bahwa terdakwa bermaksud mengambil barang barang tersebut untuk dimiliki",
+      "line": 342,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 147,
+      "id": "p342"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi secara sah dan meyakinkan dimiliki secara melawan hukum telah terpenuhi secara sah dan meyakinkan",
+      "line": 343,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 201,
+      "id": "p343"
+    },
+    {
+      "text": "ad 5 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan pada orang dengan maksud untuk mempersiapkan atau mempermudah pencurian itu atau bila tertangkap tangan untuk memungkinkan diri sendiri atau peserta lainnya melarikan diri atau untuk tetap menguasai barang yang dicuri",
+      "line": 344,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 305,
+      "id": "p344"
+    },
+    {
+      "text": "menimbang bahwa unsur ini bersifat alaternatif apabila salah satu dari keseluruhan unsur terbukti maka dianggap keseluruhan dari unsur ini terbukti",
+      "line": 345,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 147,
+      "id": "p345"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap di persidangan",
+      "line": 346,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 75,
+      "id": "p346"
+    },
+    {
+      "text": "bahwa kemudian pada hari minggu tanggal 14 april 2019 sekira pukul 13 00 wib saksi korban datang ke rumah terdakwa selanjutnya terdakwa membuatkan mie instan dan minuman kopi yang sudah terdakwa campur dengan daun bunga terompet kecubung",
+      "line": 347,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 237,
+      "id": "p347"
+    },
+    {
+      "text": "bahwa kemudian pada hari minggu tanggal 14 april 2019 sore sekira pukul 15 30 wib saksi korban bermaksud pulang namun terdakwa mencegahnya dan saksi korban dimasukkan ke dalam kamar tidur dengan kondisi pusing akibat efek dari mengkonsumsi mie instan dan kopi yang sudah dicampur daun kecubung",
+      "line": 348,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 293,
+      "id": "p348"
+    },
+    {
+      "text": "bahwa terdakwa mengikat kedua tangan serta kedua kaki saksi korban",
+      "line": 349,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 66,
+      "id": "p349"
+    },
+    {
+      "text": "bahwa terdakwa mengikat kedua tangan serta kedua kaki saksi korban menggunakan kabel tis dan dikaitkan pada ranjang tidur setelah itu terdakwa keluar mengambil minuman yang sudah dicampur d a u n k e c u b u n g lalu terdakwa masuk kembali ke dalam kamar mencekoki saksi korban dengan minuman tersebut kemudian mulut saksi korban disumpal dengan menggunakan kain setelah itu terdakwa menutup pintu kamar dan meninggalkan saksi korban",
+      "line": 350,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 433,
+      "id": "p350"
+    },
+    {
+      "text": "bahwa pada hari minggu tanggal 14 april 2019 sekira pukul 16 30 wib terdakwa masuk ke dalam kamar terdakwa mengambil kunci sepeda motor dan 1 satu buah hp merk oppo seri f 11 yang ada di saku celana saksi korban sewaktu saksi korban tertidur",
+      "line": 351,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 241,
+      "id": "p351"
+    },
+    {
+      "text": "bahwa pada hari minggu tanggal 14 april 2019 sekira pukul 21 00 wib terdakwa membangunkan saksi korban mengajak saksi korban keluar kamar dan duduk di ruang tengah lalu menanyakan dimana hp yang mau dijual lalu saksi korban mengatakan bahwa hp berada di jok motor saksi korban",
+      "line": 352,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 276,
+      "id": "p352"
+    },
+    {
+      "text": "bahwa setelah itu terdakwa mengambil hp tersebut dari jok sepeda motor saksi korban yaitu 2 dua buah hp merk oppo seri a 3 dan seri a 5 dan terdakwa perlihatkan kepada saksi korban terdakwa perlihatkan kepada saksi korban",
+      "line": 353,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 221,
+      "id": "p353"
+    },
+    {
+      "text": "bahwa setelah itu terdakwa membawa masuk lagi saksi korban ke dalam kamar tidur lalu mencekoki lagi saksi korban dengan minuman yang sudah dicampur daun kecubung dan pintu terdakwa tutup dari luar dan terdakwa berhasil menguasai ke tiga buah hp dari saksi korban",
+      "line": 354,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 262,
+      "id": "p354"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan hal hal tersebut untuk dapat mengambil barang barang milik korban dilakukan dengan cara membuat korban tidak berdaya dengan cara memberikan makanan dan minuman yang sudah dicampur dengan tanaman kecubung sehingga membuat saksi korban menjadi linglung dan terdakwa dapat dengan mudah menguasai barang barang milik saksi korban",
+      "line": 355,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 353,
+      "id": "p355"
+    },
+    {
+      "text": "menimbang bahwa pasal 89 kuhp berbunyi membuat orang pingsan atau tidak berdaya disamakan dengan menggunakan kekerasan",
+      "line": 356,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 118,
+      "id": "p356"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur yang didahului disertai atau diikuti dengan kekerasan pada orang telah terpenuhi secara sah dan meyakinkan",
+      "line": 357,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 144,
+      "id": "p357"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi bukti surat dan keterangan terdakwa serta alat bukti yang satu dengan lainnya yang salingbersesuaian dan berhubungan selanjutnya majelis hakim akan mempertimbangkan apakah terdakwa dapat dinyatakan b ersalah atau tidak atas pasal yang didakwakan kepadanya maka haruslah dibuktikan terlebih dahulu apakah perbuatan terdakwa telah memenuhi unsur unsur dari pasal pidana yang didakwakan kepadanya",
+      "line": 297,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 444,
+      "id": "c297"
+    },
+    {
+      "text": "menimbang bahwa sesuai dengan hukum acara yang berlaku yang dijadikan dasar dalam pemeriksaan perkara pidana adalah surat dakwaan dari jaksa penuntut umum selanjutnya majelis hakim akan mempertimbangkan mengenai dakwaan jaksa penuntut umum terhadap diri terdakwa",
+      "line": 298,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 262,
+      "id": "c298"
+    },
+    {
+      "text": "menimbang bahwa terdakwa oleh jaksa penuntut umum telah didakwa dengan dakwaan alternatif",
+      "line": 299,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 89,
+      "id": "c299"
+    },
+    {
+      "text": "pertama",
+      "line": 300,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 7,
+      "id": "c300"
+    },
+    {
+      "text": "perbuatan terdakwa sebagaimana diatur dan diancam pidana dalam pasal 365 ayat 1 kuhp",
+      "line": 301,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 84,
+      "id": "c301"
+    },
+    {
+      "text": "atau kedua kedua",
+      "line": 302,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 16,
+      "id": "c302"
+    },
+    {
+      "text": "perbuatan terdakwa sebagaimana diatur dan diancam pidana dalam pasal 333 ayat 1 kuhp",
+      "line": 303,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 84,
+      "id": "c303"
+    },
+    {
+      "text": "atau ketiga",
+      "line": 304,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 11,
+      "id": "c304"
+    },
+    {
+      "text": "perbuatan terdakwa sebagaimana diatur dan diancam pidana dalam pasal 378 kuhp",
+      "line": 305,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "c305"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan yang berbentuk alternatif sehingga majelis hakim dengan memperhatikan fakta fakta hukum tersebut diatas memilih langsung dakwaan alternatif pertama sebagaimana diatur dalam pasal 365 ayat 1 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 306,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 310,
+      "id": "c306"
+    },
+    {
+      "text": "1 unsur barang siapa",
+      "line": 307,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "c307"
+    },
+    {
+      "text": "2 unsur mengambil barang sesuatu",
+      "line": 308,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 32,
+      "id": "c308"
+    },
+    {
+      "text": "3 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 309,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "c309"
+    },
+    {
+      "text": "4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 310,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "c310"
+    },
+    {
+      "text": "5 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan pada orang dengan maksud untuk mempersiapkan atau mempermudah pencurian itu atau bila tertangkap tangan untuk memungkinkan diri sendiri atau peserta tertangkap tangan untuk memungkinkan diri sendiri atau peserta lainnya melarikan diri atau untuk tetap menguasai barang yang dicuri",
+      "line": 311,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 365,
+      "id": "c311"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 312,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c312"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat 1 KUHP"
+      ],
+      "charge": "dakwaan alternatif pertama",
+      "source_span": {
+        "start_line": 306,
+        "start_column": 0,
+        "end_line": 357,
+        "end_column": 144
+      },
+      "passage_ids": [
+        "p313",
+        "p314",
+        "p315",
+        "p316",
+        "p317",
+        "p318",
+        "p319",
+        "p320",
+        "p321",
+        "p322",
+        "p323",
+        "p324",
+        "p325",
+        "p326",
+        "p327",
+        "p328",
+        "p329",
+        "p330",
+        "p331",
+        "p332",
+        "p333",
+        "p334",
+        "p335",
+        "p336",
+        "p337",
+        "p338",
+        "p339",
+        "p340",
+        "p341",
+        "p342",
+        "p343",
+        "p344",
+        "p345",
+        "p346",
+        "p347",
+        "p348",
+        "p349",
+        "p350",
+        "p351",
+        "p352",
+        "p353",
+        "p354",
+        "p355",
+        "p356",
+        "p357"
+      ],
+      "context_ids": [
+        "c306",
+        "c307",
+        "c308",
+        "c309",
+        "c310",
+        "c311",
+        "c312"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barang siapa",
+          "source_span": {
+            "start_line": 313,
+            "start_column": 0,
+            "end_line": 316,
+            "end_column": 128
+          },
+          "passage_ids": [
+            "p313",
+            "p314",
+            "p315",
+            "p316"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil barang sesuatu",
+          "source_span": {
+            "start_line": 317,
+            "start_column": 0,
+            "end_line": 331,
+            "end_column": 104
+          },
+          "passage_ids": [
+            "p317",
+            "p318",
+            "p319",
+            "p320",
+            "p321",
+            "p322",
+            "p323",
+            "p324",
+            "p325",
+            "p326",
+            "p327",
+            "p328",
+            "p329",
+            "p330",
+            "p331"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 332,
+            "start_column": 0,
+            "end_line": 334,
+            "end_column": 130
+          },
+          "passage_ids": [
+            "p332",
+            "p333",
+            "p334"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 335,
+            "start_column": 0,
+            "end_line": 343,
+            "end_column": 201
+          },
+          "passage_ids": [
+            "p335",
+            "p336",
+            "p337",
+            "p338",
+            "p339",
+            "p340",
+            "p341",
+            "p342",
+            "p343"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan",
+          "source_span": {
+            "start_line": 344,
+            "start_column": 0,
+            "end_line": 357,
+            "end_column": 144
+          },
+          "passage_ids": [
+            "p344",
+            "p345",
+            "p346",
+            "p347",
+            "p348",
+            "p349",
+            "p350",
+            "p351",
+            "p352",
+            "p353",
+            "p354",
+            "p355",
+            "p356",
+            "p357"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 297,
+    "end_line": 357,
+    "source_span": {
+      "start_line": 297,
+      "start_column": 0,
+      "end_line": 357,
+      "end_column": 144
+    },
+    "notes": [
+      "The judgment examines only the first alternative charge under Pasal 365 ayat (1); the listed Pasal 333 and Pasal 378 alternatives are not analyzed."
+    ]
+  }
+}

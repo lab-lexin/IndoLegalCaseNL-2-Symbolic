@@ -1,0 +1,877 @@
+{
+  "packet_id": "cfe708e5e4de6db12c836badafed6676",
+  "case_id": "cfe708e5e4de6db12c836badafed6676",
+  "case_label": "cfe708e5e4de6db12c836badafed6676.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/cfe708e5e4de6db12c836badafed6676.xml",
+    "sha256": "c6192d35ca7a3e2397505288d5e9c1fcb62563660581b5e6a5e166fa72688402",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 pencurian",
+      "line": 156,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "p156"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksudkan dengan pencurian dapat di bagi menjadi beberapa sub unsur berikut ini",
+      "line": 157,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 102,
+      "id": "p157"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 158,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "p158"
+    },
+    {
+      "text": "2 mengambil barang sesuatu",
+      "line": 159,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "p159"
+    },
+    {
+      "text": "3 yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 160,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "p160"
+    },
+    {
+      "text": "4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 161,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "p161"
+    },
+    {
+      "text": "menimbang bahwa untuk mengetahui apakah perbuatan terdakwa dapat dikatakan pencurian atau tidak maka kemudian majelis hakim akan mempertimbangkan mengenai sub unsur tersebut sebagai berikut",
+      "line": 162,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 189,
+      "id": "p162"
+    },
+    {
+      "text": "ad 1 1 barang siapa",
+      "line": 163,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "p163"
+    },
+    {
+      "text": "menimbang bahwa unsur barang siapa dalam hal ini mengandung pengertian setiap orang sebagai subyek yang melakukan tindak pidana",
+      "line": 164,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "p164"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barang siapa dalam unsur ini mempunyai maksud orang manusia yang dapat menjadi subyek hukum yaitu terhadap siapa saja yang terhadap orang tersebut telah didakwa melakukan suatu tindak pidana dan pada saat melakukan perbuatan tersebut dianggap mampu bertanggung jawab menurut hukum",
+      "line": 165,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 310,
+      "id": "p165"
+    },
+    {
+      "text": "menimbang bahwa di persidangan penuntut umum telah menghadirkan seorang terdakwa bernama ismael bin samuji yang setelah ditanya akan identitasnya ternyata terdakwa membenarkan identitasnya tersebut",
+      "line": 166,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 197,
+      "id": "p166"
+    },
+    {
+      "text": "menimbang bahwa terhadap terdakwa yang dihadapkan ke persidangan ini saksi saksi yang hadir di persidangan mengenal dan mengetahui bahwa memang orang yang dihadirkan sebagai terdakwa adalah orang yang diajukan penuntut umum sebagai terdakwa dan juga para saksi mengetahui bahwa mereka dihadirkan ke persidangan sehubungan dengan perkara terdakwa yang dihadirkan oleh penuntut umum",
+      "line": 167,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 380,
+      "id": "p167"
+    },
+    {
+      "text": "menimbang bahwa terdakwa ismael bin samuji dalam keadaan sehat jasmani dan rohaninya dan tidak pernah ada pendapat seorang ahli jiwa yangmenerangkan menyangkut kejiwaan terdakwa dan dalam persidangan mampu menjawab dengan baik menyangkut segala pertanyaan maupun tanggapan yang diajukan",
+      "line": 168,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 286,
+      "id": "p168"
+    },
+    {
+      "text": "menimbang bahwa selama berjalannya proses persidangan majelis hakim dengan mengamati sikap tindakan serta keterangan terdakwa telah memperoleh keyakinan bahwa terdakwa adalah orang yang mampu mempertanggung jawabkan perbuatannya",
+      "line": 169,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 228,
+      "id": "p169"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut di atas maka majelis hakim berpendapat bahwa dalam perkara ini tidak terjadi error in persona sehingga oleh karenanya sub unsur barang siapa menurut majelis hakim terpenuhi menurut hukum",
+      "line": 170,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 236,
+      "id": "p170"
+    },
+    {
+      "text": "ad 1 2 mengambil barang sesuatu",
+      "line": 171,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 31,
+      "id": "p171"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud mengambil barang adalah suatu tingkah laku positif perbuatan materil yang dilakukan dengan gerakan gerakan otot yang disengaja yang pada umumnya dengan menggunakan jari jari dan tangan dan kemudian diarahkan pada suatu benda menyentuhnya memegangnya dan mengangkatnya lalu membawa dan memindahkannya ketempat lain atau ke dalam kekuasaannya",
+      "line": 172,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 370,
+      "id": "p172"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian di atas jika dihubungkan dengan unsur dalam pasal ini maka tindakan untuk mengambil suatu barang haruslah telah diwujudkan dalam suatu pelaksanaan dalam artian perbuatan tersebut telah selesai atau dalam arti lain perbuatan mengambil tersebut telah selesai sampai terjadinya pemindahan barang ke tempat lain atau dalam penguasaan terdakwa",
+      "line": 173,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 373,
+      "id": "p173"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan keterangan terdakwa dihubungkan dengan barang bukti yang di sampaikan di muka persidangan dan fakta hukum yang muncul di persidangan maka di ketahui bahwa pada hari kamis tanggal 30 mei 2019 sekira pukul 04 00 wib dini hari didalam pabrik beton yang berada dipinggir jalan tol akses jembatan suramadu di ds petapan kec labang kab bangkalan yang telah berhenti beroperasi untuk sementara sejak bulan julin 2018 telah ditangkap terdakwa oleh saksi mustofa dan saksi rosi karena dipergoki bersama jamal belum tertangkap sedang mencopot motor conveyor dynamo yang melekat pada gearbox penggerak dan dari 4 empat buah mur baut sudah terlepas sebanyak 3 tiga buah mur baut kabel listrik dalam keadaan putus serta 1 satu besi l panjang sekitar 56 cm dan 1 satu besi silinder panjang sekitar 27 cm yang sudah terlepas disekitar mesin di ambil olehterdakwa dan semua ini dilakukan dengan 1 satu buah tang dengan ganggang warna merah",
+      "line": 174,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 978,
+      "id": "p174"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut di atas maka majelis hakim berpendapat bahwa tindakan terdakwa sudah dapat dikatakan mengambil 1 satu besi l panjang sekitar 56 cm dan 1 satu besi silinder panjang sekitar 27 cm sudah cukup untuk memenuhi sub unsur mengambil dari unsur pencurian ini sehingga sub unsur mengambil barang sesuatu telah terpenuhi menurut hukum",
+      "line": 175,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 373,
+      "id": "p175"
+    },
+    {
+      "text": "ad 1 3 yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 176,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p176"
+    },
+    {
+      "text": "menimbang bahwa unsur sebagian atau seluruhnya milik orang lain adalah unsur yang berkaitan dengan status kepemilikan kepunyaan atas suatu barang",
+      "line": 177,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 145,
+      "id": "p177"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan pengakuan terdakwa di persidangan ditemukan fakta hukum bahwa 1 satu besi l panjang sekitar 56 cm dan 1 satu besi silinder panjang sekitar 27 cm adalah milik dari pt varia usaha beton di ds petapan kec labang kab bangkalan",
+      "line": 178,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 277,
+      "id": "p178"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut di atas maka majelis hakim berpendapat bahwa sub unsur yang seluruhnya atau sebagian kepunyaan orang lain telah terpenuhi menurut hukum",
+      "line": 179,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 185,
+      "id": "p179"
+    },
+    {
+      "text": "ad 1 4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 180,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 56,
+      "id": "p180"
+    },
+    {
+      "text": "menimbang bahwa unsur dengan maksud memiliki adalah unsur yang berhubungan niat dari pelaku dimana perbuatan mengambil barang milik orang lain itu haruslah ditujukan untuk memiliki",
+      "line": 181,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 180,
+      "id": "p181"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur melawan hukum sebagaimana dalam doktrin hukum pidana pengertian melawan hukum juga dikenal dengan istilah wederrechtelijk yang dapat diartikan dalam tiga bentuk yakni pertama bertentangan dengan hukum pada umumnya dalam hal ini baik hukum tertulis maupun tidak tertulis kedua bertentangan dengan hak orang lain dan ketiga dengan tidak berhak sendiri selain itu unsur tersebut juga dapat diartikan bahwa perbuatan tersebut tidak didasarkan atas suatu ijin dari pihak yang berhak",
+      "line": 182,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 520,
+      "id": "p182"
+    },
+    {
+      "text": "menimbang berdasarkan keterangan saksi saksi dan pengakuan terdakwa di persidangan bahwa tindakan terdakwa yang mengambil 1 satu besi l panjang sekitar 56 cm dan 1 satu besi silinder panjang sekitar 27 cm adalah tanpa seijin dari pemilik barang tersebut yaitu pt varia usaha beton di ds petapan kec labang kab bangkalan",
+      "line": 183,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 319,
+      "id": "p183"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut di atas maka sub unsur dengan maksud untuk dimiliki secara hukum telah terpenuhi secara hukum",
+      "line": 184,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 143,
+      "id": "p184"
+    },
+    {
+      "text": "menimbang oleh karena seluruh sub unsur dalam unsur pencurian telah terpenuhi maka majelis hakim berpendapat bahwa unsur pencurian telah terpenuhi menurut hukum",
+      "line": 185,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 160,
+      "id": "p185"
+    },
+    {
+      "text": "ad 2 dilakukan oleh dua orang atau lebih",
+      "line": 186,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 40,
+      "id": "p186"
+    },
+    {
+      "text": "menimbang bahwa unsur ini berkaitan dengan jumlah orang yang melakukan tindak pidana yang di dakwakan",
+      "line": 187,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 101,
+      "id": "p187"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang muncul di persidangan dikuatkan dengan keterangan saksi saksi dan keterangan terdakwa di ketahui bahwa saat melakukan perbuatan tersebut terdakwa sedang bersama seseorang yang bernama jamal belum tertangkap akan tetapi yang berhasil di tangkap hanya terdakwa saja sedangkan jamal belum tertangkap berhasil melarikan diri",
+      "line": 188,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 365,
+      "id": "p188"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan hal tersebut di atas maka jelas lah terdakwa melakukan perbuatannya bersama dengan orang lain sehingga menurut majelis hakim unsur dilakukan oleh dua orang atau lebih ini telah terpenuhi menurut hukum",
+      "line": 189,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 228,
+      "id": "p189"
+    },
+    {
+      "text": "ad 3 untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 190,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 216,
+      "id": "p190"
+    },
+    {
+      "text": "menimbang bahwa unsur ini berkaitan dengan proses untuk sampai kepada barang yang diinginkan",
+      "line": 191,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "p191"
+    },
+    {
+      "text": "menimbang bahwa di dalam persidangan telah di temukan fakta hukum yaitu pada hari kamis tanggal 30 mei 2019 sekira pukul 04 00 wib dini hari didalam pabrik beton yang berada dipinggir jalan tol akses jembatan suramadu di ds petapan kec labang kab bangkalan yang telah berhenti beroperasi untuk sementara sejak bulan julin 2018 telah ditangkap terdakwa oleh saksi mustofa dan saksi rosi karena dipergoki bersama jamal belum tertangkap sedang mencopot motor conveyor dynamo yang melekat pada gearbox penggerak dan dari 4 empat buah mur baut sudah terlepas sebanyak 3 tiga buah mur baut kabel listrik dalam keadaan putus serta 1 satu besi l panjang sekitar 56 cm dan 1 satu besi silinder panjang sekitar 27 cm yang sudah terlepas disekitar mesin di ambil oleh terdakwa dan semua ini dilakukan dengan 1 satu buah tang dengan ganggang warna merah",
+      "line": 192,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 841,
+      "id": "p192"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum tersebut di atas di kuatkan dengan pengamatan majelis hakim di persidangan maka majelis hakim mengambil kesimpulan bahwa 1 satu buah tang dengan ganggang warna merah tersebut di gunakan oleh terdakwa dan jamal untuk mengambil motor conveyor dynamo yang melekat pada gearbox penggerak di buktikan dengan terlepasnya 3 tiga dari 4 empat buah mur baut di gearbox tersebut selain itu terdakwa dan jamal juga merusak 2 dua potong kabel listrik warna putih dan hitam agar bisa sampai ke barang yang diinginkan",
+      "line": 193,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 543,
+      "id": "p193"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa sebagaimana di sebut di atas menurut majelis hakim adalah sudah dapat dikatakan sebagai merusak sesuatu agar dapat sampai kepada barang yang diambil",
+      "line": 194,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 183,
+      "id": "p194"
+    },
+    {
+      "text": "menimbang berdasarkan pertimbangan di atas maka majelis hakim berpendapat bahwa unsur untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu telah terpenuhi menurut hukum",
+      "line": 195,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 327,
+      "id": "p195"
+    },
+    {
+      "text": "ad 4 perbuatan tersebut tidak sampai selesai namun berhenti karena sebab sebab yang timbul kemudian dan bukan karena kehendak sendiri",
+      "line": 196,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 133,
+      "id": "p196"
+    },
+    {
+      "text": "menimbang bahwa unsur ini adalah mengenai perbuatan yang dilakukan oleh terdakwa namun terhenti karena suatu sebab yang bukan karena kehendak dari terdakwa sendiri",
+      "line": 197,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 163,
+      "id": "p197"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang muncul di persidangan dikuatkan dengan keterangan saksi saksi dan keteragan terdakwa saat sedang melakukan perbuatannya terdakwa dan jamal belum tertangkap dipergoki oleh saksi mustofa dan saksi rosi sehingga perbuatan yang di lakukan oleh terdakwa terhenti dan terdakwa bersama dengan jamal melarikan diri namun terdakwa berhasil di tangkap oleh saksi mustofa yang merupakan satpam di tempat kejadian bersama dengan saksi rosi yang waktu itu menemani saksi mustofa",
+      "line": 198,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 510,
+      "id": "p198"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan hal tersebut maka dapat di ambil kesimpulan bahwa perbuatan terdakwa terhenti bukan karena kehendak dari terdakwa melainkan karena ada sebab sebab lain dalam hal ini adalah di p e r g o k i n y a terdakwa dan jamal belum tertangkap saat sedang melakukan perbuatan",
+      "line": 199,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 291,
+      "id": "p199"
+    },
+    {
+      "text": "menimbang berdasarkan pertimbangan di atas maka unsur perbuatan tersebut tidak sampai selesai namun berhenti karena sebab sebab yang timbul kemudian dan bukan karena kehendak sendiri menurut majelis hakim telah terpenuhi menurut hukum",
+      "line": 200,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 234,
+      "id": "p200"
+    },
+    {
+      "text": "ad 1 barang siapa",
+      "line": 206,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p206"
+    },
+    {
+      "text": "menimbang bahwa unsur barang siapa dalam hal ini mengandung pengertian setiap orang sebagai subyek yang melakukan tindak pidana",
+      "line": 207,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "p207"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barang siapa dalam unsur ini mempunyai maksud orang manusia yang dapat menjadi subyek hukum yaitu terhadap siapa saja yang terhadap orang tersebut telah didakwa melakukan suatu tindak pidana dan pada saat melakukan perbuatan tersebut dianggap mampu bertanggung jawab menurut hukum",
+      "line": 208,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 310,
+      "id": "p208"
+    },
+    {
+      "text": "menimbang bahwa di persidangan penuntut umum telah menghadirkan seorang terdakwa bernama ismael bin samuji yang setelah ditanya akan identitasnya ternyata terdakwa membenarkan identitasnya tersebut",
+      "line": 209,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 197,
+      "id": "p209"
+    },
+    {
+      "text": "menimbang bahwa terhadap terdakwa yang dihadapkan ke persidangan ini saksi saksi yang hadir di persidangan mengenal dan mengetahui bahwa memang orang yang dihadirkan sebagai terdakwa adalah orang yang diajukan penuntut umum sebagai terdakwa dan juga para saksimengetahui bahwa mereka dihadirkan ke persidangan sehubungan dengan perkara terdakwa yang dihadirkan oleh penuntut umum",
+      "line": 210,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 379,
+      "id": "p210"
+    },
+    {
+      "text": "menimbang bahwa terdakwa ismael bin samuji dalam keadaan sehat jasmani dan rohaninya dan tidak pernah ada pendapat seorang ahli jiwa yang menerangkan menyangkut kejiwaan terdakwa dan dalam persidangan mampu menjawab dengan baik menyangkut segala pertanyaan maupun tanggapan yang diajukan",
+      "line": 211,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 287,
+      "id": "p211"
+    },
+    {
+      "text": "menimbang bahwa selama berjalannya proses persidangan majelis hakim dengan mengamati sikap tindakan serta keterangan terdakwa telah memperoleh keyakinan bahwa terdakwa adalah orang yang mampu mempertanggung jawabkan perbuatannya",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 228,
+      "id": "p212"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut di atas maka majelis hakim berpendapat bahwa dalam perkara ini tidak terjadi error in persona sehingga oleh karenanya unsur barang siapa menurut majelis hakim terpenuhi menurut hukum",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 232,
+      "id": "p213"
+    },
+    {
+      "text": "ad 2 tanpa hak memasukan ke indonesia membuat menerima mencoba meperolehnya menyerahkan atau mencoba menyerahkan menguasai membawa mempunyai persediaan padanya atau mempunyai dalam miliknya menyimpan mengangkut menyembunyikan mempergunakan atau mengeluarkan dari indonesia sesuatu senjata pemukul senjata penikam atau senjata penusuk",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 333,
+      "id": "p214"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan tanpa hak adalah tidak memiliki izin yang sah tidak berwenang atau tidak ada persetujuan dari pihak yang berwenang ketidak berwenang a tersebut yaitu dalam rangka melakukan suatu perbuatan yang mana dalam hal ini adalah memasukkan ke indonesia membuat menerima mencoba memperolehnya menyerahkan atau mencoba menyerahkan menguasai membawa mempunyai persediaan padanya atau mempunyai dalam miliknya menyimpan mengangkut menyembunyikan mempergunakan atau mengeluarkan dari indonesia sesuatu senjata pemukul senjata penikam atau senjata penusuk",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 577,
+      "id": "p215"
+    },
+    {
+      "text": "menimbang bahwa kemudian yang dimaksud dengan memasukkan ke indonesia membuat menerima mencoba memperolehnya menyerahkan atau mencoba menyerahkan menguasai membawa mempunyai persediaan padanya atau mempunyai dalam miliknya menyimpan mengangkut menyembunyikan mempergunakan atau mengeluarkan dari indonesia sesuatu senjata pemukul senjata penikam atau senjata penusuk adalah keadaan dimana seseorang yang dalam hal ini pelaku atau terdakwa melakukanperbuatan memasukkan ke indonesia membuat menerima mencoba memperolehnya menyerahkan atau mencoba menyerahkan menguasai membawa mempunyai persediaan padanya atau mempunyai dalam miliknya menyimpan mengangkut menyembunyikan mempergunakan atau mengeluarkan dari indonesia sesuatu senjata pemukul senjata penikam atau senjata penusuk yang keseluruhannya perbuatan tersebut dapat dilakukan secara bersamaan atau bersifat kumulatif ataupun hanya salah satu perbuatan saja atau alternatif",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 930,
+      "id": "p216"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan senjata pemukul penikam atau penusuk adalah senjata yang mempunyai ujung runcing dan memiliki potensi untuk melukai orang lain bahkan membahayakan nyawa orang lain yang terkena undang undang darurat no 12 tahun 1951 tidak menyebutkan secara jelas apa yang dimaksud dengan senjata pemukul penikam atau penusuk namun berdasarkan pasal 2 ayat 2 undang undang tersebut disebutkan bahwa dalam pengertian senjata pemukul penikam maupun penusuk adalah tidak termasuk ke barang barang yang nyata nyata dimaksudkan untuk dipergunakan guna pertanian atau untuk pekerjaan pekerjaan rumah tangga atau untuk melakukan kepentingan dengan sah pekerjaan pekerjaan atau yang nyata nyata mempunyai tujuan sebagai barang pusaka atau barang kuno atau barang ajaib merkwaardigheid sehingga dalam hal ini uraian yang terdapat pada pasal 2 ayat 2 merupakan pengecualian terhadap senjata tajam yang di klasifikasikan sebagai senjata pemukul penikam atau penusuk",
+      "line": 217,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 974,
+      "id": "p217"
+    },
+    {
+      "text": "menimbang bahwa pasal 2 ayat 1 dan 2 undang undang ri darurat nomor 12 tahun 1951 memiliki keterkaitan yang tidak dapat dipisahkan sehingga menurut majelis hakim kedua pasal tersebut harus diterapkan secara menyeluruh untuk membuktikan apakah seseorang telah melanggar pasal tersebut",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 283,
+      "id": "p218"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta persidangan di ketahui pada pada hari kamis tanggal 30 mei 2019 sekira pukul 04 00 wib dini hari didalam pabrik beton yang berada dipinggir jalan tol akses jembatan suramadu di ds petapan kec labang kab bangkalan yang telah berhenti beroperasi untuk sementara sejak bulan julin 2018 telah ditangkap terdakwa oleh saksi mustofa dan saksi rosi karena dipergoki sedang mencopot motor conveyor dynamo yang melekat pada gearbox penggerak dan dari 4 empat buah mur baut sudah terlepas sebanyak 3 tiga buah mur baut kabel listrik dalam keadaan putus serta besi l dan besi selinder yang sudah terlepas disekitar mesin di ambil oleh terdakwa dan ternyata di dapatkan barang bukti berupa 1 satu bilah pisau dengan slotong dari kulit warna coklat pada badan terdakwa yang diakui adalah miliknya yang terdakwa bawa dari rumahnya",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 850,
+      "id": "p219"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya barang bukti tersebut tidak termasuk ke dalam barang yang digunakan untuk pertanian pekerjaan rumah tangga maupun barang pusaka atau barang kuno sebagaimana disebutkan dalam pasal 2 ayat 2 undang undang ri darurat nomor 12 tahun 1951 hal tersebut juga dikuatkan dengan keterangan yang diberikan oleh terdakwa",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 336,
+      "id": "p220"
+    },
+    {
+      "text": "menimbang bahwa senjata tajam jenis pisau yang disimpan terdakwa pada saat penangkapan tersebut bukan merupakan barang yang digunakan untuk pertanian pekerjaan rumah tangga maupun barang pusaka atau barang kuno dalam hal ini majelis hakim juga telah melihat langsung barang bukti berupa senjata tajam jenis pisau tersebut dari penglihatan majelis hakim yang dikaitkan dengan keterangan sakis saksi dan keterangan terdakwa pada saat pemeriksaan di muka persidangan maka majelis hakim menyimpulkan bahwa barang bukti sebilah pisau tersebut dapat dikatakan bukan merupakan barang yang digunakan untuk pertanian pekerjaan rumah tangga maupun barang pusaka atau barang kuno melainkan sebagai senjata penikam atau senjata penusuk",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 723,
+      "id": "p221"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta persidangan dikaitkan dengan keterangan saksi dan pengakuan terdakwa terdakwa di tangkap saat sedang melarikan diri saat di kejar oleh saksi mustofa dan saksi rosi di dalam pabrik beton dipinggir jalan tol akses jembatan suramadu di ds petapan kec labang kab bangkalan dimana kemudian terdakwa kedapatan sedang menyimpan 1 satu bilah pisau dengan slotong dari kulit warna coklat dan saat di tanya terdakwa tidak dapat menunjukkan surat ijin kepemilikan yang sah dari pihak berwenang begitu pula pada saat agenda sidang pembuktian terdakwa tidak dapat menunjukan barang bukti berupa surat izin atas senjata tajam jenis pisau di hadapan majelis hakim",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 682,
+      "id": "p222"
+    },
+    {
+      "text": "menimbang bahwa oleh karena pertimbangan pertimbangan tersebut diatas maka dalam hal ini majelis hakim berpendapat bahwa unsur tanpa hak memasukan ke indonesia membuat menerima mencoba meperolehnya menyerahkan atau mencoba menyerahkan menguasai membawa mempunyai persediaan padanya atau mempunyai dalam miliknya menyimpan mengangkut menyembunyikan mempergunakan atau mengeluarkan dari indonesia sesuatu senjata pemukul senjata penikam atau senjata penusuk telah terpenuhi dan terbukti menurut hukum",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 498,
+      "id": "p223"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 149,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c149"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan kumulatif maka majelis hakim terlebih dahulu mempertimbangkan dakwaan kesatu sebagaimana diatur dalam pasal 363 1 ke 4 dan 5 kuhp jo pasal 53 ayat 1 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 150,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 269,
+      "id": "c150"
+    },
+    {
+      "text": "pencurian",
+      "line": 151,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 9,
+      "id": "c151"
+    },
+    {
+      "text": "1 2 dilakukan oleh dua orang atau lebih",
+      "line": 152,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 39,
+      "id": "c152"
+    },
+    {
+      "text": "3 untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 153,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 213,
+      "id": "c153"
+    },
+    {
+      "text": "4 perbuatan tersebut tidak sampai selesai namun berhenti karena sebab sebab yang timbul kemudian dan bukan karena kehendak sendiri",
+      "line": 154,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "c154"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 155,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c155"
+    },
+    {
+      "text": "menimbang bahwa oleh karena semua unsur dari pasal pasal 363 1 ke 4 dan 5 kuhp jo pasal 53 ayat 1 kuhp telah terpenuhi maka terdakwa haruslah dinyatakan telah terbukti secara sah dan meyakinkan melakukan tindak pidana sebagaimana didakwakan dalam dakwaan kesatu",
+      "line": 201,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 261,
+      "id": "c201"
+    },
+    {
+      "text": "menimbang bahwa oleh karena dakwaan penuntut umum disusun secara kumulatif maka selanjutnya majelis hakim mempertimbangkan dakwaan kedua sebagaimana diatur dalam pasal 2 ayat 1 undang undang darurat nomer 12 tahun 1951 yang unsur unsurnya adalah sebagai berikut",
+      "line": 202,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 261,
+      "id": "c202"
+    },
+    {
+      "text": "barang siapa",
+      "line": 203,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 12,
+      "id": "c203"
+    },
+    {
+      "text": "1 2 tanpa hak memasukan ke indonesia membuat menerima mencoba meperolehnya menyerahkan atau mencoba menyerahkan menguasai membawa mempunyai persediaan padanya atau mempunyai dalam miliknya menyimpan mengangkut menyembunyikan mempergunakan atau mengeluarkan dari indonesia sesuatu senjata pemukul senjata penikam atau senjata penusuk",
+      "line": 204,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 332,
+      "id": "c204"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c205"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 363 ayat 1 ke-4 dan ke-5 KUHP jo pasal 53 ayat 1 KUHP"
+      ],
+      "charge": "dakwaan kesatu",
+      "source_span": {
+        "start_line": 150,
+        "start_column": 0,
+        "end_line": 200,
+        "end_column": 234
+      },
+      "passage_ids": [
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200"
+      ],
+      "context_ids": [
+        "c150",
+        "c151",
+        "c152",
+        "c153",
+        "c154",
+        "c155"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 pencurian",
+          "source_span": {
+            "start_line": 156,
+            "start_column": 0,
+            "end_line": 185,
+            "end_column": 160
+          },
+          "passage_ids": [
+            "p156",
+            "p157",
+            "p158",
+            "p159",
+            "p160",
+            "p161",
+            "p162",
+            "p163",
+            "p164",
+            "p165",
+            "p166",
+            "p167",
+            "p168",
+            "p169",
+            "p170",
+            "p171",
+            "p172",
+            "p173",
+            "p174",
+            "p175",
+            "p176",
+            "p177",
+            "p178",
+            "p179",
+            "p180",
+            "p181",
+            "p182",
+            "p183",
+            "p184",
+            "p185"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 dilakukan oleh dua orang atau lebih",
+          "source_span": {
+            "start_line": 186,
+            "start_column": 0,
+            "end_line": 189,
+            "end_column": 228
+          },
+          "passage_ids": [
+            "p186",
+            "p187",
+            "p188",
+            "p189"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak, memotong atau memanjat, atau dengan memakai anak kunci palsu, perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 190,
+            "start_column": 0,
+            "end_line": 195,
+            "end_column": 327
+          },
+          "passage_ids": [
+            "p190",
+            "p191",
+            "p192",
+            "p193",
+            "p194",
+            "p195"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 perbuatan tersebut tidak sampai selesai namun berhenti karena sebab-sebab yang timbul kemudian dan bukan karena kehendak sendiri",
+          "source_span": {
+            "start_line": 196,
+            "start_column": 0,
+            "end_line": 200,
+            "end_column": 234
+          },
+          "passage_ids": [
+            "p196",
+            "p197",
+            "p198",
+            "p199",
+            "p200"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "articles": [
+        "pasal 2 ayat 1 Undang-Undang Darurat Nomor 12 Tahun 1951"
+      ],
+      "charge": "dakwaan kedua",
+      "source_span": {
+        "start_line": 202,
+        "start_column": 0,
+        "end_line": 223,
+        "end_column": 498
+      },
+      "passage_ids": [
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223"
+      ],
+      "context_ids": [
+        "c202",
+        "c203",
+        "c204",
+        "c205"
+      ],
+      "elements": [
+        {
+          "id": "a2_u1",
+          "heading": "Ad 1 barang siapa",
+          "source_span": {
+            "start_line": 206,
+            "start_column": 0,
+            "end_line": 213,
+            "end_column": 232
+          },
+          "passage_ids": [
+            "p206",
+            "p207",
+            "p208",
+            "p209",
+            "p210",
+            "p211",
+            "p212",
+            "p213"
+          ]
+        },
+        {
+          "id": "a2_u2",
+          "heading": "Ad 2 tanpa hak memasukkan ke Indonesia, membuat, menerima, mencoba memperolehnya, menyerahkan atau mencoba menyerahkan, menguasai, membawa, mempunyai persediaan, menyimpan, mengangkut, menyembunyikan, mempergunakan atau mengeluarkan senjata pemukul, senjata penikam atau senjata penusuk",
+          "source_span": {
+            "start_line": 214,
+            "start_column": 0,
+            "end_line": 223,
+            "end_column": 498
+          },
+          "passage_ids": [
+            "p214",
+            "p215",
+            "p216",
+            "p217",
+            "p218",
+            "p219",
+            "p220",
+            "p221",
+            "p222",
+            "p223"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 149,
+    "end_line": 223,
+    "source_span": {
+      "start_line": 149,
+      "start_column": 0,
+      "end_line": 223,
+      "end_column": 498
+    },
+    "notes": [
+      "The judgment examines the cumulative first and second charges in separate analyses; the first charge-level conclusion on line 201 and the second on line 224 fall outside the selected element block."
+    ]
+  }
+}

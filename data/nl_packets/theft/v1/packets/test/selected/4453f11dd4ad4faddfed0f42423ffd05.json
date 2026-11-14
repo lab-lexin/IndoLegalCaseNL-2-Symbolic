@@ -1,0 +1,913 @@
+{
+  "packet_id": "4453f11dd4ad4faddfed0f42423ffd05",
+  "case_id": "4453f11dd4ad4faddfed0f42423ffd05",
+  "case_label": "4453f11dd4ad4faddfed0f42423ffd05.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/4453f11dd4ad4faddfed0f42423ffd05.xml",
+    "sha256": "0d5a797608b89a9179d6af12c7635b87e13865f18a34e2100ce4dc7f2b0d6b7b",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 207,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p207"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah menyangkut pelaku tindak pidana yang telah melanggar undang undang ataupun peraturan hukum yang berlaku di masyarakat yaitu subjek hukum yang memiliki hak dan kewajiban serta dapat mempertanggungjawabkan perbuatannya dalam hal ini subjek hukum tersebut dapat berupa orang pribadi maupun badan hukum pelaku peristiwa atau tindak pidana yang melakukan tindak pidana seperti yang didakwakan oleh penuntut umum dalam perkara yang sedang diadili yang identitasnya sebagaimana dalam dakwaan penuntut umum maka pelakunya tidaklah memerlukan suatu kriteria tertentu siapa saja dapat melakukannya",
+      "line": 208,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 644,
+      "id": "p208"
+    },
+    {
+      "text": "menimbang bahwa penuntut umum telah menghadirkan terdakwa yang bernama natisa als nat bin saiki yang memiliki identitas yang bersesuaian dengan surat dakwaan penuntut umum",
+      "line": 209,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 171,
+      "id": "p209"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan keterangan terdakwa di persidangan terbukti bahwa identitas terdakwa tidak disangkal kebenarannya sehingga tidak terjadi error in persona bahwa terdakwa lah tersangka dalam penyidikan yang diduga telah melakukan tindak pidana yang menjadi dasar dakwaan penuntut umum",
+      "line": 210,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 321,
+      "id": "p210"
+    },
+    {
+      "text": "menimbang bahwa oleh karenanya majelis hakim berpendapat bahwa terdakwa lah orang yang dimaksud dengan barang siapa dalam pasal 363 ayat 2 kuhp idana sedang tentang perbuatan pidana yang didakwakan kepadanya akan dipertimbangkan dalam pembuktian unsur unsur selanjutnya",
+      "line": 211,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 269,
+      "id": "p211"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur barang siapa telah terpenuhi",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 66,
+      "id": "p212"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "p213"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah mengambil dengan maksud dikuasainya atau dimiliki dan waktu melakukan barang yang diambilnya belum ada dalam kekuasaannya serta barang tersebut sudah berpindah tempat",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 220,
+      "id": "p214"
+    },
+    {
+      "text": "bahwa yang di maksud sesuatu barang adalah segala sesuatu yang mempunyai nilai ekonomis",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 87,
+      "id": "p215"
+    },
+    {
+      "text": "bahwa yang dimaksud dengan seluruhnya atau sebagian milik orang lain adalah barang yang diambil tersebut seluruhnya atau sebagian adalah kepunyaan seseorang",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 156,
+      "id": "p216"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan terdakwa bersama saksi baedi alias oyong bin toip pertama pada hari rabu tanggal 14 februari 2018 sekira pukul 03 00 wib di rumah saudara saksi darmanto bin buang yang bernama ari sopyan yang terletak di jalan evakuasi belakang kantor bpjs kelurahan sunyaragi kecamatan kesambi kota cirebon terdakwa bersama dengan saksi baedi alias oyong bin toip mengambil 1 satu unit sepeda motor merk honda vario nopol e 3511 ce warna hitam merah tahun 2017 noka",
+      "line": 217,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 513,
+      "id": "p217"
+    },
+    {
+      "text": "_unk_ nosin _unk_ sepeda motor tersebut diparkir berada di dalam pagar milik saksi darmanto bin buang",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 101,
+      "id": "p218"
+    },
+    {
+      "text": "menimbang bahwa perbuatan tersebut terdakwa lakukan dengan cara terdakwa sebagai pengemudi sepeda motor joki sedangkan saksi baedi alias oyong bin toip yang dibonceng naik sepeda motor honda scopy berjalan keliling kota cirebon setelah sampai di daerah jalan evakuasi belakang kantor bpjs kelurahan sunyaragi kecamatan kesambi kota cirebon saksi baedi alias oyong bin toip menyuruh terdakwa menghentikan sepeda motor setelah berhenti kemudian saksi baedi alias oyong bin toip turun berjalan kaki sambil membawa kunci letter t masuk kedalam gang yang tidak terlihat oleh terdakwa sedangkan terdakwa menunggu dipinggir jalan duduk diatas sepeda motor honda scopy sambil mengawasi situasi kemudian saksi baedi alias oyong bin toip masuk kedalam rumah yang pagarnya dikunci gembok kemudian kunci gembok tersebut saksi baedi alias oyong bin toip buka dengan menggunakan kunci letter t setelah pagar pintu terbuka saksi baedi alias oyong bin toip membuka kunci stang sepeda motor dengan menggunakan kunci letter t dengan cara memasukan kunci letter t ke lubang kunci kontak sepeda motor lalu memutar kunci letter t ke arah kanan hingga kunci stang terbuka dan kontak menyala kemudian saksi baedi alias oyong bin toip mendorong sepeda motor keluar pagar sambil mengendarai sepeda motor honda vario nopol e 3511 ce warna hitam merah menghampiri terdakwa yang bertugas untuk menjaga situasi sekitar pada saat saksi baedi alias oyong bin toip mengambil sepeda motor tersebut kemudian terdakwa mengikuti dari belakang naik honda scopy menuju daerah srengseng indramayu setelah itu sepeda motor tersebut langsung dijual kepada sdr ebreg yang beralamat di desa srengseng kecamatan krangkeng kabupaten indramayu",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1697,
+      "id": "p219"
+    },
+    {
+      "text": "menimbang bahwa harga sepeda motor saksi darmanto bin buang jika membeli baru seharga rp 18 000 000 00 delapan belas juta rupiah sedangkan sepeda motor saksi darmanto bin buang tersebut dibeli dengan cara kredit dengan angsuran 1 satu bulan sekitar rp 1 300 000 00 satu juta tiga ratus ribu rupiah dan saksi darmanto bin buang sudah melaporkan ke dealer sepeda motor dimana saksi darmanto bin buang membeli sepeda motor tersebut dari dealer tidak ada penggantian hanya uang dp uang muka saja dikembalikan sebesar rp 3 000 000 00 tiga juta rupiah dari uang dp uang muka yang saksi darmanto bin buang bayar sekitar rp 5 000 000 00 lima juta rupiah",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 645,
+      "id": "p220"
+    },
+    {
+      "text": "menimbang bahwa kedua pada hari minggu tanggal 11 maret 2018 sekira pukul 03 10 wib di parkiran kos kostan wisma ar yang terletak di jalan p drajat gang karang mulya no 98 rt 03 02 kecamatan kesambi kota cirebon bersama dengan terdakwa mengambil 1 satu unit sepeda motor merk honda vario nopol e 2174 pal warna hitam tahun 2017 noka _unk_ nosin _unk_ milik saksi dodi kosasih",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 375,
+      "id": "p221"
+    },
+    {
+      "text": "menimbang bahwa perbuatan tersebut terdakwa lakukan dengan cara terlebih dahulu terdakwa dengan saksi baedi alias oyong bin toip berkeliling kota cirebon mengendarai sepeda motor honda scoppy warna hitam putih milik saksi baedi alias oyong bin toip terdakwa sebagai pengemudi joki sedangkan saksi baedi alias oyong bin toip yang dibonceng naik sepeda motor honda scopy sesampainya di daerah jalan p drajat gang karang mulya no 98 rt 03 02 kecamatan kesambi kota cirebon saksi baedi alias oyong bin toip menyuruh terdakwa menghentikan sepeda motor kemudian setelah berhenti saksi baedi alias oyong bin toip turun berjalan kaki sambil membawa kunci letter t kurang lebih 30 tiga puluh meter berjalan yang tidak terlihat oleh terdakwa yang sedang menunggu dipinggir jalan duduk pada sepeda honda scopy sambil mengawasi situasi setelah saksi baedi alias oyong bin toip mendorong sepeda motor ke tempat terdakwa menunggu setelah itu terdakwa mengikutinya dari belakang dengan mengendarai honda scopy kemudian terdakwa pulang dan menyimpan sepeda motor merk honda vario nopol e 2174 pal warna hitam dirumah terdakwa kemudian pada keesokan harinya sepeda motor honda vario e 2174 pal tersebut saksi baedi alias oyong bin toip jual kepada sdr jadin als ebreg di desa srengseng kecamatan krangkeng kabupaten indramayu",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1308,
+      "id": "p222"
+    },
+    {
+      "text": "menimbang bahwa ketiga pada hari senin tanggal 12 maret 2018 sekira pukul 04 00 wib di taman sari vi kelurahan sunyaragi kecamatan kesambi kota cirebon terdakwa bersama saksi baedi alias oyong bin toip mengambil 1 satu unit sepeda motor merk honda beat nopol e 2986 cd warna merah putih noka _unk_ 1469 nosin _unk_ milik saksi sarmanto bin misbut",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 346,
+      "id": "p223"
+    },
+    {
+      "text": "menimbang bahwa perbuatan tersebut terdakwa lakukan dengan cara terdakwa sebagai sopir joki dan saksi baedi alias oyong bin toip dibonceng naik sepeda motor honda scopy warna hitam putih milik saksi baedi alias oyong bin toip kemudian keliling kota cirebon untuk mencari sepeda motor yang akan diambil kemudian sesampainya di daerah taman sari vi kelurahan sunyaragi kecamatan kesambi kota cirebon saksi baedi alias oyong bin toip menyuruh terdakwa menghentikan sepeda motor kemudian setelah berhenti saksi baedi alias oyong bin toip turun berjalan kaki sambil membawa kunci letter t masuk kedalam gang dan tidak terlihat oleh terdakwa sedangkan terdakwa menunggu dipinggir jalan duduk diatas sepeda motor honda scopy sambil mengawasi situasi tidak lama kemudian saksi baedi alias oyong bin toip mengendarai sepeda motor honda beat e 2986 cd warna merah putih keluar dari dalam gang menghampiri terdakwa kemudian terdakwa mengikuti dari belakang naik honda scopy dengan tujuan pulang ke rumah dan sesampainya di daerah desa surakarta dipinggir jalan terdakwa dan saksi baedi alias oyong bin toip saling menukar sepeda motor terdakwa mengendarai sepeda motor honda beat warna merah putih e 2986 cd yang saksi baedi alias oyong bin toip ambil sedangkan saksi baedi alias oyong bin toip mengendarai sepeda motor honda scopy kemudian saksi pulang sedangkan sepeda motor yang saksi baedi alias oyong bin toip ambil tersebut terdakwa bawa pulang untuk terdakwa pakai sendiri sedangkan uang yang ada didalam jok sepeda motor tersebut dibagi dua saksi baedi alias oyong bin toip dengan terdakwa",
+      "line": 224,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1586,
+      "id": "p224"
+    },
+    {
+      "text": "menimbang bahwa harga sepeda motor milik saksi sarmanto bin misbut seharga rp 18 000 000 00 delapan belas juta rupiah sedangkan sepeda motor milik saksi sarmanto bin misbut tersebut dibeli dengan cara kredit saksi sarmanto bin misbut sudah 11 sebelas kali membayar angsuran sepeda motor tersebut untuk 1 satu bulannya saksi sarmanto bin misbut membayar angsuran sebesar sekitar rp 850 000 00 delapan ratus lima puluh ribu rupiah dan didalam jok sepeda motor milik saksi sarmanto bin misbut yang hilang tersebut ada uang sebesar rp 2 700 000 00 dua juta tujuh ratus ribu rupiah dan ada atm",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 588,
+      "id": "p225"
+    },
+    {
+      "text": "menimbang bahwa keempat pada hari kamis tanggal 15 maret 2018 sekira pukul 02 30 wib di jalan cangkring i kelurahan kecamatan kejaksan kota cirebon terdakwa bersama saksi mengambil 1 satu unit sepeda motor merk honda supra x nopol e 2951 ch warna hitam tahun 2017 nosin _unk_ noka _unk_ yang sedang diparkir di depan teras rumahnya dan dikunci stang milik saksi mohamad iqbal bin hidayat",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 387,
+      "id": "p226"
+    },
+    {
+      "text": "menimbang bahwa perbuatan tersebut terdakwa lakukan dengan cara",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 63,
+      "id": "p227"
+    },
+    {
+      "text": "terdakwa sebagai sopir joki dan saksi baedi alias oyong bin toip dibonceng naik sepeda motor honda scopy warna hitam putih milik saksi baedi alias oyong bin toip keliling kota cirebon untuk mencari sepeda motor yang akan saksi baedi alias oyong bin toip ambil kemudian sesampainya di daerah jalan cangkring kota cirebon saksi baedi alias oyong bin toip menyuruh terdakwa menghentikan sepeda motor kemudian setelah berhenti saksi baedi alias oyong bin toip turun berjalan kaki sambil membawa kunci letter t masuk kedalam gang kurang lebih 200 dua ratus meter yang tidak terlihat oleh terdakwa sedangkan terdakwa menunggu dipinggir jalan duduk diatas sepeda motor honda scopy sambil mengawasi situasi kemudian saksi baedi alias oyong bin toip masuk ke dalam pekarangan rumah setelah saya berada didalam pekarangan rumah tersebut kemudian saksi baedi alias oyong bin toip membuka kunci stang sepeda motor dengan menggunakan kunci letter t dengan cara memasukan kunci letter t ke lubang kunci kontak sepeda motor lalu memutar kunci letter t hingga kunci stang terbuka dan kontak menyala tidak lama kemudian saksi baedi alias oyong bin toip mendorong sepeda motor keluar pagar sambil mengendarai sepeda motor honda supra e 2951 ch warna hitam keluar dari dalam gang menghampiri terdakwa kemudian terdakwa mengikuti dari belakang dan terdakwa langsung menuju daerah krangkeng untuk menjual sepeda motor honda supra x e 2951 ch warna hitam tersebut kepada sdr jadin als ebreg",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1468,
+      "id": "p228"
+    },
+    {
+      "text": "menimbang bahwa harga sepeda motor kalau membeli baru seharga rp 18 000 000 00 delapan belas juta rupiah sedangkan sepeda motor saksi mohamad iqbal bin hidayat tersebut saksi mohamad iqbal bin hidayat membelinya dengan cara kredit dengan angsuran dan saksi mohamad iqbal bin hidayat sudah 6 enam kali angsuran dengan jumlah angsuran tiap bulan sebesar sekitar rp 604 000 00 enam ratus empat ribu rupiah dan saksi mohamad iqbal bin hidayat kredit sepeda motor uang muka dp sekitar rp 5 000 000 00 lima juta rupiah setelah saksi mohamad iqbal bin hidayat melapor dari dealer tidak ada penggantian hanya uang dp uang muka saja dikembalikan tetapi tidak semuanya hanya rp 3 300 000 00 tiga juta tiga ratus ribu rupiah",
+      "line": 229,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 713,
+      "id": "p229"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana fakta tersebut di atas terdakwa bersama dengan saksi baedi alias oyong bin toip telah mengambil 1 satu unit sepeda motor merk honda vario nopol e 3511 ce warna hitam merah tahun 2017 milik saksi darmanto bin buang 1 satu unit sepeda motor merk honda vario nopol e 2174 pal warna hitam tahun 2017 noka _unk_ nosin _unk_ milik saksi dodi kosasih 1 satu unit sepeda motor merk honda beat nopol e 2986 cd warna merah putih noka _unk_ 1469 nosin _unk_ milik saksi sarmanto bin misbut dan 1 satu unit sepeda motor merk honda supra nopol e 2951 ch warna hitam tahun 2017 nosin _unk_ noka _unk_ milik saksi mohamad iqbal bin hidayat yang kesemuanya dibawa ke daerah srengseng indramayu untuk dijual kepada sdr ebreg yang beralamat di desa srengseng kecamatan krangkeng kabupaten indramayu",
+      "line": 230,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 808,
+      "id": "p230"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur mengambil sesuatu barang yang seluruhnya atau sebagian telah terpenuhi",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 108,
+      "id": "p231"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 232,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p232"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan cara melawan hukum adalah perbuatan tersebut bertentangan peraturan yang berlaku ataupun dengan nilai nilai serta norma dalam masyarakat",
+      "line": 233,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 173,
+      "id": "p233"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan terdakwa bersama saksi baedi alias oyong bin toip pertama pada hari rabu tanggal 14 februari 2018 sekira pukul 03 00 wib di rumah saudara saksi darmanto bin buang yang bernama ari sopyan yang terletak di jalan evakuasi belakang kantor bpjs kelurahan sunyaragi kecamatan kesambi kota cirebon terdakwa bersama dengan saksi baedi alias oyong bin toip mengambil 1 satu unit sepeda motor merk honda vario nopol e 3511 ce warna hitam merah tahun 2017 noka",
+      "line": 234,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 513,
+      "id": "p234"
+    },
+    {
+      "text": "_unk_ nosin _unk_ milik saksi darmanto bin buang tanpa izin dari pemiliknya",
+      "line": 235,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 75,
+      "id": "p235"
+    },
+    {
+      "text": "menimbang bahwa sepeda motor yang diambil oleh terdakwa bersama saksi baedi alias oyong bin toip tersebut langsung dijual kepada sdr ebreg yang beralamat di desa srengseng kecamatan krangkeng kabupaten indramayu dengan harga rp 2 200 000 00 dua juta dua ratus ribu rupiah dari hasil penjualan tersebut dibagi dua terdakwa mendapat bagian sebesar rp 1 000 000 00 satu juta rupiah sedangkan saksi mendapat bagian rp 1 200 000 00 satu juta dua ratus ribu rupiah",
+      "line": 236,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 458,
+      "id": "p236"
+    },
+    {
+      "text": "menimbang bahwa kedua pada hari minggu tanggal 11 maret 2018 sekira pukul 03 10 wib di parkiran kos kostan wisma ar yang terletak di jalan p drajat gang karang mulya no 98 rt 03 02 kecamatan kesambi kota cirebon bersama dengan terdakwa mengambil 1 satu unit sepeda motor merk honda vario nopol",
+      "line": 237,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 293,
+      "id": "p237"
+    },
+    {
+      "text": "e 2174 pal warna hitam tahun 2017 noka _unk_ nosin kafe 987265 milik saksi dodi kosasih tanpa izin dari pemiliknya",
+      "line": 238,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 114,
+      "id": "p238"
+    },
+    {
+      "text": "menimbang bahwa sepeda motor yang diambil oleh terdakwa bersama saksi baedi alias oyong bin toip tersebut langsung dijual kepada sdr ebreg yang beralamat di desa di desa srengseng kecamatan krangkeng kabupaten indramayu dengan harga rp 2 800 000 00 dua juta delapan ratus ribu rupiah dari hasil penjualan sepeda motor tersebut terdakwa mendapat bagian sebesar rp 1 400 000 00 satu juta empat ratus ribu rupiah sedangkan saksi baedi alias oyong bin toip mendapat bagian rp 1 400 000 00 satu juta empat ratus ribu rupiah",
+      "line": 239,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 518,
+      "id": "p239"
+    },
+    {
+      "text": "menimbang bahwa ketiga pada hari senin tanggal 12 maret 2018 sekira pukul 04 00 wib di taman sari vi kelurahan sunyaragi kecamatan kesambi kota cirebon terdakwa bersama saksi baedi alias oyong bin toip mengambil 1 satu unit sepeda motor merk honda beat nopol e 2986 cd warna merah putih noka _unk_ 1469 nosin _unk_ milik saksi sarmanto bin misbut tanpa seizin pemiliknya",
+      "line": 240,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 370,
+      "id": "p240"
+    },
+    {
+      "text": "menimbang bahwa sepeda motor yang diambil oleh terdakwa bersama saksi baedi alias oyong bin toip tersebut diminta terdakwa untuk dipergunakan sendiri dan uang yang ada di dalam sedangkan ada uang sebesar rp 2 700 000 00 dua juta tujuh ratus ribu rupiah dibagi antara terdakwa bersama saksi baedi alias oyong bin toip",
+      "line": 241,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 316,
+      "id": "p241"
+    },
+    {
+      "text": "menimbang bahwa keempat pada hari kamis tanggal 15 maret 2018 sekira pukul 02 30 wib di jalan cangkring i kelurahan kecamatan kejaksan kota cirebon terdakwa bersama saksi mengambil 1 satu unit sepeda motor merk honda supra x nopol e 2951 ch warna hitam tahun 2017 nosin _unk_ noka _unk_ yang sedang diparkir di depan teras rumahnya dan dikunci stang milik saksi mohamad iqbal bin hidayat tanpa izin dari pemiliknya",
+      "line": 242,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 414,
+      "id": "p242"
+    },
+    {
+      "text": "menimbang bahwa sepeda motor yang diambil oleh terdakwa bersama saksi baedi alias oyong bin toip tersebut langsung dijual kepada sdr ebreg yang beralamat di desa srengseng kecamatan krangkeng kabupaten indramayu dengan harga rp 2 200 000 00 dua juta dua ratus ribu rupiah dari hasil penjualan tersebut terdakwa mendapatkan bagian sebesar rp 1 000 000 00 satu juta rupiah sedangkan saksi baedi alias oyong bin toip mendapat bagian sebesar rp 1 200 000 00 satu juta dua ratus ribu rupiah",
+      "line": 243,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 485,
+      "id": "p243"
+    },
+    {
+      "text": "menimbang bahwa keempat sepeda motor yang berhasil terdakwa bersama saksi baedi alias oyong bin toip ambil 3 tiga unit dijual kepada sdr ebreg yang beralamat di desa srengseng kecamatan krangkeng kabupaten indramayu dan hasilnya bagi dua antara terdakwa bersama saksi baedi alias oyong bin toip dan 1 satu unit disepakati antara terdakwa bersama saksi baedi alias oyong bin toip dipergunakan oleh terdakwa seolah olah sepeda motor tersebut adalah milik terdakwa bersama saksi baedi alias oyong bin toip",
+      "line": 244,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 502,
+      "id": "p244"
+    },
+    {
+      "text": "menimbang bahwa hasil penjualan sepeda motor tersebut telah habis terdakwa gunakan untuk keperluan pribadi terdakwa sedangkan 1 satu unit honda beat nopol e 2986 cd warna merah putih noka _unk_ 1469 nosin _unk_ dipergunakan sendiri oleh terdakwa",
+      "line": 245,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 245,
+      "id": "p245"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 246,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 103,
+      "id": "p246"
+    },
+    {
+      "text": "ad 4 unsur yang dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya dilakukan oleh orang yang ada disitu tiada dengan setahunya atau bertentangan dengan kemauan yang berhak",
+      "line": 247,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 209,
+      "id": "p247"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan pada malam hari adalah waktu antara matari tenggelam sampai dengan matahari terbit",
+      "line": 248,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 119,
+      "id": "p248"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan terdakwa bersama saksi baedi alias oyong bin toip pertama pada hari rabu tanggal 14 februari 2018 sekira pukul 03 00 wib di rumah saudara saksi darmanto bin buang yang bernama ari sopyan yang terletak di jalan evakuasi belakang kantor bpjs kelurahan sunyaragi kecamatan kesambi kota cirebon terdakwa bersama dengan saksi baedi alias oyong bin toip mengambil 1 satu unit sepeda motor merk honda vario nopol e 3511 ce warna hitam merah tahun 2017 noka",
+      "line": 249,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 513,
+      "id": "p249"
+    },
+    {
+      "text": "_unk_ nosin _unk_ sepeda motor tersebut diparkir berada di dalam pagar milik saksi darmanto bin buang",
+      "line": 250,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 101,
+      "id": "p250"
+    },
+    {
+      "text": "menimbang bahwa kedua pada hari minggu tanggal 11 maret 2018 sekira pukul 03 10 wib di parkiran kos kostan wisma ar yang terletak di jalan p drajat gang karang mulya no 98 rt 03 02 kecamatan kesambi kota cirebon bersama dengan terdakwa mengambil 1 satu unit sepeda motor merk honda vario nopol",
+      "line": 251,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 293,
+      "id": "p251"
+    },
+    {
+      "text": "e 2174 pal warna hitam tahun 2017 noka _unk_ nosin _unk_ milik saksi dodi kosasih",
+      "line": 252,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 81,
+      "id": "p252"
+    },
+    {
+      "text": "menimbang bahwa ketiga pada hari senin tanggal 12 maret 2018 sekira pukul 04 00 wib di taman sari vi kelurahan sunyaragi kecamatan kesambi kota cirebon terdakwa bersama saksi baedi alias oyong bin toip mengambil 1 satu unit sepeda motor merk honda beat nopol e 2986 cd warna merah putih noka _unk_ 1469 nosin _unk_ milik saksi sarmanto bin misbut",
+      "line": 253,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 346,
+      "id": "p253"
+    },
+    {
+      "text": "menimbang bahwa keempat pada hari kamis tanggal 15 maret 2018 sekira pukul 02 30 wib di jalan cangkring i kelurahan kecamatan kejaksan kota cirebon terdakwa bersama saksi mengambil 1 satu unit sepeda motor merk honda supra x nopol e 2951 ch warna hitam tahun 2017 nosin _unk_ noka _unk_ yang sedang diparkir di depan teras rumahnya dan dikunci stang milik saksi mohamad iqbal bin hidayat",
+      "line": 254,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 387,
+      "id": "p254"
+    },
+    {
+      "text": "menimbang bahwa saksi baedi alias oyong bin toip mengambil sepeda motor milik para korban berkisar antara jam 03 00 wib sampai dengan jam 04 00 wib dimana waktu tersebut adalah waktu antara matari tenggelam sampai dengan matahari terbit dan sepeda motor para korban di simpan di dalam halaman rumah",
+      "line": 255,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 298,
+      "id": "p255"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur yang dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya dilakukan oleh orang yang ada disitu tiada dengan setahunya atau bertentangan dengan kemauan yang berhak telah terpenuhi",
+      "line": 256,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 252,
+      "id": "p256"
+    },
+    {
+      "text": "ad 5 unsur yang dilakukan oleh dua orang atau lebih secara bersama sama",
+      "line": 257,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 71,
+      "id": "p257"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan terdakwa bersama saksi baedi alias oyong bin toip pertama pada hari rabu tanggal 14 februari 2018 sekira pukul 03 00 wib di rumah saudara saksi darmanto bin buang yang bernama ari sopyan yang terletak di jalan evakuasi belakang kantor bpjs kelurahan sunyaragi kecamatan kesambi kota cirebon terdakwa bersama dengan saksi baedi alias oyong bin toip mengambil 1 satu unit sepeda motor merk honda vario nopol e 3511 ce warna hitam merah tahun 2017 noka",
+      "line": 258,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 513,
+      "id": "p258"
+    },
+    {
+      "text": "_unk_ nosin _unk_ sepeda motor tersebut diparkir berada di dalam pagar milik saksi darmanto bin buang",
+      "line": 259,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 101,
+      "id": "p259"
+    },
+    {
+      "text": "menimbang bahwa kedua pada hari minggu tanggal 11 maret 2018 sekira pukul 03 10 wib di parkiran kos kostan wisma ar yang terletak di jalan p drajat gang karang mulya no 98 rt 03 02 kecamatan kesambi kota cirebon bersama dengan terdakwa mengambil 1 satu unit sepeda motor merk honda vario nopol",
+      "line": 260,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 293,
+      "id": "p260"
+    },
+    {
+      "text": "e 2174 pal warna hitam tahun 2017 noka _unk_ nosin _unk_ _unk_ milik saksi dodi kosasih",
+      "line": 261,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 87,
+      "id": "p261"
+    },
+    {
+      "text": "menimbang bahwa ketiga pada hari senin tanggal 12 maret 2018 sekira pukul 04 00 wib di taman sari vi kelurahan sunyaragi kecamatan kesambi kota cirebon terdakwa bersama saksi baedi alias oyong bin toip mengambil 1 satu unit sepeda motor merk honda beat nopol e 2986 cd warna merah putih noka _unk_ 1469 nosin _unk_ milik saksi sarmanto bin misbut",
+      "line": 262,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 346,
+      "id": "p262"
+    },
+    {
+      "text": "menimbang bahwa keempat pada hari kamis tanggal 15 maret 2018 sekira pukul 02 30 wib di jalan cangkring i kelurahan kecamatan kejaksan kota cirebon terdakwa bersama saksi mengambil 1 satu unit sepeda motor merk honda supra x nopol e 2951 ch warna hitam tahun 2017 nosin _unk_ noka _unk_ yang sedang diparkir di depan teras rumahnya dan dikunci stang milik saksi mohamad iqbal bin hidayat",
+      "line": 263,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 387,
+      "id": "p263"
+    },
+    {
+      "text": "menimbang bahwa cara yang dilakukan adalah terdakwa sebagai sopir joki dan saksi baedi alias oyong bin toip dibonceng naik sepeda motor honda scopy warna hitam putih milik saksi baedi alias oyong bin toip keliling kota cirebon untuk mencari sepeda motor yang akan saksi baedi alias oyong bin toip ambil kemudian setelah menemukan target yang akan diambil saksi baedi alias oyong bin toip menyuruh terdakwa menghentikan sepeda motor kemudian setelah berhenti saksi baedi alias oyong bin toip turun berjalan kaki sambil membawa kunci letter t masukkedalam gang kurang lebih 200 dua ratus meter yang tidak terlihat oleh terdakwa sedangkan terdakwa menunggu dipinggir jalan duduk diatas sepeda motor honda scopy sambil mengawasi situasi kemudian saksi baedi alias oyong bin toip masuk ke dalam pekarangan rumah setelah saya berada didalam pekarangan rumah tersebut kemudian saksi baedi alias oyong bin toip membuka kunci stang sepeda motor dengan menggunakan kunci letter t dengan cara memasukan kunci letter t ke lubang kunci kontak sepeda motor lalu memutar kunci letter t hingga kunci stang terbuka dan kontak menyala tidak lama kemudian saksi baedi alias oyong bin toip mendorong sepeda motor keluar pagar sambil mengendarai sepeda motor yang diambilnya keluar dari dalam gang menghampiri terdakwa kemudian terdakwa mengikuti dari belakang dan terdakwa langsung menuju daerah krangkeng untuk menjual sepeda motor yang diambilnya tersebut kepada sdr jadin als ebreg dari hasil penjualan tersebut dibagi antara terdakwa dengan saksi baedi alias oyong bin toip",
+      "line": 264,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1557,
+      "id": "p264"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta tersebut diatas majelis berpendapat jika terdakwa dengan saksi baedi alias oyong bin toip bersama sama mengambil 4 empat unit sepeda motor masing masing milik para korban dengan berbagi tugas yaitu terdakwa berperan mengawasi agar apabila ada orang yang melihat sekitar jarak 200 dua ratus meter meter dari tempat sepeda motor yang akan saksi baedi alias oyong bin toip ambil sedangkan saksi baedi alias oyong bin toip berperan mengeksekusi sepeda motor yang menjadi sasaran dengan menggunakan kunci letter t",
+      "line": 265,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 542,
+      "id": "p265"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian tersebut di atas unsur ini terpenuhi",
+      "line": 266,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 71,
+      "id": "p266"
+    },
+    {
+      "text": "ad 6 unsur yang untuk dapat mencapai barang untuk diambilnya dengan cara membongkar memecah atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 267,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 185,
+      "id": "p267"
+    },
+    {
+      "text": "menimbang bahwa unsur dalam dakwaan yang didakwakan kepada terdakwa merupakan unsur perbuatan yang memuat unsur alternatif kualifikasi perbuatan jadi majelis hakim tidak perlu mempertimbangkan semua unsurnya cukup salah satu unsur terbukti maka unsur yang dikehendaki dalam pasal ini telah terpenuhi",
+      "line": 268,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 299,
+      "id": "p268"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan terdakwa bersama saksi baedi alias oyong bin toip pertama pada hari rabu tanggal 14 februari 2018 sekira pukul 03 00 wib di rumah saudara saksi darmanto bin buang yang bernama ari sopyan yang terletak di jalan evakuasi belakang kantor bpjs kelurahan sunyaragi kecamatan kesambi kota cirebon terdakwa bersama dengan saksi baedi alias oyong bin toip mengambil 1 satu unit sepeda motor merk honda vario nopol e 3511 ce warna hitam merah tahun 2017 noka _unk_ nosin _unk_ sepeda motor tersebut diparkir berada di dalam pagar milik saksi darmanto bin buang",
+      "line": 269,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 615,
+      "id": "p269"
+    },
+    {
+      "text": "menimbang bahwa kedua pada hari minggu tanggal 11 maret 2018 sekira pukul 03 10 wib di parkiran kos kostan wisma ar yang terletak di jalan p drajat gang karang mulya no 98 rt 03 02 kecamatan kesambi kota cirebon bersama dengan terdakwa mengambil 1 satu unit sepeda motor merk honda vario nopol",
+      "line": 270,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 293,
+      "id": "p270"
+    },
+    {
+      "text": "e 2174 pal warna hitam tahun 2017 noka _unk_ nosin _unk_ milik saksi dodi kosasih",
+      "line": 271,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 81,
+      "id": "p271"
+    },
+    {
+      "text": "menimbang bahwa ketiga pada hari senin tanggal 12 maret 2018 sekira pukul 04 00 wib di taman sari vi kelurahan sunyaragi kecamatan kesambi kota cirebon terdakwa bersama saksi baedi alias oyong bin toip mengambil 1 satu unit sepeda motor merk honda beat nopol e 2986 cd warna merah putih noka _unk_ 1469 nosin _unk_ milik saksi sarmanto bin misbut",
+      "line": 272,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 346,
+      "id": "p272"
+    },
+    {
+      "text": "menimbang bahwa keempat pada hari kamis tanggal 15 maret 2018 sekira pukul 02 30 wib di jalan cangkring i kelurahan kecamatan kejaksan kota cirebon terdakwa bersama saksi mengambil 1 satu unit sepeda motor merk honda supra x nopol e 2951 ch warna hitam tahun 2017 nosin _unk_ noka _unk_ yang sedang diparkir di depan teras rumahnya dan dikunci stang milik saksi mohamad iqbal bin hidayat",
+      "line": 273,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 387,
+      "id": "p273"
+    },
+    {
+      "text": "menimbang bahwa cara yang dilakukan adalah terdakwa sebagai sopir joki dan saksi baedi alias oyong bin toip dibonceng naik sepeda motor honda scopy warna hitam putih milik saksi baedi alias oyong bin toip keliling kota cirebon untuk mencari sepeda motor yang akan saksi baedi alias oyong bin toip ambil kemudian setelah menemukan target yang akan diambil saksi baedi alias oyong bin toip menyuruh terdakwa menghentikan sepeda motor kemudian setelah berhenti saksi baedi alias oyong bin toip turun berjalan kaki sambil membawa kunci letter t masuk kedalam gang kurang lebih 200 dua ratus meter yang tidak terlihat oleh terdakwa sedangkan terdakwa menunggu dipinggir jalan duduk diatas sepeda motor honda scopy sambil mengawasi situasi kemudian saksi baedi alias oyong bin toip masuk ke dalam pekarangan rumah setelah saya berada didalam pekarangan rumah tersebut kemudian saksi baedi alias oyong bin toip membuka kunci stang sepeda motor dengan menggunakan kunci letter t dengan cara memasukan kunci letter t ke lubang kunci kontak sepeda motor lalu memutar kunci letter t hingga kunci stang terbuka dan kontak menyala tidak lama kemudian saksi baedi alias oyong bin toip mendorong sepeda motor keluar pagar sambil mengendarai sepeda motor yang diambilnya keluar dari dalam gang menghampiri terdakwa kemudian terdakwa mengikuti dari belakang dan terdakwa langsung menuju daerah krangkeng untuk menjual sepeda motor yang diambilnya tersebut kepada sdr jadin als ebreg darihasil penjualan tersebut dibagi antara terdakwa dengan saksi baedi alias oyong bin toip",
+      "line": 274,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1557,
+      "id": "p274"
+    },
+    {
+      "text": "menimbang bahwa kunci letter t yang dipergunakan terdakwa dan saksi baedi alias oyong bin toip adalah milik baedi alias oyong bin toip",
+      "line": 275,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 134,
+      "id": "p275"
+    },
+    {
+      "text": "menimbang bahwa yang di maksud dengan kunci palsu sebagai mana pasal 100 kuhp yaitu sekalian perkakas yang gunanya tidak membuka kunci itu oleh karenanya majelis hakim berpendapat kunci t milik baedi alias oyong bin toip adalah kunci palsu yang dipergunakan untuk merusak kontak dan menduplikat kunci sepeda motor dan tersebut",
+      "line": 276,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 326,
+      "id": "p276"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian tersebut di atas unsur ini terpenuhi",
+      "line": 277,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 71,
+      "id": "p277"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut di atas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 198,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "c198"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal yaitu perbuatan terdakwa diatur dan diancam dalam pasal 363 ayat 2 kuh pidana unsur unsurnya sebagai berikut",
+      "line": 199,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 189,
+      "id": "c199"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 200,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c200"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang seluruhnya atau sebagian milik orang lain",
+      "line": 201,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 73,
+      "id": "c201"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki dengan cara melawan hukum",
+      "line": 202,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 56,
+      "id": "c202"
+    },
+    {
+      "text": "4 yang dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya dilakukan oleh orang yang ada disitu tiada dengan setahunya atau bertentangan dengan kemauan yang berhak",
+      "line": 203,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 200,
+      "id": "c203"
+    },
+    {
+      "text": "5 yang dilakukan oleh dua orang atau lebih secara bersama sama",
+      "line": 204,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 62,
+      "id": "c204"
+    },
+    {
+      "text": "6 yang untuk dapat mencapai barang untuk diambilnya dengan cara membongkar memecah atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 176,
+      "id": "c205"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 206,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c206"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 2 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 199,
+        "start_column": 0,
+        "end_line": 277,
+        "end_column": 71
+      },
+      "passage_ids": [
+        "p207",
+        "p208",
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238",
+        "p239",
+        "p240",
+        "p241",
+        "p242",
+        "p243",
+        "p244",
+        "p245",
+        "p246",
+        "p247",
+        "p248",
+        "p249",
+        "p250",
+        "p251",
+        "p252",
+        "p253",
+        "p254",
+        "p255",
+        "p256",
+        "p257",
+        "p258",
+        "p259",
+        "p260",
+        "p261",
+        "p262",
+        "p263",
+        "p264",
+        "p265",
+        "p266",
+        "p267",
+        "p268",
+        "p269",
+        "p270",
+        "p271",
+        "p272",
+        "p273",
+        "p274",
+        "p275",
+        "p276",
+        "p277"
+      ],
+      "context_ids": [
+        "c199",
+        "c200",
+        "c201",
+        "c202",
+        "c203",
+        "c204",
+        "c205",
+        "c206"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 207,
+            "start_column": 0,
+            "end_line": 212,
+            "end_column": 66
+          },
+          "passage_ids": [
+            "p207",
+            "p208",
+            "p209",
+            "p210",
+            "p211",
+            "p212"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 213,
+            "start_column": 0,
+            "end_line": 231,
+            "end_column": 108
+          },
+          "passage_ids": [
+            "p213",
+            "p214",
+            "p215",
+            "p216",
+            "p217",
+            "p218",
+            "p219",
+            "p220",
+            "p221",
+            "p222",
+            "p223",
+            "p224",
+            "p225",
+            "p226",
+            "p227",
+            "p228",
+            "p229",
+            "p230",
+            "p231"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 232,
+            "start_column": 0,
+            "end_line": 246,
+            "end_column": 103
+          },
+          "passage_ids": [
+            "p232",
+            "p233",
+            "p234",
+            "p235",
+            "p236",
+            "p237",
+            "p238",
+            "p239",
+            "p240",
+            "p241",
+            "p242",
+            "p243",
+            "p244",
+            "p245",
+            "p246"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 unsur yang dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya dilakukan oleh orang yang ada disitu tiada dengan setahunya atau bertentangan dengan kemauan yang berhak",
+          "source_span": {
+            "start_line": 247,
+            "start_column": 0,
+            "end_line": 256,
+            "end_column": 252
+          },
+          "passage_ids": [
+            "p247",
+            "p248",
+            "p249",
+            "p250",
+            "p251",
+            "p252",
+            "p253",
+            "p254",
+            "p255",
+            "p256"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "ad 5 unsur yang dilakukan oleh dua orang atau lebih secara bersama sama",
+          "source_span": {
+            "start_line": 257,
+            "start_column": 0,
+            "end_line": 266,
+            "end_column": 71
+          },
+          "passage_ids": [
+            "p257",
+            "p258",
+            "p259",
+            "p260",
+            "p261",
+            "p262",
+            "p263",
+            "p264",
+            "p265",
+            "p266"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "ad 6 unsur yang untuk dapat mencapai barang untuk diambilnya dengan cara membongkar memecah atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 267,
+            "start_column": 0,
+            "end_line": 277,
+            "end_column": 71
+          },
+          "passage_ids": [
+            "p267",
+            "p268",
+            "p269",
+            "p270",
+            "p271",
+            "p272",
+            "p273",
+            "p274",
+            "p275",
+            "p276",
+            "p277"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 198,
+    "end_line": 277,
+    "source_span": {
+      "start_line": 198,
+      "start_column": 0,
+      "end_line": 277,
+      "end_column": 71
+    },
+    "notes": [
+      "The judgment examines a single dakwaan tunggal under Pasal 363 ayat 2; Ad 1 through Ad 6 are discussed in sequence.",
+      "Ad 6 concludes at line 277; the whole-charge conclusion begins at line 278 and is excluded."
+    ]
+  }
+}

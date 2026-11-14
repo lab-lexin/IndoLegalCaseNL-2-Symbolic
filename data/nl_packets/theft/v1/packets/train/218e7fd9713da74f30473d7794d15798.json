@@ -1,0 +1,166 @@
+{
+  "packet_id": "218e7fd9713da74f30473d7794d15798",
+  "case_id": "218e7fd9713da74f30473d7794d15798",
+  "case_label": "218e7fd9713da74f30473d7794d15798.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/218e7fd9713da74f30473d7794d15798.xml",
+    "sha256": "6c7368bf1ef4521d888f93367dcf6df41966eee20d81f001aeb98e3dade88ce6",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 152,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p152"
+    },
+    {
+      "text": "menimbang bahwa unsur pertama dari pasal 365 ayat 1 kuhp adalah barangsiapa bahwa yang dimaksud barang siapa menurut ketentuan undang undang adalah subjek hukum orang yang dianggap mampu bertanggungjawab atas segala perbuatan yang telah dilakukannya",
+      "line": 153,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 249,
+      "id": "p153"
+    },
+    {
+      "text": "menimbang bahwa terdakwa sebagai subjek hukum yang pada saat melakukan tindak pidana dalam keadaan sehat jasmani dan rohani dan secara hukum mampu bertanggungjawab dan pada diri terdakwa tidak ditemukan unsur pembenar dan pemaaf untuk menghapus kesalahan terdakwa",
+      "line": 154,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 263,
+      "id": "p154"
+    },
+    {
+      "text": "menimbang faktanya dipersidangan terdakwa ido bin aji membenarkan identitasnya sebagaimana diuraikan dalam surat dakwaan penuntut umum dan mampu menjawab dengan baik semua pertanyaan yang diajukan oleh majelis hakim dan penuntut umum dan terdakwa dalam keadaan sehat jasmani dan rohani sehingga terdakwa adalah orang yang mampu mempertanggungjawabkan perbuatanya maka terdakwa adalah subjek hukum",
+      "line": 155,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 396,
+      "id": "p155"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta tersebut maka unsur barangsiapa telah terpenuhi",
+      "line": 156,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 81,
+      "id": "p156"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang majelis hakim bahwa selanjutnya akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 146,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c146"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan subsideritas maka majelis hakim terlebih dahulu mempertimbangkan dakwaan primer sebagaimana diatur dalam pasal 365 ayat 1 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 147,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 242,
+      "id": "c147"
+    },
+    {
+      "text": "1 unsur barangsiapa",
+      "line": 148,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "c148"
+    },
+    {
+      "text": "2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 149,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 133,
+      "id": "c149"
+    },
+    {
+      "text": "3 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 150,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 302,
+      "id": "c150"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 151,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c151"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat 1 KUHP"
+      ],
+      "charge": "dakwaan primair",
+      "source_span": {
+        "start_line": 147,
+        "start_column": 0,
+        "end_line": 156,
+        "end_column": 81
+      },
+      "passage_ids": [
+        "p152",
+        "p153",
+        "p154",
+        "p155",
+        "p156"
+      ],
+      "context_ids": [
+        "c147",
+        "c148",
+        "c149",
+        "c150",
+        "c151"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 152,
+            "start_column": 0,
+            "end_line": 156,
+            "end_column": 81
+          },
+          "passage_ids": [
+            "p152",
+            "p153",
+            "p154",
+            "p155",
+            "p156"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 146,
+    "end_line": 156,
+    "source_span": {
+      "start_line": 146,
+      "start_column": 0,
+      "end_line": 156,
+      "end_column": 81
+    },
+    "notes": [
+      "The court inventories three elements for the primary charge but gives explicit element reasoning only for Ad 1; its immediate all-elements conclusion is outside this selected block.",
+      "The subsidiary charge is not separately analyzed; the court states it need not be considered after finding the primary charge proven."
+    ]
+  }
+}

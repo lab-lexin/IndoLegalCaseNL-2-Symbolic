@@ -1,0 +1,497 @@
+{
+  "packet_id": "0c9e8d54cac3d96ef594e878810dca2f",
+  "case_id": "0c9e8d54cac3d96ef594e878810dca2f",
+  "case_label": "0c9e8d54cac3d96ef594e878810dca2f.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/0c9e8d54cac3d96ef594e878810dca2f.xml",
+    "sha256": "97275d1000a658966c6ce10617b58261e4a92937d0286d0ccdeee243933d34ab",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 270,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p270"
+    },
+    {
+      "text": "menimbang bahwa mengenai kata barangsiapa atau siapa saja menunjukkan kepada siapa orang yang harus bertanggung jawab atas perbuatan kejadian yang didakwakan itu atau setidak tidaknya mengenai siapa orangnya yang menjadi terdakwa dalam perkara ini tegasnya kata barangsiapa menurut buku pedoman pelaksanaan tugas dan administrasi buku ii edisi revisi tahun 2009 halaman 208 dari mahkamah agung ri dan putusan mahmakah agung ri nomor 1398 k pid 1994 tanggal 30 juni 1995 terminologi kata barangsiapa atau hij sebagai siapa saja yang harus dijadikan terdakwa dader atau setiap orang sebagai subyek hukum pendukung hak dan kewajiban yang dapat diminta pertanggungjawaban dalam segala tindakannya",
+      "line": 271,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 692,
+      "id": "p271"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian oleh karena itu perkataan barangsiapa atau siapa saja secara historis kronologis manusia sebagai subyek hukum telah dengan sendirinya ada kemampuan bertanggung jawab kecuali secara tegas undang undang menentukan lain",
+      "line": 272,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 248,
+      "id": "p272"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian konsekuensi logis anasir ini maka adanya kemampuan bertanggung jawab toerekeningsvaabaarheid tidak perlu dibuktikan lagi oleh karena setiap subyek hukum melekat erat dengan kemampuan bertanggung jawab sebagaimana ditegaskan dalam memorie van toelichting mv t",
+      "line": 273,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 290,
+      "id": "p273"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi di depan persidangan pengadilan negeri banyumas keterangan terdakwa surat perintah penyidikan terhadap terdakwa kemudian surat dakwaan dan tuntutan pidana jaksa penuntut umum serta permohonan terdakwa sendiri di depan persidangan dan pembenaran terdakwa terhadap pemeriksaan identitasnya pada sidang pertama sebagaimana termaktub dalam berita acara sidang dalamperkara ini dan pembenaran para saksi yang dihadapkan dipersidangan bahwa yang sedang diadili di depan persidangan pengadilan negeri banyumas adalah ternyata benar terdakwa maka jelaslah sudah pengertian barangsiapa yang merupakan subyek hukum dalam perkara ini adalah benar terdakwa yang bernama rasmono alias tiger bin hadi pranoto yang sedang dihadapkan ke depan persidangan incasu sehingga tidak terdapat adanya error in persona dalam mengadili perkara ini",
+      "line": 274,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 871,
+      "id": "p274"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur barangsiapa telah terpenuhi",
+      "line": 275,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "p275"
+    },
+    {
+      "text": "ad 2 dengan terang terangan dan dengan tenaga bersama melakukan kekerasan terhadap orang atau barang",
+      "line": 276,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 100,
+      "id": "p276"
+    },
+    {
+      "text": "menimbang bahwa menurut sr sianturi s h yang dimaksud dengan secara terbuka atau terang terangan openlijk di sini ialah bahwa tindakan itu dapat disaksikan umum jadi apakah tindakan itu dilakukan di tempat umum atau tidak tidak dipersoalkan pokoknya dapat dilihat oleh umum",
+      "line": 277,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 273,
+      "id": "p277"
+    },
+    {
+      "text": "bahwa yang dimaksud dengan terang terangan berarti tidak secara bersembunyi jadi tidak perlu dimuka umum cukup apabila tidak diperlukan apa ada kemungkinan orang lain dapat melihatnya vide yurisprudensi ma no 10 k kr 1975 tanggal 17 3 1976",
+      "line": 278,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 239,
+      "id": "p278"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan bersama sama adalah dilakukan oleh sedikit dikitnya dua orang atau lebih arti kata bersama sama ini menunjukkan bahwa perbuatan itu dilakukan dengan sengaja delik dolus atau memiliki tujuan yang pasti jadi bukanlah merupakan ketidaksengajaan delik culpa",
+      "line": 279,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 290,
+      "id": "p279"
+    },
+    {
+      "text": "menimbang bahwa melakukan kekerasan menurut drs p a f",
+      "line": 280,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 53,
+      "id": "p280"
+    },
+    {
+      "text": "lamintang s h bahwa undang undang sendiri telah tidak memberikan penjelasannya tentang apa yang yang dimaksudkan dengan kekerasan melainkan di dalam pasal 89 kuhp hanya menyamakan dengan melakukan kekerasan yaitu perbuatan membuat dalam keadaan pingsan atau tidak berdaya yang dilakukan terhadap orang orang atau barang barang tegen personen of modern artinya bahwa kekerasan yang dilakukan oleh beberapa orang secara terbuka dan secara bersama sama itu harus ditujukan terhadap orang orang atau barang barang sebagai korban",
+      "line": 281,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 524,
+      "id": "p281"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum dipersidangan terungkap bahwa terdakwa mengerti dirinya diajukan kepersidangan sehubungan dengan adanya tindak pidana penganiayaan yang dilakukan oleh terdakwa bersama dengan saksi jumono dan saksi eko heri winarto",
+      "line": 282,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 254,
+      "id": "p282"
+    },
+    {
+      "text": "menimbang bahwa peristiwa tersebut terjadi pada hari kamis tanggal 21 april 2016 sekira pukul 17 00 wib bertempat di rumah saksi darsito alias itong bin karso di jln mbulu desa kedungrandu rt 05 03 kecamatan patikraja kabupaten banyumas",
+      "line": 283,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 236,
+      "id": "p283"
+    },
+    {
+      "text": "menimbang bahwa awalnya ketika saksi jumono pada hari kamis tanggal 21 april 2016 sekira pukul 12 30 wib sedang berada di purwokerto saksi jumono ditelephone saksi eko heri winarto yang menanyakan keberadaan saksi jumono melalui handphone dan dijawab oleh saksi jumono sedang berada di purwokerto lalu saksi eko heri winarto mengatakan agar segera kontak ke rumah saksi darsito selanjutnya atas perintah saksi eko heri winarto tersebut saksi jumono lalu pergi ke rumah saksi darsito setelah berada di rumah saksi darsito tersebut selanjutnya saksi jumono menanyakan keberadaan saksi darsito setelah saksi jumono memastikan saksi darsito berada di rumah kemudian saksi jumono menghubungi kembali saksi eko heri winarto melaiui sms short messages service layanan pesan singkat yang mengabarkan bahwa saksi darsito berada di rumahnya",
+      "line": 284,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 830,
+      "id": "p284"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya atas info tersebut maka terdakwa dan saksi eko heri winarto bersama sama pergi menuju ke rumah saksi darsito sedangkan saksi jumono tetap berada di rumah saksi darsito mengawasi dan memastikan saksi darsito berada di rumahnya selanjutnya selang 30 tiga puluh menit kemudian saksi eko heri winarto dan terdakwa sudah berada di rumah saksi darsito lalu dalam keadaan marah dan emosi saksi eko heri winarto langsung masuk ke rumah saksi darsito tetapi berhubung rumah darsito dalam keadaan tertutup maka saksi eko heri winarto berusaha membukanya dengan cara mendobrak pintu sampai rusak dengan cara ditendang oleh saksi eko heri winarto dengan kakinya sebanyak 4 empat kali selanjutnya setelah saksi eko heri winarto berhasil membuka pintu rumah saksi darsito maka saksi eko heri winarto yang saat itu sedang membawa 1 satu buah pistol airsoft gun bersama sama dengan terdakwa dan saksi jumono masuk ke dalam rumah lalu menemui saksi darsito yang sedang berada di kamarnya",
+      "line": 285,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 998,
+      "id": "p285"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya setelah bertemu dengan saksi darsito saksi eko heri winarto langsung memaki maki saksi darsito sambil memukul saksi darsito dengan tangan kosong ke arah kepala saksi darsito sehingga membuat saksi darsito merasa takut dan tak berdaya setelah memukul kepalasaksi darsito lalu saksi eko heri winarto keluar kamar saksi darsito selanjutnya saksi eko heri winarto bersama sama dengan terdakwa dan saksi jumono masuk kembali ke kamar saksi darsito dimana saat itu saksi eko heri winarto masuk ke kamar dengan membawa 1 satu buah airsoft gun warna hitam sambil berkata tak pateni kowe tong sambil mendorong saksi darsito yang masih berada di atas tempat tidur sampai saksi darsito terjatuh dari atas tempat tidurnya ke lantai bawah",
+      "line": 286,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 753,
+      "id": "p286"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya setelah saksi darsito terjatuh ke lantai bawah kamarnya selanjunya saksi darsito ditendang oleh saksi jumono dengan menggunakan kaki kanan mengenai punggung saksi darsito lalu menginjak injak saksi darsito tidak berselang lama terdakwa juga menendang dan menginjak saksi darsito sebanyak 3 tiga kali dan saksi eko heri winarto tidak puas sampai disitu saja selanjutnya saksi eko heri winarto keluar kamar kembali dan menemukan 2 dua buah raket tergantung lalu mengambilnya dan langsung kembali ke kamar saksi darsito sambil memukulkan raket tersebut kearah tangan lengan dan jari jari tangan saksi darsito karena kencangnya pemukulan tersebut membuat raket tersebut rusak dan patah karena melihat raket sudah patah dan rusak maka raket tersebut dibuang keluar oleh saksi eko heri winarto lalu saksi eko heri winarto kembali masuk ke kamar saksi darsito sambil mengacungkan senjata api airsoft gun sehingga membuat saksi darsito merasa takut dan semakin tak berdaya",
+      "line": 287,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 992,
+      "id": "p287"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya saksi eko heri winarto dengan menggunakan gagang airsoft gun yang telah dibawanya tersebut memukulkannya ke arah kepala saksi darsito sebanyak 5 lima kali dan juga memukul kening saksi darsito dengan menggunakan gagang pistol tersebut selanjutnya saksi jumono terdakwa dan saksi eko heri winarto pergi dari kamar saksi darsito",
+      "line": 288,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 354,
+      "id": "p288"
+    },
+    {
+      "text": "bahwa sebelum pergi dari kamar saksi darsito saksi eko heri winarto sempat mengambil 1 satu buah handphone nokia warna biru 1 satu buah handphone merk samsung type j ace warna hijau selanjutnya terdakwa mengambil kunci mobil _unk_ milik saksi darsito yang berada diatas meja lalu dibawa pergi setelah mendapatkan kunci mobil tersebut selanjunya terdakwa menghidupkan mesin mobil _unk_ dan mengeluarkannya namun ketika hendak mengeluarkan mobil _unk_ milik saksi darsito ternyata terganggu dengan keberadaan mobil carry yang berada di dekat tempat dikeluarkannya mobil sehingga saksi jumono menggeser mobil carry tersebut setelah berhasil mengeluarkan mobil _unk_ kemudian terdakwa pergi meninggalkan rumah saksi darsito sedangkan saksi jumono bersama sama dengan saksi eko heri winarto pergi dengan menggunakan mobil carry yang dikemudikan oleh saksi jumono",
+      "line": 289,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 857,
+      "id": "p289"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan unsur kedua a quo maka majelis hakim berkesimpulan perbuatan terdakwa terhadap saksi korban darsito merupakan kekerasan yang dilakukan secara bersama sama",
+      "line": 290,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 195,
+      "id": "p290"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat bahwa unsur ini telah terpenuh",
+      "line": 291,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 88,
+      "id": "p291"
+    },
+    {
+      "text": "ad 3 kekerasan tersebut mengakibatkan luka luka",
+      "line": 292,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 47,
+      "id": "p292"
+    },
+    {
+      "text": "menimbang bahwa menurut r soesilo s h yang dimaksud dengan melakukan kekerasan artinya adalah mempergunakan tenaga atau kekuatan jasmani tidak kecil secara yang tidak sah misalnya memukul dengan tangan atau dengan segala macam senjata menyepak menendang dan sebagainya",
+      "line": 293,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 268,
+      "id": "p293"
+    },
+    {
+      "text": "dalam kamus besar bahasa indonesia kbbi terbitan balai pustaka pengertian luka berarti pecah cedera lecet dan sebagainya",
+      "line": 294,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 120,
+      "id": "p294"
+    },
+    {
+      "text": "menimbang berdasarkan fakta fakta yang terungkap dipersidangan bahwa diketahui bahwa akibat kejadian tersebut saksi darsito menderita luka luka hal ini sebagaimana hasil visum et repertum yang dikeluarkan oleh detasemen kesehatan wilayah 04 0401 rumah sakit tk ill 04 06 01 wijayakusuma pada hari kamis tanggal 21 april 2016 yang dibuat dan ditanda tangani oleh dr siaga hartati yang telah memeriksa seorang laki laki bernama darsito umur 30 tahun jenis kelamin laki laki alamat desa kedungrandu rt 05 03 kecamatan patikraja kabupaten banyumas dengan hasil pemeriksaan sebagai berikut",
+      "line": 295,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 584,
+      "id": "p295"
+    },
+    {
+      "text": "kepala",
+      "line": 296,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 6,
+      "id": "p296"
+    },
+    {
+      "text": "1 satu hematom 2 cm dikepala atas tengah",
+      "line": 297,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 40,
+      "id": "p297"
+    },
+    {
+      "text": "1 satu hematom 1 satu cm vexociari didahi kiri atas",
+      "line": 298,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "p298"
+    },
+    {
+      "text": "1 satu hematom 1 satu cm pelipis kanan",
+      "line": 299,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 38,
+      "id": "p299"
+    },
+    {
+      "text": "2 dua hematom 1 cm kepala belakang kanan",
+      "line": 300,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 40,
+      "id": "p300"
+    },
+    {
+      "text": "leher eritema 1 satu cm leher kanan",
+      "line": 301,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 35,
+      "id": "p301"
+    },
+    {
+      "text": "anggota gerak eritema 2 3 cm dibahu kanan lecet 0 5 nol koma lima cm dijari tangan kanan",
+      "line": 302,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 88,
+      "id": "p302"
+    },
+    {
+      "text": "anggota gerak eritema 4 empat dilengan atas kiri lecet 3 buah dilengan bawah kiri",
+      "line": 303,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 81,
+      "id": "p303"
+    },
+    {
+      "text": "kesimpulan contusio jaringan dan v exciari ex benda keras luka luka disebabkan benda keras",
+      "line": 304,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 90,
+      "id": "p304"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat bahwa unsur ini telah terpenuhi",
+      "line": 305,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 89,
+      "id": "p305"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 264,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 190,
+      "id": "c264"
+    },
+    {
+      "text": "menimbang bahwa terdakwa diajukan di muka persidangan atas surat dakwaan yang berbentuk alternatif yaitu kesatu melanggar ketentuan pasal 365 ayat 1 dan 2 ke 2 3 kuhp idana atau kedua melanggar ketentuan pasal 170 ayat 1 dan 2 kuhp idana atau ketiga melanggar ketentuan pasal 351 ayat 1 jo 55 kuhp idana",
+      "line": 265,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 303,
+      "id": "c265"
+    },
+    {
+      "text": "menimbang bahwa terdakwa membawa mobil dilakukan atas ijin dari saksi korban sebagai jaminan hutang dan oleh karena surat dakwaan penuntut umum berbentuk alternatif maka majelis hakim akan memilih dakwaan yang dianggap telah memenuhi unsur unsur sesuai dengan fakta hukum yang terungkap dipersidangan yaitu dakwaan kedua melanggar pasal 170 ayat 1 dan 2 kuhp idana yang unsur unsur sebagai berikut",
+      "line": 266,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 397,
+      "id": "c266"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 267,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c267"
+    },
+    {
+      "text": "2 dengan terang terangan dan dengan tenaga bersama melakukan kekerasan terhadap orang atau barang",
+      "line": 268,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 97,
+      "id": "c268"
+    },
+    {
+      "text": "3 kekerasan tersebut mengakibatkan luka luka",
+      "line": 269,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 44,
+      "id": "c269"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 170 ayat 1 dan 2 KUHPidana"
+      ],
+      "charge": "dakwaan kedua",
+      "source_span": {
+        "start_line": 265,
+        "start_column": 0,
+        "end_line": 305,
+        "end_column": 89
+      },
+      "passage_ids": [
+        "p270",
+        "p271",
+        "p272",
+        "p273",
+        "p274",
+        "p275",
+        "p276",
+        "p277",
+        "p278",
+        "p279",
+        "p280",
+        "p281",
+        "p282",
+        "p283",
+        "p284",
+        "p285",
+        "p286",
+        "p287",
+        "p288",
+        "p289",
+        "p290",
+        "p291",
+        "p292",
+        "p293",
+        "p294",
+        "p295",
+        "p296",
+        "p297",
+        "p298",
+        "p299",
+        "p300",
+        "p301",
+        "p302",
+        "p303",
+        "p304",
+        "p305"
+      ],
+      "context_ids": [
+        "c265",
+        "c266",
+        "c267",
+        "c268",
+        "c269"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 270,
+            "start_column": 0,
+            "end_line": 275,
+            "end_column": 65
+          },
+          "passage_ids": [
+            "p270",
+            "p271",
+            "p272",
+            "p273",
+            "p274",
+            "p275"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 dengan terang-terangan dan dengan tenaga bersama melakukan kekerasan terhadap orang atau barang",
+          "source_span": {
+            "start_line": 276,
+            "start_column": 0,
+            "end_line": 291,
+            "end_column": 88
+          },
+          "passage_ids": [
+            "p276",
+            "p277",
+            "p278",
+            "p279",
+            "p280",
+            "p281",
+            "p282",
+            "p283",
+            "p284",
+            "p285",
+            "p286",
+            "p287",
+            "p288",
+            "p289",
+            "p290",
+            "p291"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 kekerasan tersebut mengakibatkan luka-luka",
+          "source_span": {
+            "start_line": 292,
+            "start_column": 0,
+            "end_line": 305,
+            "end_column": 89
+          },
+          "passage_ids": [
+            "p292",
+            "p293",
+            "p294",
+            "p295",
+            "p296",
+            "p297",
+            "p298",
+            "p299",
+            "p300",
+            "p301",
+            "p302",
+            "p303",
+            "p304",
+            "p305"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 264,
+    "end_line": 305,
+    "source_span": {
+      "start_line": 264,
+      "start_column": 0,
+      "end_line": 305,
+      "end_column": 89
+    },
+    "notes": []
+  }
+}

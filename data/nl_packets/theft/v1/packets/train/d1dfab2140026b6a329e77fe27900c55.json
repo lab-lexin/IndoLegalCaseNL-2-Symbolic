@@ -1,0 +1,570 @@
+{
+  "packet_id": "d1dfab2140026b6a329e77fe27900c55",
+  "case_id": "d1dfab2140026b6a329e77fe27900c55",
+  "case_label": "d1dfab2140026b6a329e77fe27900c55.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/d1dfab2140026b6a329e77fe27900c55.xml",
+    "sha256": "5f462065651823f26261f178d5cd3f8c4239eab2cb7324158dfb9bb6aced4de4",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 203,
+      "section": "pertimbangan_hukum",
+      "column_start": 234,
+      "column_end": 256,
+      "id": "p203"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barangsiapa dalam ketentuan ini adalah setiap orang sebagai subjek hukum yang diajukan ke persidangan karena adanya dakwaan jaksa penuntut umum dan berdasarkan fakta yang terungkap di persidangan bahwa terdakwa roni parluhutan sirait bin joni sirait adalah benar orang yang identitasnya sebagaimana tersebut dalam surat dakwaan",
+      "line": 204,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 364,
+      "id": "p204"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta tersebut maka majelis hakim berpendapat bahwa tidak ditemukan adanya eror in persona pada identitas para terdakwa in casu sehingga terdakwa adalah benar sebagai orang yang didakwa melakukan perbuatan sebagaimana tersebut dalam surat dakwaan jaksa penuntut umum dalam perkara ini sehingga berdasarkan pertimbangan tersebut maka majelis hakim berpendapat bahwa unsur ini telah terpenuhi",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 418,
+      "id": "p205"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya",
+      "line": 206,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 217,
+      "id": "p206"
+    },
+    {
+      "text": "menimbang bahwa unsur ini bersifat alternatif sehingga majelis hakim tidak perlu membuktikan keseluruhan unsur sehingga apabila salah satu unsur sudah terpenuhi dianggap seluruh unsur sudah terpenuhi",
+      "line": 207,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "p207"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan malam menurut pasal 98 kuhp adalah waktu antara matahari terbit dan matahari tenggelam yang dimaksud dengan rumah adalah tempat yang dipergunakan siang malam sebagai kediaman",
+      "line": 208,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 211,
+      "id": "p208"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud mengambil sesuatu barang adalah setiap tindakan yang membuat sebagian harta kekayaan orang lain menjadi berada dalam penguasaannya tanpa bantuan atau tanpa seijin orang lain tersebut dan pengambilan pencurian itu sudah dapat dikatakan selesai apabila barang tersebut telah berpindah tempat",
+      "line": 209,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 319,
+      "id": "p209"
+    },
+    {
+      "text": "menimbang bahwa sebelumnya diuraikan fakta fakta hukum bahwa pada hari senin tanggal 11 maret 2019 sekitar pukul 02 00 wib terdakwa roni parluhutan sirait bin joni sirait bersama sama dengan saksi supriadi bin suraji saksi suseno alias seno bin alm karsidi parto dan purba telah masuk ke kantor koperasi enggal di desa ngariboyo kecamatan ngariboyo kabupaten magetan dimana awalnya pada hari minggu tanggal 10 maret 2019 sekitar pukul 06 00 wib terdakwa roni parluhutan sirait bin joni sirait yang bertugas sebagai sopir mengemudikan mobil toyota avanza nopol b 1511 fzq berangkat bersama sama dengan saksi supriadi bin suraji purba dan parto dari jakarta menuju ke wilayah jawa dengan maksud mengambil uang di kantor ksp di wilayah magetan tanpa seizin pemiliknya dan sekitar pukul 14 00 wib terdakwa roni parluhutan sirait bin joni sirait bersama dengan saksi supriadi purba dan parto sampai di hotel galaxy ponorogo lalu saksi supriadi bersama dengan terdakwa roni parluhutan sirait bin joni sirait purba dan parto menemui saksi suseno alias seno bin karsidi yang bertugas sebagai penunjuk jalan ke magetan dan selanjutnya terdakwa roni parluhutan sirait bin joni sirait bersama dengan saksi supriadi saksi suseno purba dan parto menuju ke wilayah magetan untuk mencari sasaran dan setelah itu terdakwa roni parluhutan sirait bin joni sirait saksi supriadi saksi suseno purba dan parto menemukan sasarannya lalu kembali lagi ke hotel galaxy ponorogo untuk merencanakan pengambilan uang tersebut",
+      "line": 210,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1497,
+      "id": "p210"
+    },
+    {
+      "text": "menimbang bahwa pada hari minggu tanggal 10 maret 2019 sekitar jam 23 45 wib terdakwa roni parluhutan sirait bin joni sirait bersama dengan saksi supriadi saksi suseno alias seno parto dan purba menuju koperasi enggal di desa ngariboyo kecamatan ngariboyo kabupaten magetan kemudian setelah terdakwa roni parluhutan sirait bin joni sirait memarkir mobil di tepi jalan lalu saksi supriadi purba dan parto masuk ke kantor ksp enggal ngariboyo dengan cara mencongkel pintu depan dengan menggunakan linggis sedangkan terdakwa dan saksi suseno berada di dalam mobil sambil mengawasi situasi",
+      "line": 211,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 585,
+      "id": "p211"
+    },
+    {
+      "text": "menimbang bahwa pada saat berada di dalam kantor ksp enggal ngariboyo saksi supriadi purba dan parto bersama sama mencongkel kunci laci meja namun tidak ada uangnya kemudian saksi supriadi purba dan parto bersama sama mencongkel pintu salah satu ruangan dan setelah masuk dalam ruangan tersebut saksi supriadi purba dan parto bersama sama melihat sebuah brangkas tetapi setelah diamati brangkas tersebut diperkirakan tidak bisa dibuka secara paksa",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 447,
+      "id": "p212"
+    },
+    {
+      "text": "menimbang bahwa dalam melakukan perbuatannya tersebut terdakwa roni parluhutan sirait bin joni sirait bersama dengan saksi supriadi saksi suseno purba serta parto tidak ada izin dari pemiliknya yaitu kantor ksp enggal ngariboyo selanjutnya saksi supriadi purba dan parto keluar dari kantor ksp enggal nagriboyo dan masuk ke dalam mobil dan dalam perjalanan menuju ke sasaran berikutnya saksi supriadi mengatakan kepada terdakwa roni parluhutan sirait bin joni sirait dan saksi suseno yang berada di dalam mobil bahwa di kantor ksp enggal ngariboyo tidak mendapatkan uang",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 570,
+      "id": "p213"
+    },
+    {
+      "text": "menimbang bahwa saksi sutrisno selaku karyawan ksp enggal ngariboyo yang bertugas membuka pintu kantor ksp enggal ngariboyo baru mengetahui kejadian tersebut pada hari senin tanggal 11 maret 2019 sekitar pukul 07 25 wib dan pada saat itu saksi sutrisno membuka pintu depan kantor ksp enggal ngariboyo tetapi ternyata pintu dalam keadaan terbuka sedikit kemudian saksi sutrisno memberitahu kejadian tersebut kepada saksi wiwik pratiwi selaku manager kantor ksp enggal ngariboyo",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 476,
+      "id": "p214"
+    },
+    {
+      "text": "menimbang bahwa pintu depan kantor ksp enggal ngariboyo tersebut sebelumnya dikunci dalam keadaan baik oleh saksi sutrisno dengan 3 tiga macam kunci yaitu dengan menggunakan 2 dua gembok dan 1 satu kunci biasa dengan posisi letak kunci yang biasa berada ditengah tengah antara letak 2 dua kunci gembok dan setelah dilakukan pengecekan saat itu ternyata daun pintu depan dalam keadaan terbuka sedikit untuk 2 dua kunci gembok tersebut sudah tidak ada 1 satu kunci biasa dalam keadaan rusak dan pada daun pintu dimaksud ditemukan 2 dua pecahan kayu diduga pecahan gawang pintu yang dicongkel secara paksa demikian pula laci meja yang terletak di ruang pelayanan kasir yang sebelumnya dikunci dalam keadaan baik oleh saksi septika ambarsari dan setelah dilakukan pengecekan ternyata kuncinya rusak dan lacinya terbuka",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 814,
+      "id": "p215"
+    },
+    {
+      "text": "menimbang bahwa pintu ruang manager yang sebelumnya dikunci dalam keadaan baik oleh saksi wiwik pratiwi dan setelah dilakukan pengecekan kuncinya juga dalam keadaan rusak dan pintunya terbuka serta pada gawang pintunya terdapat bekas congkelan dan setelah saksi sutrisno saksi wiwik pratiwi dan saksi septika ambarsari melakukan pengecekan di kantor ksp enggal ngariboyo bahwa pada saat itu tidak ada barang barang yang hilang namun pihak ksp enggal mengalami kerugian sebesar kurang lebih rp 500 000 00 lima ratus ribu rupiah karena pintu depan kunci laci meja ruang pelayanan kasir dan kunci pintu ruang manager ksp enggal ngariboyo menjadi rusak",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 648,
+      "id": "p216"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum tersebut majelis hakim berpendapat bahwa terdakwa roni parluhutan sirait bin joni sirait bersama dengan saksi supriadi saksi suseno purba serta parto mempunyai niat untuk mengambil uang yang berada laci meja yang terletak di ruang pelayanan kasir dan yang berada brangkas yang berada di ruang manager dan untuk mewujudkan niatnya tersebut terdakwa roni parluhutan sirait bin joni sirait bersama dengan saksi supriadi saksi suseno purba serta parto telah merusak pintu gembok dan kunci lemari yang mana uang yang berada di laci meja yang terletak di ruang pelayanan kasir dan yang berada brangkas yang berada di ruang manager yang akan diambil terdakwa roni parluhutan sirait bin joni sirait bersama dengan saksi supriadi saksi suseno purba serta parto tersebut adalah milik kantor ksp enggal ngariboyo dan bukan milikterdakwa roni parluhutan sirait bin joni sirait bersama dengan saksi supriadi saksi suseno purba serta parto",
+      "line": 217,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 971,
+      "id": "p217"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum tentang tempat kejadian perkara locus delicti majelis hakim berpendapat bahwa perbuatan terdakwa roni parluhutan sirait bin joni sirait bersama dengan saksi supriadi saksi suseno purba serta parto dilakukan di dalam kantor ksp bantarangin termasuk di desa tamanarum kecamatan parang kabupaten magetan yang mana meskipun kantor ksp bantarangin tersebut bukan merupakan bangunan rumah tempat tinggal namun dilihat dari fungsi bangunan kantor yaitu sebagai tempat beraktifitas bekerja bagi para pegawai karyawan dari kantor tersebut maka bangunan kantor mempunyai fungsi yang sama dengan bangunan rumah yaitu sebagai tempat beraktifitas bagi penghuninya sehingga sub unsur dalam sebuah rumah telah terpenuhi dan berdasarkan pertimbangan tersebut maka unsur ini telah terpenuhi",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 819,
+      "id": "p218"
+    },
+    {
+      "text": "ad 3 dilakukan oleh orang yang ada disitu tiada dengan setahunya atau bertentangan dengan kemauan orang yang berhak yang punya yang dilakukan oleh 2 dua orang bersama sama atau lebih dengan bersekutu",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "p219"
+    },
+    {
+      "text": "menimbang bahwa dalam unsur sebelumnya telah diuraikan fakta fakta hukum dan telah pula dipertimbangkan oleh majelis hakim maka uraian fakta fakta hukum dan pertimbangan hukum dalam unsur sebelumnya tersebut secara mutatis mutandis diambil alih oleh majelis hakim untuk mempertimbangkan unsur ini",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 296,
+      "id": "p220"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum majelis hakim berpendapat bahwa niat terdakwa roni parluhutan sirait bin joni sirait bersama dengan saksi supriadi saksi suseno purba serta parto yang mengambil uang di kantor ksp enggal ngariboyo dan niat tersebut diwujudkan dengan merusak pintu dan brankas di kantor ksp bantarangin parang dimana terdakwa saksi parluhutan sirait bin joni sirait saksi supriadi saksi suseno purba dan parto mempunyai peran sebagai berikut yaitu saksi roni parluhutan sirait sebagai sopir mengawasi situasi keadaan sekitar kantor koperasi bersama dengan saksi suseno sedangkan saksi supriadi purba dan parto masuk kedalam kantor ksp enggal untuk mengambil barang selanjutnya saksi supriadi purba dan parto masuk ke dalam koperasi dengan membawa alat alat berupa linggis dan alat lainnya yang disimpam dalam karung goni namun setelah berada di dalam koperasi lalu saksi supriadi purba dan parto melihat sebuah brangkas tetapi setelah diamati brangkas tersebut diperkirakan tidak bisa dibuka secara paksa sehinggaterdakwa roni parluhutan sirait bin joni sirait bersama dengan saksi supriadi saksi suseno purba serta parto menuju ke sasaran selanjutnya",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1179,
+      "id": "p221"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut maka unsur ini telah terpenuhi",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 80,
+      "id": "p222"
+    },
+    {
+      "text": "ad 4 unsur yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 227,
+      "id": "p223"
+    },
+    {
+      "text": "menimbang bahwa unsur ini bersifat alternatif sehingga majelis hakim tidak perlu membuktikan keseluruhan unsur sehingga apabila salah satu unsur sudah terpenuhi dianggap seluruh unsur sudah terpenuhi",
+      "line": 224,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "p224"
+    },
+    {
+      "text": "menimbang bahwa dalam unsur sebelumnya telah diuraikan fakta fakta hukum dan telah pula dipertimbangkan oleh majelis hakim maka uraian fakta fakta hukum dan pertimbangan hukum dalam unsur sebelumnya tersebut secara mutatis mutandis diambil alih oleh majelis hakim untuk mempertimbangkan unsur ini",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 296,
+      "id": "p225"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum majelis hakim berpendapat bahwa niat terdakwa roni parluhutan sirait bin joni sirait bersama saksi supriadi saksi suseno purba dan parto yang mengambil uang di kantor ksp enggal n g r i b o y o dan niat tersebut diwujudkan dengan merusak mencongkel pintu depan kantor ksp mencongkel kunci laci meja yang berada di ruang pelayanan kasir dan mencongkel kunci pintu ruang manager dengan menggunakan linggis",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 449,
+      "id": "p226"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut maka unsur ini telah terpenuhi",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 80,
+      "id": "p227"
+    },
+    {
+      "text": "ad 5 unsur percobaan untuk melakukan kejahatan terancam hukuman bila maksud si pembuat sudah nyata dengan dimulainya perbuatan itu dan perbuatan itu tidak jadi sampai selesai hanyalah lantaran hal yang tidak bergantung dari kemauannya sendiri",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 242,
+      "id": "p228"
+    },
+    {
+      "text": "menimbang bahwa supaya percobaan pada kejahatan dapat dihukum harus memenuhi syarat syarat sebagai berikut",
+      "line": 229,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 106,
+      "id": "p229"
+    },
+    {
+      "text": "1 niat sudah ada untuk berbuat kejahatan itu",
+      "line": 230,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 44,
+      "id": "p230"
+    },
+    {
+      "text": "2 orang sudah memulai berbuat kejahatan itu",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 43,
+      "id": "p231"
+    },
+    {
+      "text": "3 perbuatan kejahatan itu tidak jadi sampai selesai oleh karena terhalang oleh sebab sebab yang timbul kemudian tidak terletak dalam kemauan penjahat itu sendiri",
+      "line": 232,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 161,
+      "id": "p232"
+    },
+    {
+      "text": "menimbang bahwa dalam unsur sebelumnya telah diuraikan fakta fakta hukum dan telah pula dipertimbangkan oleh majelis hakim maka uraian fakta fakta hukum dan pertimbangan majelis hakim dalam unsur sebelumnya secara mutatis mutandis diambil alih dalam unsur ini",
+      "line": 233,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 259,
+      "id": "p233"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum majelis hakim berpendapat bahwa terdakwa roni parluhutan sirait bin joni sirait bersama saksi supriadi saksi suseno purba dan parto telah mempunyai niat untuk mengambil uang di kantor ksp enggal ngariboyo yang mana niat tersebut nampak ketika pada hari minggu tanggal 10 maret 2019 sekitar jam 06 00 wib terdakwa roni parluhutan sirait bin joni sirait menjemput saksi supriadi purba dan parto dari jakarta menuju ke wilayah jawa dengan maksud akan melakukan kejahatan yaitu mengambil uang di kantor ksp di wilayah magetan tanpa seizin pemiliknya kemudian saksi supriadi saksi roni parluhutan sirait bin joni sirait purba dan parto menemui saksi suseno yang bertugas sebagai penunjuk jalan di hotel galaxy ponorogo",
+      "line": 234,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 759,
+      "id": "p234"
+    },
+    {
+      "text": "menimbang bahwa kemudian terdakwa roni parluhutan sirait bin joni sirait bersama saksi supriadi saksi suseno purba dan parto menuju ke wilayah magetan untuk mencari sasaran dan setelah menemukan sasarannya yaitu uang di kantor ksp yang ada di wilayah magetan lalu terdakwa roni parluhutan sirait bin joni sirait bersama saksi supriadi saksi suseno purba dan parto kembali ke hotel galaxy ponorogo dan sekitar jam 23 45 wib terdakwa roni parluhutan sirait bin joni sirait bersama saksi supriadi saksi suseno purba dan parto berangkat bersama sama menuju ke sasaran di kantor ksp yang berada di wilayah magetan yang diantaranya adalah kantor ksp enggal ngariboyo",
+      "line": 235,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 660,
+      "id": "p235"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut maka syarat niat sudah ada untuk berbuat kejahatan itu telah terpenuhi",
+      "line": 236,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 120,
+      "id": "p236"
+    },
+    {
+      "text": "menimbang bahwa terdakwa roni parluhutan sirait bin joni sirait bersama saksi supriadi saksi suseno purba dan parto mulai mewujudkan niatnya tersebut yaitu ketika terdakwa roni parluhutan sirait bin joni sirait bersama saksi supriadi saksi suseno purba dan parto sampai di kantor ksp enggal ngariboyo yaitu pada hari senin tanggal 11 maret 2019 sekitar jam 01 30 wib lalu terdakwa roni parluhutan sirait bin joni sirait memarkir mobil di tepi jalan selanjutnya saksi supriadi purba dan parto masuk ke kantor ksp enggal ngariboyo dengan cara mencongkel pintu depan dengan menggunakan linggis sedangkan terdakwa roni parluhutan sirait bin joni sirait dan saksi suseno berada di dalam mobil sambil mengawasi situasi",
+      "line": 237,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 712,
+      "id": "p237"
+    },
+    {
+      "text": "menimbang bahwa pada saat berada di dalam kantor ksp enggal ngariboyo saksi supriyadi purba dan parto bersama sama mencongkel kunci laci meja namun tidak ada uangnya lalu saksi supriyadi purba dan parto bersama sama mencongkel pintu salah satu ruangan dan setelah berada di ruangan tersebut kemudian saksi supriyadi purba dan parto melihat sebuah brangkas tetapi setelah diamati brangkas tersebut diperkirakan tidak bisa dibuka secara paksa kemudian saksi supriyadi purba dan parto keluar dari kantor ksp enggal nagriboyo dan masuk ke dalam mobil yang mana dalam perjalanan menuju ke sasaran berikutnya dan saksi supriyadi mengatakan kepada terdakwa roni parluhutan sirait bin joni sirait dan saksi suseno yang berada di dalam mobil bahwa di kantor ksp enggal ngariboyo tidak mendapatkan uang",
+      "line": 238,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 792,
+      "id": "p238"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum tentang usaha usaha yang dilakukan terdakwa roni parluhutan sirait bin joni sirait bersama saksi supriadi saksi suseno purba dan parto tersebut telah menunjukkan bahwa terdakwa roni parluhutan sirait bin joni sirait bersama saksi supriadi saksi suseno purba dan parto sudah memulai usaha untuk mendapatkan uang dari kantor ksp enggal ngariboyo tanpa seizin dari kantor ksp enggal ngariboyo dengan demikian syarat orang sudah memulai berbuat kejahatan itu telah terpenuhi",
+      "line": 239,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 509,
+      "id": "p239"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum tentang hasil dari usaha usaha yang dilakukan terdakwa roni parluhutan sirait bin joni sirait bersama saksi supriadi saksi suseno purba dan parto tersebut yaitu bahwa tidak ada uang di laci meja kasir demikian pula saksi supriyadi purba dan parto tidak bisa membuka brangkas yang berada di ruang manager kantor ksp enggal ngariboyo sehingga terdakwa roni parluhutan sirait bin joni sirait bersama saksi supriadi saksi suseno purba dan parto tidak berhasil mendapatkan uang di kantor ksp enggal ngariboyo yang mana ketidak berhasil a tersebut bukan dari kemauan dari terdakwa roni parluhutan sirait bin joni sirait bersama saksi supriadi saksi suseno purba dan parto melainkan karena sebab lain yaitu sebab laci di meja kasir kosong dan saksi supriyadi purba dan parto tidak berhasil membuka brangkas di kantor ksp enggal ngariboyo dengan demikian syarat perbuatan kejahatan itu tidak jadi sampai selesai oleh karena terhalang oleh sebab sebab yang timbul kemudian tidak terletak dalam kemauan penjahat itu sendiri telah terpenuhi",
+      "line": 240,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1068,
+      "id": "p240"
+    },
+    {
+      "text": "menimbang bahwa oleh karena ketiga syarat supaya percobaan pada kejahatan dapat dihukum telah terpenuhi maka unsur percobaan untukmelakukan kejahatan terancam hukuman bila maksud si pembuat sudah nyata dengan dimulainya perbuatan itu dan perbuatan itu tidak jadi sampai selesai hanyalah lantaran hal yang tidak bergantung dari kemauannya sendiri telah terpenuhi",
+      "line": 241,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 361,
+      "id": "p241"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut di atas saksi dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 196,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 196,
+      "id": "c196"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan yang berbentuk alternatif pertama melanggar pasal 363 ayat 2 kuhp jo pasal 53 ayat 1 kuhp atau kedua melanggar pasal 406 ayat 1 kuhp jo pasal 55 ayat 1 ke 1 kuhp",
+      "line": 197,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 234,
+      "id": "c197"
+    },
+    {
+      "text": "menimbang bahwa oleh karena dakwaan penuntut umum disusun secara alternatif maka majelis hakim akan mempertimbangkan dakwaan mana yang berpotensi terpenuhi pada diri dan perbuatan terdakwa yang memenuhi rumusan dakwaan jaksa penuntut umum yaitu dakwaan kesatu melanggar pasal 363 ayat 2 kuhp jo pasal 53 ayat 1 kuhp yang mempunyai unsur unsur sebagai berikut",
+      "line": 198,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 358,
+      "id": "c198"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 199,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c199"
+    },
+    {
+      "text": "2 mengambil barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum yang dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya",
+      "line": 200,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 213,
+      "id": "c200"
+    },
+    {
+      "text": "3 dilakukan oleh orang yang ada disitu tiada dengan setahunya atau bertentangan dengan kemauan orang yang berhak yang punya yang dilakukan oleh 2 dua orang bersama sama atau lebih dengan bersekutu",
+      "line": 201,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 196,
+      "id": "c201"
+    },
+    {
+      "text": "4 yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 202,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "c202"
+    },
+    {
+      "text": "5 percobaan untuk melakukan kejahatan terancam hukuman bila maksud si pembuat sudah nyata dengan dimulainya perbuatan itu dan perbuatan itu tidak jadi sampai selesai hanyalah lantaran hal yang tidak bergantung dari kemauannya sendiri",
+      "line": 203,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 233,
+      "id": "c203"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (2) KUHP jo. Pasal 53 ayat (1) KUHP"
+      ],
+      "charge": "dakwaan alternatif pertama",
+      "source_span": {
+        "start_line": 198,
+        "start_column": 0,
+        "end_line": 241,
+        "end_column": 361
+      },
+      "passage_ids": [
+        "p203",
+        "p204",
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238",
+        "p239",
+        "p240",
+        "p241"
+      ],
+      "context_ids": [
+        "c198",
+        "c199",
+        "c200",
+        "c201",
+        "c202",
+        "c203"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 203,
+            "start_column": 234,
+            "end_line": 205,
+            "end_column": 418
+          },
+          "passage_ids": [
+            "p203",
+            "p204",
+            "p205"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil barang ...",
+          "source_span": {
+            "start_line": 206,
+            "start_column": 0,
+            "end_line": 218,
+            "end_column": 819
+          },
+          "passage_ids": [
+            "p206",
+            "p207",
+            "p208",
+            "p209",
+            "p210",
+            "p211",
+            "p212",
+            "p213",
+            "p214",
+            "p215",
+            "p216",
+            "p217",
+            "p218"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 dilakukan oleh orang yang ada di situ ...",
+          "source_span": {
+            "start_line": 219,
+            "start_column": 0,
+            "end_line": 222,
+            "end_column": 80
+          },
+          "passage_ids": [
+            "p219",
+            "p220",
+            "p221",
+            "p222"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur yang untuk masuk ke tempat melakukan kejahatan ...",
+          "source_span": {
+            "start_line": 223,
+            "start_column": 0,
+            "end_line": 227,
+            "end_column": 80
+          },
+          "passage_ids": [
+            "p223",
+            "p224",
+            "p225",
+            "p226",
+            "p227"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur percobaan ...",
+          "source_span": {
+            "start_line": 228,
+            "start_column": 0,
+            "end_line": 241,
+            "end_column": 361
+          },
+          "passage_ids": [
+            "p228",
+            "p229",
+            "p230",
+            "p231",
+            "p232",
+            "p233",
+            "p234",
+            "p235",
+            "p236",
+            "p237",
+            "p238",
+            "p239",
+            "p240",
+            "p241"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 196,
+    "end_line": 241,
+    "source_span": {
+      "start_line": 196,
+      "start_column": 0,
+      "end_line": 241,
+      "end_column": 361
+    },
+    "notes": [
+      "Pada pertimbangan unsur Ad 2, putusan menyebut kantor KSP Bantarangin/parang padahal bagian lain membahas KSP Enggal/Ngariboyo; lokasi yang tidak konsisten dipertahankan."
+    ]
+  }
+}

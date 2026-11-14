@@ -1,0 +1,713 @@
+{
+  "packet_id": "253457ebfffd72c516452257fdfbbff2",
+  "case_id": "253457ebfffd72c516452257fdfbbff2",
+  "case_label": "253457ebfffd72c516452257fdfbbff2.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/253457ebfffd72c516452257fdfbbff2.xml",
+    "sha256": "788bdb968918154bef7eff20714903b64d8f8c275802f7ba82672f7ec9a21822",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa selanjutnya akan dipertimbangkan apakah perbuatan para terdakwa tersebut dapat terbukti memenuhi unsur unsur tindak pidana dalam pasal yang didakwa oleh jaksa penuntut umum atau tidak",
+      "line": 304,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "p304"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa oleh jaksa penuntut umum didakwa melanggar pasal 363 ayat 1 ke 3 ke 4 dan ke 5 kuhp",
+      "line": 305,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 113,
+      "id": "p305"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya apakah perbuatan para terdakwa tersebut terbukti maka perbuatan tersebut harus memenuhi unsur unsur dari pasal yang didakwakan oleh jaksa penuntut umum yang disusun dengan dakwaan tunggal tersebut yang mempunyai unsur unsur sebagai berikut",
+      "line": 306,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 267,
+      "id": "p306"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 307,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "p307"
+    },
+    {
+      "text": "2 mengambil sesuatu barang",
+      "line": 308,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "p308"
+    },
+    {
+      "text": "3 yang seluruhnya atau sebagian adalah kepunyaan orang lain",
+      "line": 309,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "p309"
+    },
+    {
+      "text": "4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 310,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "p310"
+    },
+    {
+      "text": "5 yang dilakukan diwaktu malam dalam sebuah rumah atau pekarangan tertutup yang yang ada rumahnya",
+      "line": 311,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 97,
+      "id": "p311"
+    },
+    {
+      "text": "6 dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 312,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "p312"
+    },
+    {
+      "text": "7 yang untuk masuk ke tempat melakukan kejahatan dengan merusak atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 313,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 156,
+      "id": "p313"
+    },
+    {
+      "text": "unsur barang siapa",
+      "line": 314,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 18,
+      "id": "p314"
+    },
+    {
+      "text": "menimbang bahwa kata barang siapa tiada lain merupakan kata yang menunjuk kepada seseorang secara pribadi atau kepada suatu badan hukum tertentu yang dapat dipertanggungjawabkan secara hukum pidana",
+      "line": 315,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 197,
+      "id": "p315"
+    },
+    {
+      "text": "menimbang bahwa dalam pemeriksaan perkara ini jaksa penuntut umum telah mengajukan ke persidangan serta menuntut terdakwa i agus rahyono alias nyana bin sentot terdakwa ii kato bin dakim terdakwa iii tarso bin rejaradis terdakwa iv muhammad rizal zaenudin bin warmun sebagai terdakwa",
+      "line": 316,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 283,
+      "id": "p316"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa tersebut selama dalam persidangan telah membenarkan identitasnya telah mewujudkan anasir delik yang didakwakan kepadanya dan telah menunjukkan sebagai orang yang dapat mempertanggungjawabkan perbuatannya serta tidak ada alasan pemaaf maupun pembenar yang menghapus dapat dipidananya para terdakwa sehingga tidak terjadi kekeliruan mengenai orang yang didakwa error in personal",
+      "line": 317,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 406,
+      "id": "p317"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian pertimbangan tersebut diatas majelis hakim berpendapat bahwa atas diri para terdakwa terbukti dapat dipertanggungjawabkan secara hukum pidana sehingga unsur ini telah terpenuhi dan terbukti namun mengenai apakah para terdakwa dapat dipersalahkan mengenai tindak pidana yang didakwakan kepadanya akan dipertimbangkan oleh majelis dalam pertimbangan unsur berikutnya",
+      "line": 318,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 399,
+      "id": "p318"
+    },
+    {
+      "text": "unsur mengambil sesuatu barang",
+      "line": 319,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 30,
+      "id": "p319"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil suatu barang adalah memindahkan barang tersebut dari tempat semula ke tempat lain dengan maksud agar barang tersebut berpindah dari tempat semula",
+      "line": 320,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 192,
+      "id": "p320"
+    },
+    {
+      "text": "menimbang bahwa untuk dapat melakukan tindakan mengambil suatu barang harus didahului oleh persiapan perbuatan pendahuluan dan baru melakukan perbuatan pelaksanaan",
+      "line": 321,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 163,
+      "id": "p321"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang adalah suatu yang berwujud maupun tidak berwujud yang bergerak maupun tidak bergerak dapat memiliki nilai ekonomis maupun tidak memiliki nilai ekonomis",
+      "line": 322,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 195,
+      "id": "p322"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi dan keterangan para terdakwa di depan persidangan bila dihubungkan dengan barang bukti yang satu sama lainnya saling bersesuaian diperoleh fakta hukum bahwa para terdakwa telah melakukan perencanaan perbuatan pada tanggal 15 september 2012 sekitar pukul 08 30 wib yaitu terdakwa tarso datang kerumah terdakwa agus rahyono untuk merencanakan pencurian dan menentukan target pencurian kemudian terdakwa agus rahyono menelpon terdakwa kato untuk datang kerumah terdakwa agus rahyono untuk ikut merencanakan pencurian tersebut selanjutnya pada tanggal 20 september 2012 sekitar pukul 09 00 wib terdakwa agus rahyono terdakwa kato dan terdakwa tarso berkumpul dirumah terdakwa agus rahyono dan sudah menentukan target pencurian yaitu di rice mill milik h suroji dan pada saat itu sudah membagi tugas antara lain terdakwa kato bertugas membawa linggis kecil dan terdakwa tarso membawa gunting baja dan mencari mobil pick up untuk membawa barang kemudian pada tanggal 24 september 2012 sekitar pukul 09 00 wib terdakwa agus rahyono terdakwa kato dan terdakwa tarso berkumpul dirumah terdakwa agus rahyono dan pada saat itu terdakwa tarso datang bersama dengan muhamad rizal zaenudin dalam berkas perkara lain selanjutnya dengan menggunakan dua buah sepeda motor berboncengan melakukan survey ke rice mill milik h suroji tersebut dan melihat cengkeh yang sedang dijemur dihalaman gudang rice mill selanjutnya terdakwa agus rahyono terdakwa kato dan terdakwa tarso serta muhammad rizal berpisah dan sepakat akan bertemu lagi sekitar pukul 21 00 wib dan pada saat itu terdakwa tarso mengatakan bahwa urusan kendaraan mobil untuk mengangkut barang hasil curian adalah urusan terdakwa tarso selanjutnya sekitar pukul 21 00 wib muhamad rizal berboncengan dengan terdakwa tarso datang kerumah terdakwa agus rahyono lalu sekitar pukul 22 00 wib terdakwa agus rahyono terdakwa tarso terdakwa kato serta muhamad rizal berangkat ke rice mill tersebut namun di pasar randudongkal para terdakwa berhenti dan duduk sambil menunggu waktu malam sekitar pukul 24 00 wib para terdakwa pergi dari pasar randudongkal menuju ke rice mill tersebut dengan menggunakan dua buah sepeda motor yaitu muhamad rizal berboncengan dengan terdakwa tarso sedangkan terdakwa agus rahyono berboncengandengan terdakwa kato melalui jalur belik sesampainya dijembatan dukuh guci desa gunung jaya terdakwa agus rahyono dan terdakwa kato berhenti dan memarkirkan sepeda motor milik terdakwa kato ditempat yang tersembunyi dari jalan raya dikomplek jembatan tersebut setelah itu terdakwa agus rahyono dan terdakwa kato menunggu mobil pick up yang dikemudikan oleh terdakwa tarso kemudian terdakwa tarso datang dan menghampiri terdakwa agus rahyono dan terdakwa kato selanjutnya mobil pick up tersebut berjalan hingga sampai di komplek pasar guci berhenti untuk menghampiri muhamad rizal yang sudah menunggu selanjutnya para terdakwa bersama sama menuju ke rice mill tersebut dengan menggunakan mobil pick up suzuki futura bak terbuka warna hitam dan pada baknya terdapat besi tunjangan warna hitam dengan nopol g 1946 qd yang dikemudikan oleh terdakwa tarso dan sesampainya di rice mill tersebut mobil pick up diparkir di pertigaan kuburan yang berjarak kurang lebih 200 meter selanjutnya para terdakwa berjalan menuju ke rice mill tersebut pada hari selasa tanggal 25 september 2012 sekitar pukul 01 30 wib di gudang rice mill milik h suroji di desa majakerta rt 01 rw 02 kec watukumpul kab pemalang para terdakwa mengambil barang yang berada didalam rice mill tersebut yaitu",
+      "line": 323,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 3578,
+      "id": "p323"
+    },
+    {
+      "text": "8 delapan karung kapolaga total berat 200 kg",
+      "line": 324,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 44,
+      "id": "p324"
+    },
+    {
+      "text": "8 delapan karung biji kopi total berat 500 kg",
+      "line": 325,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 45,
+      "id": "p325"
+    },
+    {
+      "text": "2 dua karung biji coklat total berat 160 kg",
+      "line": 326,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 43,
+      "id": "p326"
+    },
+    {
+      "text": "1 satu karung mrica butir berat 60 kg",
+      "line": 327,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 37,
+      "id": "p327"
+    },
+    {
+      "text": "uang tunai sebesar rp 1 300 000 satu juta tiga ratus ribu rupiah",
+      "line": 328,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 64,
+      "id": "p328"
+    },
+    {
+      "text": "1 satu unit mesin water poom mesin cuci mobil steam merek honda warna merah",
+      "line": 329,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 75,
+      "id": "p329"
+    },
+    {
+      "text": "menimbang bahwa dengan adanya tindakan mengambil wegnemen yaitu melakukan perbuatan terhadap suatu benda dengan membawa benda tersebut ke dalam kekuasaannya serta adanya unsur perpidahan kekuasaan benda secara mutlak dan nyata yang telah dilakukan oleh para terdakwa serta barang yang diambil olrh para terdakwa mempunyai nilai ekonomis maka majelis hakim berkeyakinan bahwa unsur mengambil sesuatu barang diatas telah dapat dibuktikan secara sah dan meyakinkan",
+      "line": 330,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 461,
+      "id": "p330"
+    },
+    {
+      "text": "unsur yang seluruhnya atau sebagian adalah kepunyaan orang lain",
+      "line": 331,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 63,
+      "id": "p331"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan milik haruslah sesuai dengan title perdata dan menurut title perdata kepemilikan untuk barang bergerak berada pada beziter atau penguasanya",
+      "line": 332,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 176,
+      "id": "p332"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi dan keterangan para terdakwa di depan persidangan bila dihubungkan dengan barang bukti yang satu sama lainnya saling bersesuaian diperoleh fakta hukum bahwa",
+      "line": 333,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 206,
+      "id": "p333"
+    },
+    {
+      "text": "8 delapan karung kapulaga total berat 200 kg",
+      "line": 334,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 44,
+      "id": "p334"
+    },
+    {
+      "text": "8 delapan karung biji kopi total berat 500 kg",
+      "line": 335,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 45,
+      "id": "p335"
+    },
+    {
+      "text": "2 dua karung biji coklat total berat 160 kg",
+      "line": 336,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 43,
+      "id": "p336"
+    },
+    {
+      "text": "1 satu karung mrica butir berat 60 kg",
+      "line": 337,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 37,
+      "id": "p337"
+    },
+    {
+      "text": "uang tunai sebesar rp 1 300 000 satu juta tiga ratus ribu rupiah",
+      "line": 338,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 64,
+      "id": "p338"
+    },
+    {
+      "text": "1 satu unit mesin water poom mesin cuci mobil steam merek honda warna merah",
+      "line": 339,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 75,
+      "id": "p339"
+    },
+    {
+      "text": "adalah milik dari h suroji bin sunarjo yang diletakkan di dalam rice mill",
+      "line": 340,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 73,
+      "id": "p340"
+    },
+    {
+      "text": "menimbang bahwa dengan terungkapnya fakta fakta tersebut di atas majelis hakim berkeyakinan unsur yang seluruhnya atau sebagian adalah kepunyaan orang lain diatas telah dapat dibuktikan secara sah dan meyakinkan",
+      "line": 341,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 211,
+      "id": "p341"
+    },
+    {
+      "text": "unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 342,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "p342"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan dimiliki secara melawan hukum adalah bertentangan dengan hukum atau hak seseorang artinya bahwa seseorang tersebut dalam memiliki sesuatu barang tersebut tidak sesuai dengan hukum yang berlaku atau tanpa ijin dari pihak pemilik barang atau seseorang menguasai suatu benda seolah olah ia pemilik dari benda tersebut dan cara untuk mendapatkan benda tersebut bertentangan hukum serta bertentangan dengan azas azas hukum masyarakat yang berlaku",
+      "line": 343,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 478,
+      "id": "p343"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi dan keterangan para terdakwa di depan persidangan bila dihubungkan dengan barang bukti yang satu sama lainnya saling bersesuaian diperoleh fakta hukum bahwa para terdakwa untuk mengambil 8 delapan karung kapulaga total berat 200 kg 8 delapan karung biji kopi total berat 500 kg 2 dua karung biji coklat total berat 160 kg 1 satu karung mrica butir berat 60 kg uang tunai sebesar rp 1 300 000 satu juta tiga ratus riburupiah 1 satu unit mesin water poom mesin cuci mobil steam merek honda warna merah tanpa seijin pemiliknya yaitu h suroji bin sunarjo dan dengan maksud untuk dikuasai seakan akan miliknya sendiri karena telah dijual kepada seseorang di daerah moga yaitu samsul hadi alias hadi bin h fudhori dalam berkas lain alamat desa sima kecamatan moga kabupaten pemalang",
+      "line": 344,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 826,
+      "id": "p344"
+    },
+    {
+      "text": "menimbang bahwa dengan terungkapnya fakta fakta tersebut di atas majelis hakim berkeyakinan unsur dengan maksud untuk dimiliki secara melawan hukum diatas telah dapat dibuktikan secara sah dan meyakinkan",
+      "line": 345,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "p345"
+    },
+    {
+      "text": "unsur yang dilakukan diwaktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya",
+      "line": 346,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 96,
+      "id": "p346"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan diwaktu malam adalah waktu diantara waktu terbenam dan matahari terbit pasal 98 kuhp",
+      "line": 347,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 121,
+      "id": "p347"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan sebuah rumah woning adalah tempat kediaman orang atau dimana orang bertempat tinggal lebih tepat setiap tempat yang dibuat oleh sedemikian rupa untuk kediaman seseorang disamping rumah juga gerbong kereta api perahu kereta cepat dibuat tempat kediaman seseorang hingga setiap bangunan yang dibuat sedemikian rupa untuk tempat kediaman termasuk dalam pengertian rumah",
+      "line": 348,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 403,
+      "id": "p348"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan pekarangan tertutup adalah sebidang tanah yang mempunyai tanda tanda batas yang nyata tanda tanda mana menunjukkan bahwa tanah dapat dibedakan dari bidang bidang tanah sekelilingnya tertutup tidak selalu dikelilingi dengan tembok atau pagar sebagi tanda batas tanda tanda bakas dapat juga terdiri atas saluran air tumpukan batu batuan tumbuh tumbuhan pagar bambu sebagai unsur juga ditetapkan bahwa didalam perkarangan tertutup itu harus berdiri suatu tempat kediaman orang sehingga orang tidak dapat masuk sama sekali disini pencuri itu harus betul betul masuk kedalam rumah dsb dan melakukan pencurian disitu apabila ia berdiri diluar dan mengait pakaian melalui jendela dengan tongkat atau mengulurkan tangannya saja ke dalam rumah untuk mengambil barang itu tidak masuk disini r soesilo 1988",
+      "line": 349,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 832,
+      "id": "p349"
+    },
+    {
+      "text": "251 menimbang bahwa berdasarkan keterangan para saksi dan keterangan para terdakwa di depan persidangan bila dihubungkan dengan barang bukti yang satu sama lainnya saling bersesuaian diperoleh fakta hukum bahwa rice mill tersebut memang tidak dihuni siang malam oleh pemiliknya namun apabila siang dipergunakan sebagai kantor dan gudang sedangkan kalau malam hari juga dijaga oleh penjaga malam serta sekelilingnya dibatasi dengan tembok keliling sehingga rice mill dikategorikan sebagai pekarangan tertutup",
+      "line": 350,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 507,
+      "id": "p350"
+    },
+    {
+      "text": "menimbang bahwa menurut pengakuan para terdakwa di dalam melakukan aksinya dilakukan pada pukul 01 30 wib sehingga majelis hakim berkeyakinan unsur yang dilakukan diwaktu malam pekarangan tertutup yang ada rumahnya telah dapat dibuktikan secara sah dan meyakinkan",
+      "line": 351,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 263,
+      "id": "p351"
+    },
+    {
+      "text": "unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 352,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "p352"
+    },
+    {
+      "text": "menimbang bahwa pengertian dua orang atau lebih dengan bersekutu adalah dilakukan oleh 2 dua orang atau lebih secara bersama sama baik secara kerjasama secara fisik atau psikis",
+      "line": 353,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 176,
+      "id": "p353"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi dan keterangan para terdakwa di depan persidangan bila dihubungkan dengan barang bukti yang satu sama lainnya saling bersesuaian diperoleh fakta hukum bahwa para pelakunya adalah terdakwa i agus rahyono terdakwa ii kato terdakwa iii tarso dan terdakwa iv muhammad rizal yang masing masing terdakwa mempunyai tugas dan peran sehingga terjalin kerjasama oleh karena itu majelis hakim berkeyakinan unsur dilakukan oleh dua orang atau lebih dengan bersekutu telah dapat dibuktikan secara sah dan meyakinkan",
+      "line": 354,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 552,
+      "id": "p354"
+    },
+    {
+      "text": "unsur yang untuk masuk ke tempat melakukan kejahatan dengan merusak atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 355,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 160,
+      "id": "p355"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan merusak adalah menimbulkan kerusakan kerusakan pada benda yang menimbulkan perubahan didalam suatu benda dan pada bentuk semula missal seperti merusak kunci pintu",
+      "line": 356,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "p356"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan memanjat berdasarkan pasal 99 kuhp yaitu memasuki rumah melalui pintu masuk tetapi melalui lubang yang terdapat pada dinding rumah yang kebetulan rusak atau kebetulan sdang diperbaiki lubang mana tidak diperkenankan memasuki rumah atau jendela tanpa daun jendela memasuki rumah dengan membuat galian lubang didalam tanah menggangsir memasuki rumah dengan melalui saluran air parit yang dapat mengelilingi rumah itu sebagai penutup",
+      "line": 357,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 467,
+      "id": "p357"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan memakai anak kunci palsu berdasarkan pasal 100 kuhp yaitu segala benda atau alat yang dipergunakan untuk membuka kunci seperti sepotong kawat paku besi anak kunci yang sama dengan anak kunci yang aslinya tetapi bukan anak kunci yang dipergunakan untuk membuka kunci oleh pemiliknya",
+      "line": 358,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 318,
+      "id": "p358"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan perintah palsu adalah perintah untuk memasuki rumah atau tanah pekarangan orang lain yang isinya tidak benar",
+      "line": 359,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 145,
+      "id": "p359"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan pakaian jabatan palsu adalah pakaian jabatan seragam yang digunakan atau dipakai orang tidak berhak memakainya",
+      "line": 360,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 147,
+      "id": "p360"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi dan keterangan para terdakwa di depan persidangan bila dihubungkan dengan barang bukti yang satu sama lainnya saling bersesuaian diperoleh fakta hukum bahwa perbuatan para terdakwa mengambil 8 delapan karung kapulaga total berat 200 kg 8 delapan karung biji kopi total berat 500 kg 2 dua karung biji coklat total berat 160 kg 1 satu karung mrica butir berat 60 kg uang tunai sebesar rp 1 300 000 satu juta tiga ratus ribu rupiah 1 satu unit mesin water poom mesin cuci mobil steam merek honda warna merah dengan cara awalnya para terdakwa berkeliling mencari tembok yang lebih rendah setelah itu terdakwa agus rahyono dan terdakwa kato merusak bagian atas tembok yang ditanam dengan pecahan beling dengan menggunakan batu dan linggis sepanjang kurang lebih 2 meter selanjutnya terdakwa agus rahyono terdakwa kato dan terdakwa tarso masuk kedalam komplek rice mill dengan cara melompati pagar tersebut sedangkan muhamad rizal bertugas mengawasi situasi apabila situasi tidak aman maka akan memberi kode dengan cara melempar pintu gerbang rice mill dengan menggunakan batu setelah berhasil masuk kedalam area rice mill terdakwa agus rahyono terdakwa kato dan terdakwa tarso berjalan menuju ke gudang dan terdakwa kato berusaha merusak gembok yang terbuat dari besi warna silver yang digunakan untuk mengunci pintu gudang dengan menggunakan linggis kecil yang sudah dibawa namun tidak berhasil kemudian terdakwa tarso merusak gembok kunci pintu gudang dengan menggunakan gunting pemotong baja dan setelah pintu dibuka oleh terdakwa tarso selanjutnya terdakwa agus rahyono terdakwa kato dan terdakwa tarso masuk kedalam gudang dan terdakwa kato mencongkel laci meja kerja yang ada didalam gudang namun terdakwa agus tidak tahu apa yang diambil oleh terdakwa kato didalam laci tersebut kemudian terdakwa agus rahyono terdakwa kato dan terdakwa tarso mengeluarkan tumpukan karung yang berisi barang barang hasil curian dan mengumpulkannya dibelakang tembok gerbang yang sudah dibuangi pecahan kaca yang tertanam dibagian atas tembok tersebut kemudian muhamad rizal masuk kedalam gudang rice mill untuk membantu mengumpulkan barang hasil curian tersebut selanjutnya terdakwa kato dan terdakwa agus meloncat keluar tembok dan bertugas menerima barang hasil curian yang diangkat oleh terdakwa tarso dan muhamad rizal agar dikumpulkan diluar pagar setelah barang hasil curian sudah terkumpul diluar rice mill kemudian muhamad rizal dan terdakwa tarso meloncat keluar rice mill dan terdakwa tarso mengambil mobil pick up yang diparkir dipertigaan kuburan selanjutnya para terdakwa pergi dengan membawa barang hasil curian tersebut",
+      "line": 361,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 2669,
+      "id": "p361"
+    },
+    {
+      "text": "menimbang bahwa dengan terungkapnya fakta fakta tersebut di atas majelis hakim berkeyakinan unsur masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak diatas telah dapat dibuktikan secara sah dan meyakinkan",
+      "line": 362,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 256,
+      "id": "p362"
+    }
+  ],
+  "context": [],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-3, ke-4, dan ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 304,
+        "start_column": 0,
+        "end_line": 362,
+        "end_column": 256
+      },
+      "passage_ids": [
+        "p304",
+        "p305",
+        "p306",
+        "p307",
+        "p308",
+        "p309",
+        "p310",
+        "p311",
+        "p312",
+        "p313",
+        "p314",
+        "p315",
+        "p316",
+        "p317",
+        "p318",
+        "p319",
+        "p320",
+        "p321",
+        "p322",
+        "p323",
+        "p324",
+        "p325",
+        "p326",
+        "p327",
+        "p328",
+        "p329",
+        "p330",
+        "p331",
+        "p332",
+        "p333",
+        "p334",
+        "p335",
+        "p336",
+        "p337",
+        "p338",
+        "p339",
+        "p340",
+        "p341",
+        "p342",
+        "p343",
+        "p344",
+        "p345",
+        "p346",
+        "p347",
+        "p348",
+        "p349",
+        "p350",
+        "p351",
+        "p352",
+        "p353",
+        "p354",
+        "p355",
+        "p356",
+        "p357",
+        "p358",
+        "p359",
+        "p360",
+        "p361",
+        "p362"
+      ],
+      "context_ids": [],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "unsur barang siapa",
+          "source_span": {
+            "start_line": 314,
+            "start_column": 0,
+            "end_line": 318,
+            "end_column": 399
+          },
+          "passage_ids": [
+            "p314",
+            "p315",
+            "p316",
+            "p317",
+            "p318"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "unsur mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 319,
+            "start_column": 0,
+            "end_line": 330,
+            "end_column": 461
+          },
+          "passage_ids": [
+            "p319",
+            "p320",
+            "p321",
+            "p322",
+            "p323",
+            "p324",
+            "p325",
+            "p326",
+            "p327",
+            "p328",
+            "p329",
+            "p330"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "unsur yang seluruhnya atau sebagian adalah kepunyaan orang lain",
+          "source_span": {
+            "start_line": 331,
+            "start_column": 0,
+            "end_line": 341,
+            "end_column": 211
+          },
+          "passage_ids": [
+            "p331",
+            "p332",
+            "p333",
+            "p334",
+            "p335",
+            "p336",
+            "p337",
+            "p338",
+            "p339",
+            "p340",
+            "p341"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 342,
+            "start_column": 0,
+            "end_line": 345,
+            "end_column": 203
+          },
+          "passage_ids": [
+            "p342",
+            "p343",
+            "p344",
+            "p345"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "unsur yang dilakukan diwaktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya",
+          "source_span": {
+            "start_line": 346,
+            "start_column": 0,
+            "end_line": 351,
+            "end_column": 263
+          },
+          "passage_ids": [
+            "p346",
+            "p347",
+            "p348",
+            "p349",
+            "p350",
+            "p351"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 352,
+            "start_column": 0,
+            "end_line": 354,
+            "end_column": 552
+          },
+          "passage_ids": [
+            "p352",
+            "p353",
+            "p354"
+          ]
+        },
+        {
+          "id": "a1_u7",
+          "heading": "unsur yang untuk masuk ke tempat melakukan kejahatan dengan merusak atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 355,
+            "start_column": 0,
+            "end_line": 362,
+            "end_column": 256
+          },
+          "passage_ids": [
+            "p355",
+            "p356",
+            "p357",
+            "p358",
+            "p359",
+            "p360",
+            "p361",
+            "p362"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 304,
+    "end_line": 362,
+    "source_span": {
+      "start_line": 304,
+      "start_column": 0,
+      "end_line": 362,
+      "end_column": 256
+    },
+    "notes": [
+      "Sumber mengulang yang pada unsur ke-5 (baris 311); dipertahankan.",
+      "Baris 350 diawali 251 sebelum uraian pertimbangan; dipertahankan."
+    ]
+  }
+}

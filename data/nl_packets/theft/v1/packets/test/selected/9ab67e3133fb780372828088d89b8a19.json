@@ -1,0 +1,474 @@
+{
+  "packet_id": "9ab67e3133fb780372828088d89b8a19",
+  "case_id": "9ab67e3133fb780372828088d89b8a19",
+  "case_label": "9ab67e3133fb780372828088d89b8a19.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/9ab67e3133fb780372828088d89b8a19.xml",
+    "sha256": "1ad8f7f8cb94ac6454d946763fc2f89b3c265914dc19f9075aa08255ce8d9f73",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 125,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p125"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan pengertian barang siapa ialah orang atau subyek hukum yang diajukan kepersidangan karena didakwa telah melakukan perbuatan yang dapat dipidana dan orang tersebut mampu mempertanggung jawabkan perbuatannya menurut hukum pidana",
+      "line": 126,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 262,
+      "id": "p126"
+    },
+    {
+      "text": "menimbang bahwa yang diajukan oleh jaksa penuntut umum sebagai terdakwa adalah sunardi bin mastarja alm yang identitasnya tersebut diatas dalam perkara ini dan menurut pengamatan majelis hakim di persidangan terdakwa adalah orang yang mampu mempertanggung jawabkan perbuatannya menurut hukum pidana",
+      "line": 127,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 298,
+      "id": "p127"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ke 1 satu yaitu unsur barang siapa telah terpenuhi",
+      "line": 128,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 88,
+      "id": "p128"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang sesuatu",
+      "line": 129,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 35,
+      "id": "p129"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah mengambil untuk dikuasai sesuatu barang yang pada waktu diambil barang tersebut belum ada dalam kekuasaannya atau dengan kata lain membawa barang tersebut di bawah kekuasaannya yang nyata sehingga berada di luar pemiliknya sedangkan yang dimaksud dengan barang adalah segala sesuatu yang berwujud atau benda yang ekonomis",
+      "line": 130,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 375,
+      "id": "p130"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap dipersidangan bahwa kejadiannya pada hari rabu tanggal 31 agustus 2011 sekitar pukul 07 00 wib bertempat di rumah saksi maryono bin murta alm di desa plumbungan rt 04 rw 01 kecamatan tentang kabupaten banjarnegara terdakwa telah mengambil barang sesuatu berupa uang sebesar rp 52 000 000 lima puluh dua juta rupiah yang diletakkan didalam almari kamar maryono tepatnya uang tersebut dibungkus tas plastik warna hitam dibawah tumpukan baju setelah mengambil uang tersebut terdakwa kemudian keluar lewat jalan semula melalui pintu samping dan melewati kebun belakang rumah sedangkan gembok dibuang oleh terdakwa di kebun setelah sampai dirumah terdakwa sunardi bin mastarja alm menghitung uang hasil yang telah diambilnya tersebut",
+      "line": 131,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 777,
+      "id": "p131"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian barang berupa uang tersebut telah berpindah tempat dari yang semula berada didalam almari pakaian kamar maryono telah berpindah ke rumah terdakwa",
+      "line": 132,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 177,
+      "id": "p132"
+    },
+    {
+      "text": "menimbang bahwa barang yang diambil terdakwa berupa uang tersebut jumlahnya sebesar rp 52 000 000 lima puluh dua juta",
+      "line": 133,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 117,
+      "id": "p133"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ke 2 dua ini telah terpenuhi",
+      "line": 134,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 66,
+      "id": "p134_1"
+    },
+    {
+      "text": "ad 3 yang seluruhnya atau sebagian milik orang lain",
+      "line": 134,
+      "section": "pertimbangan_hukum",
+      "column_start": 67,
+      "column_end": 118,
+      "id": "p134_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta dipersidangan terdakwa telah mengambil barang berupa uang sebesar rp 52 000 000 lima puluh dua juta rupiah dimana uang tersebut seluruhnya adalah milik pasangan suami istri yang bernama saksi maryono",
+      "line": 135,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 233,
+      "id": "p135"
+    },
+    {
+      "text": "ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 136,
+      "section": "pertimbangan_hukum",
+      "column_start": 70,
+      "column_end": 130,
+      "id": "p136"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan maksud adalah adanya niat dari pelaku dan niat tersebut adanya dalam sikap batin si pelaku yang tercermin dalam perbuatan yang dilakukannya sedangkan yang dimaksud dengan memiliki secara melawan hak adalah setiap perbuatan penguasaan atas suatu barang seakan akan pemiliknya padahal ia bukan pemiliknya dan dengan dilakukan tanpa dikehendak atas seizin sepengetahuan pemiliknya",
+      "line": 137,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 414,
+      "id": "p137"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi maupun keterangan terdakwa dihubungkan dengan barang barang bukti yang diperlihatkan dipersidangan maka telah didapat fakta fakta hukum sebagai berikut",
+      "line": 138,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 202,
+      "id": "p138"
+    },
+    {
+      "text": "bahwa berawal dari terdakwa sunardi bin mastarja alm teringat bahwa saksi korban maryono bin murta alm habis menjual tanah dan terdakwa sunardi bin mastarja alm timbul niat untuk mengambiluang saksi maryono bin murta alm kemudian terdakwa mempersiapkan alat berupa tang atau catut",
+      "line": 139,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 280,
+      "id": "p139"
+    },
+    {
+      "text": "bahwa pada saat saksi maryono bin murta alm dan keluarga melaksanakan ibadah sholat idul fitri di lapangan desa plumbungan kemudian terdakwa sunardi bin mastarja alm melaksanakan niatnya pergi sendirian ke rumah saksi maryono bin murta alm",
+      "line": 140,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 239,
+      "id": "p140"
+    },
+    {
+      "text": "bahwa sesampainya dirumah saksi maryono bin murta alm terdakwa sunardi bin mastarja alm menuju ke pintu samping dan pintu di gembok oleh terdakwa sunardi bin mastarja alm kemudian gembok di catut atau di congkel dan ditarik hingga terlepas yang selanjutnya terdakwa sunardi bin mastarja alm masuk kedalam rumah menuju ke dalam kamar saksi maryono bin murta alm yang tidak terkunci",
+      "line": 141,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 380,
+      "id": "p141"
+    },
+    {
+      "text": "bahwa setelah berada didalam kamar terdakwa sunardi bin mastarja alm mencongkel pintu almari dan terbuka selanjutnya terdakwa mencari barang yang berharga dan mendapatkan uang yang dibungkus tas plastik warna hitam dibawah tumpukan baju setelah mengambil uang tersebut terdakwa kemudian keluar lewat jalan semula melalui pintu samping dan melewati kebun belakang rumah sedangkan gembok dibuang oleh terdakwa di kebun",
+      "line": 142,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 416,
+      "id": "p142"
+    },
+    {
+      "text": "bahwa setelah sampai dirumah terdakwa sunardi bin mastarja alm menghitung uang sebanyak rp 52 000 000 lima puluh dua juta rupiah yang terdiri dari pecahan rp 50 000 lima puluh ribu rupiah oleh motor yamaha vega zr seharga rp 10 000 000 sepuluh juta rupiah kambing 30 tiga puluh ekor seharga rp 25 000 000 dua puluh lima juta rupiah",
+      "line": 143,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 331,
+      "id": "p143"
+    },
+    {
+      "text": "bahwa setelah berhasil mengambil uang tersebut selanjutnya terdakwa pergi ke karangkobar membeli sepeda motor yamaha vega zr seharga rp 10 000 000 sepuluh juta rupiah dari seorang laki laki yang tidak terdakwa kenal dan terdakwa juga membeli kambing sebanyak 30 tiga puluh ekor seharga rp 25 000 000 dua puluh lima juta rupiah di batur dari seorang laki laki yang juga tidak terdakwa kenal sedang sisa uang sebesar rp 5 000 000 lima juta rupiah digunakan untuk membeli perlengkapan pembuatan kandang kambing dan yang selebihnya oleh terdakwa uangnya digunakan untuk bekal pergi ke jakarta dan foya foya untuk makan selama di jakarta serta untuk bermain perempuan sehingga sekarang uangnya sudah habis",
+      "line": 144,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 700,
+      "id": "p144"
+    },
+    {
+      "text": "bahwa sepeda motor dan kambingnya sudah terdakwa jual dan uangnya sudah habis sekarang hanya tinggal kandang kambingnya saja",
+      "line": 145,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 124,
+      "id": "p145"
+    },
+    {
+      "text": "bahwa tindakan terdakwa mengambil uang milik saksi maryono dan menggunakan seolah olah uang itu adalah miliknya sendiri dilakukan tanpa seizin sepengetahuan pemiliknya",
+      "line": 146,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 167,
+      "id": "p146"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ke 4 ke empat ini telah terpenuhi",
+      "line": 147,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 71,
+      "id": "p147_1"
+    },
+    {
+      "text": "ad 5 yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakaianak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 147,
+      "section": "pertimbangan_hukum",
+      "column_start": 72,
+      "column_end": 292,
+      "id": "p147_2"
+    },
+    {
+      "text": "menimbang bahwa unsur merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu hal ini menunjukkan sifat alternatif dari perbuatan tersebut dengan terpenuhinya salah satu unsur tersebut maka terpenuhi pula perbuatan yang dimaksud",
+      "line": 148,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 282,
+      "id": "p148"
+    },
+    {
+      "text": "menimbang bahwa fakta yang terungkap dipersidangan terdakwa didalam mengambil uang sebesar rp 52 000 000 lima puluh juta rupiah dilakukan dengan cara terdakwa sunardi bin mastarja alm menuju ke pintu samping rumah saksi maryono akan tetapi pintu di gembok oleh terdakwa sunardi bin mastarja alm kemudian gembok di catut atau di congkel dan ditarik hingga terlepas yang selanjutnya terdakwa sunardi bin mastarja alm masuk kedalam rumah menuju ke dalam kamar saksi maryono bin murta alm yang tidak terkunci",
+      "line": 149,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 504,
+      "id": "p149"
+    },
+    {
+      "text": "menimbang bahwa setelah berada didalam kamar terdakwa sunardi bin mastarja alm mencongkel pintu almari dan terbuka selanjutnya terdakwa mencari barang yang berharga dan mendapatkan uang yang dibungkus tas plastik warna hitam dibawah tumpukan baju setelah mengambil uang tersebut terdakwa kemudian keluar lewat jalan semula melalui pintu samping dan melewati kebun belakang rumah sedangkan gembok dibuang oleh terdakwa di kebun",
+      "line": 150,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 426,
+      "id": "p150"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ke 5 lima yaitu yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong dengan",
+      "line": 151,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 184,
+      "id": "p151"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 118,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c118"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal 363 ayat 1 ke 5 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 119,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 175,
+      "id": "c119"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 120,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c120"
+    },
+    {
+      "text": "2 mengambil barang sesuatu",
+      "line": 121,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "c121"
+    },
+    {
+      "text": "4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 122,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c122"
+    },
+    {
+      "text": "5 yang untuk sampai ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan cara merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 123,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 223,
+      "id": "c123"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 124,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c124"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ke 3 ketiga ini telah terpenuhi",
+      "line": 136,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 69,
+      "id": "c136"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 119,
+        "start_column": 0,
+        "end_line": 151,
+        "end_column": 184
+      },
+      "passage_ids": [
+        "p125",
+        "p126",
+        "p127",
+        "p128",
+        "p129",
+        "p130",
+        "p131",
+        "p132",
+        "p133",
+        "p134_1",
+        "p134_2",
+        "p135",
+        "p136",
+        "p137",
+        "p138",
+        "p139",
+        "p140",
+        "p141",
+        "p142",
+        "p143",
+        "p144",
+        "p145",
+        "p146",
+        "p147_1",
+        "p147_2",
+        "p148",
+        "p149",
+        "p150",
+        "p151"
+      ],
+      "context_ids": [
+        "c119",
+        "c120",
+        "c121",
+        "c122",
+        "c123",
+        "c124",
+        "c136"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 125,
+            "start_column": 0,
+            "end_line": 128,
+            "end_column": 88
+          },
+          "passage_ids": [
+            "p125",
+            "p126",
+            "p127",
+            "p128"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil barang sesuatu",
+          "source_span": {
+            "start_line": 129,
+            "start_column": 0,
+            "end_line": 134,
+            "end_column": 66
+          },
+          "passage_ids": [
+            "p129",
+            "p130",
+            "p131",
+            "p132",
+            "p133",
+            "p134_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 yang seluruhnya atau sebagian milik orang lain",
+          "source_span": {
+            "start_line": 134,
+            "start_column": 67,
+            "end_line": 135,
+            "end_column": 233
+          },
+          "passage_ids": [
+            "p134_2",
+            "p135"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 136,
+            "start_column": 70,
+            "end_line": 147,
+            "end_column": 71
+          },
+          "passage_ids": [
+            "p136",
+            "p137",
+            "p138",
+            "p139",
+            "p140",
+            "p141",
+            "p142",
+            "p143",
+            "p144",
+            "p145",
+            "p146",
+            "p147_1"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 147,
+            "start_column": 72,
+            "end_line": 151,
+            "end_column": 184
+          },
+          "passage_ids": [
+            "p147_2",
+            "p148",
+            "p149",
+            "p150",
+            "p151"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 118,
+    "end_line": 151,
+    "source_span": {
+      "start_line": 118,
+      "start_column": 0,
+      "end_line": 151,
+      "end_column": 184
+    },
+    "notes": [
+      "The opening element inventory skips element 3, but the judgment separately discusses and concludes Ad 3 inline after Ad 2; both discussions are retained as distinct elements.",
+      "The Ad 5 discussion ends on source line 151 with the incomplete text \"dengan\"; the following line is the overall charge conclusion and is excluded.",
+      "Source line 143 contains apparent damage in the phrase describing purchase of the motorcycle; source wording is preserved.",
+      "At source line 149, the numeric amount is rp 52 000 000 while the following words say lima puluh juta rupiah; source wording is preserved."
+    ]
+  }
+}

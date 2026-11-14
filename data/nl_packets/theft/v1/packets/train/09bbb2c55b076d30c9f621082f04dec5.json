@@ -1,0 +1,433 @@
+{
+  "packet_id": "09bbb2c55b076d30c9f621082f04dec5",
+  "case_id": "09bbb2c55b076d30c9f621082f04dec5",
+  "case_label": "09bbb2c55b076d30c9f621082f04dec5.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/09bbb2c55b076d30c9f621082f04dec5.xml",
+    "sha256": "968b23699c9c413882ade6cb8b87c34b789ef90155b31b597345a17465447331",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barangsiapa",
+      "line": 228,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 16,
+      "id": "p228"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barangsiapa ialah setiap orang yang mempunyai akal dan jiwa yang sehat sehingga kepadanya dapat dituntut pertanggung jawaban tentang perbuatan yang dilakukannya",
+      "line": 229,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 197,
+      "id": "p229"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara ini seorang terdakwa yaitu anang rohmadi alias adi bin hadi prasojo telah mengakui dan membenarkan semua tentang identitasnya sebagaimana yang tercantum di dalam surat dakwaan",
+      "line": 230,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 205,
+      "id": "p230"
+    },
+    {
+      "text": "menimbang dari pemeriksaan pendahuluan tersebut majelis juga dapat melihat dan menilai bahwa keadaan akal dan jiwa terdakwa tersebut dalam keadaan sehat sehingga pemeriksaan dapat terdakwa jalani hingga selesai dan oleh karena itu unsur barangsiapa dalam pasal ini dinilai sudah dipenuhi",
+      "line": 231,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 287,
+      "id": "p231"
+    },
+    {
+      "text": "ad 2 dengan sengaja mengambil barang yang seluruhnya atau sebagian milik orang lain",
+      "line": 232,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 83,
+      "id": "p232"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan hasil pemeriksaan saksi saksi yang bekerja sebagai karyawan perusahaan kartika acc hp sebagaimana sudah diuraikan di atas saksi saksi menerangkan bahwa perusahaan kartika acc hp telah kehilangan memory card mmc merk v ge n dengan jumlah sekitar 1497 seribu empat ratus sembilan puluh tujuh pcs yang diketahui pada hari senin tanggal 25 januari 2016 di gudang acesoris hp milik perusahaan kartika acc hp jl honggowongso no 117 a kel kawatan kec",
+      "line": 233,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 471,
+      "id": "p233"
+    },
+    {
+      "text": "menimbang bahwa akan tetapi setelah mendengar keterangan saksi saksi dalam perkara ini majelis hakim tidak dapat menemukan suatu fakta yang kuat siapa yang telah mengambil seluruh mmc tersebut dengan alasan bahwa tidak seorang pun saksi yang melihat secara langsung seseorang atau terdakwa telah mengambilnya",
+      "line": 234,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 308,
+      "id": "p234"
+    },
+    {
+      "text": "menimbang bahwa apabila ada saksi saksi yang menerangkan bahwa terdakwa anang rohmadi alias adi bin hadi prasojo adalah orang yang mengambil seluruh mmc tersebut keterangan demikian diberikan mereka sekali lagi bukan karena mengetahui atau melihat secara langsung namun mereka ketahui atas pemeberitahuan dari penyidik setelah melakukan penyidikan untuk menindak lanjuti laporan kehilangan tersebut keterangan saksi saksi demikian menurut hukum dan pertimbangan majelis hakim tidak dapat membuahkan suatu keyakinan pada majelis hakim",
+      "line": 235,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 533,
+      "id": "p235"
+    },
+    {
+      "text": "menimbang bahwa kemudian terdakwa anang rohmadi alias adi bin hadi prasojo telah memberikan keterangan secara bebas di depan persidangan melalui seluruh keterangan terdakwa yang diberikannya dan telah diuraikan dalam putusan ini majelis hakim menilai bahwa orang yang mengambil seluruh mmc milik perusahaan kartika acc hp tersebut adalah benar terdakwa anang rohmadi alias adi bin hadi prasojo",
+      "line": 236,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 393,
+      "id": "p236"
+    },
+    {
+      "text": "menimbang bahwa keyakinan majelis hakim demikian didasarkan pada adanya petunjuk dari fakta dan keadaan yang didapat di persidangan antara lain adanya kunci gudang yang lantai 2 dari ruangan mana seluruh mmc tersebut semula disimpan dan lalu hilang sebagaimana diterangkan beberapa saksi dari karyawan kartika acc hp",
+      "line": 237,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 316,
+      "id": "p237"
+    },
+    {
+      "text": "menimbang bahwa terdakwa anang rohmadi alias adi bin hadi prasojo pada keterangannya juga telah mengakui bahwa dirinya pernah menemukan sebuah kunci lalu terdakwa mencocokkannya dan ternyata kunci pintu yang ditemukannya itu adalah kunci pintu masuk ke lantai 2 tempat penyimpanan seluruh mmc tersebut",
+      "line": 238,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 301,
+      "id": "p238"
+    },
+    {
+      "text": "menimbang bahwa selain dari pada itu saksi saksi lain karyawan kartika acc hp juga telah menerangkan bahwa terdakwa anang rohmadi alias adi bin hadi prasojo sudah lama bekerja sebagai karyawan kartika acc hp yang semula bekerja pada bagian accecoris hp tetapi kemudian pindah sebagai karyawan yang menangani prosuk air minum cheers di lantai 1 yang pemiliknya adalah orang yang sama yaitu lenovo wibowo",
+      "line": 239,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 402,
+      "id": "p239"
+    },
+    {
+      "text": "menimbang bahwa saksi saksi lain karyawan kartika acc hp mereka juga menerangkan dan keterangan tersebut sudah dibenarkan oleh terdakwa sendiri di persidangan bahwa terdakwa selain sebagai karyawan air minum juga kadang menginap di gudang kartika acc hp",
+      "line": 240,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 253,
+      "id": "p240"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan seluruh petunjuk tersebut majelis hakim akhirnya dapat berkeyakinan bahwa orang yang mengambil seluruh mmc milik perusahaan kartika acc hp tersebut adalah terdakwa anang rohmadi alias adi bin hadi prasojo sendiri",
+      "line": 241,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 240,
+      "id": "p241"
+    },
+    {
+      "text": "menimbang bahwa adapaun cara terdakwa anang rohmadi alias adi bin hadi prasojo mengambil seluruh mmc tersebut menurut hemat dan pertimbangan majelis hakim hal itu telah jelas dapat diketahui melalui keterangan yang diberikan terdakwa di depan persidangan sebagaimana sudah diuraikan di atas dan dianggap sudah dimuat secara lengkap dalam bagian pertimbangan ini",
+      "line": 242,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 361,
+      "id": "p242"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian pertimbangan unsur kedua ini majelis hakim menilai bahwa unsur kedua sudah dapat terbukti secara sah dan meyakinkan",
+      "line": 243,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 150,
+      "id": "p243"
+    },
+    {
+      "text": "ad 3 dengan maksud untuk memiliki barang itu secara melawan hukum",
+      "line": 244,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "p244"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan terdakwa anang rohmadi alias adi bin hadi prasojo seluruh mmc tersebut telah dijual terdakwakepada seseorang bernama fendy belum tertangkap sesaat setelah terdakwa berhasil mengambil seluruh barang tersebut secara bertahap",
+      "line": 245,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 261,
+      "id": "p245"
+    },
+    {
+      "text": "menimbang bahwa hasil penjualan seluruh mmc diakui terdakwa adalah sebanyak 330 mmc adalah senilai rp 5 000 000 lima juta rupiah dimana sebagian uang hasil penjualan itu telah dinikmati terdakwa sendiri antara lain untuk akikah anak terdakwa dan sisanya masih ada sebanyak rp 2 000 000 dua juta rupiah lagi yang kini dijadikan penuntut umum sebagai salah satu barang bukti dalam perkara ini dan telah dibenarkan oleh terdakwa",
+      "line": 246,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 425,
+      "id": "p246"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta dan kenyataan tersebut majelis hakim menilai dan berkeyakinan bahwa unsur ketiga inipun sudah dapat dipenuhi secara sah dan meyakinkan",
+      "line": 247,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 168,
+      "id": "p247"
+    },
+    {
+      "text": "ad 4 pada waktu malam dalam sebuah rumah atau di pekarangan tertutup yang ada rumahnya",
+      "line": 248,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "p248"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi maupun keterangan terdakwa sendiri yang terlihat saling bersesuaian satu sama lainnya majelis hakim menemukan fakta bahwa terdakwa anang rohmadi alias adi bin hadi prasojo mengambil seluruh mmc milik kartika acc hp secara bertahap itu dilakukannya pada saat malam hari dan selain itu penerangan seluruh lampu di gudang kartika tersebut sedang padam aliran listriknya",
+      "line": 249,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 417,
+      "id": "p249"
+    },
+    {
+      "text": "menimbang bahwa didasarkan pada fakta demikian maka unsur kelima inipun dinilai sudah dapat terpenuhi secara sah dan meyakinkan",
+      "line": 250,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "p250"
+    },
+    {
+      "text": "ad 6 dilakukan oleh orang yang ada di situ tanpa diketahui atau tanpa dikehendaki oleh yang berhak",
+      "line": 251,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 98,
+      "id": "p251"
+    },
+    {
+      "text": "menimbang bahwa terkait dengan pertimbangan majelis hakim pada unsur kedua sebelumnya di atas yang selanjutnya dianggap telah diulangi dalam bagian pertimbangan unsur keenam ini serta memperhatikan seluruh keterangan saksi saksi dan terdakwa sendiri majelis hakim menilai bahwa unsur inipun sudah dapat terpenuhi adapun perbuatan terdakwa anang rohmadi alias adi bin hadi prasojo yang mengambil seluruh mmc milik kartika acc hp dalam hal ini adalah milik lenovo wibowo dilakukan oleh terdakwa sudah tentu tidak seijin atau tidak dikehendaki pemiliknya pertimbangan demikian didasarkan pada sikap perusahaan atau pemiliknya yang melaporkan kejadian kehilangan seluruh mmc tersebut ke kepolisian dengan laporan polisi nomor lp b 61 i 2016 jateng resta ska",
+      "line": 252,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 753,
+      "id": "p252"
+    },
+    {
+      "text": "menimbang bahwa dengan fakta dan keadaan demikian maka unsur keenam ini juga dinilai sudah dapat terbukti secara sah dan meyakinkan",
+      "line": 253,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "p253"
+    }
+  ],
+  "context": [
+    {
+      "text": "pertimbangan hukumm enimbang bahwa penuntut umum telah mengajukan terdakwa anang rohmadi alias adi bin hadi prasojo ke depan persidangan untuk diperiksa dan diadili berdasarkan dakwaan tunggal yaitu melanggar pasal 363 ayat 1 ke 3 kuhp",
+      "line": 221,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 235,
+      "id": "c221"
+    },
+    {
+      "text": "menimbang bahwa apakah perbuatan terdakwa anang rohmadi alias adi bin hadi prasojo dapat terbukti secara sah dan meyakinkan melakukan tindak pidana sebagaimana dimaksud dalam surat dakwaan penuntut umum maka majelis hakim akan memberikan pertimbangan dari setiap unsur dari pasal dakwaan penuntut umum sesuai dengan segala fakta maupun keadaan yang didapat dari hasil pemeriksaan saksi saksi keterangan terdakwa serta memperhatikan seluruh barang bukti yang diajukan dalam perkara ini",
+      "line": 222,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 484,
+      "id": "c222"
+    },
+    {
+      "text": "menimbang bahwa unsur unsur dari pasal 363 ayat 1 ke 3 kuhp adalah sebagai berikut",
+      "line": 223,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "c223"
+    },
+    {
+      "text": "1 barangsiapa 2 dengan sengaja mengambil barang yang seluruhnya atau sebagian milik orang lain",
+      "line": 224,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 94,
+      "id": "c224"
+    },
+    {
+      "text": "3 dengan maksud untuk memiliki barang itu secara melawan hukum",
+      "line": 225,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 62,
+      "id": "c225"
+    },
+    {
+      "text": "4 pada waktu malam dalam sebuah rumah atau di pekarangan tertutup yang ada rumahnya",
+      "line": 226,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 83,
+      "id": "c226"
+    },
+    {
+      "text": "5 dilakukan oleh orang yang ada di situ tanpa diketahui atau tanpa dikehendaki oleh yang berhak",
+      "line": 227,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "c227"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 363 ayat 1 ke 3 kuhp"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 221,
+        "start_column": 0,
+        "end_line": 253,
+        "end_column": 131
+      },
+      "passage_ids": [
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238",
+        "p239",
+        "p240",
+        "p241",
+        "p242",
+        "p243",
+        "p244",
+        "p245",
+        "p246",
+        "p247",
+        "p248",
+        "p249",
+        "p250",
+        "p251",
+        "p252",
+        "p253"
+      ],
+      "context_ids": [
+        "c221",
+        "c222",
+        "c223",
+        "c224",
+        "c225",
+        "c226",
+        "c227"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barangsiapa",
+          "source_span": {
+            "start_line": 228,
+            "start_column": 0,
+            "end_line": 231,
+            "end_column": 287
+          },
+          "passage_ids": [
+            "p228",
+            "p229",
+            "p230",
+            "p231"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 dengan sengaja mengambil barang yang seluruhnya atau sebagian milik orang lain",
+          "source_span": {
+            "start_line": 232,
+            "start_column": 0,
+            "end_line": 243,
+            "end_column": 150
+          },
+          "passage_ids": [
+            "p232",
+            "p233",
+            "p234",
+            "p235",
+            "p236",
+            "p237",
+            "p238",
+            "p239",
+            "p240",
+            "p241",
+            "p242",
+            "p243"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 dengan maksud untuk memiliki barang itu secara melawan hukum",
+          "source_span": {
+            "start_line": 244,
+            "start_column": 0,
+            "end_line": 247,
+            "end_column": 168
+          },
+          "passage_ids": [
+            "p244",
+            "p245",
+            "p246",
+            "p247"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 pada waktu malam dalam sebuah rumah atau di pekarangan tertutup yang ada rumahnya",
+          "source_span": {
+            "start_line": 248,
+            "start_column": 0,
+            "end_line": 250,
+            "end_column": 127
+          },
+          "passage_ids": [
+            "p248",
+            "p249",
+            "p250"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 6 dilakukan oleh orang yang ada di situ tanpa diketahui atau tanpa dikehendaki oleh yang berhak",
+          "source_span": {
+            "start_line": 251,
+            "start_column": 0,
+            "end_line": 253,
+            "end_column": 131
+          },
+          "passage_ids": [
+            "p251",
+            "p252",
+            "p253"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 221,
+    "end_line": 253,
+    "source_span": {
+      "start_line": 221,
+      "start_column": 0,
+      "end_line": 253,
+      "end_column": 131
+    },
+    "notes": [
+      "Source inventory lists five elements, but the final heading is Ad 6; the preceding Ad 4 discussion concludes by referring to unsur kelima. Preserved as written."
+    ]
+  }
+}

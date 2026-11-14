@@ -1,0 +1,841 @@
+{
+  "packet_id": "cc2362896143a0a1a215993eb411ef1f",
+  "case_id": "cc2362896143a0a1a215993eb411ef1f",
+  "case_label": "cc2362896143a0a1a215993eb411ef1f.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/cc2362896143a0a1a215993eb411ef1f.xml",
+    "sha256": "9bac70055a7962cb7237ad336735aebc263c8976a42c78c186d85a53c6d1ff75",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 158,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p158"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barangsiapa orang adalah orang manusia atau badan hukum yang menjadi subyek hukum atau pelaku dari tindak pidana yang didakwakan oleh penuntut umum untuk dibuktikan kebenarannya agar tidak terjadi salah orang atau error in persona",
+      "line": 159,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 267,
+      "id": "p159"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara ini telah diajukan para terdakwa yaitu terdakwa i yusuf eka nabela bin pono wardoyo dan terdakwa ii azis arofah bin maimin wagiman als goplo bin romo sentono yang identitasnya sebagaimana dalam surat dakwaan",
+      "line": 160,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 237,
+      "id": "p160"
+    },
+    {
+      "text": "menimbang bahwa identitas terdakwa i yusuf eka nabela bin pono wardoyo dan terdakwa ii azis arofah bin maimin wagiman als goplo bin romo sentono sebagaimana dalam surat dakwaan telah sesuai dan diakui kebenarannya masing masing oleh para terdakwa tersebut dan telah dibenarkan pula oleh saksi saksi yang memang mengenal para terdakwa sehingga saksi saksi tersebut membenarkan bahwa orang yang diajukan di persidangan dengan identitas sebagaimana tersebut di atas adalah benar terdakwa i yusuf eka nabela bin pono wardoyo dan terdakwa ii azis arofah bin maimin wagiman als goplo bin romo sentono yang didakwa melakukan perbuatan sebagaimana dalam dakwaan penuntut umum nomor reg perkara pdm 53 kejari gk epp 1 10 tertanggal 7 nopember 2017 yang selama pemeriksaan di persidangan dapat menerangkan dengan jelas dan terang segala sesuatu yang berhubungan dengan dakwaan yang diajukan kepadanya dan dapat menjawab dengan baik pertanyaan yang diajukan baik oleh majelis hakim maupun penuntut umum dengan demikian terdakwa i yusuf eka nabela bin pono wardoyo dan terdakwa ii azis arofah bin maimin wagiman als goplo bin romo sentono adalah sebagai subyek hukum orang pribadi yang identitasnya telah sesuai dengan surat dakwaan penuntut umum",
+      "line": 161,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1234,
+      "id": "p161"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan seluruh pertimbangan tersebut di atas majelis hakim berpendapat bahwa unsur barangsiapa telah terpenuhi",
+      "line": 162,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "p162_1"
+    },
+    {
+      "text": "ad 2 mengambil sesuatu barang yang seluruhnya atau sebagian adalah kepunyaan orang lain",
+      "line": 162,
+      "section": "pertimbangan_hukum",
+      "column_start": 132,
+      "column_end": 219,
+      "id": "p162_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah mengambil untuk dikuasainya sesuatu barang dimana barang tersebut sebelumnya tidak ada dalam kekuasaan si pelaku dan pengambilan itu sudah dapat dikatakan selesai apabila barang tersebut sudah berpindah tempat",
+      "line": 163,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 263,
+      "id": "p163"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang adalah benda berwujud yang menurut sifatnya dapat dipindahkan",
+      "line": 164,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 105,
+      "id": "p164"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan bahwa terdakwa i yusuf eka nabela bin pono wardoyo dan terdakwa ii azis arofah bin maimin wagiman als goplo bin romo sentono pada hari sabtu tanggal 19 september 2017 sekitar pukul 05 00 wib dan pada hari senin tanggal 21 september 2017 telah mengambil barang berharaga dari rumah saksi marwati yang beralamat di dusun pandanan rt 002 012 desa sumberejo kecamatan semin kabupaten gunungkidul",
+      "line": 165,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 460,
+      "id": "p165"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan bahwa terdakwa i yusuf eka nabela bin pono wardoyo dan terdakwa ii azis arofah bin maimin wagiman als goplo bin romo sentono telah mengambil barang berupa handphone merk oppo joy _unk_ warna hitam putih double sim card dengan nomer imei 1 866039022090576 dan imei 2 866039022090568 dan terpasang kartu sim exis 083869176847 dan 3 tiga buah play station yaitu 2 dua unit play station 2 dan 1 satu unit play station 3 milik marwati",
+      "line": 166,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 498,
+      "id": "p166"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang tersebut diatas majelis hakim berpendapat bahwa terdakwa i yusuf eka nabela bin pono wardoyo dan terdakwa ii azis arofah bin maimin wagiman als goplo bin romo sentono telah mengambil barang barang milik marwati dari dalam rumahnya dengan dimikian unsur mengambil sesuatu barang yang seluruhnya atau sebagian adalah kepunyaan orang lain telah terpenuhi",
+      "line": 167,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 396,
+      "id": "p167_1"
+    },
+    {
+      "text": "ad 3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 167,
+      "section": "pertimbangan_hukum",
+      "column_start": 397,
+      "column_end": 451,
+      "id": "p167_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan maksud akan dimiliki adalah pengambilan harus dengan sengaja dan bertujuan untuk dikuasai dan dimiliki sedangkan yang dimaksud dengan secara melawan hukum adalah berbuat sesuatu atau tidak berbuat sesuatu yang bertentangan dengan hak orang lain atau bertentangan dengan kewajiban hukum si pelaku atau bertentangan dengan peraturan dan kepatutan atau tata susila dan atau tanpa adanya ijin dari orang yang berhak pemiliknya",
+      "line": 168,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 459,
+      "id": "p168"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan bahwa terdakwa i yusuf eka nabela bin pono wardoyo dan terdakwa ii azis arofah bin maimin wagiman als goplo bin romo sentono tidak mendapatkan ijin dari pemiliknya yaitu marwati untuk mengambil handphone merk oppo joy _unk_ warna hitam putih double sim card dengan nomer imei 1 866039022090576 dan imei 2 dan terpasang kartu sim exis 083869176847 dan 3 tiga buah play station yaitu 2 dua unit play station 2 dan 1 satu unit play station 3",
+      "line": 169,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 507,
+      "id": "p169"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta tersebut diatas majelis hakim berpendapat bahwa terdakwa i yusuf eka nabela bin pono wardoyo dan terdakwa ii azis arofah bin maimin wagiman als goplo bin romo sentono mengambil mengambil handphone merk oppo joy _unk_ warna hitam putih double sim card dengan nomer imei 1 866039022090576 dan imei 2 866039022090568 dan terpasang kartu sim exis 083869176847 dan 3 tiga buah play station yaitu 2 dua unit play station 2 dan 1 satu unit play station 3 secara melawan hukum karena terdakwa tidak mendapatkan ijin dari pemiliknya dengan demikian unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 170,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 645,
+      "id": "p170"
+    },
+    {
+      "text": "ad 4 unsur diwaktu malam dalam sebuah rumah datau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dik kehendak oleh yang berhak",
+      "line": 171,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 186,
+      "id": "p171"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan bahwa terdakwa i yusuf eka nabela bin pono wardoyo dan terdakwa ii azis arofah bin maimin wagiman als goplo bin romo sentono pada hari sabtu tanggal 19 september 2017 sekitar pukul 05 00 wib dan pada hari senin tanggal 21 september 2017 telah mengambil barang ber raga dari rumah saksi marwati yang beralamat di dusun pandanan rt 002 012 desa sumberejo kecamatan semin kabupaten gunungkidul",
+      "line": 172,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 459,
+      "id": "p172"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum tersebut diatas majelis hakim berpendapat bahwa terdakwa i yusuf eka nabela bin pono wardoyo dan terdakwa ii azis arofah bin maimin wagiman als goplo bin romo sentono pada hari sabtu tanggal 19 september 2017 sekitar pukul 05 00 wib dan pada hari senin tanggal 21 september 2017 telah melakukan perbuatan mengambil barang berharga milik marwati dimana pada saat itu matahari belum terbit dan keadan masih gelap dengan demikian unsur diwaktu malam dalam sebuah rumah datau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dik kehendak oleh yang berhak telah terpenuhi",
+      "line": 173,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 664,
+      "id": "p173"
+    },
+    {
+      "text": "ad 5 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 174,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p174"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan cara terdakwa ii dan terdakwa i yusuf eka nabela bin pono wardoyo melakukannya adalah pada hari sabtu tanggal 19 september 2017 sekitar pukul 05 00 wib terdakwa i yusuf eka nabela dan terdakwa ii berangkat dengan mengendarai sepeda motor honda sonic milik terdakwa i yusuf eka nabela kemudian dengan kesepakatan terdakwa i yusuf eka nabela dijemput kembali jika sudah berhasil agar tidak dicurigai orang kemudian terdakwa i yusuf eka nabela langsung masuk halaman rumah dan mendekati jendela yang kondisinya terbuka dan saat melihat di dekat jendela ada hand phone kemudian dengan mudah terdakwa i yusuf eka nabela meraih handphone tersebut dan dibawa pergi bersama terdakwa ii dan pada hari senin tanggal 21 september 2017 sekitar pukul 05",
+      "line": 175,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 809,
+      "id": "p175"
+    },
+    {
+      "text": "00 wib terdakwa i yusuf eka nabela dan terdakwa i pergi ke lokasi kemudian terdakwa i yusuf eka nabela mendekat tempat untuk penyewaan playstation kemudian membuka dengan paksa kuncinya dengan menggunakan tang yang sudah dipersiapkan dari rumah kemudian setelah berhasil membuka kunci tersebut terdakwa i yusuf eka nabela masuk dan mengambil barang berupa 3 tiga buah play station yaitu 2 dua unit play station 2 dan 1 satu unit play station 3 kemudian setelah berhasil dibawa pulang bersama terdakwa ii",
+      "line": 176,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 503,
+      "id": "p176"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum tersebut diatas majelis hakim berpendapat bahwa terdakwa i yusuf eka nabela bin pono wardoyo dan terdakwa ii azis arofah bin maimin wagiman als goplo bin romo sentono telah ber sek setu untuk mengambil barang berharga milik marwati dari dalam rumahnya dengan demikian unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu telah terpenuhi",
+      "line": 177,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 387,
+      "id": "p177"
+    },
+    {
+      "text": "menimbang bahwa oleh karena semua unsur dakwaan kesatu dari pasal 363 ayat 1 ke 3 dan ke 4 kuhp telah terpenuhi seluruhnya maka para terdakwa haruslah dinyatakan telah terbukti secara sah dan meyakinkan melakukan tindak pidana yang kualifikasinya sesuai dengan amar putusan",
+      "line": 178,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 273,
+      "id": "p178"
+    },
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 187,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p187"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barangsiapa orang adalah orang manusia atau badan hukum yang menjadi subyek hukum atau pelaku dari tindak pidana yang didakwakan oleh penuntut umum untuk dibuktikan kebenarannya agar tidak terjadi salah orang atau error in persona",
+      "line": 188,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 267,
+      "id": "p188"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara ini telah diajukan para terdakwa yaitu terdakwa i yusuf eka nabela bin pono wardoyo dan terdakwa ii azis arofah bin maimin wagiman als goplo bin romo sentono yang identitasnya sebagaimana dalam surat dakwaan",
+      "line": 189,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 237,
+      "id": "p189"
+    },
+    {
+      "text": "menimbang bahwa identitas terdakwa i yusuf eka nabela bin pono wardoyo dan terdakwa ii azis arofah bin maimin wagiman als goplo bin romo sentono sebagaimana dalam surat dakwaan telah sesuai dan diakui kebenarannya masing masing oleh para terdakwa tersebut dan telah dibenarkan pula oleh saksi saksi yang memang mengenal para terdakwa sehingga saksi saksi tersebut membenarkan bahwa orang yang diajukan di persidangan dengan identitas sebagaimana tersebut di atas adalah benar terdakwa i yusuf eka nabela bin pono wardoyo dan terdakwa ii azis arofah bin maimin wagiman als goplo bin romo sentono yang didakwa melakukan perbuatan sebagaimana dalam dakwaan penuntut umum nomor reg perkara pdm 53 kejari gk epp 1 10 tertanggal 7 nopember 2017 yang selama pemeriksaan di persidangan dapat menerangkan dengan jelas dan terang segala sesuatu yang berhubungan dengan dakwaan yang diajukan kepadanya dan dapat menjawab dengan baik pertanyaan yang diajukan baik oleh majelis hakim maupun penuntut umum dengan demikian terdakwa i yusuf eka nabela bin pono wardoyo dan terdakwa ii azis arofah bin maimin wagiman als goplo bin romo sentono adalah sebagai subyek hukum orang pribadi yang identitasnya telah sesuai dengan surat dakwaan penuntut umum",
+      "line": 190,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1234,
+      "id": "p190"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan seluruh pertimbangan tersebut di atas majelis hakim berpendapat bahwa unsur barangsiapa telah terpenuhi",
+      "line": 191,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "p191_1"
+    },
+    {
+      "text": "ad 2 mengambil sesuatu barang yang seluruhnya atau sebagian adalah kepunyaan orang lain",
+      "line": 191,
+      "section": "pertimbangan_hukum",
+      "column_start": 132,
+      "column_end": 219,
+      "id": "p191_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah mengambil untuk dikuasainya sesuatu barang dimana barang tersebut sebelumnya tidak ada dalam kekuasaan si pelaku dan pengambilan itu sudah dapat dikatakan selesai apabila barang tersebut sudah berpindah tempat",
+      "line": 192,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 263,
+      "id": "p192"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang adalah benda berwujud yang menurut sifatnya dapat dipindahkan",
+      "line": 193,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 105,
+      "id": "p193"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan bahwa terdakwa i yusuf eka nabela bin pono wardoyo dan terdakwa ii azis arofah bin maimin wagiman als goplo bin romo sentono pada hari sabtu tanggal 19 september 2017 sekitar pukul 05 00 wib dan pada hari senin tanggal 21 september 2017 telah mengambil barang berharaga dari rumah saksi marwati yang beralamat di dusun pandanan rt 002 012 desa sumberejo kecamatan semin kabupaten gunungkidul",
+      "line": 194,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 460,
+      "id": "p194"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan bahwa terdakwa i yusuf eka nabela bin pono wardoyo dan terdakwa ii azis arofah bin maimin wagiman als goplo bin romo sentono telah mengambil barang berupa handphone merk oppo joy _unk_ warna hitam putih double sim card dengan nomer imei 1 866039022090576 dan imei 2 866039022090568 dan terpasang kartu sim exis 083869176847 dan 3 tiga buah play station yaitu 2 dua unit play station 2 dan 1 satu unit play station 3 milik marwati",
+      "line": 195,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 498,
+      "id": "p195"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang tersebut diatas majelis hakim berpendapat bahwa terdakwa i yusuf eka nabela bin pono wardoyo dan terdakwa ii azis arofah bin maimin wagiman als goplo bin romo sentono telah mengambil barang barang milik marwati dari dalam rumahnya dengan dimikian unsur mengambil sesuatu barang yang seluruhnya atau sebagian adalah kepunyaan orang lain telah terpenuhi",
+      "line": 196,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 396,
+      "id": "p196_1"
+    },
+    {
+      "text": "ad 3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 196,
+      "section": "pertimbangan_hukum",
+      "column_start": 397,
+      "column_end": 451,
+      "id": "p196_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan maksud akan dimiliki adalah pengambilan harus dengan sengaja dan bertujuan untuk dikuasai dan dimiliki sedangkan yang dimaksud dengan secara melawan hukum adalah berbuat sesuatu atau tidak berbuat sesuatu yang bertentangan dengan hak orang lain atau bertentangan dengan kewajiban hukum si pelaku ataubertentangan dengan peraturan dan kepatutan atau tata susila dan atau tanpa adanya ijin dari orang yang berhak pemiliknya",
+      "line": 197,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 458,
+      "id": "p197"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan bahwa terdakwa i yusuf eka nabela bin pono wardoyo dan terdakwa ii azis arofah bin maimin wagiman als goplo bin romo sentono tidak mendapatkan ijin dari pemiliknya yaitu marwati untuk mengambil handphone merk oppo joy _unk_ warna hitam putih double sim card dengan nomer imei 1 866039022090576 dan imei 2 866039022090568 dan terpasang kartu sim exis 083869176847 dan 3 tiga buah play station yaitu 2 dua unit play station 2 dan 1 satu unit play station 3",
+      "line": 198,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 523,
+      "id": "p198"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta tersebut diatas majelis hakim berpendapat bahwa terdakwa i yusuf eka nabela bin pono wardoyo dan terdakwa ii azis arofah bin maimin wagiman als goplo bin romo sentono mengambil mengambil handphone merk oppo joy _unk_ warna hitam putih double sim card dengan nomer imei 1 866039022090576 dan imei 2 866039022090568 dan terpasang kartu sim exis 083869176847 dan 3 tiga buah play station yaitu 2 dua unit play station 2 dan 1 satu unit play station 3 secara melawan hukum karena terdakwa tidak mendapatkan ijin dari pemiliknya dengan demikian unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 199,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 645,
+      "id": "p199"
+    },
+    {
+      "text": "ad 4 unsur diwaktu malam dalam sebuah rumah datau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dik kehendak oleh yang berhak",
+      "line": 200,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 186,
+      "id": "p200"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan bahwa terdakwa i yusuf eka nabela bin pono wardoyo dan terdakwa ii azis arofah bin maimin wagiman als goplo bin romo sentono pada hari sabtu tanggal 19 september 2017 sekitar pukul 05 00 wib dan pada hari senin tanggal 21 september 2017 telah mengambil barang ber raga dari rumah saksi marwati yang beralamat di dusun pandanan rt 002 012 desa sumberejo kecamatan semin kabupaten gunungkidul",
+      "line": 201,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 459,
+      "id": "p201"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum tersebut diatas majelis hakim berpendapat bahwa terdakwa i yusuf eka nabela bin pono wardoyo dan terdakwa ii azis arofah bin maimin wagiman als goplo bin romo sentono pada hari sabtu tanggal 19 september 2017 sekitar pukul 05 00 wib dan pada hari senin tanggal 21 september 2017 telah melakukan perbuatan mengambil barang berharga milik marwati dimanapada saat itu matahari belum terbit dan keadan masih gelap dengan demikian unsur diwaktu malam dalam sebuah rumah datau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dik kehendak oleh yang berhak telah terpenuhi",
+      "line": 202,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 663,
+      "id": "p202"
+    },
+    {
+      "text": "ad 5 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 203,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p203"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan cara terdakwa ii dan terdakwa i yusuf eka nabela bin pono wardoyo melakukannya adalah pada hari sabtu tanggal 19 september 2017 sekitar pukul 05 00 wib terdakwa i yusuf eka nabela dan terdakwa ii berangkat dengan mengendarai sepeda motor honda sonic milik terdakwa i yusuf eka nabela kemudian dengan kesepakatan terdakwa i yusuf eka nabela dijemput kembali jika sudah berhasil agar tidak dicurigai orang kemudian terdakwa i yusuf eka nabela langsung masuk halaman rumah dan mendekati jendela yang kondisinya terbuka dan saat melihat di dekat jendela ada hand phone kemudian dengan mudah terdakwa i yusuf eka nabela meraih handphone tersebut dan dibawa pergi bersama terdakwa ii dan pada hari senin tanggal 21 september 2017 sekitar pukul 05",
+      "line": 204,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 809,
+      "id": "p204"
+    },
+    {
+      "text": "00 wib terdakwa i yusuf eka nabela dan terdakwa i pergi ke lokasi kemudian terdakwa i yusuf eka nabela mendekat tempat untuk penyewaan playstation kemudian membuka dengan paksa kuncinya dengan menggunakan tang yang sudah dipersiapkan dari rumah kemudian setelah berhasil membuka kunci tersebut terdakwa i yusuf eka nabela masuk dan mengambil barang berupa 3 tiga buah play station yaitu 2 dua unit play station 2 dan 1 satu unit play station 3 kemudian setelah berhasil dibawa pulang bersama terdakwa ii",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 503,
+      "id": "p205"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum tersebut diatas majelis hakim berpendapat bahwa terdakwa i yusuf eka nabela bin pono wardoyo dan terdakwa ii azis arofah bin maimin wagiman als goplo bin romo sentono telah ber sek setu untuk mengambil barang berharga milik marwati dari dalam rumahnya dengan demikian unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu telah terpenuhi",
+      "line": 206,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 387,
+      "id": "p206"
+    },
+    {
+      "text": "ad 6 unsur yang untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perimtah palsu atau pakaian jabatan palsu",
+      "line": 207,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 226,
+      "id": "p207"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan cara terdakwa ii dan terdakwa i yusuf eka nabela bin pono wardoyo melakukannya adalah pada hari sabtu tanggal 19 september 2017 sekitar pukul 05 00 wib terdakwa i yusuf eka nabela dan terdakwa ii berangkat dengan mengendarai sepeda motor honda sonic milik terdakwa i yusuf eka nabela kemudian dengan kesepakatan terdakwa i yusuf eka nabela dijemput kembali jika sudah berhasil agar tidak dicurigai orang kemudian terdakwa i yusuf eka nabela langsung masuk halaman rumah dan mendekati jendela yang kondisinya terbuka dan saat melihat di dekat jendela ada hand phone kemudian dengan mudah terdakwa i yusuf eka nabela meraih handphone tersebut dan dibawa pergi bersama terdakwa ii dan pada hari senin tanggal 21 september 2017 sekitar pukul 05",
+      "line": 208,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 809,
+      "id": "p208"
+    },
+    {
+      "text": "00 wib terdakwa i yusuf eka nabela dan terdakwa i pergi ke lokasi kemudian terdakwa i yusuf eka nabela mendekat tempat untuk penyewaan playstation kemudian membuka dengan paksa kuncinya dengan menggunakan tang yang sudah dipersiapkan dari rumah kemudian setelah berhasil membuka kunci tersebut terdakwa i yusuf eka nabela masuk dan mengambil barang berupa 3 tiga buah play station yaitu 2 dua unit play station 2 dan 1 satu unit play station 3 kemudian setelah berhasil dibawa pulang bersama terdakwa ii",
+      "line": 209,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 503,
+      "id": "p209"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum tersebut diatas majelis hakim berpendapat bahwa terdakwa i yusuf eka nabela bin pono wardoyo dan terdakwa ii azis arofah bin maimin wagiman als goplo bin romo sentono untuk mengambil barang berharga milik marwati dilakukan dengan cara membuka dengan paksa kuncinya dengan menggunakan tang dengan demikian unsur yang untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perimtah palsu atau pakaian jabatan palsu telah terpenuhi",
+      "line": 210,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 582,
+      "id": "p210"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 149,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c149"
+    },
+    {
+      "text": "menimbang bahwa majelis hakim akan membuktikan dakwaan kumulatif yaitu dakwaan kesatu sebagaimana diatur dan diancam pidana pasal pasal 363 ayat 1 ke 3 dan ke 4 kuhp dan dakwaan kedua sebagaimana diatur dan diancam pidana pasal 363 ayat 1 ke 3 ke 4 dan ke 5 kuhp",
+      "line": 150,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 262,
+      "id": "c150"
+    },
+    {
+      "text": "menimbang bahwa majelis hakim akan membuktikan dakwaan kesatu sebagaimana diatur dan diancam pidana pasal 363 ayat 1 ke 3 dan ke 4 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 151,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 178,
+      "id": "c151"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 152,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c152"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang seluruhnya atau sebagian adalah kepunyaan orang lain",
+      "line": 153,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 84,
+      "id": "c153"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 154,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c154"
+    },
+    {
+      "text": "4 diwaktu malam dalam sebuah rumah datau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dik kehendak oleh yang berhak",
+      "line": 155,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 177,
+      "id": "c155"
+    },
+    {
+      "text": "5 yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 156,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "c156"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 157,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c157"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan dakawan kedua sebagaimana diatur dan diancam pidana pasal 363 ayat 1 ke 3 ke 4 dan ke 5 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 179,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "c179"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 180,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c180"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang seluruhnya atau sebagian adalah kepunyaan orang lain",
+      "line": 181,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 84,
+      "id": "c181"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 182,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c182"
+    },
+    {
+      "text": "4 diwaktu malam dalam sebuah rumah datau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dik kehendak oleh yang berhak",
+      "line": 183,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 177,
+      "id": "c183"
+    },
+    {
+      "text": "5 yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 184,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "c184"
+    },
+    {
+      "text": "6 yang untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjatatau dengan memakai anak kunci palsu perimtah palsu atau pakaian jabatan palsu",
+      "line": 185,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 216,
+      "id": "c185"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 186,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c186"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-3 dan ke-4 KUHP"
+      ],
+      "charge": "dakwaan kesatu",
+      "source_span": {
+        "start_line": 151,
+        "start_column": 0,
+        "end_line": 178,
+        "end_column": 273
+      },
+      "passage_ids": [
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162_1",
+        "p162_2",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167_1",
+        "p167_2",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178"
+      ],
+      "context_ids": [
+        "c151",
+        "c152",
+        "c153",
+        "c154",
+        "c155",
+        "c156",
+        "c157"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 158,
+            "start_column": 0,
+            "end_line": 162,
+            "end_column": 132
+          },
+          "passage_ids": [
+            "p158",
+            "p159",
+            "p160",
+            "p161",
+            "p162_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 mengambil sesuatu barang yang seluruhnya atau sebagian adalah kepunyaan orang lain",
+          "source_span": {
+            "start_line": 162,
+            "start_column": 132,
+            "end_line": 167,
+            "end_column": 397
+          },
+          "passage_ids": [
+            "p162_2",
+            "p163",
+            "p164",
+            "p165",
+            "p166",
+            "p167_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 167,
+            "start_column": 397,
+            "end_line": 170,
+            "end_column": 645
+          },
+          "passage_ids": [
+            "p167_2",
+            "p168",
+            "p169",
+            "p170"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 unsur diwaktu malam dalam sebuah rumah datau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dik kehendak oleh yang berhak",
+          "source_span": {
+            "start_line": 171,
+            "start_column": 0,
+            "end_line": 173,
+            "end_column": 664
+          },
+          "passage_ids": [
+            "p171",
+            "p172",
+            "p173"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "ad 5 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 174,
+            "start_column": 0,
+            "end_line": 177,
+            "end_column": 387
+          },
+          "passage_ids": [
+            "p174",
+            "p175",
+            "p176",
+            "p177"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "articles": [
+        "Pasal 363 ayat (1) ke-3, ke-4, dan ke-5 KUHP"
+      ],
+      "charge": "dakwaan kedua",
+      "source_span": {
+        "start_line": 179,
+        "start_column": 0,
+        "end_line": 210,
+        "end_column": 582
+      },
+      "passage_ids": [
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191_1",
+        "p191_2",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196_1",
+        "p196_2",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204",
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210"
+      ],
+      "context_ids": [
+        "c179",
+        "c180",
+        "c181",
+        "c182",
+        "c183",
+        "c184",
+        "c185",
+        "c186"
+      ],
+      "elements": [
+        {
+          "id": "a2_u1",
+          "heading": "ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 187,
+            "start_column": 0,
+            "end_line": 191,
+            "end_column": 132
+          },
+          "passage_ids": [
+            "p187",
+            "p188",
+            "p189",
+            "p190",
+            "p191_1"
+          ]
+        },
+        {
+          "id": "a2_u2",
+          "heading": "ad 2 mengambil sesuatu barang yang seluruhnya atau sebagian adalah kepunyaan orang lain",
+          "source_span": {
+            "start_line": 191,
+            "start_column": 132,
+            "end_line": 196,
+            "end_column": 397
+          },
+          "passage_ids": [
+            "p191_2",
+            "p192",
+            "p193",
+            "p194",
+            "p195",
+            "p196_1"
+          ]
+        },
+        {
+          "id": "a2_u3",
+          "heading": "ad 3 dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 196,
+            "start_column": 397,
+            "end_line": 199,
+            "end_column": 645
+          },
+          "passage_ids": [
+            "p196_2",
+            "p197",
+            "p198",
+            "p199"
+          ]
+        },
+        {
+          "id": "a2_u4",
+          "heading": "ad 4 unsur diwaktu malam dalam sebuah rumah datau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dik kehendak oleh yang berhak",
+          "source_span": {
+            "start_line": 200,
+            "start_column": 0,
+            "end_line": 202,
+            "end_column": 663
+          },
+          "passage_ids": [
+            "p200",
+            "p201",
+            "p202"
+          ]
+        },
+        {
+          "id": "a2_u5",
+          "heading": "ad 5 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 203,
+            "start_column": 0,
+            "end_line": 206,
+            "end_column": 387
+          },
+          "passage_ids": [
+            "p203",
+            "p204",
+            "p205",
+            "p206"
+          ]
+        },
+        {
+          "id": "a2_u6",
+          "heading": "ad 6 unsur yang untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perimtah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 207,
+            "start_column": 0,
+            "end_line": 210,
+            "end_column": 582
+          },
+          "passage_ids": [
+            "p207",
+            "p208",
+            "p209",
+            "p210"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 149,
+    "end_line": 210,
+    "source_span": {
+      "start_line": 149,
+      "start_column": 0,
+      "end_line": 210,
+      "end_column": 582
+    },
+    "notes": [
+      "Dakwaan kesatu menyebut 19 Agustus 2017, sedangkan fakta hukum dan pertimbangan unsur menyebut 19 September 2017; tanggal sumber dipertahankan."
+    ]
+  }
+}

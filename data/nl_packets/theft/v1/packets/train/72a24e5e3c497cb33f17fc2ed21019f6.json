@@ -1,0 +1,834 @@
+{
+  "packet_id": "72a24e5e3c497cb33f17fc2ed21019f6",
+  "case_id": "72a24e5e3c497cb33f17fc2ed21019f6",
+  "case_label": "72a24e5e3c497cb33f17fc2ed21019f6.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/72a24e5e3c497cb33f17fc2ed21019f6.xml",
+    "sha256": "d1e2b558cfd91c51e828efaf9048e0eaf61b8e3accc36469cc75cec9650288f8",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "tentang sub unsur mengambil sesuatu barang",
+      "line": 198,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 42,
+      "id": "p198"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah memindahkan penguasaan nyata terhadap suatu barang ke dalam penguasaan nyata diri sendiri dari penguasaan orang lain s r sianturi tindak pidana di kitab undang undang hukum pidana berikut uraiannya alumni ahm pthm jakarta 1983 hlm",
+      "line": 199,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 284,
+      "id": "p199"
+    },
+    {
+      "text": "591",
+      "line": 200,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 3,
+      "id": "p200"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang adalah segala sesuatu yang berharga bagi korban harga dalam hal ini tidak selalu bersifat ekonomis wirjono prodjodikoro prof dr tindak tindak pidana tertentu di indonesia pt refika aditama bandung 2003 hlm",
+      "line": 201,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 249,
+      "id": "p201"
+    },
+    {
+      "text": "16 harga disini dilihat dari sudut pandang korban jadi walaupun orang lain menganggap barang tersebut tidak berharga namun apabila menurut korban berharga maka kriteria barang sudah terpenuhi",
+      "line": 202,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "p202"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan dihubungkan dengan keterangan terdakwa kemudian didapat fakta fakta hukum yang terjadi seperti diuraikan diatas dan juga pengamatan majelis hakim selama jalannya persidangan ini maka majelis hakim berkesimpulan terdakwa pada hari jumat tanggal 09 januari 2015 telah mengambil 1 satu unit sepeda motor honda beat warna putih biru no pol l 5878 nx di pinggir pantai camplong kecamatan camplong kabupaten sampang",
+      "line": 203,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 464,
+      "id": "p203"
+    },
+    {
+      "text": "menimbang bahwa dilihat dari jenis dan fungsi barang yang diambil oleh terdakwa yang berupa 1 satu unit sepeda motor honda beat warna putih biru pengetahuan umum bahwa sepeda motor honda beat tersebut merupakan sesuatu barang yang sangat berharga dan memiliki nilai ekonomis yang tinggi dimana menurut keterangan korban ernawati sepeda motor honda beat tersebut dibeli seharga rp 14 200 000 empat belas juta dua ratus ribu rupiah oleh karena itu jelaslah bahwa 1 satu unit sepeda motor tersebut sangatlah berharga bagi korban ernawati dan keluarganya",
+      "line": 204,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 550,
+      "id": "p204"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan pertimbangan tersebut di atas maka 1 satu unit sepeda motor honda beat warna biru putih no pol l 5878 nx tersebut telah memenuhi kriteria barang",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 185,
+      "id": "p205"
+    },
+    {
+      "text": "menimbang bahwa setelah terdakwa mengambil 1 satu unit sepeda motor honda beat warna biru putih no pol l 5878 nx tersebut lalu terdakwa membawa 1 satu unit sepeda motor honda beat warna biru putih no pol l 5878 nx tersebut ke rumah terdakwa di dusun cangkring desa banjar talela kecamatan camplong kabupaten sampang",
+      "line": 206,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 315,
+      "id": "p206"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa yang mengambil dan membawa 1 satu unit sepeda motor honda beat warna biru putih no pol l 5878 nx tersebut telah nyata nyata memindahkan penguasaan barang dalam hal ini 1 satu unit sepeda motor honda beat warna biru putih no pol l 5878 nx dari penguasaan korban ernawati pada penguasaan terdakwa sendiri sehingga perbuatan terdakwa tersebut telah memenuhi kriteria definisi mengambil",
+      "line": 207,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 417,
+      "id": "p207"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur mengambil sesuatu barang telah terpenuhi dalam perbuatan terdakwa",
+      "line": 208,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 103,
+      "id": "p208"
+    },
+    {
+      "text": "tentang unsur yang seluruhnya atau sebagian termasuk kepunyaan orang lain",
+      "line": 210,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 73,
+      "id": "p210"
+    },
+    {
+      "text": "menimbang bahwa orang lain disini haruslah diartikan sebagai subyek hukum selain dari si petindak sehingga orang lain disini bisa berupa orang maupun suatu badan hukum",
+      "line": 211,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 167,
+      "id": "p211"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan dihubungkan dengan keterangan terdakwa serta barang bukti kemudian didapat fakta fakta hukum yang terjadi seperti diuraikan diatas dan juga pengamatan majelis hakim selama jalannya persidangan ini maka jelaslah barang berupa 1 satu unit sepeda motor honda beat warna biru putih no pol l 5878 nx yang terdakwa ambil sebagaimana diuraikan dalam pembuktian unsur mengambil sesuatu barang diatas diambil pada saat korban ernawati dalam kondisi tidak berdaya akibat dipukul oleh terdakwa di pinggir pantai camplong kecamatan camplong kabupaten sampang kemudian timbul niat terdakwa untuk membawa sepeda motor milik korban ernawati kemudian terdakwa langsung pergi meninggalkan korban ernawati yang sedang dalam keadaan pingsan akibat dipukul oleh terdakwa",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 805,
+      "id": "p212"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur yang seluruhnya termasuk kepunyaan orang lain telah terpenuhi dalam perbuatan terdakwa",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 124,
+      "id": "p213"
+    },
+    {
+      "text": "tentang unsur dengan maksud akan memiliki barang itu dengan melawan hukum",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 73,
+      "id": "p215"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan memiliki adalah perbuatan apa saja terhadap barang itu seperti halnya seorang pemilik s r sianturi op cit hlm",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "p216"
+    },
+    {
+      "text": "597",
+      "line": 217,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 3,
+      "id": "p217"
+    },
+    {
+      "text": "menimbang bahwa pengambilan untuk pemilikan ini tidak dipersoalkan apakah si pelaku merasa diuntungkan atau tidak cukuplah dibuktikan apakah pada saat pelaku mengambil barang tersebut sudah memiliki maksud untuk memilikinya atau tidak",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 234,
+      "id": "p218"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan melawan hukum onrechtmatige daad adalah perbuatan yang bertentangan dengan hak subyektif seseorang het subjectief recht atau bertentangan dengan kewajiban hukum pelaku in strijd is met des daders rechts plicht atau bertentangan dengan kesusilaan tegen de goede zeden atau bertentangan dengan tujuan moral dan lalu lintas pergaulan masyarakat wat indruisch tegen de eischen van de moraal of het maatschappelijk verkeer",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 454,
+      "id": "p219"
+    },
+    {
+      "text": "menimbang bahwa dengan perkataan lain perbuatan melawan hukum meliputi melawan hukum formal bertentangan dengan peraturan perundang undangan dan melawan hukum material bertentangan dengan kesusilaan tujuan moral dan lalu lintas pergaulan masyarakat in casu pengertian melawan onrechtmatigheid sedangkan sifat melawan hukumnya adalah bertentangan dengan hak subyektif seseorang het subyectief recht",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 397,
+      "id": "p220"
+    },
+    {
+      "text": "menimbang bahwa menurut hukum setiap orang memiliki hak untuk tidak dirugikan kepentingannya oleh orang lain dan orang tersebut berhak dilindungi hak haknya secara hukum",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 169,
+      "id": "p221"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi dan dihubungkan dengan keterangan terdakwa serta barang bukti kemudian didapat fakta fakta hukum yang terjadi seperti diuraikan diatas dan juga pengamatan majelis hakim selama jalannya persidangan ini maka majelis hakim berkesimpulan perbuatan terdakwa mengambil 1 satu unit sepeda motor honda beat warna biru putih no pol l 5878 nx milik korban ernawati sebagaimana diuraikan dalam pembuktian unsur mengambil sesuatu barang dan unsur yang seluruhnya termasuk kepunyaan orang lain diatas jelas telah memenuhi kriteria dari memiliki yang telah diuraikan sebelumnya karena menurut hukum untuk dapat mengambil dan membawa 1 satu unit sepeda motor honda beat warna biru putih no pol l 5878 nx tersebut hanyalah bisa dilakukan oleh seorang pemilik yang sah atas 1 satu unit sepeda motor honda beat warna biru putih no pol l 5878 nx tersebut atau seseorang yang telah menerima kuasa dari pemilik 1 satu unit sepeda motor honda beat warna biru putih no pol l 5878 nx",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1004,
+      "id": "p222"
+    },
+    {
+      "text": "menimbang bahwa dimuka persidangan terdakwa menerangkan motif dan tujuannya mengambil 1 satu unit sepeda motor honda beat warna biru putih no pol l 5878 nx tersebut karena terdakwa tidak ada sepeda motor untuk pulang ke rumah terdakwa maka pada saat korban ernawati dalam keadaan tidak berdaya karena dipukul oleh terdakwa maka ada kesempatan terdakwa untuk melaksanakan niatnya mengambil sepeda motor tersebut",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 410,
+      "id": "p223"
+    },
+    {
+      "text": "menimbang bahwa pada saat terdakwa mengambil 1 satu unit sepeda motor honda beat warna biru putih no pol l 5878 nx tersebut dilakukan tanpa seizin dari korban ernawati maupun keluarganya sebagai pemilik sah dari 1 satu unit sepeda motor honda beat warna biru putih no pol l 5878 nx tersebut oleh karenanya perbuatan terdakwa mengambil dan membawa 1 satu unit sepeda motor honda beat warna biru putih no pol l 5878 nx tersebut tidak didasarkan atas suatu alas hak yang sah selain itu perbuatan terdakwa tersebut telah merugikan kepentingan hukum dari korban ernawati dan keluarganya sebagai pemilik sah dari 1 satu unit sepeda motor honda beat warna biru putih no pol l 5878 nx tersebut yang mana korban ernawati dan keluarganya sebagai pemilik memiliki hak untuk dilindungi kepentingan kepentingan hukumnya dan karena perbuatan terdakwa mengambil dan membawa 1 satu unit sepeda motor honda beat warna biru putih no pol l 5878 nx tersebut tanpa sepengetahuan dan seizin pemiliknya dan telah merugikan kepentingan pemiliknya maka perbuatan yang dilakukan terdakwa tersebut merupakan suatu perbuatan melawan hukum",
+      "line": 224,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1110,
+      "id": "p224"
+    },
+    {
+      "text": "menimbang bahwa oleh karena sub unsur mengambil sesuatu barang sub unsur yang seluruhnya termasuk kepunyaan orang lain dan sub unsur dengan maksud akan memiliki barang itu dengan melawan hukum yang ketiganya merupakan unsur yang membentuk kriteria pencurian telah terpenuhi maka dengan demikian unsur pencurian pun telah terpenuhi dalam perbuatan terdakwa",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 355,
+      "id": "p225"
+    },
+    {
+      "text": "menimbang bahwa oleh karena semua unsur dari pasal 362 kitab undang undang hukum pidana telah terpenuhi maka terdakwa haruslah dinyatakan telah terbukti secara sah dan meyakinkan melakukan tindak pidana sebagaimana didakwakan dalam dakwaan kesatu",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 246,
+      "id": "p226"
+    },
+    {
+      "text": "tentang unsur setiap orang",
+      "line": 236,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "p236"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud setiap orang adalah subyek hukum yang didakwa melakukan tindak pidana pelaku dan diajukan sebagai terdakwa",
+      "line": 237,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 136,
+      "id": "p237"
+    },
+    {
+      "text": "menimbang bahwa oleh karena yang dimaksud dengan setiap orang adalah pelaku tindak pidana maka untuk membuktikannya terlebih dahulu haruslah dibuktikan unsur unsur lainnya dan setelah terbukti unsur unsur lainnya terbukti maka barulah majelis hakim akan membuktikan apakah terdakwa sebagai pelaku pidana sebagaimana di dakwakan penuntut umum atau tidak",
+      "line": 238,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 352,
+      "id": "p238"
+    },
+    {
+      "text": "tentang unsur dilarang menempatkan membiarkan melakukan menyuruh melakukan atau turut serta melakukan kekerasan terhadap anak",
+      "line": 240,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 125,
+      "id": "p240"
+    },
+    {
+      "text": "menimbang bahwa unsur dilarang menempatkan membiarkan melakukan menyuruh melakukan atau turut serta melakukan kekerasan terhadap anak merupakan unsur yang memuat elemen alternatif kualifikasinya oleh karena itu majelis hakim tidak perlu mempertimbangkan semua elemennya cukup dengan terbuktinya salah satu elemen maka unsur yang dikehendaki dalam pasal 80 ayat 1 undang undang no 35 tahun 2014 tentang perubahan atas undang undang nomor 23 tahun 2002 tentang perlindungan anak tersebut telah terpenuhi",
+      "line": 241,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 501,
+      "id": "p241"
+    },
+    {
+      "text": "menimbang bahwa majelis hakim memilih untuk mempertimbangkan elemen dilarang melakukan kekerasan terhadap anak karena menurut majelis hakim lebih cocok dan sesuai untuk diterapkan pada fakta fakta yang terjadi di persidangan",
+      "line": 242,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 224,
+      "id": "p242"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan melakukan kekerasan dalam pasal 1 angka 15 a undang undang no 35 tahun 2014 tentang perubahan atas undang undang nomor 23 tahun 2002 tentang perlindungan anak adalah setiap perbuatan terhadap anak yang berakibat timbulnya kesengsaraan atau penderitaan secara fisik psikis seksual dan atau penelantaran termasuk ancaman untuk melakukan perbuatan pemaksaan atau perampasan kemerdekaan secara melawan hukum",
+      "line": 243,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 440,
+      "id": "p243"
+    },
+    {
+      "text": "menimbang bahwa menurut pasal 1 angka 1 undang undang no 35 tahun 2014 tentang perubahan atas undang undang nomor 23 tahun 2002 tentang perlindungan anak yang dimaksud dengan anak adalah seseorang yang belum berusia 18 delapan belas tahun termasuk anak yang masih dalam kandungan",
+      "line": 244,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 279,
+      "id": "p244"
+    },
+    {
+      "text": "menimbang bahwa akan tetapi pengertian anak tersebut haruslah dikaitkan dengan penjelasan umum undang undang no 35 tahun 2014 tentang perubahan atas undang undang nomor 23 tahun 2002 tentang perlindungan anak ini yaitu salah satu tujuan untuk melakukan perlindungan anak adalah agar anak mendapat kesempatan yang seluas luasnya untuk tumbuh dan berkembang secara okt ima baik pisik mental maupun sosial",
+      "line": 245,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 402,
+      "id": "p245"
+    },
+    {
+      "text": "menimbang bahwa lebih lanjut penjelasan umum alinea ke dua undang undang no 35 tahun 2014 tentang perubahan atas undang undang nomor 23 tahun 2002 tentang perlindungan anak ini dinyatakan hak asasi anak termasuk dalam hak azasi manusia dimana negara wajib menjunjung tinggi karena tercantum dalam undang undang dasar ri tahun 1945 dan beberapa ketentuan peraturan perundang undangan baik yang bersifat nasional maupun internasional tentang hak anak yaitu pengesahan konvensi hak anak melalui keputusan presiden no 36 tahun 1990 tentang pengesahan convention on the rights of the child konvensi tentang hak hak anak",
+      "line": 246,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 614,
+      "id": "p246"
+    },
+    {
+      "text": "menimbang bahwa dalam konvensi tentang hak hak anak dikatakan anak membutuhkan perlindungan dan perawatan khusus termasuk perlindungan hukum yang layak sebelum dan sesudah kelahiran karena anak tidak memiliki kematangan fisik dan mental",
+      "line": 247,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 236,
+      "id": "p247"
+    },
+    {
+      "text": "menimbang bahwa menurut pasal 1 konvensi hak anak dinyatakan anak berati setiap manusia yang berusia 18 tahun kecuali berdasarkan undang undang yang berlaku untuk anak anak kekerasan telah dicapai lebih cepat",
+      "line": 248,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 208,
+      "id": "p248"
+    },
+    {
+      "text": "menimbang bahwa dalam undang undang no 39 tahun 1999 tentang hak azasi manusia pada pasal 1 angka 5 dinyatakan anak adalah setiap manusia yang berusia dibawah 18 tahun dan belum menikah termasuk anak yang masih dalam kandungan apabila hal tersebut adalah demi kepentingannya",
+      "line": 249,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 274,
+      "id": "p249"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian uraian tersebut diatas maka majelis hakim berpendapat pengetian anak sebagaimana dalam pasal 1 angka 1 undang undang no 35 tahun 2014 tentang perubahan atas undang undang nomor 23 tahun 2002 tentang perlindungan anak haruslah dikecualikan terhadap anak yang telah menikah karena secara pisik psikis maupun sosial orang yang sudah menikah telah memiliki kesempurnaan pribadi baik pisik psikis maupun sosial sehingga tidak dapat lagi dikategorikan sebagai anak yang belum memilik kematangan pisik psikis maupun sosial",
+      "line": 250,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 550,
+      "id": "p250"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan dihubungkan dengan keterangan terdakwa kemudian didapat fakta fakta hukum yang terjadi seperti diuraikan diatas dan juga pengamatan majelis hakim selama jalannya persidangan ini maka majelis hakim berkesimpulan perbuatan terdakwa pada hari jumat 9 januari 2015 sekira pukul 09 00 wib bertempat di jl pinggir pantai camplong kecamatan camplong kabupaten sampang telah memukul wajah korban ernawati yang menyebabkan korban ernawati terjatuh hal ini berdasarkan keterangan korban ernawati tersebut dibantah oleh terdakwa dimana menurut keterangan terdakwa terdakwa tidak ada memukul wajah korban ernawati",
+      "line": 251,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 656,
+      "id": "p251"
+    },
+    {
+      "text": "menimbang bahwa untuk membuktikan keterangan mana yang benar apakah keterangan saksi saksi atau keterangan terdakwa tersebut maka mejelis hakim akan membandingkan keterangan keterangan tersebut dengan hasil pemeriksaan visum et repertum no 06 rekmed i 2015 yang dikeluarkan oleh rumah sakit umum sampang yang dibuat dan ditanda tangani oleh dr zakaria pada tanggal 12 januari 2015 dimana ditemukan luka lecet di bibir bawah bagian kiri luka lebam pada daun telinga bagian kiri luka lebam pada pipi bagian kiri atas luka lebam pada dahi bagian tengah dan luka lebam di bola mata bagian kiri",
+      "line": 252,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 589,
+      "id": "p252"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan hasil visum et repertum tersebut maka nampaklah bahwa luka lecet di bibir bawah bagian kiri luka lebam pada daun telinga bagian kiri luka lebam pada pipi bagian kiri atas luka lebam pada dahi bagian tengah dan luka lebam di bola mata bagian kiri yang menurut kesimpulan pemeriksaan ditemukan tanda tanda kekerasan tumpul dan sesuai dengan hasil visum et repertum tersebut yang mana menurut keterangan korban ernawati akibat dari perbuatan terdakwa yang memukul muka korban ernawati dengan menggunakan tangan terdakwa keterangan mana sesuai dengan keterangan saksi tirah yang setelah kejadian melihat luka luka yang dialami oleh korban ernawati",
+      "line": 253,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 671,
+      "id": "p253"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka majelis hakim berkesimpulan bahwa luka luka di wajah korban ernawati tersebut adalah akibat dari perbuatan terdakwa",
+      "line": 254,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 177,
+      "id": "p254"
+    },
+    {
+      "text": "menimbang bahwa menurut keterangan korban ernawati yang senada dengan keterangan saksi tirah saksi margi saksi ach fauzi dan saksi moh",
+      "line": 255,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 134,
+      "id": "p255"
+    },
+    {
+      "text": "selket bahwa akibat perbuatan terdakwa sebagaimana terurai diatas mengakibatkan korban ernawati mengalami luka luka di wajah sehingga korban ernawati terhalang aktifitasnya sehari hari dalam beberapa hari",
+      "line": 256,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 204,
+      "id": "p256"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah korban ernawati termasuk kriteria anak",
+      "line": 257,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 109,
+      "id": "p257"
+    },
+    {
+      "text": "menimbang bahwa pada saat terjadi kekerasan tersebut menurut pengakuan korban ernawati yang dikuatkan oleh keterangan saksi tirah saksi ach fauzi saksi moh selket keterangan mana tidak dibantah oleh terdakwa bahwa korban ernawati berumur 17 tujuh belas tahun dan setelah majelis sekolah dasar atas nama ernawati tanggal 16 juni 2012 yang menerangkan bahwa korban ernawati lahir pada tanggal 17 agustus 1998 usia mana jelas masih dibawah usia 18 delapan belas tahun",
+      "line": 258,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 464,
+      "id": "p258"
+    },
+    {
+      "text": "menimbang bahwa akan tetapi berdasarkan keterangan korban ernawati yang dikuatkan oleh keterangan saksi tirah saksi ach fauzi saksi moh",
+      "line": 259,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 135,
+      "id": "p259"
+    },
+    {
+      "text": "selket dan terdakwa menerangkan korban ernawati pada saat berumur 15 tahun pernah menikah secara negara kemudian pernikahan tersebut telah bercerai dan setelah majelis hakim mempelajari bukti surat yang diajukan oleh saksi ach fauzi yaitu kutipan akta nikah nomor 0536 116 vi 2013 yang pada pokoknya menerangkan telah terjadi pernikahan antara korban ernawati dengan hasanuddin yang mana kemudian pernikahan korban ernawati dan hasanuddin tersebut telah bercerai sesuai dengan akta cerai nomor 132 ac 2014 pa sampang kemudian korban ernawati kembali menikah dengan terdakwa secara agama nikah siri dan sekarang korban ernawati telah bercerai dengan terdakwa",
+      "line": 260,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 657,
+      "id": "p260"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta tersebut diatas maka majelis hakim berpendapat bahwa korban ernawati tidak masuk dalam kategori anak karena walaupun berusia dibawah 18 tahun tapi telah menikah",
+      "line": 261,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 200,
+      "id": "p261"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan pertimbangan tersebut maka majelis hakim berpendapat bahwa dengan demikian unsur anak tidak terpenuhi dalam perbuatan terdakwa",
+      "line": 262,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 167,
+      "id": "p262"
+    },
+    {
+      "text": "menimbang bahwa oleh karena salah satu unsur dalam dakwaan kedua tidak terpenuhi oleh perbuatan terdakwa maka terdakwa tidak terbukti secara sah melakukan kekerasan terhadap anak sebagaimana didakwakan penuntut umum dalam dakwaan kedua tersebut dan berdasarkan hal hal tersebut di atas majelis hakim berkeyakinan bahwa terdakwa tidak melanggar pasal 80 ayat 1 undang undang no 35 tahun 2014 tentang perubahan atas uu no 23 tahun 2002 tentang perlindungan anak",
+      "line": 263,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 459,
+      "id": "p263"
+    },
+    {
+      "text": "menimbang bahwa oleh karena dakwaan kedua tidak terbukti secara sah dan meyakinkan maka terdakwa haruslah dibebaskan dari dakwaan kedua tersebut",
+      "line": 264,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 144,
+      "id": "p264"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 192,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c192"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan kumulatif maka majelis hakim terlebih dahulu mempertimbangkan dakwaan kesatu pertama sebagaimana diatur dalam pasal 362 kitab undang undang hukum pidana yang unsur unsurnya adalah sebagai berikut",
+      "line": 193,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 268,
+      "id": "c193"
+    },
+    {
+      "text": "mengambil sesuatu barang",
+      "line": 194,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 24,
+      "id": "c194"
+    },
+    {
+      "text": "yang seluruhnya atau sebagian termasuk kepunyaan orang lain",
+      "line": 195,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "c195"
+    },
+    {
+      "text": "dengan maksud akan memiliki barang itu dengan melawan hukum",
+      "line": 196,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "c196"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 197,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c197"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya akan dipertimbangkan unsur yang seluruhnya atau sebagian termasuk kepunyaan orang lain",
+      "line": 209,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 114,
+      "id": "c209"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya akan dipertimbangkan unsur dengan maksud akan memiliki barang itu dengan melawan hukum",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 114,
+      "id": "c214"
+    },
+    {
+      "text": "menimbang bahwa oleh karena dakwaan penuntut umum disusun secara kumulatif maka selanjutnya majelis hakim mempertimbangkan dakwaan kedua sebagaimana diatur dalam pasal 80 uu no 35 tahun 2014 tentang perubahan atas uu no 23 tahun 2002 tentang perlindungan anak",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 259,
+      "id": "c227"
+    },
+    {
+      "text": "menimbang bahwa penuntut umum dalam dakwaan kedua mendakwa terdakwa telah melakukan perbuatan sebagaimana diatur dan diancam pidana dalam pasal 80 uu no 35 tahun 2014 tentang perubahan atas uu no 23 tahun 2002 tentang perlindungan anak",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 235,
+      "id": "c228"
+    },
+    {
+      "text": "menimbang bahwa akan tetapi menurut pasal 80 uu no 35 tahun 2014 tentang perubahan atas uu no 23 tahun 2002 tentang perlindungan anak memiliki 4 empat ayat dimana pada masing masing ayat memiliki ketentuan tindak pidana yang berbeda satu sama lain",
+      "line": 229,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 247,
+      "id": "c229"
+    },
+    {
+      "text": "menimbang bahwa akan tetapi dalam alinea pertama pada dakwaan kedua penuntut umum menyatakan terdakwa telah didakwa dilarang menempatkan membiarkan melakukan menyuruh melakukan atau turut serta",
+      "line": 230,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 193,
+      "id": "c230"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian urain tersebut diatas maka majelis hakim berpendapat dalam dakwaan kedua penuntut umum haruslah diartikan bahwa penuntut umum mendakwa terdakwa melakukan tindak pidana sebagaimana diatur dan diancam pidana dalam pasal 80 ayat 1 uu no 35 tahun 2014 tentang perubahan atas uu no 23 tahun 2002 tentang perlindungan anak sebagaimana dalam alinea kedua dalam dakwaan kedua",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 402,
+      "id": "c231"
+    },
+    {
+      "text": "menimbang bahwa oleh karena dakwaan penuntut umum disusun secara kumulatif maka selanjutnya majelis hakim mempertimbangkan dakwaan kedua sebagaimana diatur dalam pasal 80 ayat 1 uu no 35 tahun 2014 tentang perubahan atas uu no 23 tahun 2002 tentang perlindungan anak yang unsur unsurnya adalah sebagai berikut",
+      "line": 232,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 309,
+      "id": "c232"
+    },
+    {
+      "text": "setiap orang",
+      "line": 233,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 12,
+      "id": "c233"
+    },
+    {
+      "text": "dilarang menempatkan membiarkan melakukan menyuruh melakukan atau turut serta melakukan kekerasan terhadap anak",
+      "line": 234,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 111,
+      "id": "c234"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 235,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c235"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya akan dipertimbangkan unsur dilarang dilarang menempatkan membiarkan melakukan menyuruh melakukan atau turut serta melakukan kekerasan terhadap anak",
+      "line": 239,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 175,
+      "id": "c239"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 362 kuhp"
+      ],
+      "charge": "dakwaan kesatu",
+      "source_span": {
+        "start_line": 193,
+        "start_column": 0,
+        "end_line": 226,
+        "end_column": 246
+      },
+      "passage_ids": [
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204",
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226"
+      ],
+      "context_ids": [
+        "c193",
+        "c194",
+        "c195",
+        "c196",
+        "c197",
+        "c209",
+        "c214"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "tentang sub unsur mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 198,
+            "start_column": 0,
+            "end_line": 208,
+            "end_column": 103
+          },
+          "passage_ids": [
+            "p198",
+            "p199",
+            "p200",
+            "p201",
+            "p202",
+            "p203",
+            "p204",
+            "p205",
+            "p206",
+            "p207",
+            "p208"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "tentang unsur yang seluruhnya atau sebagian termasuk kepunyaan orang lain",
+          "source_span": {
+            "start_line": 210,
+            "start_column": 0,
+            "end_line": 213,
+            "end_column": 124
+          },
+          "passage_ids": [
+            "p210",
+            "p211",
+            "p212",
+            "p213"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "tentang unsur dengan maksud akan memiliki barang itu dengan melawan hukum",
+          "source_span": {
+            "start_line": 215,
+            "start_column": 0,
+            "end_line": 224,
+            "end_column": 1110
+          },
+          "passage_ids": [
+            "p215",
+            "p216",
+            "p217",
+            "p218",
+            "p219",
+            "p220",
+            "p221",
+            "p222",
+            "p223",
+            "p224"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "articles": [
+        "pasal 80 ayat 1 uu no 35 tahun 2014 tentang perubahan atas uu no 23 tahun 2002 tentang perlindungan anak"
+      ],
+      "charge": "dakwaan kedua",
+      "source_span": {
+        "start_line": 227,
+        "start_column": 0,
+        "end_line": 264,
+        "end_column": 144
+      },
+      "passage_ids": [
+        "p236",
+        "p237",
+        "p238",
+        "p240",
+        "p241",
+        "p242",
+        "p243",
+        "p244",
+        "p245",
+        "p246",
+        "p247",
+        "p248",
+        "p249",
+        "p250",
+        "p251",
+        "p252",
+        "p253",
+        "p254",
+        "p255",
+        "p256",
+        "p257",
+        "p258",
+        "p259",
+        "p260",
+        "p261",
+        "p262",
+        "p263",
+        "p264"
+      ],
+      "context_ids": [
+        "c227",
+        "c228",
+        "c229",
+        "c230",
+        "c231",
+        "c232",
+        "c233",
+        "c234",
+        "c235",
+        "c239"
+      ],
+      "elements": [
+        {
+          "id": "a2_u1",
+          "heading": "tentang unsur setiap orang",
+          "source_span": {
+            "start_line": 236,
+            "start_column": 0,
+            "end_line": 238,
+            "end_column": 352
+          },
+          "passage_ids": [
+            "p236",
+            "p237",
+            "p238"
+          ]
+        },
+        {
+          "id": "a2_u2",
+          "heading": "tentang unsur dilarang menempatkan membiarkan melakukan menyuruh melakukan atau turut serta melakukan kekerasan terhadap anak",
+          "source_span": {
+            "start_line": 240,
+            "start_column": 0,
+            "end_line": 262,
+            "end_column": 167
+          },
+          "passage_ids": [
+            "p240",
+            "p241",
+            "p242",
+            "p243",
+            "p244",
+            "p245",
+            "p246",
+            "p247",
+            "p248",
+            "p249",
+            "p250",
+            "p251",
+            "p252",
+            "p253",
+            "p254",
+            "p255",
+            "p256",
+            "p257",
+            "p258",
+            "p259",
+            "p260",
+            "p261",
+            "p262"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 192,
+    "end_line": 264,
+    "source_span": {
+      "start_line": 192,
+      "start_column": 0,
+      "end_line": 264,
+      "end_column": 144
+    },
+    "notes": []
+  }
+}

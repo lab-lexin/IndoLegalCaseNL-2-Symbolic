@@ -1,0 +1,932 @@
+{
+  "packet_id": "cfdf74b1849b3f6aaf00c4c668798268",
+  "case_id": "cfdf74b1849b3f6aaf00c4c668798268",
+  "case_label": "cfdf74b1849b3f6aaf00c4c668798268.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/cfdf74b1849b3f6aaf00c4c668798268.xml",
+    "sha256": "3b603ea232e5f3e804931fd1b1b9666a58d135dec34fbd23fa823321391b591a",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 148,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p148"
+    },
+    {
+      "text": "menimbang bahwa yng dimaksud dengan unsur barang siapa adalah setiap subyek hukum sebagai pendukung hak dan kewajiban yang dapat mempertanggung jawabkan perbuatannya dan tidak digantungkan pada kwalitas kedudukan tertentu",
+      "line": 149,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 221,
+      "id": "p149"
+    },
+    {
+      "text": "bahwa berdasarkan berkas perkara dan surat dakwaan serta keterangan saksi saksi dibawah sumpah barang bukti keterangan terdakwa dan petunjuk yang terungkap dipersidangan dimana terdakwa daryuyana alias tompel bin alm takadi adalah pribadi yang dapat diminta pertanggung jawaban selaku terdakwa atas perbuatan pidana yang didakwakan kepadanya karena padanya tidak ada alasan pemaaf maupun alasan pembenar dengan demikian unsur barang siapa telah terbukti secara sah menurut hukum",
+      "line": 150,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 478,
+      "id": "p150_1"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang sesuatu dengan maksud untuk dimiliki secara melawan hukum yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 150,
+      "section": "fakta",
+      "column_start": 479,
+      "column_end": 615,
+      "id": "p150_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang dikaitkan dengan bukti bukti yang ada dimana terbukti",
+      "line": 151,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 98,
+      "id": "p151"
+    },
+    {
+      "text": "bahwa ia terdakwa daryuyana alias tompel bin alm takadi bersama sama dengan saksi moh rouf alias rouf bin alm asan yang penuntutannya dalam berkas perkara terpisah saksi wihanto als hanto bin ratina dan saksi karya bin tarjo pada hari kamis tanggal 21 februari 2019 sekitar jam 22 00 wib bertempat dirumah saksi korban ida widianingsih binti otong efendi yang beralamatkan di komplek bima pertamina jalan sungai langkat no f 353 rt 01 rw 05 desa kalikoa kecamatan kedawung kabupaten cirebon telah mengambil barang sesuatu berupa uang tunai yang berada didalam celengan berwarna biru dan pink dengan sebesar rp 8 000 000 delapan juta rupiah yang seluruhnya atau sebagian milik orang lain yaitu milik saksi korban ida widi ani nasib inti otong efendi atau orang lain selain ia para terdakwa pada malam hari dalam pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang adanya disitu tidak diketahui atau tidak dikehendaki oleh yang berhak yang dilakukan oleh dua orang atau lebih secara bersekutu dan untuk dapat mencapai barang untuk diambilnya dilakukan dengan memanjat",
+      "line": 152,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1082,
+      "id": "p152"
+    },
+    {
+      "text": "bahwa barang barang yang hilang adalah uang tunai yang berada didalam celengan berwarna biru dan pink dengan sebesar rp 8 000 000 delapan juta rupiah",
+      "line": 153,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 149,
+      "id": "p153"
+    },
+    {
+      "text": "bahwa mengambil barang barang dari uang tunai yang berada didalam celengan berwarna biru dan pink",
+      "line": 154,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 97,
+      "id": "p154"
+    },
+    {
+      "text": "bahwa berawal kedatangan saksi wihanto als hanto bin ratina saksi moh rouf alias rouf bin alm asan dan saksi karya bin tarjo dirumahnya dengan menggunakan 1 satu unit sepeda motor yamaha mio z kemudian mengajak untuk mengambil barang milik saksi korban ida widianingsih binti otong efendi yang ada didalam rumahnya yang kebetulan lokasinya berada di dekat rumah terdakwa",
+      "line": 155,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 370,
+      "id": "p155"
+    },
+    {
+      "text": "bahwa selanjutnya saksi wihanto alias hanto menyuruh terdakwa untuk mengecek rumah kosong milik saksi korban ida widianingsih binti otong efendi lalu terdakwa langsung mengecek rumah tersebut dengan menggunakan 1 satu unit sepeda motor suzuki shogun warna hitam",
+      "line": 156,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 261,
+      "id": "p156"
+    },
+    {
+      "text": "bahwa setelah terdakwa melihat rumah tersebut kosong dan tidak ada penghuninya kembali ke rumahnya untuk memberitahukan pada saksi wihanto als hanto bin ratina rumah tersebut kosong",
+      "line": 157,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 181,
+      "id": "p157"
+    },
+    {
+      "text": "bahwa selanjutnya terdakwa saksi wihanto als hanto bin ratina saksi moh rouf alias rouf bin alm asan dan saksi karya bin tarjo menuju rumah saksi korban ida widianingsih binti otong efendi dengan menggunakan 1 satu unit sepeda motor yamaha mio z dan menggunakan 1 satu unit sepeda motor suzuki shogun",
+      "line": 158,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 300,
+      "id": "p158"
+    },
+    {
+      "text": "bahwa setelah di tempat tersebut terdakwa dan saksi karya bin tarjo menurunkan saksi wihanto als hanto bin ratina dan saksi moh rouf alias rouf bin alm asan yang bertugas masuk ke dalam rumah untuk mengambil barang kemudian terdakwa dan saksi karya bin tarjo langsung pergi di alfa dekat rumah tersebut sambil menunggu telfon dari saksi wihanto als hanto bin ratina apabila telah berhasil mengambil barang yang ada di dalam rumah tersebut",
+      "line": 159,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 438,
+      "id": "p159"
+    },
+    {
+      "text": "bahwa selanjutnya saksi abdul rouf dan saksi wihanto als hanto bin ratina masuk kedalam rumah dengan cara memanjat tembok samping rumah saksi korban dengan saling membantu yaitu saksi abdul rouf naik ke tembok tersebut dengan bantuan saksi wihanto als hanto bin ratina yang berdiri lalu naik ke punggung saksi wihanto als hanto bin ratina",
+      "line": 160,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 338,
+      "id": "p160"
+    },
+    {
+      "text": "bahwa setelah saksi abdul rouf berhasil naik kemudian saksi wihanto als hanto bin ratina berpegangan ke kaki saksi abdul rouf dan naik ke tembok tersebut",
+      "line": 161,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 153,
+      "id": "p161"
+    },
+    {
+      "text": "bahwa setelah berhasil naik ke atas tembok tersebut lalu berjalan merayap di atas tembok bersama sama membuka genting rumah tersebut dan masuk ke dalam kamar",
+      "line": 162,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 157,
+      "id": "p162"
+    },
+    {
+      "text": "bahwa kemudian mengambil barang berupa celengan yang didalamnya berisikan uang",
+      "line": 163,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 78,
+      "id": "p163"
+    },
+    {
+      "text": "bahwa setelah berhasil mengambil uang selanjutnya saksi wihanto als hanto bin ratina menghubungi terdakwa dan saksi karya bin tarjo melalui telpon untuk segera menjemput kembali para terdakwa kemudian berempat langsung pergi meninggalkan tempat tersebut dan setelahnya pergi meninggalkan tempat tersebut",
+      "line": 164,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 303,
+      "id": "p164"
+    },
+    {
+      "text": "bahwa tujuan terdakwa mengambil sejumlah uang adalah untuk dimiliki secara melawan hukum karena terdakwa mengambilnya tanpa seizin dari pemiliknya atau tidak dikehendaki oleh yang berhak yaitu saksi",
+      "line": 165,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "p165"
+    },
+    {
+      "text": "bahwa uang yang diambil dargi rumah saksi korban ida widianingsih binti otong efendi sebesar rp 8 000 000 delapan juta rupiah",
+      "line": 166,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 125,
+      "id": "p166"
+    },
+    {
+      "text": "dengan demikian unsur ini telah terbukti secara sah menurut hukum",
+      "line": 167,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "p167"
+    },
+    {
+      "text": "ad 3 unsur yang dilakukan oleh 2 orang atau lebih bersekutu",
+      "line": 168,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "p168"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang dikaitkan dengan bukti bukti yang ada dimana terbukti",
+      "line": 169,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 98,
+      "id": "p169"
+    },
+    {
+      "text": "bahwa ia terdakwa daryuyana alias tompel bin alm takadi bersama sama dengan saksi moh rouf alias rouf bin alm asan yang penuntutannya dalam berkas perkara terpisah saksi wihanto als hanto bin ratina dan saksi karya bin tarjo pada hari kamis tanggal 21 februari 2019 sekitar jam 22 00 wib bertempat dirumah saksi korban ida widianingsih binti otong efendi yang beralamatkan di komplek bima pertamina jalan sungai langkat no f 353 rt 01 rw 05 desa kalikoa kecamatan kedawung kabupaten cirebon telah mengambil barang sesuatuberupa uang tunai yang berada didalam celengan berwarna biru dan pink dengan sebesar rp 8 000 000 delapan juta rupiah yang seluruhnya atau sebagian milik orang lain yaitu milik saksi korban ida widianingsih binti otong efendi atau orang lain selain ia para terdakwa pada malam hari dalam pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang adanya disitu tidak diketahui atau tidak dikehendaki oleh yang berhak yang dilakukan oleh dua orang atau lebih secara bersekutu dan untuk dapat mencapai barang untuk diambilnya dilakukan dengan memanjat",
+      "line": 170,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1080,
+      "id": "p170"
+    },
+    {
+      "text": "bahwa barang barang yang hilang adalah uang tunai yang berada didalam celengan berwarna biru dan pink dengan sebesar rp 8 000 000 delapan juta rupiah",
+      "line": 171,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 149,
+      "id": "p171"
+    },
+    {
+      "text": "bahwa mengambil barang barang dari uang tunai yang berada didalam celengan berwarna biru dan pink",
+      "line": 172,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 97,
+      "id": "p172"
+    },
+    {
+      "text": "bahwa berawal kedatangan saksi wihanto als hanto bin ratina saksi moh rouf alias rouf bin alm asan dan saksi karya bin tarjo dirumahnya dengan menggunakan 1 satu unit sepeda motor yamaha mio z kemudian mengajak untuk mengambil barang milik saksi korban ida widianingsih binti otong efendi yang ada didalam rumahnya yang kebetulan lokasinya berada di dekat rumah terdakwa",
+      "line": 173,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 370,
+      "id": "p173"
+    },
+    {
+      "text": "bahwa selanjutnya saksi wihanto alias hanto menyuruh terdakwa untuk mengecek rumah kosong milik saksi korban ida widianingsih binti otong efendi lalu terdakwa langsung mengecek rumah tersebut dengan menggunakan 1 satu unit sepeda motor suzuki shogun warna hitam",
+      "line": 174,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 261,
+      "id": "p174"
+    },
+    {
+      "text": "bahwa setelah terdakwa melihat rumah tersebut kosong dan tidak ada penghuninya kembali ke rumahnya untuk memberitahukan pada saksi wihanto als hanto bin ratina rumah tersebut kosong",
+      "line": 175,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 181,
+      "id": "p175"
+    },
+    {
+      "text": "bahwa selanjutnya terdakwa saksi wihanto als hanto bin ratina saksi moh rouf alias rouf bin alm asan dan saksi karya bin tarjo menuju rumah saksi korban ida widianingsih binti otong efendi dengan menggunakan 1 satu unit sepeda motor yamaha mio z dan menggunakan 1 satu unit sepeda motor suzuki shogun",
+      "line": 176,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 300,
+      "id": "p176"
+    },
+    {
+      "text": "bahwa setelah di tempat tersebut terdakwa dan saksi karya bin tarjo menurunkan saksi wihanto als hanto bin ratina dan saksi moh rouf alias rouf bin alm asan yang bertugas masuk ke dalam rumah untuk mengambil barang kemudian terdakwa dan saksi karya bin tarjo langsung pergi di alfa dekat rumah tersebut sambil menunggu telfon darisaksi wihanto als hanto bin ratina apabila telah berhasil mengambil barang yang ada di dalam rumah tersebut",
+      "line": 177,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 437,
+      "id": "p177"
+    },
+    {
+      "text": "bahwa selanjutnya saksi abdul rouf dan saksi wihanto als hanto bin ratina masuk kedalam rumah dengan cara memanjat tembok samping rumah saksi korban dengan saling membantu yaitu saksi abdul rouf naik ke tembok tersebut dengan bantuan saksi wihanto als hanto bin ratina yang berdiri lalu naik ke punggung saksi wihanto als hanto bin ratina",
+      "line": 178,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 338,
+      "id": "p178"
+    },
+    {
+      "text": "bahwa setelah saksi abdul rouf berhasil naik kemudian saksi wihanto als hanto bin ratina berpegangan ke kaki saksi abdul rouf dan naik ke tembok tersebut",
+      "line": 179,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 153,
+      "id": "p179"
+    },
+    {
+      "text": "bahwa setelah berhasil naik ke atas tembok tersebut lalu berjalan merayap di atas tembok bersama sama membuka genting rumah tersebut dan masuk ke dalam kamar",
+      "line": 180,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 157,
+      "id": "p180"
+    },
+    {
+      "text": "bahwa kemudian mengambil barang berupa celengan yang didalamnya berisikan uang",
+      "line": 181,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 78,
+      "id": "p181"
+    },
+    {
+      "text": "bahwa setelah berhasil mengambil uang selanjutnya saksi wihanto als hanto bin ratina menghubungi terdakwa dan saksi karya bin tarjo melalui telpon untuk segera menjemput kembali para terdakwa kemudian berempat langsung pergi meninggalkan tempat tersebut dan setelahnya pergi meninggalkan tempat tersebut",
+      "line": 182,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 303,
+      "id": "p182"
+    },
+    {
+      "text": "bahwa tujuan terdakwa mengambil sejumlah uang adalah untuk dimiliki secara melawan hukum karena terdakwa mengambilnya tanpa seizin dari pemiliknya atau tidak dikehendaki oleh yang berhak yaitu saksi",
+      "line": 183,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "p183"
+    },
+    {
+      "text": "bahwa uang yang diambil dargi rumah saksi korban ida widianingsih binti otong efendi sebesar rp 8 000 000 delapan juta rupiah",
+      "line": 184,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 125,
+      "id": "p184"
+    },
+    {
+      "text": "dengan demikian unsur ini telah terbukti secara sah menurut hukum",
+      "line": 185,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "p185"
+    },
+    {
+      "text": "ad 4 unsur dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya dilakukan oleh orang yang ada disitu tidak diketahui atau bertentangan dengan orang yang berhak",
+      "line": 186,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 195,
+      "id": "p186"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang dikaitkan dengan bukti bukti yang ada dimana terbukti",
+      "line": 187,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 98,
+      "id": "p187"
+    },
+    {
+      "text": "bahwa ia terdakwa daryuyana alias tompel bin alm takadi bersama sama dengan saksi moh rouf alias rouf bin alm asan yang penuntutannya dalam berkas perkara terpisah saksi wihanto als hanto bin ratina dan saksi karya bin tarjo pada hari kamis tanggal februari 2019 sekitar jam 22 00 wib bertempat dirumah saksi korban ida widianingsih binti otong efendi yang beralamatkan di komplek bima pertamina jalan sungai langkat no f 353 rt 01 rw 05 desa kalikoa kecamatan kedawung kabupaten cirebon telah mengambil barang sesuatu berupa uang tunai yang berada didalam celengan berwarna biru dan pink dengan sebesar rp 8 000 000 delapan juta rupiah yang seluruhnya atau sebagian milik orang lain yaitu milik saksi korban ida widianingsih binti otong efendi atau orang lain selain ia para terdakwa pada malam hari dalam pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang adanya disitu tidak diketahui atau tidak dikehendaki oleh yang berhak yang dilakukan oleh dua orang atau lebih secara bersekutu dan untuk dapat mencapai barang untuk diambilnya dilakukan dengan memanjat",
+      "line": 188,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1078,
+      "id": "p188"
+    },
+    {
+      "text": "bahwa barang barang yang hilang adalah uang tunai yang berada didalam celengan berwarna biru dan pink dengan sebesar rp 8 000 000 delapan juta rupiah",
+      "line": 189,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 149,
+      "id": "p189"
+    },
+    {
+      "text": "bahwa mengambil barang barang dari uang tunai yang berada didalam celengan berwarna biru dan pink",
+      "line": 190,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 97,
+      "id": "p190"
+    },
+    {
+      "text": "bahwa berawal kedatangan saksi wihanto als hanto bin ratina saksi moh rouf alias rouf bin alm asan dan saksi karya bin tarjo dirumahnya dengan menggunakan 1 satu unit sepeda motor yamaha mio z kemudian mengajak untuk mengambil barang milik saksi korban ida widianingsih binti otong efendi yang ada didalam rumahnya yang kebetulan lokasinya berada di dekat rumah terdakwa",
+      "line": 191,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 370,
+      "id": "p191"
+    },
+    {
+      "text": "bahwa selanjutnya saksi wihanto alias hanto menyuruh terdakwa untuk mengecek rumah kosong milik saksi korban ida widianingsih binti otong efendi lalu terdakwa langsung mengecek rumah tersebut dengan menggunakan 1 satu unit sepeda motor suzuki shogun warna hitam",
+      "line": 192,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 261,
+      "id": "p192"
+    },
+    {
+      "text": "bahwa setelah terdakwa melihat rumah tersebut kosong dan tidak ada penghuninya kembali ke rumahnya untuk memberitahukan pada saksi wihanto als hanto bin ratina rumah tersebut kosong",
+      "line": 193,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 181,
+      "id": "p193"
+    },
+    {
+      "text": "bahwa selanjutnya terdakwa saksi wihanto als hanto bin ratina saksi moh rouf alias rouf bin alm asan dan saksi karya bin tarjo menuju rumah saksi korban ida widianingsih binti otong efendi dengan menggunakan 1 satu unit sepeda motor yamaha mio z dan menggunakan 1 satu unit sepeda motor suzuki shogun",
+      "line": 194,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 300,
+      "id": "p194"
+    },
+    {
+      "text": "bahwa setelah di tempat tersebut terdakwa dan saksi karya bin tarjo menurunkan saksi wihanto als hanto bin ratina dan saksi moh rouf alias rouf bin alm asan yang bertugas masuk ke dalam rumah untuk mengambil barang kemudian terdakwa dan saksi karya bin tarjo langsung pergi di alfa dekat rumah tersebut sambil menunggu telfon dari saksi wihanto als hanto bin ratina apabila telah berhasil mengambil barang yang ada di dalam rumah tersebut",
+      "line": 195,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 438,
+      "id": "p195"
+    },
+    {
+      "text": "bahwa selanjutnya saksi abdul rouf dan saksi wihanto als hanto bin ratina masuk kedalam rumah dengan cara memanjat tembok samping rumah saksi korban dengan saling membantu yaitu saksi abdul rouf naik ke tembok tersebut dengan bantuan saksi wihanto als hanto bin ratina yang berdiri lalu naik ke punggung saksi wihanto als hanto bin ratina",
+      "line": 196,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 338,
+      "id": "p196"
+    },
+    {
+      "text": "bahwa setelah saksi abdul rouf berhasil naik kemudian saksi wihanto als hanto bin ratina berpegangan ke kaki saksi abdul rouf dan naik ke tembok tersebut",
+      "line": 197,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 153,
+      "id": "p197"
+    },
+    {
+      "text": "bahwa setelah berhasil naik ke atas tembok tersebut lalu berjalan merayap di atas tembok bersama sama membuka genting rumah tersebut dan masuk ke dalam kamar",
+      "line": 198,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 157,
+      "id": "p198"
+    },
+    {
+      "text": "bahwa kemudian mengambil barang berupa celengan yang didalamnya berisikan uang",
+      "line": 199,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 78,
+      "id": "p199"
+    },
+    {
+      "text": "bahwa setelah berhasil mengambil uang selanjutnya saksi wihanto als hanto bin ratina menghubungi terdakwa dan saksi karya bin tarjo melalui telpon untuk segera menjemput kembali para terdakwa kemudian berempat langsung pergi meninggalkan tempat tersebut dan setelahnya pergi meninggalkan tempat tersebut",
+      "line": 200,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 303,
+      "id": "p200"
+    },
+    {
+      "text": "bahwa tujuan terdakwa mengambil sejumlah uang adalah untuk dimiliki secara melawan hukum karena terdakwa mengambilnya tanpa seizin dari pemiliknya atau tidak dikehendaki oleh yang berhak yaitu saksi",
+      "line": 201,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "p201"
+    },
+    {
+      "text": "bahwa uang yang diambil dargi rumah saksi korban ida widianingsih binti otong efendi sebesar rp 8 000 000 delapan juta rupiah",
+      "line": 202,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 125,
+      "id": "p202"
+    },
+    {
+      "text": "dengan demikian unsur ini telah terbukti secara sah menurut hukum",
+      "line": 203,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "p203"
+    },
+    {
+      "text": "ad 5 unsur yang untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau jabatan palsu",
+      "line": 204,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "p204"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang dikaitkan dengan bukti bukti yang ada dimana terbukti",
+      "line": 205,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 98,
+      "id": "p205"
+    },
+    {
+      "text": "bahwa ia terdakwa daryuyana alias tompel bin alm takadi bersama sama dengan saksi moh rouf alias rouf bin alm asan yang penuntutannya dalam berkas perkara terpisah saksi wihanto als hanto bin ratina dan saksi karya bin tarjo pada hari kamis tanggal 21 februari 2019 sekitar jam 22 00 wib bertempat dirumah saksi korban ida widianingsih binti otong efendi yang beralamatkan di komplek bima pertamina jalan sungai langkat no f 353 rt 01 rw 05 desa kalikoa kecamatan kedawung kabupaten cirebon telah mengambil barang sesuatu berupa uang tunai yang berada didalam celengan berwarna biru dan pink dengan sebesar rp 8 000 000 delapan juta rupiah yang seluruhnya atau sebagian milik orang lain yaitu milik saksi korban ida widianingsih binti otong efendi atau orang lain selain ia para terdakwa pada malam hari dalam pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang adanya disitu tidak diketahui atau tidak dikehendaki oleh yang berhak yang dilakukan oleh dua orang atau lebih secara bersekutu dan untuk dapat mencapai barang untuk diambilnya dilakukan dengan memanjat",
+      "line": 206,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1081,
+      "id": "p206"
+    },
+    {
+      "text": "bahwa barang barang yang hilang adalah uang tunai yang berada didalam celengan berwarna biru dan pink dengan sebesar rp 8 000 000 delapan juta rupiah",
+      "line": 207,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 149,
+      "id": "p207"
+    },
+    {
+      "text": "bahwa mengambil barang barang dari uang tunai yang berada didalam celengan berwarna biru dan pink",
+      "line": 208,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 97,
+      "id": "p208"
+    },
+    {
+      "text": "bahwa berawal kedatangan saksi wihanto als hanto bin ratina saksi moh rouf alias rouf bin alm asan dan saksi karya bin tarjo dirumahnya dengan menggunakan 1 satu unit sepeda motor yamaha mio z kemudian mengajak untuk mengambil barang milik saksi korban ida widianingsih binti otong efendi yang ada didalam rumahnya yang kebetulan lokasinya berada di dekat rumah terdakwa",
+      "line": 209,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 370,
+      "id": "p209"
+    },
+    {
+      "text": "bahwa selanjutnya saksi wihanto alias hanto menyuruh terdakwa untuk mengecek rumah kosong milik saksi korban ida widianingsih binti otong efendi lalu terdakwa langsung mengecek rumah tersebut dengan menggunakan 1 satu unit sepeda motor suzuki shogun warna hitam",
+      "line": 210,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 261,
+      "id": "p210"
+    },
+    {
+      "text": "bahwa setelah terdakwa melihat rumah tersebut kosong dan tidak ada penghuninya kembali ke rumahnya untuk memberitahukan pada saksi wihanto als hanto bin ratina rumah tersebut kosong",
+      "line": 211,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 181,
+      "id": "p211"
+    },
+    {
+      "text": "bahwa selanjutnya terdakwa saksi wihanto als hanto bin ratina saksi moh rouf alias rouf bin alm asan dan saksi karya bin tarjo menuju rumah saksi korban ida widianingsih binti otong efendi dengan menggunakan 1 satu unit sepeda motor yamaha mio z dan menggunakan 1 satu unit sepeda motor suzuki shogun",
+      "line": 212,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 300,
+      "id": "p212"
+    },
+    {
+      "text": "bahwa setelah di tempat tersebut terdakwa dan saksi karya bin tarjo menurunkan saksi wihanto als hanto bin ratina dan saksi moh rouf alias rouf bin alm asan yang bertugas masuk ke dalam rumah untuk mengambil barang kemudian terdakwa dan saksi karya bin tarjo langsung pergi di alfa dekat rumah tersebut sambil menunggu telfon dari saksi wihanto als hanto bin ratina apabila telah berhasil mengambil barang yang ada di dalam rumah tersebut",
+      "line": 213,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 438,
+      "id": "p213"
+    },
+    {
+      "text": "bahwa selanjutnya saksi abdul rouf dan saksi wihanto als hanto bin ratina masuk kedalam rumah dengan cara memanjat tembok samping rumah saksi korban dengan saling membantu yaitu saksi abdul rouf naik ke tembok tersebut dengan bantuan saksi wihanto als hanto bin ratina yang berdiri lalu naik ke punggung saksi wihanto als hanto bin ratina",
+      "line": 214,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 338,
+      "id": "p214"
+    },
+    {
+      "text": "bahwa setelah saksi abdul rouf berhasil naik kemudian saksi wihanto als hanto bin ratina berpegangan ke kaki saksi abdul rouf dan naik ke tembok tersebut",
+      "line": 215,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 153,
+      "id": "p215"
+    },
+    {
+      "text": "bahwa setelah berhasil naik ke atas tembok tersebut lalu berjalan merayap di atas tembok bersama sama membuka genting rumah tersebut dan masuk ke dalam kamar",
+      "line": 216,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 157,
+      "id": "p216"
+    },
+    {
+      "text": "bahwa kemudian mengambil barang berupa celengan yang didalamnya berisikan uang",
+      "line": 217,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 78,
+      "id": "p217"
+    },
+    {
+      "text": "bahwa setelah berhasil mengambil uang selanjutnya saksi wihanto als hanto bin ratina menghubungi terdakwa dan saksi karya bin tarjo melalui telpon untuk segera menjemput kembali para terdakwa kemudian berempat langsung pergi meninggalkan tempat tersebut dan setelahnya pergi meninggalkan tempat tersebut",
+      "line": 218,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 303,
+      "id": "p218"
+    },
+    {
+      "text": "bahwa tujuan terdakwa mengambil sejumlah uang adalah untuk dimiliki secara melawan hukum karena terdakwa mengambilnya tanpa seizin dari pemiliknya atau tidak dikehendaki oleh yang berhak yaitu saksi",
+      "line": 219,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "p219"
+    },
+    {
+      "text": "bahwa uang yang diambil dargi rumah saksi korban ida widianingsih binti otong efendi sebesar rp 8 000 000 delapan juta rupiah",
+      "line": 220,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 125,
+      "id": "p220"
+    },
+    {
+      "text": "dengan demikian unsur ini telah terbukti secara sah menurut hukum",
+      "line": 221,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "p221"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya akan dipertimbangkan dari serangkaian perbuatan yang terbukti dilakukan terdakwa tersebut apakah terdakwa dapat dipersalahkan melakukan tindak pidana sebagaimana didakwakan oleh penuntut umum dan karenanya dapat dijatuhi pidana",
+      "line": 140,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 255,
+      "id": "c140"
+    },
+    {
+      "text": "menimbang bahwa terdakwa diajukan ke persidangan oleh penuntut umum dengan surat dakwaan yang disusun secara tunggal yakni melanggar sebagaimana diatur dalam pasal 363 ayat 1 ke 3 ke 4 ke 5 kuhp idana",
+      "line": 141,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 200,
+      "id": "c141"
+    },
+    {
+      "text": "menimbang bahwa akan dipertimbangkan dakwaan penuntut umum sebagaimana diatur dan diancam dalam pasal 363 ayat 1 ke 3 ke 4 ke 5 kuhp yang menurut perumusan deliknya mengandung unsur unsur",
+      "line": 142,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 187,
+      "id": "c142"
+    },
+    {
+      "text": "barang siapa",
+      "line": 143,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 12,
+      "id": "c143"
+    },
+    {
+      "text": "mengambil barang sesuatu dengan maksud untuk dimiliki secara melawan hukum yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 144,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 125,
+      "id": "c144"
+    },
+    {
+      "text": "yang dilakukan oleh 2 orang atau lebih bersekutu",
+      "line": 145,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 48,
+      "id": "c145"
+    },
+    {
+      "text": "dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya dilakukan oleh orang yang ada disitu tidak diketahui atau bertentangan dengan orang yang berhak",
+      "line": 146,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 184,
+      "id": "c146"
+    },
+    {
+      "text": "yang untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau jabatan palsu",
+      "line": 147,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 207,
+      "id": "c147"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-3, ke-4, ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 140,
+        "start_column": 0,
+        "end_line": 221,
+        "end_column": 65
+      },
+      "passage_ids": [
+        "p148",
+        "p149",
+        "p150_1",
+        "p150_2",
+        "p151",
+        "p152",
+        "p153",
+        "p154",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204",
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221"
+      ],
+      "context_ids": [
+        "c140",
+        "c141",
+        "c142",
+        "c143",
+        "c144",
+        "c145",
+        "c146",
+        "c147"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 148,
+            "start_column": 0,
+            "end_line": 150,
+            "end_column": 479
+          },
+          "passage_ids": [
+            "p148",
+            "p149",
+            "p150_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 unsur mengambil barang sesuatu dengan maksud untuk dimiliki secara melawan hukum yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 150,
+            "start_column": 479,
+            "end_line": 167,
+            "end_column": 65
+          },
+          "passage_ids": [
+            "p150_2",
+            "p151",
+            "p152",
+            "p153",
+            "p154",
+            "p155",
+            "p156",
+            "p157",
+            "p158",
+            "p159",
+            "p160",
+            "p161",
+            "p162",
+            "p163",
+            "p164",
+            "p165",
+            "p166",
+            "p167"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 unsur yang dilakukan oleh 2 orang atau lebih bersekutu",
+          "source_span": {
+            "start_line": 168,
+            "start_column": 0,
+            "end_line": 185,
+            "end_column": 65
+          },
+          "passage_ids": [
+            "p168",
+            "p169",
+            "p170",
+            "p171",
+            "p172",
+            "p173",
+            "p174",
+            "p175",
+            "p176",
+            "p177",
+            "p178",
+            "p179",
+            "p180",
+            "p181",
+            "p182",
+            "p183",
+            "p184",
+            "p185"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 unsur dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya dilakukan oleh orang yang ada disitu tidak diketahui atau bertentangan dengan orang yang berhak",
+          "source_span": {
+            "start_line": 186,
+            "start_column": 0,
+            "end_line": 203,
+            "end_column": 65
+          },
+          "passage_ids": [
+            "p186",
+            "p187",
+            "p188",
+            "p189",
+            "p190",
+            "p191",
+            "p192",
+            "p193",
+            "p194",
+            "p195",
+            "p196",
+            "p197",
+            "p198",
+            "p199",
+            "p200",
+            "p201",
+            "p202",
+            "p203"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "ad 5 unsur yang untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau jabatan palsu",
+          "source_span": {
+            "start_line": 204,
+            "start_column": 0,
+            "end_line": 221,
+            "end_column": 65
+          },
+          "passage_ids": [
+            "p204",
+            "p205",
+            "p206",
+            "p207",
+            "p208",
+            "p209",
+            "p210",
+            "p211",
+            "p212",
+            "p213",
+            "p214",
+            "p215",
+            "p216",
+            "p217",
+            "p218",
+            "p219",
+            "p220",
+            "p221"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 140,
+    "end_line": 221,
+    "source_span": {
+      "start_line": 140,
+      "start_column": 0,
+      "end_line": 221,
+      "end_column": 65
+    },
+    "notes": [
+      "The judgment examines one dakwaan tunggal under Pasal 363; the overall finding begins at line 222 and is excluded."
+    ]
+  }
+}

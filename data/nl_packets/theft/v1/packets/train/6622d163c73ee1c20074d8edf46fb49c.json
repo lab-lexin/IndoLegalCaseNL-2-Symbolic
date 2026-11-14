@@ -1,0 +1,477 @@
+{
+  "packet_id": "6622d163c73ee1c20074d8edf46fb49c",
+  "case_id": "6622d163c73ee1c20074d8edf46fb49c",
+  "case_label": "6622d163c73ee1c20074d8edf46fb49c.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/6622d163c73ee1c20074d8edf46fb49c.xml",
+    "sha256": "dee57723c69425450cba33883090ec2e4be89edf42bf8742cd5212b46d5ca326",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 114,
+      "section": "fakta",
+      "column_start": 127,
+      "column_end": 149,
+      "id": "p114"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barangsiapa menunjukkan tentang subjek hukum atau siapa pelaku yang didakwa melakukan tindak pidana dan pelaku tersebut harus mampu mempertanggungjawabankan perbuatannya menurut hukum",
+      "line": 115,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 226,
+      "id": "p115"
+    },
+    {
+      "text": "menimbang bahwa yang didakwa oleh penuntut umum berdasarkan surat dakwaannya adalah terdakwa rokim bin darja dimana identitas terdakwa yang tertera dalam surat dakwaan penuntut umum pada waktu hakim ketua majelis terdakwa menanyakan terdakwa pada permulaan identitas sidang dan membenarkannya",
+      "line": 116,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 292,
+      "id": "p116"
+    },
+    {
+      "text": "dengan demikian unsur barangsiapa telah terpenuhi",
+      "line": 117,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 49,
+      "id": "p117_1"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang sesuatu",
+      "line": 117,
+      "section": "fakta",
+      "column_start": 50,
+      "column_end": 85,
+      "id": "p117_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud unsur mengambil memindahkan sesuatu dari tempat asal ketempat yang lain yang sebelumnya itu diluar penguasaanya",
+      "line": 118,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 141,
+      "id": "p118"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi saksi dan terdakwa sendiri serta adanya barang bukti terungkap fakta dipersidangan bahwa terdakwa pada hari pada hari sabtu tanggal 17 april 2010 sekitar jam 01 00 wib bertempat di rumah saksi h sawid bin calim yang beralamat di desa jatininggul blok weringin kecamatan terisi kabupaten indramayu terdakwa telah mengambil uang sebesar rp 40 000 000 empat puluh juta rupiah dan 1 satu buah cincin emas dengan berat kurang lebih 5 lima gram",
+      "line": 119,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 476,
+      "id": "p119"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur ini adalah suatu barang kurangnya lebih dari rp 250 dua ratus lima puluh rupiah dalam kasus terdakwa telah mengambil uang milik korban sebesar rp 40 000 000 empat puluh juta rupiah dan 1 satu buah cincin emas dengan berita kurang lebih 5 lima gram oleh karena itu majelis hakim berpendapat bahwa unsur ke dua telah terpenuhi atas perbuatan para terdakwa",
+      "line": 120,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 396,
+      "id": "p120_1"
+    },
+    {
+      "text": "ad",
+      "line": 120,
+      "section": "fakta",
+      "column_start": 397,
+      "column_end": 399,
+      "id": "p120_2"
+    },
+    {
+      "text": "3 unsur yang seluruhnya atau sebagian milik orang lain",
+      "line": 121,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "p121"
+    },
+    {
+      "text": "menimbang bahwa barang yang diambil tersebut baik seluruhnya maupun sebagaian adalah milik orang lain dan sama sekali bukan milik pelaku",
+      "line": 122,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 136,
+      "id": "p122"
+    },
+    {
+      "text": "menimbang bahwa fakta yang terungkap dipersidangan baik keterangan saksi saksi dan keterangan terdakwa dengan dihubungkan adanya barang bukti bahwa terdakwa mengambil uang sebesar rp 40 000 000 empat puluh juta rupiah dan 1 satu buah cincin emas dengan berita kurang lebih 5 lima gram baik sebagian maupun seluruhnya bukan milik terdakwa akan tetapi milik saksi h sawid bin calim oleh karena itu majelis hakim berpendapat bahwa unsur ke tiga telah terpenuhi atas perbuatan terdakwa",
+      "line": 123,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 481,
+      "id": "p123_1"
+    },
+    {
+      "text": "ad",
+      "line": 123,
+      "section": "fakta",
+      "column_start": 482,
+      "column_end": 484,
+      "id": "p123_2"
+    },
+    {
+      "text": "4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 124,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p124"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dalam unsur ini pelaku mengambil dan menguasai barang yang tersebut memang sengaja untuk dimiliki dihaki dan hal itu tidak dikehendaki oleh yang berhak yang punya barang",
+      "line": 125,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "p125"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi saksi dan terdakwa sendiri serta adanya barang bukti terungkap fakta dipersidangan bahwa pada hari sabtu tanggal 17 april 2010 sekitar jam 01 00 wib bertempat di rumah saksi h sawid bin calim yang beralamat di desa jatininggul blok weringin kecamatan terisi kabupaten indramayu terdakwa telah mengambil uang sebesar rp 40 000 000 empat puluh juta rupiah dan 1 satu buah cincin emas dengan berat kurang lebih 5 lima gram milik saksi h sawid bin calim dengan cara saksi darno bin sarka saksi jahrudin alias duding bin dais dan terdakwa mencongkel pintu rumah h sawid bin calim dengan menggunakan linggis sedangkan saksi rosidi alias jiwut bin alm sudirah bertugas untuk menunggu dan mengawasi situasi sambil membawa kayu balok ukuran 1 satu meter selanjutnya saksi darno bin sarka saksi jahrudin alias hidung bin dais dan terdakwa masuk kedalam rumah saksi h sawid bin calim kemudian menghampiri saksi h sawid bin calim yang sedang tidur dikamar yang pintunya tidak terkunci selanjutnya dan kaki saksi h sawid bin merah lalu lalu saksi jahrudin alias duding bin dais men ampel mulut saksi h sawid bin calim dengan menggunakan lakban lalu menutup kepala saksi h sawid bin calim dengan menggunakan taplak meja warna merah kemudian saksi darno bin sarka memukul muka dan menendang dada saksi h sawid bin calim selanjutnya saksi darno bin sarka saksi safrudin alias duding bin dais dan terdakwa menanyakan uang sambil mengancam akan membunuh saksi h sawid bin calim apa bila saksi h sawid bin calim tidak memberitahu dimana tempat penyimpanan uang tersebut karena merasa takut hingga saksi h sawid bin calim memberitahkan bahwa dirinya menyimpan uang dibawah karung berisi dedek kemudian saksi darno bin sarka menuju ketempat atau keruangan yang ditunjukan oleh saksi h sawid bin calim dan berhasil menemukan uang yang dibungkus dengan menggunakan plastic warna hitam tersebut dibawah karung dedek selanjutnya sebelum mereka melarikan diri saksi jahrudin alias duding bin alm dais mengambil paksa cincin emas dengan berat 5 lima gram yang saat itu dipakai di jari tangan saksi h sawid bin calim kemudian mereka kabur meninggalkan saksi h sawid bin calim yang dalam keadaan tangan kaki diikat dan mulut dilakban selanjutnya mereka kembali berkumpul diareal pesawahan desa jatimunggul blok waringin kecamatan terisi kabupaten indramayu lalu saksi darno bin sarka menghitung uang hasil kejahatan tersebut dan setelah dihitung jumlahnya sebesar rp 16 000 000 enam belas juta rupiah lalu terdakwa bertanya kenapa jumlahnya cuma segini kan jumlahnya rp 40 000 000 empat puluh juta rupiah dan dijawab oleh saksi darno bin sarka dari sana hpnya cuma segini selanjutnya uang tersebut dibagi bagi dimana saksi darmo bin sarka mendapat bagian sebesar rp 9 000 000 sembilan juta rupiah sedngkan sisanya sebesar rp 7 000 000 tujuh juta rupiah diserahkan kepada terdakwa saksi rosidi alias jiwut bin alm sudirah dan saksi jahrudin alias duding bin alm dias untuk dibagi tiga oleh karena itu majelis hakim berpendapat bahwa unsur keempat telah terpenuhi atas perbuatan terdakwa",
+      "line": 126,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 3094,
+      "id": "p126_1"
+    },
+    {
+      "text": "ad 5 unsur yang didahului disertai atau diikuti dengan kekerasan terhadap orang dengan maksud mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicurinya",
+      "line": 126,
+      "section": "fakta",
+      "column_start": 3095,
+      "column_end": 3361,
+      "id": "p126_2"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi saksi dan terdakwa sendiri serta adanya barang bukti terungkap fakta dipersidangan bahwa pada hari sabtu tanggal 1 april 2010 sekitar jam 01 00 wib bertempat di rumah saksi h sawid bin calim yang beralamat di desa jatininggul blok weringin kecamatan terisi kabupaten indramayu terdakwa telah mengambil uang sebesar rp 40 000 000 empat puluh juta rupiah dan 1 satu buah cincin emas dengan berat kurang lebih 5 lima gram milik saksi h sawid bin calim dengan cara saksi darno bin sarka saksi jahrudin alias duding bin dais dan terdakwa mencongkel pintu rumah h sawid bin calim dengan menggunakan linggis sedangkan saksi rosidi alias jiwut bin alm sudirah bertugas untuk menunggu dan mengawasi situasi sambil membawa kayu balok ukuran 1 satu meter selanjutnya saksi darno bin sarka saksi jahrudin alias hidung bin dais dan terdakwa masuk kedalam rumah saksi h sawid bin calim kemudian menghampiri saksi h sawid bin calim yang sedang tidur dikamar yang pintunya tidak terkunci selanjutnya dan kaki saksi h sawid bin calim diikat oleh terdakwa dengan menggunakan tali plastic tali rapiah warna merah lalu lalu saksi jahrudin alias duding bin dais men ampel mulut saksi h sawid bin calim dengan menggunakan lakban lalu menutup kepala saksi h sawid bin calim dengan menggunakan taplak meja warna merah kemudian saksi darno bin sarka memukul muka dan menendang dada saksi h sawid bin calim selanjutnya saksi darno bin sarka saksi safrudin alias duding bin dais dan terdakwa menanyakan uang sambil mengancam akan membunuh saksi h sawid bin calim apa bila saksi h sawid bin calim tidak memberitahu dimana tempat penyimpanan uang tersebut karena merasa takut hingga saksi h sawid bin calim memberitahkan bahwa dirinya menyimpan uang dibawah karung berisi dedek kemudian saksi darno bin sarka menuju ketempat atau keruangan yang ditunjukan oleh saksi h sawid bin calim dan berhasil menemukan uang yang dibungkus dengan menggunakan plastic warna hitam tersebut dibawah karung dedek selanjutnya sebelum mereka melarikan diri saksi jahrudin alias duding bin alm dais mengambil paksa cincin emas dengan berat 5 lima gram yang saat itu dipakai di jari tangan saksi h sawid bin calim kemudian mereka kabur meninggalkan saksi h sawid bin calim yang dalam keadaan tangan kaki diikat dan mulut dilakban selanjutnya mereka kembali berkumpul diareal pesawahan desa jatimunggul blok waringin kecamatan terisi kabupaten indramayu lalu saksi darno bin sarka menghitung uang hasil kejahatan tersebut dan setelah dihitung jumlahnya sebesar rp 16 000 000 enam belas juta rupiah lalu terdakwa bertanya kenapa jumlahnya cuma segini kan jumlahnya rp 40 000 000 empat puluh selanjutnya uang tersebut dibagi bagi dimana saksi darmo bin sarka mendapat bagian sebesar rp 9 000 000 sembilan juta rupiah sedngkan sisanya sebesar rp 7 000 000 tujuh juta rupiah diserahkan kepada terdakwa saksi rosidi alias jiwut bin alm sudirah dan saksi jahrudin alias duding bin alm dias untuk dibagi tiga oleh karena itu majelis hakim berpendapat bahwa unsur kelima telah terpenuhi atas perbuatan terdakwa",
+      "line": 127,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 3090,
+      "id": "p127"
+    },
+    {
+      "text": "ad 6 unsur yang dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya",
+      "line": 128,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 104,
+      "id": "p128"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi saksi dan terdakwa sendiri serta adanya barang bukti terungkap fakta dipersidangan bahwa pada hari sabtu tanggal 17 april 2010 sekitar jam 01 00 wib bertempat di rumah saksi h sawid bin calim yang beralamat di desa jatininggul blok weringin kecamatan terisi kabupaten indramayu terdakwa telah mengambil uang sebesar rp 40 000 000 empat puluh juta rupiah dan 1 satu buah cincin emas dengan berat kurang lebih 5 lima gram milik saksi h sawid bin calim oleh karena itu majelis hakim berpendapat bahwa unsur keenam telah terpenuhi atas perbuatan terdakwa",
+      "line": 129,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 588,
+      "id": "p129"
+    },
+    {
+      "text": "ad 7 unsur dilakukan oleh dua orang atau lebih secara bersama sama",
+      "line": 130,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 66,
+      "id": "p130"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dalam unsur ini adalah suatu perbuatan yang dikerjakan dilakukan oleh satu orang lebih dengan kerja sama dari fakta fakta yang terungkap dipersidangan dihubungkan dengan adanya barang bukti bahwa pada hari sabtu tanggal 17 april 2010 sekitar jam 01 00 wib bertempat di rumah saksi h sawid bin calim yang beralamat di desa jatininggul blok weringin kecamatan terisi kabupaten indramayu terdakwa dan saksi rosidi alias jiwut bin alm sudirah saksi fahrudin alias duding bin alm dais saksi darno bin sarka telah mengambil uang sebesar rp 40 000 000 empat puluh juta rupiah dan 1 satu buah cincin emas dengan berat kurang lebih 5 lima gram milik saksi h sawid bin calim oleh karena itu majelis hakim berpendapat bahwa unsur ketujuh telah terpenuhi atas perbuatan para terdakwa",
+      "line": 131,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 801,
+      "id": "p131_1"
+    },
+    {
+      "text": "ad 8 unsur untuk sampai pada tempat barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu",
+      "line": 131,
+      "section": "fakta",
+      "column_start": 802,
+      "column_end": 942,
+      "id": "p131_2"
+    },
+    {
+      "text": "menimbang bahwa unsur ini bersifat arternatif apabila salah satu unsur terbukti maka unsur lain tidak perlu dibuktikan",
+      "line": 132,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 118,
+      "id": "p132"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi saksi dan terdakwa sendiri serta adanya barang bukti terungkap fakta dipersidangan bahwa pada hari sabtu tanggal 17 april 2010 sekitar jam 01 00 wib bertempat di rumah saksi h sawid bin calim yang beralamat di desa jatininggul blok weringin kecamatan terisi kabupaten indramayu terdakwa telah mengambil uang sebesar rp 40 000 000 empat puluh juta rupiah dan 1 satu buah cincin emas dengan berat kurang lebih 5 lima gram milik saksi h sawid bin calim dengan cara saksi darno bin sarka saksi jahrudin alias duding bin dais dan terdakwa mencongkel pintu rumah h sawid bin calim dengan menggunakan linggis sedangkan saksi rosidi alias jiwut bin alm sudirah bertugas untuk menunggu dan mengawasi situasi sambil membawa kayu balok ukuran 1 satu meter selanjutnya saksi darno bin sarka saksi jahrudin alias hidung bin dais dan terdakwa masuk kedalam rumah saksi h sawid bin calim kemudian menghampiri saksi h sawid bin calim yang sedang tidur dikamar yang pintunya tidak terkunci selanjutnya dan kaki saksi h sawid bin calim diikat oleh terdakwa dengan menggunakan tali plastic tali rapiah warna merah lalu lalu saksi jahrudin alias duding bin dais men ampel mulut saksi h sawid bin calim dengan menggunakan lakban lalu menutup kepala saksi h sawid bin calim dengan menggunakan taplak meja warna merah kemudian saksi darno bin sarka memukul muka dan menendang dada saksi h sawid bin calim selanjutnya saksi darno bin sarka saksi safrudin alias duding bin dais dan terdakwa menanyakan uang sambil mengancam akan membunuh saksi h sawid bin calim apa bila saksi h sawid bin calim tidak memberitahu dimana tempat penyimpanan uang tersebut karena merasa takut hingga saksi h sawid bin calim memberitahkan bahwa dirinya menyimpan uang dibawah karung berisi dedek kemudian saksi darno bin sarka menuju ketempat atau keruangan yang ditunjukan oleh saksi h sawid bin calim dan berhasil menemukan uang yang dibungkus dengan menggunakan plastic warna hitam tersebut dibawah karung dedek selanjutnya sebelum mereka melarikan diri saksi jahrudin alias duding bin alm dais mengambil paksa cincin emas dengan berat 5 lima gram yang saat itu dipakai di jari tangan saksi h sawid bin calim kemudian mereka kabur meninggalkan saksi h sawid bin calim yang dalam keadaan tangan kaki diikat dan mulut dilakban selanjutnya mereka kembali berkumpul diareal pesawahan desa jatimunggul blok waringin kecamatan terisi kabupaten indramayu lalu saksi darno bin sarka menghitung uang hasil kejahatan tersebut dan setelah dihitung kenapa jumlahnya cuma segini kan jumlahnya rp 40 000 000 empat puluh juta rupiah dan dijawab oleh saksi darno bin sarka dari sana hpnya cuma segini selanjutnya uang tersebut dibagi bagi dimana saksi darmo bin sarka mendapat bagian sebesar rp 9 000 000 sembilan juta rupiah sedngkan sisanya sebesar rp 7 000 000 tujuh juta rupiah diserahkan kepada terdakwa saksi rosidi alias jiwut bin alm sudirah dan saksi jahrudin alias duding bin alm dias untuk dibagi tiga oleh karena itu majelis hakim berpendapat bahwa unsur kedelapan telah terpenuhi atas perbuatan terdakwa",
+      "line": 133,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 3095,
+      "id": "p133"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh jaksa penuntut umum dengan dakwaan tunggal pasal 365 ayat 1 dan ayat 2 ke 1 ke 2 dan ke 3 kuhp",
+      "line": 106,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 138,
+      "id": "c106"
+    },
+    {
+      "text": "menimbang bahwa pasal 365 ayat 1 dan ayat 2 ke 1 ke 2 dan ke 3 kuhp unsur unsurnya sebagai berikut",
+      "line": 107,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 98,
+      "id": "c107"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 108,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c108"
+    },
+    {
+      "text": "3 yang seluruhnya atau sebagian milik orang lain",
+      "line": 109,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 48,
+      "id": "c109"
+    },
+    {
+      "text": "4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 110,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c110"
+    },
+    {
+      "text": "5 yang didahului disertai atau diikuti dengan kekerasan terhadap orang dengan maksud mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicurinya",
+      "line": 111,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 257,
+      "id": "c111"
+    },
+    {
+      "text": "6 yang dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya",
+      "line": 112,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "c112"
+    },
+    {
+      "text": "7 yang dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 113,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "c113"
+    },
+    {
+      "text": "8 untuk sampai pada tempat barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai kunci palsu",
+      "line": 114,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 126,
+      "id": "c114"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat 1 dan ayat 2 ke 1 ke 2 dan ke 3 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 106,
+        "start_column": 0,
+        "end_line": 133,
+        "end_column": 3095
+      },
+      "passage_ids": [
+        "p114",
+        "p115",
+        "p116",
+        "p117_1",
+        "p117_2",
+        "p118",
+        "p119",
+        "p120_1",
+        "p120_2",
+        "p121",
+        "p122",
+        "p123_1",
+        "p123_2",
+        "p124",
+        "p125",
+        "p126_1",
+        "p126_2",
+        "p127",
+        "p128",
+        "p129",
+        "p130",
+        "p131_1",
+        "p131_2",
+        "p132",
+        "p133"
+      ],
+      "context_ids": [
+        "c106",
+        "c107",
+        "c108",
+        "c109",
+        "c110",
+        "c111",
+        "c112",
+        "c113",
+        "c114"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 114,
+            "start_column": 127,
+            "end_line": 117,
+            "end_column": 50
+          },
+          "passage_ids": [
+            "p114",
+            "p115",
+            "p116",
+            "p117_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 unsur mengambil barang sesuatu",
+          "source_span": {
+            "start_line": 117,
+            "start_column": 50,
+            "end_line": 120,
+            "end_column": 396
+          },
+          "passage_ids": [
+            "p117_2",
+            "p118",
+            "p119",
+            "p120_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 unsur yang seluruhnya atau sebagian milik orang lain",
+          "source_span": {
+            "start_line": 120,
+            "start_column": 396,
+            "end_line": 123,
+            "end_column": 482
+          },
+          "passage_ids": [
+            "p120_2",
+            "p121",
+            "p122",
+            "p123_1"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 123,
+            "start_column": 482,
+            "end_line": 126,
+            "end_column": 3095
+          },
+          "passage_ids": [
+            "p123_2",
+            "p124",
+            "p125",
+            "p126_1"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "ad 5 unsur yang didahului disertai atau diikuti dengan kekerasan terhadap orang",
+          "source_span": {
+            "start_line": 126,
+            "start_column": 3095,
+            "end_line": 127,
+            "end_column": 3090
+          },
+          "passage_ids": [
+            "p126_2",
+            "p127"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "ad 6 unsur yang dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya",
+          "source_span": {
+            "start_line": 128,
+            "start_column": 0,
+            "end_line": 129,
+            "end_column": 588
+          },
+          "passage_ids": [
+            "p128",
+            "p129"
+          ]
+        },
+        {
+          "id": "a1_u7",
+          "heading": "ad 7 unsur dilakukan oleh dua orang atau lebih secara bersama sama",
+          "source_span": {
+            "start_line": 130,
+            "start_column": 0,
+            "end_line": 131,
+            "end_column": 802
+          },
+          "passage_ids": [
+            "p130",
+            "p131_1"
+          ]
+        },
+        {
+          "id": "a1_u8",
+          "heading": "ad 8 unsur untuk sampai pada tempat barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu",
+          "source_span": {
+            "start_line": 131,
+            "start_column": 802,
+            "end_line": 133,
+            "end_column": 3095
+          },
+          "passage_ids": [
+            "p131_2",
+            "p132",
+            "p133"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 106,
+    "end_line": 133,
+    "source_span": {
+      "start_line": 106,
+      "start_column": 0,
+      "end_line": 133,
+      "end_column": 3095
+    },
+    "notes": [
+      "Teks membuka analisis sebagai dakwaan tunggal. Daftar unsur pembuka melompat dari nomor 1 ke nomor 3; pembahasan tetap memuat Ad 2. Heading Ad 3 dan Ad 4 terbelah antara baris 120/121 dan 123/124; batasnya dipertahankan sesuai teks."
+    ]
+  }
+}

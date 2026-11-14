@@ -1,0 +1,443 @@
+{
+  "packet_id": "da59fc3895b141c3613807ca12a25aa3",
+  "case_id": "da59fc3895b141c3613807ca12a25aa3",
+  "case_label": "da59fc3895b141c3613807ca12a25aa3.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/da59fc3895b141c3613807ca12a25aa3.xml",
+    "sha256": "ee5d8df02532af21093aeb33e59e871f49a43e9f428f90780456ca2daa160f02",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barangsiapa",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 93,
+      "column_end": 109,
+      "id": "p222"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barangsiapa adalah menunjuk kepada manusia sebagai subyek hukum pendukung hak dan kewajiban yaitu setiap orang atau siapa saja yang melakukan perbuatan yang dapat dihukum dan perbuatan tersebut dapat dipertanggungjawabkan kepadanya",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 261,
+      "id": "p223"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara ini jaksa penuntut umum telah menghadapkan kemuka persidangan seorang yang bayu dwi saputro bin amirudin mistar sebagai terdakwa yang merupakan subyek hukum setelah diperiksa ternyata identitas dengan segala jati dirinya benar sama dan sesuai dengan identitas pada surat dakwaan jaksa penuntut umum dan cakap bertindak sehingga perbuatan yang dilakukan oleh terdakwa dapat dipertanggungjawabkan kepadanya",
+      "line": 224,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 434,
+      "id": "p224"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur barangsiapa telah terpenuhi",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "p225_1"
+    },
+    {
+      "text": "ad 2 mengambil suatu barang",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 66,
+      "column_end": 93,
+      "id": "p225_2"
+    },
+    {
+      "text": "menimbang bahwa unsur mengambil sesuatu barang menunjuk pada beralihnya tempat dan kedudukan suatu barang dari tempat semula ke tempat tertentu",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 143,
+      "id": "p226"
+    },
+    {
+      "text": "menimbang bahwa pada hari jumat tanggal 12 april 2019 sekitar pukul 02 00 wib di area gate 2 pltu karangkandri saksi sutiono telah mengambil plat stenless dengan ukuran _unk_ sebanyak 22 dua puluh dua lembar tanpa seijin pemiliknya dengan bantuan yang pada saat itu saksi sutiono kurang paham siapa yang membantu mengangkut plat tersebut yang di ketahui kemudian adalah saksi singgih saksi gatot dan saksi taufik atas perintah atau suruhan terdakwa dari laydown 2 ke dalam mobil pick up yang digunakan untuk mengangkut plat stenless tersebut yang rencana akan di jual di kahuripan yang kemudian tertangkap oleh security pltu cilacap",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 632,
+      "id": "p227"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur mengambil suatu barang telah terpenuhi",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 76,
+      "id": "p228_1"
+    },
+    {
+      "text": "ad 3 sama sekali atau sebagian termasuk kepunyaan oranglain",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 77,
+      "column_end": 136,
+      "id": "p228_2"
+    },
+    {
+      "text": "menimbang bahwa unsur yang sebagian milik atau seluruhnya milik orang lain menunjuk pada kepemilikan barang yang diambil adalah bukan milik terdakwa",
+      "line": 229,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 148,
+      "id": "p229"
+    },
+    {
+      "text": "menimbang bahwa barang milik pt sumber segara primadaya berupa plat stainless terletak di area laydown 2 proyek pltu cilacap ikut jalan lingkar timur desa karangkandri kecamatan kesugihan kabupaten cilacap yang di ambil oleh saksi sutiono atas suruhan terdakwa untuk memindahkan ke dalam pick up yang pada saat itu terdakwa diperbantukan pada pltu cilacap",
+      "line": 230,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 355,
+      "id": "p230"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur sama sekali atau sebagian termasuk kepunyaan oranglain telah terpenuhi",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 108,
+      "id": "p231_1"
+    },
+    {
+      "text": "ad 4 dengan maksud akan memiliki barang itu dengan melawan hak",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 109,
+      "column_end": 171,
+      "id": "p231_2"
+    },
+    {
+      "text": "menimbang bahwa unsur dengan maksud untuk dimiliki menunjuk pada perwujudan dan tujuan dari pada niat terdakwa yakni untuk dimiliki",
+      "line": 232,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "p232"
+    },
+    {
+      "text": "menimbang bahwa pemindahan plat stenless dari area laydown 2 proyek pltu cilacap ke mobil pick up yang nanti niat terdakwa akan jual di kuripan dengan tujuan mendapatkan uang dan uang hasil penjualan plat stenless tersebut akan di bagi kepada terdakwa saksi singgih saksi taufik cahyono dan saksi gatot subroto",
+      "line": 233,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 310,
+      "id": "p233"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur dengan maksud akan memiliki barang itu dengan melawan hak telah terpenuhi",
+      "line": 234,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 111,
+      "id": "p234_1"
+    },
+    {
+      "text": "ad 5 pada malam hari dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya",
+      "line": 234,
+      "section": "pertimbangan_hukum",
+      "column_start": 112,
+      "column_end": 194,
+      "id": "p234_2"
+    },
+    {
+      "text": "menimbang bahwa unsur yang dilakukan pada waktu malam hari yaitu waktu antara matahari terbenam dan terbit dalam sebuah pekarangan tertutup",
+      "line": 235,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 139,
+      "id": "p235"
+    },
+    {
+      "text": "menimbang bahwa waktu terjadinya pengambilan plat stenless dengan ukuran _unk_ sebanyak 22 dua puluh dua lembar pada hari jumat tanggal 12 april 2019 sekitar pukul 02 00 wib sekira pukul 02 00 wib di area laydown 2 pltu karangkandri yang mana area laydown 2 pltu karangkandri merupakan sebuah pekarangan yang tertutup dan untuk memasukinya di perlukan ijin khusus",
+      "line": 236,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 363,
+      "id": "p236"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur pada malam hari dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya telah terpenuhi",
+      "line": 237,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "p237_1"
+    },
+    {
+      "text": "ad 6 dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 237,
+      "section": "pertimbangan_hukum",
+      "column_start": 132,
+      "column_end": 185,
+      "id": "p237_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dua orang bersama sama atau lebih adalah saling bantu membantu bersama sama dalam melakukan tindak pidana",
+      "line": 238,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 135,
+      "id": "p238"
+    },
+    {
+      "text": "menimbang bahwa terdakwa bersama sama dengan terdakwa saksi singgih saksi taufik cahyono dan saksi gatot subroto melakukan tindakan mengambil plat stenless sejumlah 22 dua puluh dua lembar yang merupakan milik pt sumber segara primadaya yang terletak di area laydown 2 proyek pltu cilacap ikut jalan lingkar timur desa karangkandri kecamatan kesugihan kabupaten cilacap",
+      "line": 239,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 369,
+      "id": "p239"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur dilakukan oleh dua orang bersama sama atau lebih telah terpenuhi",
+      "line": 240,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 102,
+      "id": "p240"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c214"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal 363 ayat 1 3 4 kitab undang undang hukum pidana yang unsur unsurnya adalah sebagai berikut",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 202,
+      "id": "c215"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c216"
+    },
+    {
+      "text": "2 mengambil suatu barang",
+      "line": 217,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 24,
+      "id": "c217"
+    },
+    {
+      "text": "3 sama sekali atau sebaian termasuk kepunyaan oranglain",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "c218"
+    },
+    {
+      "text": "4 dengan maksud akan memiliki barang itu dengan melawan hak",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "c219"
+    },
+    {
+      "text": "5 pada malam hari dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 79,
+      "id": "c220"
+    },
+    {
+      "text": "6 dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 50,
+      "id": "c221"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c222"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 363 ayat 1 3 4 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 215,
+        "start_column": 0,
+        "end_line": 240,
+        "end_column": 102
+      },
+      "passage_ids": [
+        "p222",
+        "p223",
+        "p224",
+        "p225_1",
+        "p225_2",
+        "p226",
+        "p227",
+        "p228_1",
+        "p228_2",
+        "p229",
+        "p230",
+        "p231_1",
+        "p231_2",
+        "p232",
+        "p233",
+        "p234_1",
+        "p234_2",
+        "p235",
+        "p236",
+        "p237_1",
+        "p237_2",
+        "p238",
+        "p239",
+        "p240"
+      ],
+      "context_ids": [
+        "c215",
+        "c216",
+        "c217",
+        "c218",
+        "c219",
+        "c220",
+        "c221",
+        "c222"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barangsiapa",
+          "source_span": {
+            "start_line": 222,
+            "start_column": 93,
+            "end_line": 225,
+            "end_column": 66
+          },
+          "passage_ids": [
+            "p222",
+            "p223",
+            "p224",
+            "p225_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil suatu barang",
+          "source_span": {
+            "start_line": 225,
+            "start_column": 66,
+            "end_line": 228,
+            "end_column": 77
+          },
+          "passage_ids": [
+            "p225_2",
+            "p226",
+            "p227",
+            "p228_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 sama sekali atau sebagian termasuk kepunyaan oranglain",
+          "source_span": {
+            "start_line": 228,
+            "start_column": 77,
+            "end_line": 231,
+            "end_column": 109
+          },
+          "passage_ids": [
+            "p228_2",
+            "p229",
+            "p230",
+            "p231_1"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 dengan maksud akan memiliki barang itu dengan melawan hak",
+          "source_span": {
+            "start_line": 231,
+            "start_column": 109,
+            "end_line": 234,
+            "end_column": 112
+          },
+          "passage_ids": [
+            "p231_2",
+            "p232",
+            "p233",
+            "p234_1"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 pada malam hari dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya",
+          "source_span": {
+            "start_line": 234,
+            "start_column": 112,
+            "end_line": 237,
+            "end_column": 132
+          },
+          "passage_ids": [
+            "p234_2",
+            "p235",
+            "p236",
+            "p237_1"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6 dilakukan oleh dua orang bersama sama atau lebih",
+          "source_span": {
+            "start_line": 237,
+            "start_column": 132,
+            "end_line": 240,
+            "end_column": 102
+          },
+          "passage_ids": [
+            "p237_2",
+            "p238",
+            "p239",
+            "p240"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 214,
+    "end_line": 240,
+    "source_span": {
+      "start_line": 214,
+      "start_column": 0,
+      "end_line": 240,
+      "end_column": 102
+    },
+    "notes": [
+      "Line 218 spells 'sebaian' in the element inventory; the later Ad 3 heading spells 'sebagian'. Both source forms are preserved.",
+      "Line 239 says 'terdakwa bersama sama dengan terdakwa saksi'; the repeated wording is preserved as written."
+    ]
+  }
+}

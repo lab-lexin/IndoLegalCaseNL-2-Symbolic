@@ -1,0 +1,733 @@
+{
+  "packet_id": "1f5243be6cae7bd371f3705c7f480604",
+  "case_id": "1f5243be6cae7bd371f3705c7f480604",
+  "case_label": "1f5243be6cae7bd371f3705c7f480604.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/1f5243be6cae7bd371f3705c7f480604.xml",
+    "sha256": "21401dd147eae75a22656b34e248d846c9b6d8538e5347933f142868732aba56",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 294,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p294"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barang siapa adalah subyek hukum yang dapat dimintai pertanggungjawaban atas perbuatan yang dilakukannya secara hukum khususnya menurut hukum pidana serta tidak ada alasan pemaaf dan atau pembenar yang dapat menghapuskan pidananya",
+      "line": 295,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 273,
+      "id": "p295"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur setiap orang adalah setiap manusia orang per orang sebagai subyek hukum baik anak anak usia 12 tahun sampai dengan 18 tahun vide putusan mahkamah konstitusi nomor 1 puu viii 2010 maupun orang dewasa yang didakwa telah melakukan suatu tindak pidana yang ketika dihadirkan ke muka persidangan dalam keadaan sehat jasmani dan sehat rohani sehingga dapat dimintakan pertanggungjawaban pidana atas dirinya dengan identitas yang benar dan jelas sehingga tidak terjadi kesalahan dalam meletakkan suatu status hukum terdakwa atas diri seseorang atau error in persona",
+      "line": 296,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 601,
+      "id": "p296"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap di persidangan terdakwa i kunarto als bagong bin sujali terdakwa ii zaenudin als bodong bin siswadi dan terdakwa iii ragil kustopo als ragil bin parmin telah didakwa oleh penuntut umum melakukan suatu tindak pidana tindak pidana yang dimaksud akan dibuktikan kemudian dengan identitas yang benar sebagaimana ketentuan pasal 155 ayat 1 undang undang nomor 8 tahun 1981 tentang hukum acara pidana hakim ketua majelis telah memenuhi kewajiban beracaranya yaitu menanyakan kepada para terdakwa tentang identitas lengkap dari para terdakwa sebagaimana identitas yang tertera di dalam surat dakwaan penuntut umum dan kemudian telah dibenarkan oleh para terdakwa",
+      "line": 297,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 710,
+      "id": "p297"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap di persidangan secara audio visual keadaan fisik dan jasmani yang baik mampu berinteraksi dengan baik selama persidangan sehingga tidak ada halangan dalam mempertanggungjawabkan perbuatan yang didakwakan kepadanya",
+      "line": 298,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 268,
+      "id": "p298"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ini telah terpenuhi dan terbukti",
+      "line": 299,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 70,
+      "id": "p299"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 300,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "p300"
+    },
+    {
+      "text": "menimbang bahwa yang di maksud dengan mengambil yaitu memindahkan suatu benda dari satu tempat ke tempat lain untuk untuk dikuasainya sedangkan yang di maksud suatu barang adalah baik barang yang berwujud maupun barang yang tidak berwujud yang mempunyai nilai ekonomis bagi pemilik maupun orang lain barang tersebut seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 301,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 361,
+      "id": "p301"
+    },
+    {
+      "text": "menimbang bahwa pada hari selasa tanggal 16 mei 2017 sekira pukul 20 00 wib bertempat di tower seluler di daerah rongkop kab",
+      "line": 302,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 124,
+      "id": "p302"
+    },
+    {
+      "text": "gunungkdul terdakwa i kunarto als bagong terdakwa ii zaenudin als bodong dan terdakwa iii ragil kustopo alias ragil telah mengambil accu baterai kering disebuah tower",
+      "line": 303,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 166,
+      "id": "p303"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi agus sigit pamungkas s h saksi wisnu aji widi saksi mochamad adi lesmana dan saksi solikin mohammad kuwat serta pengakuan para terdakwa bahwa accu baterai kering yang diambil oleh terdakwa i kunarto als bagong terdakwa ii zaenudin als bodong dan terdakwa iii ragil kustopo alias ragil berjumlah kurang lebih sebanyak 24 dua puluh empat buah adalah milik pt xl dan pt hcl",
+      "line": 304,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 415,
+      "id": "p304"
+    },
+    {
+      "text": "menimbang bahwa yang melakukan penangkapan terhadap para terdakwa yaitu saksi agus sigit pamungkas dan saksi wisnu aji widi karena mendapatkan informasi dari saksi mochamad adi lesmana bahwa di tower tempat kejadian telah ada kegiatan yang dilakukan diluar aktifitas atau yang merupakan kegiatan dari teknisi yang bertugas di tower tersebut",
+      "line": 305,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 340,
+      "id": "p305"
+    },
+    {
+      "text": "menimbang bahwa setelah saksi agus sigit pamungkas s h saksi wisnu aji widi saksi mochamad adi lesmana dan saksi solikin mohammad kuwat sampai di tempat kejadian melihat bahwa benar telah hilang accu baterai kering sebanyak 24 dua puluh empat buah dengan perincian 16 enam belas buah accu milik pt xl dan 8 delapan buah accu milik pt hcl",
+      "line": 306,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 337,
+      "id": "p306"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian tersebut di atas maka menurut majelis hakim unsur ini telah terbukti",
+      "line": 307,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 103,
+      "id": "p307"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 308,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p308"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud untuk dimiliki yaitu pengambilan itu harus dengan sengaja dan dengan maksud untuk dimilikinya",
+      "line": 309,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 123,
+      "id": "p309"
+    },
+    {
+      "text": "menimbang bahwa untuk menentukan apakah terdakwa tersebut telah melakukan perbuatan perbuatan yang dapat dikualifikasikan sebagai perbuatan melawan hukum atau tidak maka pertama tama perlu dirumuskan tentang tindak pidana yaitu bahwa tindak pidana adalah perbuatan yang oleh masyarakat dipandang sebagai perbuatan yang tidak boleh dilakukan dilarang dilakukan karena akan menghambat tercapainya tata cara dalam pergaulan yang dicita citakan oleh masyarakat tersebut",
+      "line": 310,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 465,
+      "id": "p310"
+    },
+    {
+      "text": "menimbang bahwa jika batasan definisi tentang tindak pidana tersebut kita hubungkan dengan sifat melawan hukum maka tentunya titik berat diletakkan pada kepentigan masyarakat sehingga dengan demikian maka sifat melawan hukum dalam hukum pidana adalah bertentangan dengan hukum dan peraturan perundang undangan",
+      "line": 311,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 309,
+      "id": "p311"
+    },
+    {
+      "text": "menimbang bahwa yang dimakud dengan melawan hukum dalam perkara ini adalah bahwa terdakwa tidak mempunyai alas hak untuk mengambil barang tersebut yang artinya bahwa terdakwa bukan pemilik dari barang tersebut",
+      "line": 312,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 209,
+      "id": "p312"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa telah ditangkap karena pada hari selasa tanggal 16 mei 2017 sekira pukul 20 00 wib bertempat di tower seluler di daerah rongkop kab gunungkdul terdakwa i kunarto als bagong terdakwa ii zaenudin als bodong dan terdakwa iii ragil kustopo alias ragil telah mengambil accu baterai kering disebuah tower",
+      "line": 313,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 328,
+      "id": "p313"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi agus sigit pamungkas s h saksi wisnu aji widi saksi mochamad adi lesmana dan saksi solikin mohammad kuwat serta pengakuan para terdakwa bahwa accu baterai kering yang diambil oleh terdakwa i kunarto als bagong terdakwa ii zaenudin als bodong dan terdakwa iii ragil kustopo alias ragil berjumlah kurang lebih sebanyak 24 dua puluh empat buah adalah milik pt xl dan pt hcl",
+      "line": 314,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 415,
+      "id": "p314"
+    },
+    {
+      "text": "menimbang bahwa yang melakukan penangkapan terhadap para terdakwa yaitu saksi agus sigit pamungkas dan saksi wisnu aji widi karena mendapatkan informasi dari saksi mochamad adi lesmana bahwa di tower tempat kejadian telah ada kegiatan yang dilakukan diluar aktifitas atau yang merupakan kegiatan dari teknisi yang bertugas di tower tersebut",
+      "line": 315,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 340,
+      "id": "p315"
+    },
+    {
+      "text": "menimbang bahwa setelah saksi agus sigit pamungkas s h saksi wisnu aji widi saksi mochamad adi lesmana dan saksi solikin mohammad kuwat sampai di tempat kejadian melihat bahwa benar telah hilang accu baterai kering sebanyak 24 dua puluh empat buah dengan perincian 1 enam belas buah accu milik pt xl dan 8 delapan buah accu milik pt hcl",
+      "line": 316,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 336,
+      "id": "p316"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi mochamad adi lesmana dan saksi solikin mohamad kuwat fungsi accu tersebut adalah sebagai pengganti daya listrik apabila jaringan listrik mati maka jaringan komunikasi untuk _unk_ dan xl mati apabila tidak mendapat suplay listrik dari baterai accu sehingga pelanggan _unk_ dan xl bisa mengalami gangguan jaringan apabila listrik padam",
+      "line": 317,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 378,
+      "id": "p317"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa mengambil accu baterai kering milik pt xl dan pt hcl tanpa seizin dari pemiliknya yaitu pt xl dan pt hcl",
+      "line": 318,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 134,
+      "id": "p318"
+    },
+    {
+      "text": "menimbang bahwa akibat perbuatan para terdakwa pt xl dan pt hcl mengalami kerugian lebih kurang rp 24 000 000 dua puluh empat juta juta rupiah",
+      "line": 319,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 142,
+      "id": "p319"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian tersebut di atas maka menurut majelis hakim unsur ini telah terbukti",
+      "line": 320,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 103,
+      "id": "p320"
+    },
+    {
+      "text": "ad 4 unsur yang dilakukan oleh dua orang secara bersama sama atau lebih dengan bersekutu",
+      "line": 321,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 88,
+      "id": "p321"
+    },
+    {
+      "text": "menimbang bahwa apabila dilakukan oleh dua orang atau lebih maka dua orang atau lebih itu semua harus bertindak sebagai pembuat atau turut melakukan pasal 55",
+      "line": 322,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 157,
+      "id": "p322"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa telah ditangkap karena pada hari selasa tanggal 16 mei 2017 sekira pukul 20 00 wib bertempat di tower seluler di daerah rongkop kab gunungkdul terdakwa i kunarto als bagong terdakwa ii zaenudin als bodong dan terdakwa iii ragil kustopo alias ragil telah mengambil accu baterai kering disebuah tower",
+      "line": 323,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 328,
+      "id": "p323"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi agus sigit pamungkas s h saksi wisnu aji widi saksi mochamad adi lesmana dan saksi solikin mohammad kuwat serta pengakuan para terdakwa bahwa accu baterai kering yang diambil oleh terdakwa i kunarto als bagong terdakwa ii zaenudin als bodong dan terdakwa iii ragil kustopo alias ragil berjumlah kurang lebih sebanyak 24 dua puluh empat buah adalah milik pt xl dan pt hcl",
+      "line": 324,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 415,
+      "id": "p324"
+    },
+    {
+      "text": "menimbang bahwa yang melakukan penangkapan terhadap para terdakwa yaitu saksi agus sigit pamungkas dan saksi wisnu aji widi karena mendapatkan informasi dari saksi mochamad adi lesmana bahwa ditower tempat kejadian telah ada kegiatan yang dilakukan diluar aktifitas atau yang merupakan kegiatan dari teknisi yang bertugas di tower tersebut",
+      "line": 325,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 339,
+      "id": "p325"
+    },
+    {
+      "text": "menimbang bahwa awalnya pada hari senin tanggal 15 mei 2017 sekira pukul 19 00 wib terdakwa iii ragil kustopo alias ragil menginap di rumah terdakwa i kunarto alias bagong kemudian pada hari selasa tanggal 16 mei 2017 sekira pukul 07 00 wib terdakwa i kunarto alias bagong meminta terdakwa iii ragil kustopo alias ragil untuk mencari mobil lalu terdakwa iii ragil kustopo alias ragil bertanya untuk apa mobil tersebut dan terdakwa i kunarto alias bagong menjawab untuk mencuri accu tower kemudian terdakwa iii ragil kustopo alias ragil menelepon terdakwa ii zaenudin alias bodong yang saat itu sedang berada di rumahnya meminta untuk dicarikan sewaan mobil dan kemudian mengajak terdakwa ii zaenudin alias bodong untuk mencuri dan terdakwa ii zaenudin alias bodong berhasil mendapatkan mobil sewaan yaitu 1 satu unit mobil avanza warna silver nopol b 1809 fmw dari sebuah rental mobil milik sdri atik di daerah sendangan ungaran barat semarang",
+      "line": 326,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 943,
+      "id": "p326"
+    },
+    {
+      "text": "menimbang bahwa sekira pukul 13 00 wib terdakwa ii zaenudin alias bodong tiba di rumah terdakwa i kunarto als bagong untuk menjemput terdakwa iii ragil sutopo als ragil lalu terdakwa ii zaenudin alias bodong bertemu dengan terdakwa i kunarto als bagong dan terdakwa iii ragil kustopo als ragil lalu mengajak terdakwa ii zaenudin alias bodong untuk ikut pergi dengan menggunakan mobil sewaan tersebut yang mengemudikan kendaraan tersebut adalah terdakwa iii ragil kustopo als ragil lalu diperjalanan terdakwa i kunarto als bagong memberitahu bahwa akan menuju ke daerah gunungkidul untuk mengambil accu baterai kering yang ada di tower",
+      "line": 327,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 634,
+      "id": "p327"
+    },
+    {
+      "text": "menimbang bahwa setelah sampai di tempat lokasi tower sekira pukul 19 00 wib lalu terdakwa i kunarto als bagong membagi tugas dimana terdakwa ii zaenudin alias bodong membantu terdakwa i kunarto als bagong mengambil accu di tower sedangkan terdakwa iii ragil kustopo als ragil disuruh menjauh dulu nanti akan dikabari lalu terdakwa i kunarto als bagong dan terdakwa ii zaenudin alias bodong turun dari mobil lalu terdakwa ii zaenudin alias bodong disuruh terdakwa i kunarto als bagong membawa tas ransel warna hitam milik terdakwa i kunarto als bagong sedangkan terdakwa i kunarto als bagong membawa sebuah gunting besi ukuran besar warna orange kemudian terdakwa i kunarto als bagong dan terdakwa ii zaenudin alias bodong berjalan menuju ke tower yang berjarak lebih kurang 15 lima belas meter",
+      "line": 328,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 794,
+      "id": "p328"
+    },
+    {
+      "text": "menimbang bahwa sesampainya terdakwa i kunarto als bagong dan terdakwa ii zaenudin alias bodong di luar pagar kawat yang mengelilingi tower lalu terdakwa i kunarto als bagong memotong pagar kawat tersebut dengan menggunakan gunting besi yang sudah disiapkan terlebih dahulu oleh terdakwa i kunarto als bagong setelah berhasil memotong pagar kawat tersebut lalu terdakwa i kunarto als bagong masuk ke dalam tower diikuti oleh terdakwa ii zaenudin alias bodong",
+      "line": 329,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 458,
+      "id": "p329"
+    },
+    {
+      "text": "menimbang terdakwa i kunarto als bagong menemukan sebuah kunci yang diduga kunci kotak tower lalu terdakwa i kunarto als bagong mencoba kunci tersebut untuk membuka salah satu kotak dan berhasil terdakwa ii zaenudin alias bodong membuka salah satu kotak lainnya dengan menggunakan 1 satu buah obeng plus warna merah putih tetapi terdakwa ii zaenudin alias bodong mengalami kesulitan dikarenakan terdakwa ii zaenudin alias bodong tidak berpengalaman lalu terdakwa i kunarto als bagong membantu membantu terdakwa ii zaenudin alias bodong memotong kabel dengan menggunakan gunting besar warna orange setelah berhasil terdakwa ii zaenudin alias bodong menurunkan beberapa accu",
+      "line": 330,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 672,
+      "id": "p330"
+    },
+    {
+      "text": "menimbang bahwa terdakwa i kunarto als bagong mengambil 8 delapan buah accu dari kotak yang pertama kali dibuka dan meletakkan accu tersebut di bawah kotaknya terdakwa ii zaenudin alias bodong membawa accu tersebut satu persatu ke pinggir jalan raya tempat terdakwa i kunarto als bagong dan terdakwa ii zaenudin alias bodong diturunkan dari mobil oleh terdakwa iii ragi kustopo als ragil lalu terdakwa i kunarto als bagong melanjutkan membuka kotak yang kedua dan berhasil mengeluarkan 8 delapan buah accu yang diletakkan di bawah kotaknya kemudian terdakwa i kunarto als bagong dan terdakwa ii zaenudin alias bodong membawa accu tersebut ke pinggir jalan raya dan menyatukannya dengan accu yang sebelumnya disana",
+      "line": 331,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 713,
+      "id": "p331"
+    },
+    {
+      "text": "menimbang bahwa terdakwa ii zaenudin alias bodong kemudian menelepon terdakwa iii ragil kustopo als ragil untuk datang membawa mobil setibanya terdakwa iii ragil kustopo als ragil lalu terdakwa i kunarto als bagong dan terdakwa ii zaenudin alias bodong menaikkan accu tersebut ke dalam mobil satu persatu sebanyak 16 enam belas buah setelah itu terdakwa i kunarto als bagong menyuruh terdakwa iii ragil kustopo als ragil menjauh selanjutnya terdakwa i kunarto als bagong dan terdakwa ii zaenudin alias bodong kembali menuju tower sedangkan terdakwa iii ragil kustopo alias ragil membawa accu tersebut ke sebuah tempat untuk diamankan",
+      "line": 332,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 633,
+      "id": "p332"
+    },
+    {
+      "text": "menimbang bahwa terdakwa i kunarto als bagong membuka salah satu kotak dengan menggunakan linggis dan setelah berhasil terbuka lalu terdakwa i kunarto als bagong mengambil 2 dua buah accu dari kotak tersebut lalu terdakwa ii zaenudin alias bodong membawa 2 dua buah accu tersebut ke pinggir jalan raya terdakwa ii zaenudin alias bodong kemudian kembali lagi ke area tower dan melihat terdakwa i kunarto als bagong berhasil mengeluarkan 6 enam buah accu dari dalam kotak tersebut tetapi tiba tiba ada sebuah mobil yang datang dan berhenti di pinggir jalan dekat tower yaitu saksi agus sigit pamungkas s h dan saksi wisnu aji widi sehingg a terdakwa i kunarto als bagong dan terdakwa ii zaenudin alias bodong lari menuju arah perkampungan sesampainya di dekat sekolahan lalu terdakwa ii zaenudin alias bodong menelepon terdakwa iii ragil kustopo untuk menjemput terdakwa i kunarto als bagong dan terdakwa ii zaenudin alias bodong lalu tidak lama kemudian terdakwa iii ragil kustopo als ragil datang lalu terdakwa i kunarto als bagong dan terdakwa ii zaenudin alias bodong masuk ke dalam mobil para terdakwa pergi ke arah jalan yang melewati tower seluler tersebut dan dalam perjalanan tas yang berisi peralatan untuk mencuri dan gunting besi dibuang oleh terdakwa ii zaenudin alias bodong di pinggir jalan tetapi sesampainya di dekat tower seluler tersebut para terdakwa diberhentikan oleh anggota polsek rongkop dan beberapa saat kemudian para terdakwa diamankan ke polres gunungkidul",
+      "line": 333,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1483,
+      "id": "p333"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa telah bekerja sama mengambil accu baterai kering milik pt xl dan pt hcl",
+      "line": 334,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 101,
+      "id": "p334"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian tersebut di atas maka menurut majelis hakim unsur ini telah terpenuhi",
+      "line": 335,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 104,
+      "id": "p335"
+    },
+    {
+      "text": "ad 5 unsur dilakukan oleh tersalah dengan masuk ketempat kejahatan itu atau dapat mencapai barang untuk diambilnya dengan jalan membongkar memecah atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 336,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 240,
+      "id": "p336"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan membongkar yaitu merusak barang yang agak besar sedangkan yang dimaksud dengan memecah yaitu merusak barang yang agak kecil",
+      "line": 337,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 160,
+      "id": "p337"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan memanjat sebagaimana dalam pasal 99 kuhp yaitu memasuki sesuatu ruangan dengan jalan memanjat serta melalui penutupan ruangan itu sedangkan cara seperti itu tidak lazim dalam keadaan biasa",
+      "line": 338,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 225,
+      "id": "p338"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan anak kunci palsu sebagaimana yang diatur dalam pasal 100 kuhp yaitu segala macam anak kunci yang tidak dipergunakan oleh yang berhak untuk membuka kunci dari sesuatu barang",
+      "line": 339,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 209,
+      "id": "p339"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan perintah palsu yaitu suatu perin tah yang kelihatannya seperti surat perintah asli yang dikeluarkan oleh orang yang berwajib tetapi sebenarnya bukan sedangkan yang dimaksud dengan pakaian jabatan palsu valsch costuum yaitu costuum yang dipakai oleh orang sedang ia tidak berhak untuk itu",
+      "line": 340,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 324,
+      "id": "p340"
+    },
+    {
+      "text": "menimbang bahwa unsur ini bersifat alternatif apabila salah satu elemen dari unsur ini telah terbukti maka unsur ini telah terpenuhi",
+      "line": 341,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 132,
+      "id": "p341"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa telah ditangkap karena pada hari selasa tanggal 16 mei 2017 sekira pukul 20 00 wib bertempat di tower seluler di daerah rongkop kab gunungkdul terdakwa i kunarto als bagong terdakwa ii zaenudin als bodong dan terdakwa iii ragil kustopo alias ragil telah mengambil accu baterai kering disebuah tower",
+      "line": 342,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 328,
+      "id": "p342"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi agus sigit pamungkas s h saksi wisnu aji widi saksi mochamad adi lesmana dan saksi solikin mohammad kuwat serta pengakuan para terdakwa bahwa accu baterai kering yang diambil oleh terdakwa i kunarto als bagong terdakwa ii zaenudin als bodong dan terdakwa iii ragil kustopo alias ragil berjumlah kurang lebih sebanyak 24 dua puluh empat buah adalah milik pt xl dan pt hcl",
+      "line": 343,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 415,
+      "id": "p343"
+    },
+    {
+      "text": "menimbang bahwa cara para terdakwa mengambill accu baterai kering milik pt xl dan pt hcl yaitu sesampainya terdakwa i kunarto als bagong dan terdakwa ii zaenudin alias bodong di luar pagar kawat yang mengelilingi tower lalu terdakwa i kunarto als bagong memotong pagar kawat tersebut dengan menggunakan gunting besi yang sudah disiapkan terlebih dahulu oleh terdakwa i kunarto als bagong setelah berhasil memotong pagar kawat tersebut lalu terdakwa i kunarto als bagong masuk ke dalam tower diikuti oleh terdakwa ii zaenudin alias bodong",
+      "line": 344,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 537,
+      "id": "p344"
+    },
+    {
+      "text": "menimbang terdakwa i kunarto als bagong menemukan sebuah kunci yang diduga kunci kotak tower lalu terdakwa i kunarto als bagong mencoba kunci tersebut untuk membuka salah satu kotak dan berhasil terdakwa ii zaenudin alias bodong membuka salah satu kotak lainnya dengan menggunakan 1 satu buah obeng plus warna merah putih tetapi terdakwa ii zaenudin alias bodong mengalami kesulitan dikarenakan terdakwa ii zaenudin alias bodong tidak berpengalaman lalu terdakwa i kunarto als bagong membantu membantu terdakwa ii zaenudin alias bodong memotong kabel dengan menggunakan gunting besar warna orange setelah berhasil terdakwa ii zaenudin alias bodong menurunkan beberapa accu",
+      "line": 345,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 672,
+      "id": "p345"
+    },
+    {
+      "text": "menimbang bahwa terdakwa i kunarto als bagong mengambil 8 delapan buah accu dari kotak yang pertama kali dibuka dan meletakkan accu tersebut di bawah kotaknya terdakwa ii zaenudin alias bodong membawa accu tersebut satu persatu ke pinggir jalan raya tempat terdakwa i kunarto als bagong dan terdakwa ii zaenudin alias bodong diturunkan dari mobil oleh terdakwa iii ragi kustopo als ragil lalu terdakwa i kunarto als bagong melanjutkan membuka kotak yang kedua dan berhasil mengeluarkan 8 delapan buah accu yang diletakkan di bawah kotaknya kemudian terdakwa i kunarto als bagong dan terdakwa ii zaenudin alias bodong membawa accu tersebut ke pinggir jalan raya dan menyatukannya dengan accu yang sebelumnya disana",
+      "line": 346,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 713,
+      "id": "p346"
+    },
+    {
+      "text": "menimbang bahwa terdakwa ii zaenudin alias bodong kemudian menelepon terdakwa iii ragil kustopo als ragil untuk datang membawa mobil setibanya terdakwa iii ragil kustopo als ragil lalu terdakwa i kunarto als bagong dan terdakwa ii zaenudin alias bodong menaikkan accu tersebut ke dalam mobil satu persatu sebanyak 16 enam belas buah setelah itu terdakwa i kunarto als bagong menyuruh terdakwa iii ragil kustopo als ragil menjauh selanjutnya terdakwa i kunarto als bagong dan terdakwa ii zaenudin alias bodong kembali menuju tower sedangkan terdakwa iii ragil kustopo alias ragil membawa accu tersebut ke sebuah tempat untuk diamankan",
+      "line": 347,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 633,
+      "id": "p347"
+    },
+    {
+      "text": "menimbang bahwa terdakwa i kunarto als bagong membuka salah satu kotak dengan menggunakan linggis dan setelah berhasil terbuka lalu terdakwa i kunarto als bagong mengambil 2 dua buah accu dari kotak tersebut lalu terdakwa ii zaenudin alias bodong membawa 2 dua buah accu tersebut ke pinggir jalan raya terdakwa ii zaenudin alias bodong kemudian kembali lagi ke area tower dan melihat terdakwa i kunarto als bagong berhasil mengeluarkan 6 enam buah accu dari dalam kotak tersebut tetapi tiba tiba ada sebuah mobil yang datang dan berhenti di pinggir jalan dekat tower yaitu saksi agus sigit pamungkas s h dan saksi wisnu aji widi sehingg a terdakwa i kunarto als bagong dan terdakwa ii zaenudin alias bodong lari menuju arah perkampungan sesampainya di dekat sekolahan lalu terdakwa ii zaenudin alias bodong menelepon terdakwa iii ragil kustopo untuk menjemput terdakwa i kunarto als bagong dan terdakwa ii zaenudin alias bodong lalu tidak lama kemudian terdakwa iii ragil kustopo als ragil datang lalu terdakwa i kunarto als bagong dan terdakwa ii zaenudin alias bodong masuk ke dalam mobil para terdakwa pergi ke arah jalan yang melewati tower seluler tersebut dan dalam perjalanan tas yang berisi peralatan untuk mencuri dan gunting besi dibuang oleh terdakwa ii zaenudin alias bodong di pinggir jalan tetapi sesampainya di dekat tower seluler tersebut para terdakwa diberhentikan oleh anggota polsek rongkop dan beberapa saat kemudian para terdakwa diamankan ke polres gunungkidul",
+      "line": 348,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1483,
+      "id": "p348"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uaraian tersebut diatas maka menurut majelis hakim unsur ini telah terbukti",
+      "line": 349,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 103,
+      "id": "p349"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa setelah majelis hakim mendengar serta memperhatikan dengan cermat hasil pemeriksaan persidangan selengkapnya seperti termuat dalam berita acara persidangan yang merupakan satu kesatuan dengan putusan ini maka majelis hakim pada pertimbangan yuridis apakah para terdakwa dengan fakta fakta tersebut dapat dipersalahkan dan dihukum menurut dakwaan penuntut umum",
+      "line": 287,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 375,
+      "id": "c287"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa didakwa dengan dakwaan tunggal dimana para terdakwa telah didakwa melanggar pasal 363 ayat 1 ke 4 dan ke 5 kuhp yang unsur unsurnya sebagai berikut",
+      "line": 288,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 177,
+      "id": "c288"
+    },
+    {
+      "text": "1 unsur barang siapa",
+      "line": 289,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "c289"
+    },
+    {
+      "text": "2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 290,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 83,
+      "id": "c290"
+    },
+    {
+      "text": "3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 291,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "c291"
+    },
+    {
+      "text": "4 unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 292,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "c292"
+    },
+    {
+      "text": "5 unsur dilakukan oleh tersalah dengan masuk ketempat kejahatan itu atau dapat mencapai barang untuk diambilnya dengan jalan membongkar memecah atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 293,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 237,
+      "id": "c293"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke 4 dan ke 5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 287,
+        "start_column": 0,
+        "end_line": 349,
+        "end_column": 103
+      },
+      "passage_ids": [
+        "p294",
+        "p295",
+        "p296",
+        "p297",
+        "p298",
+        "p299",
+        "p300",
+        "p301",
+        "p302",
+        "p303",
+        "p304",
+        "p305",
+        "p306",
+        "p307",
+        "p308",
+        "p309",
+        "p310",
+        "p311",
+        "p312",
+        "p313",
+        "p314",
+        "p315",
+        "p316",
+        "p317",
+        "p318",
+        "p319",
+        "p320",
+        "p321",
+        "p322",
+        "p323",
+        "p324",
+        "p325",
+        "p326",
+        "p327",
+        "p328",
+        "p329",
+        "p330",
+        "p331",
+        "p332",
+        "p333",
+        "p334",
+        "p335",
+        "p336",
+        "p337",
+        "p338",
+        "p339",
+        "p340",
+        "p341",
+        "p342",
+        "p343",
+        "p344",
+        "p345",
+        "p346",
+        "p347",
+        "p348",
+        "p349"
+      ],
+      "context_ids": [
+        "c287",
+        "c288",
+        "c289",
+        "c290",
+        "c291",
+        "c292",
+        "c293"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 294,
+            "start_column": 0,
+            "end_line": 299,
+            "end_column": 70
+          },
+          "passage_ids": [
+            "p294",
+            "p295",
+            "p296",
+            "p297",
+            "p298",
+            "p299"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 300,
+            "start_column": 0,
+            "end_line": 307,
+            "end_column": 103
+          },
+          "passage_ids": [
+            "p300",
+            "p301",
+            "p302",
+            "p303",
+            "p304",
+            "p305",
+            "p306",
+            "p307"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 308,
+            "start_column": 0,
+            "end_line": 320,
+            "end_column": 103
+          },
+          "passage_ids": [
+            "p308",
+            "p309",
+            "p310",
+            "p311",
+            "p312",
+            "p313",
+            "p314",
+            "p315",
+            "p316",
+            "p317",
+            "p318",
+            "p319",
+            "p320"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur yang dilakukan oleh dua orang secara bersama sama atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 321,
+            "start_column": 0,
+            "end_line": 335,
+            "end_column": 104
+          },
+          "passage_ids": [
+            "p321",
+            "p322",
+            "p323",
+            "p324",
+            "p325",
+            "p326",
+            "p327",
+            "p328",
+            "p329",
+            "p330",
+            "p331",
+            "p332",
+            "p333",
+            "p334",
+            "p335"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur dilakukan dengan masuk atau mencapai barang melalui pembongkaran, pemecahan, pemanjatan, atau sarana palsu",
+          "source_span": {
+            "start_line": 336,
+            "start_column": 0,
+            "end_line": 349,
+            "end_column": 103
+          },
+          "passage_ids": [
+            "p336",
+            "p337",
+            "p338",
+            "p339",
+            "p340",
+            "p341",
+            "p342",
+            "p343",
+            "p344",
+            "p345",
+            "p346",
+            "p347",
+            "p348",
+            "p349"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 287,
+    "end_line": 349,
+    "source_span": {
+      "start_line": 287,
+      "start_column": 0,
+      "end_line": 349,
+      "end_column": 103
+    },
+    "notes": [
+      "Baris 316 menulis  1 enam belas dan baris 319 mengulang juta; ejaan sumber dipertahankan. Baris 350 menyebut dakwaan subsidair meskipun baris 288 menyebut dakwaan tunggal; baris 350 adalah kesimpulan keseluruhan yang dikecualikan."
+    ]
+  }
+}

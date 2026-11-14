@@ -1,0 +1,378 @@
+{
+  "packet_id": "a48b3df329214822b67e256a83866641",
+  "case_id": "a48b3df329214822b67e256a83866641",
+  "case_label": "a48b3df329214822b67e256a83866641.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/a48b3df329214822b67e256a83866641.xml",
+    "sha256": "ac568382c0f3ea7d52216756830cfbd0c2a71f8b6610e490aecec8a1dd2deda9",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "1 unsur barang siapa",
+      "line": 146,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "p146"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa dalam rumusan delik ini adalah orang perorangan sebagai subyek hukum pemangku hak dan kewajiban yang didakwa melakukan tindak pidana dan mampu bertanggung jawab atas perbuatan yang dilakukannya",
+      "line": 147,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 243,
+      "id": "p147"
+    },
+    {
+      "text": "menimbang bahwa penuntut umum telah menghadapkan terdakwa sandiman bin kasiran dan dipersidangan terdakwa telah membenarkan identitasnya sebagaimana tercantum dalam surat dakwaan dan terdakwa selama mengikuti persidangan dalam keadaan sehat baik jasmani maupun rohaninya serta menunjukkan kecakapannya sehingga unsur barang siapa ini menurut majelis hakim harus dinyatakan terpenuhi",
+      "line": 148,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 382,
+      "id": "p148"
+    },
+    {
+      "text": "2 unsur mengambil barang sesuatu",
+      "line": 149,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 32,
+      "id": "p149"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud mengambil adalah memindahkan barang dari tempat semula ke tempat yang lain sedangkan yang dimaksud unsur barang dalam rumusan pasal ini adalah suatu barang atau suatu benda baik berwujud maupun tidak berwujud",
+      "line": 150,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 238,
+      "id": "p150"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan atas fakta yang terungkap di persidangan telah ternyata bahwa terdakwa sandiman bin kasiran bersama sama kholili gufron samsul yahya dan agung dpo mengambil 3 tiga unit sepeda motor terdiri dari sepeda motor merk vixion hitam tahun 2013 kawasaki ninja 250 tahun 2012 dan sepeda motor cbr tahun 2012 pada hari rabu tanggal 27 nopember 2013 bertempat di parkiran dalam hotel bj perdana jl sultan agung 17 kota pasuruan dengan cara menggunakan kunci t yang sudah dipersiapkan sebelumnya lalu peran terdakwa sebagai membawa salah satu sepeda motor yaitu vixion warna putih kholili bertugas sebagai membawa sepeda motor cbr 150 ghufron samsul dan yahya bertugas sebagai membawa joki sepeda motor dan sekaligus mengawasi dari kejauhan selanjutnya keesokan harinya terdakwa menerima pembagian uang dari hasil penjualan sepeda motor tersebut sebesar rp 3 500 000 tiga juta lima ratus ribu rupiah dari agung",
+      "line": 151,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 926,
+      "id": "p151"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ini harus dinyatakan telah terpenuhi menurut hukum",
+      "line": 152,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 88,
+      "id": "p152"
+    },
+    {
+      "text": "3 unsur yang sebagian atau seluruhnya kepunyaan orang lain",
+      "line": 153,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "p153"
+    },
+    {
+      "text": "menimbang bahwa kepunyaan orang lain artinya pelaku tidak berhak atas barang yang dimiliki orang lain karena bukan kepunyaan pelaku",
+      "line": 154,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "p154"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan telah ternyata bahwa barang berupa",
+      "line": 155,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 103,
+      "id": "p155"
+    },
+    {
+      "text": "3 tiga unit sepeda motor terdiri dari sepeda motor merk vixion hitam tahun 2013 kawasaki ninja 250 tahun 2012 dan sepeda motor cbr tahun 2012 pada hari rabu tanggal 27 nopember 2013 bertempat di parkiran dalam hotel bj perdana jl sultan agung 17 kota pasuruan dan sepeda motor tersebut masing masing milik saksi faishal haq galih cristian hendra dan samsul arif dan bukan milik terdakwa",
+      "line": 156,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 386,
+      "id": "p156"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ini harus dinyatakan telah terpenuhi menurut hukum",
+      "line": 157,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 88,
+      "id": "p157"
+    },
+    {
+      "text": "4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 158,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p158"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dalam unsur ini adalah memiliki sesuatu barang tersebut dilakukan tanpa mendapat ijin atau sepengetahuan yang berhak atau yang punya",
+      "line": 159,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 162,
+      "id": "p159"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian fakta hukum ternyata bahwa benar terdakwa mengambil barang berupa 3 tiga unit sepeda motor terdiri dari sepeda motor merk vixion hitam tahun 2013 kawasaki ninja 250 tahun 2012 dan sepedamotor cbr tahun 2012 pada hari rabu tanggal 27 nopember 2013 bertempat di parkiran dalam hotel bj perdana jl sultan agung 17 kota pasuruan 3 tiga unit sepeda motor terdiri dari sepeda motor merk vixion hitam tahun 2013 kawasaki ninja 250 tahun 2012 dan sepeda motor cbr tahun 2012 pada hari rabu tanggal 27 nopember 2013 bertempat di parkiran dalam hotel bj perdana jl sultan agung 17 kota pasuruan untuk dimiliki dengan maksud hendak dijual ke daerah probolinggo oleh agung dpo dan hasil penjualannya terdakwa mendapatkan bagian uang sebesar rp 3 500 000 tiga juta lima ratus ribu rupiah",
+      "line": 160,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 809,
+      "id": "p160"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ini harus dinyatakan telah terpenuhi menurut hukum",
+      "line": 161,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 88,
+      "id": "p161"
+    },
+    {
+      "text": "5 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu dengan cara merusak atau menggunakan anak kunci palsu",
+      "line": 162,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 119,
+      "id": "p162"
+    },
+    {
+      "text": "menimbang bahwa unsur ini pun harus dianggap telah terpenuhi berdasarkan fakta bahwa dilakukan oleh dua orang atau lebih dengan bersekutu ialah terbukti dengan adanya terdakwa sandiman bin kasiran bersama sama dengan kholili gufron samsul yahya dan agung dpo telah melakukan pencurian 3 tiga unit sepeda motor terdiri dari sepeda motor merk vixion hitam tahun 2013 kawasaki ninja 250 tahun 2012 dan sepeda motor cbr tahun 2012 pada hari rabu tanggal 27 nopember 2013 bertempat di parkiran dalam hotel bj perdana jl sultan agung 17 kota pasuruan dengan cara merusak kunci kontak ketiga sepeda motor tersebut dengan menggunakan kunci palsu t yang sudah dipersiapkan sebelumnya",
+      "line": 163,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 674,
+      "id": "p163"
+    },
+    {
+      "text": "menimbang bahwa oleh karena terdakwa telah memenuhi seluruh unsur rumusan pasal yang didakwakan tersebut sedangkan selama pemeriksaan perkara ini berlangsung majelis hakim tidak menemukan hal hal atau keadaan keadaan yang meniadakan ataupun yang menghapuskan hukuman pada diri terdakwa baik karena alasan pemaaf maupun alasan pembenar sehingga terdakwa adalah dalam keadaan mampu bertanggung jawab atas kesalahan yang telah diperbuatnya",
+      "line": 164,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 436,
+      "id": "p164"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa untuk menyatakan seseorang telah melakukan suatu tindak pidana maka perbuatan orang tersebut haruslah memenuhi seluruh unsur unsur dari pasal yang didakwakan kepadanya serta dapat mempertanggungjawabkan perbuatannya tersebut actus reus dan mens rea",
+      "line": 137,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 264,
+      "id": "c137"
+    },
+    {
+      "text": "tentang dakwaan",
+      "line": 138,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 15,
+      "id": "c138"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal melanggar pasal 363 ayat 1 ke 4 5 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 139,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 162,
+      "id": "c139"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 140,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c140"
+    },
+    {
+      "text": "2 mengambil barang sesuatu",
+      "line": 141,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "c141"
+    },
+    {
+      "text": "3 yang sebagian atau seluruhnya kepunyaan orang lain",
+      "line": 142,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "c142"
+    },
+    {
+      "text": "4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 143,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c143"
+    },
+    {
+      "text": "5 yang dilakukan oleh dua orang atau lebih dengan bersekutu dilakukan dengan cara merusak atau menggunakan anak kunci palsu",
+      "line": 144,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 123,
+      "id": "c144"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim akan mempertimbangkannya sebagai berikut dibawah ini",
+      "line": 145,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 112,
+      "id": "c145"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-4 dan ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 139,
+        "start_column": 0,
+        "end_line": 164,
+        "end_column": 436
+      },
+      "passage_ids": [
+        "p146",
+        "p147",
+        "p148",
+        "p149",
+        "p150",
+        "p151",
+        "p152",
+        "p153",
+        "p154",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164"
+      ],
+      "context_ids": [
+        "c139",
+        "c140",
+        "c141",
+        "c142",
+        "c143",
+        "c144",
+        "c145"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "1 unsur barang siapa",
+          "source_span": {
+            "start_line": 146,
+            "start_column": 0,
+            "end_line": 148,
+            "end_column": 382
+          },
+          "passage_ids": [
+            "p146",
+            "p147",
+            "p148"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "2 unsur mengambil barang sesuatu",
+          "source_span": {
+            "start_line": 149,
+            "start_column": 0,
+            "end_line": 152,
+            "end_column": 88
+          },
+          "passage_ids": [
+            "p149",
+            "p150",
+            "p151",
+            "p152"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "3 unsur yang sebagian atau seluruhnya kepunyaan orang lain",
+          "source_span": {
+            "start_line": 153,
+            "start_column": 0,
+            "end_line": 157,
+            "end_column": 88
+          },
+          "passage_ids": [
+            "p153",
+            "p154",
+            "p155",
+            "p156",
+            "p157"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 158,
+            "start_column": 0,
+            "end_line": 161,
+            "end_column": 88
+          },
+          "passage_ids": [
+            "p158",
+            "p159",
+            "p160",
+            "p161"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "5 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu dengan cara merusak atau menggunakan anak kunci palsu",
+          "source_span": {
+            "start_line": 162,
+            "start_column": 0,
+            "end_line": 163,
+            "end_column": 674
+          },
+          "passage_ids": [
+            "p162",
+            "p163"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 137,
+    "end_line": 164,
+    "source_span": {
+      "start_line": 137,
+      "start_column": 0,
+      "end_line": 164,
+      "end_column": 436
+    },
+    "notes": [
+      "The source cites Pasal 363 ayat 1 ke 4 5 in line 139; the fifth element says the key used was a false T key."
+    ]
+  }
+}

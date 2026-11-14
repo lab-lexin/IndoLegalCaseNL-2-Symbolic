@@ -1,0 +1,821 @@
+{
+  "packet_id": "05506bcf7fd559fb5c22451393775f06",
+  "case_id": "05506bcf7fd559fb5c22451393775f06",
+  "case_label": "05506bcf7fd559fb5c22451393775f06.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/05506bcf7fd559fb5c22451393775f06.xml",
+    "sha256": "6b4792057fbbc6fed29c07211a19c2eda50759b86949dc873f303199c632c37a",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 193,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p193"
+    },
+    {
+      "text": "menimbang bahwa maksud unsur ini adalah setiap subjek hukum yang dapat diminta pertanggungjawaban atas perbuatan subjek hukum",
+      "line": 194,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 125,
+      "id": "p194"
+    },
+    {
+      "text": "menimbang bahwa subjek hukum yang dimaksud adalah individu ataupun badan hukum yang memiliki hak dan kewajiban untuk dapat diminta pertanggungjawaban atas perbuatan yang dilakukan oleh individu sebagai subjek hukum",
+      "line": 195,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 214,
+      "id": "p195"
+    },
+    {
+      "text": "menimbang bahwa unsur unsur dari suatu delik tindak pidana haruslah terpenuhi 2 dua unsur yaitu unsur subjektif dan unsur objektif",
+      "line": 196,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "p196"
+    },
+    {
+      "text": "menimbang bahwa unsur subjektif adalah unsur yang berasal dari dalam diri pelaku asas ini dikenal dengan an act does not make a person guilty unless the mind is guilty atau actus non facit reum nisi mens sit rea tidak ada hukuman kalau tidak ada kesalahan",
+      "line": 197,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 255,
+      "id": "p197"
+    },
+    {
+      "text": "menimbang bahwa unsur objektif merupakan unsur dari luar diri pelaku yang terdiri atas a perbuatan manusia hal ini dapat berupa perbuatan aktif dan perbuatan pasif b akibat result dari perbuatan manusia memiliki sifat membahayakan atau merusak bahkan menghilangkan kepentingan kepentingan yang dipertahankan oleh hukum c keadaan keadaan circumstances pada dasarnya ada 2 hal yaitu pertama keadaan pada saat perbuatan dilakukan kedua pada saat setelah perbuatan dilakukan d sifat dapat dihukum dan sifat melawan hukum",
+      "line": 198,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 516,
+      "id": "p198"
+    },
+    {
+      "text": "menimbang bahwa terdakwa tindak pidana harus memenuhi sifat dari melanggar hukum strafbaar feit dimana strafbaar feit melanggar hukum harus memuat berberapa unsur pokok yaitu",
+      "line": 199,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 174,
+      "id": "p199"
+    },
+    {
+      "text": "suatu perbuatan manusia menselijk handelingen tidak hanya terbatas pada perbuatan saja een doen tetapi juga akibat dari suatu perbuatan een nalatten perbuatan itu haruslah perbuatan melawan hukum atau suatu perbuatan yang dilarang dan diancam dengan hukuman perbuatan itu harus dilakukan oleh seseorang yang dapat dipertanggung jawabkan",
+      "line": 200,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 336,
+      "id": "p200"
+    },
+    {
+      "text": "menimbang bahwa dalam pasal 1 ayat 1 kuhp memiliki rumusan yang menyatakan geen feit is strafbaar dan uit kracht van eene daaraan voorafgegane wettelijke starfbepaling yang memliki pengertian tidak ada suatu perbuatan yang tidak dapat dihukum kecuali berdasarkan ketentuan pidana menurut undang undang yang telah ada terlebih dahulu daripada perbuatan itu sendiri dan menurut pendapat prof moeljatno orang tidak mungkin dipertanggungjawabkan dijatuhi pidana kalau dia tidak melakukan perbuatan pidana dengan kata lain hanya dengan melakukan tindak pidana seseorang dapat dimintai pertanggungjawaban",
+      "line": 201,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 598,
+      "id": "p201"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya menurut prof muladi dan barda n arief mengatakan pengertian subjek tindak pidana meliputi 2 dua hal yaitu pertama siapa yang melakukan tindak pidana dan siapa yang dapat di pertanggung jawabkan dengan arti kata seseorang di pertanggung jawabkan dalam hukumpidana justru karena ia telah melakukan tindak pidana pertanggungjawabannya ditujukan terhadap tindak pidana yang telah dilakukan",
+      "line": 202,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 413,
+      "id": "p202"
+    },
+    {
+      "text": "menimbang bahwa berhubung setiap tindak pidana harus bersifat melawan hukum maka pertanggungjawaban juga ditujukan diarahkan kepada sifat melawan hukum dari perbuatan tersebut sehingga kesalahan pembuat yang dipertanggungjawabkannya juga ditujukan kepada timbulnya akibat tindak pidana yang bersifat melawan hukum",
+      "line": 203,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 313,
+      "id": "p203"
+    },
+    {
+      "text": "menimbang bahwa pembuktian adanya tindak pidana dipandang dengan sendirinya sebagai pembuktian adanya kesalahan guilt refers to liability according to elements of the offenses",
+      "line": 204,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 175,
+      "id": "p204"
+    },
+    {
+      "text": "menimbang bahwa terdakwa mohammad mukmin bin paiman mengakui identitasnya didalam surat dakwaan jaksa penuntut umum yang diduga telah melakukan tindak pidana sebagaimana tercantum didalam surat dakwaan penuntut umum dan berdasarkan keterangan saksi saksi yang diajukan kedepan persidangan dan berdasarkan keterangan terdakwa mohammad mukmin bin paiman telah bersesuaian dengan identitasnya didalam perkara ini sehingga tidak terjadi eror in persona terhadap siapa yang akan mempertanggung jawabkan atas suatu tindak pidana",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 522,
+      "id": "p205"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka unsur barang siapa telah terpenuhi secara sah dan meyakinkan ada pada diri terdakwa",
+      "line": 206,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 145,
+      "id": "p206"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian termasuk kepunyaan orang lain",
+      "line": 207,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "p207"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur mengambil barang sesuatu adalah perbuatan tindak pidana yang dilakukan oleh subjek hukum tersebut adalah mengambil atau memindahkan suatu barang dimana barang tersebut dari tempat asalnya dimana benda tersebut diatasnya ada hak milik orang lain",
+      "line": 208,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 287,
+      "id": "p208"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang adalah sesuatu benda yang berwujud atau berjasad yang memiliki nilai ekonomis bagi pemiliknya",
+      "line": 209,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 137,
+      "id": "p209"
+    },
+    {
+      "text": "menimbang bahwa memiliki suatu barang secara melawan hak merupakan terjemahan dari wederrechtelijk zich toeeigent yang mengandung makna antara lain",
+      "line": 210,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 147,
+      "id": "p210"
+    },
+    {
+      "text": "menguasai suatu barang benda seolah olah ia adalah pemilik dari benda benda tersebut padahal ia bukanlah pemiliknya memorie van toelichting",
+      "line": 211,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 139,
+      "id": "p211"
+    },
+    {
+      "text": "menguasai suatu barang benda bertentangan dengan sifat dari hak yang dimiliki atas benda tersebut putusan mahkamah agung ri tanggal 11 agustus 1959 no 69 k kr 1959",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 163,
+      "id": "p212"
+    },
+    {
+      "text": "menimbang bahwa memiliki mengandung arti menguasai suatu benda bertentangan dengan sifat dari hak yang dimiliki atas benda itu menurut arrest hoge raad hr 16 oktober 1905 dan 26 maret 1906 bahwa pemegang barang yang menguasai atau bertindak sebagai seolah olah pemilik barang itu yang berlawanan dengan hukum yang mengikat padanya sebagai pemegang barang itu",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 358,
+      "id": "p213"
+    },
+    {
+      "text": "menimbang bahwa kejadian kehilangan lempengan besi tua yang hilang sejumlah 3 tiga biji pada hari selasa tanggal 11 april 2017 sekira jam 05 30 wib di gudang pabrik pt dampar golden internasional gdi di dusun kajaran desa bades kecamatan pasirian kabupaten lumajang yang dilakukan oleh 7 tujuh orang terdiri dari terdakwa mohammad mukmin bin paiman saksi adi muliono saksi mahat saksi riki kurniawan dan yang 3 tiga orang lagi yaitu yaitu ali dpo samsul dpo dan andi dpo",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 470,
+      "id": "p214"
+    },
+    {
+      "text": "menimbang bahwa lempengan besi tua berukuran tebal 4 empat cm panjang dan lebar _unk_ cm berat lebih kurang 50 kg yang hilang sejumlah 3 tiga biji itu ditaruh dalam gudang pabrik dipagari dengan sesek dari bambu",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 211,
+      "id": "p215"
+    },
+    {
+      "text": "menimbang bahwa pada awalnya hari minggu tanggal 9 april 2017 jam 08 00 wib saksi solaiman berangkat ke gudang milik pt dampar golden internasional untuk berjaga sesampainya di gudang milik pt dampar golden internasional saksi solaiman melihat ada bekas ban sepeda motor yang masuk kedalam gudang dan setelah saksi memeriksa ternyata lempengan besi bolmil yang ada di gudang berkurang dan selanjutnya pada hari senin tanggal 10 april 2017 jam 20 00 wib saksi solaiman berangkat berjaga di gudang milik pt dampar golden internasional dan melihat bekas ban masuk kedalam gudang kemudian saksi solaiman memeriksa gudang lagi ternyata lempengan besi bolmil kembali hilang sehingga saksi solaiman melakukan pengintaian dan pada pagi harinya yaitu hari selasa tanggal 11 april 2017 jam 05 00 wib saksi solaiman melihat ada kendaraan pick up berhenti diluar gudang dekat pintu masuk kemudian saksi solaiman melihat ada beberapa orang yang menaikkan lempengan besi bolmil ke atas pick up dan saat itu pelaku bermaksud kabur akan tetapi kendaraan pick up macet mesinnya kemudian didorong oleh para pelaku lalu salah satu pelaku berhasil saksi solaiman tangkap dan ternyata bernama ali dpo yang beralamat di dusun kajaran desa bades kecamatan pasirian kabupaten lumajang lalu saksi solaiman meminta kepada ali agar teman temannya tidak melarikan diri dan saat itu saksi solaiman menyuruh agar semua teman teman ali berkumpul dan saksi solaiman melihat ada yang saksi solaiman kenal lainnya yang bernama saksi mahat dan terdakwa mohammad mukmin bin paiman",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1544,
+      "id": "p216"
+    },
+    {
+      "text": "menimbang bahwa sebelum terjadi penangkapan tersebut terdakwa mohammad mukmin bin paiman mengajak saksi adi muliono ke dampar dengan menggunakan 1 satu unit mobil pick up merk mitsubishi colt t 120 ss warna hitam no pol e 8456 kg yang dibawa terdakwa mohammad mukmin setelah terdakwa dan saksi adi muliono sampai di tempat bilyard secara bersama sama dengan saksi mahat saksi samsul dpo saksi ali dpo saksi riki kurniawan saksi andi dpo berangkat bersama sama menuju ke lokasi gudang pt dampar golden internasional dengan menaiki kendaraan pick up merk mitsubishi colt t 120 ss warna hitam nopol e 8456 kg yang dibawa terdakwa mohammad mukmin dan sesampainya di lokasi gudang pt dampar golden internasional dgi terdakwa mohammad mukmin langsung masuk ke dalam gudang yang pembatasnya dari sesek bambu yang sudah rusak selanjutnya terdakwa secara bersama sama dengan teman temannya langsung mengambil lempengan besi bolmil dengan ukuran masing masing tebal 4 empat centimeter panjang dan lebar ukuran 47 x 33 cm dengan berat 50 kg per biji tersebut sebanyak 3 tiga biji tersebut dengan cara mengangkat satu persatu dan kemudian dinaikkan ke atas kendaraan pick up",
+      "line": 217,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1162,
+      "id": "p217"
+    },
+    {
+      "text": "menimbang bahwa ketika mengambil lempengan besi milik pt dampar golden internasional dgi terdakwa mohammad mukmin bin paiman dan teman temannya tidak pernah meminta ijin kepada pt dampar golden internasional dgi",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 211,
+      "id": "p218"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain telah terpenuhi secara sah dan meyakinkan ada pada diri para terdakwa",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 213,
+      "id": "p219"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p220"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur ini adalah perbuatan yang dilakukan oleh subjek hukum tersebut adalah suatu perbuatan yang ingin dicapai dari perbuatan tersebut dan perbuatan itu adalah perbuatan yang melanggar hak ataupun undang undang",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 247,
+      "id": "p221"
+    },
+    {
+      "text": "menimbang bahwa unsur ini juga mentitik beratkan kepada suatu sifat kesengajaan yang dimaksudkan dengan suatu tujuan",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 116,
+      "id": "p222"
+    },
+    {
+      "text": "menimbang bahwa menurut memorie van toelchting mv t menyatakan bahwa yang dimaksudkan dengan sengaja atau opset itu adalah witten en wetens dalam arti bahwa pembuat harus menghendaki willen melakukan perbuatan tersebut dan juga harus mengerti wetten akan akibat daripada perbuatan tersebut",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 289,
+      "id": "p223"
+    },
+    {
+      "text": "menimbang bahwa terhadap teori opzet ini telah berkembang berberapa teori yaitu a teori kehendak wills theori dari von hippel mengatakan bahwa opset itu sebagai suatu de will atau kehendak dengan alasan karena tingkah laku handeling itu merupakan suatu pernyataan kehendak yang mana kehendak itu dapat ditujukan kepada suatu perbuatan tertentu formale opset yang kesemuanya dilarang dan diancam dengan pidana oleh undang undang b teori bayangan pengetahuan voorstellings theori dari frank atau waarschijulytheids theori dari van bemelen yang mengatakan bahwa perbuatan itu memang dikehendaki pembuat akan tetapi akibat daripada perbuatan tersebut paling jauh hanyalah dapat diharapkan akan terjadi oleh pembuat setidaknya masalah tersebut akan dapat dibayangkan akan terjadi oleh pembuat",
+      "line": 224,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 787,
+      "id": "p224"
+    },
+    {
+      "text": "menimbang bahwa perkataan melawan hukum atau wederrechtelijk menurut drs paf lamintang sh masih didalam bukunya yang berjudul dasar dasar hukum pidana indonesia x halaman 354355 mempunyai arti secara tidak sah perkataan secara tidak sah itu dapat meliputi pengertian pengertian",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 277,
+      "id": "p225"
+    },
+    {
+      "text": "in strid met het objectief recht atau bertentangan dengan hukum objektif simons zeven bergen pompe dan van hattum in strijd met het subjectief recht van een ander atau bertentangan dengan hak orang lain noyon zonder eigen recht atau tanpa hak yang ada pada diri seseorang hoge raad zonder bevoegdheid atau tanpa kewenangan hazewinkel suringa",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 341,
+      "id": "p226"
+    },
+    {
+      "text": "menimbang bahwa perkataan dengan sengaja dapat disamakan dengan melawan hukum dalam unsur ini menurut drs paf lamintang sh dan c djisman samosir sh di dalam bukunya yang berjudul hukum pidana indonesia terbitan sinar baru bandung 1983 halaman 178 merupakan terjemahan dari perkataan opzettelijk en wederrechtelijk",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 313,
+      "id": "p227"
+    },
+    {
+      "text": "menimbang bahwa kata opzettelijk atau dengan sengaja dan kata wederrechtelijk atau melawan hukum tersebut menunjuk kepada perbuatan membina sak a merusakkan membuat sehingga tidak dapat dipakai lagi atau menghilangkan sesuatu barang yang pemenuhannya bersifat alternatif pilihan dengan arti kata apabila salah satu perbuatan saja dilakukan maka unsur ini telah terpenuhi",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 370,
+      "id": "p228"
+    },
+    {
+      "text": "menimbang bahwa kejadian kehilangan lempengan besi tua yang hilang sejumlah 3 tiga biji pada hari selasa tanggal 11 april 2017 sekira jam 05 30 wib di gudang pabrik pt dampar golden internasional gdi di dusun kajaran desa bades kecamatan pasirian kabupaten lumajang yang dilakukan oleh 7 tujuh orang terdiri dari terdakwa mohammad mukmin bin paiman saksi adi muliono saksi mahat saksi riki kurniawan dan yang 3 tiga orang lagi yaitu yaitu ali dpo samsul dpo dan andi dpo",
+      "line": 229,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 470,
+      "id": "p229"
+    },
+    {
+      "text": "menimbang bahwa lempengan besi tua berukuran tebal 4 empat cm panjang dan lebar _unk_ cm berat lebih kurang 50 kg yang hilang sejumlah 3 tiga biji itu ditaruh dalam gudang pabrik dipagari dengan sesek dari bambu",
+      "line": 230,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 211,
+      "id": "p230"
+    },
+    {
+      "text": "menimbang bahwa pada awalnya hari minggu tanggal 9 april 2017 jam 08 00 wib saksi solaiman berangkat ke gudang milik pt dampar golden internasional untuk berjaga sesampainya di gudang milik pt dampar golden internasional saksi solaiman melihat ada bekas ban sepeda motor yang masuk kedalam gudang dan setelah saksi memeriksa ternyata lempengan besi bolmil yang ada di gudang berkurang dan selanjutnya pada hari senin tanggal 10 april 2017 jam 20 00 wib saksi solaiman berangkat berjaga di gudang milik pt dampar golden internasional dan melihat bekas ban masuk kedalam gudang kemudian saksi solaiman memeriksa gudang lagi ternyata lempengan besi bolmil kembali hilang sehingga saksi solaiman melakukan pengintaian dan pada pagi harinya yaitu hari selasa tanggal 11 april 2017 jam 05 00 wib saksi solaiman melihat ada kendaraan pick up berhenti diluar gudang dekat pintu masuk kemudian saksi solaiman melihat ada beberapa orang yang menaikkan lempengan besi bolmil ke atas pick up dan saat itu pelaku bermaksud kabur akan tetapi kendaraan pick up macet mesinnya kemudian didorong oleh para pelaku lalu salah satu pelaku berhasil saksi solaiman tangkap dan ternyata bernama ali dpo yang beralamat di dusun kajaran desa bades kecamatan pasirian kabupaten lumajang lalu saksi solaiman meminta kepada ali agar teman temannya tidak melarikan diri dan saat itu saksi solaiman menyuruh agar semua teman teman ali berkumpul dan saksi solaiman melihat ada yang saksi solaiman kenal lainnya yang bernama saksi mahat dan terdakwa mohammad mukmin bin paiman",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1544,
+      "id": "p231"
+    },
+    {
+      "text": "menimbang bahwa akibat perbuatan terdakwa bersama sama dengan keenam temannya tersebut pt dampar golden internasional dgi mengalami kerugian keseluruhan sebesar rp 15 000 000 lima belas juta rupiah atau sekitar jumlah tersebut",
+      "line": 232,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 226,
+      "id": "p232"
+    },
+    {
+      "text": "menimbang bahwa ketika mengambil lempengan besi milik pt dampar golden internasional dgi terdakwa mohammad mukmin bin paiman dan teman temannya tidak pernah meminta ijin kepada pt dampar golden internasional dgi",
+      "line": 233,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 211,
+      "id": "p233"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi secara sah dan meyakinkan ada pada diri para terdakwa",
+      "line": 234,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 187,
+      "id": "p234"
+    },
+    {
+      "text": "ad 4 unsur di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada di situ tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 235,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 186,
+      "id": "p235"
+    },
+    {
+      "text": "menimbang bahwa unsur ini memiliki sifat alternatif dari cara atau bagaimana terdakwa melakukan tindak pidana tersebut dan cukup salah satu dari cara itu yang terbukti ada pada perbuatan terdakwa",
+      "line": 236,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 195,
+      "id": "p236"
+    },
+    {
+      "text": "menimbang bahwa unsur pada malam hari di dalam sebuah rumah kediaman dilakukan oleh orang yang ada di situ tanpa setahu atau bertentangan dengan kehendak yang berhak yang dimaksud dengan malam hari sudah jelas yaitu sebagaimana dikatakan oleh pasal 98 kuhp yang mengatakan malam berarti masa antara matahari terbenam dan matahari terbit",
+      "line": 237,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 336,
+      "id": "p237"
+    },
+    {
+      "text": "menimbang bahwa pengertian dalam suatu rumah rumah adalah tempat kediaman orang atau dimana orang bertempat tinggal lebih tepat setiap tempat yang dibuat sedemikian rupa untuk kediaman seseorang untuk bertempat tinggal disamping rumah juga gerbong kereta api perahu kereta dapat dibuat tempat kediaman seseorang sehingga setiap bangunan yang dibuat sedemikian rupa untuk tempat kediaman termasuk dalam pengertian rumah sementara pengertian pekarangan tertutup yang ada rumahnya",
+      "line": 238,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 477,
+      "id": "p238"
+    },
+    {
+      "text": "pekarangan tertutup adalah sebidang tanah yang mempunyai tanda tanda batas yang nyata tanda tanda mana menunjukkan bahwa tanah dapat dibedakan dari bidang bidang tanah sekelilingnya tertutup tidak selalu dikelilingi dengan tembok atau pagar sebagai tanda tanda batas tanda tanda batas dapat juga terdiri atas saluran air tumpukan batu batu pagar tumbuh tumbuhan pagar bambu sebagai unsur juga ditetapkan bahwa didalam pekarangan tertutup itu harus berdiri suatu tempat kediaman orang",
+      "line": 239,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 483,
+      "id": "p239"
+    },
+    {
+      "text": "menimbang bahwa kejadian kehilangan lempengan besi tua yang hilang sejumlah 3 tiga biji pada hari selasa tanggal 11 april 2017 sekira jam 05 30 wib di gudang pabrik pt dampar golden internasional gdi di dusun kajaran desa bades kecamatan pasirian kabupaten lumajang yang dilakukan oleh 7 tujuh orang terdiri dari terdakwa mohammad mukmin bin paiman saksi adi muliono saksi mahat saksi riki kurniawan dan yang 3 tiga orang lagi yaitu yaitu ali dpo samsul dpo dan andi dpo telah mengambil lempengan besi tua berukuran tebal 4 empat cm panjang dan lebar _unk_ cm berat lebih kurang 50 kg yang hilang sejumlah 3 tiga biji itu ditaruh dalam gudang pabrik dipagari dengan sesek dari bambu",
+      "line": 240,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 682,
+      "id": "p240"
+    },
+    {
+      "text": "menimbang bahwa pada awalnya hari minggu tanggal 9 april 2017 jam 08 00 wib saksi solaiman berangkat ke gudang milik pt dampar golden internasional untuk berjaga sesampainya di gudang milik pt dampar golden internasional saksi solaiman melihat ada bekas ban sepeda motor yang masuk kedalam gudang dan setelah saksi memeriksa ternyata lempengan besi bolmil yang ada di gudang berkurang dan selanjutnya pada hari senin tanggal 10 april 2017 jam 20 00 wib saksi solaiman berangkat berjaga di gudang milik pt dampar golden internasional dan melihat bekas ban masuk kedalam gudang kemudian saksi solaiman memeriksa gudang lagi ternyata lempengan besi bolmil kembali hilang sehingga saksi solaiman melakukan pengintaian dan pada pagi harinya yaitu hari selasa tanggal 11 april 2017 jam 05 00 wib saksi solaiman melihat ada kendaraan pick up berhenti diluar gudang dekat pintu masuk kemudian saksi solaiman melihat ada beberapa orang yang menaikkan lempengan besi bolmil ke atas pick up dan saat itu pelaku bermaksud kabur akan tetapi kendaraan pick up macet mesinnya kemudian didorong oleh para pelaku lalu salah satu pelaku berhasil saksi solaiman tangkap dan ternyata bernama ali dpo yang beralamat di dusun kajaran desa bades kecamatan pasirian kabupaten lumajang lalu saksi solaiman meminta kepada ali agar teman temannya tidak melarikan diri dan saat itu saksi solaiman menyuruh agar semua teman teman ali berkumpul dan saksi solaiman melihat ada yang saksi solaiman kenal lainnya yang bernama saksi mahat dan terdakwa mohammad mukmin bin paiman",
+      "line": 241,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1544,
+      "id": "p241"
+    },
+    {
+      "text": "menimbang bahwa mengetahui kejadian tersebut lalu saksi solaiman melaporkan kepada saksi dawud selaku koordinator keamanan pt dampar golden internasional oleh karena lempengan besi tua berukuran tebal 4 empat cm panjang dan lebar _unk_ cm berat lebih kurang 50 kg yang sebelumnya telah diambil sebanyak 21 dua puluh satu biji tidak juga dikembalikan maka kejadian tersebut ke polsek pasirian dan beberapa hari kemudian saksi solaiman mendapat kabar dari polsek pasirian bahwa lempengan besi bolmil yang telah hilang tersebut diserahkan kepada polsek pasirian oleh seorang pedagang besi tua",
+      "line": 242,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 589,
+      "id": "p242"
+    },
+    {
+      "text": "menimbang bahwa sebelum terjadi penangkapan tersebut terdakwa mohammad mukmin bin paiman mengajak saksi adi muliono ke dampar dengan menggunakan 1 satu unit mobil pick up merk mitsubishi colt t 120 ss warna hitam no pol e 8456 kg yang dibawa terdakwa mohammad mukmin setelah terdakwa dan saksi adi muliono sampai di tempat bilyard secara bersama sama dengan saksi mahat saksi samsul dpo saksi ali dpo saksi riki kurniawan saksi andi dpo berangkat bersama sama menuju ke lokasi gudang pt dampar golden internasional dengan menaiki kendaraan pick up merk mitsubishi colt t 120 ss warna hitam nopol e 8456 kg yang dibawa terdakwa mohammad mukmin dan sesampainya di lokasi gudang pt dampar golden internasional dgi terdakwa mohammad mukmin langsung masuk ke dalam gudang yang pembatasnya dari sesek bambu yang sudah rusak selanjutnya terdakwa secara bersama sama dengan teman temannya langsung mengambil lempengan besi bolmil dengan ukuran masing masing tebal 4 empat centimeter panjang dan lebar ukuran 47 x 33 cm dengan berat 50 kg per biji tersebut sebanyak 3 tiga biji tersebut dengan cara mengangkat satu persatu dan kemudian dinaikkan ke atas kendaraan pick up",
+      "line": 243,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1162,
+      "id": "p243"
+    },
+    {
+      "text": "menimbang bahwa akibat perbuatan terdakwa bersama sama dengan keenam temannya tersebut pt dampar golden internasional dgi mengalami kerugian keseluruhan sebesar rp 15 000 000 lima belas juta rupiah atau sekitar jumlah tersebut",
+      "line": 244,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 226,
+      "id": "p244"
+    },
+    {
+      "text": "menimbang bahwa ketika mengambil lempengan besi milik pt dampar golden internasional dgi terdakwa mohammad mukmin bin paiman dan teman temannya tidak pernah meminta ijin kepada pt dampar golden internasional dgi",
+      "line": 245,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 211,
+      "id": "p245"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka unsur dilakukan pada waktu malam dalam sebuah rumah atau dipekarangan tertutup yang ada rumahnya dilakukan oleh orang yang ada di situ tiada dengan setahunya atau tiada dengan kemauan yang berhak telah terpenuhi secara sah dan meyakinkan ada pada diri terdakwa",
+      "line": 246,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 322,
+      "id": "p246"
+    },
+    {
+      "text": "ad 5 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 247,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p247"
+    },
+    {
+      "text": "menimbang bahwa unsur ini berbeda dengan unsur yang terkandung dalam pasal 55 kuhp yang membagi peran subjek hukum dalam melakukan tindak pidana",
+      "line": 248,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 144,
+      "id": "p248"
+    },
+    {
+      "text": "menimbang bahwa didalam unsur ini dipergunakan kata gepleegd dilakukan bukan kata begaan diadakan maka pasal ini berlaku apabila ada dua orang atau lebih yang masuk istilah medeplegen turut melakukan dari pasal 55 ayat 1 kuhp sehingga memenuhi syarat bekerja sama",
+      "line": 249,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 263,
+      "id": "p249"
+    },
+    {
+      "text": "menimbang bahwa unsur ini berbeda dengan unsur yang terkandung dalam pasal 55 kuhp yang membagi peran subjek hukum dalam melakukan tindak pidana yang dikehendaki dalam unsur ini adalah perbuatan tindak pidana yang dilakukan oleh dua orang dan perbuatan tersebut dilakukan berdasarkan kesepakatan atau bersekutu",
+      "line": 250,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 310,
+      "id": "p250"
+    },
+    {
+      "text": "menimbang bahwa yang dikehendaki dalam unsur ini adalah perbuatan tindak pidana yang dilakukan oleh dua orang dan perbuatan tersebut dilakukan berdasarkan kesepakatan atau bersekutu",
+      "line": 251,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 181,
+      "id": "p251"
+    },
+    {
+      "text": "menimbang bahwa kejadian kehilangan lempengan besi tua yang hilang sejumlah 3 tiga biji pada hari selasa tanggal 11 april 2017 sekira jam 05 30 wib di gudang pabrik pt dampar golden internasional gdi di dusun kajaran desa bades kecamatan pasirian kabupaten lumajang yang dilakukan oleh 7 tujuh orang terdiri dari terdakwa mohammad mukmin bin paiman saksi adi muliono saksi mahat saksi riki kurniawan dan yang 3 tiga orang lagi yaitu yaitu ali dpo samsul dpo dan andi dpo",
+      "line": 252,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 470,
+      "id": "p252"
+    },
+    {
+      "text": "menimbang bahwa pada awalnya hari minggu tanggal 9 april 2017 jam 08 00 wib saksi solaiman berangkat ke gudang milik pt dampar golden internasional untuk berjaga sesampainya di gudang milik pt dampar golden internasional saksi solaiman melihat ada bekas ban sepeda motor yang masuk kedalam gudang dan setelah saksi memeriksa ternyata lempengan besi bolmil yang ada di gudang berkurang dan selanjutnya pada hari senin tanggal 10 april 2017 jam 20 00 wib saksi solaiman berangkat berjaga di gudang milik pt dampar golden internasional dan melihat bekas ban masuk kedalam gudang kemudian saksi solaiman memeriksa gudang lagi ternyata lempengan besi bolmil kembali hilang sehingga saksi solaiman melakukan pengintaian dan pada pagi harinya yaitu hari selasa tanggal 11 april 2017 jam 05 00 wib saksi solaiman melihat ada kendaraan pick up berhenti diluar gudang dekat pintu masuk kemudian saksi solaiman melihat ada beberapa orang yang menaikkan lempengan besi bolmil ke atas pick up dan saat itu pelaku bermaksud kabur akan tetapi kendaraan pick up macet mesinnya kemudian didorong oleh parapelaku lalu salah satu pelaku berhasil saksi solaiman tangkap dan ternyata bernama ali dpo yang beralamat di dusun kajaran desa bades kecamatan pasirian kabupaten lumajang lalu saksi solaiman meminta kepada ali agar teman temannya tidak melarikan diri dan saat itu saksi solaiman menyuruh agar semua teman teman ali berkumpul dan saksi solaiman melihat ada yang saksi solaiman kenal lainnya yang bernama saksi mahat dan terdakwa mohammad mukmin bin paiman",
+      "line": 253,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1543,
+      "id": "p253"
+    },
+    {
+      "text": "menimbang bahwa mengetahui kejadian tersebut lalu saksi solaiman melaporkan kepada saksi dawud selaku koordinator keamanan pt dampar golden internasional oleh karena lempengan besi tua berukuran tebal 4 empat cm panjang dan lebar _unk_ cm berat lebih kurang 50 kg yang sebelumnya telah diambil sebanyak 21 dua puluh satu biji tidak juga dikembalikan maka kejadian tersebut ke polsek pasirian dan beberapa hari kemudian saksi solaiman mendapat kabar dari polsek pasirian bahwa lempengan besi bolmil yang telah hilang tersebut diserahkan kepada polsek pasirian oleh seorang pedagang besi tua",
+      "line": 254,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 589,
+      "id": "p254"
+    },
+    {
+      "text": "menimbang bahwa sebelum terjadi penangkapan tersebut terdakwa mohammad mukmin bin paiman mengajak saksi adi muliono ke dampar dengan menggunakan 1 satu unit mobil pick up merk mitsubishi colt t 120 ss warna hitam no pol e 8456 kg yang dibawa terdakwa mohammad mukmin setelah terdakwa dan saksi adi muliono sampai di tempat bilyard secara bersama sama dengan saksi mahat saksi samsul dpo saksi ali dpo saksi riki kurniawan saksi andi dpo berangkat bersama sama menuju ke lokasi gudang pt dampar golden internasional dengan menaiki kendaraan pick up merk mitsubishi colt t 120 ss warna hitam nopol e 8456 kg yang dibawa terdakwa mohammad mukmin",
+      "line": 255,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 642,
+      "id": "p255"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka unsur perbuatan dilakukan oleh dua orang atau lebih dengan bersekutu telah terpenuhi secara sah dan meyakinkan ada pada diri para terdakwa",
+      "line": 256,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 200,
+      "id": "p256"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 185,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c185"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal 363 ayat 1 ke 3 dan ke 4 kitab undang undang hukum pidana yang unsur unsurnya adalah sebagai berikut",
+      "line": 186,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 212,
+      "id": "c186"
+    },
+    {
+      "text": "1 unsur barang siapa",
+      "line": 187,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "c187"
+    },
+    {
+      "text": "2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian termasuk kepunyaan orang lain",
+      "line": 188,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c188"
+    },
+    {
+      "text": "3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 189,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "c189"
+    },
+    {
+      "text": "4 unsur di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada di situ tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 190,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 183,
+      "id": "c190"
+    },
+    {
+      "text": "5 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 191,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "c191"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 192,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c192"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-3 dan ke-4 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 186,
+        "start_column": 0,
+        "end_line": 256,
+        "end_column": 200
+      },
+      "passage_ids": [
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204",
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238",
+        "p239",
+        "p240",
+        "p241",
+        "p242",
+        "p243",
+        "p244",
+        "p245",
+        "p246",
+        "p247",
+        "p248",
+        "p249",
+        "p250",
+        "p251",
+        "p252",
+        "p253",
+        "p254",
+        "p255",
+        "p256"
+      ],
+      "context_ids": [
+        "c186",
+        "c187",
+        "c188",
+        "c189",
+        "c190",
+        "c191",
+        "c192"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 193,
+            "start_column": 0,
+            "end_line": 206,
+            "end_column": 145
+          },
+          "passage_ids": [
+            "p193",
+            "p194",
+            "p195",
+            "p196",
+            "p197",
+            "p198",
+            "p199",
+            "p200",
+            "p201",
+            "p202",
+            "p203",
+            "p204",
+            "p205",
+            "p206"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian termasuk kepunyaan orang lain",
+          "source_span": {
+            "start_line": 207,
+            "start_column": 0,
+            "end_line": 219,
+            "end_column": 213
+          },
+          "passage_ids": [
+            "p207",
+            "p208",
+            "p209",
+            "p210",
+            "p211",
+            "p212",
+            "p213",
+            "p214",
+            "p215",
+            "p216",
+            "p217",
+            "p218",
+            "p219"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 220,
+            "start_column": 0,
+            "end_line": 234,
+            "end_column": 187
+          },
+          "passage_ids": [
+            "p220",
+            "p221",
+            "p222",
+            "p223",
+            "p224",
+            "p225",
+            "p226",
+            "p227",
+            "p228",
+            "p229",
+            "p230",
+            "p231",
+            "p232",
+            "p233",
+            "p234"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada di situ tidak diketahui atau tidak dikehendaki oleh yang berhak",
+          "source_span": {
+            "start_line": 235,
+            "start_column": 0,
+            "end_line": 246,
+            "end_column": 322
+          },
+          "passage_ids": [
+            "p235",
+            "p236",
+            "p237",
+            "p238",
+            "p239",
+            "p240",
+            "p241",
+            "p242",
+            "p243",
+            "p244",
+            "p245",
+            "p246"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 247,
+            "start_column": 0,
+            "end_line": 256,
+            "end_column": 200
+          },
+          "passage_ids": [
+            "p247",
+            "p248",
+            "p249",
+            "p250",
+            "p251",
+            "p252",
+            "p253",
+            "p254",
+            "p255",
+            "p256"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 185,
+    "end_line": 256,
+    "source_span": {
+      "start_line": 185,
+      "start_column": 0,
+      "end_line": 256,
+      "end_column": 200
+    },
+    "notes": [
+      "The selected reasoning concerns three plates in the charged event; other source passages also describe 21 plates in earlier losses. Source wording is preserved."
+    ]
+  }
+}

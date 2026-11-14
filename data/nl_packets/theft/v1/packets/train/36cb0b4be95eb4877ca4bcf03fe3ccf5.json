@@ -1,0 +1,417 @@
+{
+  "packet_id": "36cb0b4be95eb4877ca4bcf03fe3ccf5",
+  "case_id": "36cb0b4be95eb4877ca4bcf03fe3ccf5",
+  "case_label": "36cb0b4be95eb4877ca4bcf03fe3ccf5.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/36cb0b4be95eb4877ca4bcf03fe3ccf5.xml",
+    "sha256": "361f9c57c4770f10537968a0680d051205ee1f299580b575d1fd4cc544fc08e0",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 147,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p147"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barang siapa adalah siapa saja yang dapat menjadi subyek tindak pidana tanpa adanya alasan yang dapat menghapuskan kesalahan terdakwa baik alasan pemaaf maupun alasan pembenar",
+      "line": 148,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "p148"
+    },
+    {
+      "text": "menimbang bahwa pada hari persidangan yang telah ditentukan jaksa penuntut umum telah menghadapkan terdakwa yang masing masing mengaku bernama kusaeri bin sanuwan terdakwa menurut pengamatan majelis hakim dalam keadaan sehat jasmani maupun rohani",
+      "line": 149,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 246,
+      "id": "p149"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian tersebut diatas yang dimaksud dengan unsur barang siapa adalah terdakwa kusaeri bin sanuwan bukan orang lain dan yang identitasnya sesuai dengan yang tertulis dalam surat dakwaan jaksa penuntut umum dengan demikian unsur ini telah terpenuhi pada diri terdakwa",
+      "line": 150,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 294,
+      "id": "p150"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 151,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "p151"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi yang telah dibenarkan pula oleh terdakwa dan dikaitkan dengan adanya barang bukti yang dihadirkan di persidangan ternyata pada hari selasa tanggal 11 april 2017 sekitar jam 16 00 wib bertempat di pinggir jalan sawah yang terletak di desa karangrejo kecamatan wonosalam kabupaten demak terdakwa telah mengambil 1 satu unit sepeda motor yamaha vega zr tahun 2012 no pol h 5908 dj warna hitam silver nosin _unk_ noka _unk_",
+      "line": 152,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 464,
+      "id": "p152"
+    },
+    {
+      "text": "menimbang bahwa 1 satu unit sepeda motor yamaha vega zr tahun _unk_ yang telah diambil oleh terdakwa tersebut adalah milik saksi sumono bin karmani yang sebelumnya diparkir oleh saksi sumono bin karmani di pinggir jalan sawah yang terletak di desa karangrejo kecamatan wonosalam kabupaten demak",
+      "line": 153,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 294,
+      "id": "p153"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian tersebut diatas menurut hemat majelis hakim unsur kedua telah terpenuhi dan terbukti secara sah dan meyakinkan",
+      "line": 154,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 145,
+      "id": "p154"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 155,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p155"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi yang telah dibenarkan pula oleh terdakwa dan dikaitkan dengan adanya barang bukti yang dihadirkan di persidangan ternyata pada hari selasa tanggal 11 april 2017 sekitar jam 16 00 wib bertempat di pinggir jalan sawah yang terletak di desa karangrejo kecamatan wonosalam kabupaten demak terdakwa telah mengambil 1 satu unit sepeda motor yamaha vega zr tahun 2012 no pol h 5908 dj warna hitam silver nosin _unk_ noka _unk_ milik saksi sumono bin karmani yang sebelumnya diparkir oleh saksi sumono bin karmani di pinggir jalan sawah yang terletak di desa karangrejo kecamatan wonosalam kabupaten demak",
+      "line": 156,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 642,
+      "id": "p156"
+    },
+    {
+      "text": "menimbang bahwa pada saat terdakwa dan saksi mustafirin mengambil sepeda motor yamaha vega zr tahun 2012 no pol h 5908 dj warna hitam silver nosin _unk_ noka _unk_ tersebut saksi sumono bin karmani sedang bekerja di sawah sehingga saksi sumono tidak mengetahui bahwa terdakwa dan saksi mustafirin mengambil sepeda motor miliknya tersebut",
+      "line": 157,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 337,
+      "id": "p157"
+    },
+    {
+      "text": "menimbang bahwa setelah berhasil mengambil sepeda motor milik saksi sumono bin karmani tersebut selanjutnya terdakwa bersama dengan saksi mustafirin langsung membawa sepeda motor yamaha vega tersebut pergi dari jalan sawah desa karangrejo kecamatan wonosalam kabupaten demak menuju kearah desa botosiman kecamatan dempet kabupaten demak untuk menawarkan sepeda motor hasil curian tersebut setelah bertemu dengan sdr sayik selanjutnya terdakwa dan saksi mustafirin menawarkan sepeda motor tersebut dengan harga rp 1 500 000 satu juta lima ratus ribu rupiah dan setelah terjadi tawar menawar selanjutnya sdr sayik sepakat membeli sepeda motor tersebut dengan harga rp 1 000 000 satu juta rupiah",
+      "line": 158,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 692,
+      "id": "p158"
+    },
+    {
+      "text": "menimbang bahwa setelah menerima uang penjualan sepeda motor milik saksi sumono bin karmani sebesar rp 1 000 000 satu juta rupiah tersebut selanjutnya uang tersebut dibagi rata oleh terdakwa dan saksi mustafirin dengan pembagian masing masing mendapat bagian sebesar rp 500 000 lima ratus ribu rupiah dan selanjutnya uang tersebut telah dipergunakan oleh terdakwa dan saksi",
+      "line": 159,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 373,
+      "id": "p159"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian tersebut diatas menurut hemat majelis hakim unsur ketiga telah terpenuhi dan terbukti secara sah dan meyakinkan",
+      "line": 160,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "p160"
+    },
+    {
+      "text": "ad 4 unsur dilakukan oleh dua orang atau lebih dengan cara bersekutu",
+      "line": 161,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p161"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi yang telah dibenarkan pula oleh terdakwa dan dikaitkan dengan adanya barang bukti yang dihadirkan di persidangan ternyata pada hari selasa tanggal 11 april 2017 sekitar jam 16 00 wib bertempat di pinggir jalan sawah yang terletak di desa karangrejo kecamatan wonosalam kabupaten demak terdakwa telah mengambil 1 satu unit sepeda motor yamaha vega zr tahun 2012 no pol h 5908 dj warna hitam silver nosin _unk_ noka _unk_ milik saksi sumono bin karmani yang sebelumnya diparkir oleh saksi sumono bin karmani di pinggir jalan sawah yang terletak di desa karangrejo kecamatan wonosalam kabupaten demak",
+      "line": 162,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 642,
+      "id": "p162"
+    },
+    {
+      "text": "menimbang bahwa terdakwa melakukan perbuatannya tersebut tidaklah dilakukan sendirian melainkan dilakukan bersama dengan temannya yaitu saksi mustafirin dengan cara saling bekerjasama yaitu terdakwa yang berperan mengambil sepeda motor yamaha vega zr tahun 2012 no pol h 5908 dj warna hitam silver milik saksi sumono bin karmani yang pada saat itu sedang terparkir di pinggir jalan sawah sedangkan saksi mustafirin bertugas berdiri disekitar tempat tersebut dengan tujuan mengawasi keadaan sekitar",
+      "line": 163,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 497,
+      "id": "p163"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian tersebut diatas menurut hemat majelis hakim unsur keempat telah terpenuhi dan terbukti secara sah dan meyakinkan",
+      "line": 164,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 147,
+      "id": "p164"
+    },
+    {
+      "text": "ad 5 unsur untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambilnya dilakukan dengan cara merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 165,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 230,
+      "id": "p165"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi yang telah dibenarkan pula oleh terdakwa dan dikaitkan dengan adanya barang bukti yang dihadirkan di persidangan ternyata pada hari selasa tanggal 11 april 2017 sekitar jam 16 00 wib bertempat di pinggir jalan sawah yang terletak di desa karangrejo kecamatan wonosalam kabupaten demak terdakwa bersama dengan saksi mustafirin telah mengambil 1 satu unit sepeda motor yamaha vega zr tahun 2012 no pol h 5908 dj warna hitam silver nosin _unk_ noka _unk_ milik saksi sumono bin karmani yang sebelumnya diparkir oleh saksi sumono bin karmani di pinggir jalan sawah yang terletak di desa karangrejo kecamatan",
+      "line": 166,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 648,
+      "id": "p166"
+    },
+    {
+      "text": "menimbang bahwa terdakwa bersama dengan saksi mustafirin melakukan perbuatannya tersebut dengan cara ketika terdakwa dan saksi mustafirin melintas di desa karangrejo tepatnya dipinggir jalan sawah desa karangrejo kec wonosalam terdakwa melihat ada 1 satu unit sepeda motor yamaha vega zr warna hitam yang sedang terparkir dipinggir jalan dibawah pohon mindik pohon trembesi sehingga kemudian muncul niat terdakwa untuk mengambil sepeda motor tersebut kemudian terdakwa langsung berjalan menghampiri sepeda motor tersebut sedangkan saksi mustafirin alias seok tetap berada diatas sepeda motor suzuki yang dikendarainya dengan tujuan untuk mengawasi keadaan sekitar",
+      "line": 167,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 663,
+      "id": "p167"
+    },
+    {
+      "text": "setelah merasa situasi dalam keadaaan sepi dan sudah aman selanjutnya terdakwa mencoba membuka kunci sepeda motor yamaha vega tersebut dengan cara menekan pada lubang kunci dan kemudian oleh terdakwa diputar secara paksa dirusak menggunakan kunci t yang sudah disiapkan sebelumnya setelah kunci gondok kunci stang sepeda motor yamaha vega tersebut dapat dibuka oleh terdakwa kemudian terdakwa mencoba menghidupkan mesin sepeda motor yamaha vega tersebut dengan cara starter manual dan setelah mesin sepeda motor yamaha vega berhasil hidup kemudian terdakwa segera menaiki sepeda motor yamaha vega dan saksi mustafirin alias seok bin supardi selanjutnya juga pergi meninggalkan tempat tersebut dengan cara berjalan beriringan menuju kearah desa botosiman kecamatan dempet kabupaten demak untuk menemui sdr sayik dpo",
+      "line": 168,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 814,
+      "id": "p168"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian tersebut diatas menurut hemat majelis hakim unsur kelima telah terpenuhi dan terbukti secara sah dan meyakinkan",
+      "line": 169,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "p169"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum tersebut majelis hakim akan mempertimbangkan dakwaan jaksa penuntut umum sebagai berikut dibawah ini",
+      "line": 138,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "c138"
+    },
+    {
+      "text": "menimbang bahwa untuk menyatakan apakah terdakwa telah bersalah melakukan tindak pidana sebagaimana didakwakan kepadanya maka seluruh unsur unsur dari pasal pasal yang didakwakan kepada terdakwa oleh jaksa penuntut",
+      "line": 139,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 214,
+      "id": "c139"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah dihadapkan di persidangan dengan dakwaan melanggar pasal 363 ayat 1 ke 4 dan ke 5 kuhp idana yang unsur unsurnya adalah sebagai berikut",
+      "line": 140,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 166,
+      "id": "c140"
+    },
+    {
+      "text": "1 unsur barang siapa",
+      "line": 141,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "c141"
+    },
+    {
+      "text": "2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 142,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 83,
+      "id": "c142"
+    },
+    {
+      "text": "3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 143,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "c143"
+    },
+    {
+      "text": "4 unsur dilakukan oleh dua orang atau lebih dengan cara bersekutu",
+      "line": 144,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "c144"
+    },
+    {
+      "text": "5 unsur untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambilnya dilakukan dengan cara merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 145,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 227,
+      "id": "c145"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 146,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c146"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-4 dan ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 140,
+        "start_column": 0,
+        "end_line": 169,
+        "end_column": 146
+      },
+      "passage_ids": [
+        "p147",
+        "p148",
+        "p149",
+        "p150",
+        "p151",
+        "p152",
+        "p153",
+        "p154",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169"
+      ],
+      "context_ids": [
+        "c140",
+        "c141",
+        "c142",
+        "c143",
+        "c144",
+        "c145",
+        "c146"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barang siapa",
+          "source_span": {
+            "start_line": 147,
+            "start_column": 0,
+            "end_line": 150,
+            "end_column": 294
+          },
+          "passage_ids": [
+            "p147",
+            "p148",
+            "p149",
+            "p150"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 151,
+            "start_column": 0,
+            "end_line": 154,
+            "end_column": 145
+          },
+          "passage_ids": [
+            "p151",
+            "p152",
+            "p153",
+            "p154"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 155,
+            "start_column": 0,
+            "end_line": 160,
+            "end_column": 146
+          },
+          "passage_ids": [
+            "p155",
+            "p156",
+            "p157",
+            "p158",
+            "p159",
+            "p160"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur dilakukan oleh dua orang atau lebih dengan cara bersekutu",
+          "source_span": {
+            "start_line": 161,
+            "start_column": 0,
+            "end_line": 164,
+            "end_column": 147
+          },
+          "passage_ids": [
+            "p161",
+            "p162",
+            "p163",
+            "p164"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambilnya dilakukan dengan cara merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 165,
+            "start_column": 0,
+            "end_line": 169,
+            "end_column": 146
+          },
+          "passage_ids": [
+            "p165",
+            "p166",
+            "p167",
+            "p168",
+            "p169"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 138,
+    "end_line": 169,
+    "source_span": {
+      "start_line": 138,
+      "start_column": 0,
+      "end_line": 169,
+      "end_column": 146
+    },
+    "notes": []
+  }
+}

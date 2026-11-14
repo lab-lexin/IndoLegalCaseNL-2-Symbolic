@@ -1,0 +1,340 @@
+{
+  "packet_id": "f7fbcbe41b7ef0f05dd1f31ea45fc914",
+  "case_id": "f7fbcbe41b7ef0f05dd1f31ea45fc914",
+  "case_label": "f7fbcbe41b7ef0f05dd1f31ea45fc914.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/f7fbcbe41b7ef0f05dd1f31ea45fc914.xml",
+    "sha256": "681d26fddc9488844c40a5ff7348a7ecb8cc50d416126a73b390234b26e79707",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siap a",
+      "line": 294,
+      "section": "pertimbangan_hukum",
+      "column_start": 97,
+      "column_end": 121,
+      "id": "p294"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barang siapa adalah menunjuk kepada subjek atau pelaku tindak pidana yaitu orang manusia selaku subyek hukum yang didakwa melakukan suatu tindak pidana apabila perbuatannya memenuhi unsur unsur yang didakwakan maka orang tersebut akan dinyatakan sebagai pelaku dader yang dapat dimintakan pertanggungjawaban atas segala tindakannya",
+      "line": 295,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 361,
+      "id": "p295"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pemeriksaan dipersidangan terdakwa telah membenarkan identitas dirinya sebagaimana yang termuat dalam surat dakwaan penuntut umum pengakuan terdakwa tersebut sepanjang identitas dirinya tersebut didukung oleh keterangan saksi saksi dipersidangan maka majelis hakim berpendapat dalam perkara ini tidak terdapat error in persona atau kekeliruan dalam mengadili orang sehingga yang dimaksud unsur barang siapa dalam hal ini adalah terdakwa sidiq priambodo bin sutadi yang sehat baik secara jasmani dan rohani yang lebih lanjut akan diteliti apakah perbuatan terdakwa memenuhi seluruh unsur dari tindak pidana yang didakwakan kepadanya sehingga majelis hakim berpendapat unsur ini telah terpenuhi",
+      "line": 296,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 720,
+      "id": "p296_1"
+    },
+    {
+      "text": "ad 2 unsur m embeli menyewa menerima tukar menerima gadai menerima sebagai hadiah atau karena hendak mendapat untung menjual menukarkan menggadaikan membawa menyimpan atau menyembunyikan sesuatu barang",
+      "line": 296,
+      "section": "pertimbangan_hukum",
+      "column_start": 721,
+      "column_end": 922,
+      "id": "p296_2"
+    },
+    {
+      "text": "menimbang bahwa unsur ini terdiri dari beberapa sub unsur yang bersifat alternatif artinya memberikan pilihan pada majelis untuk menentukan perbuatan terdakwa yang paling cocok dengan salah satu sub unsur tersebut dan dengan terpenuhi salah satu sub unsur tersebut maka terpenuhilah unsur kedua ini",
+      "line": 297,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 298,
+      "id": "p297"
+    },
+    {
+      "text": "menimbang bahwa terkait pembuktian unsur ini maka untuk mengetahui hubungan terdakwa dengan barang bukti perhiasan emas tersebut adalah dengan memperhatikan petunjuk petunjuk penting mengenai keberadaan benda tersebut pada terdakwa atau dengan atas dasar atau alasan bagaimana benda tersebut dalam penguasaan terdakwa yang antara lain dapat diketahui sebagai berikut",
+      "line": 298,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 366,
+      "id": "p298"
+    },
+    {
+      "text": "bahwa pada hari minggu tanggal 4 maret 2018 sekitar pukul 16 00 wib di tempat kost terdakwa di kelurahan bugel kecamatan sidorejo kota salatiga sekitaran universitas kristen satya wacana uksw salatiga saksi febri telah memberi kepada terdakwa sebuah bungkusan rokok marlboro yang didalamnya ada sebuah barang yang dibungkus oleh solasi warna hitam yang ternyata adalah perhiasan emas dan saat itu terdakwa menerangkan tidak tahu isi bungkusan tersebut hingga bungkusan tersebut disimpan atau dibawa oleh terdakwa",
+      "line": 299,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 512,
+      "id": "p299"
+    },
+    {
+      "text": "bahwa bungkusan rokok marlboro tersebut yang didalamnya ada sebuah barang yang dibungkus oleh solasi warna hitam yang ternyata adalah perhiasan emas dibawa atau disimpan oleh terdakwa dari sejak tanggal 4 maret 2018 sampai dengan tanggal 6 maret 2018 saat terdakwa dihubungi oleh saksi indrayana supaya menjualkan perhiasan emas yang diletakkan didalam bungkusan rokok marlboro yang diberikan saksi febry sebelumnya yang kemudian dibawa atau disimpan oleh terdakwa",
+      "line": 300,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 464,
+      "id": "p300"
+    },
+    {
+      "text": "menimbang bahwa terkait dengan pembuktian unsur ini dengan melihat adanya perbuatan terdakwa yang menerima sebuah bungkusan rokok marlboro yang didalamnya ada bungkusan yang disolasi hitam dari saksi febry yang dibawa atau disimpan oleh terdakwa ternyata dalam hal ini menurut majelis terhadap terdakwa bersikap tidak berhati hati karena pada saat bungkusan rokok marlboro tersebut diberikan oleh saksi febry dan diterima untuk dibawa disimpan terdakwa karena diketahui terdakwa tidak pernah menanyakan atau mengecek asal usul sebenarnya atau pun membuka barang berupa bungkusan rokok marlboro tersebut di hadapan saksi febri berkas terpisah waktu menerima nya ataupun menanyakan informasi lainnya terkait kepemilikan barang tersebut apa isi sebenarnya karena hal ini sangat penting dilakukan terkait jangan sampai menyimpan barang yang dilarang oleh undang undang ataupun barang yang diduga dari hasil kejahatan apalagi terdakwa juga mengetahui kalau saksi indrayana saksi satrawi saksi hilman dan saksi febry adalah tidak bekerja sebagai tukang emas dan bukan pemilik toko perhiasan emas yang dibawa atau disimpan oleh terdakwa karena selanjutnya terdakwa tidak bertemu lagi dengan saksi indrayana maupun saksi febry apalagi sebelum menerima bungkusan rokok tersebut terdakwa mengetahui kalau saksi saksi indrayana febri satrawi dan saleh hilman datang ke salatiga belum punya pekerjaan tetap tapi bertujuan untuk mencari pekerjaan hingga tahu tahu saksi indra yana yang diketahui atau sepatutnya diduga benda tersebut diperoleh menghubung terdakwa untuk menjual barang bukti berupa perhiasan emas tersebut sehingga menurut majelis perbuatan terdakwa sebagaimana diatas telah cukup memenuhi kualifikasi unsur seperti yang dimaksud didalam pasal ini dengan demikian unsur ini telah terpenuhi",
+      "line": 301,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1792,
+      "id": "p301_1"
+    },
+    {
+      "text": "ad 3 unsur dari kejahatan",
+      "line": 301,
+      "section": "pertimbangan_hukum",
+      "column_start": 1793,
+      "column_end": 1818,
+      "id": "p301_2"
+    },
+    {
+      "text": "menimbang bahwa terkait dengan unsur ini penafsiran mengetahui harus ditafsirkan sebagai willen en weteens sebagaimana dimaksud oleh memorie van toelechting mv t dalam artian pembuat harus menghendaki willen melakukan perbuatan tersebut dan juga harus mengerti weten akan akibat daripada perbuatan itu",
+      "line": 302,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 301,
+      "id": "p302"
+    },
+    {
+      "text": "menimbang bahwa penafsiran secara patut harus dapat menduga lebih ditekankan kepada pengetahuan pelaku terhadap barang yang diperolehnya yang ditunjang oleh beberapa faktor diantaranya profesinya tingkat pendidikan informasi yang diperoleh tentang barang tersebut harga pembelian dan penjualan asal usul penjual dan tempat transaksi dimana pelaku dalam hal ini kurang mengindahkan larangan sehingga tidak berhati hati dalam melakukan perbuatan yang secara objektif kausal menimbulkan keadaan yang dilarang dan pelaku kurang mengindahkan larangan tersebut",
+      "line": 303,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 554,
+      "id": "p303"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud benda atau voorwerp dalam rumusan pasal 480 kuhp ialah benda yang menurut sifatnya dapat dipindah pindahkan dan benda yang menurut sifatnya tidak dapat dipindah pindahkan baik benda benda yang berwujud maupun benda yang tidak berwujud delik delik khusus kejahatan terhadap harta kekayaan paf lamintang pt sinar grafika 2009 hal 380",
+      "line": 304,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 361,
+      "id": "p304"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barang yang diperoleh dari kejahatan adalah barang yang berasal dari hasil pencurian penggelapan penipuan dan sebagainya yang dapat diketahui dengan asal mula barang berasal atau bagaimana caranya barang itu berpindah tangan",
+      "line": 305,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 254,
+      "id": "p305"
+    },
+    {
+      "text": "menimbang bahwa terkait dengan pembuktian unsur dalam perkara aquo yang diketahui atau secara patut harus dapat ia duga bahwa benda tersebut telah diperoleh karena kejahatan maka majelis dengan memperhatikan petunjuk petunjuk penting mengenai keberadaan benda tersebut pada pelaku atau dengan atas dasar bagaimana benda tersebut dalam penguasaan terdakwa sehingga untuk kemudian majelis akan mengambil kesimpulan dari keadaan keadaan atau fakta hukum yang terjadi pada waktu kejadian yaitu sebagai berikut",
+      "line": 306,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 505,
+      "id": "p306"
+    },
+    {
+      "text": "bahwa sebelumnya terdakwa sepatutnya dapat sudah menduga atau mengetahui kalau pemberian tersebut tidak wajar atau diduga merupakan hasil kejahatan tapi terdakwa ternyata tidak berhati hati karena pada saat 1 satu bungkusan rokok marlboro tersebut diberikan oleh saksi febry hingga kemudian dibawa disimpan terdakwa diketahui terdakwa tidak pernah menanyakan atau mengecek asal usul sebenarnya atau pun membuka barang berupa bungkusan rokok marlboro tersebut di hadapan saksi febri berkas terpisah waktu menerima nya ataupun menanyakan informasi lainnya terkait kepemilikan barang tersebut apa isi sebenarnya karena hal ini sangat penting dilakukan terkait jangan sampai menyimpan barang misalnya narkotika yang dilarang oleh undang undang sedangkan terdakwa baru mengetahui barang yang dititipkan adalah perhiasan emas apalagi terdakwa juga mengetahui saksi indrayana saksi febry adalah bukan pemilik perhiasan emas yang dibawa atau disimpan oleh terdakwa karena selanjutnya juga terdakwa tidak bertemu lagi dengan saksi indrayana maupun saksi febry hingga tahu tahu saksi indrayana menghubung terdakwa untuk menjual barang bukti berupa perhiasan emas tersebut sedangkan terdakwa mengetahui kalau saksi indrayana febri satrawi dan saleh hilman datang ke salatiga belum mempunya pekerjaan tetap tapi bertujuan untuk mencari pekerjaan di daerah salatiga dan sekitarnya karena berdasarkan fakta hukum terhadap perhiasan emas yang dibawa atau disimpan oleh terdakwa adalah hasil kejahatan pencurian yang dilakukan oleh indrayana febri satrawi dan saleh hilman di daerah boyolali",
+      "line": 307,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1575,
+      "id": "p307"
+    },
+    {
+      "text": "bahwa sebelumnya pada hari sabtu tanggal 3 maret 2018 sekitar pukul 07 00 wib terdakwa mengetahui ketika saksi indrayana saleh hilman febri dan satrawi pergi berangkat dari salatiga dengan berboncengan naik sepeda motor yamaha xeon dan honda beat dimana sebelumnya terdakwa pernah melihat terdakwa memakai baju pln warna biru lengan pendek yang ditutup rompi sedangkan terdakwa mengetahui kalau saksi indrayana saleh hilman febri dan satrawi belum memiliki pekerjaan dan keempatnya juga bukan pegawai pln",
+      "line": 308,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 504,
+      "id": "p308"
+    },
+    {
+      "text": "bahwa kejadian pencurian pada hari sabtu tanggal 3 maret 2018 sekitar pukul 08 30 wib dirumah saksi monika irawati di jalan merbabu nomor 9 kelurahan siswodipuran kecamatan boyolali kabupaten boyolali",
+      "line": 309,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 200,
+      "id": "p309"
+    },
+    {
+      "text": "bahwa waktu kejadian saksi indrayana datang ke rumah saksi korban dengan memakai baju pln warna biru lengan pendek beserta kartu id card pln atas nama asep suryana beserta foto asli wajah saksi indrayana yang menempel pada kantong saku sebelah kiri dan saat itu saksi indrayana mengetuk pintu pagar dan mengucapkan salam selamat pagi kemudian ada saksi korban keluar dan saat ditemui dihalaman rumah lalu saksi indrayana menjelaskan akan memeriksa meteran listrik kemudian saksi indrayana beserta saksi korban mengecek meteran listrik di dalam rumah dan saat itu memang peran saksi indrayana adalah untuk mengalihkan perhatian saksi korban sehingga memudahkan saksi satrawi bisa masuk rumah dan mengambil barang barang milik korban hingga pada saat saksi korban teralihkan perhatiannya hingga kemudian saksi satrawi berhasil masuk kedalam rumah saksi korban yang pintu depannya tidak terkunci dan saat itu saksi indrayana mengajak korban mengobrol terus dengan tujuan untuk mengulur waktu atau untuk mengalihkan perhatian saksi korban serta memberi kesempatan kepada saksi satrawi agar lebih leluasa mengambil barang barang milik korban dimana cara mengambil uang dan perhiasan emas yang dilakukan satrawi adalah dengan menggunakan tespen untuk mencongkel laci almari untuk mengambil uang dari dalam laci dan uang dari dalam tas yang kemudian dimasukkan ke dalam kantung plastic dan setelah saksi satrawi telah selesai mengambil barang barang milik korban lalu saksi satrawi menelepon saksi indrayana dari dalam rumah korban dan kemudian saksi indrayana mengajak korban untuk memperhatikan saat membetulkan meteran di dinding dengan mengukur dinding serta menyuruh saksi korban untuk mencatat tinggi lebar dan nomor meteran listrik yang bertujuan agar saksi satrawi bisa keluar dari rumah tanpa terlihat oleh korban dan setelah satrawi keluar rumah kemudian saksi indrayana segera pamit pergi dengan menuju sepeda motor yang dikendarai oleh saksi saleh hilman u dan saksi febri yang sudah menunggu diluar dan selanjutnya keempatnya pergi dari lokasi kejadian",
+      "line": 310,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 2058,
+      "id": "p310"
+    },
+    {
+      "text": "bahwa saksi indrayana febri satrawi dan saleh hilman bukan pemilik dari barang perhiasan emas dan bukan pemilik toko emas atau pemilik dari perhiasan emas tersebut karena pemilik sebenarnya adalah saksi saksi korban monika ika wati binti koo oen hwa alm",
+      "line": 311,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 253,
+      "id": "p311"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya berdasarkan fakta hukum diatas dapat ditarik kesimpulan elemen penting terkait unsur ini adalah pelaku harus mengetahui atau patut menyangka barang tersebut diduga berasal dari kejahatan dan disini terdakwa tidak perlu tahu dengan pasti asal barang tersebut dari kejahatan apa pencurian penggelapan penipuan dan sebagainya akan tetapi akan tetapi sudah cukup apabila ia pelaku patut dapat mengetahui atau patut dapat menduga menyangka mengira atau mencurigai kalau barang tersebut berasal dari kejahatan yurisprudensi mari no 79 k kr 1958 tanggal 09 juli 1958 dalam perkara ini adanya orang yang kecurian dan adanya barang barang yang berasal dari pencurian itu terdapat pada penadahnya sudahlah cukup menentukan yang bersangkutan karena penadahan sehingga terhadap perbuatan terdakwa sebagaimana telah dipertimbangkan diatas telah memenuhi kualifikasi unsur sebagaimana dimaksud dalam dakwaan penuntut umum sehingga unsur ini dianggap telah terpenuhi",
+      "line": 312,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 979,
+      "id": "p312"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan bersalah telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 290,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 207,
+      "id": "c290"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan yang berbentuk alternatif sehingga berdasarkan fakta fakta hukum diatas majelis memilih langsung dakwaan kedua yaitu pasal 480 ke kuhp dimana seseorang baru dapat dihukum bilamana telah memenuhi unsur unsur sebagai berikut",
+      "line": 291,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 295,
+      "id": "c291"
+    },
+    {
+      "text": "1 unsur barangsiapa",
+      "line": 292,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "c292"
+    },
+    {
+      "text": "2 unsur membeli menyewa menerima tukar menerima gadai menerima sebagai hadiah atau karena hendak mendapat untung menjual menukarkan menggadaikan membawa menyimpan atau menyembunyikan sesuatu barang unsur yang diketahui atau sepatutnya diduga benda tersebut diperoleh dari kejahatan",
+      "line": 293,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 281,
+      "id": "c293"
+    },
+    {
+      "text": "menimbang bahwa terhadap masing masing unsur unsur tersebut akan dipertimbangkan sebagai berikut",
+      "line": 294,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 96,
+      "id": "c294"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 480 ayat (1) KUHP"
+      ],
+      "charge": "dakwaan kedua",
+      "source_span": {
+        "start_line": 291,
+        "start_column": 0,
+        "end_line": 312,
+        "end_column": 979
+      },
+      "passage_ids": [
+        "p294",
+        "p295",
+        "p296_1",
+        "p296_2",
+        "p297",
+        "p298",
+        "p299",
+        "p300",
+        "p301_1",
+        "p301_2",
+        "p302",
+        "p303",
+        "p304",
+        "p305",
+        "p306",
+        "p307",
+        "p308",
+        "p309",
+        "p310",
+        "p311",
+        "p312"
+      ],
+      "context_ids": [
+        "c291",
+        "c292",
+        "c293",
+        "c294"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siap a",
+          "source_span": {
+            "start_line": 294,
+            "start_column": 97,
+            "end_line": 296,
+            "end_column": 721
+          },
+          "passage_ids": [
+            "p294",
+            "p295",
+            "p296_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur membeli, menyewa, menerima tukar, menerima gadai, menerima sebagai hadiah, atau karena hendak mendapat untung menjual, menukarkan, menggadaikan, membawa, menyimpan, atau menyembunyikan sesuatu barang",
+          "source_span": {
+            "start_line": 296,
+            "start_column": 721,
+            "end_line": 301,
+            "end_column": 1793
+          },
+          "passage_ids": [
+            "p296_2",
+            "p297",
+            "p298",
+            "p299",
+            "p300",
+            "p301_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur dari kejahatan",
+          "source_span": {
+            "start_line": 301,
+            "start_column": 1793,
+            "end_line": 312,
+            "end_column": 979
+          },
+          "passage_ids": [
+            "p301_2",
+            "p302",
+            "p303",
+            "p304",
+            "p305",
+            "p306",
+            "p307",
+            "p308",
+            "p309",
+            "p310",
+            "p311",
+            "p312"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 290,
+    "end_line": 312,
+    "source_span": {
+      "start_line": 290,
+      "start_column": 0,
+      "end_line": 312,
+      "end_column": 979
+    },
+    "notes": [
+      "Opening consideration lists two elements, but the court separately discusses Ad 1, Ad 2, and Ad 3; all three discussions are selected. The opening article citation says Pasal 480 ke KUHP, while the later overall conclusion specifies Pasal 480 ayat 1 KUHP."
+    ]
+  }
+}

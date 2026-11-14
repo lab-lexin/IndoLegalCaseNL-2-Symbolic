@@ -1,0 +1,264 @@
+{
+  "packet_id": "9fc77771177d9c8081ef6055563735bb",
+  "case_id": "9fc77771177d9c8081ef6055563735bb",
+  "case_label": "9fc77771177d9c8081ef6055563735bb.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/9fc77771177d9c8081ef6055563735bb.xml",
+    "sha256": "3cf9dd3d403b71a42db1b6df46b6a81b39859e77558c56e07d379f8ea7a130fa",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut ad 1 barangsiapa",
+      "line": 118,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 109,
+      "id": "p118"
+    },
+    {
+      "text": "menimbang bahwa unsur barangsiapa dalam tindak pidana menunjuk kepada subyek hukum dari peristiwa pidana straafbaar feit dalam hal ini manusia pribadi natuurlijke persoon selaku pendukung hak dan kewajiban dan bukan sebagai badan hukum rechts persoon yang didakwa melakukan suatu perbuatan pidana sebagaimana yang dimaksud dalam surat dakwaan penuntut umum",
+      "line": 119,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 356,
+      "id": "p119"
+    },
+    {
+      "text": "menimbang bahwa selama persidangan telah dihadapkan terdakwa karyono alias oro hotel bin waryim yang identitasnya sebagaimana tersebut dalam surat dakwaan penuntut umum tersebut dalam keadaan sehat jasmani dan rohani mampu menjawab semua pertanyaan yang diajukan kepadanya serta cakap melakukan perbuatan hukum dan dapat dimintai pertanggungjawaban atas perbuatannya sehingga merupakan subyek hukum tersebut jika hal tersebut dikaitkan dengan fakta yuridis yang terungkap dipersidangan yang diperoleh dari keterangan saksi saksi dan diperkuat dengan keterangan terdakwa dipersidangan bahwa dirinyalah yang dimaksud oleh penuntut umum dalam surat dakwaan penuntut umum tersebut maka benar adanya bahwa yang dimaksud oleh penuntut umum sebagai subyek hukum persoon yang di dakwa melakukan suatu perbuataan pidana dalam perkara ini adalah terdakwa karyono alias oro hotel bin waryim sehingga dengan demikian unsur barangsiapa telah terpenuhi",
+      "line": 120,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 938,
+      "id": "p120"
+    },
+    {
+      "text": "ad 2 mengambil barang yang sebagian atau seluruhnya milik orang lain",
+      "line": 121,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p121"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi di bawah sumpah yang bersesuaian dengan keterangan para terdakwa dengan dikaitkan dengan barang bukti yang diajukan dipersidangan maka diperoleh fakta fakta sebagai berikut bahwa pada hari minggu tanggal 22 januari 2017 sekira pukul 11 00 wib terdakwamenelepon saksi sudayat untuk datang ke daerah cimalingping karena akan ada acara hiburan atau jaipongan dan banyak unit kenderaan sepeda motor yang bisa diambil kemudian saksi sudayat mengatakan akan mencari teman dulu karena tidak mengetahui daerah cimalingping kemudian sekitar pukul 20 00 wib saksi sudayat menelepon terdakwa memberitahukan bahwa saksi sudayat akan berangkat ke daerah cimalingping bersama dengan karyono",
+      "line": 124,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 727,
+      "id": "p124"
+    },
+    {
+      "text": "menimbang bahwa sekira pukul 21 00 wib saksi sudayat dan saksi karyono bertemu dengan terdakwa di daerah kasomalang kemudian terdakwa lebih dulu pergi ke daerah cimalingping tempat hiburan jaipong di ikuti oleh saksi sudayat dan karyono kemudian setelah sampai di tempat hiburan jaipongan terdakwa berpisah dengan saksi sudayat dan saksi karyono terdakwa pergi ke depan tempat panggung hiburan jaipong",
+      "line": 125,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 401,
+      "id": "p125"
+    },
+    {
+      "text": "menimbang bahwa setelah hiburan jaipong selesai terdakwa lalu mendengar ada yang kehilangan 1 unit sepeda motor lalu terdakwa pulang ke rumah karena sudah mendengar dan mengetahui saksi sudayat dan saksi karyono telah berhasil mengambil 1 unit sepeda motor",
+      "line": 126,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 256,
+      "id": "p126"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta tersebut diatas maka majelis dengan maksud untuk dimiliki 4 dilakukan oleh dua orang atau lebih dengan bersekutu hakim berpendapat bahwa unsur ini telah terbukti dan terpenuhi",
+      "line": 129,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 215,
+      "id": "p129_1"
+    },
+    {
+      "text": "ad 3 menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan berupa keterangan para saksi terdakwa barang bukti petunjuk dan alat bukti lainnya yang saling bersesuaian telah nyata bahwa pelakunya adalah terdakwa usman bin hamid bersama sama dengan saksi sudayat dan saksi karyono pemeriksaan perkara terpisah bahwa dengan kejadian pencurian tersebut para terdakwa berhasil mengambil 1 unit kenderaan sepeda motor merk yamaha mio warna hijau no pol d 5987 hj no sin _unk_ no ka _unk_ tahun 2010 an rosidi alamat jl h anwar _unk_ 08 di kp cimalingping ds sindangsari kecamatan kasomalang kabupaten subang",
+      "line": 129,
+      "section": "pertimbangan_hukum",
+      "column_start": 216,
+      "column_end": 831,
+      "id": "p129_2"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ini telah terbukti secara sah dan meyakinkan",
+      "line": 130,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "p130_1"
+    },
+    {
+      "text": "ad",
+      "line": 130,
+      "section": "pertimbangan_hukum",
+      "column_start": 83,
+      "column_end": 85,
+      "id": "p130_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi di bawah sumpah yang bersesuaian dengan keterangan para terdakwa dengan dikaitkan dengan barang bukti yang diajukan dipersidangan maka diperoleh fakta fakta sebagai berikut bahwa terdakwa telah bersekutu dengan saksi karyono dan saksi sudayat untuk mengambil 1 unit sepeda motor yamaha mio warna hijau no pol d 5987 hj no sin _unk_ ka _unk_ tahun 2010 dengan cara merusak kunci kontak kenderaan dengan menggunakan kunci letter t",
+      "line": 131,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 479,
+      "id": "p131"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ini telah terbukti secara sah dan meyakinkan",
+      "line": 132,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "p132"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa untuk menentukan seseorang dalam hal ini terdakwa apakah bersalah melakukan perbuatan sebagaimana yang didakwakan kepadanya maka perlu ditentukan korelasi antara perbuatan yang dilakukan terdakwa sesuai dengan fakta yuridis yang terungkap dipersidangan dengan delik yang didakwakan apakah fakta yuridis tersebut sesuai unsur unsur dari pasal pasal yang didakwakan sebagaimana yang di maksud dalam surat dakwaan penuntut umum diatas",
+      "line": 114,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 447,
+      "id": "c114"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal yaitu melanggar pasal 363 ayat 1 ke 4 kuhp idana yang unsur unsurnya adalah sebagai berikut",
+      "line": 115,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 172,
+      "id": "c115"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 116,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c116"
+    },
+    {
+      "text": "2 mengambil barang yang sebagian atau seluruhnya milik orang lain 3 dengan maksud untuk memiliki 4 dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 117,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 151,
+      "id": "c117"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-4 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 115,
+        "start_column": 0,
+        "end_line": 132,
+        "end_column": 82
+      },
+      "passage_ids": [
+        "p118",
+        "p119",
+        "p120",
+        "p121",
+        "p124",
+        "p125",
+        "p126",
+        "p129_1",
+        "p129_2",
+        "p130_1",
+        "p130_2",
+        "p131",
+        "p132"
+      ],
+      "context_ids": [
+        "c115",
+        "c116",
+        "c117"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barangsiapa",
+          "source_span": {
+            "start_line": 118,
+            "start_column": 0,
+            "end_line": 120,
+            "end_column": 938
+          },
+          "passage_ids": [
+            "p118",
+            "p119",
+            "p120"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil barang yang sebagian atau seluruhnya milik orang lain",
+          "source_span": {
+            "start_line": 121,
+            "start_column": 0,
+            "end_line": 129,
+            "end_column": 216
+          },
+          "passage_ids": [
+            "p121",
+            "p124",
+            "p125",
+            "p126",
+            "p129_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3",
+          "source_span": {
+            "start_line": 129,
+            "start_column": 216,
+            "end_line": 130,
+            "end_column": 83
+          },
+          "passage_ids": [
+            "p129_2",
+            "p130_1"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad (fourth listed element; number absent in source)",
+          "source_span": {
+            "start_line": 130,
+            "start_column": 83,
+            "end_line": 132,
+            "end_column": 82
+          },
+          "passage_ids": [
+            "p130_2",
+            "p131",
+            "p132"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 114,
+    "end_line": 132,
+    "source_span": {
+      "start_line": 114,
+      "start_column": 0,
+      "end_line": 132,
+      "end_column": 82
+    },
+    "notes": [
+      "The source contains conflicting case details and names, including Usman bin Hamid in the Ad 3 discussion; selected wording is preserved.",
+      "The final discussion follows a dangling 'ad' at the end of line 130; its number is absent, so it is treated as the fourth listed element."
+    ]
+  }
+}

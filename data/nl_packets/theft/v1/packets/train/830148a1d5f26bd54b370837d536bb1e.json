@@ -1,0 +1,484 @@
+{
+  "packet_id": "830148a1d5f26bd54b370837d536bb1e",
+  "case_id": "830148a1d5f26bd54b370837d536bb1e",
+  "case_label": "830148a1d5f26bd54b370837d536bb1e.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/830148a1d5f26bd54b370837d536bb1e.xml",
+    "sha256": "8c03de80136eb2ed1fa2e968b98d82e8909393ae90b6a4046400c03575831545",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 143,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p143"
+    },
+    {
+      "text": "menimbang bahwa yang di maksud barang siapa adalah subjek hukum sebagai pelaku tindak pidana yang dapat mempertanggung jawabkan perbuatannya",
+      "line": 144,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 140,
+      "id": "p144"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan bahwa berdasarkan fakta di persidangan dalam dakwaan jaksa penuntut umum tercantum identitas terdakwa suhendi als abah deni bin baesuni dan setelah diperiksa di persidangan identitas tersebut tersebut telah cocok dan sesuai serta terdakwa termasuk orang yang cakap dan dapat mempertanggung jawabkan perbuatannya",
+      "line": 145,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 339,
+      "id": "p145"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur barang siapa telah terpenuhi",
+      "line": 146,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 66,
+      "id": "p146"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang",
+      "line": 147,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 35,
+      "id": "p147"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah memindahkan penguasaan nyata terhadap suatu barang ke dalam penguasaan nyata diri sendiri dari penguasaan orang lain",
+      "line": 148,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 170,
+      "id": "p148"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang adalah segala sesuatu yang berharga bagi korban harga dalam hal ini tidak selalu bersifat ekonomis harga disini dilihat dari sudut pandang korban jadi walaupun orang lain menganggap barang tersebut tidak berharga namun apabila menurut korban berharga maka kriteria barang sudah terpenuhi",
+      "line": 149,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 331,
+      "id": "p149"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan dihubungkan dengan keterangan terdakwa serta barang bukti dan juga pengamatan majelis hakim selama jalannya persidangan ini maka ditemukan fakta terdakwa pada hari jumat tanggal 04 september 2015 sekira jam 03 00 wib telah mengambil 1 satu unit kendaraan roda empat merk mitsubishi colt diesel fe 74 hdv _unk_ m t light truck nopol f 8094 tb warna kuning tahun 2013 bertempat di halaman di dalam gudang di jl raya baros kp neglasari rt 02 07 kel baros kec baros kota sukabumi tanpa seijin saksi masitoh selaku pemilik kendaran tersebut",
+      "line": 150,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 590,
+      "id": "p150"
+    },
+    {
+      "text": "menimbang dengan demikian unsur mengambil sesuatu barang telah terpenuhi dalam perbuatan yang dilakukan tedakwa",
+      "line": 151,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 111,
+      "id": "p151"
+    },
+    {
+      "text": "ad 3 unsur yang seluruhnya atau sebagian termasuk kepunyaan orang lain",
+      "line": 152,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 70,
+      "id": "p152"
+    },
+    {
+      "text": "menimbang bahwa orang lain disini haruslah diartikan sebagai subyek hukum selain dari pelaku sehingga orang lain disini bisa berupa orang maupun suatu badan hukum",
+      "line": 153,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 162,
+      "id": "p153"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan dihubungkan dengan keterangan terdakwa dan barang bukti dan juga pengamatan majelis hakim selama jalannya persidangan ini maka majelis hakim berpendapat 1 satu unit kendaraan roda empat merk mitsubishi colt diesel fe 74 hdv _unk_ m t light truck nopol f 8094 tb warna kuning tahun 2013 yang telah diambil terdakwa sebagai mana telah dijelaskan apa unsur sebelumnya adalah milik masitoh",
+      "line": 154,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 440,
+      "id": "p154"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur yang seluruhnya atau sebagian termasuk kepunyaan orang lain telah terpenuhi",
+      "line": 155,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 113,
+      "id": "p155"
+    },
+    {
+      "text": "ad 4 unsur dengan maksud akan memiliki barang itu dengan melawan hukum",
+      "line": 156,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 70,
+      "id": "p156"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan memiliki adalah perbuatan apa saja terhadap barang itu seperti halnya seorang pemilik",
+      "line": 157,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 122,
+      "id": "p157"
+    },
+    {
+      "text": "menimbang bahwa pengambilan untuk pemilikan ini tidak dipersoalkan apakah si pelaku merasa diuntungkan atau tidak cukuplah dibuktikan apakah pada saat pelaku mengambil barang tersebut sudah memiliki maksud untuk memilikinya atau tidak",
+      "line": 158,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 234,
+      "id": "p158"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan melawan hukum adalah perbuatan yang bertentangan dengan hak subyektif seseorang atau bertentangan dengan kewajiban hukum pelaku atau bertentangan dengan kesusilaan atau bertentangan dengan tujuan moral dan lalu lintas pergaulan masyarakat",
+      "line": 159,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 275,
+      "id": "p159"
+    },
+    {
+      "text": "menimbang bahwa menurut hukum setiap orang memiliki hak untuk tidak dirugikan kepentingannya oleh orang lain dan orang tersebut berhak dilindungi hak haknya secara hukum",
+      "line": 160,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 169,
+      "id": "p160"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan dihubungkan dengan keterangan terdakwa serta barang bukti dan juga pengamatan majelis hakim selama jalannya persidangan ini maka majelis hakim berkesimpulan perbuatan terdakwa yang telah mengambil 1 satu unit kendaraan roda empat merk mitsubishi colt diesel fe 74 hdv _unk_ m t light truck nopol f 8094 tb warna kuning tahun 2013 milik saksi masitoh yang saat itu berada di di halaman di dalam gudang di jl raya baros kp neglasari rt 02 07 kel baros kec baros kota sukabumi dengan tujuan untuk mendapatkan keuntungan",
+      "line": 161,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 571,
+      "id": "p161"
+    },
+    {
+      "text": "menimbang bahwa dengan demikan unsur dengan maksud akan memiliki barang itu dengan melawan hukum telah terpenuhi",
+      "line": 162,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 112,
+      "id": "p162"
+    },
+    {
+      "text": "ad 5 unsur dilakukan dua orang atau lebih secara bersama sama",
+      "line": 163,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "p163"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta dipersidangan bahwa terdakwa mengambil 1 satu unit kendaraan roda empat merk mitsubishi colt diesel fe 74 hdv _unk_ m t light truck nopol f 8094 tb warna kuning tahun 2013 dilakukan bersama terdakwa i terdakwa ii bersama sama saksi dede heryawan saksi anwar sopian sdr dede als ibeng sdr hajam dan sdr kunil",
+      "line": 164,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 341,
+      "id": "p164"
+    },
+    {
+      "text": "menimbang bahwa saksi dede heryawan als atuk bin baba terdakwa suhendi als abah deni bin baesuni dan sdr dede als ibeng turun menghampiri dan kemudian mengambil kendaraan truk mitsubishi tersebut sedangkan saksi anwar sopian als awang bin adang sdr hajam dan sdr kunil diam di dalam mobil avanza untuk mengawasi lingkungan sekitar",
+      "line": 165,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 330,
+      "id": "p165"
+    },
+    {
+      "text": "menimbang bahwa dengan demikan unsur dilakukan dua orang atau lebih secara bersama sama telah terpenuhi",
+      "line": 166,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 103,
+      "id": "p166"
+    },
+    {
+      "text": "ad 6 unsur untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 167,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 222,
+      "id": "p167"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta dipersidangan bahwa terdakwa suhendi als abah deni membuka pintu kendaraan truk sebelah kanan dengan menggunakan mata kunci yang sengaja dibawa oleh terdakwa suhendi als deni abah dan setelah pintu dapat terbuka secara paksa sdr dede als ibeng masuk ke dalam kendaraan truk dan menggunakan mata kunci merusak kunci kontak kendaraan tersebut lalu sdr dede als ibeng dan terdakwa suhendi als abah deni mendorong kendaraan tersebut hingga sejauh 5 lima meter kemudian sdr dede als ibeng menghidupkan mesin kendaraan tersebut dengan distarter menggunakan mata kunci setelah itu saksi dede heryawan als atuk bin baba masuk ke dalam truk yang dikendarai oleh sdr dede als ibeng tersebut menuju ke sawangan depok dengan diikuti oleh saksi anwar sopian als awang bin adang terdakwa suhendi als abah deni sdr hajam dan sdr kunil dengan menggunakan mobil avanza warna hitam",
+      "line": 168,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 897,
+      "id": "p168"
+    },
+    {
+      "text": "menimbang bahwa 1 satu unit kendaraan roda empat merk mitsubishi colt diesel fe 74 hdv _unk_ m t light truck nopol f 8094 tb warna kuning tahun 2013 dibawa ke sawangan depok lalu dijual sehingga masing masing mendapatkan bagian uang sejumlah rp 3 000 000 tiga juta rupiah",
+      "line": 169,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 271,
+      "id": "p169"
+    },
+    {
+      "text": "menimbang bahwa mata kunci tersebut setelah majelis hakim perhatikan dipersidangan adalah besi pipih dan dapat dipergunakan sebagai kunci palsu",
+      "line": 170,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 143,
+      "id": "p170"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur untuk sampai pada barang memakai anak kunci palsu telah terpenuhi",
+      "line": 171,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 103,
+      "id": "p171"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa para terdakwa telah didakwa oleh penuntut umum dengan dakwaan yang berbentuk kumulatif sehingga majelis hakim terlebih dahulu akan mempertimbangkan dakwaan kesatu sebagaimana diatur dalam pasal 363 ayat 1 ke 4 ke 5 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 135,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 278,
+      "id": "c135"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 136,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c136"
+    },
+    {
+      "text": "2 mengambil sesuatu barang",
+      "line": 137,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "c137"
+    },
+    {
+      "text": "3 yang seluruhnya atau sebagian termasuk kepunyaan orang lain",
+      "line": 138,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "c138"
+    },
+    {
+      "text": "4 dengan maksud akan memiliki barang itu dengan melawan hukum",
+      "line": 139,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "c139"
+    },
+    {
+      "text": "5 dilakukan dua orang atau lebih secara bersama sama",
+      "line": 140,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "c140"
+    },
+    {
+      "text": "6 untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 141,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 213,
+      "id": "c141"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 142,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c142"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-4 dan ke-5 KUHP"
+      ],
+      "charge": "dakwaan kesatu",
+      "source_span": {
+        "start_line": 135,
+        "start_column": 0,
+        "end_line": 171,
+        "end_column": 103
+      },
+      "passage_ids": [
+        "p143",
+        "p144",
+        "p145",
+        "p146",
+        "p147",
+        "p148",
+        "p149",
+        "p150",
+        "p151",
+        "p152",
+        "p153",
+        "p154",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171"
+      ],
+      "context_ids": [
+        "c135",
+        "c136",
+        "c137",
+        "c138",
+        "c139",
+        "c140",
+        "c141",
+        "c142"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 143,
+            "start_column": 0,
+            "end_line": 146,
+            "end_column": 66
+          },
+          "passage_ids": [
+            "p143",
+            "p144",
+            "p145",
+            "p146"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 147,
+            "start_column": 0,
+            "end_line": 151,
+            "end_column": 111
+          },
+          "passage_ids": [
+            "p147",
+            "p148",
+            "p149",
+            "p150",
+            "p151"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur kepunyaan orang lain",
+          "source_span": {
+            "start_line": 152,
+            "start_column": 0,
+            "end_line": 155,
+            "end_column": 113
+          },
+          "passage_ids": [
+            "p152",
+            "p153",
+            "p154",
+            "p155"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur maksud memiliki dengan melawan hukum",
+          "source_span": {
+            "start_line": 156,
+            "start_column": 0,
+            "end_line": 162,
+            "end_column": 112
+          },
+          "passage_ids": [
+            "p156",
+            "p157",
+            "p158",
+            "p159",
+            "p160",
+            "p161",
+            "p162"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur dilakukan dua orang atau lebih bersama-sama",
+          "source_span": {
+            "start_line": 163,
+            "start_column": 0,
+            "end_line": 166,
+            "end_column": 103
+          },
+          "passage_ids": [
+            "p163",
+            "p164",
+            "p165",
+            "p166"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6 unsur cara masuk atau mencapai barang dengan pemberatan",
+          "source_span": {
+            "start_line": 167,
+            "start_column": 0,
+            "end_line": 171,
+            "end_column": 103
+          },
+          "passage_ids": [
+            "p167",
+            "p168",
+            "p169",
+            "p170",
+            "p171"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 135,
+    "end_line": 171,
+    "source_span": {
+      "start_line": 135,
+      "start_column": 0,
+      "end_line": 171,
+      "end_column": 103
+    },
+    "notes": [
+      "Pembukaan menyebut dakwaan berbentuk kumulatif dan mempertimbangkan dakwaan kesatu; kesimpulan berikutnya (di luar rentang) menyebut dakwaan tunggal."
+    ]
+  }
+}

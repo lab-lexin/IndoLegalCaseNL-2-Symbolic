@@ -1,0 +1,192 @@
+{
+  "packet_id": "8cac72677e9498a57c56e3460883ae60",
+  "case_id": "8cac72677e9498a57c56e3460883ae60",
+  "case_label": "8cac72677e9498a57c56e3460883ae60.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/8cac72677e9498a57c56e3460883ae60.xml",
+    "sha256": "933f81d8220588fef4a58d29d8d9459e681fe9d65d53dd0a8a794851452f8bb8",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 92,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p92"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa menurut kuhp adalah tiap tiap orang sebagai subyek hukum pendukung hak dan kewajiban yang sehat jasmani dan rokhaninya sehingga mampu bertanggungjawab yang diduga telah melakukan perbuatan pidana dan diajukan sebagai para terdakwa oleh penuntut umum dimana dalam perkara ini yang diajukan sebagai terdakwa ahmad holil bin ahmad husni yang setelah majelis menanyakan identitas para terdakwa tersebut di persidangan ternyata sama dengan identitas para terdakwa dalam surat dakwaan penuntut umum",
+      "line": 93,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 542,
+      "id": "p93"
+    },
+    {
+      "text": "menimbang bahwa selain sebagai subyek hukum selama persidangan berlangsung juga diperoleh fakta bahwa dalam perbuatan para terdakwa tidak didapat adanya alasan pemaaf maupun alasan pembenar yang dapat menghapuskan atau menghilangkan sifat melawan hukum dari perbuatan para terdakwa tersebut karenanya unsur barang siapa secara hukum telah terpenuhi",
+      "line": 94,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 348,
+      "id": "p94"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang yang sama sekali atau sebagian kepunyaan orang lain dengan maksud memiliki barang itu dengan melawan hukum dan untuk masuk ke tempat kejahatan atau dapat mencapai barang yang diambilnya dengan jalan membongkar memecah atau memanjat atau dengan memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 95,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 333,
+      "id": "p95"
+    },
+    {
+      "text": "menimbang bahwa unsur ini adalah alternatif sehingga apabila salah satu elemen unsur terpenuhi maka untuk ini telah terbukti menurut hukum",
+      "line": 96,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 138,
+      "id": "p96"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang wib malam hari dirumah saksi ratnawati korban di dusun cangaan rt 06 rw 01 desa genteng wetan kecamatan genteng kabupaten banyuwangi telah mengambil barang berupa sebuah handphone merk blackberry 9320 davis curve warna putih imei",
+      "line": 97,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 274,
+      "id": "p97"
+    },
+    {
+      "text": "35476005140160 nomor pin",
+      "line": 98,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 24,
+      "id": "p98"
+    },
+    {
+      "text": "_unk_ milik saksi ratnawati korban tanpa ijin pemiliknya",
+      "line": 99,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 56,
+      "id": "p99"
+    },
+    {
+      "text": "menimbang bahwa terdakwa masuk ke dalam rumah korban melalui jendela yang kebetulan tidak dikunci lupa dikunci sehingga dengan mudah terdakwa masuk kedalam rumah tersebut setelah mengambil barang tersebut kemudian terdakwa keluar melalui pintu belakang pintu dapur",
+      "line": 100,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 264,
+      "id": "p100"
+    },
+    {
+      "text": "menimbang bahwa sesuai fakta hukum tersebut maka unsur ke 2 pasal ini telah terpenuhi menurut hukum",
+      "line": 101,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 99,
+      "id": "p101"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa terdakwa diajukan ke persidangan oleh penuntut umum dengan dakwaan tunggal yaitu melanggar pasal 363 ayat 1 ke 3 dan 5 kuhp yang unsur unsurnya terdiri dari",
+      "line": 90,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 172,
+      "id": "c90"
+    },
+    {
+      "text": "1 unsur 2 unsur barang siapa mengambil barang yang sama sekali atau sebagian kepunyaan orang lain dengan maksud memiliki barang itu dengan melawan hukum dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya dan untuk masuk ke tempat kejahatan atau dapat mencapai barang yang diambilnya dengan jalan membongkar memecah atau memanjat atau dengan memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 91,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 440,
+      "id": "c91"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-3 dan ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 90,
+        "start_column": 0,
+        "end_line": 101,
+        "end_column": 99
+      },
+      "passage_ids": [
+        "p92",
+        "p93",
+        "p94",
+        "p95",
+        "p96",
+        "p97",
+        "p98",
+        "p99",
+        "p100",
+        "p101"
+      ],
+      "context_ids": [
+        "c90",
+        "c91"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 92,
+            "start_column": 0,
+            "end_line": 94,
+            "end_column": 348
+          },
+          "passage_ids": [
+            "p92",
+            "p93",
+            "p94"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil barang ... dan untuk masuk ke tempat kejahatan ...",
+          "source_span": {
+            "start_line": 95,
+            "start_column": 0,
+            "end_line": 101,
+            "end_column": 99
+          },
+          "passage_ids": [
+            "p95",
+            "p96",
+            "p97",
+            "p98",
+            "p99",
+            "p100",
+            "p101"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 90,
+    "end_line": 101,
+    "source_span": {
+      "start_line": 90,
+      "start_column": 0,
+      "end_line": 101,
+      "end_column": 99
+    },
+    "notes": [
+      "Satu analisis dakwaan tunggal Pasal 363 ayat (1) ke-3 dan ke-5 KUHP. Unsur Ad 2 dibahas sebagai satu unsur gabungan dalam sumber. Inventaris unsur pada baris sebelum Ad 1 tampak rusak/kehilangan sebagian teks; batas seleksi mengikuti dua pembahasan Ad yang eksplisit. Rentang berakhir pada kesimpulan unsur Ad 2 dan tidak mencakup kesimpulan keseluruhan perkara."
+    ]
+  }
+}

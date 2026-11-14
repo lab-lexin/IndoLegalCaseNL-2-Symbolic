@@ -1,0 +1,542 @@
+{
+  "packet_id": "651acd5e1c6d55685c882b061752f3e2",
+  "case_id": "651acd5e1c6d55685c882b061752f3e2",
+  "case_label": "651acd5e1c6d55685c882b061752f3e2.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/651acd5e1c6d55685c882b061752f3e2.xml",
+    "sha256": "b6b9cb49de94bfa191fd370b08e6f4ae98f3098d5ffdbd279422353fc09c0f5b",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 127,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p127"
+    },
+    {
+      "text": "menimbang bahwa unsur barangsiapa dimaksudkan disini adalah orang atau manusia yang dianggap cakap dan mampu sebagai subjek hukum",
+      "line": 128,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 129,
+      "id": "p128"
+    },
+    {
+      "text": "menimbang bahwa dalam kaitan ini orang sebagai subyek hukum sebagaimana layaknya haruslah memenuhi kriteria kemampuan dan kecakapan bertanggung jawab secara hukum atau yang disebut sebagai syarat subyektif dan syarat obyektif",
+      "line": 129,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 225,
+      "id": "p129"
+    },
+    {
+      "text": "menimbang bahwa secara obyektif orang yang disangka atau didakwa melakukan tindak pidana haruslah sudah dewasa secara hukum serta cakap dan mampu dalam arti tidak terganggu akal pikirannya serta dapat memahami dan menyadari sepenuhnya akan apa yang diperbuat hingga akibat yang bakal ditimbulkan dari perbuatannya itu",
+      "line": 130,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 317,
+      "id": "p130"
+    },
+    {
+      "text": "menimbang bahwa sebagai kalimat yang menyatakan kata ganti orang sebagai subyek hukum pidana yang akan mempertanggungjawabkan secara pidana dalam perkara ini yaitu yang identitasnya telah dicocokan dengan identitas sebagaimana diuraikan penuntut umum dalam surat dakwaan nya beserta berkas perkara atas nama terdakwa pernando sianturi alias bador ternyata cocok antara satu dan lainnya sehingga dalam perkara ini tidak terdapat kesalahan orang error in persona yang diajukan kemuka persidangan",
+      "line": 131,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 493,
+      "id": "p131"
+    },
+    {
+      "text": "menimbang bahwa terdakwa dengan identitasnya di atas dan diakui oleh terdakwa sebagai dirinya yang diajukan dalam perkara ini sehat jasmani dan rohani serta mampu mempertanggungjawabkan semua perbuatannya",
+      "line": 132,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 204,
+      "id": "p132"
+    },
+    {
+      "text": "menimbang bahwa di persidangan saksi saksi telah memberikan keterangan dibawah sumpah dan terdakwa sendiri telah mengakui bahwa terdakwa yang hadir dan diperiksa di persidangan adalah terdakwa yang identitasnya sesuai dengan yang termuat dalam surat dakwaan penuntut umum",
+      "line": 133,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 271,
+      "id": "p133"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis berkeyakinan unsur barangsiapa telah terpenuhi",
+      "line": 134,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "p134_1"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 134,
+      "section": "fakta",
+      "column_start": 87,
+      "column_end": 173,
+      "id": "p134_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil dapat diartikan sebagai memindahkan suatu barang dari tempatnya jadi dengan berpindahnya barang barang tersebut dari tempat semula sudah dapat dikatergorikan mengambil",
+      "line": 135,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 214,
+      "id": "p135"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan sesuatu barang adalah segala sesuatu yang berwujud maupun tidak berwujud termasuk pula binatang yangmempunyai nilai ekonomis dimana barang tersebut belum dalam penguasaan terdakwa kemudian menjadi dalam penguasaan terdakwa karena perbuatannya",
+      "line": 136,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 279,
+      "id": "p136"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur yang seluruhnya atau sebagian kepunyaan orang lain adalah barang tersebut baik sebagian atau seluruhnya adalah milik orang lain dan bukan milik terdakwa",
+      "line": 137,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 195,
+      "id": "p137"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap selama di persidangan bahwa terdakwa bersama dengan saksi hotdy sitinjak saksi agus santo alias agus bin jali alm dan saksi nurkasan alias nur bin kopiji pada hari jumat tanggal 10 mei 2019 sekitar pukul 02 30 wib bertempat di dalam toko indomaret kemurang wetan masuk wilayah desa kemurang wetan rt 007 rw 002 kecamatan tanjung kabupaten brebes setelah berhasil membuka pintu indomaret tersebut kemudian terdakwa dan saksi hotdy sitinjak masuk ke dalam toko indomaret tersebut dan mengecek keberadaan cctv sedangkan saksi agus santo dan saksi nurkasan mengawasi keadaan sekitar toko indomaret untuk memastikan situasi aman yang selanjutnya setelah terdakwa dan saksi hotdy sitinjak berada di dalam toko kemudian tanpa seizin dari pemilik pihak toko indomaret kurang wetan tersebut langsung mengambil barang barang yang berada didalam toko indomaret tersebut berupa",
+      "line": 138,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 920,
+      "id": "p138"
+    },
+    {
+      "text": "1 rokok berbagai merk sebanyak 1583 seribu lima ratus delapan puluh tiga bungkus",
+      "line": 139,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 80,
+      "id": "p139"
+    },
+    {
+      "text": "2 susu kaleng dan susu kotak sebanyak 288 dua ratus delapan puluh delapan bungkus",
+      "line": 140,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 81,
+      "id": "p140"
+    },
+    {
+      "text": "3 sabun sabun seperti sabun cuci muka sabun mandi parfum shampo sejumlah yang berada di rak pertama sejumlah 85 delapan puluh lima buah",
+      "line": 141,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 135,
+      "id": "p141"
+    },
+    {
+      "text": "4 barang barang yang berada di rak sebelah kasir powerbank minyak caplang secara konicare bar phone usb salonpas simo sni keris cocacola fanta coffe wita pigeon cusson tissue baby vixal pembersih toilet detergen hydro coco kaos oblong dengan jumlah keseluruhan sejumlah 167 seratus enam puluh tujuh buah",
+      "line": 142,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 303,
+      "id": "p142"
+    },
+    {
+      "text": "menimbang bahwa kemudian terdakwa memasukan barang barang yang diambil tersebut ke dalam karung beras yang sudah dipersiapkan kemudian membawa barang barang yang telah berhasil diambil tersebut ke dalam mobil yang selanjutnya terdakwa bersama dengan teman temannya tersebut masuk ke dalam mobil dan meningalkan lokasi pencurian menuju ke kota bekasi dengan membawa barang barang hasil curian tersebut",
+      "line": 143,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 400,
+      "id": "p143"
+    },
+    {
+      "text": "menimbang bahwa atas perbuatan terdakwa yang telah mengambil barang barang tersebut diatas sehingga jelas telah terjadi perpindahan penguasaan barang secara nyata dari penguasaan yang berhak yakni pihak pt indomarco prismatama kepada terdakwa yang mana barang barang tersebut adalah seluruhnya milik pt indomarco prismatama dan sama sekali bukan milik terdakwa sehingga atas perbuatan terdakwa tersebut pihak pt indomarco prismatama mengalami kerugian kurang lebih sejumlah _unk_ 742 000 enam puluh satu juta tujuh ratus empat puluh dua ribu rupiah",
+      "line": 144,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 548,
+      "id": "p144"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis berkeyakinan unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain telah terpenuhi",
+      "line": 145,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 150,
+      "id": "p145_1"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 145,
+      "section": "fakta",
+      "column_start": 151,
+      "column_end": 211,
+      "id": "p145_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur ini adalah seseorang dalam hal ini terdakwa seolah olah sebagai pemilik dan perbuatan yang dilakukan oleh terdakwa tersebut tidak ada ijin atau wewenang yang diberikan kepadanya oleh pemilik barang",
+      "line": 146,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 240,
+      "id": "p146"
+    },
+    {
+      "text": "menimbang bahwa maksud terdakwa yaitu untuk memiliki barang tersebut dan setelah terdakwa kuasai hasil berupa barang akan dijual sedangkan tujuannya supaya mendapatkan keuntungan berupa uang hal mana fakta tersebut dikuatkan dengan alat bukti berupa keterangan saksi saksi yang menyampaikan hal tersebut di muka persidangan dengan dibawah sumpah selanjutnya dikuatkan dengan alat bukti petunjuk yaitu berupa barang bukti yang ditunjukkan dimuka persidangan alat bukti surat berupa surat surat yang terlampir dalam berkas perkara lalu bukti surat keterangan terdakwa yang tercantum dalam berita acara pemeriksaan terdakwa yang telah ditandatangani oleh terdakwa tanpa adanya paksaan berita acara penelitian penerimaan terdakwa dan barang bukti ba 4 yang telah diakui dan ditandatangani terdakwa selanjutnya alat bukti keterangan terdakwa sendiri yang diberikannya dimuka persidangan dimana kesemua alat bukti tersebut saling berkaitan satu dengan yang lainnya",
+      "line": 147,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 958,
+      "id": "p147"
+    },
+    {
+      "text": "menimbang bahwa terdakwa melakukan pencurian tersebut tidak meminta ijin pada pemilknya yaitu pihak pt indomarco prismatama dan terdakwa setelah berhasil mengambil barang barang hasil curian tersebut dijual oleh saudara hotdy sitinjak kepada saudara itek sejumlah _unk_ 000 000 enam belas juta rupiah dan kemudian uang hasil penjualan tersebut di bagi bagi untuk terdakwa saudara hotdy sitinjak agus santo dan nurkasan masing masing mendapatkan sejumlah rph 000 000 tiga juta rupiah setelah dipotong biaya operasional yang seolah olah barang barang yang diambil tersebut adalah milik terdakwa sendiri yang mana terdakwa sama sekali tidak mempunyai hak atau kekuasaan atas barang barang tersebut sehingga hal ini jelas bertentangan dengan hak dan kehendak dari pemiliknya yaitu pihak pt indomarco prismatama",
+      "line": 148,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 806,
+      "id": "p148"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis berkeyakinan unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 149,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 124,
+      "id": "p149_1"
+    },
+    {
+      "text": "ad 4 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 149,
+      "section": "fakta",
+      "column_start": 125,
+      "column_end": 193,
+      "id": "p149_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan dua orang atau lebih dengan bersekutu ialah bahwa orang orang yang yang terlibat dan bertanggungjawab atas timbulnya pencurian itu adalah di antara orang orang yang berkualitas sebagaimana tersebut dalam pasal 55 ayat 1 kuhp",
+      "line": 150,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 261,
+      "id": "p150"
+    },
+    {
+      "text": "menimbang bahwa perbuatan mereka terdakwa perbuatan pencurian ini dilakukan dengan kata sepakat dan masing masing pihak mempunyai peran dan tugas sebagai berikut",
+      "line": 151,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 161,
+      "id": "p151"
+    },
+    {
+      "text": "menimbang bahwa perbuatan tersebut tidak dilakukan sendiri oleh terdakwa melainkan bersama sama dengan teman terdakwa bermula di toko indomaret kemurang wetan masuk wilayah desa kemurang wetan rt 007 rw 002 kecamatan tanjung kabupaten brebes dilakukan secara bersama sama dengan saksi hotdy sitinjak saksi agus santo alias agus bin jali alm dan saksi nurkasan alias nur bin kopiji dengan cara membagi tugas yaitu terdakwa bersama dengan saksi hotdy sitinjak yang masuk ke dalam toko dan mengambil barang barang tersebut diatas sedangkan saksi agus santo dan saksi nurkasan mengawasi keadaan sekitar toko indomaret untuk memastikan situasi aman dan setelah terdakwa berhasil mengambil barang barang yang berada di dalam toko indomaret tersebut kemudian di masukan ke dalam mobil dan dibawa kabur menuju kearah kota bekasi yang mana perbutan tersebut memang sudah direncanakan serta dikehendaki oleh terdakwa bersama dengan saksi hotdy sitinjak saksi agus santo alias agus bin jali alm dan saksi nurkasan alias nur bin kopiji sehingga hal tersebut dilakukan secara bersama sama dan bersekutu",
+      "line": 152,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1089,
+      "id": "p152"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berkeyakinan unsur yang dilakukan dua orang atau lebih dengan bersekutu telah terpenuhi",
+      "line": 153,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 133,
+      "id": "p153_1"
+    },
+    {
+      "text": "ad 6 unsur yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 153,
+      "section": "fakta",
+      "column_start": 134,
+      "column_end": 361,
+      "id": "p153_2"
+    },
+    {
+      "text": "menimbang bahwa oleh karena unsur ini bersifat alternatif maka apabila salah satu unsur telah terpenuhi maka telah pula terbukti pada diri terdakwa",
+      "line": 154,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 147,
+      "id": "p154"
+    },
+    {
+      "text": "menimbang bahwa pada pasal 363 ayat 1 ke 5 keadaan yang memberatkan itu dikaitkan dengan cara si pelaku memasuki tempat kejahatan i c pencurian atau cara sipelaku untuk sampai pada barang yang diambil dengan cara membongkar merusak atau memanjat ataupun dengan memakai anak kunci palsu atau perintah palsu atau pakaian seragam atau kostum palsu apabila tempat kejahatan itu atau tempat barang yang diambil itu adalah sebuah rumah ruangan atau pekarangan tertutup yang dipakai oleh orang lain maka sebenarnya telah terjadi dua tindak pidana yaitu masuk rumah dengan paksa pasal 167 ayat 1 jo ayat 2 kuhp dan pencurian pasal 362 kuhp apabila kejadian tersebut dipandang sebagai satu tindakan yang menghasilkan 2 dua tindak pidana maka diterapkan ketentuan pasal 63 ayat 1 kuhp sedangkan jika dipandang dua tindakan yang berdiri sendiri yang menghasilkan dua tindak pidana maka diterapkan ketentuan pasal 65 kuhp",
+      "line": 155,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 909,
+      "id": "p155"
+    },
+    {
+      "text": "menimbang bahwa perbedaan antara membongkar dan merusak hanya terletak pada kualitas dari tindakan itu yaitu dikatakan membongkar jika melakukan perusakan yang berat dan menggangsir dan lain sebagainya sedangkan jika sipelaku hanya memecahkan jendela kaca untuk masuk kedalam dapat dikatakan merusak sr sianturi sh tindak pidana di kuhp dan uraiannya",
+      "line": 156,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 350,
+      "id": "p156"
+    },
+    {
+      "text": "1983 alumni ahm pthm jakarta hal",
+      "line": 157,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 32,
+      "id": "p157"
+    },
+    {
+      "text": "605 menimbang bahwa perbuatan tersebut dilakukan dengan cara terdakwa bersama dengan temannya tersebut mendatangi toko indomaret kemurang wetan selanjutnya saksi hotdy sitinjak dan saksi agus santo turun dari mobil untuk membuka gembok pintu toko indomaret dengan mengunakan kunci palsu berupa kunci letter t selanjutnya terdakwa turun ikut membantu membuka gembok pintu indomaret tersebut setelah berhasil membuka gembok ternyata masih ada potongan besi yang masih mengait diantara rolling door tersebut dan kemudian terdakwa dan saudara hotdy sitinjak memotong sebagain pintu rolling door tersebut dengan mengunakan gunting besi dan linggis setelah pintu terbuka semua kemudian terdakwa dan saudara hotdy sitinjak masuk ke dalam toko indomaret tersebut dan mengecek keberadaan cctv sedangkan saudara agus santo dan saudara nurkasan mengawasi keadaan sekitar toko indomaret untuk memastikan situasi aman yang selanjutnya terdakwa dan saudara hotdy sitinjak setelah berada di dalam toko kemudian tanpa seizin dari pemilik pihak toko indomaret kurang wetan tersebut langsung mengambil barang barang yang berada didalam toko indomaret tersebut",
+      "line": 158,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1141,
+      "id": "p158"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berkeyakinan unsur yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak telah terpenuhi",
+      "line": 159,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 195,
+      "id": "p159"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa untuk menentukan terdakwa terbukti bersalah atau tidak maka selanjutnya majelis akan mempertimbangkan kesesuaian antara unsur unsur dalam dakwaan penuntut umum dengan perbuatan terdakwa maupun alat alat bukti lain sebagaimana yang telah ditentukan dalam pasal 184 ayat 1 huruf d kuhap jo pasal 188 ayat 1 dan 2 kuhap sebagaimana yang di dapat dalam pemeriksaan selama persidangan sebagai berikut",
+      "line": 120,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 411,
+      "id": "c120"
+    },
+    {
+      "text": "menimbang bahwa terdakwa dihadapkan ke muka sidang pengadilan negeri brebes dengan surat dakwaan penuntut umum surat dakwaan yang bersifat tunggal dimana perbuatan terdakwa melanggar pasal 363 ayat 1 ke 4 dan ke 5 kuhp yang unsur unsurnya sebagai berikut",
+      "line": 121,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 254,
+      "id": "c121"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 122,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c122"
+    },
+    {
+      "text": "2 mengambil sesuatu barangg yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 123,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 78,
+      "id": "c123"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 124,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c124"
+    },
+    {
+      "text": "4 yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 125,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "c125"
+    },
+    {
+      "text": "5 yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 126,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "c126"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-4 dan ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 121,
+        "start_column": 0,
+        "end_line": 159,
+        "end_column": 195
+      },
+      "passage_ids": [
+        "p127",
+        "p128",
+        "p129",
+        "p130",
+        "p131",
+        "p132",
+        "p133",
+        "p134_1",
+        "p134_2",
+        "p135",
+        "p136",
+        "p137",
+        "p138",
+        "p139",
+        "p140",
+        "p141",
+        "p142",
+        "p143",
+        "p144",
+        "p145_1",
+        "p145_2",
+        "p146",
+        "p147",
+        "p148",
+        "p149_1",
+        "p149_2",
+        "p150",
+        "p151",
+        "p152",
+        "p153_1",
+        "p153_2",
+        "p154",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p159"
+      ],
+      "context_ids": [
+        "c121",
+        "c122",
+        "c123",
+        "c124",
+        "c125",
+        "c126"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 127,
+            "start_column": 0,
+            "end_line": 134,
+            "end_column": 86
+          },
+          "passage_ids": [
+            "p127",
+            "p128",
+            "p129",
+            "p130",
+            "p131",
+            "p132",
+            "p133",
+            "p134_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 134,
+            "start_column": 87,
+            "end_line": 145,
+            "end_column": 150
+          },
+          "passage_ids": [
+            "p134_2",
+            "p135",
+            "p136",
+            "p137",
+            "p138",
+            "p139",
+            "p140",
+            "p141",
+            "p142",
+            "p143",
+            "p144",
+            "p145_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 145,
+            "start_column": 151,
+            "end_line": 149,
+            "end_column": 124
+          },
+          "passage_ids": [
+            "p145_2",
+            "p146",
+            "p147",
+            "p148",
+            "p149_1"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 149,
+            "start_column": 125,
+            "end_line": 153,
+            "end_column": 133
+          },
+          "passage_ids": [
+            "p149_2",
+            "p150",
+            "p151",
+            "p152",
+            "p153_1"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 6 unsur yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 153,
+            "start_column": 134,
+            "end_line": 159,
+            "end_column": 195
+          },
+          "passage_ids": [
+            "p153_2",
+            "p154",
+            "p155",
+            "p156",
+            "p157",
+            "p158",
+            "p159"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 120,
+    "end_line": 159,
+    "source_span": {
+      "start_line": 120,
+      "start_column": 0,
+      "end_line": 159,
+      "end_column": 195
+    },
+    "notes": [
+      "Source labels the fifth discussed element Ad 6 although the opening inventory lists five items; preserved as written."
+    ]
+  }
+}

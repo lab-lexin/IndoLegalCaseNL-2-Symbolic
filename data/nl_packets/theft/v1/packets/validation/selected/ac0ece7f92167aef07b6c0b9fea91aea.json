@@ -1,0 +1,669 @@
+{
+  "packet_id": "ac0ece7f92167aef07b6c0b9fea91aea",
+  "case_id": "ac0ece7f92167aef07b6c0b9fea91aea",
+  "case_label": "ac0ece7f92167aef07b6c0b9fea91aea.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/ac0ece7f92167aef07b6c0b9fea91aea.xml",
+    "sha256": "79e5c09a04bc7a8a3cee3a0fced0fd01c1423bfc9e92ead0e84c79a268553109",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa berdasarkan pasal 183 kuhap berdasarkan ketentuan undang undang nomor 8 tahun 1981 telah menentukan bahwa hakim tidak boleh menjatuhkan pidana kepada seorang kecuali apabila dengan sekurang kurangnya dua alat bukti yang sah ia memperoleh keyakinan bahwasuatu tindak pidana benar benar terjadi dan bahwa terdakwa lah yang bersalah melakukannya sedangkan alat bukti yang sah tersebut menurut ketentuan pasal 184 kuhap ialah a keterangan saksi b keterangan ahli c surat d petunjuk dan e keterangan terdakwa",
+      "line": 252,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 519,
+      "id": "p252"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan ketentuan hukum sebagaimana disebutkan diatas maka untuk menentukan dan memastikan bersalah tidaknya seorang terdakwa dalam perkara ini dan untuk menjatuhkan pidana terhadapnya majelis hakim akan berpegang teguh dan berpedoman pada kesalahan terdakwa harus terbukti dengan sekurang kurangnya dua alat bukti yang sah dan atas pembuktian dengan sekurang kurangnya dua alat bukti yang sah majelis hakim harus pula memperoleh keyakinan bahwa tindak pidana benar benar terjadi dan bahwa terdakwa yang bersalah melakukannya",
+      "line": 253,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 545,
+      "id": "p253"
+    },
+    {
+      "text": "menimbang bahwa untuk menyatakan seseorang telah terbukti melakukan suatu tindak pidana maka perbuatan orang tersebut haruslah memenuhi semua unsur dari pasal yang didakwakan kepadanya",
+      "line": 254,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 184,
+      "id": "p254"
+    },
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 262,
+      "section": "fakta_hukum",
+      "column_start": 93,
+      "column_end": 116,
+      "id": "p262"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barang siapa dalam suatu tindak pidana pada prinsipnya adalah menunjuk pada setiap orang pribadi atau persoon sebagai pelaku dari suatu tindak pidana yang merupakan subyek hukum yang memiliki hak dan kewajiban dan yang memiliki kemampuan untuk bertanggung jawab dipertanggungjawabkan toerekeningsvatbaarheid atas setiap perbuatan yang dilakukannya dan tidak termasuk pada golongan orang orang yang tidak dapat dipertanggungjawabkan atas perbuatannya karena kurang sempurna akalnya atau karena sakit berubah akalnya ring der verstandelijke vermogens sebagaimana yang dimaksud dalam pasal 44 ayat 1 dan 2 kuhp",
+      "line": 263,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 650,
+      "id": "p263"
+    },
+    {
+      "text": "menimbang bahwa yang telah diajukan oleh jaksa penuntut umum dan didakwa melakukan tindak pidana dalam perkara a quo adalah terdakwa noviyati binti mukti hal ini bersesuaian dengan identitas terdakwa sewaktu hakim ketua menanyakan identitasnya dan terdakwa mengerti dengan dakwaan yang dibacakan dan ditunjukan kepadanya",
+      "line": 264,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 320,
+      "id": "p264"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan keterangan terdakwa di persidangan terdakwa telah mengakui dan membenarkan serta tidak merasa keberatan bahwa identitas orang sebagaimana termuat dalam surat dakwaan jaksa penuntut umum adalah benar dan tepat identitas diri terdakwa dalam keadaan sehat jasmani dan rohani cakap untuk mempetanggungjawabkan perbuatannya sebagai subjek hukum dan tidak ditemukan adanya alasan pemaaf maupun alasan pembenar atas kesalahan terdakwa maka terhadap terdakwa dapat diminta pertanggungjawaban atas perbuatannya",
+      "line": 265,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 556,
+      "id": "p265"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan di atas unsur barangsiapa telah terpenuhi",
+      "line": 266,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "p266_1"
+    },
+    {
+      "text": "ad 2 unsur dengan sengaja mengambil suatu barang",
+      "line": 266,
+      "section": "fakta_hukum",
+      "column_start": 83,
+      "column_end": 131,
+      "id": "p266_2"
+    },
+    {
+      "text": "menimbang bahwa tentang unsur kedua yaitu dengan sengaja mengambil suatu barang berdasarkan fakta fakta yang diperoleh didepan persidangan baik dari keterangan para saksi keterangan terdakwa dihubungkan dengan barang bukti yang diajukan dipersidangan",
+      "line": 267,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 250,
+      "id": "p267"
+    },
+    {
+      "text": "bahwa mengambil adalah memindahkan sesuatu barang dari suatu tempat ketempat lain tetapi dalam perkara ini mengambil diartikan memindahkan barang dari tempat semula ke tempat lain tanpa hak atau ijin dari pemiliknya yang sah",
+      "line": 268,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 224,
+      "id": "p268"
+    },
+    {
+      "text": "bahwa berdasarkan keterangan saksi saksi dan terdakwa bahwa terdakwa pada hari selasa tanggal 23 juli 2019 sekitar pukul 08 30 wib di rumah saksi i yaitu surahmi binti alm darmo yang beralamat di lingkungan piyoto rt 005 rw 006 kelurahan bandungan kecamatan bandungan kabupaten semarang telah mengambil barang milik saksi i surahmi binti alm darmo",
+      "line": 269,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 347,
+      "id": "p269"
+    },
+    {
+      "text": "bahwa pada hari selasa tanggal 23 juli 2019 terdakwa berkunjung kerumah orang tua terdakwa yang ter lek di lingkungan piyoto rt 005 rw 006 kelurahan bandungan kecamatan bandungan kabupaten",
+      "line": 270,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 188,
+      "id": "p270"
+    },
+    {
+      "text": "bahwa rumah saksi i tidak berada di pekarangan tertutup karena rumah",
+      "line": 271,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p271"
+    },
+    {
+      "text": "bahwa terdakwa setelah berada di dalam kamar saksi i mencoba",
+      "line": 272,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p272"
+    },
+    {
+      "text": "bahwa terdakwa keluar rumah saksi i melalui pintu yang berada",
+      "line": 273,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "p273"
+    },
+    {
+      "text": "bahwa terdakwa mengambil uang tersebut tanpa seijin dari pemiliknya semarang untuk mengunjungi orang tua terdakwa yang bertetanggaan dengan saksi i",
+      "line": 274,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 147,
+      "id": "p274"
+    },
+    {
+      "text": "bahwa terdakwa mengambil uang milik saksi i karena pada saat itu terdakwa sedang bingung karena suami terdakwa minta dibelikan sepeda motor jika terdakwa tidak membelikan sepeda motor maka terdakwa akan diceraikan sedangkan anak terdakwa masih berumur 3 minggu",
+      "line": 275,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 260,
+      "id": "p275"
+    },
+    {
+      "text": "bahwa rumah saksi i dalam keadaan kosong terdakwa mengetahuinya ketika melihat ada orang datang dan mengetuk pintu rumah saksi i namun tidak ada penghuni yang membukakan nya",
+      "line": 276,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 173,
+      "id": "p276"
+    },
+    {
+      "text": "saksi i tidak terdapat pagar",
+      "line": 277,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 28,
+      "id": "p277"
+    },
+    {
+      "text": "bahwa terdakwa masuk ke dalam rumah saksi i melalui pintu depan karena tidak dikunci setelah terdakwa berhasil masuk kedalam rumah saksi i kemudian terdakwa menuju kamar saksi i yang tidak terkunci",
+      "line": 278,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 197,
+      "id": "p278"
+    },
+    {
+      "text": "membuka pintu lemari tapi pintu lemari dikunci",
+      "line": 279,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 46,
+      "id": "p279"
+    },
+    {
+      "text": "bahwa terdakwa pergi ke dapur rumah saksi i untuk mengambil pisau untuk mencongkel pintu lemari tersebut tapi pintu lemari tetap tidak bisa dibuka kemudian terdakwa menarik paksa pintu lemari hingga akhirnya dapat terbuka",
+      "line": 280,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 221,
+      "id": "p280"
+    },
+    {
+      "text": "bahwa terdakwa menurunkan baju baju saksi i untuk mencari benda benda berharga atau uang yang ia simpan di dalam lemari tersebut ketika terdakwa menurunkan salah satu tumpukan baju saksi i ternyata ada dompet berwarna pink di antara tumpukan baju tersebut kemudian terdakwa mengambil dompet tersebut dan terdakwa membawa pulang ke rumah orangtua terdakwa",
+      "line": 281,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 354,
+      "id": "p281"
+    },
+    {
+      "text": "disamping karena takut dilihat orang lain",
+      "line": 282,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 41,
+      "id": "p282"
+    },
+    {
+      "text": "bahwa terdakwa membuka dompet tersebut dan kaget karena ternyata isinya uang dalam jumlah yang banyak lalu terdakwa mengambil uang yang berada di resleting sebelah kanan dan menyembunyikannya di atas kasur tertutup selimut kemudian terdakwa mengambil uang yang berada di resleting kiri dan menyembunyikannya di samping bak mandi sedangkan uang yang berada di resleting tengah terdakwa pindahkan ke dalam dompet miliknya",
+      "line": 283,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 419,
+      "id": "p283"
+    },
+    {
+      "text": "yaitu saksi surahmi binti alm darmo",
+      "line": 284,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 35,
+      "id": "p284"
+    },
+    {
+      "text": "bahwa terdakwa mengambil sepeda tas tersebut dilakukan dengan sengaja dan dengan maksud untuk dimiliki",
+      "line": 285,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 102,
+      "id": "p285"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian terhadap unsur dengan sengaja mengambil barang sesuatu telah terpenuhi",
+      "line": 286,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 102,
+      "id": "p286_1"
+    },
+    {
+      "text": "ad 3 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 286,
+      "section": "fakta_hukum",
+      "column_start": 103,
+      "column_end": 164,
+      "id": "p286_2"
+    },
+    {
+      "text": "menimbang bahwa tentang unsur ketiga yaitu yang seluruhnya atau sebagian kepunyaan orang lain berdasarkan fakta fakta yang diperoleh didepan persidangan baik dari keterangan para saksi keterangan terdakwa bahwa",
+      "line": 287,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 210,
+      "id": "p287"
+    },
+    {
+      "text": "bahwa dari keterangan saksi saksi dan terdakwa bahwa terdakwa pada hari selasa hari selasa tanggal 23 juli 2019 sekitar pukul 08 30 wib di rumah saksi i yaitu surahmi binti alm darmo yang beralamat di lingkungan piyoto rt 005 rw 006 kelurahan bandungan kecamatan bandungan kabupaten semarang telah mengambil barang milik saksi i surahmi binti alm darmo dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 288,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 402,
+      "id": "p288"
+    },
+    {
+      "text": "bahwa terdakwa mengambil uang milik saksi i yaitu surahmi binti alm darmo karena pada saat itu terdakwa sedang bingung karena suami terdakwa minta dibelikan sepeda motor jika terdakwa tidak membelikan sepeda motor maka terdakwa akan diceraikan sedangkan anak terdakwa masih berumur 3 minggu",
+      "line": 289,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 290,
+      "id": "p289"
+    },
+    {
+      "text": "bahwa rumah saksi i yaitu surahmi binti alm darmo dalam keadaan kosong terdakwa mengetahuinya ketika melihat ada orang datang dan mengetuk pintu rumah saksi i namun tidak ada penghuni yang membukakan nya",
+      "line": 290,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "p290"
+    },
+    {
+      "text": "bahwa terdakwa masuk ke dalam rumah saksi i melalui pintu depan karena tidak dikunci setelah terdakwa berhasil masuk kedalam rumah saksi i kemudian terdakwa menuju kamar saksi i yang tidak terkunci",
+      "line": 291,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 197,
+      "id": "p291"
+    },
+    {
+      "text": "bahwa terdakwa setelah berada di dalam kamar saksi i mencoba membuka pintu lemari tapi pintu lemari dikunci kemudian terdakwa pergi ke dapur rumah saksi i untuk mengambil pisau untuk mencongkel pintu lemari tersebut tapi pintu lemari tetap tidak bisa dibuka kemudian terdakwa menarik paksa pintu lemari hingga akhirnya dapat terbuka",
+      "line": 292,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 332,
+      "id": "p292"
+    },
+    {
+      "text": "bahwa terdakwa menurunkan baju baju saksi i yaitu surahmi binti alm darmo untuk mencari benda benda berharga atau uang yang ia simpan di dalam lemari tersebut ketika terdakwa menurunkan salah satu tumpukan baju saksi i yaitu surahmi binti alm darmo ternyata ada dompet berwarna pink di antara tumpukan baju tersebut kemudian terdakwa mengambil",
+      "line": 293,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 343,
+      "id": "p293"
+    },
+    {
+      "text": "bahwa uang yang diambil terdakwa tersebut kepunyaan saksi i dompet tersebut dan terdakwa membawa pulang ke rumah orangtua terdakwa",
+      "line": 294,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "p294"
+    },
+    {
+      "text": "bahwa sampai dirumah terdakwa membuka dompet tersebut dan kaget karena ternyata isinya uang dalam jumlah yang banyak lalu terdakwa mengambil uang yang berada di resleting sebelah kanan dan menyembunyikannya di atas kasur tertutup selimut sebesar sejumlah rph 000 000 00 empat juta rupiah kemudian terdakwa mengambil uang yang berada di resleting kiri dan menyembunyikannya di samping bak mandi sebesar sejumlah rph 000 000 00 empat juta rupiah sedangkan uang yang berada di resleting tengah terdakwa pindahkan ke dalam dompet miliknya sejumlah _unk_ 000 000 00 sebelas juta rupiah",
+      "line": 295,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 580,
+      "id": "p295"
+    },
+    {
+      "text": "surahmi binti alm darmo",
+      "line": 296,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p296"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian terhadap unsur yang seluruhnya atau sebagian kepunyaan orang lain telah terpenuhi",
+      "line": 297,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 113,
+      "id": "p297_1"
+    },
+    {
+      "text": "ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 297,
+      "section": "fakta_hukum",
+      "column_start": 114,
+      "column_end": 174,
+      "id": "p297_2"
+    },
+    {
+      "text": "menimbang bahwa tentang unsur keempat yaitu dengan maksud untuk dimiliki secara melawan hukum berdasarkan fakta fakta yang diperoleh didepan persidangan baik dari keterangan para saksi keterangan terdakwa dihubungkan dengan barang bukti yang diajukan dipersidangan bahwa dari pengakuan terdakwa bahwa tujuan terdakwa mengambil uang milik saksi i surahmi binti alm darmo tanpa seijin dan sepengetahuan pemiliknya adalah untuk dimiliki dan dipersidangan juga diperoleh fakta bahwa terdakwa mengambil uang milik saksi i surahmi binti alm darmo untuk membelikan sepeda motor suaminya",
+      "line": 298,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 579,
+      "id": "p298"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian terhadap unsur keempat yaitu dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 299,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 126,
+      "id": "p299_1"
+    },
+    {
+      "text": "ad 5 unsur masuk ke tempat kejahatan itu atau dapat mencapai barang yang diambilnya dengan cara merusak",
+      "line": 299,
+      "section": "fakta_hukum",
+      "column_start": 127,
+      "column_end": 230,
+      "id": "p299_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum dipersidangan berdasarkan keterangan para saksi keterangan terdakwa bahwa berdasarkan keterangan terdakwa pada pemeriksaan di depan persidangan telah diperoleh fakta bahwa terdakwa pada saat mengambil uang milik saksi i surahmi binti alm darmo yang berada di dalam lemari yang terkunci dengan cara mengambil pisau yang berada di dapur rumah saksi i surahmi binti alm darmo yang dipergunakan untuk mencongkel lemari yang terkunci dan terdakwa menarik paksa pintu lemari saksi i surahmi binti alm darmo sampai terbuka",
+      "line": 300,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 555,
+      "id": "p300"
+    },
+    {
+      "text": "menimbang bahwa sesuai faktanya bahwa akibat perbuatan terdakwa yang telah mencongkel pintu lemari dengan paksa membuat pintu lemari menjadi rusak dan setelah pintu lemari terbuka kemudian memudahkan terdakwa untuk mengambil dompet milik saksi i surahmi binti alm darmo yang didalamnya terdapat uang sejumlah _unk_ 000 000 00 duapuluh tiga juta rupiah",
+      "line": 301,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 351,
+      "id": "p301"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian terhadap unsur kelima yaitu unsur untuk masuk ke tempat kejahatan itu atau dapat mencapai barang yang diambilnya dengan cara merusak telah terpenuhi",
+      "line": 302,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 180,
+      "id": "p302"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa majelis hakim akan membuktikan apakah terdakwa dapat dipersalahkan telah melakukan tindak pidana sebagaimana dakwaan penuntut umum",
+      "line": 251,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "c251"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal 363 ayat 1 ke 5 kuhp",
+      "line": 255,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 132,
+      "id": "c255"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya majelis akan mempertimbangkan dakwaan penuntut umum tersebut yaitu pasal 363 ayat 1 ke 5 kuhp yang mengandung unsur unsur sebagai berikut",
+      "line": 256,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 165,
+      "id": "c256"
+    },
+    {
+      "text": "1 unsur barang siapa",
+      "line": 257,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "c257"
+    },
+    {
+      "text": "2 unsur dengan sengaja mengambil suatu barang",
+      "line": 258,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 45,
+      "id": "c258"
+    },
+    {
+      "text": "3 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 259,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "c259"
+    },
+    {
+      "text": "4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 260,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "c260"
+    },
+    {
+      "text": "5 unsur dengan untuk masuk ke tempat kejahatan itu atau dapat mencapai barang yang diambilnya dengan cara merusak",
+      "line": 261,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 113,
+      "id": "c261"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 262,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c262"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke 5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 251,
+        "start_column": 0,
+        "end_line": 302,
+        "end_column": 180
+      },
+      "passage_ids": [
+        "p252",
+        "p253",
+        "p254",
+        "p262",
+        "p263",
+        "p264",
+        "p265",
+        "p266_1",
+        "p266_2",
+        "p267",
+        "p268",
+        "p269",
+        "p270",
+        "p271",
+        "p272",
+        "p273",
+        "p274",
+        "p275",
+        "p276",
+        "p277",
+        "p278",
+        "p279",
+        "p280",
+        "p281",
+        "p282",
+        "p283",
+        "p284",
+        "p285",
+        "p286_1",
+        "p286_2",
+        "p287",
+        "p288",
+        "p289",
+        "p290",
+        "p291",
+        "p292",
+        "p293",
+        "p294",
+        "p295",
+        "p296",
+        "p297_1",
+        "p297_2",
+        "p298",
+        "p299_1",
+        "p299_2",
+        "p300",
+        "p301",
+        "p302"
+      ],
+      "context_ids": [
+        "c251",
+        "c255",
+        "c256",
+        "c257",
+        "c258",
+        "c259",
+        "c260",
+        "c261",
+        "c262"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 262,
+            "start_column": 93,
+            "end_line": 266,
+            "end_column": 83
+          },
+          "passage_ids": [
+            "p262",
+            "p263",
+            "p264",
+            "p265",
+            "p266_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur dengan sengaja mengambil suatu barang",
+          "source_span": {
+            "start_line": 266,
+            "start_column": 83,
+            "end_line": 286,
+            "end_column": 103
+          },
+          "passage_ids": [
+            "p266_2",
+            "p267",
+            "p268",
+            "p269",
+            "p270",
+            "p271",
+            "p272",
+            "p273",
+            "p274",
+            "p275",
+            "p276",
+            "p277",
+            "p278",
+            "p279",
+            "p280",
+            "p281",
+            "p282",
+            "p283",
+            "p284",
+            "p285",
+            "p286_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 286,
+            "start_column": 103,
+            "end_line": 297,
+            "end_column": 114
+          },
+          "passage_ids": [
+            "p286_2",
+            "p287",
+            "p288",
+            "p289",
+            "p290",
+            "p291",
+            "p292",
+            "p293",
+            "p294",
+            "p295",
+            "p296",
+            "p297_1"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 297,
+            "start_column": 114,
+            "end_line": 299,
+            "end_column": 127
+          },
+          "passage_ids": [
+            "p297_2",
+            "p298",
+            "p299_1"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur masuk ke tempat kejahatan itu atau dapat mencapai barang yang diambilnya dengan cara merusak",
+          "source_span": {
+            "start_line": 299,
+            "start_column": 127,
+            "end_line": 302,
+            "end_column": 180
+          },
+          "passage_ids": [
+            "p299_2",
+            "p300",
+            "p301",
+            "p302"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 251,
+    "end_line": 302,
+    "source_span": {
+      "start_line": 251,
+      "start_column": 0,
+      "end_line": 302,
+      "end_column": 180
+    },
+    "notes": [
+      "The source element inventory at line 261 includes an extra dengan that is absent from the Ad 5 heading at line 299; both are preserved.",
+      "The source says sepeda tas tersebut at line 285; this wording is preserved unchanged."
+    ]
+  }
+}

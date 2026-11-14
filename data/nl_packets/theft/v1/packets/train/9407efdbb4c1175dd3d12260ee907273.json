@@ -1,0 +1,741 @@
+{
+  "packet_id": "9407efdbb4c1175dd3d12260ee907273",
+  "case_id": "9407efdbb4c1175dd3d12260ee907273",
+  "case_label": "9407efdbb4c1175dd3d12260ee907273.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/9407efdbb4c1175dd3d12260ee907273.xml",
+    "sha256": "9bc5cf3f9347d0cf26b4d0ee28db7be4712d9c797f6f7402fa2b879055303a4a",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p221"
+    },
+    {
+      "text": "menimbang bahwa maksud unsur ini adalah setiap subjek hukum yang dapat diminta pertanggungjawaban atas perbuatan subjek hukum",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 125,
+      "id": "p222"
+    },
+    {
+      "text": "menimbang bahwa subjek hukum yang dimaksud adalah individu ataupun badan hukum yang memiliki hak dan kewajiban untuk dapat diminta pertanggungjawaban atas perbuatan yang dilakukan oleh individu sebagai subjek hukum",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 214,
+      "id": "p223"
+    },
+    {
+      "text": "menimbang bahwa unsur unsur dari suatu delik tindak pidana haruslah terpenuhi 2 dua unsur yaitu unsur subjektif dan unsur objektif",
+      "line": 224,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "p224"
+    },
+    {
+      "text": "menimbang bahwa unsur subjektif adalah unsur yang berasal dari dalam diri pelaku asas ini dikenal dengan an act does not make a person guilty unless the mind is guilty atau actus non facit reum nisi mens sit rea tidak ada hukuman kalau tidak ada kesalahan",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 255,
+      "id": "p225"
+    },
+    {
+      "text": "menimbang bahwa unsur objektif merupakan unsur dari luar diri pelaku yang terdiri atas a perbuatan manusia hal ini dapat berupa perbuatan aktif dan perbuatan pasif b akibat result dari perbuatan manusia memiliki sifat membahayakan atau merusak bahkan menghilangkan kepentingan kepentingan yang dipertahankan oleh hukum c keadaan keadaan circumstances pada dasarnya ada 2 hal yaitu pertama keadaan pada saat perbuatan dilakukan kedua pada saat setelah perbuatan dilakukan d sifat dapat dihukum dan sifat melawan hukum",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 516,
+      "id": "p226"
+    },
+    {
+      "text": "menimbang bahwa terdakwa tindak pidana harus memenuhi sifat dari melanggar hukum strafbaar feit dimana strafbaar feit melanggar hukum harus memuat berberapa unsur pokok yaitu",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 174,
+      "id": "p227"
+    },
+    {
+      "text": "suatu perbuatan manusia menselijk handelingen tidak hanya terbatas pada perbuatan saja een doen tetapi juga akibat dari suatu perbuatan een nalatten",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 148,
+      "id": "p228"
+    },
+    {
+      "text": "perbuatan itu haruslah perbuatan melawan hukum atau suatu perbuatan yang dilarang dan diancam dengan hukuman perbuatan itu harus dilakukan oleh seseorang yang dapat dipertanggung jawabkan",
+      "line": 229,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 187,
+      "id": "p229"
+    },
+    {
+      "text": "menimbang bahwa berhubung setiap tindak pidana harus bersifat melawan hukum maka pertanggungjawaban juga ditujukan diarahkan kepada sifat melawan hukum dari perbuatan tersebut sehingga kesalahan pembuat yang dipertanggungjawabkannya juga ditujukan kepada timbulnya akibat tindak pidana yang bersifat melawan hukum",
+      "line": 230,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 313,
+      "id": "p230"
+    },
+    {
+      "text": "menimbang bahwa terdakwa samsul hadi bin ali alias samsul mengakui identitasnya didalam surat dakwaan jaksa penuntut umum yang diduga telah melakukan tindak pidana sebagaimana tercantum didalam surat dakwaan penuntut umum dan berdasarkan keterangan saksi saksi yang diajukan kedepan persidangan dan berdasarkan keterangan terdakwa samsul hadi bin ali alias samsul telah bersesuaian dengan identitasnya didalam perkara ini sehingga tidak terjadi eror in persona terhadap siapa yang akan mempertanggung jawabkan atas suatu tindak pidana",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 534,
+      "id": "p231"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka unsur barang siapa telah terpenuhi secara sah dan meyakinkan ada pada diri terdakwa",
+      "line": 232,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 145,
+      "id": "p232"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain",
+      "line": 233,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 96,
+      "id": "p233"
+    },
+    {
+      "text": "menimbang bahwa barang tersebut diketahui atau patut disangka oleh terdakwa sebagai barang yang diperoleh karena kejahatan unsur diketahuinya tersebut apabila dihubungkan dengan perumusan tindak pidana ini bermakna sebagai kesengajaan dolus yakni pelaku mengetahui benar yang mana barang tersebut diperoleh karena kejahatan",
+      "line": 234,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 323,
+      "id": "p234"
+    },
+    {
+      "text": "menimbang bahwa memiliki suatu barang secara melawan hak merupakan terjemahan dari wederrechtelijk zich toeeigent yang mengandung makna antara lain",
+      "line": 235,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 147,
+      "id": "p235"
+    },
+    {
+      "text": "menguasai suatu barang benda seolah olah ia adalah pemilik dari benda benda tersebut padahal ia bukanlah pemiliknya memorie van toelichting",
+      "line": 236,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 139,
+      "id": "p236"
+    },
+    {
+      "text": "menguasai suatu barang benda bertentangan dengan sifat dari hak yang dimiliki atas benda tersebut putusan mahkamah agung ri tanggal 11 agustus 1959 no 69 k kr 1959 menimbang bahwa memiliki mengandung arti menguasai suatu benda bertentangan dengan sifat dari hak yang dimiliki atas benda itu menurut arrest hoge raad hr 16 oktober 1905 dan 26 maret 1906 bahwa pemegang barang yang menguasai atau bertindak sebagai seolah olah pemilik barang itu yang berlawanan dengan hukum yang mengikat padanya sebagai pemegang barang tersebut",
+      "line": 237,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 527,
+      "id": "p237"
+    },
+    {
+      "text": "menimbang bahwa terdakwa samsul hadi bin ali alias samsul bersama sama dengan saksi kiki dpo telah mengambil barang milik orang lain pada hari kamis tanggal 15 februari 2018 sekira pukul 03 00 wib di kandang bebek yang terletak ditengah sawah di dusun pancut desa kloposawit kecamatan candipuro kabupaten lumajang dimana barang milik orang lain yang telah terdakwa ambil bersama dengan saksi kiki dpo berupa 42 empat puluh dua ekor unggas jenis bebek milik saksi korban saiful hidayat",
+      "line": 238,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 484,
+      "id": "p238"
+    },
+    {
+      "text": "menimbang bahwa pada hari kamis tanggal 15 februari 2018 sekira jam 02 15 wib terdakwa samsul hadi bin ali alias samsul bersama dengan saksi kiki dpo berangkat dari rumah terdakwa menuju ke tanggul sungai di dsn pancut ds kloposawit kec candipuro kab lumajang yang berjarak kurang lebih 4 empat kilometer dengan menggunakan 1 satu unit sepeda motor milik terdakwa dan setelah samapi dilokasi saksi kiki dpo membuka pintu kandang kemudian masuk kedalam kandang bebek dan terdakwa samsul hadi bin ali alias samsul mengikuti dibelakangnya lalu mempersiapkan 1 satu buah sak warna putih sedangkan saksi kiki dpo menangkap bebek yang ada di dalam kandang hingga penuh kira kira berisi 12 dua belas ekor bebek dan setelah 1 satu buah sak warna putih tersebut penuh kemudian terdakwa mengambil 1 satu sak yang terbuat dari jaring yang kami persiapkan kemudian saksi kiki dpo kembali menangkap bebek yang ada di dalam kandang dengan kedua tangannya apabila tertangkap langsung diberikan kepada terdakwa yang kemudian satu per satu terdakwa masukkan kedalam sak tersebut hingga berjumlah lebih kurang 30 tiga puluh ekor selanjutnya saksi kiki dpo keluar dari kandang lalu menutup kembali pintu kandang dengan mengaitkan kembali gembok pada lubang pintu dan setelah berhasil kemudian saksi kiki dpo memanggul 1 satu buah sak yang terbuat dari jaring dengan isi 30 tiga puluh ekor bebek dan terdakwa ikuti dengan memanggul 1 satu sak warna putih dengan isi 12 dua belas ekor bebek sambil membawa satu buah linggis ukuran 40 cm secara beriringan berjalan menuju tempat parkir sepeda motor yang berjarak 100 meter dari kandang bebek milik korban tersebut",
+      "line": 239,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1641,
+      "id": "p239"
+    },
+    {
+      "text": "menimbang bahwa terdakwa samsul hadi bin ali alias samsul tidak ada meminta ijin terlebih dahulu mengambil barang berupa 42 empat puluh dua ekor bebek kepada pemilik bebek yaitu saksi korban saiful hidayat",
+      "line": 240,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 205,
+      "id": "p240"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka unsur mengambil sesuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain telah terpenuhi secara sah dan meyakinkan ada pada perbuatan terdakwa",
+      "line": 241,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 223,
+      "id": "p241"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud akan memiliki barang itu dengan melawan hak",
+      "line": 242,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p242"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur ini adalah perbuatan yang dilakukan oleh subjek hukum tersebut adalah suatu perbuatan yang ingin dicapai dari perbuatan tersebut dan perbuatan itu adalah perbuatan yang melanggar hak ataupun undang undang",
+      "line": 243,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 247,
+      "id": "p243"
+    },
+    {
+      "text": "menimbang bahwa unsur ini juga mentitik beratkan kepada suatu sifat kesengajaan yang dimaksudkan dengan suatu tujuan",
+      "line": 244,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 116,
+      "id": "p244"
+    },
+    {
+      "text": "menimbang bahwa menurut memorie van toelchting mv t menyatakan bahwa yang dimaksudkan dengan sengaja atau opset itu adalah witten en wetens dalam arti bahwa pembuat harus menghendaki willen melakukan perbuatan tersebut dan juga harus mengerti wetten akan akibat daripada perbuatan tersebut",
+      "line": 245,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 289,
+      "id": "p245"
+    },
+    {
+      "text": "menimbang bahwa terhadap teori opzet ini telah berkembang berberapa teori yaitu a teori kehendak wills theori dari von hippel mengatakan bahwa opset itu sebagai suatu de will atau kehendak dengan alasan karena tingkah laku handeling itu merupakan suatu pernyataan kehendak yang mana kehendak itu dapat ditujukan kepada suatu perbuatan tertentu formale opset yang kesemuanya dilarang dan diancam dengan pidana oleh undang undang b teori bayangan pengetahuan voorstellings theori dari frank atau waarschijulytheids theori dari van bemelen yang mengatakan bahwa perbuatan itu memang dikehendaki pembuat akan tetapi akibat daripada perbuatan tersebut paling jauh hanyalah dapat diharapkan akan terjadi oleh pembuat setidaknya masalah tersebut akan dapat dibayangkan akan terjadi oleh pembuat",
+      "line": 246,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 787,
+      "id": "p246"
+    },
+    {
+      "text": "menimbang bahwa perkataan melawan hukum atau wederrechtelijk menurut drs paf lamintang sh masih didalam bukunya yang berjudul dasar dasar hukum pidana indonesia x halaman 354355 mempunyai arti secaratidak sah perkataan secara tidak sah itu dapat meliputi pengertian pengertian",
+      "line": 247,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 276,
+      "id": "p247"
+    },
+    {
+      "text": "in strid met het objectief recht atau bertentangan dengan hukum objektif simons zeven bergen pompe dan van hattum in strijd met het subjectief recht van een ander atau bertentangan dengan hak orang lain noyon zonder eigen recht atau tanpa hak yang ada pada diri seseorang hoge raad zonder bevoegdheid atau tanpa kewenangan hazewinkel suringa",
+      "line": 248,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 341,
+      "id": "p248"
+    },
+    {
+      "text": "menimbang bahwa perkataan dengan sengaja dapat disamakan dengan melawan hukum dalam unsur ini menurut drs paf lamintang sh dan c djisman samosir sh di dalam bukunya yang berjudul hukum pidana indonesia terbitan sinar baru bandung 1983 halaman 178 merupakan terjemahan dari perkataan opzettelijk en wederrechtelijk",
+      "line": 249,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 313,
+      "id": "p249"
+    },
+    {
+      "text": "menimbang bahwa kata opzettelijk atau dengan sengaja dan kata wederrechtelijk atau melawan hukum tersebut menunjuk kepada perbuatan membinasakan merusakkan membuat sehingga tidak dapat dipakai lagi atau menghilangkan sesuatu barang yang pemenuhannya bersifat alternatif pilihan dengan arti kata apabila salah satu perbuatan saja dilakukan maka unsur ini telah terpenuhi",
+      "line": 250,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 369,
+      "id": "p250"
+    },
+    {
+      "text": "menimbang bahwa terdakwa samsul hadi bin ali alias samsul bersama sama dengan saksi kiki dpo telah mengambil barang milik orang lain pada hari kamis tanggal 15 februari 2018 sekira pukul 03 00 wib di kandang bebek yang terletak ditengah sawah di dusun pancut desa kloposawit kecamatan candipuro kabupaten lumajang dimana barang milik orang lain yang telah terdakwa ambil bersama dengan saksi kiki dpo berupa 42 empat puluh dua ekor unggas jenis bebek milik saksi korban saiful hidayat",
+      "line": 251,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 484,
+      "id": "p251"
+    },
+    {
+      "text": "menimbang bahwa terdakwa samsul hadi bin ali alias samsul tidak ada meminta ijin terlebih dahulu mengambil barang berupa 42 empat puluh dua ekor bebek kepada pemilik bebek yaitu saksi korban saiful hidayat dengan tujuan mengambil 42 empat puluh dua ekor unggas jenis bebek dengan tujuan untuk dimiliki dan kemudian akan dijual lagi dan hasilnya akan dibagi dua antara terdakwa samsul hadi bin ali alias samsul dengan saksi kiki dpo",
+      "line": 252,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 431,
+      "id": "p252"
+    },
+    {
+      "text": "menimbang bahwa kerugian yang saksi alami akibat kejadian ini sebesar _unk_ 000 tujuh puluh ribu rupiah harga saat bebek diambil pelaki dikalikan 42 ekor bebek yaitu rph 940 000 m dua juta sembilan ratus empat puluh ribu rupiah",
+      "line": 253,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 227,
+      "id": "p253"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka unsur dengan maksud akan memiliki barang itu dengan melawan hak telah terpenuhi secara sah dan meyakinkan ada pada perbuatan terdakwa",
+      "line": 254,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 195,
+      "id": "p254"
+    },
+    {
+      "text": "ad 4 unsur yang dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 255,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 64,
+      "id": "p255"
+    },
+    {
+      "text": "menimbang bahwa didalam unsur ini dipergunakan kata gepleegd dilakukan bukan kata begaan diadakan maka pasal ini berlaku apabila ada dua orang atau lebih yang masuk istilah medeplegen turut melakukan dari pasal 55 ayat 1 kuhp sehingga memenuhi syarat bekerja sama",
+      "line": 256,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 263,
+      "id": "p256"
+    },
+    {
+      "text": "menimbang bahwa unsur ini berbeda dengan unsur yang terkandung dalam pasal 55 kuhp yang membagi peran subjek hukum dalam melakukan tindak pidana yang dikehendaki dalam unsur ini adalah perbuatan tindak pidana yang dilakukan oleh dua orang dan perbuatan tersebut dilakukan berdasarkan kesepakatan atau bersekutu",
+      "line": 257,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 310,
+      "id": "p257"
+    },
+    {
+      "text": "menimbang bahwa terdakwa samsul hadi bin ali alias samsul bersama sama dengan saksi kiki dpo telah mengambil barang milik orang lain pada hari kamis tanggal 15 februari 2018 sekira pukul 03 00 wib di kandang bebek yang terletak ditengah sawah di dusun pancut desa kloposawit kecamatan candipuro kabupaten lumajang dimana barang milik orang lain yang telah terdakwa ambil bersama dengan saksi kiki dpo berupa 42 empat puluh dua ekor unggas jenis bebek milik saksi korban saiful hidayat",
+      "line": 258,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 484,
+      "id": "p258"
+    },
+    {
+      "text": "menimbang bahwa sebelumnya terdakwa samsul hadi bin ali alias samsul bersama dengan saksi kiki dpo telah berhasil mengambil bebek milik orang lain yang ada dikandang tengah sawah yang terletak di dsn pancut ds",
+      "line": 259,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 209,
+      "id": "p259"
+    },
+    {
+      "text": "kloposawit kec candipuro kab lumajang sebanyak 4 empat kali yaitu pertama pada hari dan tanggal yang terdakwa lupa pada bulan januari 2018 sekira jam 18 00 wib dikandang yang berada ditengah sawah sebelah barat di dusun pancut desa kloposawit kecamatan candipuro kabupaten lumajang kedua pada hari tanggal lupa bulan januari 2018 sekira jam 18 00 wib dikandang sebelah tengah ketiga pada hari kamis tanggal 8 februari 2018 sekira jam 18 00 wib dikandang bebek sebelah tengah di dusun pancut desa kloposawit kecamatan candipuro kabupaten lumajang dan keempat pada hari kamis tanggal 15 februari 2018 sekira jam 03 00 wib terdakwa samsul hadi bin ali alias samsul bersama dengan saksi kiki kembali melakukannya dan terdakwa samsul hadi bin ali alias samsul bersama dengan saksi kiki dpo telah melakukan pengamatan terlebih dahulu pada kandang yang bebeknya akan kami ambil dan dari pengamatan yang dilakukan telah ditentukan waktu maupun cara yang akan dilakukan untuk mengambil bebek tersebut dari dalam kandangnya dan yang memiliki niatan adalah saksi kiki dpo untuk mengambil 42 empat puluh dua ekor bebek pada hari selasa tanggal 13 februari 2018 sekira jam 08 00 wib di rumah terdakwa samsul hadi bin ali alias samsul yang terletak di dusun wringin cilik desa pulo kecamatan tempeh kabupaten lumajang dan selanjutnya disiapkan alat untuk melancarkan perbuatan yaitu dengan menyiapkan alat trasportasi yang akan sepeda motor milik terdakwa samsul hadi bin ali alias samsul linggis untuk membuka paksa kunci gembok pintu 1 satu buah sak warna putih dan 1 satu buah jaring yang sudah dibentuk sak warna hitam semuanya disiapkan dirumah terdakwa samsul hadi bin ali alias samsul yang kemudian pada hari rabu tanggal 14 februari 2018 sekira jam 15 00 wib terdakwa samsul hadi bin ali alias samsul bersama dengan saksi kiki dpo kembali memastikan sasaran yang akan di ambil yaitu dengan bersama sama datang ke sungai besuk di dsn",
+      "line": 260,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1926,
+      "id": "p260"
+    },
+    {
+      "text": "pancut ds kloposawit kec candipuro kab lumajang dengan membawa perlengkapan pancing ditempat tersebut baik terdakwa samsul hadi bin ali alias samsul bersama dengan saksi kiki dpo berpura pura memancing yang letaknya kurang lebih 100 sertus meter dari posisi kandang bebek untuk memastikan kebiasaan kegiatan yang dilakukan pemiliknya sehingga dapat menentukan waktu untuk mengambil",
+      "line": 261,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 381,
+      "id": "p261"
+    },
+    {
+      "text": "menimbang bahwa setelah pukul 18 00 wib terdakwa samsul hadi bin ali alias samsul bersama dengan saksi kiki dpo meninggalkan tempat tersebut yang kemudian pulang kerumah terdakwa samsul hadi bin ali alias samsul dengan mempersiapkan peralatan dibutuhkan kemudian pada hari kamis tanggal 15 februari 2018 sekira jam 02 15 wib terdakwa samsul hadi bin ali alias samsul bersama dengan saksi kiki dpo berangkat dari rumah terdakwa menuju ke tanggul sungai di dsn pancut ds kloposawit kec candipuro kab lumajang yang berjarak kurang lebih 4 empat kilometer dengan menggunakan 1 satu unit sepeda motor milik terdakwa",
+      "line": 262,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 610,
+      "id": "p262"
+    },
+    {
+      "text": "menimbang bahwa setelah samapi dilokasi saksi kiki dpo membuka pintu kandang kemudian masuk kedalam kandang bebek dan terdakwa samsul hadi bin ali alias samsul mengikuti dibelakangnya lalu mempersiapkan 1 satu buah sak warna putih sedangkan saksi kiki dpo menangkap bebek yang ada di dalam kandang hingga penuh kira kira berisi 12 dua belas ekor bebek dan setelah 1 satu buah sak warna putih tersebut penuh kemudian terdakwa mengambil 1 satu sak yang terbuat dari jaring yang kami persiapkan kemudian saksi kiki dpo kembali menangkap bebek yang ada di dalam kandang dengan kedua tangannya apabila tertangkap langsung diberikan kepada terdakwa yang kemudian satu per satu terdakwa masukkan kedalam sak tersebut hingga berjumlah lebih kurang 30 tiga puluh ekor selanjutnya saksi kiki dpo keluar dari kandang lalu menutup kembali pintu kandang dengan mengaitkan kembali gembok pada lubang pintu dan setelah berhasil kemudian saksi kiki dpo memanggul 1 satu buah sak yang terbuat dari jaring dengan isi 30 tiga puluh ekor bebek dan terdakwa ikuti dengan memanggul 1 satu sak warna putih dengan isi 12 dua belas ekor bebek sambil membawa satu buah linggis ukuran 40 cm secara beriringan berjalan menuju tempat parkir sepeda motor yang berjarak 100 meter dari kandang bebek milik korban tersebut dan setelah sampai pada posisi sepeda motor kemudian saksi kiki dpo meraih sepeda motor lalu memutar balik sepeda motor milik terdakwa kearah jalan untuk meninggalkan tempat tersebut kemudian saksi kiki dpo dan terdakwa samsul hadi bin ali alias samsul mengangkat 1 satu buah sak dengan isi 30 tiga puluh lalu terdakwa membawa 1 satu sak warna putih dengan isi 12 dua belas ekor bebek kemudian saksi kiki dpo menyalakan mesin dan menjalankan sepeda motor tersebut untuk membawa kabur barang hasil kejahatan tersebut",
+      "line": 263,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1805,
+      "id": "p263"
+    },
+    {
+      "text": "menimbang bahwa ketika terdakwa samsul hadi bin ali alias samsul bersama dengan saksi kiki dpo dalam perjalanan dari kandang milik saksi korban saiful hidayat menuju arah sepeda motor tersebut saksi korban saiful hidayat tetap mengikutinya saat sepeda motor tersebut berjalan kurang lebih 50 lima puluh meter saksi korban saiful hidayat bertemu dengan saksi sugiri bersama dengan saksi suwandi lalu saksi korban saiful hidayat mengatakan itu pak malingnya lalu saksi korban saiful hidayat melakukan pengejaran dengan berlari",
+      "line": 264,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 524,
+      "id": "p264"
+    },
+    {
+      "text": "menimbang bahwa saat perjalanan kurang lebih 20 meter terdakwa samsul hadi bin ali alias samsul melihat seseorang dengan menyalakan senter diarahkan kepada terdakwa maupun saksi kiki dpo lalu merasa ada orang lain yang mengetahui sehingga saksi kiki dpo panik dan kurang lebih 30 tiga puluh meter saat melintas di pinggiran saluran irigasi saksi kiki dpo kehilangan keseimbangan sehingga terjatuh dan saat itu terdakwa samsul hadi bin ali alias samsul melihat 3 tiga orang sudah mengejar dan akhirnya berhasil mengamankan terdakwa maupun barang hasil kejahatan sedangkan saksi kiki dpo langsung berdiri dan melarikan diri kemudian membawa terdakwa ke polsek candipuro ke balai desa kloposawit kec candipuro kab lumajang selanjutnya diserahkan kepada pihak kepolisian",
+      "line": 265,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 766,
+      "id": "p265"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka unsur yang dilakukan oleh dua orang bersama sama atau lebih telah terpenuhi secara sah dan meyakinkan ada pada perbuatan terdakwa",
+      "line": 266,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "p266"
+    },
+    {
+      "text": "ad 5 unsur dengan masuk ketempat kejahatan itu atau dapat mencapai barang untuk diambilnya dengan jalan membongkar memecahkan atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 267,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 219,
+      "id": "p267"
+    },
+    {
+      "text": "menimbang bahwa pembongkaran dan perusakan kedua unsur ini mempunyai pengertiaan yang sama yaitu merusak dan unsur tersebut menimbulkan kerusakan kerusakan pada benda yang menimbulkan perubahan didalam suatu benda dan pada bentuk semula",
+      "line": 268,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 236,
+      "id": "p268"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan pemanjatan menurut pasal 99 kitab undang undang hukum pidana dalam memanjat termasuk juga a memasuki rumah melalui lubang yang sudah ada tetapi tidak diperuntukkan untuk jalan masuk b c memasuki rumah melalui lubang yang sengaja digali",
+      "line": 269,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 272,
+      "id": "p269"
+    },
+    {
+      "text": "demikian juga melalui selokan atau parit untuk penutup jalan",
+      "line": 270,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p270"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya menurut pasal 100 kitab undang undang hukum pidana dimana yang dimaksud kunci palsu termasuk segala alat yang lain diperuntukkan untuk membuka kunci penafsiran ini merupakan perluasan dengan diartikan segala benda atau alat yang dipergunakan untuk membuka kunci seperti sepotong kawat paku besi anak kunci yang sama dengan anak kunci yang aslinya tetapi bukan anak kunci yang dipergunakan untuk membuka kunci oleh pemiliknya selanjutnya yang dimaksud dengan perintah palsu adalah surat perintah yang seakan akan dikeluarkan oleh orang yang berwenang membuatnya berdasarkan undang undang serta pakaian jabatan palsu adalah pakaian yang dipakai oleh seorang yang seakan akan orang itu berhak atas pakaian itu menurut peraturan yang berlaku",
+      "line": 271,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 765,
+      "id": "p271"
+    },
+    {
+      "text": "menimbang bahwa sebelumnya terdakwa samsul hadi bin ali alias samsul bersama dengan saksi kiki dpo telah berhasil mengambil bebek milik orang lain yang ada dikandang tengah sawah yang terletak di dsn pancut ds",
+      "line": 272,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 209,
+      "id": "p272"
+    },
+    {
+      "text": "kloposawit kec candipuro kab lumajang sebanyak 4 empat kali yaitu pertama pada hari dan tanggal yang terdakwa lupa pada bulan januari 2018 sekira jam 18 00 wib dikandang yang berada ditengah sawah sebelah barat di dusun pancut desa kloposawit kecamatan candipuro kabupaten lumajang kedua pada hari tanggal lupa bulan januari 2018 sekira jam 18 00 wib dikandang sebelah tengah ketiga pada hari kamis tanggal 8 februari 2018 sekira jam 18 00 wib dikandang bebek sebelah tengah di dusun pancut desa kloposawit kecamatan candipuro kabupaten lumajang dan keempat pada hari kamis tanggal 15 februari 2018 sekira jam 03 00 wib terdakwa samsul hadi bin ali alias samsul bersama dengan saksi kiki kembali melakukannya dan terdakwa samsul hadi bin ali alias samsul bersama dengan saksi kiki dpo telah melakukan pengamatan terlebih dahulu pada kandang yang bebeknya akan kami ambil dan dari pengamatan yang dilakukan telah ditentukan waktu maupun cara yang akan dilakukan untuk mengambil bebek tersebut dari dalam kandangnya dan yang memiliki niatan adalah saksi kiki dpo untuk mengambil 42 empat puluh dua ekor bebek pada hari selasa tanggal 13 februari 2018 sekira jam 08 00 wib di rumah terdakwa samsul hadi bin ali alias samsul yang terletak di dusun wringin cilik desa pulo kecamatan tempeh kabupaten lumajang dan selanjutnya disiapkan alat untuk melancarkan perbuatan yaitu dengan menyiapkan alat trasportasi yang akan sepeda motor milik terdakwa samsul hadi bin ali alias samsul linggis untuk membuka paksa kunci gembok pintu 1 satu buah sak warna putih dan 1 satu buah jaring yang sudah dibentuk sak warna hitam semuanya disiapkan dirumah terdakwa samsul hadi bin ali alias samsul yang kemudian pada hari rabu tanggal 14 februari 2018 sekira jam 15 00 wib terdakwa samsul hadi bin ali alias samsul bersama dengan saksi kiki dpo kembali memastikan sasaran yang akan di ambil yaitu dengan bersama sama datang ke sungai besuk di dsn",
+      "line": 273,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1926,
+      "id": "p273"
+    },
+    {
+      "text": "pancut ds kloposawit kec candipuro kab lumajang dengan membawa perlengkapan pancing ditempat tersebut baik terdakwa samsul hadi bin ali alias samsul bersama dengan saksi kiki dpo berpura pura memancing yang letaknya kurang lebih 100 sertus meter dari posisi kandang bebek untuk memastikan kebiasaan kegiatan yang dilakukan pemiliknya sehingga dapat menentukan waktu untuk mengambil",
+      "line": 274,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 381,
+      "id": "p274"
+    },
+    {
+      "text": "menimbang bahwa setelah pukul 18 00 wib terdakwa samsul hadi bin ali alias samsul bersama dengan saksi kiki dpo meninggalkan tempat tersebut yang kemudian pulang kerumah terdakwa samsul hadi bin ali alias samsul dengan mempersiapkan peralatan dibutuhkan kemudian pada hari kamis tanggal 15 februari 2018 sekira jam 02 15 wib terdakwa samsul hadi bin ali alias samsul bersama dengan saksi kiki dpo berangkat dari rumah terdakwa menuju ke tanggul sungai di dsn pancut ds kloposawit kec candipuro kab lumajang yang berjarak kurang lebih 4 empat kilometer dengan menggunakan 1 satu unit sepeda motor milik terdakwa dan setelah samapi dilokasi saksi kiki dpo membuka pintu kandang kemudian masuk kedalam kandang bebek dan terdakwa samsul hadi bin ali alias samsul mengikuti dibelakangnya lalu mempersiapkan 1 satu buah sak warna putih sedangkan saksi kiki dpo menangkap bebek yang ada di dalam kandang hingga penuh kira kira berisi 12 dua belas ekor bebek dan setelah 1 satu buah sak warna putih tersebut penuh kemudian terdakwa mengambil 1 satu sak yang terbuat dari jaring yang kami persiapkan kemudian saksi kiki dpo kembali menangkap bebek yang ada di dalam kandang dengan kedua tangannya apabila tertangkap langsung diberikan kepada terdakwa yang kemudian satu per satu terdakwa masukkan kedalam sak tersebut hingga berjumlah lebih kurang 30 tiga puluh ekor selanjutnya saksi kiki dpo keluar dari kandang lalu menutup kembali pintu kandang dengan mengaitkan kembali gembok pada lubang pintu dan setelah berhasil kemudian saksi kiki dpo memanggul 1 satu buah sak yang terbuat dari jaring dengan isi 30 tiga puluh ekor bebek dan terdakwa ikuti dengan memanggul 1 satu sak warna putih dengan isi 12 dua belas ekor bebek sambil membawa satu buah linggis ukuran 40 cm secara beriringan berjalan menuju tempat parkir sepeda motor yang berjarak 100 meter dari kandang bebek milik korban tersebut",
+      "line": 275,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1888,
+      "id": "p275"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka unsur dengan masuk ketempat kejahatan itu atau dapat mencapai barang untuk diambilnya dengan jalan memakai kunci palsu telah terpenuhi secara sah dan meyakinkan ada pada perbuatan terdakwa",
+      "line": 276,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 250,
+      "id": "p276"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c213"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan yang berbentuk alternatif sehingga majelis hakim dengan memperhatikan fakta fakta hukum tersebut diatas memilih langsung dakwaan alternatif kedua sebagaimana diatur dalam pasal 363 ayat 1 ke 4 dan 5 kitab undang undang hukum pidana yang unsur unsurnya adalah sebagai berikut",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 347,
+      "id": "c214"
+    },
+    {
+      "text": "1 unsur barang siapa",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "c215"
+    },
+    {
+      "text": "2 unsur mengambil sesuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 93,
+      "id": "c216"
+    },
+    {
+      "text": "3 unsur dengan maksud akan memiliki barang itu dengan melawan hak",
+      "line": 217,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "c217"
+    },
+    {
+      "text": "4 unsur yang dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "c218"
+    },
+    {
+      "text": "5 unsur dengan masuk ketempat kejahatan itu atau dapat mencapai barang untuk diambilnya dengan jalan membongkar memecahkan atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 216,
+      "id": "c219"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c220"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke-4 dan ke-5 KUHP"
+      ],
+      "charge": "dakwaan alternatif kedua",
+      "source_span": {
+        "start_line": 214,
+        "start_column": 0,
+        "end_line": 276,
+        "end_column": 250
+      },
+      "passage_ids": [
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238",
+        "p239",
+        "p240",
+        "p241",
+        "p242",
+        "p243",
+        "p244",
+        "p245",
+        "p246",
+        "p247",
+        "p248",
+        "p249",
+        "p250",
+        "p251",
+        "p252",
+        "p253",
+        "p254",
+        "p255",
+        "p256",
+        "p257",
+        "p258",
+        "p259",
+        "p260",
+        "p261",
+        "p262",
+        "p263",
+        "p264",
+        "p265",
+        "p266",
+        "p267",
+        "p268",
+        "p269",
+        "p270",
+        "p271",
+        "p272",
+        "p273",
+        "p274",
+        "p275",
+        "p276"
+      ],
+      "context_ids": [
+        "c214",
+        "c215",
+        "c216",
+        "c217",
+        "c218",
+        "c219",
+        "c220"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 221,
+            "start_column": 0,
+            "end_line": 232,
+            "end_column": 145
+          },
+          "passage_ids": [
+            "p221",
+            "p222",
+            "p223",
+            "p224",
+            "p225",
+            "p226",
+            "p227",
+            "p228",
+            "p229",
+            "p230",
+            "p231",
+            "p232"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain",
+          "source_span": {
+            "start_line": 233,
+            "start_column": 0,
+            "end_line": 241,
+            "end_column": 223
+          },
+          "passage_ids": [
+            "p233",
+            "p234",
+            "p235",
+            "p236",
+            "p237",
+            "p238",
+            "p239",
+            "p240",
+            "p241"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur dengan maksud akan memiliki barang itu dengan melawan hak",
+          "source_span": {
+            "start_line": 242,
+            "start_column": 0,
+            "end_line": 254,
+            "end_column": 195
+          },
+          "passage_ids": [
+            "p242",
+            "p243",
+            "p244",
+            "p245",
+            "p246",
+            "p247",
+            "p248",
+            "p249",
+            "p250",
+            "p251",
+            "p252",
+            "p253",
+            "p254"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur yang dilakukan oleh dua orang bersama sama atau lebih",
+          "source_span": {
+            "start_line": 255,
+            "start_column": 0,
+            "end_line": 266,
+            "end_column": 191
+          },
+          "passage_ids": [
+            "p255",
+            "p256",
+            "p257",
+            "p258",
+            "p259",
+            "p260",
+            "p261",
+            "p262",
+            "p263",
+            "p264",
+            "p265",
+            "p266"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur dengan masuk ketempat kejahatan itu atau dapat mencapai barang untuk diambilnya",
+          "source_span": {
+            "start_line": 267,
+            "start_column": 0,
+            "end_line": 276,
+            "end_column": 250
+          },
+          "passage_ids": [
+            "p267",
+            "p268",
+            "p269",
+            "p270",
+            "p271",
+            "p272",
+            "p273",
+            "p274",
+            "p275",
+            "p276"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 213,
+    "end_line": 276,
+    "source_span": {
+      "start_line": 213,
+      "start_column": 0,
+      "end_line": 276,
+      "end_column": 250
+    },
+    "notes": [
+      "Kesimpulan Ad 5 menyebut jalan memakai kunci palsu; uraian fakta dan pembukaan kandang menyebut linggis dan gembok, dipertahankan sesuai sumber."
+    ]
+  }
+}

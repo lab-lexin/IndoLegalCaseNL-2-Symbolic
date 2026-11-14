@@ -1,0 +1,411 @@
+{
+  "packet_id": "06853c17b5bf91859e564d934632f97d",
+  "case_id": "06853c17b5bf91859e564d934632f97d",
+  "case_label": "06853c17b5bf91859e564d934632f97d.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/06853c17b5bf91859e564d934632f97d.xml",
+    "sha256": "b04beefb80f25604cd930e011c34e7f6daf34399e25f64936b76e3bef3588d36",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 90,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p90"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah orang sebagai manusia atau badan hukum atau korporasi yang dapat dipertanggungjawabkan atas perbuatan yang dilakukan in casu dalam perkara ini yang dimaksud dengan barang siapa adalah muhlison bin muhri yang diajukan oleh penuntut umum sebagai terdakwa dalam persidangan dimana baik saksi saksi maupun terdakwa telah menerangkan bahwa baik identitas maupun orangnya terdakwa adalah orang yang bernama muhlison bin muhri sehingga oleh karenanya unsur hukum barang siapa ini telah terpenuhi",
+      "line": 91,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 545,
+      "id": "p91"
+    },
+    {
+      "text": "ad 2 mengambil suatu barang yang seluruhnya atau sebagian milik orang lain",
+      "line": 92,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 74,
+      "id": "p92"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud unsur hukum menguasai suatu barang yang seluruhnya atau sebagian milik orang lain adalah perbuatan menguasai sesuatu benda seolah olah ia adalah pemilik dari benda tersebut padahal ia bukan pemiliknya",
+      "line": 93,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 230,
+      "id": "p93"
+    },
+    {
+      "text": "menimbang dari keterangan berdasarkan keterangan para saksi dan keterangan terdakwa diperoleh fakta hukum sebagai berikut",
+      "line": 96,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 121,
+      "id": "p96"
+    },
+    {
+      "text": "bahwa pada hari minggu tanggal 20 nopember 2016 sekira jam 11 00 wib di jalan lorong sebelah pabrik smu termasuk desa umbulan kecamatan winongan kabupaten pasuruan terdakwa bersama sdr eko dpo menghadang saksi aprilian eka lukmanto dengan menggunakan senjata tajam jenis pedang dan clurit kemudian terdakwa merampas sepeda motor tersebut dimana didalam jok sepeda motor ada 1 satu buah hp merk samsung dan 1 satu buah hp merk iphone selanjutnya terdakwaa dan sdr eko dpo kabur ke arah hutan",
+      "line": 97,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 490,
+      "id": "p97"
+    },
+    {
+      "text": "bahwa terdakwa bersama sdr hasan dpo sdr eko dpo dan sdr dul dpo mengambil sepeda motor yamaha jupiter z warna hitam no pol n 4768 ti 1 satu buah hp merk samsung z warna gold dan 1 satu buah hp merk iphone 5 tanpa ijin pemiliknya yaitu milik saksi korban aprilian eka lukmanto",
+      "line": 98,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 276,
+      "id": "p98"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan hukum dan fakta hukum diatas majelis hakim berpendapat bahwa terdakwa telah mengambil barang berupa mengambil sepeda motor yamaha jupiter z warna hitam no pol n 4768 ti 1 satu buah hp merk samsung z warna gold dan 1 satu buah hp merk iphone 5 tanpa seijindari saksi aprilian eka lukmanto sebagai pemiliknya untuk terdakwa kuasai atau miliki dengan demikian maka unsur hukum mengambil suatu barang yang seluruhnya atau sebagian milik orang lain telah terpenuhi pula",
+      "line": 99,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 505,
+      "id": "p99"
+    },
+    {
+      "text": "ad 3 dilakukan dengan maksud untuk dimilikinya secara melawan hukum",
+      "line": 100,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 67,
+      "id": "p100"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan secara melawan hukum dalam pasal ini mencakup perbuatan melawan hukum dalam arti formil maupun dalam arti materiil yakni meskipun perbuatan tersebut tidak diatur dalam peraturan perundang undangan namun apabila perbuatan tersebut dianggap tercela karena tidak sesuai dengan rasa keadilan atau norma norma kehidupan sosial dalam masyarakat maka perbuatan tersebut dapat dipidana dan sifat melawan hukum wederrechtelijkheid umumnya juga sudah terjadi kesatuan pendapat baik dalam teori maupun dalam praktek hukum melawan hukum materiil telah diterima suatu tindak pidana dikatakan bersifat melawan hukum bukan saja karena secara formal telah taatbestand dengan isi rumusan tindak pidana dalam undang undang tetapi juga perbuatan tersebut dirasakan oleh masyarakat sebagai perbuatan yang tidak patut dengan kata lain bertentangan dengan kesadaran hukum masyarakat menurut versi rancangan kuhp diterimanya ajaran sifat melawan hukum materiil tidak berarti suatu tindak pidana melawan hukum semata mata karena bertentangan dengan kesadaran hukum masyarakat melainkan juga sebelumnya bertentangan dengan undang undang",
+      "line": 101,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 1148,
+      "id": "p101"
+    },
+    {
+      "text": "bahwa suatu tindak pidana yang bersifat melawan hukum hanya mempunyai arti dalam hukum pidana jika berlangsung karena diketahui dan dikehendaki pembuatnya dr chairul huda sh mh dari tiada pidana tanpa kesalahan menuju kepada tiada pertanggungjawaban pidana tanpa kesalahan kencana prenada media jakarta 2006 hlm",
+      "line": 102,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 311,
+      "id": "p102"
+    },
+    {
+      "text": "55",
+      "line": 103,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 2,
+      "id": "p103"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi dan terdakwa diperoleh fakta hukum bahwa perbuatan terdakwa dalam mengambil barang berupa 1 satu unit sepeda motor yamaha jupiter z warna hitam no pol n 4768 ti 1 satu buah hp merk samsung z warna gold dan 1 satu buah hp merk iphone 5 milik saksi aprilian eka lukmanto tersebut tidak pernah ijinkepada saksi aprilian eka lukmanto dan saksi aprilian eka lukmanto juga tidak pernah meminjamkan atau menyuruh terdakwa untuk mengambil barang berupa 1 satu unit sepeda motor yamaha jupiter z warna hitam no pol n 4768 ti 1 satu buah hp merk samsung z warna gold dan 1 satu buah hp merk iphone 5 tersebut",
+      "line": 104,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 648,
+      "id": "p104"
+    },
+    {
+      "text": "menimbang bahwa atas dasar pertimbangan hukum tersebut unsur hukum dilakukan dengan maksud untuk dimilikinya secara melawan hukum telah terpenuhi",
+      "line": 105,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 145,
+      "id": "p105"
+    },
+    {
+      "text": "ad 4 yang didahului disertai dan diikuti dengan kekerasan atau ancaman kekerasan terhadap orang untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau perserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 106,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 285,
+      "id": "p106"
+    },
+    {
+      "text": "menimbang dari keterangan berdasarkan keterangan para saksi dan keterangan terdakwa diperoleh fakta hukum sebagai berikut",
+      "line": 107,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 121,
+      "id": "p107"
+    },
+    {
+      "text": "bahwa pada hari minggu tanggal 20 nopember 2016 sekira jam 11 00 wib di jalan lorong sebelah pabrik smu termasuk desa umbulan kecamatan winongan kabupaten pasuruan terdakwa bersama sdr eko dpo menghadang saksi aprilian eka lukmanto dengan menggunakan senjata tajam jenis pedang dan clurit kemudian terdakwa merampas sepeda motor tersebut dimana didalam jok sepeda motor ada 1 satu buah hp merk samsung dan 1 satu buah hp merk iphone selanjutnya terdakwaa dan sdr eko dpo kabur ke arah hutan",
+      "line": 108,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 490,
+      "id": "p108"
+    },
+    {
+      "text": "bahwa terdakwa bersama sdr hasan dpo sdr eko dpo dan sdr dul dpo mengambil sepeda motor yamaha jupiter z warna hitam no pol n 4768 ti 1 satu buah hp merk samsung z warna gold dan 1 satu buah hp merk iphone 5 tanpa ijin pemiliknya yaitu saksi korban aprilian eka lukmanto",
+      "line": 109,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 270,
+      "id": "p109"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan hukum dan fakta hukum diatas majelis hakim berpendapat bahwa terdakwa telah mengambil barang berupa 1 satu unit sepeda motor yamaha jupiter z warna hitam no pol n 4768 ti 1 satu buah hp merk samsung z warna gold dan 1 satu buah hp merk iphone 5 tanpa seijin dari saksi aprilian eka lukmanto sebagai pemiliknya untuk terdakwa kuasai atau miliki dengan demikian maka unsur hukum yang didahului disertai dan diikuti dengan kekerasan atau ancaman kekerasan terhadap orang untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau perserta lainnya atau untuk tetap menguasai barang yang dicuri telah terpenuhi pula",
+      "line": 110,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 719,
+      "id": "p110"
+    },
+    {
+      "text": "ad 5 dilakukan oleh dua orang atau lebih secara bersama sama",
+      "line": 111,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p111"
+    },
+    {
+      "text": "menimbang bahwa dalam unsur hukum ini dimaksudkan jika perbuatan tersebut dilakukan lebih dari pada satu orang dengan cara bersama sama saling membantu satu dengan yang lainnya",
+      "line": 112,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 176,
+      "id": "p112"
+    },
+    {
+      "text": "menimbang bahwa dalam melakukan perbuatannya terdakwa saling membantu agar tindakannya dapat berjalan dengan lancar hal ini berdasarkan keterangan dari para saksi dan keterangan terdakwa telah terdapat fakta hukum bahwa dalam mengambil barang berupa 1 satu unit sepeda motor yamaha jupiter z warna hitam no pol n 4768 ti 1 satu buah hp merk samsung z warna gold dan 1 satu buah hp merk iphone 5 dilakukan terdakwa dengan cara berawal pada hari minggu tanggal 20 nopember 2016 sekira jam 10 00 wib terdakwa bersama sdr hasan dpo sdr eko dpo dan sdr dul dpo merencanakan untuk merampas sepeda motor selanjutnya terdakwa sdr hasan dpo sdr eko dpo dan sdr dul dpo berkumpul dijalan lorong sebelah pabrik smu tidak lama kemudian terdakwa melihat ada dua orang mengendarai sepeda motor yamaha jupiter z warna hitam no pol",
+      "line": 113,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 815,
+      "id": "p113"
+    },
+    {
+      "text": "n 4768 ti dan saat itu terdakwa bersama sdr eko dpo langsung menghadang saksi aprilian eka lukmanto dengan menggunakan senjata tajam jenis pedang dan clurit kemudian terdakwa merampas sepeda motor tersebut dimana didalam jok sepeda motor ada 1 satu buah hp merk samsung dan 1 satu buah hp merk iphone selanjutnya terdakwaa dan sdr eko dpo kabur ke arah hutan kemudian pada malam harinya terdakwa sdr hasan dpo sdr eko dpo dan sdr dul dpo bertemu di pinggir kali untuk men merencanakan penjualan hasil kejahatan terdakwa kebagian untuk menjualkan 1 satu buah hp merk samsung sedangkan sdr hasan dpo kebagian untuk menjualkan satu buah hp merk iphone dan sepeda motor yamaha jupiter z warnahitam dan uang hasil penjualan sepeda motor dan dua buah hp merk samsung dan iphone terdakwa mendapatkan rp 900 000 sembilan ratus ribu rupiah dengan demikian maka unsur hukum dilakukan oleh dua orang atau lebih secara bersama sama telah terpenuhi pula",
+      "line": 114,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 940,
+      "id": "p114"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa perlu dibuktikan apakah perbuatan yang dilakukan oleh terdakwa tersebut diatas telah sesuai dengan perbuatan yang didakwakan kepada terdakwa",
+      "line": 82,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 156,
+      "id": "c82"
+    },
+    {
+      "text": "menimbang bahwa terdakwa dipersidangan oleh penuntut umum didakwa yang disusun secara tunggal yaitu melakukan tindak pidana sebagaimana diatur dalam pasal 365 ayat 2 ke 2 kuhp yang mempunyai unsur unsur hukum sebagai berikut",
+      "line": 83,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 224,
+      "id": "c83"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 84,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c84"
+    },
+    {
+      "text": "2 mengambil suatu barang yang seluruhnya atau sebagian milik orang lain",
+      "line": 85,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 71,
+      "id": "c85"
+    },
+    {
+      "text": "3 dilakukan dengan maksud untuk dimilikinya secara melawan hukum",
+      "line": 86,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 64,
+      "id": "c86"
+    },
+    {
+      "text": "4 yang didahului disertai dan diikuti dengan kekerasan atau ancaman kekerasan terhadap orang untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau perserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 87,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 282,
+      "id": "c87"
+    },
+    {
+      "text": "5 dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 88,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "c88"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur hukum tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 89,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 98,
+      "id": "c89"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat 2 ke 2 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 83,
+        "start_column": 0,
+        "end_line": 114,
+        "end_column": 940
+      },
+      "passage_ids": [
+        "p90",
+        "p91",
+        "p92",
+        "p93",
+        "p96",
+        "p97",
+        "p98",
+        "p99",
+        "p100",
+        "p101",
+        "p102",
+        "p103",
+        "p104",
+        "p105",
+        "p106",
+        "p107",
+        "p108",
+        "p109",
+        "p110",
+        "p111",
+        "p112",
+        "p113",
+        "p114"
+      ],
+      "context_ids": [
+        "c83",
+        "c84",
+        "c85",
+        "c86",
+        "c87",
+        "c88",
+        "c89"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barang siapa",
+          "source_span": {
+            "start_line": 90,
+            "start_column": 0,
+            "end_line": 91,
+            "end_column": 545
+          },
+          "passage_ids": [
+            "p90",
+            "p91"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil suatu barang yang seluruhnya atau sebagian milik orang lain",
+          "source_span": {
+            "start_line": 92,
+            "start_column": 0,
+            "end_line": 99,
+            "end_column": 505
+          },
+          "passage_ids": [
+            "p92",
+            "p93",
+            "p96",
+            "p97",
+            "p98",
+            "p99"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 dilakukan dengan maksud untuk dimilikinya secara melawan hukum",
+          "source_span": {
+            "start_line": 100,
+            "start_column": 0,
+            "end_line": 105,
+            "end_column": 145
+          },
+          "passage_ids": [
+            "p100",
+            "p101",
+            "p102",
+            "p103",
+            "p104",
+            "p105"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 yang didahului disertai dan diikuti dengan kekerasan atau ancaman kekerasan terhadap orang untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau perserta lainnya atau untuk tetap menguasai barang yang dicuri",
+          "source_span": {
+            "start_line": 106,
+            "start_column": 0,
+            "end_line": 110,
+            "end_column": 719
+          },
+          "passage_ids": [
+            "p106",
+            "p107",
+            "p108",
+            "p109",
+            "p110"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 dilakukan oleh dua orang atau lebih secara bersama sama",
+          "source_span": {
+            "start_line": 111,
+            "start_column": 0,
+            "end_line": 114,
+            "end_column": 940
+          },
+          "passage_ids": [
+            "p111",
+            "p112",
+            "p113",
+            "p114"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 82,
+    "end_line": 114,
+    "source_span": {
+      "start_line": 82,
+      "start_column": 0,
+      "end_line": 114,
+      "end_column": 940
+    },
+    "notes": [
+      "Source wording contains spelling and phrasing inconsistencies, including perserta, terdakwaa, and differing descriptions of the same property; all selected text is preserved verbatim."
+    ]
+  }
+}

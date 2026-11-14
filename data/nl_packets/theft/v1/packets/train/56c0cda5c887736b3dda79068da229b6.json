@@ -1,0 +1,56 @@
+{
+  "packet_id": "56c0cda5c887736b3dda79068da229b6",
+  "case_id": "56c0cda5c887736b3dda79068da229b6",
+  "case_label": "56c0cda5c887736b3dda79068da229b6.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/56c0cda5c887736b3dda79068da229b6.xml",
+    "sha256": "fc1bcfdbe9fcaa5b9fb42a3ee791bfd5233d1a14472154acafe56cec530145e3",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "maka pengadilan tinggi palembang sependapat dengan pertimbangan hakim tingkat pertama dalam putusannya yang menyatakan bahwasebagaimana yang didakwakan kepadanya dalam dakwaan primair yaitu melanggar pasal 338 kitab undang undang hukum pidana dan pertimbangan pertimbangan hakim tingkat pertama tersebut diambil alih dan dijadikan sebagai pertimbangan pengadilan tinggi sendiri dalam memutus perkara ini ditingkat banding",
+      "line": 106,
+      "section": "riwayat_dakwaan",
+      "column_start": 294,
+      "column_end": 715,
+      "id": "p106"
+    }
+  ],
+  "context": [],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 338 KUHP"
+      ],
+      "charge": "dakwaan primair",
+      "source_span": {
+        "start_line": 106,
+        "start_column": 294,
+        "end_line": 106,
+        "end_column": 715
+      },
+      "passage_ids": [
+        "p106"
+      ],
+      "context_ids": [],
+      "elements": []
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 106,
+    "end_line": 106,
+    "source_span": {
+      "start_line": 106,
+      "start_column": 294,
+      "end_line": 106,
+      "end_column": 715
+    },
+    "notes": [
+      "The appellate judgment adopts the first-instance Article 338 reasoning; its element discussions are not reproduced in this XML."
+    ]
+  }
+}

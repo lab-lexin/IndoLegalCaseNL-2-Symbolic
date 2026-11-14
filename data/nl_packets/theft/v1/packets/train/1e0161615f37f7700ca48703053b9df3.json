@@ -1,0 +1,373 @@
+{
+  "packet_id": "1e0161615f37f7700ca48703053b9df3",
+  "case_id": "1e0161615f37f7700ca48703053b9df3",
+  "case_label": "1e0161615f37f7700ca48703053b9df3.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/1e0161615f37f7700ca48703053b9df3.xml",
+    "sha256": "dad7872ffe9ad3cb68098c4a281f63c39a9d38dc225fd7b0e93d5d86029088b2",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 181,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p181"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barang siapa adalah orang perorangan selaku subyek hukum yaitu setiap orang yang harus bertanggung jawab atas perbuatan yang didakwakan setidak tidaknya mengenai siapa orang yang didakwa selaku tindak pidana dan mampu bertanggung jawab atas perbuatannya dan bahwa pada setiap subyek hukum melekat erat kemampuan bertanggung jawab atas keadaan yang dapat mengakibatkan orang telah melakukan sesuatu yang secara tegas dan diancam dengan undang undang memperhatikan pengertian diatas dengan fakta yang terungkap dalam persidangan berdasarkan keterangan saksi saksi dan terdakwa yang dimaksud dengan barang siapa adalah terdakwa tejo lelono sigit purnomo dan terhadap perbuatan yang telah dilakukannya tidak diketemukan adanya alasan pemaaf maupun alasan pembenar telah dapat dibuktikan secara sah dan meyakinkan",
+      "line": 182,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 838,
+      "id": "p182_1"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 182,
+      "section": "fakta_hukum",
+      "column_start": 839,
+      "column_end": 1073,
+      "id": "p182_2"
+    },
+    {
+      "text": "menimbang bahwa yang diambil adalah harus sesuatu barang dan barang itu harus seluruhnya atau sebagian adalah milik orang lain dan pengambilan itu harus dilakukan dengan maksud untuk memiliki barang itu dengan melawan hak mengambil mengambil untuk dikuasainya maksudnya waktu pencuri mengambil barang itu barang itu belum ada dalam kekuasaannya",
+      "line": 183,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 344,
+      "id": "p183"
+    },
+    {
+      "text": "pengambilan itu sudah dapat dikatakan selesai apabila barang tersebut sudah pindah tempat",
+      "line": 184,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 89,
+      "id": "p184"
+    },
+    {
+      "text": "sesuatu barang segala sesuatu yang berwujud barang itu seluruhnya atau sebagian adalah milik orang lain dan pengambilan itu dengan maksud sengaja untuk dimiliki",
+      "line": 185,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 160,
+      "id": "p185"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta di persidangan yaitu keterangan saksi saksi keterangan terdakwa maupun petunjuk dihubungkan dengan adanya alat bukti yang satu dengan lainnya saling bersesuaian dan berdasarkan fakta hukum diatas maka",
+      "line": 186,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 240,
+      "id": "p186"
+    },
+    {
+      "text": "bahwa terdakwa bersama dengan saksi candra edi lesmana cak mustofa imam dan 2 dua orang yang terdakwa tidak kenal tanpa seijin dan sepengetahuan pemilik toko hand phone d cell pemilik toko hand phone aries cell pemilik toko hand phone total phone 2 pemilik toko hand phone arroz cell pemilik toko hand phone andromeda cell dan micro cell pemilik toko hand phone sinergi cell pemilik toko hand phone mw cell telah mengambil barang berupa",
+      "line": 187,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 436,
+      "id": "p187"
+    },
+    {
+      "text": "nama toko no jumlah kerugian rp",
+      "line": 188,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 31,
+      "id": "p188"
+    },
+    {
+      "text": "hand phone baru unit hand phone laptop bekas unit jumlah barang yang hilang unit",
+      "line": 189,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 80,
+      "id": "p189"
+    },
+    {
+      "text": "1 71 39 110 266 200 000",
+      "line": 190,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p190"
+    },
+    {
+      "text": "_unk_ s n toko hand phone cell laptop asus han 1 1 3 899 000 2 toko hand phone aries cell 2 22 24 33 850 000 3 toko hand phone total phone 2 18 18 28 100 000 4 toko hand phone error cell 1 2 3 5 850 000 5 toko hand phone cell 42 42 49 623 000 6 toko hand phone rol 74 25 99 196 377 000 7 toko hand phone pergi cell 163 163 247 929 000 8 toko hand phone mwc ell 20 20 24 100 000",
+      "line": 191,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 377,
+      "id": "p191"
+    },
+    {
+      "text": "total 353 127 480 855 928 000 dengan cara merusak kunci pintu masuk dengan menggunakan gunting besar dan kemudian menggunting gembok masing masing toko dan kemudian mengambil berbagai macam hand phone yang ada di etalase dan memasukkannya kedalam karung setelah berhasil mengambil berbagai macam hand phone tersebut terdakwa beserta yang lainnya membawa dan memasukkan kedalam belakang mobil kemudian terdakwa dan yang lainnya naik kbm pulang menuju jakarta",
+      "line": 192,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 457,
+      "id": "p192"
+    },
+    {
+      "text": "menimbang bahwa dari uraian tersebut diatas maka unsur kedua mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi dan telah dapat dibuktikan secara syah dan meyakinkan",
+      "line": 193,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 256,
+      "id": "p193_1"
+    },
+    {
+      "text": "ad 3 unsur pencurian yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 193,
+      "section": "fakta_hukum",
+      "column_start": 257,
+      "column_end": 335,
+      "id": "p193_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan berdasarkan keterangan saksi saksi keterangan terdakwa maupun petunjuk dihubungkan dengan adanya alat bukti yang satu dengan lainnya saling bersesuaian dan berdasarkan fakta hukum diatas bahwa sekitar jam 14 00 wib tiba di rumah saksi candra edi lesmana yaitu cak mustofa datang dengan naik kbm avanza warna silver no polisi tidak ingat oleh terdakwa dan didalam mobil tersebut sudah ada 4 empat orang diantaranya cak mustofa imam dalam pencarian dalam penyelidikan dan 2 dua orang yang terdakwa tidak kenal dalam pencarian dalam penyelidikan dan sudah ada gunting besar obeng dan linggis didalam mobil tersebut",
+      "line": 194,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 680,
+      "id": "p194"
+    },
+    {
+      "text": "bahwa setelah kumpul sebanyak 6 enam orang termasuk terdakwa dan saksi candra edi lesmana berangkat menuju solo sesuai arahan imam dan cak mustofa dan terdakwa menyopiri secara bergantian dengan saksi candra edi lesmana pada saat sampai di semarang sempat putar putar dan akhirnya melanjutkan perjalanan sampai solo sesampainya di solo para terdakwa sempat putar putar dan bertemu plaza matahari singosaren dan sempat putar putar 2 dua kali dan yang duduk dibelakang kursi belakang mobil 2 dua orang yang terdakwa tidak kenal mengatakan disini saja dikerjai sekitar jam 23 00 wib semua turun dari mobil untuk beristirahat di pom bensin yang terdakwa tidak ketahui namanya kemudian sekitar jam 02 30 wib terdakwa saksi candra edi lesmana cak mustofa imam dan 2 dua orang yang terdakwa tidak kenal menuju ke plaza matahari singosaren dan berhenti dipintu belakang plaza matahari singosaren setelah itu saksi candra edi lesmana parkir dan tetap berada didalam mobil yang masih dalam keadaan menyala cak mustofa melihat keadaan sekitar didepan kios dan 1 satu orang yang terdakwa tidak kenal menunggu dipintu sambil mengawasi dari luar setelah keadaan sekitar aman cak mustofa langsung merusak gembok dengan menggunakan gunting setelah berhasil masuk kedalam toko imam mengambil hand phone dari etalase dan dimasukkan kedalam karung 1 satu orang yang terdakwa tidak kenal mengambil hand phone dari etalase dan dimasukkan kedalam karung dan terdakwa membantu memasukkan hand phone kedalam karung dengan demikian unsur ketiga pencurian yang dilakukan oleh dua orang atau lebih dengan bersekutu telah terpenuhi dan telah dapat dibuktikan secara sah dan meyakinkan",
+      "line": 195,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 1656,
+      "id": "p195"
+    },
+    {
+      "text": "ad 4 unsur pencurian yang untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 196,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 236,
+      "id": "p196"
+    },
+    {
+      "text": "menimbang bahwa dengan melawan hukum adalah dengan melawan hak menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan berdasarkan keterangan saksi saksi keterangan terdakwa maupun petunjuk dihubungkan dengan adanya alat bukti yang satu dengan lainnya saling bersesuaian maka diperoleh fakta sebagai berikut",
+      "line": 197,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 320,
+      "id": "p197"
+    },
+    {
+      "text": "bahwa terdakwa dan saksi candra edi lesmana berangkat menuju solo sesuai arahan imam dan cak mustofa dan terdakwa menyopiri secara bergantian dengan saksi candra edi lesmana pada saat sampai di semarang sempat putar putar dan akhirnya melanjutkan perjalanan sampai solo sesampainya di solo para terdakwa sempat putar putar dan bertemu plaza matahari singosaren dan sempat putar putar 2 dua kali dan yang duduk dibelakang kursi belakang mobil 2 dua orang yang terdakwa tidak kenal mengatakan disini saja dikerjai sekitar jam 23 00 wib semua turun dari mobil untuk beristirahat di pom bensin yang terdakwa tidak ketahui namanya kemudian sekitar jam 02 30 wib terdakwa saksi candra edi lesmana cak mustofa imam dan 2 dua orang yang terdakwa tidak kenal menuju ke plaza matahari singosaren dan berhenti dipintu belakang plaza matahari singosaren setelah itu saksi candra edi lesmana parkir dan tetap berada didalam mobil yang masih dalam keadaan menyala cak mustofa melihat keadaan sekitar didepan kios dan 1 satu orang yang terdakwa tidak kenal menunggu dipintu sambil mengawasi dari luar setelah keadaan sekitar aman cak mustofa langsung merusak gembok dengan menggunakan gunting setelah berhasil masuk kedalam toko imam mengambil hand phone dari etalase dan dimasukkan kedalam karung 1 satu orang yang terdakwa tidak kenal mengambil hand phone dari etalase dan dimasukkan kedalam karung dan terdakwa membantu memasukkan hand phone kedalam karung",
+      "line": 198,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 1444,
+      "id": "p198"
+    },
+    {
+      "text": "menimbang bahwa dari uraian tersebut menerangkan tindakan terdakwa mengambil hand phone dari etalase yang bukan milknya tersebutdilakukan atau dengan maksud akan memiliki barang itu dengan melawan hukum",
+      "line": 199,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 202,
+      "id": "p199"
+    },
+    {
+      "text": "menimbang bahwa dari uraian terseburt maka unsur ke 4 pencurian yang untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu telah terpenuhi dan telah dapat dibuktikan secara sah dan meyakinkan",
+      "line": 200,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 348,
+      "id": "p200"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa dari adanya fakta fakta hukum sebagaimana telah diuraikan tersebut diatas apakah perbuatan terdakwa memenuhi unsur unsur delik dari pasal yang didakwakan kepada para terdakwa tersebut terbukti atau tidak pidana penjara dalam pasal 363 ayat 1 ke 4 dan ke 5 kuhp yang unsur unsurnya sebagai berikut",
+      "line": 175,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 312,
+      "id": "c175"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 176,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c176"
+    },
+    {
+      "text": "2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 177,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 225,
+      "id": "c177"
+    },
+    {
+      "text": "3 pencurian yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 178,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 69,
+      "id": "c178"
+    },
+    {
+      "text": "4 pencurian yang untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 179,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 227,
+      "id": "c179"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 180,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c180"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-4 dan ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 175,
+        "start_column": 0,
+        "end_line": 200,
+        "end_column": 348
+      },
+      "passage_ids": [
+        "p181",
+        "p182_1",
+        "p182_2",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193_1",
+        "p193_2",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200"
+      ],
+      "context_ids": [
+        "c175",
+        "c176",
+        "c177",
+        "c178",
+        "c179",
+        "c180"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 181,
+            "start_column": 0,
+            "end_line": 182,
+            "end_column": 839
+          },
+          "passage_ids": [
+            "p181",
+            "p182_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum yang dilakukan oleh orang yang ada di situ tidak diketahui atau tidak dikehendaki oleh yang berhak",
+          "source_span": {
+            "start_line": 182,
+            "start_column": 839,
+            "end_line": 193,
+            "end_column": 257
+          },
+          "passage_ids": [
+            "p182_2",
+            "p183",
+            "p184",
+            "p185",
+            "p186",
+            "p187",
+            "p188",
+            "p189",
+            "p190",
+            "p191",
+            "p192",
+            "p193_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur pencurian yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 193,
+            "start_column": 257,
+            "end_line": 195,
+            "end_column": 1656
+          },
+          "passage_ids": [
+            "p193_2",
+            "p194",
+            "p195"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur pencurian yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak, memotong atau memanjat atau dengan memakai anak kunci palsu, perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 196,
+            "start_column": 0,
+            "end_line": 200,
+            "end_column": 348
+          },
+          "passage_ids": [
+            "p196",
+            "p197",
+            "p198",
+            "p199",
+            "p200"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 175,
+    "end_line": 200,
+    "source_span": {
+      "start_line": 175,
+      "start_column": 0,
+      "end_line": 200,
+      "end_column": 348
+    },
+    "notes": [
+      "Ad 2 and Ad 3 headings are inline after the preceding element discussion; their source columns were selected at 839 and 257.",
+      "The judgment attributes the full charged provision to the examined analysis; the opening inventory and reasoning discuss four elements."
+    ]
+  }
+}

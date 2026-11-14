@@ -1,0 +1,649 @@
+{
+  "packet_id": "0bc2ad597f9aa2bd8758f1fac16c479b",
+  "case_id": "0bc2ad597f9aa2bd8758f1fac16c479b",
+  "case_label": "0bc2ad597f9aa2bd8758f1fac16c479b.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/0bc2ad597f9aa2bd8758f1fac16c479b.xml",
+    "sha256": "0adec6420a5ece08d108e9ad334c73c4c7ad186bfee9a6ceef77ba1f7c535e76",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur pencurian",
+      "line": 184,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "p184"
+    },
+    {
+      "text": "menimbang bahwa pasal 365 kitab undang undang hukum pidana tidak menyebutkan apa yang dimaksud dengan pencurian maka dengan menggunakan interpretasi sistematik majelis hakim berpendapat bahwa yang dimaksud dengan pencurian dalam pasal 365 kitab undang undang hukum pidana adalah suatu tindakan terlarang seperti dimaksud dalam pasal 362 kitab undang undang hukum pidana",
+      "line": 185,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 369,
+      "id": "p185"
+    },
+    {
+      "text": "menimbang bahwa oleh karena itu untuk membuktikan unsur delik pencurian ini maka harus dibuktikan unsur unsur delik yang terdapat dalam pasal 362 kitab undang undang hukum pidana dan untuk dapat diterapkannya unsur unsur delik pasal 362 kitab undang undang hukum pidana tersebut maka hakim akan menguraikan unsur unsur delik yang terdapat dalam pasal 362 kitab undang undang hukum pidana yaitu",
+      "line": 186,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 393,
+      "id": "p186"
+    },
+    {
+      "text": "1 1 barangsiapa",
+      "line": 187,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 15,
+      "id": "p187"
+    },
+    {
+      "text": "1 2 mengambil barang sesuatu seluruh atau sebagian kepunyaan orang lain",
+      "line": 188,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 71,
+      "id": "p188"
+    },
+    {
+      "text": "1 3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 189,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 53,
+      "id": "p189"
+    },
+    {
+      "text": "bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 190,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "p190"
+    },
+    {
+      "text": "ad 1 1 unsur barang siapa",
+      "line": 191,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 25,
+      "id": "p191"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan kata barang siapa dalam ketentuan pasal ini adalah ditujukan kepada orang perseorangan dan atau korporasi sebagai subjek hukum yaitu subyek hukum yang menjadi arah atau tujuan dari surat dakwaan atau subyek hukum yang didakwa telah melakukan suatu tindak pidana yang dalam hal ini bisa siapa saja termasuk terdakwa sebagai pendukung pembawa hak dan kewajiban yang mampu mempertanggung jawabkan perbuatan yang dilakukannya",
+      "line": 192,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 458,
+      "id": "p192"
+    },
+    {
+      "text": "menimbang bahwa penuntut umum telah menghadapkan satu orang terdakwa kedepan persidangan yaitu muis bin sujai yang didakwa telah melakukan tindak pidana dalam perkara ini dan dari hasil pemeriksaan dipersidangan ternyata identitas dari orang yang diajukan sebagai terdakwa dalam persidangan yaitu muis bin sujai identitasnya cocok dan sesuai dengan identitas yang disebutkan dalam surat dakwaan penuntut umum kemudian sepanjang pengamatan majelis hakim ternyata terdakwa sehat jasmani maupun rohani serta mampu mengemukakan segala kepentingannya di persidangan selain itu majelis hakim tidak menemukan pada diri terdakwa hal hal yang menjadi dasar penghapusan peniadaan pidana strafuitsluitingsgrondens baik berupa alasan pembenar dari tindakan rechtsvaardigingsgrond maupun alasan pemaaf dari kesalahan schulduitsluitingsgrond sehingga terdakwa dipandang cakap dan mampu untuk bertindak dihadapan hukum dengan demikian maka telah terbukti bahwa orang yang dimaksud dalam surat dakwaan dalam perkara ini adalah benar terdakwa yang saat ini dihadapkan dipersidangan",
+      "line": 193,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1064,
+      "id": "p193"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut majelis hakim berpendapat unsur barang siapa telah terpenuhi dalam diri terdakwa",
+      "line": 194,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "p194"
+    },
+    {
+      "text": "sedangkan untuk perbuatan materil yang didakwakan akan dipertimbangkan dalam pertimbangan unsur selanjutnya",
+      "line": 195,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 107,
+      "id": "p195"
+    },
+    {
+      "text": "mengambil barang sesuatu seluruh atau sebagian 1 2 unsur ad",
+      "line": 196,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "p196"
+    },
+    {
+      "text": "kepunyaan orang lain",
+      "line": 197,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "p197"
+    },
+    {
+      "text": "menimbang bahwa menurut s r sianturi pengertian mengambil adalah memindahkan sesuatu dari satu tempat ke tempat yang lain sedangkan yang dimaksud dengan barang adalah benda baik itu benda berwujud maupun benda tidak berwujud yang mempunyai nilai ekonomis",
+      "line": 198,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 254,
+      "id": "p198"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap di persidangan diketahui bahwa kejadian tindak pidana pencurian dilakukan oleh terdakwa muis bin sujai dan heri dpo terhadap 1 satu unit sepeda motor mio soul gt warna putih dengan nopol l 5190 tz dan 1 satu buah handphone merk xiaomi tipe 4 milik saksi lailatul mukarromah",
+      "line": 199,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 328,
+      "id": "p199"
+    },
+    {
+      "text": "menimbang bahwa awalnya pada hari senin tanggal 07 januari 2019 sekitar pukul 12 30 wib ketika saksi lailatul mukarromah dan saksi lailatul zahro berangkat dari rumah menuju desa morombuh kecamatan kwanyar kabupaten bangkalan tiba tiba terdakwa muis bin sujai dan heri dpo melintas ke arah utara sembari melihat ke arah saksi lailatul mukarromah dan saksi lailatul zahro kemudian terdakwa muis bin sujai dan heri dpo kembali ke arah selatan dan kemudian kembali lagi ke arah utara untuk menghampiri saksi lailatul mukarromah dan saksi lailatul zahro",
+      "line": 200,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 549,
+      "id": "p200"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya setelah menghampiri saksi lailatul mukarromah dan saksi lailatul zahro terdakwa muis bin sujai yang pada saat itu dibonceng oleh heri dpo turun menghampiri saksi lailatul mukarromah dan saksi lailatul zahro sedangkan heri dpo yang menyetir sepeda motor tetap berada di atas sepeda motornya sembari mengeluarkan 1 satu buah senjata tajam atas perbuatan yang dilakukan oleh kedua pelaku tersebut saksi lailatul mukarromah dan saksi lailatul zahro pergi meninggalkan sepeda motornya beserta 1 satu buah handphone merk xiaomi tipe 4 yang terletak di kantong bawah sepeda motor sebelah kiri dan kemudian melarikan diri kearah selatan karena merasa takut dan sepeda motor beserta handphone yang terletak di sepeda motor tersebut dibawa oleh kedua pelaku tersebut ke arah utara",
+      "line": 201,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 798,
+      "id": "p201"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi dan terdakwa di persidangan sepeda motor mio soul gt warna putih dengan nomor polisi l 5190 tz dan 1 satu buah handphone merk xiaomi tipe 4 yang ditinggalkan oleh saksi lailatul mukarromah dan saksi lailatul zahro dikendarai dan dibawa pergi oleh terdakwa muis bin sujai",
+      "line": 202,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 320,
+      "id": "p202"
+    },
+    {
+      "text": "menimbang berdasarkan uraian di atas telah terjadi perpindahan barang berupa 1 satu buah sepeda motor dan 1 satu buah handphone dari penguasaan saksi lailatul mukarromah dan saksi lailatul zahro kepada terdakwa sejak sepeda motor tersebut ditinggalkan oleh saksi lailatul mukarromah dan saksi lailatul zahro dan berhasil diambil oleh terdakwa kunci sepeda motor yang masih menempel pada setir sepeda motor tersebut yang pada akhirnya membuat terdakwa dengan mudah dapat membawa pergi sepeda motor milik saksi lailatul mukarromah yang kemudian sepeda motor tersebut dijual ke daerah sampang dengan demikian perbuatan mengambil telah terpenuhi",
+      "line": 203,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 641,
+      "id": "p203"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi nur hasanah dan saksi lailatul mukarromah di persidangan akibat pencurian yang dilakukan oleh terdakwa saksi nur hasanah yang merupakan pemilik dari sepeda motor tersebut telah mengalami kerugian sebesar rp 7 000 000 00 tujuh juta rupiah dan sudah merupakan pengetahuan umum notoir feit bahwa sepeda motor dan handphone merupakan barang yang bernilai ekonomis dengan demikian majelis hakim berkeyakinan bahwa sepeda motor milik saksi nur hasanah tersebut telah memenuhi kriteria barang sebagaimana yang dimaksud dalam unsur ini",
+      "line": 204,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 572,
+      "id": "p204"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi dan keterangan terdakwa serta barang bukti yang diajukan di persidangan sepeda motor yang diambil oleh terdakwa adalah milik saksi nur hasanah sedangkan handphone merk xiaomi tipe 4 adalah milik saksi lailatul mukarromah dengan demikian sub unsur seluruh atau sebagian kepunyaan orang lain telah terpenuhi",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 355,
+      "id": "p205"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan serta uraian pertimbangan sebagaimana tersebut di atas maka sub unsur mengambil barang sesuatu seluruh atau sebagian kepunyaan orang lain telah terpenuhi",
+      "line": 206,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 217,
+      "id": "p206"
+    },
+    {
+      "text": "ad unsur dengan maksud untuk dimiliki secara melawan hukum 1 3",
+      "line": 207,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 62,
+      "id": "p207"
+    },
+    {
+      "text": "menimbang bahwa kata dengan maksud adalah merupakan terjemahan dari met het oogmerk yang berarti bahwa opzet atau kesengajaan dalam pasal ini haruslah ditafsirkan sebagai opzet als oogmerk sehingga maksud dari si pelaku itu tidaklah boleh ditafsirkan lain kecuali dengan maksud untuk menguntungkan diri sendiri atau orang lain secara melawan hukum",
+      "line": 208,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 347,
+      "id": "p208"
+    },
+    {
+      "text": "sedangkan istilah melawan hukum dapat diartikan sebagai suatu perbuatan yang bertentangan dengan kewajiban hukum pelaku melanggar hak subyektif orang lain atau bertentangan dengan aturan aturan hukum pada umumnya",
+      "line": 209,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 212,
+      "id": "p209"
+    },
+    {
+      "text": "menimbang bahwa dimiliki berarti membawa sesuatu barang di bawah kekuasaannya yang nyata sebagaimana dilakukan pemiliknya atas barang tersebut sehingga barang tersebut lepas dari pemilliknya secara bertentangan dengan kemauan orang yang berhak",
+      "line": 210,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 243,
+      "id": "p210"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap di persidangan terdakwa memperoleh sepeda motor mio soul gt warna putih dengan nomor polisi l 5190 tz dan handphone merk xiaomi tipe 4 dengan diawali perbuatan terdakwa muis bin sujai dan heri dpo yang datang menghampiri dan menunjukan senjata tajam kepada saksi lailatul mukarromah dan saksi lailatul zahro yang pada waktu itu sedang berhenti dibawah pohon",
+      "line": 211,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 412,
+      "id": "p211"
+    },
+    {
+      "text": "menimbang bahwa oleh karena saksi lailatul mukarromah dan saksi lailatul zahro merasa takut atas perbuatan yang dilakukan oleh terdakwa muis bin sujai dan heri dpo tersebut maka saksi lailatul mukarromah dan saksi lailatul zahro pergi melarikan diri dan meninggalkan sepeda motornya dengan keadaan kunci sepeda motor masih melekat di setir sepeda motor",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 352,
+      "id": "p212"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya setelah saksi lailatul mukarromah dan saksi lailatul zahro pergi meninggalkan sepeda motornya terdakwa langsung mengambil sepeda motor tersebut dan pergi bersama rekannya heri dpo kemudian sepeda motor tersebut dijual ke daerah sampang dengan harga rp 2 000 000 00 dua juta rupiah perbuatan terdakwa membawa pergi motor tersebut di bawah kekuasaannya dan kemudian menjual sepeda motor tersebut merupakan perbuatan yang hanya boleh dilakukan oleh pemilik barang orang yang berhak atas barang tersebut sedangkan terdakwa bukanlah orang yang berhak atas motor tersebut dan perbuatan terdakwa bertentangan dengan kemauan orang yang berhak yaitu saksi nur hasanah",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 686,
+      "id": "p213"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan terdakwa di persidangan sepeda motor yang telah diambil dari saksi lailatul mukarromah dan saksi lailatul zahro kemudian dijual oleh terdakwa dan uang hasil penjualan sepeda motor tersebut digunakan terdakwa untuk kepentingan sehari hari dengan demikian menurut majelis hakim perbuatan menguntungkan diri sendiri secara melawan hukum telah terpenuhi dalam perbuatan terdakwa",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 413,
+      "id": "p214"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi lailatul mukarromah dan saksi lailatul zahro dan keterangan terdakwa motor yang telah diambil terdakwa merupakan milik nur hasanah dan terdakwa tidak memiliki izin dari nur hasanah untuk mengambil motor tersebut ataupun menjual motor tersebut",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 287,
+      "id": "p215"
+    },
+    {
+      "text": "maka dengan demikian perbuatan terdakwa telah bertentangan dengan kewajiban terdakwa untuk menghormati hak milik orang lain dan juga bertentangan dengan aturan hukum dalam kitab undang undang hukum pidana yang melarang mengambil barang milik orang lain",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 252,
+      "id": "p216"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan serta uraian pertimbangan sebagaimana tersebut di atas maka sub unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 217,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "p217"
+    },
+    {
+      "text": "menimbang bahwa oleh karena unsur delik barangsiapa mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dan dengan maksud untuk dimiliki secara melawan hukum yang ketiganya merupakan unsur delik yang membentuk kriteria pencurian telah terpenuhi maka dengan demikian unsur delik pencurian telah terpenuhi dalam perbuatan terdakwa",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 352,
+      "id": "p218"
+    },
+    {
+      "text": "unsur didahului disertai atau diikuti dengan kekerasan atau ad 2",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 64,
+      "id": "p219"
+    },
+    {
+      "text": "ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri yang dilakukan di jalan umum dan perbuatan tersebut dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 340,
+      "id": "p220"
+    },
+    {
+      "text": "menimbang bahwa kitab undang undang hukum pidana tidak memberikan pengertian yang otentik tentang apa yang dimaksud dengan kekerasan hanya dalam pasal 89 kitab undang undang hukum pidana disebutkan bahwa yang disamakan dengan melakukan kekerasan itu adalah membuat orang menjadi pingsan atau tidak berdaya lagi lemah pada penjelasan pasal 89 kitab undang undang hukum pidana dijelaskan bahwa melakukan kekerasan artinya mempergunakan tenaga atau kekuatan jasmani tidak kecil secara tidak sah kekerasan atau ancaman kekerasan haruslah dilakukan terhadap orang dan bukan terhadap barang yang dilakukan sebelum pada saat atau setelah pencurian tersebut dan dilakukan dengan maksud untuk memudahkan pencurian tersebut jika tertangkap tangan supaya ada kesempatan bagi dirinya atau kawannya yang turut melakukan akan melarikan diri atau supaya barang yang dicuri itu tetap berada di tangannya r soesilo 1984",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 902,
+      "id": "p221"
+    },
+    {
+      "text": "84",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 2,
+      "id": "p222"
+    },
+    {
+      "text": "menimbang berdasarkan keterangan para saksi dan terdakwa di persidangan awalnya pada hari senin tanggal 07 januari 2019 sekitar pukul 12 30 wib ketika saksi lailatul mukarromah dan saksi lailatul zahro berangkat dari rumah menuju desa morombuh kecamatan kwanyar kabupaten bangkalan terdakwa muis bin sujai dan heri dpo melintas ke arah utara untuk menghampiri saksi lailatul mukarromah dan saksi lailatul zahro dan setelah menghampiri saksi lailatul mukarromah dan saksi lailatul zahro terdakwa muis bin sujai yang pada saat itu dibonceng oleh heri dpo turun menghampiri saksi lailatul mukarromah dan saksi lailatul zahro sedangkan heri dpo yang menyetir sepeda motor tetap berada di atas sepeda motornya sembari mengeluarkan 1 satu buah senjata tajam atas perbuatan yang dilakukan oleh kedua pelaku tersebut saksi lailatul mukarromah dan saksi lailatul zahro pergi meninggalkan sepeda motornya beserta 1 satu buah handphone merk xiaomi tipe 4 yang terletak di kantong bawah sepeda motor sebelah kiri dan kemudian melarikan diri kearah selatan karena merasa takut dan sepeda motor beserta handphone yang terletak di sepeda motor tersebut dibawa oleh kedua pelaku tersebut ke arah utara",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1185,
+      "id": "p223"
+    },
+    {
+      "text": "menimbang bahwa menurut majelis hakim perbuatan terdakwa dan heri dpo yang datang menghampiri saksi lailatul mukarromah dan saksi lailatul zahro dan menunjukan senjata tajam membuat saksi lailatul mukarromah dan saksi lailatul zahro takut dan khawatir dengan keselamatan diri dan perbuatan tersebut merupakan bentuk dari ancaman kekerasan karena dilakukan dengan menggunakan senjata tajam dan perbuatannya dilakukan sebelum pencurian dengan maksud untuk mempermudah pencurian tersebut dan mengakibatkan korban menjadi lemah sehingga barang milik korban dapat diambil oleh terdakwa",
+      "line": 224,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 580,
+      "id": "p224"
+    },
+    {
+      "text": "menimbang bahwa dikarenakan unsur ini bersifat alternatif maka majelis hakim berkeyakinan bahwa sub unsur yang terpenuhi dalam perkara ini adalah didahului dengan ancaman kekerasan terhadap orang dengan maksud untuk mempermudah pencurian telah terpenuhi",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 253,
+      "id": "p225"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan jalan umum sebagai salah satu sub unsur yang terdapat dalam pasal 365 ayat 2 ke 1 kuhp menurut r soesilo adalah semua jalan baik mlik pemerintah maupun partikelir asal dipergunakan untuk umum dan siapa saja boleh berjalan di situ",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 266,
+      "id": "p226"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap di persidangan perbuatan yang dilakukan oleh terdakwa dan heri dpo terjadi di jl raya desa morombuh kecamatan kwanyar kabupaten bangkalan yang mana pada waktu itu ketika saksi lailatul mukarromah dan saksi lailatul zahro berangkat dari rumah menuju desa morombuh kecamatan kwanyar kabupaten bangkalan tiba tiba terdakwa muis bin sujai dan heri dpo melintas ke arah utara sembari melihat ke arah saksi lailatul mukarromah dan saksi lailatul zahro kemudian terdakwa muis bin sujai dan heri dpo kembali ke arah selatan dan kemudian kembali lagi ke arah utara untuk menghampiri saksi lailatul mukarromah dan saksi lailatul zahro",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 679,
+      "id": "p227"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya setelah menghampiri saksi lailatul mukarromah dan saksi lailatul zahro terdakwa muis bin sujai yang pada saat itu dibonceng oleh heri dpo turun menghampiri saksi lailatul mukarromah dan saksi lailatul zahro sedangkan heri dpo yang menyetir sepeda motor tetap berada di atas sepeda motornya dipinggir jalan sembari mengeluarkan 1 satu buah senjata tajam atas perbuatan yang dilakukan oleh kedua pelaku tersebut saksi lailatul mukarromah dan saksi lailatul zahro pergi meninggalkan sepeda motornya beserta 1 satu buah handphone merk xiaomi tipe 4 yang terletak di kantong bawah sepeda motor sebelah kiri dan kemudian melarikan diri kearah selatan karena merasa takut dan sepeda motor beserta handphoneyang terletak di sepeda motor tersebut dibawa oleh kedua pelaku tersebut ke arah utara",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 813,
+      "id": "p228"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian pertimbangan dan fakta fakta diatas majelis hakim berpendapat bahwa pencurian yang dilakukan oleh terdakwa dan heri dpo di jl raya desa morombuh kecamatan kwanyar kabupaten bangkalan tersebut telah memenuhi makna jalan umum",
+      "line": 229,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 258,
+      "id": "p229"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan dilakukan oleh 2 dua orang atau lebih dengan bersekutu sebagai salah satu sub unsur yang terdapat dalam pasal 365 ayat 2 ke 2 kuhp menurut hoge raad dalam arrest nya masing masing tanggal 9 februari 1914 nj 1914 dan tanggal 9 juni 1925 nj 1925 menyatakan untuk adanya suatu medeplegen turut melakukan disyaratkan bahwa setiap pelaku harus mempunyai maksud yang diperlukan dan pengetahuan yang disyaratkan yaitu",
+      "line": 230,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 447,
+      "id": "p230"
+    },
+    {
+      "text": "1 bahwa para pelaku tindak pidana menyadari mereka telah bekerjasama pada waktu melakukan tindak pidana",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 103,
+      "id": "p231"
+    },
+    {
+      "text": "2 bahwa para pelaku tindak pidana telah menghendaki untuk bekerjasama secara fisik dalam melakukan tindak pidana",
+      "line": 232,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 112,
+      "id": "p232"
+    },
+    {
+      "text": "3 bahwa masing masing peserta dalam tindak pidana tersebut di samping terbukti memenuhi unsur kesengajaan opzet juga terbukti memenuhi semua unsur tindak pidana yang bersangkutan",
+      "line": 233,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 178,
+      "id": "p233"
+    },
+    {
+      "text": "menimbang bahwa untuk membuktikan telah terjadinya tindak pidana yang dilakukan oleh 2 dua orang atau lebih secara bersama sama sudahlah cukup jika terbukti bahwa tindak pidana tersebut telah mereka lakukan dan bahwa keduanya telah secara langsung turut ambil bagian dalam melakukan tindak pidana yang bersangkutan",
+      "line": 234,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 314,
+      "id": "p234"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum di persidangan terdakwa muis bin sujai dan heri dpo melintas ke arah utara sembari melihat ke arah saksi lailatul mukarromah dan saksi lailatul zahro kemudian terdakwa muis bin sujai dan heri dpo kembali ke arah selatan dan kemudian kembali lagi ke arah utara untuk menghampiri saksi lailatul mukarromah dan saksi lailatul zahro dan selanjutnya menghampiri saksi lailatul mukarromah dan saksi lailatul zahro terdakwa muis bin sujai yang pada saat itu dibonceng oleh heri dpo turun menghampiri saksi lailatul mukarromah dan saksi lailatul zahro sedangkan heri dpo yang menyetir sepeda motor tetap berada di atas sepeda motornya sembari mengeluarkan 1 satu buah senjata tajam",
+      "line": 235,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 719,
+      "id": "p235"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian pertimbangan dan fakta hukum tersebut maka perbuatan terdakwa yang mengambil sepeda motor saksi lailatul mukarromah dan saksi lailatul zahro sedangkan heri dpo yang tetap berada diatas sepeda motornya dipinggir jalan majelis hakim berpendapat bahwa terdakwa dan heri dpo telah menyadari untuk bekerjasama dan menghendaki bekerjasama secara fisik dalam mengambil sepeda motor dari penguasaan saksi lailatul mukarromah dan saksi lailatul zahro dengan tujuan untuk dimiliki secara melawan hukum maka dengan demikian makna perbuatan yang dilakukan oleh dua orang atau lebih dengan bersekutu yang dilakukan terdakwa dan heri dpo telah terpenuhi",
+      "line": 236,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 674,
+      "id": "p236"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan serta uraian pertimbangan sebagaimana tersebut di atas maka unsur didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri yang dilakukan di jalan umum dan perbuatan tersebut dilakukan oleh dua orang atau lebih dengan bersekutu telah terpenuhi",
+      "line": 237,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 540,
+      "id": "p237"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 180,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c180"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan subsideritas maka majelis hakim terlebih dahulu mempertimbangkan dakwaan primer sebagaimana diatur dalam pasal 365 ayat 2 ke 1 2 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 181,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 249,
+      "id": "c181"
+    },
+    {
+      "text": "1 unsur pencurian",
+      "line": 182,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "c182"
+    },
+    {
+      "text": "2 unsur didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri yang dilakukan di jalan umum dan perbuatan tersebut dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 183,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 402,
+      "id": "c183"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat (2) ke-1 dan ke-2 KUHP"
+      ],
+      "charge": "dakwaan primer",
+      "source_span": {
+        "start_line": 181,
+        "start_column": 0,
+        "end_line": 237,
+        "end_column": 540
+      },
+      "passage_ids": [
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204",
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237"
+      ],
+      "context_ids": [
+        "c181",
+        "c182",
+        "c183"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Unsur pencurian (Ad 1)",
+          "source_span": {
+            "start_line": 184,
+            "start_column": 0,
+            "end_line": 218,
+            "end_column": 352
+          },
+          "passage_ids": [
+            "p184",
+            "p185",
+            "p186",
+            "p187",
+            "p188",
+            "p189",
+            "p190",
+            "p191",
+            "p192",
+            "p193",
+            "p194",
+            "p195",
+            "p196",
+            "p197",
+            "p198",
+            "p199",
+            "p200",
+            "p201",
+            "p202",
+            "p203",
+            "p204",
+            "p205",
+            "p206",
+            "p207",
+            "p208",
+            "p209",
+            "p210",
+            "p211",
+            "p212",
+            "p213",
+            "p214",
+            "p215",
+            "p216",
+            "p217",
+            "p218"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Unsur didahului, disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri, dilakukan di jalan umum oleh dua orang atau lebih dengan bersekutu (Ad 2)",
+          "source_span": {
+            "start_line": 219,
+            "start_column": 0,
+            "end_line": 237,
+            "end_column": 540
+          },
+          "passage_ids": [
+            "p219",
+            "p220",
+            "p221",
+            "p222",
+            "p223",
+            "p224",
+            "p225",
+            "p226",
+            "p227",
+            "p228",
+            "p229",
+            "p230",
+            "p231",
+            "p232",
+            "p233",
+            "p234",
+            "p235",
+            "p236",
+            "p237"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 180,
+    "end_line": 237,
+    "source_span": {
+      "start_line": 180,
+      "start_column": 0,
+      "end_line": 237,
+      "end_column": 540
+    },
+    "notes": [
+      "Dakwaan subsidiair disebut dalam dakwaan, tetapi hakim menyatakan tidak perlu dipertimbangkan setelah dakwaan primer terbukti."
+    ]
+  }
+}

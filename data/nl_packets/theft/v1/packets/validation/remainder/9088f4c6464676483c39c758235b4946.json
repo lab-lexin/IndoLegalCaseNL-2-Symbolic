@@ -1,0 +1,488 @@
+{
+  "packet_id": "9088f4c6464676483c39c758235b4946",
+  "case_id": "9088f4c6464676483c39c758235b4946",
+  "case_label": "9088f4c6464676483c39c758235b4946.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/9088f4c6464676483c39c758235b4946.xml",
+    "sha256": "709c99eac6fbd292ff2fa415142113746ebd3dc70c494db80b39c5298aa23bde",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "unsur 1 barang siapa",
+      "line": 257,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "p257"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barang siapa adalah menunjuk kepada manusia sebagai subyek hukum pendukung hak dan kewajiban yaitu setiap orang atau siapa saja yang melakukan perbuatan yang dapat dihukum dan perbuatan tersebut dapat dipertanggungjawabkan kepadanya",
+      "line": 258,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 262,
+      "id": "p258"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara ini jaksa penuntut umum telah menghadapkan kemuka persidangan seorang bernama muhamad arifin mukti al hiu al bro bin karlan sebagai terdakwa dan setelah diperiksa ternyata identitas dengan segala jati dirinya benar sama dan sesuai dengan identitas pada surat dakwaan jaksa penuntut umum selama persidangan terdakwa mampu memberikan jawaban dengan baik dan benar dan dapat menyadari segala perbuatannya",
+      "line": 259,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 431,
+      "id": "p259"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur barang siapa telah terpenuhi",
+      "line": 260,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 66,
+      "id": "p260"
+    },
+    {
+      "text": "unsur 2 mengambil suatu barang",
+      "line": 261,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 30,
+      "id": "p261"
+    },
+    {
+      "text": "menimbang bahwa unsur mengambil sesuatu barang menunjuk pada beralihnya tempat dan kedudukan suatu barang dari tempat semula ke tempat tertentu",
+      "line": 262,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 143,
+      "id": "p262"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan pada hari sabtu tanggal 26 oktober 2013 sekitar jam 06 15 wib saksi nur chotimah berangkat dari rumahnya ds karangsari kec kembaran kab banyumas menuju ke bukateja purbalingga dengan mengendarai sepeda motor honda vario warna putih dengan membawa tas cangklong warna merah berisi 1 satu stel baju warna merah motif garis putih 1 satu stel rok model sepan warna hitam polos 1 satu hp merk blackberry kepler type curve 9300 warna casing hitam plisir ungu dengan nomor imei",
+      "line": 263,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 539,
+      "id": "p263"
+    },
+    {
+      "text": "354909044356776 dan nomor pin",
+      "line": 264,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 29,
+      "id": "p264"
+    },
+    {
+      "text": "_unk_ sepasang anting asesoris model jepsi warna silver 1 satu buah gelang emas model merica dengan berat 5 gram berikut kwitansi nya 1 satu buah buku tabungan bri warna hijau an nur chotimah dan 1 satu dompet perempuan warna pink berisi uang tunai rp 700 000 1 satu buah ktp 1 satu buah kartu atm bri dan 1 satu lembar kwitansi perhiasan emas yang ditaruh di gantungan dasbor sepeda motor tersebut",
+      "line": 265,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 398,
+      "id": "p265"
+    },
+    {
+      "text": "menimbang bahwa saksi nur chotimah dalam perjalanan mengambil jalur dari rumah lewat padamara purbalingga dan pada saat melintas didepan sma negeri 1 padamara purbalingga tiba tiba terdakwa dari arah belakang dengan mengendarai sepeda motor yamaha jupiter mx warna biru kombinasi silver yang dikendarai oleh terdakwa akan mendahului dan memepet saksi nur chotimah",
+      "line": 266,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 363,
+      "id": "p266"
+    },
+    {
+      "text": "menimbang bahwa kemudian terdakwa mengambil tas cangklong milik saksi nur chotimah yang berada digantungan dasbor tersebut dengan menggunakan tangan kirinya dan terdakwa langsung pergi meninggalkan saksi nur chotimah",
+      "line": 267,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 216,
+      "id": "p267"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur mengambil suatu barang telah terpenuhi",
+      "line": 268,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 76,
+      "id": "p268"
+    },
+    {
+      "text": "unsur 3 yang sebagian atau seluruhnya milik orang lain",
+      "line": 269,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "p269"
+    },
+    {
+      "text": "menimbang bahwa unsur yang sebagian milik atau seluruhnya milik orang lain menunjuk pada kepemilikan barang yang diambil adalah bukan milik terdakwa",
+      "line": 270,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 148,
+      "id": "p270"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi saksi dan keterangan terdakwa sendiri barang barang berupa tas cangklong warna merah berisi 1 satu stel baju warna merah motif garis putih 1 satu stel rok model sepan warna hitam polos 1 satu hp merk blackberry kepler type curve 9300 warna casing hitam polisi ungu dengan nomor imei",
+      "line": 271,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 320,
+      "id": "p271"
+    },
+    {
+      "text": "354909044356776 dan nomor pin",
+      "line": 272,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 29,
+      "id": "p272"
+    },
+    {
+      "text": "_unk_ sepasang anting asesoris model jepsi warna silver 1 satu buah gelang emas model merica dengan berat 5 gram berikut kwitansinya 1 satu buah buku tabungan bri warna hijau an nur chotimah dan 1 satu dompet perempuan warna pink berisi uang tunai rp 700 000 1 satu buah ktp 1 satu buah kartu atm bri dan 1 satu lembar kwitansi perhiasan emas bukan milik terdakwa tetapi milik saksi nur chotimah",
+      "line": 273,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 395,
+      "id": "p273"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur yang sebagian atau seluruhnya milik orang lain telah terpenuhi",
+      "line": 274,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 100,
+      "id": "p274"
+    },
+    {
+      "text": "unsur 4 dengan maksud untuk dimiliki",
+      "line": 275,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 36,
+      "id": "p275"
+    },
+    {
+      "text": "menimbang bahwa unsur dengan maksud untuk dimiliki menunjuk pada perwujudan dan tujuan dari pada niat terdakwa yakni untuk dimiliki",
+      "line": 276,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "p276"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan bahwa tujuan terdakwa mengambil tas cangklong warna merah berisi 1 satu stel baju warna merah motif garis putih 1 satu stel rok model sepan warna hitam polos 1 satu hp merk blackberry kepler type curve 9300 warna casing hitam plisir ungu dengan nomor imei",
+      "line": 277,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 324,
+      "id": "p277"
+    },
+    {
+      "text": "354909044356776 dan nomor pin",
+      "line": 278,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 29,
+      "id": "p278"
+    },
+    {
+      "text": "_unk_ sepasang anting asesoris model jepsi warna silver 1 satu buah gelang emas model merica dengan berat 5 gram berikut kwitansinya 1 satu buah buku tabungan bri warna hijau an nur chotimah dan 1 satu dompet perempuan warna pink berisi uang tunai rp 700 000 1 satu buah ktp 1 satu buah kartu atm bri dan 1 satu lembar kwitansi perhiasan emas tersebut layaknya miliknya sendiri sebagian barang barangtersebut ada yang diberikan kepada saksi marlianti wiratna ada barang yang masih di kamar kostan terdakwa dan ada yang dijual",
+      "line": 279,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 525,
+      "id": "p279"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur dengan maksud untuk dimiliki telah terpenuhi",
+      "line": 280,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "p280"
+    },
+    {
+      "text": "unsur 5 dengan melawan hukum",
+      "line": 281,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 28,
+      "id": "p281"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi saksi dan keterangan terdakwa mengambil tas cangklong warna merah berisi 1 satu stel baju warna merah motif garis putih 1 satu stel rok model sepan warna hitam polos 1 satu hp merk blackberry kepler type curve 9300 warna casing hitam plisir ungu dengan nomor imei",
+      "line": 282,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 301,
+      "id": "p282"
+    },
+    {
+      "text": "354909044356776 dan nomor pin",
+      "line": 283,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 29,
+      "id": "p283"
+    },
+    {
+      "text": "_unk_ sepasang anting asesoris model jepsi warna silver 1 satu buah gelang emas model merica dengan berat 5 gram berikut kwitansinya 1 satu buah buku tabungan bri warna hijau an nur chotimah dan 1 satu dompet perempuan warna pink berisi uang tunai rp 700 000 1 satu buah ktp 1 satu buah kartu atm bri dan 1 satu lembar kwitansi perhiasan emas milik saksi nur chotimah tanpa seijin dan sepengetahuan pemiliknya sehingga saksi nur chotimah mengalami kerugian sekitar rp 3 000 000 tiga juta rupiah",
+      "line": 284,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 494,
+      "id": "p284"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur dengan melawan hukum telah terpenuhi",
+      "line": 285,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 74,
+      "id": "p285"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 247,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c247"
+    },
+    {
+      "text": "menimbang bahwa untuk menyatakan seseorang telah melakukan suatu tindak pidana maka perbuatan orang tersebut haruslah memenuhi seluruh unsur unsur dari tindak pidana yang didakwakan kepadanya",
+      "line": 248,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "c248"
+    },
+    {
+      "text": "menimbang bahwa terdakwa oleh jaksa penuntut umum diajukan kepersidangan dengan dakwaan berbentuk alternatif dakwaan kesatu pasal 362 kuhp atau dakwaan kedua pasal 480 kuhp",
+      "line": 249,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 172,
+      "id": "c249"
+    },
+    {
+      "text": "menimbang bahwa karena dakwaan jaksa penuntut umum disusun secara alternatif maka majelis hakim dapat memilih dakwaan yang dianggap memenuhi unsur unsur delik dari fakta fakta persidangan yang telah diuraikan di atas dan ternyata majelis hakim akan membuktikan terhadap dakwaan kesatu",
+      "line": 250,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 284,
+      "id": "c250"
+    },
+    {
+      "text": "menimbang bahwa dakwaan kesatu tersebut yaitu pasal 362 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 251,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 103,
+      "id": "c251"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 252,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c252"
+    },
+    {
+      "text": "2 mengambil sesuatu barang",
+      "line": 253,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "c253"
+    },
+    {
+      "text": "3 yang sebagian atau seluruhnya milik orang lain",
+      "line": 254,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 48,
+      "id": "c254"
+    },
+    {
+      "text": "4 dengan maksud untuk dimiliki",
+      "line": 255,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 30,
+      "id": "c255"
+    },
+    {
+      "text": "5 dengan melawan hukum",
+      "line": 256,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "c256"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 362 KUHP"
+      ],
+      "charge": "dakwaan kesatu",
+      "source_span": {
+        "start_line": 249,
+        "start_column": 0,
+        "end_line": 285,
+        "end_column": 74
+      },
+      "passage_ids": [
+        "p257",
+        "p258",
+        "p259",
+        "p260",
+        "p261",
+        "p262",
+        "p263",
+        "p264",
+        "p265",
+        "p266",
+        "p267",
+        "p268",
+        "p269",
+        "p270",
+        "p271",
+        "p272",
+        "p273",
+        "p274",
+        "p275",
+        "p276",
+        "p277",
+        "p278",
+        "p279",
+        "p280",
+        "p281",
+        "p282",
+        "p283",
+        "p284",
+        "p285"
+      ],
+      "context_ids": [
+        "c249",
+        "c250",
+        "c251",
+        "c252",
+        "c253",
+        "c254",
+        "c255",
+        "c256"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "unsur 1 barang siapa",
+          "source_span": {
+            "start_line": 257,
+            "start_column": 0,
+            "end_line": 260,
+            "end_column": 66
+          },
+          "passage_ids": [
+            "p257",
+            "p258",
+            "p259",
+            "p260"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "unsur 2 mengambil suatu barang",
+          "source_span": {
+            "start_line": 261,
+            "start_column": 0,
+            "end_line": 268,
+            "end_column": 76
+          },
+          "passage_ids": [
+            "p261",
+            "p262",
+            "p263",
+            "p264",
+            "p265",
+            "p266",
+            "p267",
+            "p268"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "unsur 3 yang sebagian atau seluruhnya milik orang lain",
+          "source_span": {
+            "start_line": 269,
+            "start_column": 0,
+            "end_line": 274,
+            "end_column": 100
+          },
+          "passage_ids": [
+            "p269",
+            "p270",
+            "p271",
+            "p272",
+            "p273",
+            "p274"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "unsur 4 dengan maksud untuk dimiliki",
+          "source_span": {
+            "start_line": 275,
+            "start_column": 0,
+            "end_line": 280,
+            "end_column": 82
+          },
+          "passage_ids": [
+            "p275",
+            "p276",
+            "p277",
+            "p278",
+            "p279",
+            "p280"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "unsur 5 dengan melawan hukum",
+          "source_span": {
+            "start_line": 281,
+            "start_column": 0,
+            "end_line": 285,
+            "end_column": 74
+          },
+          "passage_ids": [
+            "p281",
+            "p282",
+            "p283",
+            "p284",
+            "p285"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 247,
+    "end_line": 285,
+    "source_span": {
+      "start_line": 247,
+      "start_column": 0,
+      "end_line": 285,
+      "end_column": 74
+    },
+    "notes": [
+      "The excluded final whole-charge conclusion calls the charge singular despite the earlier alternative-charge description."
+    ]
+  }
+}

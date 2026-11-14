@@ -1,0 +1,762 @@
+{
+  "packet_id": "5cf1a62f851d9b838dbe5dd1256bcb50",
+  "case_id": "5cf1a62f851d9b838dbe5dd1256bcb50",
+  "case_label": "5cf1a62f851d9b838dbe5dd1256bcb50.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/5cf1a62f851d9b838dbe5dd1256bcb50.xml",
+    "sha256": "1f16ec1e070003be47273ef836b3a5b704321813e62d0c07e584069aa8fa233a",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 139,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p139"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud unsur barang siapa yakni merujuk kepada pengertian siapa saja yang harus dijadikan terdakwa dadar atau setiap orang sebagai subjek hukum pendukung hak dan kewajiban yang dapat diminta pertanggungjawaban dalam segala tindakannya",
+      "line": 140,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 257,
+      "id": "p140"
+    },
+    {
+      "text": "menimbang bahwa dalam pemeriksaan persidangan telah dihadirkan terdakwa bernama uu munawar bin didi oleh penuntut umum dan saat majelis hakim memeriksa identitas terdakwa tersebut ternyata diakui kebenarannya oleh terdakwa serta telah bersesuaian dengan identitas subjek hukum yang termuat dalam surat dakwaan penuntut umum",
+      "line": 141,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 323,
+      "id": "p141"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap di persidangan terdakwa selama diperiksa oleh majelis hakim di persidangan dalam keadaan sehat jasmani dan rohani serta dapat mengikuti proses persidangan dengan baik hal ini diperkuat dengan cara terdakwa menjawab pertanyaan majelis hakim dan memberikan keterangan dengan lancar di persidangan tanpa mengalami hambatan",
+      "line": 142,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 374,
+      "id": "p142"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berkesimpulan dan berkeyakinan bahwa terdakwa merupakan orang yang cakap untuk bertindak sebagai subjek hukum serta cakap untuk melakukan pertanggungjawaban pidana",
+      "line": 143,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 209,
+      "id": "p143"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut di atas majelis hakim berpendapat unsur barang siapa ini telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 144,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 161,
+      "id": "p144"
+    },
+    {
+      "text": "ad 2 mengambil barang sesuatu",
+      "line": 145,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 29,
+      "id": "p145"
+    },
+    {
+      "text": "menimbang bahwa di dalam unsur pasal ini terdapat 2 dua unsur yang dapat dipisahkan dan dicari maksudnya agar dapat dihubungkan dengan tindak pidana yang dilakukan oleh terdakwa dan unsur tersebut yaitu unsur mengambil dan unsur barang sesuatu",
+      "line": 146,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 243,
+      "id": "p146"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil yaitu setiap perbuatan untuk membawa sesuatu benda di bawah kekuasaannya yang nyata dan mutlak sedangkan yang dimaksud dengan barang adalah setiap benda baik bergerak maupun tidak bergerak baik itu merupakan benda berwujud maupun benda tidak berwujud dan sampai batas batas tertentu juga benda benda yang tergolong res nullius",
+      "line": 147,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 373,
+      "id": "p147"
+    },
+    {
+      "text": "menimbang bahwa pada hari minggu tanggal 14 april 2019 sekitar pukul 08 00 wib terdakwa bersama dengan saudara latif dpo berangkat menuju pangandaran untuk mencari sasaran barang yang hendak dicuri dan sekitar pukul 10 00 wib terdakwa bersama dengan saudara latif dpo menghentikan kendaraannya di depan rumah makan pasanggrahan pangandaran karena melihat ada sepeda motor yang sedang diparkir",
+      "line": 148,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 392,
+      "id": "p148"
+    },
+    {
+      "text": "menimbang bahwa kemudian saudara latif dpo mengatakan kepada terdakwa kalau sepeda motor yang terparkir tersebut sebagai sasaran pencurian dan selanjutnya saudara latif dpo memberikan kunci leter t kepada terdakwa untuk mempermudah membuka paksa kontak sepeda motor yang akan diambil",
+      "line": 149,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 283,
+      "id": "p149"
+    },
+    {
+      "text": "menimbang bahwa sebelum terdakwa menjalankan aksi mencuri sepeda motor tersebut saudara latif dpo bersama dengan temannya pergi membeli pulsa sedangkan terdakwa duduk duduk diatas sepeda motor yang akan diambil sambil mengawasi situasi keadaan sekitar sepeda motor tersebut",
+      "line": 150,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 273,
+      "id": "p150"
+    },
+    {
+      "text": "menimbang bahwa setelah situasi dirasakan aman lalu terdakwa dengan paksa memasukkan kunci leter t ke lubang kontak sepeda motor tersebut dan diputar paksa ke sebelah kanan sehingga kontak sepeda motor menjadi on dan selanjutnya setelah sepeda motor tersebut bisa hidup terdakwa membawa pergi kedaerah cimanuk tasikmalaya diikuti oleh saudara latif dpo bersama dengan temannya",
+      "line": 151,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 376,
+      "id": "p151"
+    },
+    {
+      "text": "menimbang bahwa majelis hakim berpendapat tindakan terdakwa dengan paksa memasukan kunci leter t ke lubang sepeda motor yang terparkir di rumah makan pesan gerakan hingga sepeda motor tersebut menjadi on dan nyala ini telah masuk ke dalam pengertian unsur mengambil sehingga atas tindakan terdakwa tersebut sepeda motor tersebut secara nyata dan mutlak telah berada dibawah kekuasaan dari terdakwa bersama dengan saudara latif dpo sehingga dengan leluasa terdakwa dan saudara latif bisa membawa pergi sepeda motor tersebut ke daerah cimanuk tasikmalaya",
+      "line": 152,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 552,
+      "id": "p152"
+    },
+    {
+      "text": "menimbang bahwa barang yang telah diambil oleh terdakwa bersama dengan sauadara latif dpo yaitu berupa 1 satu unit sepeda motor honda nomor registrasi z 5466 uh type _unk_ a t tahun 2016 berwarna hitam dimana sepeda motor tersebut merupakan masuk ke dalam kategori benda bergerak dan berwujud",
+      "line": 153,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 292,
+      "id": "p153"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut di atas majelis hakim berpendapat unsur mengambil barang sesuatu ini telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 154,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 173,
+      "id": "p154"
+    },
+    {
+      "text": "ad 3 yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 155,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "p155"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan seluruhnya atau sebagian kepunyaan orang lain haruslah ditafsirkan menurut burgelijk wetboek dan menurut hukum adat misalnya menurut hukum adat kepemilikan suatu barang saat jual beli beralih yaitu setelah pihak yang satu menyerahkan barang yang dibelinya dan pihak yang lain telah menerima harganya",
+      "line": 156,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 336,
+      "id": "p156"
+    },
+    {
+      "text": "menimbang bahwa pada hari minggu tanggal 14 april 2019 sekitar pukul 08 00 wib terdakwa bersama dengan saudara latif dpo berangkatmenuju pangandaran untuk mencari sasaran barang yang hendak dicuri dan sekitar pukul 10 00 wib terdakwa bersama dengan saudara latif dpo menghentikan kendaraannya di depan rumah makan pasanggrahan pangandaran karena melihat ada sepeda motor yang sedang diparkir",
+      "line": 157,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 391,
+      "id": "p157"
+    },
+    {
+      "text": "menimbang bahwa kemudian saudara latif dpo mengatakan kepada terdakwa kalau sepeda motor yang terparkir tersebut sebagai sasaran pencurian dan selanjutnya saudara latif dpo memberikan kunci leter t kepada terdakwa untuk mempermudah membuka paksa kontak sepeda motor yang akan diambil",
+      "line": 158,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 283,
+      "id": "p158"
+    },
+    {
+      "text": "menimbang bahwa sebelum terdakwa menjalankan aksi mencuri sepeda motor tersebut saudara latif dpo bersama dengan temannya pergi membeli pulsa sedangkan terdakwa duduk duduk diatas sepeda motor yang akan diambil sambil mengawasi situasi keadaan sekitar sepeda motor tersebut",
+      "line": 159,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 273,
+      "id": "p159"
+    },
+    {
+      "text": "menimbang bahwa setelah situasi dirasakan aman lalu terdakwa dengan paksa memasukkan kunci leter t kelubang kontak sepeda motor tersebut dan diputar paksa ke sebelah kanan sehingga kontak sepeda motor menjadi on dan selanjutnya setelah sepeda motor tersebut bisa hidup terdakwa membawa pergi kedaerah cimanuk tasikmalaya diikuti oleh saudara latif dpo bersama dengan temannya",
+      "line": 160,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 375,
+      "id": "p160"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan persesuaian antara keterangan para saksi dengan barang bukti berupa 1 satu buah stnk 1 satu unit sepeda motor honda nomor registrasi z 5466 uh atas nama listrianingsih dengan alamat di karanganyar rt 002 rw 003 purbahayu pangandaran dan 1 satu buah kunci kontak 1 satu unit sepeda motor honda nomor registrasi z 5466 uh type _unk_ a t tahun 2016 atas nama listrianingsih alamat karanganyar rt 002 rw 003 purbahayu pangandaran majelis hakim berpendapat bahwa sepeda motor yang telah diambil oleh terdakwa tersebut adalah milik saksi listrianingsih dan terdakwa mengambil motor tersebut tanpa izin dari saksi saksi listrianingsih",
+      "line": 161,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 655,
+      "id": "p161"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut di atas majelis hakim berpendapat unsur yang seluruhnya atau sebagian kepunyaan orang lain ini telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 162,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "p162"
+    },
+    {
+      "text": "ad 4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 163,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "p163"
+    },
+    {
+      "text": "menimbang bahwa unsur ini memiliki arti yang sama dengan opzet yang biasanya diterjemahkan dengan perkataan sengaja dan kesengajaan tersebut haruslah ditujukan untuk menguasai benda yang diambilnya bagi dirinya sendiri secara melawan hak",
+      "line": 164,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 237,
+      "id": "p164"
+    },
+    {
+      "text": "menimbang bahwa bermula ketika pada hari minggu tanggal 14 april 2019 sekitar pukul 08 00 wib tiba tiba terdakwa ditelpon oleh saudara latif dpo dan terdakwa diajak untuk melakukan pencurian dan tidak lama kemudian datang seorang laki laki yang tidak dikenal yang disuruh oleh saksi untuk menyerahkan 1 satu sepeda motor jenis beat warna putih tanpa plat nomor sebagai alat transportasi untuk terdakwa",
+      "line": 165,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 401,
+      "id": "p165"
+    },
+    {
+      "text": "menimbang bahwa sekitar pukul 08 00 wib terdakwa berangkat ke daerah pangandaran lalu sesampainya di pantai barat pangandaran terdakwa bertemu dengan saudara latif dpo bersama temannya",
+      "line": 166,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 184,
+      "id": "p166"
+    },
+    {
+      "text": "menimbang bahwa pada hari minggu tanggal 14 april 2019 sekitar pukul 08 00 wib terdakwa bersama dengan saudara latif dpo berangkat menuju pangandaran untuk mencari sasaran barang yang hendak dicuri dan sekitar pukul 10 00 wib terdakwa bersama dengan saudara latif dpo menghentikan kendaraannya di depan rumah makan pasanggrahan pangandaran karena melihat ada sepeda motor yang sedang diparkir",
+      "line": 167,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 392,
+      "id": "p167"
+    },
+    {
+      "text": "menimbang bahwa kemudian saudara latif dpo mengatakan kepada terdakwa kalau sepeda motor yang terparkir tersebut sebagai sasaran pencurian dan selanjutnya saudara latif dpo memberikan kunci leter t kepada terdakwa untuk mempermudah membuka paksa kontak sepeda motor yang akan diambil",
+      "line": 168,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 283,
+      "id": "p168"
+    },
+    {
+      "text": "menimbang bahwa sebelum terdakwa menjalankan aksi mencuri sepeda motor tersebut saudara latif dpo bersama dengan temannya pergi membeli pulsa sedangkan terdakwa duduk duduk diatas sepeda motor yang akan diambil sambil mengawasi situasi keadaan sekitar sepeda motor tersebut",
+      "line": 169,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 273,
+      "id": "p169"
+    },
+    {
+      "text": "menimbang bahwa setelah situasi dirasakan aman lalu terdakwa dengan paksa memasukkan kunci leter t kelubang kontak sepeda motor tersebut dan diputar paksa ke sebelah kanan sehingga kontak sepeda motor menjadi on dan selanjutnya setelah sepeda motor tersebut bisa hidup terdakwa membawa pergi kedaerah cimanuk tasikmalaya diikuti oleh saudara latif dpo bersama dengan temannya",
+      "line": 170,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 375,
+      "id": "p170"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan rangkaian peristiwa diatas majelis hakim berpendapat niat terdakwa dengan saudara latif dpo untuk melakukan pengambilan sepeda motor milik saksi listrianingsih telah muncul sejak awal pada hari minggu tanggal 14 april 2019 sekitar pukul 08 00 wib dimana tiba tiba terdakwa ditelpon oleh saudara latif dpo lalu terdakwa diajak untuk melakukan pencurian dan atas ajakan saudara latif tersebut terdakwa menerimanya dan berangkat menuju lokasi tempat mencari sasaran barang untuk dicurinya dan dengan demikian unsur kesengajaan ini memang telah ada di dalam diri terdakwa dan ditujukan untuk menguasai benda yang akan diambilnya yaitu sepeda motor milik saksi listrianingsih",
+      "line": 171,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 698,
+      "id": "p171"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut di atas majelis hakim berpendapat unsur dengan maksud untuk dimiliki secara melawan hukum ini telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 172,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "p172"
+    },
+    {
+      "text": "ad 5 yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 173,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 62,
+      "id": "p173"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur ini yaitu pencurian oleh dua orang atau lebih secara bersama sama itu haruslah dilakukan dalam bentuk perbuatan turut serta melakukan sebagaimana dimaksud di dalam pasal 55 kuhp dimana mensyaratkan adanya bentuk kerjasama secara fisik dan kerjasama secara sadar diantara 2 dua orang atau lebih tersebut",
+      "line": 174,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 345,
+      "id": "p174"
+    },
+    {
+      "text": "menimbang bahwa bermula ketika pada hari minggu tanggal 14 april 2019 sekitar pukul 08 00 wib tiba tiba terdakwa ditelpon oleh saudara latif dpo dan terdakwa diajak untuk melakukan pencurian dan tidak lama kemudian datang seorang laki laki yang tidak dikenal yang disuruh oleh saksi untuk menyerahkan 1 satu sepeda motor jenis beat warna putih tanpa plat nomor sebagai alat transportasi untuk terdakwa",
+      "line": 175,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 401,
+      "id": "p175"
+    },
+    {
+      "text": "menimbang bahwa sekitar pukul 08 00 wib terdakwa berangkat ke daerah pangandaran lalu sesampainya di pantai barat pangandaran terdakwa bertemu dengan saudara latif dpo bersama temannya",
+      "line": 176,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 184,
+      "id": "p176"
+    },
+    {
+      "text": "menimbang bahwa pada hari minggu tanggal 14 april 2019 sekitar pukul 08 00 wib terdakwa bersama dengan saudara latif dpo berangkat menuju pangandaran untuk mencari sasaran barang yang hendak dicuri dan sekitar pukul 10 00 wib terdakwa bersama dengan saudara latif dpo menghentikan kendaraannya di depan rumah makan pasanggrahan pangandaran karena melihat ada sepeda motor yang sedang diparkir",
+      "line": 177,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 392,
+      "id": "p177"
+    },
+    {
+      "text": "menimbang bahwa kemudian saudara latif dpo mengatakan kepada terdakwa kalau sepeda motor yang terparkir tersebut sebagai sasaran pencurian dan selanjutnya saudara latif dpo memberikan kunci leter t kepada terdakwa untuk mempermudah membuka paksa kontak sepeda motor yang akan diambil",
+      "line": 178,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 283,
+      "id": "p178"
+    },
+    {
+      "text": "menimbang bahwa sebelum terdakwa menjalankan aksi mencuri sepeda motor tersebut saudara latif dpo bersama dengan temannya pergi membeli pulsa sedangkan terdakwa duduk duduk diatas sepeda motor yang akan diambil sambil mengawasi situasi keadaan sekitar sepeda motor tersebut",
+      "line": 179,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 273,
+      "id": "p179"
+    },
+    {
+      "text": "menimbang bahwa setelah situasi dirasakan aman lalu terdakwa dengan paksa memasukkan kunci leter t kelubang kontak sepeda motor tersebut dan diputar paksa ke sebelah kanan sehingga kontak sepeda motor menjadi on dan selanjutnya setelah sepeda motor tersebut bisa hidup terdakwa membawa pergi kedaerah cimanuk tasikmalaya diikuti oleh saudara latif dpo bersama dengan temannya",
+      "line": 180,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 375,
+      "id": "p180"
+    },
+    {
+      "text": "menimbang bahwa majelis hakim berpendapat bahwa pengambilan sepeda motor milik saksi listrianingsih oleh terdakwa dan saudara latif dilakukan secara bersama sama dengan cara adanya kerja sama antara terdakwa dengan saudara latif dpo dimana terdakwa dengan saudara latif memiliki perannya masing masing terdakwa berperan yang mengambil sepeda motor milik saksi listrianingsih sedangkan saudara latif berperan mengawasi lingkungan sekitar",
+      "line": 181,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 436,
+      "id": "p181"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut di atas majelis hakim berpendapat unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu ini telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 182,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 206,
+      "id": "p182"
+    },
+    {
+      "text": "ad 6 dilakukan untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan membongkar merusak atau memanjat atau dengan memakai kunci palsu perintah palsu atau seragam palsu",
+      "line": 183,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 214,
+      "id": "p183"
+    },
+    {
+      "text": "menimbang bahwa unsur ini bersifat alternatif dan yang dimaksud dengan unsur ini yaitu 1 membongkar adalah perbuatan perusakan terhadap sesuatu benda misalnya mencongkel jendela atau pintu",
+      "line": 184,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 188,
+      "id": "p184"
+    },
+    {
+      "text": "2 merusak adalah sama artinya dengan pengertian membongkar hanya saja merusak itu cukup menimbulkan kerusakan yang lebih kecil",
+      "line": 185,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 126,
+      "id": "p185"
+    },
+    {
+      "text": "3 memanjat adalah perbuatan memasuki melalui jalan yang tidak diperuntukan untuk itu atau melalui sebuah lubang yang dengan sengaja digali di dalam tanah",
+      "line": 186,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 153,
+      "id": "p186"
+    },
+    {
+      "text": "4 kunci palsu adalah semua alat alat yang sebenarnya tidak diperuntukan untuk membuka sebuah selot",
+      "line": 187,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 98,
+      "id": "p187"
+    },
+    {
+      "text": "5 perintah palsu adalah perintah dari pihak yang tidak berhak untuk memasuki kediaman dan pekarangan orang lain dan 6 seragam palsu adalah seragam yang dipakai oleh orang yang tidak berhak",
+      "line": 188,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 188,
+      "id": "p188"
+    },
+    {
+      "text": "menimbang bahwa pada hari minggu tanggal 14 april 2019 sekitar pukul 08 00 wib terdakwa bersama dengan saudara latif dpo berangkat menuju pangandaran untuk mencari sasaran barang yang hendak dicuri dan sekitar pukul 10 00 wib terdakwa bersama dengan saudara latif dpo menghentikan kendaraannya di depan rumah makan pasanggrahan pangandaran karena melihat ada sepeda motor yang sedang diparkir",
+      "line": 189,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 392,
+      "id": "p189"
+    },
+    {
+      "text": "menimbang bahwa kemudian saudara latif dpo mengatakan kepada terdakwa kalau sepeda motor yang terparkir tersebut sebagai sasaran pencurian dan selanjutnya saudara latif dpo memberikan kunci leter t kepada terdakwa untuk mempermudah membuka paksa kontak sepeda motor yang akan diambil",
+      "line": 190,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 283,
+      "id": "p190"
+    },
+    {
+      "text": "menimbang bahwa sebelum terdakwa menjalankan aksi mencuri sepeda motor tersebut saudara latif dpo bersama dengan temannya pergi membeli pulsa sedangkan terdakwa duduk duduk diatas sepeda motor yang akan diambil sambil mengawasi situasi keadaan sekitar sepeda motor tersebut",
+      "line": 191,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 273,
+      "id": "p191"
+    },
+    {
+      "text": "menimbang bahwa setelah situasi dirasakan aman lalu terdakwa dengan paksa memasukkan kunci leter t ke lubang kontak sepeda motor tersebut dan diputar paksa ke sebelah kanan sehingga kontak sepeda motor menjadi on dan selanjutnya setelah sepeda motor tersebut bisa hidup terdakwa membawa pergi kedaerah cimanuk tasikmalaya diikuti oleh saudara latif dpo bersama dengan temannya",
+      "line": 192,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 376,
+      "id": "p192"
+    },
+    {
+      "text": "menimbang bahwa majelis hakim berpendapat perbuatan terdakwa memasukkan kunci leter t ke lubang kontak sepeda motor milik saksi listrianingsih telah membuat sepeda motor tersebut on dan menyala padahal kunci leter t yang digunakan oleh terdakwa tersebut bukanlah kunci sepeda motor yang biasa digunakan oleh saksi listrianingsih untuk menghidupkan sepeda motornya dan dengan demikian perbuatan terdakwa ini telah masuk kedalam pengertian menggunakan kunci palsu sebagaimana yang dimaksud di dalam unsur ini",
+      "line": 193,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 506,
+      "id": "p193"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut di atas majelis hakim berpendapat unsur dilakukan untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu ini telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 194,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 369,
+      "id": "p194"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 130,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c130"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan yang berbentuk tunggal yang unsur unsurnya adalah sebagai berikut",
+      "line": 131,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 138,
+      "id": "c131"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 132,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c132"
+    },
+    {
+      "text": "2 mengambil barang sesuatu",
+      "line": 133,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "c133"
+    },
+    {
+      "text": "3 yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 134,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "c134"
+    },
+    {
+      "text": "4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 135,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c135"
+    },
+    {
+      "text": "5 yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 136,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "c136"
+    },
+    {
+      "text": "dilakukan untuk masuk ketempat melakukan kejahatan atau untuk 6 sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 137,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 222,
+      "id": "c137"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 138,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c138"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-4 dan ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 131,
+        "start_column": 0,
+        "end_line": 194,
+        "end_column": 369
+      },
+      "passage_ids": [
+        "p139",
+        "p140",
+        "p141",
+        "p142",
+        "p143",
+        "p144",
+        "p145",
+        "p146",
+        "p147",
+        "p148",
+        "p149",
+        "p150",
+        "p151",
+        "p152",
+        "p153",
+        "p154",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194"
+      ],
+      "context_ids": [
+        "c131",
+        "c132",
+        "c133",
+        "c134",
+        "c135",
+        "c136",
+        "c137",
+        "c138"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barang siapa",
+          "source_span": {
+            "start_line": 139,
+            "start_column": 0,
+            "end_line": 144,
+            "end_column": 161
+          },
+          "passage_ids": [
+            "p139",
+            "p140",
+            "p141",
+            "p142",
+            "p143",
+            "p144"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil barang sesuatu",
+          "source_span": {
+            "start_line": 145,
+            "start_column": 0,
+            "end_line": 154,
+            "end_column": 173
+          },
+          "passage_ids": [
+            "p145",
+            "p146",
+            "p147",
+            "p148",
+            "p149",
+            "p150",
+            "p151",
+            "p152",
+            "p153",
+            "p154"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 155,
+            "start_column": 0,
+            "end_line": 162,
+            "end_column": 199
+          },
+          "passage_ids": [
+            "p155",
+            "p156",
+            "p157",
+            "p158",
+            "p159",
+            "p160",
+            "p161",
+            "p162"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 163,
+            "start_column": 0,
+            "end_line": 172,
+            "end_column": 198
+          },
+          "passage_ids": [
+            "p163",
+            "p164",
+            "p165",
+            "p166",
+            "p167",
+            "p168",
+            "p169",
+            "p170",
+            "p171",
+            "p172"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 173,
+            "start_column": 0,
+            "end_line": 182,
+            "end_column": 206
+          },
+          "passage_ids": [
+            "p173",
+            "p174",
+            "p175",
+            "p176",
+            "p177",
+            "p178",
+            "p179",
+            "p180",
+            "p181",
+            "p182"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6 dilakukan untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 183,
+            "start_column": 0,
+            "end_line": 194,
+            "end_column": 369
+          },
+          "passage_ids": [
+            "p183",
+            "p184",
+            "p185",
+            "p186",
+            "p187",
+            "p188",
+            "p189",
+            "p190",
+            "p191",
+            "p192",
+            "p193",
+            "p194"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 130,
+    "end_line": 194,
+    "source_span": {
+      "start_line": 130,
+      "start_column": 0,
+      "end_line": 194,
+      "end_column": 369
+    },
+    "notes": [
+      "Source contains a malformed, line-wrapped sixth-element inventory before the actual Ad 6 discussion; selected the complete actual heading and discussion."
+    ]
+  }
+}

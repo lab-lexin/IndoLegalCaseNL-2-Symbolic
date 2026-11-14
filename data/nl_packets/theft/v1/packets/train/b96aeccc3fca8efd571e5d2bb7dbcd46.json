@@ -1,0 +1,521 @@
+{
+  "packet_id": "b96aeccc3fca8efd571e5d2bb7dbcd46",
+  "case_id": "b96aeccc3fca8efd571e5d2bb7dbcd46",
+  "case_label": "b96aeccc3fca8efd571e5d2bb7dbcd46.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/b96aeccc3fca8efd571e5d2bb7dbcd46.xml",
+    "sha256": "3c39b57eb91fe6f4c8aaa87cec0d513a90e2431e5f3a084be47c8ca01376e037",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 132,
+      "section": "fakta",
+      "column_start": 101,
+      "column_end": 124,
+      "id": "p132"
+    },
+    {
+      "text": "menimbang bahwa unsur barang siapa ini adalah unsur pasal yang berarti siapa saja yang dapat melakukan perbuatan pidana dan dapat dipidana",
+      "line": 133,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 138,
+      "id": "p133"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan terdakwa didalam pemeriksaan identitas terdakwa serta keterangan para saksi serta setelah dicocokkan dengan dengan identitas yang tertuang didalam dakwaan penuntut umum maka majelis berpendapat bahwa memang yang dimaksud oleh penuntut umum didalam dakwaan nya tersebut adalah memang adalah terdakwa i tri endiyanto bin ngasiyono dan terdakwa ii sirly melysa febriyanti binti yasir tersebut dan bukanlah orang lain",
+      "line": 134,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 452,
+      "id": "p134"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka unsur barangsiapa tersebut diatas telah terpenuhi",
+      "line": 135,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 111,
+      "id": "p135"
+    },
+    {
+      "text": "ad 2 unsur mengambil suatu barang",
+      "line": 136,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 33,
+      "id": "p136"
+    },
+    {
+      "text": "menimbang bahwa yang di maksud dengan mengambil yaitu memindahkan suatu benda dari satu tempat ke tempat lain untuk dikuasainya sedangkan yang di maksud suatu barang adalah baik barang yang berwujud maupun barang yang tidak berwujud yang mempunyai nilai ekonomis bagi pemilik maupun orang lain",
+      "line": 137,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 293,
+      "id": "p137"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan terdakwa tri endiyanto bin ngasiyono bersama sama dengan istrinya yaitu terdakwa sirly melysa febriyanti binti yasir pada hari jumat tanggal 1 pebruari 2019 sekitar pukul 18 30 wib di dusun medalan rt 02 rw 01 desa madirejo kec merakurak kab tuban telah mengambil 1 satu unit sepeda motor honda beat warna hitam dengan nopol s 4160 fc",
+      "line": 138,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 403,
+      "id": "p138"
+    },
+    {
+      "text": "menimbang bahwa awalnya terdakwa tri endiyanto bin ngasiyono bersama dengan terdakwa sirly melysa febriyanti binti yasir yang adalah istri terdakwa tri endiyanto bin ngasiyono berangkat berboncengan dari rumahnya menggunakan sepeda motor honda scopy warna merah dengan nopol s 2250 mz dan mencari sasaran sepeda motor untuk diambil di daerah tuban dengan membawa peralatan diantaranya kunci l yang dipipihkan seperti pisau kunci l dalam keadaan utuh pegangan kunci t serta kunci magnet berbentuk segi empat panjang selanjutnya setelah sampai di dusun medalan desa mandirejo kecamatan merakurak kabupaten tuban terdakwa tri endiyanto bin ngasiyono dan terdakwa sirly melysa febriyanti binti yasir melihat 1 satu unit sepeda motor honda beat warna hitam dengan nopol s 4160 fc yang terparkir di depan ruko kemudian terdakwa tri endiyanto bin ngasiyono dan terdakwa sirly melysa febriyanti binti yasir berhenti lalu terdakwa tri endiyanto bin ngasiyono turun dari sepeda motor honda scopy sedangkan terdakwa sirly melysa febriyanti binti yasir tetap diatas sepeda motor sambil mengawasi keadaan sekitar",
+      "line": 139,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1099,
+      "id": "p139"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya terdakwa i langsung mendekati sepeda motor honda beat warna hitam dengan nopol s 4160 fc kemudian membuka penutup lubang kunci menggunakan kunci magnet berbentuk segi empat panjang dan setelah terbuka terdakwa tri endiyanto bin ngasiyono kemudian merusak lubang kunci dengan menggunakan kunci t lalu menyalakan sepeda motor honda beat warna hitam dengan nopol s 4160 fc tersebut dan membawa pergi sepeda motor honda beat warna hitam dengan nopol s 4160 fc tersebut pulang kerumahnya diikuti dengan terdakwa sirly melysa febriyanti binti yasir",
+      "line": 140,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 570,
+      "id": "p140"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang telah terungkap diatas maka majelis berpendapat bahwa terdakwa tri endiyanto bin ngasiyono dan terdakwa sirly melysa febriyanti binti yasir telah mengambil sepeda motor honda beat warna hitam dengan nopol s 4160 fc",
+      "line": 141,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 253,
+      "id": "p141"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka unsur mengambil suatu barang tersebut telah terpenuhi",
+      "line": 142,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 115,
+      "id": "p142"
+    },
+    {
+      "text": "ad 3 unsur yang seluruhnya atau sebagian milik orang lain",
+      "line": 143,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p143"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang telah terungkap dipersidangan bahwa 1 satu unit sepeda motor honda beat warna hitam dengan nopol s 4160 fc merupakan barang milik saksi a basyirul khasan bin abdul jamil dan bukan milik para terdakwa",
+      "line": 144,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 244,
+      "id": "p144"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka unsur yang seluruhnya atau sebagian milik orang lain telah terpenuhi",
+      "line": 145,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "p145"
+    },
+    {
+      "text": "ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 146,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p146"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur dengan maksud untuk dimiliki secara melawan hukum adalah suatu perbuatan untuk memiliki suatu barang namun pemilikan suatu barang tersebut dilakukan tanpa suatu alas hak yang sah atau dengan kata lain perbuatan tersebut bertentangan dengan alas hak dari orang lain",
+      "line": 147,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 307,
+      "id": "p147"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap dipersidangan bahwa pada saat terdakwa tri endiyanto bin ngasiyono bersama sama dengan istrinya yaitu terdakwa sirly melysa febriyanti binti yasir didalam mengambil barang tanpa ada ijin dari pemiliknya sehingga majelis berpendapat bahwa perbuatan tersebut tanpa alas hak yang sah serta perbuatan tersebut telah bertentangan dengan hak pemilik barang sehingga berakibat kerugian yang diderita oleh pemiliknya sekitar rp 13 000 000 tiga belas juta rupiah",
+      "line": 148,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 514,
+      "id": "p148"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 149,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 133,
+      "id": "p149"
+    },
+    {
+      "text": "ad 5 unsur yang dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 150,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 202,
+      "id": "p150"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang telah terungkap dipersidangan bahwa perbuatan mengambil barang yang dilakukan oleh terdakwa tri endiyanto bin ngasiyono bersama sama dengan istrinya yaitu terdakwa sirly melysa febriyanti binti yasir dilaukan pada hari jumat tanggal 1 pebruari 2019 sekitar pukul 18 30 wib di dusun medalan rt 02 rw 01 desa madirejo kecamatan merakurak kabupaten tuban dimana tempat tersebut ada orangnya",
+      "line": 151,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 426,
+      "id": "p151"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka unsur untuk tersebut telah terpenuhi",
+      "line": 152,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 98,
+      "id": "p152"
+    },
+    {
+      "text": "ad unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 153,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 66,
+      "id": "p153"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan bahwa terdakwa tri endiyanto bin ngasiyono bersama dengan terdakwa sirly melysa febriyanti binti yasir telah melakukan perbuatan mengambil barang hal mana masing masing terdakwa sebelum dan pada waktu mengambil dan hasilnya akan digunakan untuk memenuhi kebutuhan para terdakwa yang merupakan suami istri",
+      "line": 154,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 373,
+      "id": "p154"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian diatas maka majelis berpendapat bahwa oleh karena para terdakwa telah sama sama mengetahui serta menyadari akan perbuatan yang dilakukan baik cara perbuatan dilakukan maupun tujuan dari perbuatan tersebut maka dengan demikian perbuatan tersebut merupakan perbuatan yang dilakukan secara bersekutu",
+      "line": 155,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 331,
+      "id": "p155"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu telah terpenuhi",
+      "line": 156,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 141,
+      "id": "p156"
+    },
+    {
+      "text": "ad 7 yang untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilkaukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 157,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 220,
+      "id": "p157"
+    },
+    {
+      "text": "menimbang bahwa unsur diatas adalah unsur yang bersifat alternative sehingga apabila salah satu sub unsur telah terpenuhi maka unsur tersebut telah terpenuhi",
+      "line": 158,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 157,
+      "id": "p158"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang telah terungkap dipersidangan bahwa para terdakwa cara melakukan perbuatan mengambil barang dengan cara terdakwa i langsung mendekati sepeda motor honda beat warna hitam dengan nopol s 4160 fc kemudian membuka penutup lubang kunci menggunakan kunci magnet berbentuk segi empat panjang dan setelah terbuka terdakwa tri endiyanto bin ngasiyono kemudian merusak lubang kunci dengan menggunakan kunci t lalu menyalakan sepeda motor honda beat warna hitam dengan nopol s 4160 fc tersebut dan membawa pergi sepeda motor honda beat warna hitam dengan nopol s 4160 fc tersebut pulang kerumahnya diikuti dengan terdakwa sirly melysa febriyanti binti yasir",
+      "line": 159,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 685,
+      "id": "p159"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka unsur tersebut telah terpenuhi",
+      "line": 160,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "p160"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas para terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 122,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 197,
+      "id": "c122"
+    },
+    {
+      "text": "menimbang bahwa untuk menyatakan seseorang telah melakukan suatu tindak pidana maka perbuatan orang tersebut haruslah memenuhi seluruh unsur unsur dari tindak pidana yang didakwakan kepadanya",
+      "line": 123,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "c123"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh jaksa penuntut umum dengan dakwaan tunggal yaitu 363 ayat 2 kuhp unsur unsurnya adalah sebagai berikut",
+      "line": 124,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "c124"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 125,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c125"
+    },
+    {
+      "text": "2 mengambil suatu barang",
+      "line": 126,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 24,
+      "id": "c126"
+    },
+    {
+      "text": "3 yang seluruhnya atau sebagian milik orang lain",
+      "line": 127,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 48,
+      "id": "c127"
+    },
+    {
+      "text": "4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 128,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c128"
+    },
+    {
+      "text": "5 yang dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 129,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 193,
+      "id": "c129"
+    },
+    {
+      "text": "6 yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 130,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "c130"
+    },
+    {
+      "text": "7 yang untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilkaukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 131,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 217,
+      "id": "c131"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim akan mempertimbangkannya sebagai berikut",
+      "line": 132,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 100,
+      "id": "c132"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 2 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 124,
+        "start_column": 0,
+        "end_line": 160,
+        "end_column": 92
+      },
+      "passage_ids": [
+        "p132",
+        "p133",
+        "p134",
+        "p135",
+        "p136",
+        "p137",
+        "p138",
+        "p139",
+        "p140",
+        "p141",
+        "p142",
+        "p143",
+        "p144",
+        "p145",
+        "p146",
+        "p147",
+        "p148",
+        "p149",
+        "p150",
+        "p151",
+        "p152",
+        "p153",
+        "p154",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160"
+      ],
+      "context_ids": [
+        "c124",
+        "c125",
+        "c126",
+        "c127",
+        "c128",
+        "c129",
+        "c130",
+        "c131",
+        "c132"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 132,
+            "start_column": 101,
+            "end_line": 135,
+            "end_column": 111
+          },
+          "passage_ids": [
+            "p132",
+            "p133",
+            "p134",
+            "p135"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil suatu barang",
+          "source_span": {
+            "start_line": 136,
+            "start_column": 0,
+            "end_line": 142,
+            "end_column": 115
+          },
+          "passage_ids": [
+            "p136",
+            "p137",
+            "p138",
+            "p139",
+            "p140",
+            "p141",
+            "p142"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur yang seluruhnya atau sebagian milik orang lain",
+          "source_span": {
+            "start_line": 143,
+            "start_column": 0,
+            "end_line": 145,
+            "end_column": 130
+          },
+          "passage_ids": [
+            "p143",
+            "p144",
+            "p145"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 146,
+            "start_column": 0,
+            "end_line": 149,
+            "end_column": 133
+          },
+          "passage_ids": [
+            "p146",
+            "p147",
+            "p148",
+            "p149"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur yang dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+          "source_span": {
+            "start_line": 150,
+            "start_column": 0,
+            "end_line": 152,
+            "end_column": 98
+          },
+          "passage_ids": [
+            "p150",
+            "p151",
+            "p152"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 153,
+            "start_column": 0,
+            "end_line": 156,
+            "end_column": 141
+          },
+          "passage_ids": [
+            "p153",
+            "p154",
+            "p155",
+            "p156"
+          ]
+        },
+        {
+          "id": "a1_u7",
+          "heading": "Ad 7 yang untuk masuk ketempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilkaukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 157,
+            "start_column": 0,
+            "end_line": 160,
+            "end_column": 92
+          },
+          "passage_ids": [
+            "p157",
+            "p158",
+            "p159",
+            "p160"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 122,
+    "end_line": 160,
+    "source_span": {
+      "start_line": 122,
+      "start_column": 0,
+      "end_line": 160,
+      "end_column": 92
+    },
+    "notes": [
+      "The sixth element heading omits its number and is followed by an ad 7 heading; source wording is preserved."
+    ]
+  }
+}

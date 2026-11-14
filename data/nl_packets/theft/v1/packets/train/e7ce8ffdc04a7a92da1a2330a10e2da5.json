@@ -1,0 +1,929 @@
+{
+  "packet_id": "e7ce8ffdc04a7a92da1a2330a10e2da5",
+  "case_id": "e7ce8ffdc04a7a92da1a2330a10e2da5",
+  "case_label": "e7ce8ffdc04a7a92da1a2330a10e2da5.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/e7ce8ffdc04a7a92da1a2330a10e2da5.xml",
+    "sha256": "e23d33d6402bd8cadd7f938e5ecb3c50c2ad15958cd9604c1e1c09971b6508e2",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 168,
+      "section": "fakta",
+      "column_start": 336,
+      "column_end": 359,
+      "id": "p168"
+    },
+    {
+      "text": "bahwa yang dimaksud dengan barang siapa adalah ditujukan kepada setiap orang atau siapa saja tanpa kecuali subyek hukum dan kepadanya dapat dipertanggungjawabkan atas perbuatan tersebut",
+      "line": 169,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 185,
+      "id": "p169"
+    },
+    {
+      "text": "dalam perkara ini unsur barang siapa adalah terdakwa 1 sarsito alias pakdhe bin suwadi dan terdakwa 2 tatak nugroho waskito alias tatak bin sukardi dimana yang bersangkutan telah membenarkan identitas dalam surat dakwaan dan di muka persidangan dan dapat di pertanggungjawabkan perbuatannya sebagai subyek hukum",
+      "line": 170,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 311,
+      "id": "p170"
+    },
+    {
+      "text": "dengan demikian unsur barang siapa telah terpenuhi",
+      "line": 171,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 50,
+      "id": "p171"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang",
+      "line": 172,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 35,
+      "id": "p172"
+    },
+    {
+      "text": "bahwa yang dimaksud dengan mengambil adalah apabila sesuatu barang tersebut telah berpindah tempat",
+      "line": 173,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 98,
+      "id": "p173"
+    },
+    {
+      "text": "bahwa yang dimaksud dengan sesuatu barang adalah segala sesuatu yang berwujud ataupun tidak berwujud termasuk didalamnya barang barang yang bersifat ekonomis ataupun yang bersifat tidak ekonomis dalam persidangan terungkap berawal pada hari selasa tanggal 26 januari 2016 sekira jam 19 30 wib saksi sri sugiharto alias antok alias begok bin sri karnanto sedang nongkrong di pinggir jalan di seberang rumah milik tetangga saksi sri sugiharto alias antok alias begok bin sri karnanto yaitu saksi edi kunto baskoro di jl bima nomor 29 rt 06 rw 01 kel serengan kec serengan kota surakarta kemudian timbul niat saksi sri sugiharto alias antok alias begok bin sri karnanto untuk melakukan pencurian di rumah tetangganya tersebut",
+      "line": 174,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 722,
+      "id": "p174"
+    },
+    {
+      "text": "bahwa kemudian keesokan hari yaitu pada hari rabu tanggal 27 januari 2016 sekira jam 06 30 wib saat saksi sri sugiharto alias antok alias begok bin sri karnanto lewat di kp kajen kel danukusuman kec serengan kota surakarta telah berpapasan dan bertemu dengan saksi sri hartanto alias kembar paimo bin supad alm selanjutnya saksi sri sugiharto alias antok alias begok bin sri karnanto bertanya pada saksi sri hartanto alias kembar paimo bin supad alm mas kowe duwe opo ora konco sing gelem garap omah kosong bahasa indonesia mas kamu punya apa tidak teman yang mau mencuri rumah kosong yang dijawab oleh saksi sri hartanto alias kembar paimo bin supad alm yo mengko aku kabari bahasa indonesia ya nanti aku kabari",
+      "line": 175,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 712,
+      "id": "p175"
+    },
+    {
+      "text": "bahwa kemudian saksi sri hartanto alias kembar paimo bin supad alm menghubungi terdakwa sarsito alias pakdhe bin suwadi alm dan mengatakan ada perkerjaan yang artinya ada pekerjaan mengambil barang orang lain tanpa ijin dan selanjutnya terdakwa sarsito alias pakdhe bin suwadi alm mengirimkan sms kepada terdakwa tatak nugroho waskito alias tatak bin sukardi ketika ia masih berada di rumah dimana ia disuruh kerumah terdakwa sar sit o lias pakdhe bin suwadi alm dengan alasan ada garapan pekerjaan yang perlu dikerjakan kemudian dengan naik sepeda motor merk suzuki smash nomor polisi ad 6730 qs milikterdakwa tatak nugroho waskito alias tatak bin sukardi langsung menuju ke rumahnya terdakwa sarsito alias pak dhe tersebut dan setelah sampai di rumah terdakwa sarsito alias pakdhe bin suwadi terdakwa tatak nugroho waskito alias tatak bin sukardi diberitahu oleh terdakwa sarsito alias pak dhe bila dirinya telah dihubungi oleh saksi sri hartanto alias kembar paimo bin",
+      "line": 176,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 971,
+      "id": "p176"
+    },
+    {
+      "text": "alm yang memberitahu supad telah disuruh oleh saksi sri sugiharto alias antok alias begok bin sri karnanto untuk mencari orang untuk menggarap melakukan pencurian pada sebuah rumah milik korban saksi i di jl bima no 29 rt 06 rw 01 kel serengan kec serengan kota surakarta atas tawaran tersebut ia menyanggupinya",
+      "line": 177,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 311,
+      "id": "p177"
+    },
+    {
+      "text": "bahwa selanjutnya sekitar pukul 07 30 wib saat saksi sri sugiharto alias antok alias begok bin sri karnanto berada di rumah didatangi oleh saksi sri hartanto alias kembar paimo bin supad rumah kosong tersebut saat",
+      "line": 178,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 213,
+      "id": "p178"
+    },
+    {
+      "text": "alm yang memberitahu bila dirinya telah mendapat orang yang mau melakukan pencurian itu saksi sri hartanto alias kembar paimo bin supad alm mengajak saksi sri sugiharto alias antok alias begok bin sri karnanto untuk ketemu dengan orang tersebut di rumahnya di kp semanggi rt 02 rw 04 kel semanggi kec pasar kliwon kota surakarta dan saat sampai di tempat tujuan saksi sri sugiharto alias antok alias begok bin sri karnanto langsung dikenalkannya pada 2 dua orang laki laki yaitu terdakwa sarsito alias pak dhe bin suwadi alm dan terdakwa tatak nugroho waskito alias tatak bin sukardi kemudian pada pertemuan tersebut saksi sri sugiharto alias antok alias begok bin sri karnanto memberitahu bila ada rumah kosong yaitu miik saksi edi kunto baskoro di jl bima nomor 29 rt 06 rw 01 kel serengan kec serengan kota surakarta karena pemiliknya tiap jam 08 00 wib sudah berangkat kerja serta saat itu saksi sri sugiharto alias antok alias begok bin sri karnanto juga memberitahu letak dan arah jalan menuju rumah tersebut selanjutnya saksi sri sugiharto alias antok alias begok bin sri karnanto bersama saksi sri hartanto alias kembar paimo bin supad alm terdakwa sarsito alias pak dhe dan terdakwa tatak bin sukardi merencanakan peran tugas masing masing kurang lebih pukul 08 00 wib saksi sri sugiharto alias antok alias begok bin sri karnanto bersama saksi sri hartanto alias kembar paimo bin supad alm pamit pulang sedang terdakwa sarsito alias pak dhe dan terdakwa tatak bin sukardi dengan berboncengan naik sepeda motor suzuki smash nomor polisi ad 6730 qs berangkat menuju sasaran rumah tersebut diatas",
+      "line": 179,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1602,
+      "id": "p179"
+    },
+    {
+      "text": "bahwa selanjutnya setelah sampai di depan rumah sasaran langsung terdakwa sarsito alias pak dhe turun dari sepeda motor serta menjugil mencongkel pintu rumah dengan menggunakan besi gepeng pipih sepanjang kurang lebih 30 cm yang dibawanya lalu pintu tersebut ditutupnya dari dalam sedang terdakwa tatak bin sukardi menunggu di luar rumah kurang lebih 25 meter jauhnya di sebelah selatan rumah tersebut sambil mengawasi situasi sekitar tempat tersebut",
+      "line": 180,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 450,
+      "id": "p180"
+    },
+    {
+      "text": "bahwa saat setelah pintu rumah tersebut berhasil dijugil dicongkel langsung terdakwa sarsito alias pak dhe masuk ke dalam rumah tersebut serta mencari barang berharga yang lalu terdakwa sarsito alias pak dhe menjugil mencongkel lemari pakaian serta mengambil barang barang berupa",
+      "line": 181,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 279,
+      "id": "p181"
+    },
+    {
+      "text": "1 satu buah handphone merk samsung warna abu abu",
+      "line": 182,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 48,
+      "id": "p182"
+    },
+    {
+      "text": "1 satu buah handphone merk iphone 4",
+      "line": 183,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 35,
+      "id": "p183"
+    },
+    {
+      "text": "1 satu buah handphone merk nokia seri",
+      "line": 184,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 37,
+      "id": "p184"
+    },
+    {
+      "text": "9300 warna abu abu",
+      "line": 185,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 18,
+      "id": "p185"
+    },
+    {
+      "text": "1 satu buah handphone merk nokia seri expres 5310 warna hitam",
+      "line": 186,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "p186"
+    },
+    {
+      "text": "1 satu buah tablet merk advan warna putih",
+      "line": 187,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 41,
+      "id": "p187"
+    },
+    {
+      "text": "7 tujuh buah jam tangan berbagai macam merk",
+      "line": 188,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 43,
+      "id": "p188"
+    },
+    {
+      "text": "4 empat buah cincin batu permata",
+      "line": 189,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 32,
+      "id": "p189"
+    },
+    {
+      "text": "1 satu untai kalung emas seberat 10 gram",
+      "line": 190,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 40,
+      "id": "p190"
+    },
+    {
+      "text": "1 satu buah liontin seberat 5 gram",
+      "line": 191,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 34,
+      "id": "p191"
+    },
+    {
+      "text": "3 tiga pasang giwang",
+      "line": 192,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "p192"
+    },
+    {
+      "text": "uang tunai sejumlah rp 15 000 000 lima belas juta rupiah dengan dimasukkan ke dalam tas ransel warna hitam yang sebelumnya dibawa terdakwa sarsito alias pakdhe dari rumah dengan demikian unsur ini telah terpenuhi",
+      "line": 193,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 212,
+      "id": "p193"
+    },
+    {
+      "text": "ad 3 unsur seluruh atau sebagian kepunyaan orang lain",
+      "line": 194,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 53,
+      "id": "p194"
+    },
+    {
+      "text": "dalam persidangan terungkap bahwa berdasarkan keterangan saksi edi kunto baskoro selaku saksi korban barang barang berupa",
+      "line": 195,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 121,
+      "id": "p195"
+    },
+    {
+      "text": "1 satu buah handphone merk samsung warna abu abu",
+      "line": 196,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 48,
+      "id": "p196"
+    },
+    {
+      "text": "1 satu buah handphone merk iphone 4",
+      "line": 197,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 35,
+      "id": "p197"
+    },
+    {
+      "text": "1 satu buah handphone merk nokia seri",
+      "line": 198,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 37,
+      "id": "p198"
+    },
+    {
+      "text": "9300 warna abu abu",
+      "line": 199,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 18,
+      "id": "p199"
+    },
+    {
+      "text": "1 satu buah handphone merk nokia seri expres 5310 warna hitam",
+      "line": 200,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "p200"
+    },
+    {
+      "text": "1 satu buah tablet merk advan warna putih",
+      "line": 201,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 41,
+      "id": "p201"
+    },
+    {
+      "text": "7 tujuh buah jam tangan berbagai macam merk",
+      "line": 202,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 43,
+      "id": "p202"
+    },
+    {
+      "text": "4 empat buah cincin batu permata",
+      "line": 203,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 32,
+      "id": "p203"
+    },
+    {
+      "text": "1 satu untai kalung emas seberat 10 gram",
+      "line": 204,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 40,
+      "id": "p204"
+    },
+    {
+      "text": "1 satu buah liontin seberat 5 gram",
+      "line": 205,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 34,
+      "id": "p205"
+    },
+    {
+      "text": "3 tiga pasang giwang",
+      "line": 206,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "p206"
+    },
+    {
+      "text": "uang tunai sejumlah rp 15 000 000 lima belas juta rupiah adalah milik edi kunto baskoro",
+      "line": 207,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 87,
+      "id": "p207"
+    },
+    {
+      "text": "dengan demikian unsur ini telah terpenuhi",
+      "line": 208,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 41,
+      "id": "p208"
+    },
+    {
+      "text": "ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 209,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p209"
+    },
+    {
+      "text": "bahwa perbuatan para terdakwa mengambil barang barang milik saksi edi kunto baskoro karena hendak dimiliki tanpa seijin dan tanpa sepengetahuan pemiliknya dan hasil kejahatan tersebut dibagi untuk para terdakwa serta saksi sri sugiharto alias antok dan saksi sri hartanto dimana saksi sri sugiharto alias antok alias begok bin sri karnanto mendapat bagian uang sebesar rp 350 000 dan ketika dilakukan penangkapan telah disita dari saksi sri sugiharto uang sebesar rp 130 000 seratus tiga puluh ribu rupiah terdakwa sarsito alias pakdhe sekitar rp 700 000 dan terdakwa tatak nugroho waskito sebesar rp 50 000 dan uang sebesar rp 1 550 000 dipergunakan para terdakwa bersama 2 pelaku lainnya",
+      "line": 210,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 689,
+      "id": "p210"
+    },
+    {
+      "text": "dengan demikian unsur ini terpenuhi dan terbukti",
+      "line": 211,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 48,
+      "id": "p211"
+    },
+    {
+      "text": "ad 5 unsur pencurian yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 212,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 78,
+      "id": "p212"
+    },
+    {
+      "text": "bahwa didepan persidangan terungkap bahwa perbuatan mengambil barang barang milik saksi edi konto baskoro tersebut diatas sudah tersebut diatas dengan harapan direncanakan terlebih dahulu bersama ketiga orang teman laki laki pelaku tidak ketahuan ataupun tertangkap yaitu pada hari rabu tanggal 27 januari 2016 sekitar pukul 07 00 wib ada di rumah terdakwa sarsito alias pak dhe selanjutnya membagi tugas peran masing masing yaitu",
+      "line": 213,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 430,
+      "id": "p213"
+    },
+    {
+      "text": "saksi sri hartanto berperan sebagai yang disuruh oleh sri sugiharto guna mencari orang untuk melakukan pencurian yang lalu menghubungi terdakwa sarsito alias pak dhe dan memberitahukan letak rumah yang akan mencari sasaran",
+      "line": 214,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 222,
+      "id": "p214"
+    },
+    {
+      "text": "terdakwa tatak nugroho waskita berperan sebagai yang mengantar terdakwa sarsito alias pak dhe menuju rumah yang menjadi sasaran dan menjemput kembali serta yang mengawasi sekitar tempat tersebut",
+      "line": 215,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 194,
+      "id": "p215"
+    },
+    {
+      "text": "saksi sri sugiharto berperan sebagai yang menggambar atau memberikan informasi rumah yang menjadi sasaran maupun ada atau tidaknya pemilik rumah berada di rumah tersebut terdakwa sarsito alias pak dhe berperan sebagai yang menjugil mencongkel pintu rumah dan masuk ke dalam rumah serta yang mengambil barang barang yang ada di dalam rumah tersebut",
+      "line": 216,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 347,
+      "id": "p216"
+    },
+    {
+      "text": "dengan demikian unsur ini terpenuhi dan terbukti",
+      "line": 217,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 48,
+      "id": "p217"
+    },
+    {
+      "text": "ad 6 unsur pencurian yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak",
+      "line": 218,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 135,
+      "id": "p218"
+    },
+    {
+      "text": "bahwa didepan persidangan terungkap",
+      "line": 219,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 35,
+      "id": "p219"
+    },
+    {
+      "text": "bahwa berawal pada hari selasa tanggal 26 januari 2016 sekira jam 19 30 wib saksi sri sugiharto alias antok alias begok bin sri karnanto sedang nongkrong di pinggir jalan di seberang rumah milik tetangga saksi sri sugiharto alias antok alias begok bin sri karnanto yaitu saksi edi kunto baskoro di jl bima nomor 29 rt 06 rw 01 kel serengan kec serengan kota surakarta kemudian timbul niat saksi sri sugiharto alias antok alias begok bin sri karnanto untuk melakukan pencurian di rumah tetangganya tersebut",
+      "line": 220,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 505,
+      "id": "p220"
+    },
+    {
+      "text": "bahwa kemudian keesokan hari yaitu pada hari rabu tanggal 27 januari 2016 sekira jam 06 30 wib saat saksi sri sugiharto alias antok alias begok bin sri karnanto lewat di kp kajen kel danukusuman kec serengan kota surakarta telah berpapasan dan bertemu dengan saksi sri hartanto alias kembar paimo bin supad alm selanjutnya saksi sri sugiharto alias antok alias begok bin sri karnanto bertanya pada saksi sri hartanto alias kembar paimo bin supad alm mas kowe duwe opo ora konco sing gelem garap omah kosong bahasa indonesia mas kamu punya apa tidak teman yang mau mencuri rumah kosong yang dijawab oleh saksi sri hartanto alias kembar paimo bin supad alm yo mengko aku kabari bahasa indonesia ya nanti aku kabari",
+      "line": 221,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 712,
+      "id": "p221"
+    },
+    {
+      "text": "bahwa kemudian saksi sri hartanto alias kembar paimo bin supad alm menghubungi terdakwa sarsito alias pakdhe bin suwadi alm dan mengatakan ada perkerjaan yang artinya ada pekerjaan mengambil barang orang lain tanpa ijin dan selanjutnya terdakwa sarsito alias pakdhe bin suwadi alm mengirimkan sms kepada terdakwa tatak nugroho waskito alias tatak bin sukardi ketika ia masih berada di rumah dimana ia disuruh kerumah terdakwa sar sit o lias pakdhe bin suwadi alm dengan alasan ada garapan pekerjaan yang perlu dikerjakan kemudian dengan naik sepeda motor merk suzuki smash nomor polisi ad 6730 qs milikterdakwa tatak nugroho waskito alias tatak bin sukardi langsung menuju ke rumahnya terdakwa sarsito alias pak dhe tersebut dan setelah sampai di rumah terdakwa sarsito alias pakdhe bin suwadi terdakwa tatak nugroho waskito alias tatak bin sukardi diberitahu oleh terdakwa sarsito alias pak dhe bila dirinya",
+      "line": 222,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 908,
+      "id": "p222"
+    },
+    {
+      "text": "alm yang memberitahu telah dihubungi oleh saksi sri hartanto alias kembar paimo bin supad telah disuruh oleh saksi sri sugiharto alias antok alias begok bin sri karnanto untuk mencari orang untuk menggarap melakukan pencurian pada sebuah rumah milik korban saksi i di jl bima no 29 rt 06 rw 01 kel serengan kec serengan kota surakarta atas tawaran tersebut ia menyanggupinya",
+      "line": 223,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 374,
+      "id": "p223"
+    },
+    {
+      "text": "bahwa selanjutnya sekitar pukul 07 30 wib saat saksi sri sugiharto alias antok alias begok bin sri karnanto berada di rumah didatangi oleh saksi sri hartanto alias kembar paimo bin supad alm yang memberitahu bila dirinya telah mendapat orang yang mau melakukan pencurian itu saksi sri rumah kosong tersebut saat hartanto alias kembar paimo bin supad alm mengajak saksi sri sugiharto alias antok alias begok bin sri karnanto untuk ketemu dengan orang tersebut di rumahnya di kp semanggi rt 02 rw 04 kel semanggi kec pasar kliwon kota surakarta dan saat sampai di tempat tujuan saksi sri sugiharto alias antok alias begok bin sri karnanto langsung dikenalkannya pada 2 dua orang laki laki yaitu terdakwa sarsito alias pak dhe bin suwadi alm dan terdakwa tatak nugroho waskito alias tatak bin sukardi kemudian pada pertemuan tersebut saksi sri sugiharto alias antok lias begok bin sri karnanto memberitahu bila ada rumah kosong yaitu miik saksi edi kunto baskoro di jl bima nomor 29 rt 06 rw 01 kel serengan kec serengan kota surakarta karena pemiliknya tiap jam 08 00 wib sudah berangkat kerja serta saat itu saksi sri sugiharto alias antok alias begok bin sri karnanto juga memberitahu letak dan arah jalan menuju rumah tersebut selanjutnya saksi sri sugiharto alias antok alias begok bin sri karnanto bersama saksi sri hartanto alias kembar paimo bin supad alm terdakwa sarsito alias pak dhe dan terdakwa tatak bin sukardi merencanakan peran tugas masing masing kurang lebih pukul 08 00 wib saksi sri sugiharto alias antok alias begok bin sri karnanto bersama saksi sri hartanto alias kembar paimo bin supad alm pamit pulang sedang terdakwa sarsito alias pak dhe dan terdakwa tatak bin sukardi dengan berboncengan naik sepeda motor suzuki smash nomor polisi ad 6730 qs berangkat menuju sasaran rumah tersebut diatas",
+      "line": 224,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1815,
+      "id": "p224"
+    },
+    {
+      "text": "bahwa selanjutnya setelah sampai di depan rumah sasaran langsung terdakwa sarsito alias pak dhe turun dari sepeda motor serta menjugil mencongkel pintu rumah dengan menggunakan besi gepeng pipih sepanjang kurang lebih 30 cm yang dibawanya lalu pintu tersebut ditutupnya dari dalam sedang tatak bin sukardi menunggu di luar rumah kurang lebih 25 meter jauhnya di sebelah selatan rumah tersebut sambil mengawasi situasi sekitar tempat tersebut",
+      "line": 225,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 441,
+      "id": "p225"
+    },
+    {
+      "text": "bahwa saat setelah pintu rumah tersebut berhasil dijugil dicongkel langsung terdakwa sarsito alias pak dhe masuk ke dalam rumah tersebut serta mencari barang berharga yang lalu terdakwa sarsito alias pak dhe menjugil mencongkel lemari pakaian serta mengambil barang barang berupa",
+      "line": 226,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 279,
+      "id": "p226"
+    },
+    {
+      "text": "1 satu buah handphone merk samsung warna abu abu",
+      "line": 227,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 48,
+      "id": "p227"
+    },
+    {
+      "text": "1 satu buah handphone merk iphone 4",
+      "line": 228,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 35,
+      "id": "p228"
+    },
+    {
+      "text": "1 satu buah handphone merk nokia seri",
+      "line": 229,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 37,
+      "id": "p229"
+    },
+    {
+      "text": "9300 warna abu abu",
+      "line": 230,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 18,
+      "id": "p230"
+    },
+    {
+      "text": "1 satu buah handphone merk nokia seri expres 5310 warna hitam",
+      "line": 231,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "p231"
+    },
+    {
+      "text": "1 satu buah tablet merk advan warna putih",
+      "line": 232,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 41,
+      "id": "p232"
+    },
+    {
+      "text": "7 tujuh buah jam tangan berbagai macam merk",
+      "line": 233,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 43,
+      "id": "p233"
+    },
+    {
+      "text": "4 empat buah cincin batu permata",
+      "line": 234,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 32,
+      "id": "p234"
+    },
+    {
+      "text": "1 satu untai kalung emas seberat 10 gram",
+      "line": 235,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 40,
+      "id": "p235"
+    },
+    {
+      "text": "1 satu buah liontin seberat 5 gram",
+      "line": 236,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 34,
+      "id": "p236"
+    },
+    {
+      "text": "3 tiga pasang giwang",
+      "line": 237,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "p237"
+    },
+    {
+      "text": "uang tunai sejumlah rp 15 000 000 lima belas juta rupiah dengan dimasukkan ke dalam tas ransel warna hitam yang sebelumnya dibawa terdakwa sarsito alias pakdhe dari rumah",
+      "line": 238,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 170,
+      "id": "p238"
+    },
+    {
+      "text": "bahwa selanjutnya setelah menguasai barang barang tersebutterdakwa sarsito alias pak dhe keluar dari rumah tersebut serta memanggil terdakwa tatak nugroho waskito alias tatak bin sukardi tersebut yang rumah yang menunggu di sebelah selatan lalu berboncengan naik sepeda motor ke rumah terdakwa sarsito alias pakdhe",
+      "line": 239,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 314,
+      "id": "p239"
+    },
+    {
+      "text": "bahwa sesampai di rumah terdakwa sarsito alias pakdhe menghubungi saksi sri hartanto alias kembar paimo bin supad alm dan saksi sri sugiharto alias antok alias begok bin karnanto agar ke rumah terdakwa sarsito alias pakdhe dan sambil menunggu kedua orang tersebut datang saat itu terdakwa sarsito alias pakdhe mengambil dulu uang hasil pencurian sebanyak rp 700 000 tujuh ratus ribu rupiah yang lalu disembunyikan di dalam saku celananya saat setelah saksi sri hartanto alias kembar paimo bin supad alm dan saksi sri sugiharto alias antok alias begok bin karnanto datang langsung mereka berempat membuka tas ransel tersebut saat itu saksi sri sugiharto alias antok alias begok bin karnanto meminta lalu uang bagiannya yang terdakwa sarsito alias pakdhe memberikan uang sejumlah rp 350 000 tiga ratus lima puluh ribu rupiah sedang terdakwa tatak nugroho waskito alias tatak bin sukardi meminta uang bensin yang lalu oleh terdakwa sarsito alias pakdhe diberikan rp 50 000 lima puluh ribu rupiah sedang sisanya sejumlah rp 1 550 000 dibawa oleh terdakwa sarsito alias pakdhe",
+      "line": 240,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1071,
+      "id": "p240"
+    },
+    {
+      "text": "bahwa selanjutnya pada hari itu pula sekitar pukul 15 00 wib terdakwa sarsito alias pakdhe mengajak terdakwa tatak nugroho waskito alias tatak bin sukardi untuk melarikan diri dengan pergi ke rumah teman laki laki terdakwa sarsito alias pakdhe bernama darmaji di daerah kec mondokan kab sragen belum tertangkap masih dalam pencarian petugas polisi serta untuk menjualkan barang barang hasil pencurian tersebut diatas dan saat setelah sampai langsung terdakwa sarsito alias pakdhe menyuruh terdakwa tatak nugroho waskito alias tatak bin sukardi untuk menjemput saksi sri hartanto alias kembar paimo bin supad alm dan saksi sri sugiharto alias antok alias begok bin karnanto untuk diajak ke rumahnya darmaji tersebut",
+      "line": 241,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 714,
+      "id": "p241"
+    },
+    {
+      "text": "bahwa kemudian setelah mereka berempat kumpul di rumahnya darmaji terdakwa sarsito alias pakdhe membuka langsung tas dan memperlihatkan isinya pada darmaji dam saat itu terdakwa sarsito alias pakdhe mengambil salah satu barang hasil pencurian berupa sebuah jam tangan merk guess lalu dicoba ditangannya serta dibawanya kemudian tas ransel berikut isinya tersebut oleh terdakwa sarsito alias pakdhe diserahkan pada darmaji untuk dijualkan",
+      "line": 242,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 437,
+      "id": "p242"
+    },
+    {
+      "text": "selanjutnya saat itu mereka berempat bermaksud menyuruh darmaji untuk mencarikan rumah kontrakkan di daerah tersebut namun menurut darmaji di kampungnya tidak ada rumah yang dikontrakkan lalu darmaji mencarikan tempat menginap untuk mereka berempat di rumah teman laki lakinya yang berjarak kurang lebih 10 km dari rumah darmaji tersebut untuk tersebut dan selama berada di rumah mencukupi kebutuhan sehari hari mereka berempat menggunakan uang sejumlah rp 1 550 000 satu juta lima ratus lima puluh ribu rupiah tersebut diatas dan uang sejumlah rp 700 000 tujuh ratus ribu rupiah yang sebelumnya oleh terdakwa sarsito alias pakdhe disembunyikan di saku celananya juga ikut habis digunakan untuk minum minuman keras bersama",
+      "line": 243,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 722,
+      "id": "p243"
+    },
+    {
+      "text": "bahwa selanjutnya pada hari jum at tanggal 29 januari 2016 sekitar pukul 07 30 wib saat mereka berempat sedang duduk duduk santai di rumah tersebut diatas tiba tiba telah datang petugas polisi dari polres langsung menangkap serta membawa mereka sukoharjo yang berempat ke polres sukoharjo guna pengusutan lebih lanjut dan saat diinterogasi akhirnya terdakwa sarsito alias pakdhe mengakui bila telah melakukan perbuatan pidana pencurian di wilayah hukum polres sukoharjo selain itu terdakwa sarsito alias pakdhe juga mengakui telah melakukan perbuatan pencurian bersama para terdakwa di wilayah hukum polsek serengan surakarta",
+      "line": 244,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 625,
+      "id": "p244"
+    },
+    {
+      "text": "dengan demikian unsur ini terpenuhi dan terbukti",
+      "line": 245,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 48,
+      "id": "p245"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis akan mempertimbangkan apakah berdasarkan fakta fakta hukum di persidangan para terdakwa dapat dinyatakan bersalah telah melakukan tindak pidana yang didakwakan kepada mereka",
+      "line": 166,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 209,
+      "id": "c166"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal yakni sebagaimana diatur dan diancam dalam pasal 363 ayat 1 ke 4 dan ke 5 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 167,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 202,
+      "id": "c167"
+    },
+    {
+      "text": "1 barang siapa 2 mengambil sesuatu barang 3 seluruh atau sebagian kepunyaan orang lain 4 dengan maksud untuk dimiliki secara melawan hukum 5 pencurian yang dilakukan oleh dua orang atau lebih dengan bersekutu 6 pencurian yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak",
+      "line": 168,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 335,
+      "id": "c168"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-4 dan ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 166,
+        "start_column": 0,
+        "end_line": 245,
+        "end_column": 48
+      },
+      "passage_ids": [
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204",
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238",
+        "p239",
+        "p240",
+        "p241",
+        "p242",
+        "p243",
+        "p244",
+        "p245"
+      ],
+      "context_ids": [
+        "c166",
+        "c167",
+        "c168"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 168,
+            "start_column": 336,
+            "end_line": 171,
+            "end_column": 50
+          },
+          "passage_ids": [
+            "p168",
+            "p169",
+            "p170",
+            "p171"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 172,
+            "start_column": 0,
+            "end_line": 193,
+            "end_column": 212
+          },
+          "passage_ids": [
+            "p172",
+            "p173",
+            "p174",
+            "p175",
+            "p176",
+            "p177",
+            "p178",
+            "p179",
+            "p180",
+            "p181",
+            "p182",
+            "p183",
+            "p184",
+            "p185",
+            "p186",
+            "p187",
+            "p188",
+            "p189",
+            "p190",
+            "p191",
+            "p192",
+            "p193"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur seluruh atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 194,
+            "start_column": 0,
+            "end_line": 208,
+            "end_column": 41
+          },
+          "passage_ids": [
+            "p194",
+            "p195",
+            "p196",
+            "p197",
+            "p198",
+            "p199",
+            "p200",
+            "p201",
+            "p202",
+            "p203",
+            "p204",
+            "p205",
+            "p206",
+            "p207",
+            "p208"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 209,
+            "start_column": 0,
+            "end_line": 211,
+            "end_column": 48
+          },
+          "passage_ids": [
+            "p209",
+            "p210",
+            "p211"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur pencurian yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 212,
+            "start_column": 0,
+            "end_line": 217,
+            "end_column": 48
+          },
+          "passage_ids": [
+            "p212",
+            "p213",
+            "p214",
+            "p215",
+            "p216",
+            "p217"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6 unsur pencurian yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak",
+          "source_span": {
+            "start_line": 218,
+            "start_column": 0,
+            "end_line": 245,
+            "end_column": 48
+          },
+          "passage_ids": [
+            "p218",
+            "p219",
+            "p220",
+            "p221",
+            "p222",
+            "p223",
+            "p224",
+            "p225",
+            "p226",
+            "p227",
+            "p228",
+            "p229",
+            "p230",
+            "p231",
+            "p232",
+            "p233",
+            "p234",
+            "p235",
+            "p236",
+            "p237",
+            "p238",
+            "p239",
+            "p240",
+            "p241",
+            "p242",
+            "p243",
+            "p244",
+            "p245"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 166,
+    "end_line": 245,
+    "source_span": {
+      "start_line": 166,
+      "start_column": 0,
+      "end_line": 245,
+      "end_column": 48
+    },
+    "notes": [
+      "The opening element inventory and Ad 1 heading run together on line 168; Ad 1 starts at the explicit heading."
+    ]
+  }
+}

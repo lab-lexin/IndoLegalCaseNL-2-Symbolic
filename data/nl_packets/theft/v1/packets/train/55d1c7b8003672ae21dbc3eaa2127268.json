@@ -1,0 +1,459 @@
+{
+  "packet_id": "55d1c7b8003672ae21dbc3eaa2127268",
+  "case_id": "55d1c7b8003672ae21dbc3eaa2127268",
+  "case_label": "55d1c7b8003672ae21dbc3eaa2127268.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/55d1c7b8003672ae21dbc3eaa2127268.xml",
+    "sha256": "7e8c8442d840fbfedba11c66b3396d0ddf9c7d6aa45d97d508e6f1f2c756190a",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 147,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p147"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur setiap orang adalah orang perseorangan atau korporasi sebagai subyek hukum yang mempunyai kesempurnaan daya pikir dan tidak cacat mental serta kepadanya dapat dibebani pertanggungjawaban pidana",
+      "line": 148,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 236,
+      "id": "p148"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara ini telah diajukan seorang laki laki dewasa yang sehat jasmani dan rohani bernama imam supardi bin moh ngadenan dengan identitas lengkap tersebut diatas yang diakui didalam persidangan serta yang tercantum dalam surat dakwaan yang selama persidangan mampu menjawab semua pertanyaan dengan baik sehinga dapat disimpulkan mempunyai kesempurnaan daya pikir dan tidak cacat mental serta kepadanya dapat dibebani pertanggungjawaban pidana",
+      "line": 149,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 463,
+      "id": "p149"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka unsur tersebutmenurut hukum telah terpenuhi",
+      "line": 150,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 105,
+      "id": "p150"
+    },
+    {
+      "text": "ad 2 dengan sengaja dan melawan hukum",
+      "line": 151,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 37,
+      "id": "p151"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan sengaja adalah perbuatan mana yang dilakukan dengan kesadaran akan akibat dari perbuatan tersebut",
+      "line": 152,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 134,
+      "id": "p152"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan melawan hukum adalah akibat perbuatan yang bertentangan dengan hukum diatur juga oleh hukum walaupun akibat itu memang tidak dikehendaki oleh yang melakukan perbuatan tersebut apabila suatu barang berada dalam kekuasaan orang bukan karena kejahatan tetapi karena perbuatan yang sah kemudian orang yang diberi kepercayaan untuk menyimpandan sebagainya itu menguasai barang tersebut untuk kepentingan diri sendiri secara melawan hukum",
+      "line": 153,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 469,
+      "id": "p153"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta dipersidangan berdasarkan keterangan saksi saksi dan terdakwa yang saling bersesuain dan dihubungkan dengan barang bukti bahwa bermula terdakwa imam supardi bin moh ngadenan sedang membutuhkan uang untuk kebutuhan hidup dan ingin mendapatkan uang secara mudah selanjutnya terdakwa memutuskan untuk merental mobil akan tetapi dengan niatan akan menjadikan mobil yang dirental tersebut sumber atau cara mendapatkan uang banyak dengan cepat yaitu akan digadaikan tersebut kepada orang lain seolah olah kendaraan tersebut adalah mlik terdakwa sendiri",
+      "line": 154,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 586,
+      "id": "p154"
+    },
+    {
+      "text": "menimbang bahwa untuk mendapatkan uang sebagaimana uraian diatas pada hari minggu tanggal 18 desember 2016 sekitar pukul 1 00 wib terdakwa mendatangi saksi muklasin yang berprofesi sebagai pengusaha rental mobil setelah bertemu dengan saksi muklasin dan mengutarakan niatnya untuk merental mobil dengan alasan untuk keperluan keluarga di cilacap tidak lama kemudian kesepakatan tercapai dimana kesepakatan tersebut adalah terdakwa merental mobil merk suzuki apv warna hitam nomor polisi r",
+      "line": 155,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 488,
+      "id": "p155"
+    },
+    {
+      "text": "8524 h tahun 2010 selama tiga hari dengan biaya rental per hari sebesar rp 250 000 dua ratus lima puluh ribu rupiah dan biaya rental akan dibayarkan setelah waktu perjanjian selesai yaitu 3 tiga hari",
+      "line": 156,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "p156"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya setelah terjadi kesepakatan tersebut terdakwa pulang dari rumah saksi muklasin dengan membawa mobil mobil merk suzuki apv warna hitam nomor polisi r",
+      "line": 157,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 176,
+      "id": "p157"
+    },
+    {
+      "text": "8524 h tahun 2010 beserta stnk nya terdakwa membawa kendaraan tersebut hanya disektar sumpyuh gombong karanganyar kebumen dan tidak sebagaimana alasan terdakwa untuk keperluan keluarga ke cilacap",
+      "line": 158,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 195,
+      "id": "p158"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya pada hari jumat tanggal 23 desember 2016 sekira pukul 14 00 wi terdakwa sebagaimana niatan awal yaitu merental mobil untuk mendapatkan uang dengan tanpa seijin dari pemiliknya digadaikan kepada saksi sunarto yang beralamat di dukuh saryono desa pekuncen rt 02 rw 04 kecamatan sempor kabupaten kebumen propinsi jawa tengah bahwa dengan alasan sedang butuh uang dan menerangkan asal usul kendaran tersebut adalah milik pengusaha genteng didaerah sruweng serta terdakwa berjanji untuk menebus secepatnya selanjutnya saksi sunarto menerima alasan tersebut dan bersedia untuk menggadai dengan uang sebesar rp 10 000 000 sepuluh juta rupiah",
+      "line": 159,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 662,
+      "id": "p159"
+    },
+    {
+      "text": "menimbang bahwa saksi muklasin sebagai pemilik kendaran yang merasa kehilangan atau merasa dirugikan akibat perbuatan terdakwa pada tanggal 23 januari 2017 melaporkan perbuatan terdakwa ke polsek sruweng",
+      "line": 160,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "p160"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka unsur tersebutmenurut hukum telah terpenuhi",
+      "line": 161,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 105,
+      "id": "p161"
+    },
+    {
+      "text": "ad 3 memiliki barang sesuatu yang seluruhnya atau sebagian adalah kepunyaan orang lain",
+      "line": 162,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "p162"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud memiliki barang sesuatu adalah mengambil barang milik orang lain",
+      "line": 163,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 94,
+      "id": "p163"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur sebagian atau seluruhnya milik orang lain adalah sebagian yaitu dimana penguasaan atas barang itu sudah ada pada pelaku tapi penguasaan itu terjadi secara sah benda yang diambil haruslah barang benda yang dimiliki baik seluruhnya ataupun sebagian oleh orang lain",
+      "line": 164,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 305,
+      "id": "p164"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta dipersidangan berdasarkan keterangan saksi saksi terdakwa yang saling bersesuaian dan dihubungkan dengan barang bukti bahwa bermula terdakwa imam supardi bin moh ngadenan sedang membutuhkan uang untuk kebutuhan hidup dan ingin mendapatkan uang secara mudah selanjutnya terdakwa memutuskan untuk merental mobil akan tetapi dengan niatan akan menjadikan mobil yang dirental tersebut sumber atau cara mendapatkan uang banyak dengan cepat yaitu akan digadaikan tersebut kepada orang lain seolah olah kendaraan tersebut adalah mlik terdakwa sendiri",
+      "line": 165,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 583,
+      "id": "p165"
+    },
+    {
+      "text": "menimbang bahwa untuk mendapatkan uang sebagaimana uraian diatas pada hari minggu tanggal 18 desember 2016 sekira pukul 14 00 wib terdakwa mendatangi saksi muklasin yang berprofesi sebagai pengusaha rental mobil setelah bertemu dengan saksi muklasin dan mengutarakan niatnya untuk merental mobil dengan alasan untuk keperluan keluarga di cilacap tidak lama kemudian kesepakatan tercapai dimana kesepakatan tersebut adalah terdakwa merental mobil merk suzuki apv warna hitam nomor polisi r",
+      "line": 166,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 488,
+      "id": "p166"
+    },
+    {
+      "text": "8524 h tahun 2010 selama tiga hari dengan biaya rental per hari sebesar rp 250 000 dua ratus lima puluh ribu rupiah dan biaya rental akan dibayarkan setelah waktu perjanjian selesai yaitu 3 tiga hari",
+      "line": 167,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "p167"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya setelah terjadi kesepakatan tersebut terdakwa pulang dari rumah saksi muklasin dengan membawa mobil mobil merk suzuki apv warna hitam nomor polisi r",
+      "line": 168,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 176,
+      "id": "p168"
+    },
+    {
+      "text": "8524 h tahun 2010 beserta stnk nya terdakwa membawa kendaraan tersebut hanya disektar sumpyuh gombong karanganyar kebumen dan tidak sebagaimana alasan terdakwa untuk keperluan keluarga ke cilacap",
+      "line": 169,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 195,
+      "id": "p169"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya pada hari jumat tanggal 23 desember 2016 sekira pukul 14 00 wi terdakwa sebagaimana niatan awal yaitu merental mobil untuk mendapatkan uang dengan tanpa seijin dari pemiliknya digadaikan kepada saksi sunarto yanag beralamat di dukuh saryono desa pekuncen rt 02 rw 04 kecamatan sempor kabupaten kebumen propinsi jawa tengah bahwa dengan alasan sedang butuh uang dan menerangkan asal usul kendaran tersebut adalah milik pengusaha genteng didaerah sruweng serta terdakwa berjanji untuk menebus secepatnya selanjutnya saksi sunarto menerima alasan tersebut dan bersedia untuk menggadai dengan uang sebesar rp 10 000 000 sepuluh juta rupiah",
+      "line": 170,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 663,
+      "id": "p170"
+    },
+    {
+      "text": "menimbang bahwa saksi muklasin sebagai pemilik kendaran yang merasa kehilangan atau merasa dirugikan akibat perbuatan terdakwa pada tanggal 23 januari 2017 melaporkan perbuatan terdakwa ke polsek sruweng",
+      "line": 171,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "p171"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka unsur tersebutmenurut hukum telah terpenuhi",
+      "line": 172,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 105,
+      "id": "p172"
+    },
+    {
+      "text": "ad 4 dan barang itu ada dalam tangannya bukan karena kejahatan",
+      "line": 173,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 62,
+      "id": "p173"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta dipersidangan berdasarkan keterangan saksi saksi terdakwa yang saling bersesuian dan dihubungkan dengan barang buktibahwa bermula terdakwa imam supardi bin moh ngadenan sedang membutuhkan uang untuk kebutuhan hidup dan ingin mendapatkan uang secara mudah selanjutnya terdakwa memutuskan untuk merental mobil akan tetapi dengan niatan akan menjadikan mobil yang dirental tersebut sumber atau cara mendapatkan uang banyak dengan cepat yaitu akan digadaikan tersebut kepada orang lain seolah olah kendaraan tersebut adalah mlik terdakwa sendiri",
+      "line": 174,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 581,
+      "id": "p174"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas maka unsur tersebutmenurut hukum telah terpenuhi",
+      "line": 175,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 105,
+      "id": "p175"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum tersebut di atas selanjutnya majelis hakim akan mempertimbangkan apakah perbuatan terdakwa tersebut dapat dipersalahkan melanggar pasal yang didakwakan kepadanya",
+      "line": 139,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 207,
+      "id": "c139"
+    },
+    {
+      "text": "menimbang bahwa terdakwa dihadapkan dipersidangan dengan dakwaan alternatif pertama melanggar pasal 378 kuhp atau kedua melanggar pasal 372 kuhp",
+      "line": 140,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 144,
+      "id": "c140"
+    },
+    {
+      "text": "menimbang bahwa oleh karena dakwaan penuntut umum bersifat alternatif maka selanjutnya majelis hakim akan mempertimbangkan dakwaan penuntut umum yang paling sesuai antara fakta fakta hukum dengan rumusan unsur dari pasal yang didakwakan yaitu dakwaan alternatif kedua yaitu melanggar pasal 372 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 141,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 341,
+      "id": "c141"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 142,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c142"
+    },
+    {
+      "text": "2 dengan sengaja dan melawan hukum",
+      "line": 143,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 34,
+      "id": "c143"
+    },
+    {
+      "text": "3 memiliki barang sesuatu barang yang seluruhnya atau sebagian adalah kepunyaan orang lain",
+      "line": 144,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 90,
+      "id": "c144"
+    },
+    {
+      "text": "4 dan barang itu ada dalam tangannya bukan karena kejahatan",
+      "line": 145,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "c145"
+    },
+    {
+      "text": "menimbang bahwa majelis hakim akan mempertimbangkan unsur unsur tersebut diatas sebagai berikut",
+      "line": 146,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "c146"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 372 KUHP"
+      ],
+      "charge": "dakwaan alternatif kedua",
+      "source_span": {
+        "start_line": 140,
+        "start_column": 0,
+        "end_line": 175,
+        "end_column": 105
+      },
+      "passage_ids": [
+        "p147",
+        "p148",
+        "p149",
+        "p150",
+        "p151",
+        "p152",
+        "p153",
+        "p154",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175"
+      ],
+      "context_ids": [
+        "c140",
+        "c141",
+        "c142",
+        "c143",
+        "c144",
+        "c145",
+        "c146"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barang siapa",
+          "source_span": {
+            "start_line": 147,
+            "start_column": 0,
+            "end_line": 150,
+            "end_column": 105
+          },
+          "passage_ids": [
+            "p147",
+            "p148",
+            "p149",
+            "p150"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 dengan sengaja dan melawan hukum",
+          "source_span": {
+            "start_line": 151,
+            "start_column": 0,
+            "end_line": 161,
+            "end_column": 105
+          },
+          "passage_ids": [
+            "p151",
+            "p152",
+            "p153",
+            "p154",
+            "p155",
+            "p156",
+            "p157",
+            "p158",
+            "p159",
+            "p160",
+            "p161"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 memiliki barang sesuatu yang seluruhnya atau sebagian adalah kepunyaan orang lain",
+          "source_span": {
+            "start_line": 162,
+            "start_column": 0,
+            "end_line": 172,
+            "end_column": 105
+          },
+          "passage_ids": [
+            "p162",
+            "p163",
+            "p164",
+            "p165",
+            "p166",
+            "p167",
+            "p168",
+            "p169",
+            "p170",
+            "p171",
+            "p172"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 dan barang itu ada dalam tangannya bukan karena kejahatan",
+          "source_span": {
+            "start_line": 173,
+            "start_column": 0,
+            "end_line": 175,
+            "end_column": 105
+          },
+          "passage_ids": [
+            "p173",
+            "p174",
+            "p175"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 139,
+    "end_line": 175,
+    "source_span": {
+      "start_line": 139,
+      "start_column": 0,
+      "end_line": 175,
+      "end_column": 105
+    },
+    "notes": [
+      "Di luar blok terpilih, baris 177 menyebut dakwaan pertama terbukti dan dakwaan kedua tidak perlu dipertimbangkan, meski pembahasan unsur baris 141-175 memilih dakwaan alternatif kedua Pasal 372 KUHP. Kalimat itu dikecualikan sebagai kesimpulan akhir dakwaan."
+    ]
+  }
+}

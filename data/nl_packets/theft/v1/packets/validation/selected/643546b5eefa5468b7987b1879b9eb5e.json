@@ -1,0 +1,517 @@
+{
+  "packet_id": "643546b5eefa5468b7987b1879b9eb5e",
+  "case_id": "643546b5eefa5468b7987b1879b9eb5e",
+  "case_label": "643546b5eefa5468b7987b1879b9eb5e.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/643546b5eefa5468b7987b1879b9eb5e.xml",
+    "sha256": "1ea97e5555d838f1213b27ac60202acf2a99813fbbb03c1df2832741b1befd88",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 191,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p191"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barang siapa ialah menunjuk kepada manusia atau orang yang menjadi subjek hukum sebagai pendukung hak dan kewajiban yakni setiap orang atau siapa saja yang melakukan perbuatan pidana dan kepadanya dapat dimintakan pertanggungjawaban pidana atas perbuatannya",
+      "line": 192,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 300,
+      "id": "p192"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara ini telah dihadapkan dipersidangan terdakwa terdakwa bernama terdakwa i galih widi nugroho bin budiman jauhari dan terdakwa ii imron rosadi bin bunyati dengan segala identitas dan jati dirinya sesuai dengan surat dakwaan penuntut umum dan ternyata pula bahwa selama proses persidangan terdakwa terdakwa sehat jasmani dan rohani sehingga dapat mengikuti persidangan dengan baik dengan demikian terdakwa terdakwa dapat dimintakan pertanggungjawaban pidana atas perbuatan yang didakwakan kepada dirinya",
+      "line": 193,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 529,
+      "id": "p193"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur barang siapa telah terpenuhi",
+      "line": 194,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 66,
+      "id": "p194"
+    },
+    {
+      "text": "ad 2 mengambil barang sesuatu yang sebagian atau seluruhnya milik orang lain",
+      "line": 195,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 76,
+      "id": "p195"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi saksi dan keterangan terdakwa terdakwa dihubungkan dengan barang bukti terbukti bahwa terdakwa i dan terdakwa ii telah mengambil barang berupa 1 satu buah tas kecil dompet hp yang berisi uang tunai sebesar rp 400 000 00 empat ratus ribu rupiah hp nokia seri 2630 stnk honda supra nomor polisi aa 3088 nm an lusi afidha ktp an lusi afidha sim c an lusi afidha atm mandiri dan kunci kunci rumah milik saksi lusi afidha pada hari sabtu tanggal 16 mei 2009 sekira pukul 19 00 wib di jalan raya kebumen kutoarjo tepatnya di desa argopeni kec kebumen kab kebumen",
+      "line": 196,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 594,
+      "id": "p196"
+    },
+    {
+      "text": "menimbang 1 satu buah tas kecil dompet dengan isinya tersebut diatas seluruhnya adalah milik lusi afidha",
+      "line": 197,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 104,
+      "id": "p197"
+    },
+    {
+      "text": "menimbang bahwa dari uraian diatas hakim berpendapat unsur kedua telah terpenuhi",
+      "line": 198,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 80,
+      "id": "p198"
+    },
+    {
+      "text": "ad 3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 199,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "p199"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi saksi dan keterangan terdakwa terdakwa dihubungkan dengan barang bukti terbukti bahwaterdakwa i dan terdakwa ii dalam mengambil 1 satu buah tas kecil dompet hp dengan isi yang terdapat didalam dompet tersebut dilakukan tanpa ijin dari lusi afidha dan maksud terdakwa i dan terdakwa ii mengambil tas kecil atau dompet tersebut adalah untuk memiliki isi dalam dompet tersebut",
+      "line": 200,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 411,
+      "id": "p200"
+    },
+    {
+      "text": "menimbang bahwa hakim berkesimpulan dengan tanpa ijinya terdakwa i dan terdakwa ii dalam mengambil dompet beserta isinya kepada lusi afidha termasuk dalam secara melawan hukum",
+      "line": 201,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 175,
+      "id": "p201"
+    },
+    {
+      "text": "menimbang bahwa dari uraian diatas hakim berpendapat unsur ketiga telah pula terpenuhi",
+      "line": 202,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "p202"
+    },
+    {
+      "text": "ad 4 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud akan menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan supaya ada kesempatan bagi dirinya sendiri atau bagi kawannya yang turut melakukan kejahatan itu akan melarikan diri atau supaya barang yang dicuri itu tetap ada ditangannya",
+      "line": 203,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 358,
+      "id": "p203"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi saksi dan keterangan terdakwa terdakwa dihubungkan dengan barang bukti terbukti bahwa pada hari sabtu tanggal 16 mei 2009 sekira pukul 19 00 saat terdakwa i dan terdakwa ii dalam perjalanan pulang dari karangsari tepatnya di jalan raya kebumen kutoarjo tepatnya lagi di desa argopeni kec kebumen kab kebumen terdakwa ii melihat lusi afidha korban yang sedang mengendarai sepeda motor dengan keadaan ada tas kecil dompet hp yang tergantung di stang sebelah kiri melihat hal tersebut timbul niat dlam diri terdakwa ii yang kemudian diutarakan niatnya tersebut ke terdakwa i dengan berbicara kae ana mangsa kowe wani ra itu ada sasaran kamu berani nggak dan dijawab oleh terdakwa i yang sebelumnya melihat dahulu lusi afidha wani berani selanjutnya sepeda motor yang dikendarai terdakwa i kecepatannya ditambah sehingga dapat mendahului sepeda motor yang dikendarai lusi afidha dari sebelah kiri dan bersamaan dengan itu terdakwa i mengambil tas tersebut dan setelah berhasil memberikannya kepada terdakwa ii",
+      "line": 204,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1043,
+      "id": "p204"
+    },
+    {
+      "text": "menimbang bahwa dari uraian diatas hakim berkesimpulan terdakwa i dan terdakwa ii baik sebelum atau saat mengambil tas kecil atau dompet milik lusi afidha tidak ada diikuti oleh kekerasan atau ancaman kekerasan terhadap lusi afidha yang dimaksudkan untuk menyiapkan atau memudahkan terdakwa i dan terdakwa ii dalam mewujudkan niatnya mengambil tas tersebut",
+      "line": 205,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 356,
+      "id": "p205"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian hakim berpendapat unsur ke empat tidak terbukti",
+      "line": 206,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 79,
+      "id": "p206"
+    },
+    {
+      "text": "menimbang bahwa karena salah satu unsur dalam dakwaan primair penuntut umum yaitu pasal 365 ayat 2 ke 2 kuhp tidak terbukti maka terdakwa terdakwa tidak terbukti secara sah dan meyakinkan melakukan perbuatan sesuai dengan dakwaan primair yang diajukan oleh jaksa penuntut umum sehingga terdakwa terdakwa harus dibebaskan dari dakwaan primair tersebut",
+      "line": 207,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 350,
+      "id": "p207"
+    },
+    {
+      "text": "ad 1 barang siapa",
+      "line": 213,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p213"
+    },
+    {
+      "text": "menimbang bahwa unsur barang siapa tidak akan dipertimbangkan lagi oleh hakim karena telah dipertimbangkan dalam dakwaan sebelumnya dan unsur ini telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 214,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 200,
+      "id": "p214"
+    },
+    {
+      "text": "ad 2 mengambil barang sesuatu yang sebagian atau seluruhnya milik orang lain",
+      "line": 215,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 76,
+      "id": "p215"
+    },
+    {
+      "text": "menimbang bahwa unsur mengambil barang sesuatu yang sebagian atau seluruhnya milik orang lain tidak akan dipertimbangkan lagi oleh hakim karena telah dipertimbangkan dalam dakwaan sebelumnya dan unsur ini telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 216,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 259,
+      "id": "p216"
+    },
+    {
+      "text": "ad 3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 217,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "p217"
+    },
+    {
+      "text": "menimbang bahwa unsur dengan maksud untuk dmiliki secara melawan hukum tidak akan dipertimbangkan lagi oleh hakim karena telah dipertimbangkan dalam dakwaan sebelumnya dan unsur ini telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 218,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 236,
+      "id": "p218"
+    },
+    {
+      "text": "ad 4 yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 219,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 62,
+      "id": "p219"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan saksi saksi dan keterangan terdakwa terdakwa dihubungkan dengan barang bukti terbukti bahwa perbuatan mengambil satu buah tas kecil atau dompet milik lusi afidha yang berisi uang tunai sebesar rp 400 000 00 empat ratus ribu rupiah hp nokia seri 2630 stnk honda supra nomor polisi aa 3088 nm an lusi afidha ktp an lusi afidha sim c an lusi afidha atm mandiri dan kunci kunci rumah milik saksi lusi afidha pada hari sabtu tanggal 16 mei 2009 sekira pukul 19 00 wib di jalan raya kebumen kutoarjo tepatnya di desa argopeni kec kebumen kab kebumen dilakukan oleh terdakwa i dan terdakwa ii",
+      "line": 220,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 617,
+      "id": "p220"
+    },
+    {
+      "text": "menimbang bahwa saat itu lusi afidha korban melewati jembatan termasuk desa argopeni kec kebumen kab kebumen tiba tiba lusi afidha korban di salip oleh para terdakwa dari sebelah kiri dan bersamaan dengan itu terdakwa i galih yang mengendarai sepeda motor bersama dengan terdakwa ii mengambil dengan paksa tas kecil atau dompet hp milik lusi afidha yang tergantung di stang sebelah kiri",
+      "line": 221,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 386,
+      "id": "p221"
+    },
+    {
+      "text": "menimbang bahwa dari uraian diatas hakim berkesimpulan terdakwa i dan terdakwa ii dalam melakukan perbuatan mengambil satu buah tas kecil atau dompet hp milik lusi afidha beserta isi dompet tersebut termasuk dalam pengertian dilakukan secara bersekutu",
+      "line": 222,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 251,
+      "id": "p222"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian hakim berpendapat unsur keempat telah terpenuhi",
+      "line": 223,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 79,
+      "id": "p223"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang berdasarkan fakta hukum tersebut selanjutnya majelis hakim akan mempertimbangkan apakah perbuatan terdakwa telah memenuhi unsur unsur tindak pidana sebagaimana yang didakwakan jaksa penuntut umum",
+      "line": 183,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 205,
+      "id": "c183"
+    },
+    {
+      "text": "menimbang bahwa oleh karena terdakwa telah didakwa oleh penuntut umum dengan dakwaan subsidaritas yaitu primair melanggar pasal 365 ayat 1 ke 2 kuhp subsidair melanggar pasal 363 ayat 1 ke 4 kuhp maka hakim akan mempertimbangkan dakwaan primair terlebih dahulu apabila dakwaan primair telahterbukti maka dakwaan subsidair tidak perlu dipertimbangkan namun apabila dakwaan primair tidak terbukti maka hakim akan mempertimbangkan dakwaan subsidair",
+      "line": 184,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 445,
+      "id": "c184"
+    },
+    {
+      "text": "menimbang bahwa dalam dakwaan primair terdakwa didakwa melanggar pasal 365 ayat 2 ke 2 kuhp dengan unsur unsur sebagai berikut",
+      "line": 185,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 126,
+      "id": "c185"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 186,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c186"
+    },
+    {
+      "text": "2 mengambil barang sesuatu yang sebagian atau seluruhnya milik orang lain",
+      "line": 187,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 73,
+      "id": "c187"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 188,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c188"
+    },
+    {
+      "text": "4 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud akan menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan supaya ada kesempatan bagi dirinya atau bagi kawanannya yang turut melakukan kejahatan itu akan melarikan diri atau supaya barang yang dicuri itu tetap ada ditangannya",
+      "line": 189,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 349,
+      "id": "c189"
+    },
+    {
+      "text": "5 yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 190,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "c190"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan membuktikan dakwaan subsidair yaitu pasal 363 ayat 1 ke 4 kuhp yang memuat unsur unsur sebagai berikut",
+      "line": 208,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 149,
+      "id": "c208"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 209,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c209"
+    },
+    {
+      "text": "2 mengambil barang sesuatu yang sebagian atau seluruhnya milik orang lain",
+      "line": 210,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 73,
+      "id": "c210"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 211,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c211"
+    },
+    {
+      "text": "4 yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 212,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "c212"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat 2 ke 2 KUHP"
+      ],
+      "charge": "dakwaan primair",
+      "source_span": {
+        "start_line": 185,
+        "start_column": 0,
+        "end_line": 207,
+        "end_column": 350
+      },
+      "passage_ids": [
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204",
+        "p205",
+        "p206",
+        "p207"
+      ],
+      "context_ids": [
+        "c185",
+        "c186",
+        "c187",
+        "c188",
+        "c189",
+        "c190"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 191,
+            "start_column": 0,
+            "end_line": 194,
+            "end_column": 66
+          },
+          "passage_ids": [
+            "p191",
+            "p192",
+            "p193",
+            "p194"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 mengambil barang sesuatu yang sebagian atau seluruhnya milik orang lain",
+          "source_span": {
+            "start_line": 195,
+            "start_column": 0,
+            "end_line": 198,
+            "end_column": 80
+          },
+          "passage_ids": [
+            "p195",
+            "p196",
+            "p197",
+            "p198"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 199,
+            "start_column": 0,
+            "end_line": 202,
+            "end_column": 86
+          },
+          "passage_ids": [
+            "p199",
+            "p200",
+            "p201",
+            "p202"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan ...",
+          "source_span": {
+            "start_line": 203,
+            "start_column": 0,
+            "end_line": 206,
+            "end_column": 79
+          },
+          "passage_ids": [
+            "p203",
+            "p204",
+            "p205",
+            "p206"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "articles": [
+        "Pasal 363 ayat 1 ke 4 KUHP"
+      ],
+      "charge": "dakwaan subsidair",
+      "source_span": {
+        "start_line": 208,
+        "start_column": 0,
+        "end_line": 223,
+        "end_column": 79
+      },
+      "passage_ids": [
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223"
+      ],
+      "context_ids": [
+        "c208",
+        "c209",
+        "c210",
+        "c211",
+        "c212"
+      ],
+      "elements": [
+        {
+          "id": "a2_u1",
+          "heading": "ad 4 yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 219,
+            "start_column": 0,
+            "end_line": 223,
+            "end_column": 79
+          },
+          "passage_ids": [
+            "p219",
+            "p220",
+            "p221",
+            "p222",
+            "p223"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 183,
+    "end_line": 223,
+    "source_span": {
+      "start_line": 183,
+      "start_column": 0,
+      "end_line": 223,
+      "end_column": 79
+    },
+    "notes": [
+      "Baris 184 menyebut Pasal 365 ayat 1 ke 2, sedangkan baris 185 dan 207 menyebut ayat 2; kutipan dipertahankan sesuai teks tiap rentang. Dakwaan subsidair secara eksplisit mengadopsi pertimbangan unsur 1 sampai 3 sebelumnya."
+    ]
+  }
+}

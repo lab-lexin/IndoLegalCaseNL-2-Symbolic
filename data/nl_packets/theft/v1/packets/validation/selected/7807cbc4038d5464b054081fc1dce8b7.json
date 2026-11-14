@@ -1,0 +1,478 @@
+{
+  "packet_id": "7807cbc4038d5464b054081fc1dce8b7",
+  "case_id": "7807cbc4038d5464b054081fc1dce8b7",
+  "case_label": "7807cbc4038d5464b054081fc1dce8b7.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/7807cbc4038d5464b054081fc1dce8b7.xml",
+    "sha256": "1dacdc387a9b2ad20fa8391c35e99b2f56a829e576e51c7e348cd155bd9f08a8",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa terhadap hal hal yang relevan sebagaimana termuat dan tercatat dalam berita acara persidangan diambil alih dan dianggap telah termuat dalam putusan ini yuridis apakah berdasarkan fakta fakta yang",
+      "line": 543,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 211,
+      "id": "p543"
+    },
+    {
+      "text": "menimbang bahwa majelis hakim akan menguji pada pembahasan terungkap secara dipersidangan dapat menjadikan para terdakwa bersalah melakukan tindak pidana sebagaimana didakwakan kepadanya dan apakah para terdakwa dapat dipidana atas perbuatan dimaksud",
+      "line": 544,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 250,
+      "id": "p544"
+    },
+    {
+      "text": "menimbang bahwa untuk dapat dipersalahkan terhadap diri para terdakwa maka perbuatan para terdakwa tersebut harus memenuhi unsur unsur dari pasal yang didakwakan",
+      "line": 545,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 161,
+      "id": "p545"
+    },
+    {
+      "text": "ad unsur barangsiapa",
+      "line": 548,
+      "section": "fakta",
+      "column_start": 148,
+      "column_end": 168,
+      "id": "p548"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barangsiapa yaitu siapa saja selaku manusia sebagai pendukung hak dan kewajiban subyek hukum yang didakwa melakukan tindak pidana yang dalam perkara ini telah dihadapkan di persidangan terdakwa i maman nurjaman alias maman bin sawir terdakwa ii heru pujianto alias heru bin subandio alm terdakwa iii nursalim alias salim bin dalim alm terdakwa iv kasmu i alias mui bin raswad terdakwa v astaji alias aji bin sarta dan terdakwa vi suryo rubiyanto alias rubi bin witarko alm yang identitasnya sebagaimana dalam dakwaan penuntut umum telah dibenarkan oleh para terdakwa dipersidangan dengan demikian maka unsur ini telah terpenuhi",
+      "line": 549,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 670,
+      "id": "p549_1"
+    },
+    {
+      "text": "ad unsur mengambil sesuatu barang",
+      "line": 549,
+      "section": "fakta",
+      "column_start": 671,
+      "column_end": 704,
+      "id": "p549_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi pengakuan para terdakwa dipersidangan dikaitkan dengan barang bukti yang diajukan dipersidangan",
+      "line": 550,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "p550"
+    },
+    {
+      "text": "bahwa pada hari minggu tanggal 14 september 2014 sekira pukul 01 00 wib di pt tirta adi jaya purbalingga jalan raya walik desa kutasari kab purbalingga para terdakwa telah mengambil sesuatu barang berupa 1 satu unit proyektor merk lg 1 satu buah sangkur miik satpam dan uang tunai sebesar rp 19 800 000 sembilan belas juta delapan ratus ribu rupiah dan beberapa uang receh",
+      "line": 551,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 372,
+      "id": "p551"
+    },
+    {
+      "text": "bahwa para terdakwa mengambil barang barang tersebut dengan cara memanjat pagar belakang tembok setinggi 1 5 m diatasnya dipasang pagar berduri setelah didalam langsung menuju pos satpam yang didalamnya ada 2 dua orang petugas satpam langsung ditodong dengan menggunakan golok sangkur dan softgun agar tidak bergerak berteriak kedua tangan dan kaki diikat tidak menggunakan lakban sehingga kedua satpam tersebut berdaya kemudian para terdakwa mengambil barang barang tersebut",
+      "line": 552,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 475,
+      "id": "p552"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur mengambil sesuatu barang telah terpenuhi",
+      "line": 553,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 83,
+      "id": "p553_1"
+    },
+    {
+      "text": "ad unsur seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 553,
+      "section": "fakta",
+      "column_start": 84,
+      "column_end": 138,
+      "id": "p553_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi pengakuan para terdakwa dipersidangan dikaitkan dengan barang bukti yang diajukan dipersidangan bahwa barang berupa 1 satu unit proyektor merk lg 1 satu buah sangkur miik satpam dan uang tunai sebesar rp 19 800 000 sembilan belas juta delapan ratus ribu rupiah dan beberapa uang receh yang diambil para terdakwa pada hari minggu tanggal 14 september 2014 sekira pukul 01 00 wib di pt tirta adi jaya purbalingga jalan raya walik desa kutasari kab purbalingga adalah miliknya pt tirta adi jaya purbalingga bukan milik pribadi para terdakwa",
+      "line": 554,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 588,
+      "id": "p554"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur seluruhnya atau sebagian kepunyaan orang lain telah terpenuhi",
+      "line": 555,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 104,
+      "id": "p555_1"
+    },
+    {
+      "text": "ad unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 555,
+      "section": "fakta",
+      "column_start": 105,
+      "column_end": 163,
+      "id": "p555_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi pengakuan para terdakwa dipersidangan dikaitkan dengan barang bukti terdakwa sebelum yang diajukan dipersidangan bahwa para buah sangkur miik satpam dan uang tunai sebesar rp 19 800 000 sembilan belas juta delapan ratus ribu rupiah dan beberapa uang tidak ijin terlebih pemiliknya kepada dahulu receh atau penanggungjawab pada pt tirta adi jaya purbalingga yang berkedudukan di jalan raya walik desa kutasari kab purbalingga",
+      "line": 556,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 475,
+      "id": "p556"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 557,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 108,
+      "id": "p557_1"
+    },
+    {
+      "text": "ad unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainya untuk tetap menguasai barng yang dicuri",
+      "line": 557,
+      "section": "fakta",
+      "column_start": 109,
+      "column_end": 405,
+      "id": "p557_2"
+    },
+    {
+      "text": "menimbang bahwa unsur ini bersifat alternatif elemen bila salah satu unsur terpenuhi maka unsur lainnya terpenuhi",
+      "line": 558,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 113,
+      "id": "p558"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi pengakuan para terdakwa dipersidangan dikaitkan dengan barang bukti yang diajukan dipersidangan bahwa para terdakwa dalam melakukan pencurian dengan kekerasan yang dilakukannya pada hari minggu tanggal 14 september 2014 sekira pukul 01 00 wib di pt tirta adi jaya purbalingga jalan raya walik desa kutasari kab purbalingga dilakukannya dengan cara kekerasan yaitu dengan menggunakan alat yang telah disiapkan 1 satu buah soft guun digunakan untuk menakut nakuti dengan cara ditodongkan kepada korban 2 dua buah sangkur digunakan untuk menakut nakuti dengan cara ditodongkan kepada orang orang yang menghalang halangi 2 dua buah golok digunakan untuk menakut nakuti kepada orang orang yang menghalang halangi 2 dua rol lakban warna coklat digunakan untuk mengikat menutup muka dan mulut orang yang menghalang halangi",
+      "line": 559,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 866,
+      "id": "p559"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainya untuk tetap menguasai barng yang dicuri telah terpenuhi",
+      "line": 560,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 346,
+      "id": "p560_1"
+    },
+    {
+      "text": "ad unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 560,
+      "section": "fakta",
+      "column_start": 347,
+      "column_end": 408,
+      "id": "p560_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi pengakuan para terdakwa dipersidangan dikaitkan dengan barang bukti yang diajukan dipersidangan bahwa terdakwa i maman nurjaman alias maman bin sawir dilakukan bersama dengan terdakwa ii heru pujianto alias heru bin subandio alm terdakwa iii nursalim alias salim bin dalim alm terdakwa iv kasmu i alias mui bin raswad terdakwa v astaji alias aji bin sarta dan terdakwa vi suryo rubiyanto alias rubi bin witarko alm diantara mereka ada pembagian tugas yaitu",
+      "line": 561,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 507,
+      "id": "p561"
+    },
+    {
+      "text": "terdakwa maman nurjaman dengan menggunakan tutup wajah dan bersenjata softgun bertugas melumpuhkan satpam pt tirta adi jaya purbalingga",
+      "line": 562,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 135,
+      "id": "p562"
+    },
+    {
+      "text": "terdakwa astaji dengan menggunakan bersenjata tutup wajah dan bertugas sangkur melumpuhkan satpam pt tirta adi jaya purbalingga",
+      "line": 563,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "p563"
+    },
+    {
+      "text": "terdakwa nursalim dengan penutup menggunakan masker mata untuk melumpuhkan petugas satpam dan mengikat kedua tangan serta kakinya",
+      "line": 564,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 129,
+      "id": "p564"
+    },
+    {
+      "text": "terdakwa kasmui dengan menggunakan cebo penutup muka dan bersenjata sangkur bertugas petugas melumpuhkan satpam mengikat kedua tangan dan kakinya menutup mata dan muka serta terdakwa heru bertugas sebagai sopir mengawasi dari luar apabila ada orang yang mengetahui kemudian melaporkan melalui hp",
+      "line": 565,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 295,
+      "id": "p565"
+    },
+    {
+      "text": "terdakwa dengan menggunakan cebo penutup muka dan bersenjata golok bertugas melumpuhkan satpam dengan cara menodongkan golok kepada satpam agar tidak berteriak",
+      "line": 566,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 159,
+      "id": "p566"
+    },
+    {
+      "text": "serta mereka mendapat bagian uang hasil kejahatan yang sama masing masing sebesar rp 3 000 000 tiga juta rupiah",
+      "line": 567,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 111,
+      "id": "p567"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur dilakukan oleh dua orang atau lebih dengan bersekutu telah terpenuhi",
+      "line": 568,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 111,
+      "id": "p568_1"
+    },
+    {
+      "text": "ad unsur untuk masuk ketempat melakukan kejahatan dengan merusak atau memanjat atau memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 568,
+      "section": "fakta",
+      "column_start": 112,
+      "column_end": 262,
+      "id": "p568_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi pengakuan para terdakwa dipersidangan dikaitkan dengan barang bukti tanggal yang diajukan dipersidangan bahwa pada hari minggu 14 september 2014 sekitar jam 01 00 wib situasi sepi aman dan satpam kelihatan sudah tidur maka terdakwa i maman nurjaman al maman bin sawir dan teman teman persiapan masuk kedalam tembok dengan cara melompat memanjat pagar tembok yang tingginya sekitar 1 5 m dan diatasnya kawat berduri yang tingginya sekitar 60 cm dan sebelumnya masing masing terdakwa memakai penutup wajah masker cebo sarung tangan dan membawa senjata tajam masing masing sedangkan alat alat yang lain seperti linggis dan iain lain masih dalam tas yang dibawa oleh terdakwa iv kasmu i lalu setelah semuanya masuk dalam tembok langsung menuju ke pos satpam telah ternyata ada dua satpam yang tidur nyenyak kemudian dibangunkan secara bersama sama sambil diancam dengan sangkur golok dan senjata soft gun serta dilarang untuk bergerak berteriak dan disuruh untuk ber tiara maka kedua satpam ketakutan selanjutnya kedua kaki dan tangan diikat dengan lakban mulut dan mata dibalut dengan lakban sehingga kedua satpam tersebut tidak berdaya akhirnya terdakwa i maman nurjaman alias maman bin sawir dan teman temannya dengan leluasa mencari atau mengambil uang dan barang barang yang berharga di pt tirta adi jaya purbalingga tersebut selanjutnya kedua satpam dijaga oleh terdakwa vi suryo rubiyanto dan terdakwa iv kasmu i sedangkan terdakwa i iii maman nurjaman alias maman bin sawir terdakwa nursalim dan terdakwa v astaji alias aji bin sarta berusaha merusak dengan menggunakan linggis obeng dan alat alat lain untuk iain lain sehingga berhasil membuka pintu pil ing kabinet dan mengambil 1 satu buah proyektor merk lg warna abu abu dan uang tunai sebanyak rp 19 800 000 dan uang recehan yang jumlahnya tidak tahu dan setelah berhasil mengambil 1 satu buah proyektor merk lg warna abu abu dan uang tunai sebanyak rp 19 800 000 dan uang recehan yang jumlahnya tidak tahu kemudian terdakwa i maman nurjaman alias maman bin sawir dan teman teman keluar dari pabrik lewat jalan semula dan setelah sampai di jalan raya dijemput oleh terdakwa ii heru pujianto dengan menggunakan mobil avanza b 1732 tyk tersebut menuju hotel di baturaden lagi",
+      "line": 569,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 2283,
+      "id": "p569"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur untuk masuk ketempat melakukan kejahatan dengan merusak atau memanjat atau memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu telah terpenuhi",
+      "line": 570,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 200,
+      "id": "p570"
+    }
+  ],
+  "context": [
+    {
+      "text": "unsur unsur barangsiapa mengambil sesuatu barang",
+      "line": 546,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 48,
+      "id": "c546"
+    },
+    {
+      "text": "unsur unsur unsur seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal unsur tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainya untuk tetap menguasai barng yang dicuri dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 547,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 460,
+      "id": "c547"
+    },
+    {
+      "text": "unsur untuk masuk ketempat melakukan kejahatan dengan merusak atau memanjat atau memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 548,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 147,
+      "id": "c548"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat (2) ke-2 dan ke-3 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 543,
+        "start_column": 0,
+        "end_line": 570,
+        "end_column": 200
+      },
+      "passage_ids": [
+        "p543",
+        "p544",
+        "p545",
+        "p548",
+        "p549_1",
+        "p549_2",
+        "p550",
+        "p551",
+        "p552",
+        "p553_1",
+        "p553_2",
+        "p554",
+        "p555_1",
+        "p555_2",
+        "p556",
+        "p557_1",
+        "p557_2",
+        "p558",
+        "p559",
+        "p560_1",
+        "p560_2",
+        "p561",
+        "p562",
+        "p563",
+        "p564",
+        "p565",
+        "p566",
+        "p567",
+        "p568_1",
+        "p568_2",
+        "p569",
+        "p570"
+      ],
+      "context_ids": [
+        "c546",
+        "c547",
+        "c548"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad unsur barangsiapa",
+          "source_span": {
+            "start_line": 548,
+            "start_column": 148,
+            "end_line": 549,
+            "end_column": 671
+          },
+          "passage_ids": [
+            "p548",
+            "p549_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad unsur mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 549,
+            "start_column": 671,
+            "end_line": 553,
+            "end_column": 84
+          },
+          "passage_ids": [
+            "p549_2",
+            "p550",
+            "p551",
+            "p552",
+            "p553_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad unsur seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 553,
+            "start_column": 84,
+            "end_line": 555,
+            "end_column": 105
+          },
+          "passage_ids": [
+            "p553_2",
+            "p554",
+            "p555_1"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 555,
+            "start_column": 105,
+            "end_line": 557,
+            "end_column": 109
+          },
+          "passage_ids": [
+            "p555_2",
+            "p556",
+            "p557_1"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad unsur yang didahului, disertai atau diikuti dengan kekerasan atau ancaman kekerasan",
+          "source_span": {
+            "start_line": 557,
+            "start_column": 109,
+            "end_line": 560,
+            "end_column": 347
+          },
+          "passage_ids": [
+            "p557_2",
+            "p558",
+            "p559",
+            "p560_1"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 560,
+            "start_column": 347,
+            "end_line": 568,
+            "end_column": 112
+          },
+          "passage_ids": [
+            "p560_2",
+            "p561",
+            "p562",
+            "p563",
+            "p564",
+            "p565",
+            "p566",
+            "p567",
+            "p568_1"
+          ]
+        },
+        {
+          "id": "a1_u7",
+          "heading": "Ad unsur untuk masuk ke tempat melakukan kejahatan dengan merusak atau memanjat atau memakai anak kunci palsu, perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 568,
+            "start_column": 112,
+            "end_line": 570,
+            "end_column": 200
+          },
+          "passage_ids": [
+            "p568_2",
+            "p569",
+            "p570"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 543,
+    "end_line": 570,
+    "source_span": {
+      "start_line": 543,
+      "start_column": 0,
+      "end_line": 570,
+      "end_column": 200
+    },
+    "notes": [
+      "Opening element inventory is malformed and merged; detailed discussions and inline heading boundaries are clear."
+    ]
+  }
+}

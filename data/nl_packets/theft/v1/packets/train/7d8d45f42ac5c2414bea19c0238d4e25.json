@@ -1,0 +1,594 @@
+{
+  "packet_id": "7d8d45f42ac5c2414bea19c0238d4e25",
+  "case_id": "7d8d45f42ac5c2414bea19c0238d4e25",
+  "case_label": "7d8d45f42ac5c2414bea19c0238d4e25.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/7d8d45f42ac5c2414bea19c0238d4e25.xml",
+    "sha256": "210cb6c3a2d2e6e87ae43caf5541a3cb27cd2fc98e5879731066d95367172032",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 111,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p111"
+    },
+    {
+      "text": "menimbang bahwa unsur barang siapa menunjuk kepada subyek hukum pelaku yang didakwa melakukan suatu perbuatan pidana dalam hal ini yang dimaksud adalah orang perseorangan sebagai satu kesatuan biologis pengemban hak dan kewajiban",
+      "line": 112,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 229,
+      "id": "p112"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara ini penuntut umum menghadirkan terdakwa yayan pratomo bin isyanto adalah merupakan satu kesatuan biologis yang dikenal sebagai orang",
+      "line": 113,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 162,
+      "id": "p113"
+    },
+    {
+      "text": "menimbang bahwa terdakwa yayan pratomo bin isyanto sebagai orang tentulah secara kodrati adalah sebagai pengemban hak dan kewajiban dalam kehidupannya di dunia",
+      "line": 114,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 159,
+      "id": "p114"
+    },
+    {
+      "text": "menimbang bahwa terdakwa yayan pratomo bin isyanto pada awal persidangan telah membenarkan identitasnya sebagaimana dalam surat dakwaan penuntut umum",
+      "line": 115,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 149,
+      "id": "p115"
+    },
+    {
+      "text": "menimbang bahwa dalam persidangan terdakwa yayan pratomo bin isyanto menunjukkan bahwa dirinya orang yang mampu bertanggung jawab atas perbuatan perbuatan yang dilakukannya",
+      "line": 116,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 172,
+      "id": "p116"
+    },
+    {
+      "text": "menimbang bahwa dari pertimbangan pertimbangan diatas majelis berkeyakinan bahwa unsur barang siapa telah terpenuhi oleh diri terdakwa",
+      "line": 117,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 134,
+      "id": "p117_1"
+    },
+    {
+      "text": "ad 2 mengambil barang sesuatu",
+      "line": 117,
+      "section": "pertimbangan_hukum",
+      "column_start": 135,
+      "column_end": 164,
+      "id": "p117_2"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana fakta dipersidangan bahwa terdakwa melakukan pencurian dengan naik ke atap rumah korban pada hari kamis tanggal 29 januari 2015 sekira pukul 23 00 wib di dsn mangklong ds margoyoso kec salaman kab magelang",
+      "line": 118,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 233,
+      "id": "p118"
+    },
+    {
+      "text": "menimbang bahwa barang yang sudah berhasil terdakwa ambil yaitu 1 satu buah hp merk nokia wama cesing hitam",
+      "line": 119,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 107,
+      "id": "p119"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta yang terungkap dipersidangan diatas maka majelis hakim berkeyakinan bahwa terdakwa telah mengambil barang sesuatu yaitu 1 satu buah hp merk nokia wama cesing hitam oleh karena itu unsur ini telah terpenuhi oleh perbuatan terdakwa",
+      "line": 120,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 262,
+      "id": "p120"
+    },
+    {
+      "text": "ad 3 yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 121,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "p121"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana fakta dipersidangan bahwa 1 satu buah hp merk nokia wama cesing hitam yang terdakwa ambil tersebut bukanlah milik terdakwa akan tetapi milik saksi tatik nur rofiah binti djundi",
+      "line": 122,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 204,
+      "id": "p122"
+    },
+    {
+      "text": "menimbang bahwa dari pertimbangan pertimbangan diatas maka majelis hakim berkeyakinan bahwa unsur ini telah terpenuhi",
+      "line": 123,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 117,
+      "id": "p123"
+    },
+    {
+      "text": "ad 4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 124,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "p124"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana fakta yang terungkap di persidangan bahwa 1",
+      "line": 125,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 71,
+      "id": "p125"
+    },
+    {
+      "text": "satu buah hp merk nokia wama cesing hitam untuk dimiliki oleh terdakwa dengan tanpa ijin terlebih dulu dari saksi pemiliknya yaitu saksi tatik nur rofiah binti djundi",
+      "line": 126,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 166,
+      "id": "p126"
+    },
+    {
+      "text": "menimbang bahwa dari pertimbangan pertimbangan diatas majelis hakim berkeyakinan unsur ini telah terpenuhi oleh perbuatan terdakwa",
+      "line": 127,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "p127"
+    },
+    {
+      "text": "ad 5 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang",
+      "line": 128,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 96,
+      "id": "p128"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana fakta dipersidangan bahwa terdakwa pada saat melakukan perbuatannya disertai dengan pemukulan kepada korban tatik nur rofiah binti djundi",
+      "line": 129,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 165,
+      "id": "p129"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana juga visum et repertum upt puskesmas salaman ii kabupaten magelang no 443 2 ii 21 02 2015 yang dibuat dan ditandatangani oleh dr riyono pada tanggal 02 februari 2015 yang telah memeriksa tatik nur rofiah binti djundi yang dalam keadaan sadar penuh dengan keluhan sakit di bagian pipi kiri atas dengan kesimpulan ditemukan terdapat luka memar dan bengkak warna merah kehitaman bentuk bulat diameter kurang lebih 3 tiga cm letak kurang lebih 1 satu cm sebelah kiri dari ujung kelopak mata sebelah kiri akibat kekerasan benda tumpul",
+      "line": 130,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 557,
+      "id": "p130"
+    },
+    {
+      "text": "menimbang bahwa dari pertimbangan pertimbangan diatas majelis hakim berkeyakinan unsur ini telah terpenuhi oleh perbuatan terdakwa",
+      "line": 131,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "p131"
+    },
+    {
+      "text": "ad 6 dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya",
+      "line": 132,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 161,
+      "id": "p132"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana fakta di persidangan bahwa terdakwa melakukan pemukulan kepada saksi korban dikarenakan saksi melakukan perlawanan dan supaya terdakwa dapat keluar dari rumah saksi korban tersebut",
+      "line": 133,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 208,
+      "id": "p133"
+    },
+    {
+      "text": "menimbang bahwa terdakwa memukul saksi korban tati nur rofiah ketika saksi korban tatik nur rofiah terjaga dari tidur kemudian menyalakan lampu sehingga terdakwa terlihat oleh saksi korban",
+      "line": 134,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 188,
+      "id": "p134"
+    },
+    {
+      "text": "menimbang bahwa karena terkejut dan takut perbuatannya diketahui oleh orang lain kemudian terdakwa memukul saksi korban",
+      "line": 135,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 119,
+      "id": "p135"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta tersebut majelis hakim berkeyakinan bahwa terdakwa memukul saksi korban karena terdakwa tertangkap tangan oleh saksi korban sehingga untuk memungkinkan melarikan diri maka terdakwa memukul saksi korban tersebut",
+      "line": 136,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 243,
+      "id": "p136"
+    },
+    {
+      "text": "menimbang bahwa dari pertimbangan pertimbangan diatas majelis hakim berkeyakinan unsur ini telah terpenuhi oleh perbuatan terdakwa",
+      "line": 137,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "p137"
+    },
+    {
+      "text": "ad 7 jika perbuatan dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang berjalan",
+      "line": 138,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 175,
+      "id": "p138"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana fakta di persidangan terdakwa melakukan perbuatannya pada malam hari sekitar pukul 23 00 wib di rumah saksi korban tatik nur rofiah",
+      "line": 139,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 159,
+      "id": "p139"
+    },
+    {
+      "text": "menimbang bahwa dari pertimbangan pertimbangan diatas majelis hakim berkeyakinan unsur ini telah terpenuhi oleh perbuatan terdakwa",
+      "line": 140,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "p140"
+    },
+    {
+      "text": "ad 8 jika masuknya ke tempat melakukan kejahatan dengan merusak atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 141,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 156,
+      "id": "p141"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana fakta di persidangan bahwa saksi tatik nur rofiah pada pagi harinya menemukan bekas bekas kaki di genteng rumah rumah saksi tatik nur rofiah",
+      "line": 142,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 168,
+      "id": "p142"
+    },
+    {
+      "text": "menimbang bahwa terdakwa melakukan pencurian dengan cara pada awalnya terdakwa mengambil kaos wama biru yang ada di dalam rumah terdakwa selanjutnya kaos tersebut terdakwa ikatkan di kepala terdakwa dengan maksud untuk menutupi muka terdakwa lalu terdakwa berjalan menuju ke rumahnya saudari tatik yang berada di belakang samping barat rumah terdakwa selanjutnya terdakwa mengelilingi rumahnya saudari tatik dengan maksud melihat situasi setelah situasi terdakwa anggap aman lalu terdakwa mencongkel pintu rumah bagian dapur milik saudari tatik dengan menggunakan sebilah sabit arit cantuk dan potongan besi cor namun pintu tidak berhasil terdakwa buka selanjutnya terdakwa naik ke atas rumah melalui tebing tampingan melewati kanopi cor dengan membawa alat berupa sebilah sabit arit cantuk lalu terdakwa naik ke atap yang terbuat dari asbes dan sebilah sabit arit cantuk tersebut terdakwa taruh di atas asbes kemudian terdakwa berjalan menuju ke dak yang di pergunakan untuk jemuran selanjutnya terdakwa masuk ke dalam melewati lubang yang ada di atas pintu dak tempat jemuran menuju ke tangga lalu terdakwa berjalan menuju ke lantai 1 satu di ruang keluarga ruang tengah selanjutnya terdakwa membuka pintu kamar tidur yang pintunya tertutup namun tidak terkunci setelah terdakwa berada di dalam kamar terdakwa melihat ada 1 satu buah hp merk nokia warna hitam berada di atas tempat tidur di samping tubuh saudari tatik selanjutnya hp tersebut terdakwa ambil",
+      "line": 143,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1459,
+      "id": "p143"
+    },
+    {
+      "text": "menimbang bahwa dari pertimbangan pertimbangan diatas majelis hakim berkeyakinan unsur ini telah terpenuhi oleh perbuatan terdakwa",
+      "line": 144,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "p144"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 100,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c100"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal yaitu pasal 365 ayat 2 ke 1 dan ke 3 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 101,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 165,
+      "id": "c101"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 102,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c102"
+    },
+    {
+      "text": "2 mengambil barang sesuatu",
+      "line": 103,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "c103"
+    },
+    {
+      "text": "3 yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 104,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "c104"
+    },
+    {
+      "text": "4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 105,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c105"
+    },
+    {
+      "text": "5 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang",
+      "line": 106,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 93,
+      "id": "c106"
+    },
+    {
+      "text": "6 dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya",
+      "line": 107,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 158,
+      "id": "c107"
+    },
+    {
+      "text": "7 jika perbuatan dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang berjalan",
+      "line": 108,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 172,
+      "id": "c108"
+    },
+    {
+      "text": "8 jika masuknya ke tempat melakukan kejahatan dengan merusak atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 109,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 153,
+      "id": "c109"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 110,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c110"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 365 ayat 2 ke 1 dan ke 3 kuhp"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 101,
+        "start_column": 0,
+        "end_line": 144,
+        "end_column": 130
+      },
+      "passage_ids": [
+        "p111",
+        "p112",
+        "p113",
+        "p114",
+        "p115",
+        "p116",
+        "p117_1",
+        "p117_2",
+        "p118",
+        "p119",
+        "p120",
+        "p121",
+        "p122",
+        "p123",
+        "p124",
+        "p125",
+        "p126",
+        "p127",
+        "p128",
+        "p129",
+        "p130",
+        "p131",
+        "p132",
+        "p133",
+        "p134",
+        "p135",
+        "p136",
+        "p137",
+        "p138",
+        "p139",
+        "p140",
+        "p141",
+        "p142",
+        "p143",
+        "p144"
+      ],
+      "context_ids": [
+        "c101",
+        "c102",
+        "c103",
+        "c104",
+        "c105",
+        "c106",
+        "c107",
+        "c108",
+        "c109",
+        "c110"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 barang siapa",
+          "source_span": {
+            "start_line": 111,
+            "start_column": 0,
+            "end_line": 117,
+            "end_column": 135
+          },
+          "passage_ids": [
+            "p111",
+            "p112",
+            "p113",
+            "p114",
+            "p115",
+            "p116",
+            "p117_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 mengambil barang sesuatu",
+          "source_span": {
+            "start_line": 117,
+            "start_column": 135,
+            "end_line": 120,
+            "end_column": 262
+          },
+          "passage_ids": [
+            "p117_2",
+            "p118",
+            "p119",
+            "p120"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 121,
+            "start_column": 0,
+            "end_line": 123,
+            "end_column": 117
+          },
+          "passage_ids": [
+            "p121",
+            "p122",
+            "p123"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 124,
+            "start_column": 0,
+            "end_line": 127,
+            "end_column": 130
+          },
+          "passage_ids": [
+            "p124",
+            "p125",
+            "p126",
+            "p127"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "ad 5 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang",
+          "source_span": {
+            "start_line": 128,
+            "start_column": 0,
+            "end_line": 131,
+            "end_column": 130
+          },
+          "passage_ids": [
+            "p128",
+            "p129",
+            "p130",
+            "p131"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "ad 6 dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya",
+          "source_span": {
+            "start_line": 132,
+            "start_column": 0,
+            "end_line": 137,
+            "end_column": 130
+          },
+          "passage_ids": [
+            "p132",
+            "p133",
+            "p134",
+            "p135",
+            "p136",
+            "p137"
+          ]
+        },
+        {
+          "id": "a1_u7",
+          "heading": "ad 7 jika perbuatan dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang berjalan",
+          "source_span": {
+            "start_line": 138,
+            "start_column": 0,
+            "end_line": 140,
+            "end_column": 130
+          },
+          "passage_ids": [
+            "p138",
+            "p139",
+            "p140"
+          ]
+        },
+        {
+          "id": "a1_u8",
+          "heading": "ad 8 jika masuknya ke tempat melakukan kejahatan dengan merusak atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 141,
+            "start_column": 0,
+            "end_line": 144,
+            "end_column": 130
+          },
+          "passage_ids": [
+            "p141",
+            "p142",
+            "p143",
+            "p144"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 100,
+    "end_line": 144,
+    "source_span": {
+      "start_line": 100,
+      "start_column": 0,
+      "end_line": 144,
+      "end_column": 130
+    },
+    "notes": [
+      "In Ad 6, the source writes tati nur rofiah where surrounding text uses tatik nur rofiah; source wording is retained."
+    ]
+  }
+}

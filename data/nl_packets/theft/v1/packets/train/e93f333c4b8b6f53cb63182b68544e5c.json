@@ -1,0 +1,452 @@
+{
+  "packet_id": "e93f333c4b8b6f53cb63182b68544e5c",
+  "case_id": "e93f333c4b8b6f53cb63182b68544e5c",
+  "case_label": "e93f333c4b8b6f53cb63182b68544e5c.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/e93f333c4b8b6f53cb63182b68544e5c.xml",
+    "sha256": "9fe2e6f32ad11ab58a198ae7e09d5381ae819e8fea0a42b8001e905e5c6fbf96",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 169,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p169"
+    },
+    {
+      "text": "menimbang bahwa mengenai unsur ke 1 tersebut di atas yaitu barang siapa majelis akan mempertimbangkan sebagai berikut",
+      "line": 170,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 117,
+      "id": "p170"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah siapa saja sebagai subyek hukum yang melakukan perbuatan sebagaimana dirumuskan dalam pasal yang bersangkutan yang dalam perkara ini menunjuk pada orang",
+      "line": 171,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 209,
+      "id": "p171"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa dipersidangan telah menerangkan tentang identitas dirinya yaitu nama lengkap tempat lahir umur tanggal lahir jenis kelamin kebangsaan tempat tinggal agama dan pekerjaan seperti tersebut diatas yang ternyata adalah sesuai dengan yang disebutkan oleh penuntut umum dalam surat dakwaan maupun berita acara pemeriksaan yang dibuat oleh penyidik sebagaimana terlampir dalam berkas perkara oleh karenanya maka diri terdakwalah yang dimaksud sebagai subyek pelaku dalam perkara ini",
+      "line": 172,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 504,
+      "id": "p172"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan hal tersebut diatas maka tentang unsur barang siapa tidak perlu dipertimbangkan lebih lanjut apabila perbuatan para terdakwa terbukti memenuhi unsur unsur tindak pidana yang didakwakan maka para terdakwa harus dinyatakan terbukti melakukan tindak pidana sebagaimana didakwakan kepadanya demikian juga sebaliknya",
+      "line": 173,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 339,
+      "id": "p173"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 174,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "p174"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur kedua yang dimaksud dengan mengambil sesuatu barang adalah membawa sesuatu barang dibawah kekuasaannya secara mutlak dan nyata yang sehingga suatu barang tersebut telah berpindah dari tempat asalnya semula ke tempat lain",
+      "line": 175,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 251,
+      "id": "p175"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana fakta hukum yang terungkap di persidangan bahwa para terdakwa bersama dengan moh soleh dan muh fuad masing masing sudah diputus dalam berkas perkara terpisah pada hari rabu tanggal 20 maret 2019 sekitar pukul 23 00 wib bertempat di rumah kos kosan yang ada di kampung rong dalem kelurahan kraton kecamatan bangkalan kabupaten bangkalan telah melakukan pencurian",
+      "line": 176,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 389,
+      "id": "p176"
+    },
+    {
+      "text": "menimbang bahwa pencurian tersebut terjadi berawal ketika para terdakwa sedang di alun alun bangkalan lalu bertemu dengan moh soleh dan muh fuad kemudian berempat berbicara ngobrol lalu moh soleh mengajak para terdakwa dan muh fuad untuk melakukan pencurian dan semuanya setuju setelah itu berempat naik mobil xenia warna silver sambil mencari sasaran dan sampai di kampung rongdalem kelurahan kraton bangkalan mobil berhenti di depan gang lalu moh soleh dan muh fuad turun dari mobil dan masuk ke gang sementara para terdakwa tetap dalam mobil menunggu sambil jaga jaga kalau nantinya ketahuan tak berapa lama kemudian moh soleh dan muh fuad datang mengendarai sepeda motor yang berhasil dicurinya selanjutnya moh soleh membawa kabur sepeda motor tersebut diikuti para terdakwa dan muh fuad naik mobil dibelakangnya",
+      "line": 177,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 816,
+      "id": "p177"
+    },
+    {
+      "text": "menimbang bahwa sebagiamana fakta hukum tersebut diatas terlihat kerjasama antara para terdakwa dengan moh soleh dan muh fuad untuk mengambil 1 satu unit sepeda motor milik saksi takwil rosidi kemudian sepeda motor tersebut dibawa kabur kerumah terdakwa zeini sehingga dibawah kekuasaannya secara mutlak dan nyata yang sehingga suatu barang tersebut telah berpindah dari tempat asalnya semula ke tempat lain dengan demikian unsure ini telah terpenuhi",
+      "line": 178,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 450,
+      "id": "p178"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 179,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p179"
+    },
+    {
+      "text": "menimbang bahwa dalam teori hokum ada 2 dua pendirian tentang yang dimaksud dengan melawan hokum yakni 1 pendirian yang formal artinya adalah melawan undang undang sebab hukum adalah undang undang",
+      "line": 180,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 196,
+      "id": "p180"
+    },
+    {
+      "text": "2 pendirian yang materiel artinya bukan melawan hokum tertulis undang undang saja tetapi melawan hokum yang tidak tertulis yaitu norma norma atau kenyataan kenyataan yang berlaku dalam masyarakat untuk hal ini sudah menjadi fakta dipersidangan bahwa para terdakwa mengambil 1 satu unit sepeda motor milik saksi takwil rosidi",
+      "line": 181,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 324,
+      "id": "p181"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa mengambil 1 satu unit sepeda motor tersebut diatas tidak ada ijin dan tidak pula pernah meminta ijin dari pemilik yang sah yaitu saksi takwil rosidi hal mana jika majelis hakim kaitkan dengan teori diatas menurut majelis perbuatan para terdakwa telah dapat dianggap melakukan perbuatan melawan hukum baik secara formil maupun materiil yakni para terdakwa dalam mengambil 1 satu unit sepeda motor tersebut diatas tanpa ada ijin dari pemilik yang sah adalah untuk dimiliki",
+      "line": 182,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 500,
+      "id": "p182"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsure dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi menurut hukum",
+      "line": 183,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 118,
+      "id": "p183"
+    },
+    {
+      "text": "ad 4 unsur yang dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 184,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 202,
+      "id": "p184"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana fakta yang terungkap dipersidangan para terdakwa telah melakukan pencurian sepeda motor pada hari rabu tanggal 20 maret 2019 sekitar pukul 23 00 wib hal ini bersesuaian dengan keterangan saksi moh soleh yang saat itu juga melakukan pencurian bersama para terdakwa yang menerangkan bahwa kejadian pencurian tersebut terjadi pada malam hari yaitu pukul 23 00 wib dan diperkirakan pemiliknya sudah tidur dan tidak mengetahui kejadian tersebut",
+      "line": 185,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 467,
+      "id": "p185"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian dapat dipastikan bahwa para terdakwa mengambil 1 satu unit sepeda motor milik saksi takwil rosidi adalah pada waktu malam hari dan tanpa diketahui oleh pemiliknya yaitu saksi takwil rosidi dengan demikian unsur ini telah terpenuhi",
+      "line": 186,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 262,
+      "id": "p186"
+    },
+    {
+      "text": "ad 5 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 187,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p187"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana fakta hukum yang terungkap fuad masing masing sudah diputus dalam berkas perkara terpisah berangkat naik mobil xenia warna silver sambil mencari sasaran dan sampai di kampung rongdalem kelurahan kraton bangkalan mobil berhenti di depan gang lalu moh soleh dan muh fuad turun dari mobil dan masuk ke gang sementara para terdakwa tetap dalam mobil menunggu sambil jaga jaga kalau nantinya ketahuan tak berapa lama kemudian moh soleh dan muh fuad datang mengendarai sepeda motor yang berhasil dicurinya selanjutnya moh soleh membawa kabur sepeda motor tersebut diikuti para terdakwa dan muh fuad naik mobil dibelakangnya",
+      "line": 188,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 645,
+      "id": "p188"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum tersebut diatas terbukti bahwa para terdakwa dalam mengambil 1 satu unit sepeda motor milik saksi takwil rosidi bekerja sama dengan moh soleh dan muh fuad dengan pembagian tugas moh soleh dan muh fuad yang mengambil barang sedangkan para terdakwa berjaga jaga di dalam mobil jika terjadi sesuatu bersiap untuk melarikan diri dan setelah berhasil melakukan pencurian lalu barang tersebut dibawa kabur kerumah terdakwa zeini",
+      "line": 189,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 455,
+      "id": "p189"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana pertimbangan tersebut diatas terlihat adanya kerjasama antara para terdakwa dengan moh soleh dan muh fuad sehingga unsur dilakukan oleh dua orang atau lebih dengan bersekutu telah terpenuhi",
+      "line": 190,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 217,
+      "id": "p190"
+    },
+    {
+      "text": "ad 6 unsur untuk masuk ketempat melakukan kejahatan atau sampai pada barang yang diambilnya dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau jabatan pakaian palsu",
+      "line": 191,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "p191"
+    },
+    {
+      "text": "menimbang bahwa unsur ini terdiri dari beberapa perbuatan yang bersifat alternatif sehingga apabila salah satu perbuatan tersebut terpenuhi maka unsur ini dianggap telah terpenuhi pula",
+      "line": 192,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 184,
+      "id": "p192"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana fakta yang terungkap dipersidangan bahwa para terdakwa dalam mengambil 1 satu unit sepeda motor milik saksi takwil rosidi tersebut bekerja sama dengan moh soleh dan muh fuad dengan cara menggunakan kunci palsu berupa pisau saku yang dimasukkan kedalam rumah kunci kontak sepeda motor lalu diputar dan setelah mesinnya hidup lalu sepeda motor tersebut dibawa kabur dengan demikian unsur ini telah terpenuhi",
+      "line": 193,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 433,
+      "id": "p193"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas para terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 160,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "c160"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal 363 ayat 2 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 161,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 175,
+      "id": "c161"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 162,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c162"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 163,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "c163"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 164,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c164"
+    },
+    {
+      "text": "4 pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 165,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 178,
+      "id": "c165"
+    },
+    {
+      "text": "5 yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 166,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "c166"
+    },
+    {
+      "text": "6 untuk masuk ketempat melakukan kejahatan atau sampai pada barang yang diambilnya dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau jabatan pakaian palsu",
+      "line": 167,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 209,
+      "id": "c167"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 168,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c168"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (2) KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 161,
+        "start_column": 0,
+        "end_line": 193,
+        "end_column": 433
+      },
+      "passage_ids": [
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193"
+      ],
+      "context_ids": [
+        "c161",
+        "c162",
+        "c163",
+        "c164",
+        "c165",
+        "c166",
+        "c167",
+        "c168"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 169,
+            "start_column": 0,
+            "end_line": 173,
+            "end_column": 339
+          },
+          "passage_ids": [
+            "p169",
+            "p170",
+            "p171",
+            "p172",
+            "p173"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 174,
+            "start_column": 0,
+            "end_line": 178,
+            "end_column": 450
+          },
+          "passage_ids": [
+            "p174",
+            "p175",
+            "p176",
+            "p177",
+            "p178"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 179,
+            "start_column": 0,
+            "end_line": 183,
+            "end_column": 118
+          },
+          "passage_ids": [
+            "p179",
+            "p180",
+            "p181",
+            "p182",
+            "p183"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur yang dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+          "source_span": {
+            "start_line": 184,
+            "start_column": 0,
+            "end_line": 186,
+            "end_column": 262
+          },
+          "passage_ids": [
+            "p184",
+            "p185",
+            "p186"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 187,
+            "start_column": 0,
+            "end_line": 190,
+            "end_column": 217
+          },
+          "passage_ids": [
+            "p187",
+            "p188",
+            "p189",
+            "p190"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6 unsur untuk masuk ketempat melakukan kejahatan atau sampai pada barang yang diambilnya dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau jabatan pakaian palsu",
+          "source_span": {
+            "start_line": 191,
+            "start_column": 0,
+            "end_line": 193,
+            "end_column": 433
+          },
+          "passage_ids": [
+            "p191",
+            "p192",
+            "p193"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 160,
+    "end_line": 193,
+    "source_span": {
+      "start_line": 160,
+      "start_column": 0,
+      "end_line": 193,
+      "end_column": 433
+    },
+    "notes": [
+      "Baris 188 pertimbangan unsur kelima bermula sebagai fragmen kalimat (fuad masing masing sudah diputus); dipertahankan apa adanya."
+    ]
+  }
+}

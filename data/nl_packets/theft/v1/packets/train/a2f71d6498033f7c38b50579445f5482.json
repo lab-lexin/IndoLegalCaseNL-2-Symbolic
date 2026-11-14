@@ -1,0 +1,591 @@
+{
+  "packet_id": "a2f71d6498033f7c38b50579445f5482",
+  "case_id": "a2f71d6498033f7c38b50579445f5482",
+  "case_label": "a2f71d6498033f7c38b50579445f5482.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/a2f71d6498033f7c38b50579445f5482.xml",
+    "sha256": "c529531c68f1a72fd40dc6bc1d5554332822d8caac715d1dea0fcd7169c999df",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur pencurian",
+      "line": 131,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "p131"
+    },
+    {
+      "text": "menimbang bahwa pasal 363 kitab undang undang hukum pidana tidak menyebutkan apa yang dimaksud dengan pencurian maka dengan menggunakan interprestasi sistematik majelis hakim berpendapat bahwa yangdimaksud dengan pencurian dalam pasal 363 kitab undang undang hukum pidana adalah suatu tindakan terlarang seperti dimaksud dalam pasal 362 kitab undang undang hukum pidana",
+      "line": 132,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 369,
+      "id": "p132"
+    },
+    {
+      "text": "menimbang bahwa oleh karena itu untuk membuktikan unsur delik pencurian ini maka harus dibuktikan unsur unsur delik yang terdapat dalam pasal 362 kitab undang undang hukum pidana dan untuk dapat diterapkannya unsur unsur delik pasal 362 kitab undang undang hukum pidana tersebut maka hakim akan menguraikan unsur unsur delik yang terdapat dalam pasal 362 kitab undang undang hukum pidana yaitu",
+      "line": 133,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 393,
+      "id": "p133"
+    },
+    {
+      "text": "1 1 barang siapa",
+      "line": 134,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 16,
+      "id": "p134"
+    },
+    {
+      "text": "1 2 mengambil barang sesuatu",
+      "line": 135,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 28,
+      "id": "p135"
+    },
+    {
+      "text": "1 3 yang seluruhnya atau sebagian termasuk kepunyaan orang lain",
+      "line": 136,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 63,
+      "id": "p136"
+    },
+    {
+      "text": "1 4 dengan maksud akan memiliki barang itu dengan melawan hukum",
+      "line": 137,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 63,
+      "id": "p137"
+    },
+    {
+      "text": "bahwa terhadap unsur unsur tersebut hakim mempertimbangkan sebagai berikut",
+      "line": 138,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 74,
+      "id": "p138"
+    },
+    {
+      "text": "ad 1 1 unsur barang siapa",
+      "line": 139,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 25,
+      "id": "p139"
+    },
+    {
+      "text": "menimbang bahwa mengenai unsur ke 1 tersebut di atas yaitu barang siapa majelis hakim akan mempertimbangkan sebagai berikut",
+      "line": 140,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 123,
+      "id": "p140"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa disini adalah orang atau pribadi yang merupakan subyek hukum yang melakukan suatu perbuatan pidana atau subyek pelaku dari pada suatu perbuatan pidana",
+      "line": 141,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 200,
+      "id": "p141"
+    },
+    {
+      "text": "menimbang bahwa di dalam persidangan terdakwa telah menerangkan bahwa ia adalah orang atau pribadi yang beridentitas seperti apa yang disebutkan dalam surat dakwaan penuntut umum",
+      "line": 142,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 178,
+      "id": "p142"
+    },
+    {
+      "text": "menimbang bahwa untuk menetapkan apakah benar terdakwa subyek pelaku dari pada suatu perbuatan pidana dalam perkara ini perlu dibuktikan apakah terdakwa tersebut benar telah melakukan suatu rangkaian tingkah laku perbuatan sebagaimana yang didakwakan jika benar terdakwa melakukan suatu rangkaian tingkah laku perbuatan yang memenuhi semua unsur unsur dari pasal undang undang hukum pidana yang didakwakan maka dengan sendirinya unsur barang siapa tersebut telah terpenuhi bahwa terdakwa adalah pelaku dari perbuatan pidana dalam perkara ini",
+      "line": 143,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 541,
+      "id": "p143"
+    },
+    {
+      "text": "menimbang bahwa untuk itu majelis hakim akan melihat unsur unsur berikutnya apakah telah terpenuhi adanya oleh perbuatan terdakwa",
+      "line": 144,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 129,
+      "id": "p144"
+    },
+    {
+      "text": "ad 1 2 unsur mengambil barang sesuatu",
+      "line": 145,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 37,
+      "id": "p145"
+    },
+    {
+      "text": "menimbang yang dimaksud dengan unsur ini adalah memindahkan sesuatu barang yang mempunyai nilai ekonomis dari kekuasaan pemilik yang sah menjadi berada pada kekekuasaan sipelaku",
+      "line": 146,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 177,
+      "id": "p146"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan masing masing saksi aslinda saksi abdul rohman serta keterangan terdakwa dalam hubungannya satu sama lain majelis hakim memperoleh fakta yaitu saksi aslinda menaruh sepeda motor merk yamaha type jupiter warna merah hitam tahun 2009 sebelum hilang pada hari jumat tanggal 05 oktober 2018 sekira pukul 01 30 wib ditempat kos sebelah timur kampus universitas trunojoyo madura jl raya telang desa telang kecamatan kamal kabupaten bangkalan kemudian terdakwa dan saksi abdul rohman mengambil sepeda motor merk yamaha type jupiter warna merah hitam tahun 2009 tersebut pada pukul 02 00 wib tanpa seijin dari saksi aslinda yang selanjutnya sepeda motor milik korban aslinda tersebut dibawa oleh terdakwa dan saksi abdul rohman ke kos ijo didaerah telang",
+      "line": 147,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 785,
+      "id": "p147"
+    },
+    {
+      "text": "menimbang bahwa dengan telah terbuktinya berpindahnya sepeda motor milik korban aslinda dari kekuasaan saksi korban ke kekuasaan terdakwa dan temannya saksi abdul rohman maka dengan demikian telah cukup membuktikan terpenuhinya unsur kedua ini",
+      "line": 148,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 243,
+      "id": "p148"
+    },
+    {
+      "text": "ad 1 3 unsur seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 149,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "p149"
+    },
+    {
+      "text": "menimbang yang dimaksudkan dengan bunyi unsur ketiga ini adalah bahwa barang yang diambil oleh diri pelaku baik sebagian maupun keseluruhan bukan merupakan andil saham yang menjadi miliknya",
+      "line": 150,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 189,
+      "id": "p150"
+    },
+    {
+      "text": "menimbang bahwa sebagimana di benarkan oleh terdakwa sesuai dengan keterangan saksi aslinda dan saksi abdul rohman bahwa sepeda motor merk yamaha type jupiter warna merah hitam tahun 2009 yang diambil terdakwa bukanlah milik terdakwa sendiri melainkan sepenuhnya milik orang lain atas pertimbangan ini maka terbukti bahwa barang berupa sepeda motor merk yamaha type jupiter warna merah hitam tahun 2009 baik seluruh atau sebagian adalah bukan milik terdakwa dengan demikian unsur ketiga ini juga telah terpenuhi",
+      "line": 151,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 511,
+      "id": "p151"
+    },
+    {
+      "text": "ad 1 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 152,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 62,
+      "id": "p152"
+    },
+    {
+      "text": "menimbang unsur ini adalah cara memperolehnya melawan hak dan tanpa seizin pemilik atau orang kepada siapa diberikan kekuasaan untuk mengelolanya",
+      "line": 153,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 145,
+      "id": "p153"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana keterangan masing masing saksi aslinda saksi abdul rohman serta keterangan terdakwa diperoleh fakta bahwa perbuatan terdakwa dan saksi abdul rohman mengambil sepeda motor merk yamaha type jupiter warna merah hitam tahun 2009 pada hari jumat 05 oktober 2018 sekira pukul 02 00 wib ditempat kos sebelah timur kampus universitas trunojoyo madura jl raya telang desa telang kecamatan kamal kabupaten bangkalan kemudian pada saat perbuatan itu dilakukan dengan cara terdakwa membuka kunci setir dengan menggunakan kunci t lalu sepeda motor oleh terdakwa dimundurkan selanjutnya dibawa kearah barat dan saksi mengikuti dari belakang menggunakan sepeda motor mio milik terdakwa setelah sampai di kos ijo didaerah telang terdakwa berhenti dan saksi abdul rohman membuka pintu pagar lalu terdakwa memasukkan sepeda motor hasil curian kedalam teras lalu saksi abdul rohman dan terdakwa mencopot plat nomornya sekitar pukul 07 00 wib saksi abdul rohman pulang ke rumah untuk berganti pakaian sekitar pukul 09 00 wib saksi abdul rohman kembali ke kos ijo dan bertemu terdakwa lalu terdakwa menyuruh saksi abdul rohman untuk membawa motor untuk dijual yang penting laku lalu motor tersebut saksi abdul rohman bawa untuk mencari pembeli sekitar 2 dua hari sekitar pukul 10 00 wib di kos iji saksi abdul rohman menghampiri terdakwa dan mengatakan sepedanya laku rp 1 300 000 satu juta tiga ratus ribu rupiah",
+      "line": 154,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1420,
+      "id": "p154"
+    },
+    {
+      "text": "menimbang bahwa terdakwa tidak ada ijin mengambil sepeda motor milik saksi korban aslinda karena tanpa ada izin itulah maka maksud pemilikannya menjadi tidak sah dan bersifat melawan hokum dengan demikian unsur ke 4 ini telah terpenuhi",
+      "line": 155,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 235,
+      "id": "p155"
+    },
+    {
+      "text": "ad 2 unsur pencurian di waktu malam dalam sebuah sebuah rumah atau pekarangan tertutup yang ada rumahnya",
+      "line": 156,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 104,
+      "id": "p156"
+    },
+    {
+      "text": "menimbang bahwa unsur ini merupakan kualifikasi pemberatan dari tindak pidana semula dimana pencurian dilakukan di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya dan yang dimaksud dengan waktu malam hari sebagaimana sub unsur pasal 363 ayat 1 angka 3 kuhp idana tersebut di atas adalah pada waktu matahari terbenam sampai matahari terbit eks pasal 98 kuhp idana",
+      "line": 157,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 388,
+      "id": "p157"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pada batasan malam hari yang telah diberikan diatas maka majelis akan memberikan pertimbangannya berkaitan terhadap perbuatan terdakwa sebagai berikut",
+      "line": 158,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 178,
+      "id": "p158"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan keterangan terdakwa bahwa terdakwa dan saksi abdul rohman mengambilsepeda motor merk yamaha type jupiter warna merah hitam tahun 2009 pada hari jumat 05 oktober 2018 sekira pukul 02 00 wib ditempat kos sebelah timur kampus universitas trunojoyo madura jl raya telang desa telang kecamatan kamal kabupaten bangkalan",
+      "line": 159,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 369,
+      "id": "p159"
+    },
+    {
+      "text": "menimbang majelis berpendapat bahwa jam 02 00 wib di bangkalan telah terbenam matahari sehingga dapat memenuhi unsur pasal 98 kuhp idana sehingga dapat dikatakan malam",
+      "line": 160,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 167,
+      "id": "p160"
+    },
+    {
+      "text": "menimbang bahwa berdasar fakta hukum dipersidangan pada saat terdakwa mengambil sepeda motor korban aslinda pada saat itu motor diparkir didalam perkarangan yang ada rumahnya dimana saat itu pagar rumah tersebut tidak dalam keadaan dikunci",
+      "line": 161,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 239,
+      "id": "p161"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pada fakta fakta hukum tersebut menurut hemat majelis hakim telah cukup menggambarkan telah terdapatnya suatu bentuk perbuatan pidana pencurian yang dilakukan pada waktu malam hari diperkarangan yang tertutup yang ada rumahnya dimana perbuatan itu sendiri memang dikehendaki dan disadari oleh terdakwa pada saat itu",
+      "line": 162,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 343,
+      "id": "p162"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pada pertimbangan di atas maka unsur unsur pencurian dilakukan di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya sebagaimana unsur pasal tersebut di atas telah terpenuhi",
+      "line": 163,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 224,
+      "id": "p163"
+    },
+    {
+      "text": "ad 3 unsur dilakukan oleh dua orang atau lebih",
+      "line": 164,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 46,
+      "id": "p164"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan dilakukan oleh 2 dua orang atau lebih menurut hoge raad dalam arrest nya masing masing tanggal 9 februari 1914 nj 1914 dan tanggal 9 juni 1925 nj 1925 menyatakan untuk adanya suatu medeplegen turut melakukan disyaratkan bahwa setiap pelaku harus mempunyai maksud yang diperlukan dan pengetahuan yang disyaratkan yaitu",
+      "line": 165,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 354,
+      "id": "p165"
+    },
+    {
+      "text": "1 bahwa para pelaku tindak pidana menyadari mereka telah bekerjasama pada waktu melakukan tindak pidana",
+      "line": 166,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 103,
+      "id": "p166"
+    },
+    {
+      "text": "2 bahwa para pelaku tindak pidana telah menghendaki untuk bekerjasama secara fisik dalam melakukan tindak pidana",
+      "line": 167,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 112,
+      "id": "p167"
+    },
+    {
+      "text": "3 bahwa masing masing peserta dalam tindak pidana tersebut di samping terbukti memenuhi unsur kesengajaan opzet juga terbukti memenuhi semua unsur tindak pidana yang bersangkutan",
+      "line": 168,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 178,
+      "id": "p168"
+    },
+    {
+      "text": "menimbang bahwa untuk membuktikan telah terjadinya tindak pidana yang dilakukan oleh 2 dua orang atau lebih secara bersama sama sudahlah cukup jika terbukti bahwa tindak pidana tersebut telah mereka lakukan danbahwa keduanya telah secara langsung turut ambil bagian dalam melakukan tindak pidana yang bersangkutan",
+      "line": 169,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 313,
+      "id": "p169"
+    },
+    {
+      "text": "menimbang bahwa fakta fakta hukum yang telah diperoleh di persidangan terdakwa dan saksi abdul rohman muter muter kos disekitar desa telang selanjutnya melihat pintu pagar kos yang tidak terkunci selanjutnya terdakwa mengambil motor yamaha jupiter z warna merah dan saksi abdul rohman berada di depan kos diatas sepeda motor untuk jaga jaga",
+      "line": 170,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 340,
+      "id": "p170"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum tersebut maka perbuatan terdakwa yang mengambil sepeda motor saksi aslinda sedangkan saksi abdul rohman yang menunggu dipinggir jalan dengan mengawasi situasi sekitar tempat dimana terdakwa mengambil sepeda motor majelis hakim berpendapat bahwa terdakwa dan saksi abdul rohman telah menyadari untuk bekerjasama dan menghendaki bekerjasama secara fisik dalam mengambil sepeda motor milik saksi aslinda dengan tujuan untuk dimiliki secara melawan hukum maka dengan demikian unsur yang dilakukan oleh dua orang atau lebih telah terpenuhi",
+      "line": 171,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 574,
+      "id": "p171"
+    },
+    {
+      "text": "ad 4 unsur masuk ke tempat melakukan kejahatan atau sampai pada barang yang diambil dilakukan dengan cara merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 172,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 215,
+      "id": "p172"
+    },
+    {
+      "text": "menimbang bahwa unsur ini bersifat alternatif maka apabila ada salah satu dari unsure ini yang terpenuhi maka unsur yang lain tidak perlu dibukti lagi",
+      "line": 173,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 150,
+      "id": "p173"
+    },
+    {
+      "text": "menimbang berdasarkan fakta persidangan diketahui bahwa terdakwa pada saat melakukan perbuatannya mengambil sepeda motor saksi korban terdakwa menggunakan kunci palsu atau kunci t maka majelis berpendapat unsur ini juga telah terpenuhi",
+      "line": 174,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 235,
+      "id": "p174"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 125,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c125"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan subsideritas yakni dakwaan primer pasal ayat 2 kitab undang undang hukum pidana maka majelis hakim terlebih dahulu mempertimbangkan dakwaan primer tersebut terlebih dahulu yang unsur unsurnya adalah sebagai berikut",
+      "line": 126,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 287,
+      "id": "c126"
+    },
+    {
+      "text": "1 pencurian",
+      "line": 127,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 11,
+      "id": "c127"
+    },
+    {
+      "text": "2 di waktu malam dalam sebuah sebuah rumah atau pekarangan tertutup yang ada rumahnya dilakukan oleh dua orang atau lebih",
+      "line": 128,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 121,
+      "id": "c128"
+    },
+    {
+      "text": "3 4 untuk masuk ke tempat melakukan kejahatan atau sampai pada barang yang diambil dilakukan dengan cara merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 129,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 214,
+      "id": "c129"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 130,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c130"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 2 KUHP"
+      ],
+      "charge": "dakwaan primair",
+      "source_span": {
+        "start_line": 126,
+        "start_column": 0,
+        "end_line": 174,
+        "end_column": 235
+      },
+      "passage_ids": [
+        "p131",
+        "p132",
+        "p133",
+        "p134",
+        "p135",
+        "p136",
+        "p137",
+        "p138",
+        "p139",
+        "p140",
+        "p141",
+        "p142",
+        "p143",
+        "p144",
+        "p145",
+        "p146",
+        "p147",
+        "p148",
+        "p149",
+        "p150",
+        "p151",
+        "p152",
+        "p153",
+        "p154",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174"
+      ],
+      "context_ids": [
+        "c126",
+        "c127",
+        "c128",
+        "c129",
+        "c130"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur pencurian",
+          "source_span": {
+            "start_line": 131,
+            "start_column": 0,
+            "end_line": 155,
+            "end_column": 235
+          },
+          "passage_ids": [
+            "p131",
+            "p132",
+            "p133",
+            "p134",
+            "p135",
+            "p136",
+            "p137",
+            "p138",
+            "p139",
+            "p140",
+            "p141",
+            "p142",
+            "p143",
+            "p144",
+            "p145",
+            "p146",
+            "p147",
+            "p148",
+            "p149",
+            "p150",
+            "p151",
+            "p152",
+            "p153",
+            "p154",
+            "p155"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur pencurian di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya",
+          "source_span": {
+            "start_line": 156,
+            "start_column": 0,
+            "end_line": 163,
+            "end_column": 224
+          },
+          "passage_ids": [
+            "p156",
+            "p157",
+            "p158",
+            "p159",
+            "p160",
+            "p161",
+            "p162",
+            "p163"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur dilakukan oleh dua orang atau lebih",
+          "source_span": {
+            "start_line": 164,
+            "start_column": 0,
+            "end_line": 171,
+            "end_column": 574
+          },
+          "passage_ids": [
+            "p164",
+            "p165",
+            "p166",
+            "p167",
+            "p168",
+            "p169",
+            "p170",
+            "p171"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur masuk ke tempat melakukan kejahatan atau sampai pada barang yang diambil dilakukan dengan cara merusak, memotong atau memanjat atau dengan memakai anak kunci palsu, perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 172,
+            "start_column": 0,
+            "end_line": 174,
+            "end_column": 235
+          },
+          "passage_ids": [
+            "p172",
+            "p173",
+            "p174"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 125,
+    "end_line": 174,
+    "source_span": {
+      "start_line": 125,
+      "start_column": 0,
+      "end_line": 174,
+      "end_column": 235
+    },
+    "notes": [
+      "Pembuka dakwaan primair pada baris 126 menulis pasal ayat 2 tanpa nomor; dakwaan dan kesimpulan lain mengidentifikasi Pasal 363 ayat 2."
+    ]
+  }
+}

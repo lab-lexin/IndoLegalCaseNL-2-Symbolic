@@ -1,0 +1,440 @@
+{
+  "packet_id": "1738f27e81169264e794316db5325ae2",
+  "case_id": "1738f27e81169264e794316db5325ae2",
+  "case_label": "1738f27e81169264e794316db5325ae2.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/1738f27e81169264e794316db5325ae2.xml",
+    "sha256": "13288279869e2a1305d7e41b6b189c3c7bd5aa1ec6df24ce4f928f7795368796",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 60,
+      "column_end": 77,
+      "id": "p205"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah setiap orang sebagai pendukung hak dan kewajiban atau siapa saja selaku subyek hukum yang dalam hal mana telah melakukan tindak pidana dan terhadap dirinya dapat dimintakan pertanggungjawaban pidananya selanjutnya dalam perkara ini setiap orang yang dimaksudkan adalah ditujukan kepada orang yang didudukkan sebagai terdakwa di depan persidangan perkara ini",
+      "line": 206,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 414,
+      "id": "p206"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana fakta fakta dipersidangan alif sri laksono bin ismun adalah orang yang dihadapkan selaku terdakwa dalam perkara ini dan didalam pemeriksaan didepan persidangan ternyata identitasnya telah sesuai dengan identitas terdakwa yang tercantum dalam surat dakwaan sehingga tidak terjadi kekeliruan terhadap orang error in persona dan ternyata pula selama persidangan terdakwa bertingkah laku normal sehat jasmani dan rohani dapat mendengar dan menjawab dengan baik sehingga dapat dipertanggungjawabkan terhadap perbuatannya",
+      "line": 207,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 543,
+      "id": "p207"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur barang siapa telah terpenuhi",
+      "line": 208,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 71,
+      "id": "p208"
+    },
+    {
+      "text": "ad 2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 209,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "p209"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah memindahkan sesuatu barang dari tempat semula ke tempat lain yang mengakibatkan barang tersebut berada di bawah kekuasaan orang yang mengambil atau yang melakukan sedangkan pengertian barang adalah sesuatu yang berwujud yang dapat dirasakan dilihat secara nyata benar benar ada dan memiliki nilai ekonomis",
+      "line": 210,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 359,
+      "id": "p210"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur ini adalah sebagian atau seluruhnya dari hak atas barang tersebut dalam hal ini yang dipersyaratkan adalah bukan milik yang sah dari terdakwa melainkan milik orang lain dimana terdakwa tidak mempunyai kedudukan sebagai orang yang berhak atas kepemilikan barang tersebut",
+      "line": 211,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 312,
+      "id": "p211"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud untuk dimiliki secara melawan hukum adalah upaya untuk menguasai suatu barang layaknya seorang pemilik atau berbuat seolah olah sebagai pemilik akan tetapi penguasaan atas barangtersebut dilakukan tanpa seijin dari pemiliknya atau tanpa alas hak yang sah atau bertentangan dengan hukum",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 315,
+      "id": "p212"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan dengan maksud berarti telah ada suatu kesadaran ataupun tujuan yang dikehendaki oleh terdakwa maka dalam hal ini dengan didasarkan atas adanya kehendak serta sadar akan akibat yang timbul dari perbuatannya tersebut faktor sikap batin dari terdakwa apakah ia ada niat atau tidak ada niat untuk memiliki barang tersebut sesuai doktrin dan yurisprudensi adalah sudah cukup apabila terdakwa telah mempunyai niat untuk memanfaatkan atau berbuat sesuatu terhadap barang itu seolah olah sebagai miliknya",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 533,
+      "id": "p213"
+    },
+    {
+      "text": "menimbang bahwa di persidangan telah diperoleh fakta fakta hukum sebagai berikut",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 80,
+      "id": "p214"
+    },
+    {
+      "text": "bahwa terdakwa melakukan tindak pidana pencurian tersebut pada hari jumat tanggal 25 desember 2015 sekitar pukul 01",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 115,
+      "id": "p215"
+    },
+    {
+      "text": "00 wib di dalam rumah kontrakan saudara muhamad abidin di jalan sembada mulya kelurahan rejomulyo kecamatan kartoharjo kota madiun",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "p216"
+    },
+    {
+      "text": "bahwa barang yang telah terdakwa ambil dari dalam rumah kontrakan saudara muhamad abidin di jalan sembada mulya kelurahan rejomulyo kecamatan kartoharjo kota madiun berupa 1 satu buah tv led merk sharp aquos nomor seri lc _unk_ warna hitam 1 satu buah handphone merk nokia asa 500 warna hitam dan 1 satu buah tabung gas elpiji 3 tiga kilogram",
+      "line": 217,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 342,
+      "id": "p217"
+    },
+    {
+      "text": "bahwa posisi barang berupa tv led 21 inch merk sharp handphone merk nokia 500 warna hitam sebelum terdakwa ambil berada diatas meja kamar tidur dan barang berupa tabung gas elpiji 3 kilogram sebelum dian bil terdakwa berada dibawah meja kompor",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 243,
+      "id": "p218"
+    },
+    {
+      "text": "bahwa posisi barang barang yang telah terdakwa ambil tersebut diatas sebelumnya oleh saudara muhamad abidin diletakkan didalam rumah kontrakannya yang dikunci gembok pintunya",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 174,
+      "id": "p219"
+    },
+    {
+      "text": "bahwa sewaktu mengambil barang milik saudara muhamad abidin tersebut terdakwa tidak minta ijin terlebih dahulu kepada saudara",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 125,
+      "id": "p220"
+    },
+    {
+      "text": "bahwa terdakwa masuk kerumah saudara muhamad abidin dengan cara membongkar dengan melepas mur grendel besi kunci gembok tersebut dengan obeng yang sudah terdakwa bawa sebelumnya kemudian gerendel besi kunci gembok tersebut lepas dari daun pintu lalu terdakwa berhasil masuk rumah saudara muhamad abidin",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 302,
+      "id": "p221"
+    },
+    {
+      "text": "bahwa pencurian yang terdakwa lakukan tersebut sudah benar benar terjadi karena barang barang milik saudara muhamad abidin sudah benar benar terdakwa kuasai tanpa sepengetahuan dan seijin saudara muhamad abidin bahkan terdakwa sudah berhasil menjual salah satu barang hasil curiannya berupa 1 satu buah tabung gas warna hijau 3 kilogram seharga _unk_ 000 00 delapan puluh ribu rupiah kepada saudara marseno budi prasetyo yang beralamat di sarana mulya nomor 07 rt 04 rw 02 kelurahan rejomulyo kecamatan kartoharjo kota madiun dan hasilnya telah dipergunakan oleh terdakwa untuk kebutuhan pribadinya",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 598,
+      "id": "p222"
+    },
+    {
+      "text": "bahwa terdakwa mendapat keuntungan dari hasil mencuri tersebut sebesar _unk_ 000 00 delapan puluh ribu rupiah dari hasil penjualan barang berupa 1 satu buah tabung gas elpiji 3 kg hasil curian sedang untuk barang berupa tv dan handphone masih terdakwa simpan dirumah terdakwa",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 275,
+      "id": "p223"
+    },
+    {
+      "text": "bahwa akibat perbuatan terdakwa saudara muhamad abidin mengalami kerugian sebesar rph 500 000 00 duajuta lima ratus ribu rupiah",
+      "line": 224,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "p224"
+    },
+    {
+      "text": "bahwa terdakwa sadar perbuatan melakukan pencurian tersebut adalah salah dan melanggar hukum namun terdakwa tetap melakukanya karena untuk membayar hutang dan memenuhi kebutuhan hidup sehari hari",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 195,
+      "id": "p225"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum tersebut di atas telah dapat dibuktikan bahwa terdakwa alif sri laksono bin ismun telah mempunyai maksud untuk memiliki secara melawan hukum sesuatu barang milik orang lain pertimbangan mana didasarkan pada fakta hukum bahwa terdakwa telah mengambil 1 satu buah tv led merk sharp aquos nomor seri lc _unk_ warna hitam 1 satu buah handphone merk nokia asa 500 warna hitam dan 1 satu buah tabung gas elpiji 3 tiga kilogram untuk dimiliki demi kepentingan pribadi terdakwa dimana proses mengambil telah selesai dengan berpindahnya 1 satu buah tv led merk sharp aquos nomor seri lc _unk_ warna hitam 1 satu buah handphone merk nokia asa warna hitam dan 1 satu buah tabung gas elpiji 3 tiga kilogram tersebut kedalam kekuasaan terdakwa bahkan terdakwa sudah berhasil menjual salah satu barang hasil curiannya berupa 1 satu buah tabung gas warna hijau 3 kilogram seharga _unk_ 000 00 delapan puluh ribu rupiah kepada saudara marseno budi prasetyo yang beralamat di sarana mulya nomor 07 rt 04 rw 02 kelurahan rejomulyo kecamatan kartoharjo kota madiun dan hasilnya telah dipergunakan oleh terdakwa untuk kebutuhan pribadinya sehingga berdasarkan pertimbangan tersebut mengenai unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum harus dinyatakan terpenuhi menurut hukum",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1389,
+      "id": "p226"
+    },
+    {
+      "text": "ad 3 dilakukan pada waktu malam hari dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 196,
+      "id": "p227"
+    },
+    {
+      "text": "bahwa berdasarkan keterangan para saksi dan keterangan terdakwa didukung oleh adanya barang bukti dalam perkara ini diperoleh fakta bahwa tindak pidan pencurian tersebut dilakukan pada hari jumat tanggal 25 desember 2015 sekitar pukul 01",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 237,
+      "id": "p228"
+    },
+    {
+      "text": "00 wib di dalam rumah kontrakan saudara muhamad abidin yang dikunci gembok pintunya di jalan sembada mulya kelurahan rejomulyo kecamatan kartoharjo kota madiun dan keberadaan terdakwa alif sri laksono bin ismun di tempat tersebut tidak dikehendaki oleh yang berhak yaitu saudara muhamad abidin dengan demikian unsur ketiga ini telah terbukti secara sah dan meyakinkan",
+      "line": 229,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 367,
+      "id": "p229"
+    },
+    {
+      "text": "ad 4 yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 230,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 221,
+      "id": "p230"
+    },
+    {
+      "text": "bahwa berdasarkan keterangan para saksi dan keterangan terdakwa yang pada pokoknya saling bersesuaian didukung oleh adanya barang bukti dalam perkara ini diproleh fakta bahwa tindak pidana pencurian sebagaimana telah dibuktikan dalam unsur kesatu sampai ketiga diatas dilakukan dengan cara terlebih dahulu terdakwa alif sri laksono bin ismun masuk kerumah saudara muhamad abidin dengan cara membongkar dengan melepas sebelumnya kemudian gerendel besi kunci gembok tersebut lepas dari daun pintu lalu terdakwa berhasil masuk rumah saudara muhamad abidin",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 552,
+      "id": "p231"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan pertimbangan tersebut terhadap unsur ini juga telah terbukti",
+      "line": 232,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 101,
+      "id": "p232"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 199,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c199"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal 363 ayat 1 ke 3 dan 5 kitab undang undang hukum pidana yang unsur unsurnya adalah sebagai berikut",
+      "line": 200,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 209,
+      "id": "c200"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 201,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c201"
+    },
+    {
+      "text": "2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 202,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "c202"
+    },
+    {
+      "text": "3 dilakukan pada waktu malam hari dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 203,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 193,
+      "id": "c203"
+    },
+    {
+      "text": "4 yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 204,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "c204"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "c205"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-3 dan ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 200,
+        "start_column": 0,
+        "end_line": 232,
+        "end_column": 101
+      },
+      "passage_ids": [
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232"
+      ],
+      "context_ids": [
+        "c200",
+        "c201",
+        "c202",
+        "c203",
+        "c204",
+        "c205"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 barang siapa",
+          "source_span": {
+            "start_line": 205,
+            "start_column": 60,
+            "end_line": 208,
+            "end_column": 71
+          },
+          "passage_ids": [
+            "p205",
+            "p206",
+            "p207",
+            "p208"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 209,
+            "start_column": 0,
+            "end_line": 226,
+            "end_column": 1389
+          },
+          "passage_ids": [
+            "p209",
+            "p210",
+            "p211",
+            "p212",
+            "p213",
+            "p214",
+            "p215",
+            "p216",
+            "p217",
+            "p218",
+            "p219",
+            "p220",
+            "p221",
+            "p222",
+            "p223",
+            "p224",
+            "p225",
+            "p226"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 dilakukan pada waktu malam hari dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+          "source_span": {
+            "start_line": 227,
+            "start_column": 0,
+            "end_line": 229,
+            "end_column": 367
+          },
+          "passage_ids": [
+            "p227",
+            "p228",
+            "p229"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 230,
+            "start_column": 0,
+            "end_line": 232,
+            "end_column": 101
+          },
+          "passage_ids": [
+            "p230",
+            "p231",
+            "p232"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 199,
+    "end_line": 232,
+    "source_span": {
+      "start_line": 199,
+      "start_column": 0,
+      "end_line": 232,
+      "end_column": 101
+    },
+    "notes": [
+      "The final element source sentence is incomplete at the phrase dengan cara membongkar dengan melepas sebelumnya; preserved unchanged."
+    ]
+  }
+}

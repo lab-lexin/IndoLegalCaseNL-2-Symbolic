@@ -1,0 +1,721 @@
+{
+  "packet_id": "9c3ed2ca4df8107a7c3f63f36be5bd8a",
+  "case_id": "9c3ed2ca4df8107a7c3f63f36be5bd8a",
+  "case_label": "9c3ed2ca4df8107a7c3f63f36be5bd8a.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/9c3ed2ca4df8107a7c3f63f36be5bd8a.xml",
+    "sha256": "1ca422140f4af524293234d751fdb579f34a338d1900bd0a3f7709e56ea04aa4",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa menurut ketentuan pasal 183 kuhap maka untuk membuktikan dapat atau tidaknya terdakwa dipersalahkan dalam perkara ini maka sekurang kurangnya harus didukung dengan dua alat bukti yang sah yang diajukan ke persidangan sehingga majelis hakim memperoleh keyakinan bahwa suatu tindak pidana benar benar terjadi dan terdakwa lah yang bersalah melakukannya",
+      "line": 96,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 366,
+      "id": "p96"
+    },
+    {
+      "text": "menimbang bahwa menurut ketentuan pasal 188 ayat 1 kuhap alat bukti yang sah ialah a keterangan saksi b petunjuk c keterangan terdakwa",
+      "line": 97,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 134,
+      "id": "p97"
+    },
+    {
+      "text": "menimbang bahwa apakah terdakwa dapat dinyatakan bersalah atau tidak atas pasal yang didakwakan kepadanya maka haruslah dibuktikan terlebih dahulu apakah perbuatan terdakwa telah memenuhi unsur unsur dari pasal pidana yang didakwakan kepadanya",
+      "line": 98,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 243,
+      "id": "p98"
+    },
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 104,
+      "section": "fakta",
+      "column_start": 43,
+      "column_end": 66,
+      "id": "p104"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah oarang atau manusia sebagai subyek hukum yang mempu bertanggung jawab dan dapat dimintai pertanggung jawaban atas perbuatan yang telah dilakukannya definisi yang diajukan oleh prof van hamel mengenai istilah dapat dimintai pertanggung jawaban menurut hukum pidana toerekeningssvatbaarheid adalah kemampuan untuk bertanggung jawab secara hukum yaitu suatu kondisi kematangan dan kenormalan psikis yang mencakup tiga kemampuan lainnya yakni 1 memahami arah tujuan faktual dari tindakan sendiri 2 kesadaran bahwa tindakan tersebut secara sosial dilarang 3 adanya kehendak bebas berkenan dengan tindakan tersebut definisi tersebut dibuat dengan merajuk pada sejarah perundang undangan khususnya dari memorie van toelichting mv t yang menyatakan bahwa tidak ada pertanggung jawaban pidana kecuali bila tindakan pidana tersebut dapat diperhiyaungkan kepada pelaku dan tidak ada perhitungan demikian bila tidak ditemukan adanya kebebasan pelaku untuk bertindak kebebasan memilih untuk melakukan atau tidak melakukan apa yang dilarang justru diwajibkan oleh undang undang sehingga pelaku tidak menyadari bahwa tindakan tersebut dilarang dan tidak mampu memperhitungakan akibat dari tindakannya tersebut jan remmelink hukum pidana pt gramedia pusataka utama jakarta 2003 hal",
+      "line": 105,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1322,
+      "id": "p105"
+    },
+    {
+      "text": "213 menimbang bahwa menurut majelis hakim pengertian kata barang siapa pada unsur ini menunjuk pada pelaku suatu tindak pidana yaitu seseorang atau sekumpulan orang yang apabila terbukti melakukan suatu tindak pidana maka kepadanya harus dipertanggungjawabkan atas tindak pidana yang dilakukannya unsur ini dimaksudkan untuk meneliti lebih lanjut tentang siapakah yang duduk sebagai terdakwa apakah benar benar pelakunya atau bukan hal ini untuk menghindari adanya error in persona dalam menghukum seseorang",
+      "line": 106,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 507,
+      "id": "p106"
+    },
+    {
+      "text": "menimbang bahwa pada persidangan pertama telah dihadapkan oleh penuntut umum seorang laki laki sebagai terdakwa yang bernama terdakwa radit yang mana atas pertanyaan hakim ketua majelis yang bersangkutan telah menerangkan identitasnya secara lengkap yang ternyata sesuai dengan identitas terdakwa yaitu terdakwa radit tempat tanggal lahir cilacap umur 27 tahun 27 desember 1994 jenis kelamin laki laki kebangsaan indonesia pekerjaan tidak bekerja alamat kp salebu rt 004 rw",
+      "line": 107,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 473,
+      "id": "p107"
+    },
+    {
+      "text": "002 no 27 kelurahan salebu kecamatan majenang kabupaten cilacap jawa tengah dat atau terminal blok m jakarta selatan sebagaimana tersebut dalam surat dakwaan serta sesuai pula dengan berita acara penyidikan terlepas dari apakah terbukti atau tidaknya perbuatan materiil yang didakwakan penuntut umum tersebut kepada terdakwa",
+      "line": 108,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 324,
+      "id": "p108"
+    },
+    {
+      "text": "menimbang bahwa seseorang dikatakan mampu bertanggung jawab bila mana pada umumnya e y kanter sh dan s r sianturi sh asas asas hukum pidana indonesia dan penerapannya alumni ahm pthm jakarta 1982 hal 249 a keadaan jiwanya",
+      "line": 109,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 221,
+      "id": "p109"
+    },
+    {
+      "text": "tidak terganggu oleh penyakit terus menerus atau sementara temporair",
+      "line": 110,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p110"
+    },
+    {
+      "text": "tidak cacat dalam pertumbuhan gagu idiot imbecile dan sebagainya pengaruh bawah sadar tidak terganggu karena terkejut hynotisme amarah yang meluap reflexe beweging melindur slaapwandel mengigau karena demam koorts dan lain sebagainya dengan kata lain dia dalam keadaan sadar b kemampuan jiwanya",
+      "line": 111,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 294,
+      "id": "p111"
+    },
+    {
+      "text": "dapat menginsyafi hakekat dar tindakannya dapat menentukan kehendaknya atas tindakan tersebut apakah akan dilaksanakan atau tidak",
+      "line": 112,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 129,
+      "id": "p112"
+    },
+    {
+      "text": "dapat mengetahui ketercelaan dan tindakan tersebut",
+      "line": 113,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 50,
+      "id": "p113"
+    },
+    {
+      "text": "menimbang bahwa secara obyektif terdakwa radit dalam kedudukannya sebagai menusia atau subyek hukum dalam keadaan yang sehat jasmani dan rohani telah menunjukan kecakapan dan kemampuannya terhadap hak dan kewajiban yang dimilikinya sehingga kepadanya dapat dimintai pertanggung jawaban atas perbuatannya melakukan tindak pidana dengan demikian tidak terdapat alasan pemaaf yang dapat diterapkan terhadap diri terdakwa dalam perkara ini",
+      "line": 114,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 435,
+      "id": "p114"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut di atas menurut majelis hakim unsur barang siapa telah terpenuhi secara sah dan meyakinkan menurut hukum",
+      "line": 115,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 154,
+      "id": "p115"
+    },
+    {
+      "text": "mengambil barang sesuatu yang seluruhnya atau sebagian ad 2 unsur adalah kepunyaan orang lain",
+      "line": 116,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 93,
+      "id": "p116"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud mengambil adalah mengangkat atau memindahkan suatu benda dari suatu tempat ketepat lain dari kekuasaan orang lain ke dalam penguasaannya barang adalah sesuatu yang bersifat ekonomis",
+      "line": 117,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 211,
+      "id": "p117"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud seluruhnya kepunyaan orang lain atau milik orang lain adalah barang yang diambilnya bukanlah milik terdakwa sendiri",
+      "line": 118,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 145,
+      "id": "p118"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dalam persidangan dari keterangan saksi saksi serta keterangan terdakwa sendiri dan adanya barang bukti dapat diperoleh kesimpulan bahwa unsur ini dapat dibuktikan sebagai berikut",
+      "line": 119,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 234,
+      "id": "p119"
+    },
+    {
+      "text": "bahwa telah terjadi tindak pidana pencurian yang dilakukan oleh terdakwa bersama dengan teman terdakwa yang bernama tile dan becek dpo pada hari jumat tanggal 04 mei 2018 sekitar pukul 17 10 wib bertempat di halte bus grand hyatt jalan mh thamrin kelurahan menteng kecamatan menteng jakarta pusat dan yang menjadi korban pencurian yang dilakukan oleh terdakwa tersebut adalah saksi farij nurmahdi",
+      "line": 120,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 396,
+      "id": "p120"
+    },
+    {
+      "text": "bahwa pada hari jumat tanggal 04 mei 2018 sekira pukul 16 30 wib terdakwa bersama tile dan becek dpo sepakat untuk melakukan pencuri tan terhadap penunpang kopaja selanjutnya sekira pukul 16 45 wib terdakwa naik kopaja _unk_ jurusan tanah abang ragunan dari halte karet jalan sudirman jakarta pusat kemudian dalam perjalan mengarah jalan mh thamrin terdakwa melihat temoat duduk di sebelah saksi korban farij nurmahdi kosong lalu terdakwa mendekati dan duduk diseblah kiri saski korban yang sedang memainkan handphone di kursi baris kedua dari belakang kopaja _unk_ sementara tile duduk mendampingi terdakwa di kursi belakang saksi korban dan becek dpo berdiri di samping kiri tempat duduk saksi",
+      "line": 121,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 695,
+      "id": "p121"
+    },
+    {
+      "text": "bahwa pada saat kopaja _unk_ berhenti didepan hotel grand hyatt jalan mh thamrin menteng jakarta pusat dan penumpang sudah mulai sepi terdawka merampas handphone tersebut dari tangan saksi korban sambil membentak korban dengan menodongkan sebilah pisau lipat warna hitam ke keperut saksi korban namun saksi korban melakukan per lawan sehingga terdawka melakukan penusukan dan mengenai tangan kanan saksi korban yang mengakibatkann luka pada jari tangan",
+      "line": 122,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 452,
+      "id": "p122"
+    },
+    {
+      "text": "bahwa setelah terdakwa berhasil menguasai handphone saksi korban tersebut lalu terdakwa diikutin tile dan becek turun dari kopaja _unk_ namun saksi farij mengejar dan berteriak copet copet tidak lama kemudian terdakwa berhasil ditangkap berikut xiaomi redmi a warna hitam sedangkan tile dan becek berhasil melarikan diri dan berhasil menangkap dan mengamankan terdakwa berikut hp xiomi redmi a warna hitam milik korbanyang disimpan leh terdakwa di kantong depan sebelah kanan dan 1 satu bilah pisau dikantong belakang sebelah kanan yang terdakwa pakai sedangkan tile dan becek berhasil melarikan diri",
+      "line": 123,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 600,
+      "id": "p123"
+    },
+    {
+      "text": "bahwa peran terdakwa pada saat itu menodongkan pisaunya kepada korban sedangkan peran teman terdakwa yaitu tile dan becek berdiri disamping terdakwa dan menghalang halangi saksi singgih pambudi yang akan mengejar terdakwa",
+      "line": 124,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 221,
+      "id": "p124"
+    },
+    {
+      "text": "bahwa akibat perbuatan yang dilakukan oleh terdakwa terebut saksi farij nurmahdi mengalami kerugian sebesar rp 1 400 000 satu juta empat ratus rupiah dan luka robek pada jari tangan kanan akibat benda tajam dan akibat luka tersebut dan mendapatkan 11 sebelas jahitan",
+      "line": 125,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 266,
+      "id": "p125"
+    },
+    {
+      "text": "dengan demikian unsur mengambil barang sesuatu yang seluruhnya atau sebagian adalah kepunyaan orang lain telah terpenuhi dan terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 126,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 173,
+      "id": "p126"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 127,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p127"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud memiliki barang menurut van bemmelen adalah melakukan sesuatu perbuatan yang didalamnya jelas tampak suatu niat untuk memperlakukan barang menurut kehendaknya dan yang didalamnya jelas tampak suatu niat untuk memperlakukan barang menurut kehendaknya dan noyon langemeyer mendefinisikan memiliki barang dengan menjelmakan menjadi perbuatan tertentu suatu niat untuk memenfaatkan suatu barang menurut kehendak sendiri",
+      "line": 128,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 445,
+      "id": "p128"
+    },
+    {
+      "text": "menimbang bahwa sedangkan yang dimaksud dengan unsur secara melawan hukum atau wederrechtelijk menurut prof dr wirjono prodjodikoro sh diartikan sebagai pelaku harus tidak mempunyai hak kemudian van hammel juga mengatakan bahwa unsur ini diartikan sebagai tanpa hak sendiri dan vost mengartikan melawan hukum sebagai suatu perbuatan yang bertentangan dengan undang undang dan dipandang tidak patut dari sisi pergaulan masyarakat",
+      "line": 129,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 428,
+      "id": "p129"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dalam persidangan dari keterangan saksi saksi serta keterangan terdakwa sendiri dan adanya barang bukti dapat diperoleh kesimpulan bahwa unsur ini dapat dibuktikan sebagai berikut",
+      "line": 130,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 234,
+      "id": "p130"
+    },
+    {
+      "text": "bahwa telah terjadi tindak pidana pencurian yang dilakukan oleh terdakwa bersama dengan teman terdakwa yang bernama tile dan becek dpo pada hari jumat tanggal 04 mei 2018 sekitar pukul 1 10 wib bertempat di halte bus grand hyatt jalan mh thamrin kelurahan menteng kecamatan menteng jakarta pusat dan yang menjadi korban pencurian yang dilakukan oleh terdakwa tersebut adalah saksi farij nurmahdi",
+      "line": 131,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 395,
+      "id": "p131"
+    },
+    {
+      "text": "bahwa pada hari jumat tanggal 04 mei 2018 sekira pukul 16 30 wib terdakwa bersama tile dan becek dpo sepakat untuk melakukan pencuri tan terhadap penunpang kopaja selanjutnya sekira pukul 16 45 wib terdakwa naik kopaja _unk_ jurusan tanah abang ragunan dari halte karet jalan sudirman jakarta pusat kemudian dalam perjalan mengarah jalan mh thamrin terdakwa melihat temoat duduk di sebelah saksi korban farij nurmahdi kosong lalu terdakwa mendekati dan duduk diseblah kiri saski korban yang sedang memainkan handphone di kursi baris kedua dari belakang kopaja _unk_ sementara tile duduk mendampingi terdakwa di kursi belakang saksi korban dan becek dpo berdiri di samping kiri tempat duduk saksi",
+      "line": 132,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 695,
+      "id": "p132"
+    },
+    {
+      "text": "bahwa pada saat kopaja _unk_ berhenti didepan hotel grand hyatt jalan mh thamrin menteng jakarta pusat dan penumpang sudah mulai sepi terdawka merampas handphone tersebut dari tangan saksi korban sambil membentak korban dengan menodongkan sebilah pisau lipat warna hitam ke keperut saksi korban namun saksi korban melakukan per lawan sehingga terdawka melakukan penusukan dan mengenai tangan kanan saksi korban yang mengakibatkann luka pada jari tangan",
+      "line": 133,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 452,
+      "id": "p133"
+    },
+    {
+      "text": "bahwa setelah terdakwa berhasil menguasai handphone saksi korban tersebut lalu terdakwa diikutin tile dan becek turun dari kopaja _unk_ namun saksi farij mengejar dan berteriak copet copet tidak lama kemudian terdakwa berhasil ditangkap berikut xiaomi redmi a warna hitam sedangkan tile dan becek berhasil melarikan diri",
+      "line": 134,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 320,
+      "id": "p134"
+    },
+    {
+      "text": "bahwa saksi singgih pambudi yang menangkap terdakwa saat melihat terdawa turun dari kopaja _unk_ yang kemudian saksi mengejar dan berhasil menangkap dan mengamankan terdakwa berikut hp xiomi redmi a warna hitam milik korbanyang disimpan leh terdakwa di kantong depan sebelah kanan dan 1 satu bilah pisau dikantong belakang sebelah kanan yang terdakwa pakai sedangkan tile dan becek berhasil melarikan diri",
+      "line": 135,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 405,
+      "id": "p135"
+    },
+    {
+      "text": "bahwa peran terdakwa pada saat itu menodongkan pisaunya kepada korban sedangkan peran teman terdakwa yaitu tile dan becek berdiri disamping terdakwa dan menghalang halangi saksi singgih pambudi yang akan mengejar terdakwa",
+      "line": 136,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 221,
+      "id": "p136"
+    },
+    {
+      "text": "bahwa akibat perbuatan yang dilakukan oleh terdakwa terebut saksi farij nurmahdi mengalami kerugian sebesar rp 1 400 000 satujuta empat ratus rupiah dan luka robek pada jari tangan kanan akibat benda tajam dan akibat luka tersebut dan mendapatkan 11 sebelas jahitan",
+      "line": 137,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 265,
+      "id": "p137"
+    },
+    {
+      "text": "dengan demikian unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi dan terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 138,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 140,
+      "id": "p138"
+    },
+    {
+      "text": "yang didahului disertai atau diikuti dengan kekerasan atau ad 4 unsur semacam kekerasan terhadap orang dengan maksud untuk mempersiapkan ataumempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 139,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 304,
+      "id": "p139"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dalam persidangan dari keterangan saksi saksi serta keterangan terdakwa sendiri dan adanya barang bukti dapat diperoleh kesimpulan bahwa unsur ini dapat dibuktikan sebagai berikut",
+      "line": 140,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 234,
+      "id": "p140"
+    },
+    {
+      "text": "bahwa telah terjadi tindak pidana pencurian yang dilakukan oleh terdakwa bersama dengan teman terdakwa yang bernama tile dan becek dpo pada hari jumat tanggal 04 mei 2018 sekitar pukul 17 10 wib bertempat di halte bus grand hyatt jalan mh thamrin kelurahan menteng kecamatan menteng jakarta pusat dan yang menjadi korban pencurian yang dilakukan oleh terdakwa tersebut adalah saksi farij nurmahdi",
+      "line": 141,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 396,
+      "id": "p141"
+    },
+    {
+      "text": "bahwa pada hari jumat tanggal 04 mei 2018 sekira pukul 16 30 wib terdakwa bersama tile dan becek dpo sepakat untuk melakukan pencuri tan terhadap penunpang kopaja selanjutnya sekira pukul 16 45 wib terdakwa naik kopaja _unk_ jurusan tanah abang ragunan dari halte karet jalan sudirman jakarta pusat kemudian dalam perjalan mengarah jalan mh thamrin terdakwa melihat temoat duduk di sebelah saksi korban farij nurmahdi kosong lalu terdakwa mendekati dan duduk diseblah kiri saski korban yang sedang memainkan handphone di kursi baris kedua dari belakang kopaja _unk_ sementara tile duduk mendampingi terdakwa di kursi belakang saksi korban dan becek dpo berdiri di samping kiri tempat duduk saksi",
+      "line": 142,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 695,
+      "id": "p142"
+    },
+    {
+      "text": "bahwa setelah terdakwa berhasil menguasai handphone saksi korban tersebut lalu terdakwa diikutin tile dan becek turun dari kopaja _unk_ namun saksi farij mengejar dan berteriak copet copet tidak lama kemudian terdakwa berhasil ditangkap berikut xiaomi redmi a warna hitam sedangkan tile dan becek berhasil melarikan diri",
+      "line": 143,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 320,
+      "id": "p143"
+    },
+    {
+      "text": "bahwa saksi singgih pambudi yang menangkap terdakwa saat melihat terdawa turun dari kopaja _unk_ yang kemudian saksi mengejar dan berhasil menangkap dan mengamankan terdakwa berikut hp xiomi redmi a warna hitam milik korbanyang disimpan leh terdakwa di kantong depan sebelah kanan dan 1 satu bilah pisau dikantong belakang sebelah kanan yang terdakwa pakai sedangkan tile dan becek berhasil melarikan diri",
+      "line": 144,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 405,
+      "id": "p144"
+    },
+    {
+      "text": "bahwa peran terdakwa pada saat itu menodongkan pisaunya kepada korban sedangkan peran teman terdakwa yaitu tile dan becek berdiri disamping terdakwa dan menghalang halangi saksi singgih pambudi yang akan mengejar terdakwa",
+      "line": 145,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 221,
+      "id": "p145"
+    },
+    {
+      "text": "bahwa akibat perbuatan yang dilakukan oleh terdakwa terebut saksi farij nurmahdi mengalami kerugian sebesar rp 1 400 000 satu juta empat ratus rupiah dan luka robek pada jari tangan kanan akibat benda tajam dan akibat luka tersebut dan mendapatkan 11 sebelas jahitan",
+      "line": 146,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 266,
+      "id": "p146"
+    },
+    {
+      "text": "dengan demikian unsur yang didahului disertai atau diikuti dengan kekerasan atau semacam kekerasan terhadap orang dengan maksud untuk mempersiapkan ataumempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri telah terpenuhi dan terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 147,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 384,
+      "id": "p147"
+    },
+    {
+      "text": "ad 5 unsur yang dilakukan oleh dua orang atau lebih",
+      "line": 148,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "p148"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dalam persidangan dari keterangan saksi saksi serta keterangan terdakwa sendiri dan adanya barang bukti dapat diperoleh kesimpulan bahwa unsur ini dapat dibuktikan sebagai berikut",
+      "line": 149,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 234,
+      "id": "p149"
+    },
+    {
+      "text": "bahwa telah terjadi tindak pidana pencurian yang dilakukan oleh terdakwa bersama dengan teman terdakwa yang bernama tile dan becek dpo pada hari jumat tanggal 04 mei 2018 sekitar pukul 17 10 wib bertempat di halte bus grand hyatt jalan mh thamrin kelurahan menteng kecamatan menteng jakarta pusat dan yang menjadi korban pencurian yang dilakukan oleh terdakwa tersebut adalah saksi farij nurmahdi",
+      "line": 150,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 396,
+      "id": "p150"
+    },
+    {
+      "text": "bahwa pada hari jumat tanggal 04 mei 2018 sekira pukul 16 30 wib terdakwa bersama tile dan becek dpo sepakat untuk melakukan pencuri tan terhadap penunpang kopaja selanjutnya sekira pukul 16 45 wib terdakwa naik kopaja _unk_ jurusan tanah abang ragunan dari halte karet jalan sudirman jakarta pusat kemudian dalam perjalan mengarah jalan mh thamrin terdakwa melihat temoat duduk di sebelah saksi korban farij nurmahdi kosong lalu terdakwa mendekati dan duduk diseblah kiri saski korban yang sedang memainkan handphone di kursi baris kedua dari belakang kopaja _unk_ sementara tile duduk mendampingi terdakwa di kursi belakang saksi korban dan becek dpo berdiri di samping kiri tempat duduk saksi",
+      "line": 151,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 695,
+      "id": "p151"
+    },
+    {
+      "text": "bahwa pada saat kopaja _unk_ berhenti didepan hotel grand hyatt jalan mh thamrin menteng jakarta pusat dan penumpang sudah mulai sepi terdawka merampas handphone tersebut dari tangan saksi korban sambil membentak korban dengan menodongkan sebilah pisau lipat warna hitam ke keperut saksi korban namun saksi korban melakukan per lawan sehingga terdawka melakukan penusukan dan mengenai tangan kanan saksi korban yang mengakibatkann luka pada jari tangan",
+      "line": 152,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 452,
+      "id": "p152"
+    },
+    {
+      "text": "bahwa setelah terdakwa berhasil menguasai handphone saksi korban tersebut lalu terdakwa diikutin tile dan becek turun dari kopaja _unk_ namun saksi farij mengejar dan berteriak copet copet tidak lama kemudian terdakwa berhasil ditangkap berikut xiaomi redmi a warna hitam sedangkan tile dan becek berhasil melarikan diri",
+      "line": 153,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 320,
+      "id": "p153"
+    },
+    {
+      "text": "bahwa saksi singgih pambudi yang menangkap terdakwa saat melihat terdawa turun dari kopaja _unk_ yang kemudian saksi mengejar dan berhasil menangkap dan mengamankan terdakwa berikut hp xiomi redmi a warna hitam milik korbanyang disimpan leh terdakwa di kantong depan sebelah kanan dan 1 satu bilah pisau dikantong belakang sebelah kanan yang terdakwa pakai sedangkan tile dan becek berhasil melarikan diri",
+      "line": 154,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 405,
+      "id": "p154"
+    },
+    {
+      "text": "bahwa peran terdakwa pada saat itu menodongkan pisaunya kepada korban sedangkan peran teman terdakwa yaitu tile dan becek berdiri disamping terdakwa dan menghalang halangi saksi singgih pambudi yang akan mengejar terdakwa",
+      "line": 155,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 221,
+      "id": "p155"
+    },
+    {
+      "text": "bahwa akibat perbuatan yang dilakukan oleh terdakwa terebut saksi farij nurmahdi mengalami kerugian sebesar rp 1 400 000 satu juta empat ratus rupiah dan luka robek pada jari tangan kanan akibat benda tajam dan akibat luka tersebut dan mendapatkan 11 sebelas jahitan terpenuhi dan terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 156,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 329,
+      "id": "p156"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa terdakwa didakwa oleh penunt umum melanggar ketentuan pasal 365 ayat 2 ke 2 kuhp idana yang mengandung unsur unsur perbuatan pidana sebagai berikut",
+      "line": 99,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 163,
+      "id": "c99"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 100,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c100"
+    },
+    {
+      "text": "2 mengambil barang sesuatu yang seluruhnya atau sebagian adalah kepunyaan orang lain",
+      "line": 101,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 84,
+      "id": "c101"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 102,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c102"
+    },
+    {
+      "text": "4 yang didahului disertai atau diikuti dengan kekerasan atau semacam kekerasan terhadap orang dengan maksud untuk mempersiapkan ataumempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 103,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 295,
+      "id": "c103"
+    },
+    {
+      "text": "5 yang dilakukan oleh dua orang atau lebih",
+      "line": 104,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 42,
+      "id": "c104"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat 2 ke-2 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 96,
+        "start_column": 0,
+        "end_line": 156,
+        "end_column": 329
+      },
+      "passage_ids": [
+        "p96",
+        "p97",
+        "p98",
+        "p104",
+        "p105",
+        "p106",
+        "p107",
+        "p108",
+        "p109",
+        "p110",
+        "p111",
+        "p112",
+        "p113",
+        "p114",
+        "p115",
+        "p116",
+        "p117",
+        "p118",
+        "p119",
+        "p120",
+        "p121",
+        "p122",
+        "p123",
+        "p124",
+        "p125",
+        "p126",
+        "p127",
+        "p128",
+        "p129",
+        "p130",
+        "p131",
+        "p132",
+        "p133",
+        "p134",
+        "p135",
+        "p136",
+        "p137",
+        "p138",
+        "p139",
+        "p140",
+        "p141",
+        "p142",
+        "p143",
+        "p144",
+        "p145",
+        "p146",
+        "p147",
+        "p148",
+        "p149",
+        "p150",
+        "p151",
+        "p152",
+        "p153",
+        "p154",
+        "p155",
+        "p156"
+      ],
+      "context_ids": [
+        "c99",
+        "c100",
+        "c101",
+        "c102",
+        "c103",
+        "c104"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 104,
+            "start_column": 43,
+            "end_line": 115,
+            "end_column": 154
+          },
+          "passage_ids": [
+            "p104",
+            "p105",
+            "p106",
+            "p107",
+            "p108",
+            "p109",
+            "p110",
+            "p111",
+            "p112",
+            "p113",
+            "p114",
+            "p115"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "mengambil barang sesuatu yang seluruhnya atau sebagian adalah kepunyaan orang lain",
+          "source_span": {
+            "start_line": 116,
+            "start_column": 0,
+            "end_line": 126,
+            "end_column": 173
+          },
+          "passage_ids": [
+            "p116",
+            "p117",
+            "p118",
+            "p119",
+            "p120",
+            "p121",
+            "p122",
+            "p123",
+            "p124",
+            "p125",
+            "p126"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 127,
+            "start_column": 0,
+            "end_line": 138,
+            "end_column": 140
+          },
+          "passage_ids": [
+            "p127",
+            "p128",
+            "p129",
+            "p130",
+            "p131",
+            "p132",
+            "p133",
+            "p134",
+            "p135",
+            "p136",
+            "p137",
+            "p138"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "yang didahului disertai atau diikuti dengan kekerasan atau semacam kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+          "source_span": {
+            "start_line": 139,
+            "start_column": 0,
+            "end_line": 147,
+            "end_column": 384
+          },
+          "passage_ids": [
+            "p139",
+            "p140",
+            "p141",
+            "p142",
+            "p143",
+            "p144",
+            "p145",
+            "p146",
+            "p147"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur yang dilakukan oleh dua orang atau lebih",
+          "source_span": {
+            "start_line": 148,
+            "start_column": 0,
+            "end_line": 156,
+            "end_column": 329
+          },
+          "passage_ids": [
+            "p148",
+            "p149",
+            "p150",
+            "p151",
+            "p152",
+            "p153",
+            "p154",
+            "p155",
+            "p156"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 96,
+    "end_line": 156,
+    "source_span": {
+      "start_line": 96,
+      "start_column": 0,
+      "end_line": 156,
+      "end_column": 329
+    },
+    "notes": [
+      "The source gives the event time as 17:10 WIB in most recitations but as 1:10 WIB at line 131; source wording is retained."
+    ]
+  }
+}

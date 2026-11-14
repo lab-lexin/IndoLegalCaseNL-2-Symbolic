@@ -1,0 +1,653 @@
+{
+  "packet_id": "1ceade0ca31474179eb0daf54f85d612",
+  "case_id": "1ceade0ca31474179eb0daf54f85d612",
+  "case_label": "1ceade0ca31474179eb0daf54f85d612.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/1ceade0ca31474179eb0daf54f85d612.xml",
+    "sha256": "fa7f9191ef8c7d80ed74df32e8b6ecb566f3b69e5061a0d54f8f51acaf85ebf1",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 394,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p394"
+    },
+    {
+      "text": "menimbang bahwa unsur barangsiapa adalah seseorang yang diajukan oleh penuntut umum ke depan persidangan karena didakwa telah melakukan suatu perbuatan pidana dengan identitas sebagaimana diuraikan dalam surat dakwaan untuk menghindari terjadinya salah subyek",
+      "line": 395,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 259,
+      "id": "p395"
+    },
+    {
+      "text": "menimbang bahwa di depan persidangan telah dihadapkan 3 tiga orang bernama waris bin suwandi juwanto bin jimin dan galih alias gali bin lartejo dengan identitas sebagaimana tersebut di atas sebagai para terdakwa yang dipertanyakan majelis hakim terhadap para terdakwa dan identitas tersebut diakui oleh para terdakwa secara tegas dan tidak dibantah di persidangan maka majelis hakim berpendapat bahwa unsur pertama dari dakwaan penuntut umum telah terpenuhi",
+      "line": 396,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 457,
+      "id": "p396"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang",
+      "line": 397,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 35,
+      "id": "p397"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah memindahkan suatu barang dari kekuasaan pemiliknya menjadi di bawah kekuasaan pelaku dengan nyata dan mutlak dan yang dimaksud barang adalah sesuatu yang bersifat ekonomis dan dapat dimiliki",
+      "line": 398,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 244,
+      "id": "p398"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap di persidangan sebagaimana diuraikan di atas yaitu fakta hukum poin 1 sampai dengan poin 16 bermula pada hari minggu tanggal 1 februari 2015 sekitar pukul 07 00 wib terdakwa i waris ditelepon oleh sdr suwono untuk diajak merampas barang barang milik orang lain selanjutnya pada sekitar pukul 14 wib terdakwa waris ditelepon oleh sdr teguh alias katiok untuk diajak berangkat ke blora kemudian sdr teguh alias katiok bersama dengan terdakwa ii juwanto datang menjemput terdakwa i waris dengan mengendarai mobil dump truk merk mitshubisi nopol h 1308 uw warna kuning yang dikemudikan oleh terdakwa ii juwanto dimana dump truk tersebut disewa oleh terdakwa ii juwanto dari saksi kaswanto",
+      "line": 399,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 745,
+      "id": "p399"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya terdakwa i waris terdakwa ii juwanto dan sdr teguh alias katiok dengan mengendarai dump truk tersebut berangkat menuju ke blora dan sekitar pukul 18 00 wib sampai di tugu masuk kota blora dimana di tempat tersebut sudah menunggu sdr suwono dan sdr kacung selanjutnya terdakwa i waris terdakwa ii juwanto sdr teguh alias katiok sdr suwono dan sdr kacung bersama sama berangkat ke blora dengan naik dump truk yang dikemudikan oleh terdakwa ii juwanto dengan posisi terdakwa i waris duduk di kabin sementara sdr suwono sdr teguh alias katiok dan sdr kacung naik di bak belakang",
+      "line": 400,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 602,
+      "id": "p400"
+    },
+    {
+      "text": "menimbang bahwa sesampai nya di pasar blora mobil dump truk berhenti selanjutnya terdakwa i waris dan sdr teguh alias katiok turun untuk membeli tali rafia warna biru dan 1 satu buah lakban hitam kemudian mereka berlima melanjutkan perjalanan menuju ke arah randublatung sambil menjemput terdakwa iii galih alias gali dan sdr hendrik yang telah menunggu di kaliwangan lalu setelah bertemu dengan terdakwa iii galih alias gali dan sdr hendrik selanjutnya mereka bertujuh bersama sama menuju ke randublatung secara beriringan yaitu sdr suwono dan sdr hendrik berboncengan dengan mengendarai sepeda motor yamaha vixion sedangkan para terdakwa sdr teguh alias katiok dan sdr kacung naik mobil dump truk",
+      "line": 401,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 698,
+      "id": "p401"
+    },
+    {
+      "text": "menimbang bahwa sesampainya di hutan jati mereka bertujuh berhenti di sebuah gubug di daerah desa klopoduwur kecamatan banjarejo kabupaten blora untuk merencanakan perampasan mobil dan membagi tugas peran di gubug tersebut dimana sdr kacung memotong motong tali rafia warna biru kemudian diberikan kepada terdakwa iii galih alias gali lalu terdakwa i waris memberikan lakban kepada sdr suwono selanjutnya sdr suwono dan sdr hendrik dengan berboncengan mengendarai sepeda motor yamaha vixion berangkat terlebih dahulu menuju ke randublatung untuk mencari calon korban sedangkan lainnya tetap berada di gubug sambil menunggu telepon dari sdr suwono",
+      "line": 402,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 646,
+      "id": "p402"
+    },
+    {
+      "text": "menimbang bahwa sekitar pukul 20 00 wib sdr suwono menelpon dan memberitahukan supaya segera berangkat karena sudah mendapat calon korban sehingga selanjutnya para terdakwa sdr kacung dan sdr teguh alias katiok dengan mengendarai mobil dump truk langsung berangkat menuju ke arah blora dengan posisi terdakwa i waris duduk di kabin bersama dengan terdakwa ii juwanto selaku sopir sedangkan terdakwa iii galih alias gali sdr kacung dan sdr teguh alias katiok naik di bak belakang dimana sebelum berangkat terdakwa i waris mengambil potongan kayu yang ada di gubug tersebut",
+      "line": 403,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 571,
+      "id": "p403"
+    },
+    {
+      "text": "menimbang bahwa kemudian mobil dump truk berjalan perlahan lahan menuju ke arah blora dimana pada saat yang bersamaan saksi korban nyamirah dan saksi korban satari juga dalam perjalanan menuju ke pasar blora dengan mengendarai mobil pick up mitshubisi _unk_ ss warna hitam nopol k 1830 nn yang dikemudikan oleh saksi korban satari dengan mengangkut kedelai kacang dan cabai kemudian sesampainya di sebelah utara pos ngodo di jalan raya jurusan blora randublatung turut dukuh tanah putih desa klopoduwur kecamatan banjarejo kabupaten blora sdr suwono dan sdr hendrik yang berboncengan sepeda motor sudah berada di belakang mobil pick up yang dikemudikan saksi korban satari dan di depan ada mobil dump truk yang dikemudikan terdakwa ii juwanto sehingga kemudian sdr suwono dan sdr hendrik mendahului mobil pick up lalu sdr kacung memukul mukul kabin dump truk sebagai pertanda agar terdakwa ii juwanto selaku sopir menghalangi laju kendaraan mobil pick up",
+      "line": 404,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 954,
+      "id": "p404"
+    },
+    {
+      "text": "menimbang bahwa sdr suwono dan sdr hendrik kemudian berhenti di depan dump truk adapun terdakwa ii juwanto menghentikan mobil dump truk untuk menghalangi mobil pick up saksi korban satari selanjutnya sdr suwono dan sdr hendrik turun dari sepeda motor lalu menghampiri mobil pick up saksi korban satari bersama dengan sdr teguh alias katiok yang juga turun dari mobil dump truk lalu mendekati mobil pick up saksi korban sambil meletuskan senjata api satu kali diikuti oleh para terdakwa dan sdr kacung kemudian setelah mendekat ke mobil pick up saksi korban satari sdr suwono lalu menyeret saksi korban nyamirah keluar dari mobil dan merampas tas yang dibawanya sedangkan saksi korban satari ditarik paksa keluar oleh terdakwa iii galih alias gali dan diseret kedalam hutan sambil dipukul wajahnya dengan menggunakan tangan kosong kemudian terdakwa i waris juga memukul saksi korban satari sebanyak 2 dua kali dengan menggunakan potongan kayu yang sudah dipersiapkan sebelumnya dari arah belakang dan mengenai bagian punggung sedangkan sdr kacung mendorong saksi korban satari masuk ke dalam hutan kemudian terdakwa i waris melakban mulut saksi korban satari lalu terdakwa iii galih alias gali mengikat tangan dan kaki saksi korban satari dengan tali rafia warna biru yang sudah dipersiapkan sebelumnya",
+      "line": 405,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1301,
+      "id": "p405"
+    },
+    {
+      "text": "menimbang bahwa sementara itu sdr suwono dan sdr teguh alias katiok juga membawa saksi korban nyamirah ke dalam hutan lalu sdr teguh mengalungkan pedang ke leher saksi korban nyamirah sambil berkata nek nglawan tak tembak lalu sdr suwono juga mengancam saksi korban nyamirah dengan kata kata jaluk mati opo urip minta mati apa hidup lalu saksi korban nyamirah menjawab njaluk urip selanjutnya sdr suwono mengambil paksa kalung emas dan cincin yang dipakai saksi korban nyamirah kemudian melakban mulut serta mengikat kedua tangan dan kaki saksi korban nyamirah menggunakan tali rafia",
+      "line": 406,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 583,
+      "id": "p406"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya saksi korban satari dan saksi korban nyamirah ditinggal di dalam hutan dalam keadaan terlentang dengan kondisi mulut dilakban dan kedua tangan dan kaki diikat dengan tali rafia kemudian para terdakwa pergi dengan posisi terdakwa i waris duduk di kabin bersama dengan terdakwa ii juwanto yang mengemudikan mobil dump truk sedangkan terdakwa iii galih alias gali baik di bak belakang adapun sdr suwono mengendarai sepeda motor yamaha vixion berboncengan dengan sdr hendrik sedangkan sdr kacung dan sdr teguh alias katiok mengendarai mobil pick up milik saksi korban satari menuju ke arah blora dimana di dalam mobil pick up tersebut terdapat uang milik para saksi korban sejumlah rp 12 000 000 00",
+      "line": 407,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 722,
+      "id": "p407"
+    },
+    {
+      "text": "menimbang bahwa setelah para terdakwa pergi saksi korban nyamirah berhasil membuka lakban di mulut dan berjalan menuju ke pinggir jalan untuk meminta pertolongan dan di saat yang bersamaan saksi iwan nugroho selaku anggota polisi polsek randublatung melintas di lokasi kejadian dalam perjalanan menuju ke blora lalu melihat saksi korban nyamirah yang meminta pertolongan sehingga kemudian saksi iwan nugroho berhenti dan memberikan pertolongan selanjutnya saksi korban nyamirah mengatakan kalau mobil pick up telah dirampas oleh pelaku yang menggunakan mobil dump truk yang melarikan diri ke arah blora sehingga atas informasi tersebut saksi iwan nugroho segera menghubungi piket siaga reskrim polres blora yang diterima oleh saksi bambang suprapto dan meminta bantuan supaya dilakukan penghadangan",
+      "line": 408,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 798,
+      "id": "p408"
+    },
+    {
+      "text": "menimbang bahwa atas informasi dari saksi iwan nugroho tersebut saksi bambang suprapto bersama dengan anggota polisi lainnya segera berangkat dengan menggunakan mobil untuk melakukan penghadangan di jalan kamolan depan puskesmas kamolan dan tidak lama kemudian terlihat mobil d ump truk dan mobil pick up selanjutnya dilakukan penghadangan namun mobil saksi bambang suprapto ditabrak oleh mobil dump truk yang dikemudikan terdakwa ii juwanto sehingga para terdakwa dan teman temannya berhasil lolos",
+      "line": 409,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 498,
+      "id": "p409"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya saksi bambang suprapto dan anggota polisi lainnya kembali melakukan pengejaran dan sesampainya di jembatan kaliwangan ban dump truk depan sebelah kiri kempes karena ditembak oleh polisi sehingga dump truk berhenti selanjutnya para terdakwa berhasil ditangkap sedangkan pelaku lainnya yaitu sdr suwono dan sdr hendrik berhasil melarikan diri dengan menggunakan sepeda motor adapun sdr teguh alias katiok dan sdr kacung berhasill melarikan diri dengan menggunakan mobil pick up milik saksi korban satari kemudian mobil pick up milik saksi korban satari yang dibawa lari oleh sdr teguh alias katiok dan sdr kacung tersebut berhasil ditemukan pada hari minggu tanggal 1 februari 2015 sekira pukul 22 00 wib di pinggir jalan desa beran turut wilayah desa beran kecamatan blora kabupaten blora",
+      "line": 410,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 815,
+      "id": "p410"
+    },
+    {
+      "text": "menimbang bahwa akibat perbuatan para terdakwa dan teman temannya tersebut para saksi korban mengalami luka luka yaitu a saksi korban satari sebagaimana termuat di dalam visum et repertum dari rumah sakit pku muhammadiyah blora nomor 06 vrh ii 2015 tanggal 3 februari 2015 yang dibuat dan ditandatangani oleh dr anang budy setya nugraha dokter rumah sakit pku muhammadiyah blora dengan kesimpulan hasil pemeriksaan yaitu",
+      "line": 411,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 420,
+      "id": "p411"
+    },
+    {
+      "text": "didapat tanda bekas ikatan di kedua pergelangan tangan dan trauma tumpul pada pelipis kiri yang mana pemeriksaan orang tersebut tidak menghalangi yang bersangkutan untuk menjalankan aktifitas dan pekerjaan b saksi korban nyamirah sebagaimana termuat di dalam visum et repertum dari rumah sakit pku muhammadiyah blora nomor 07 vrh ii 2015 tanggal 3 februari 2015 yang dibuat dan ditandatangani oleh dr anang budy setya nugraha dokter rumah sakit pku muhammadiyah blora dengan kesimpulan hasil pemeriksaan yaitu didapat tanda tanda bekas ikatan di kedua pergelangan tangan dan kemungkinan bekas cincin dijari iv tangan kiri yang mana pemeriksaan orang tersebut tidak menghalangi yang bersangkutan untuk menjalankan aktifitas dan pekerjaan",
+      "line": 412,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 736,
+      "id": "p412"
+    },
+    {
+      "text": "menimbang bahwa perbuatan para terdakwa dan teman temannya tersebut juga mengakibatkan para saksi korban menderita kerugian sebesar _unk_ 000 000 00 seratus empat juta ribu rupiah dengan perincian",
+      "line": 413,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 196,
+      "id": "p413"
+    },
+    {
+      "text": "kendaraan pick up dengan nilai sebesar rp 80 000 000 00",
+      "line": 414,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "p414"
+    },
+    {
+      "text": "muatan kacang tanah cabai dan kedelai senilai rp 9 000 000 00",
+      "line": 415,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "p415"
+    },
+    {
+      "text": "kalung emas 8 gram senilai rp 2 500 000 00",
+      "line": 416,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 42,
+      "id": "p416"
+    },
+    {
+      "text": "cincin emas dengan berat 1 gram senilai kurang lebih rp 500 000 00",
+      "line": 417,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 66,
+      "id": "p417"
+    },
+    {
+      "text": "uang tunai sejumlah rp 12 000 000 00",
+      "line": 418,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 36,
+      "id": "p418"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian tersebut di atas perbuatan para terdakwa sdr teguh alias katiok sdr suwono sdr kacung dan sdr hendrik yang mengambil barang barang milik saksi korban satari dan saksi korban nyamirah berupa mobil pick up yang bermuatan kacang tanah cabai dan kedelai kalung emas 8 gram cincin emas seberat 1 gram dan uang tunai sejumlah rp 12 000 000 00 adalah memenuhi pengertian mengambil sebagaimana telah diuraikan di atas dan barang barang yang diambil juga sebagaimana pengertian barang sebagaimana dimaksud di muka untuk itu majelis hakim berpendapat unsur mengambil sesuatu barang telah terpenuhi",
+      "line": 419,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 622,
+      "id": "p419"
+    },
+    {
+      "text": "ad 3 unsur sebagian atau seluruhnya milik orang lain",
+      "line": 420,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "p420"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud milik orang lain adalah bahwa barang tersebut bukan milik terdakwa sendiri",
+      "line": 421,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 104,
+      "id": "p421"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap di persidangan sebagaimana telah diuraikan di atas barang barang yang diambil oleh para terdakwa sdr teguh alias katiok sdr suwono sdr kacung dan sdr hendrik berupa mobil pick up yang bermuatan kacang tanah cabai dan kedelai kalung emas 8 gram cincin emas seberat 1 gram dan uang tunai sejumlah rp 12 000 000 00 seluruhnya merupakan milik saksi korban satari dan saksi korban nyamirah sehingga dengan demikian majelis hakim berpendapat unsur sebagian atau seluruhnya milik orang lain telah terpenuhi",
+      "line": 422,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 560,
+      "id": "p422"
+    },
+    {
+      "text": "ad 4 unsur untuk dimiliki secara melawan hukum",
+      "line": 423,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 46,
+      "id": "p423"
+    },
+    {
+      "text": "menimbang bahwa melawan hukum adalah apa yang bertentangan dengan hak orang lain atau bertentangan dengan kewajiban hukum si pelaku bertentangan dengan kepatutan atau tata susila dan apa yang bertentangandengan sikap hati hati yang sepantasnya di dalam pergaulan masyarakat atas diri atau barang orang lain",
+      "line": 424,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 306,
+      "id": "p424"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap di persidangan para terdakwa sdr teguh alias katiok sdr suwono sdr kacung dan sdr hendrik mengambil barang barang berupa mobil pick up yang bermuatan kacang tanah cabai dan kedelai kalung emas 8 gram cincin emas seberat 1 gram dan uang tunai sejumlah rp 12 000 000 00 adalah tanpa ijin dari saksi korban satari dan saksi korban nyamirah selaku pemiliknya dengan maksud untuk dimiliki dalam penguasaannya yaitu barang barang tersebut rencananya akan dibagi bagi diantara para terdakwa sdr teguh alias katiok sdr suwono sdr kacung dan sdr hendrik untuk keperluan sehari hari sehingga dengan demikian majelis hakim berpendapat unsur untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 425,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 736,
+      "id": "p425"
+    },
+    {
+      "text": "ad 5 unsur didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian itu atau bila tertangkap tangan untuk memungkinkan diri sendiri atau peserta lainnya untuk melarikan diri atau untuk tetap menguasai barang yang dicuri",
+      "line": 426,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 310,
+      "id": "p426"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan kekerasan adalah mempergunakan tenaga atau kekuatan jasmani yang tidak kecil secara tidak sah misalnya memukul dengan tangan atau dengan segala macam senjata menyepak menendang dsb r soesilo kitab undang undang hukum pidana kuhp serta komentar komentarnya lengkap pasal demi pasal bogor politeia halaman 98 dan sebagaimana dirumuskan dalam pasal 89 kuhp maka yang dipersamakan dengan kekerasan itu membuat jadi pingsan atau tidak berdaya sedangkan pengertian ancaman kekerasan adalah ancaman akan dilakukannya perbuatan sebagaimana telah dirumuskan pengertiannya sebagai suatu kekerasan oleh pelaku kepada korban apabila tidak mengikuti keinginan kehendak pelaku",
+      "line": 427,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 699,
+      "id": "p427"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap di persidangan sebagaimana diuraikan di atas yaitu fakta hukum poin 9 dan poin 10 para terdakwa sdr teguh alias katiok sdr suwono sdr kacung dan sdr hendrik mengambil barang barang milik saksi korban satari dan saksi korban nyamirah dilakukan dengan cara sdr suwono menyeret saksi korban nyamirah keluar dari mobil dan merampas tas yang dibawanya sedangkan saksi korban satari ditarik paksa keluar oleh terdakwa iii galih alias gali dan diseret kedalam hutan sambil dipukul wajahnya denganmenggunakan tangan kosong kemudian terdakwa i waris juga memukul saksi korban satari sebanyak 2 dua kali dengan menggunakan potongan kayu yang sudah dipersiapkan sebelumnya dari arah belakang dan mengenai bagian punggung sedangkan sdr kacung mendorong saksi korban satari masuk ke dalam hutan kemudian terdakwa i waris melakban mulut saksi korban satari lalu terdakwa iii galih alias gali mengikat tangan dan kaki saksi korban satari dengan tali rafia warna biru yang sudah dipersiapkan sebelumnya",
+      "line": 428,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1047,
+      "id": "p428"
+    },
+    {
+      "text": "bahwa sementara itu sdr suwono dan sdr teguh alias katiok juga membawa saksi korban nyamirah ke dalam hutan lalu sdr teguh mengalungkan pedang ke leher saksi korban nyamirah sambil berkata nek nglawan tak tembak lalu sdr suwono juga mengancam saksi korban nyamirah dengan kata kata jaluk mati opo urip minta mati apa hidup lalu saksi korban nyamirah menjawab njaluk urip selanjutnya sdr suwono mengambil paksa kalung emas dan cincin yang dipakai saksi korban nyamirah kemudian melakban mulut serta mengikat kedua tangan dan kaki saksi korban nyamirah menggunakan tali rafia",
+      "line": 429,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 573,
+      "id": "p429"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian fakta hukum tersebut di atas majelis hakim berpendapat unsur ini telah terpenuhi utamanya unsur didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian itu",
+      "line": 430,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 282,
+      "id": "p430"
+    },
+    {
+      "text": "ad 6 unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 431,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 63,
+      "id": "p431"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap di persidangan sebagaimana diuraikan di atas para terdakwa mengambil barang barang milik saksi korban satari dan saksi korban nyamirah adalah dilakukan bersama sama dengan sdr teguh alias katiok sdr suwono sdr kacung dan sdr hendrik",
+      "line": 432,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 293,
+      "id": "p432"
+    },
+    {
+      "text": "menimbang bahwa sehingga dengan demikian majelis hakim berpendapat unsur ini telah terpenuhi",
+      "line": 433,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "p433"
+    },
+    {
+      "text": "ad 7 unsur dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang berjalan",
+      "line": 434,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 166,
+      "id": "p434"
+    },
+    {
+      "text": "menimbang bahwa unsur ke 7 ini sifatnya adalah alternatif pilihan sehingga dengan dipenuhinya salah satu elemen dari unsur tersebut maka unsur ke 7 menjadi terpenuhi pula",
+      "line": 435,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 170,
+      "id": "p435"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap di persidangan sebagaimana diuraikan di atas lokasi tempat para terdakwa sdr teguh alias katiok sdr suwono sdr kacung dan sdr hendrik mengambil barang barang milik saksi korban satari dan saksi korban nyamirah adalah di jalan raya jurusan blora randublatung turut dukuh tanah putih desa klopoduwur kecamatan banjarejo kabupaten blora dimana jalan tersebut merupakan jalan umum yang biasa dilalui oleh warga masyarakat sehingga dengan demikian majelis hakim berpendapat unsur ini telah terpenuhi utamanya unsur di jalan umum",
+      "line": 436,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 584,
+      "id": "p436"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas para terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 384,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "c384"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal yaitu melanggar pasal 365 ayat 1 dan 2 ke 1 dan 2 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 385,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 183,
+      "id": "c385"
+    },
+    {
+      "text": "1 unsur barangsiapa",
+      "line": 386,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "c386"
+    },
+    {
+      "text": "2 unsur mengambil sesuatu barang",
+      "line": 387,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 32,
+      "id": "c387"
+    },
+    {
+      "text": "3 unsur sebagian atau seluruhnya milik orang lain",
+      "line": 388,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 49,
+      "id": "c388"
+    },
+    {
+      "text": "4 unsur untuk dimiliki secara melawan hukum",
+      "line": 389,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 43,
+      "id": "c389"
+    },
+    {
+      "text": "5 unsur didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 390,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 297,
+      "id": "c390"
+    },
+    {
+      "text": "6 unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 391,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "c391"
+    },
+    {
+      "text": "7 unsur dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang berjalan",
+      "line": 392,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 163,
+      "id": "c392"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 393,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c393"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat (1) dan (2) ke-1 dan ke-2 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 385,
+        "start_column": 0,
+        "end_line": 436,
+        "end_column": 584
+      },
+      "passage_ids": [
+        "p394",
+        "p395",
+        "p396",
+        "p397",
+        "p398",
+        "p399",
+        "p400",
+        "p401",
+        "p402",
+        "p403",
+        "p404",
+        "p405",
+        "p406",
+        "p407",
+        "p408",
+        "p409",
+        "p410",
+        "p411",
+        "p412",
+        "p413",
+        "p414",
+        "p415",
+        "p416",
+        "p417",
+        "p418",
+        "p419",
+        "p420",
+        "p421",
+        "p422",
+        "p423",
+        "p424",
+        "p425",
+        "p426",
+        "p427",
+        "p428",
+        "p429",
+        "p430",
+        "p431",
+        "p432",
+        "p433",
+        "p434",
+        "p435",
+        "p436"
+      ],
+      "context_ids": [
+        "c385",
+        "c386",
+        "c387",
+        "c388",
+        "c389",
+        "c390",
+        "c391",
+        "c392",
+        "c393"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 394,
+            "start_column": 0,
+            "end_line": 396,
+            "end_column": 457
+          },
+          "passage_ids": [
+            "p394",
+            "p395",
+            "p396"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 397,
+            "start_column": 0,
+            "end_line": 419,
+            "end_column": 622
+          },
+          "passage_ids": [
+            "p397",
+            "p398",
+            "p399",
+            "p400",
+            "p401",
+            "p402",
+            "p403",
+            "p404",
+            "p405",
+            "p406",
+            "p407",
+            "p408",
+            "p409",
+            "p410",
+            "p411",
+            "p412",
+            "p413",
+            "p414",
+            "p415",
+            "p416",
+            "p417",
+            "p418",
+            "p419"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur sebagian atau seluruhnya milik orang lain",
+          "source_span": {
+            "start_line": 420,
+            "start_column": 0,
+            "end_line": 422,
+            "end_column": 560
+          },
+          "passage_ids": [
+            "p420",
+            "p421",
+            "p422"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 423,
+            "start_column": 0,
+            "end_line": 425,
+            "end_column": 736
+          },
+          "passage_ids": [
+            "p423",
+            "p424",
+            "p425"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian itu atau bila tertangkap tangan untuk memungkinkan diri sendiri atau peserta lainnya untuk melarikan diri atau untuk tetap menguasai barang yang dicuri",
+          "source_span": {
+            "start_line": 426,
+            "start_column": 0,
+            "end_line": 430,
+            "end_column": 282
+          },
+          "passage_ids": [
+            "p426",
+            "p427",
+            "p428",
+            "p429",
+            "p430"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6 unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 431,
+            "start_column": 0,
+            "end_line": 433,
+            "end_column": 92
+          },
+          "passage_ids": [
+            "p431",
+            "p432",
+            "p433"
+          ]
+        },
+        {
+          "id": "a1_u7",
+          "heading": "Ad 7 unsur dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang berjalan",
+          "source_span": {
+            "start_line": 434,
+            "start_column": 0,
+            "end_line": 436,
+            "end_column": 584
+          },
+          "passage_ids": [
+            "p434",
+            "p435",
+            "p436"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 384,
+    "end_line": 436,
+    "source_span": {
+      "start_line": 384,
+      "start_column": 0,
+      "end_line": 436,
+      "end_column": 584
+    },
+    "notes": [
+      "The seventh element is framed as alternatives; the court states the location is a public road and finds that alternative satisfied."
+    ]
+  }
+}

@@ -1,0 +1,401 @@
+{
+  "packet_id": "edfead6c0de45c504bf3bdc5d888a2e2",
+  "case_id": "edfead6c0de45c504bf3bdc5d888a2e2",
+  "case_label": "edfead6c0de45c504bf3bdc5d888a2e2.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/edfead6c0de45c504bf3bdc5d888a2e2.xml",
+    "sha256": "2be143240a29c1333cde499f0fdb66f7eca12aeb3b09c39a8c27c58fb6280e4f",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p218"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barangsiapa pada unsur tersebut adalah orang yang dapat diminta pertanggungjawaban atas perbuatannya",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 137,
+      "id": "p219"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta dan keadaan yang telah terungkap di persidangan terdakwa adalah termasuk orangdan merupakan subyek hukum sebagai pendukung hak dan kewajiban",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 174,
+      "id": "p220"
+    },
+    {
+      "text": "menimbang bahwa di persidangan terdakwa membenarkan identitasnya sebagaimana dalam surat dakwaan penuntut umum tersebut sehingga identitas terdakwa tersebut telah sesuai dan benar dengan identitas terdakwa dalam perkara ini dengan demikian majelis hakim berpendapat bahwa dalamperkara ini tidak terdapat adanya errorin persona pada diri terdakwa oleh karenanya unsur barang siapa tersebut telah terpenuhi",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 404,
+      "id": "p221"
+    },
+    {
+      "text": "ad 2 unsurmengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 85,
+      "id": "p222"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah memindahkan penguasaan atas suatu barang kepada penguasaannya sendiri dari orang lain sedangkan yang dimaksud dengan barang adalah segala sesuatu yang berwujud ataupun tidak berwujud dan yang mempunyai nilai ekonomis",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 270,
+      "id": "p223"
+    },
+    {
+      "text": "menimbang bahwaberdasarkan fakta yang terungkap di persidangan pada hari minggu tanggal 27 januari 2019 pu kul 06 00 wib bertempat di jembatan jalan kalibaru kota cirebon terdakwa bertemu dengan saksi adam yang saat itu baru dikenalnya dan meminta saksi adam untuk berpura pura menjadi anak terdakwa yang bernama dedi untuk mengambil 1 satu unit sepeda motor yang digunakan saksi suhandi dengan jenis sepeda motor honda beat warna biru putih pada saat itu terdakwa dan saksi adam merencanakan untuk mengambil sepeda motor saksi suhandi yang merupakan suami siri terdakwa namun sudah lama tidak menafkahi terdakwa terdakwa menjanjikan kepada saksi adam akan memberikan uang sejumlah _unk_ 000 00 lima puluh ribu rupiah dan 1 satu botol minuman beralkohol jenis ao",
+      "line": 224,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 762,
+      "id": "p224"
+    },
+    {
+      "text": "meimbang bahwa saksi adam yang membutuhkan uang untuk kebutuhan hidup sehari hari kemudian menuruti ajakan terdakwa setelah saksi adam bersedia membantu terdakwa maka terdakwa dan saksi adam pergi menghampiri saksi suhandi dengan sepeda motor suzuki satria fu tan pa nomor polisi kemudian terdakwa menyuruh saksi adam untuk meminta uang saksi suhandi sejumlah _unk_ 000 00 lima puluh ribu rupiah kemudian terdakwa diberi uang oleh saksi suhandi sejumlah _unk_ 000 00 lima puluh ribu rupiah lalu uang tersebut diberikan oleh terdakwa kepada saksi adam untuk membeli minuman ao",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 575,
+      "id": "p225"
+    },
+    {
+      "text": "menimbang bahwa kemudian terdakwa saksi adam dan saksi suhandi pergi bersama ke hotel cahaya murni di jalan cemara kota cirebon dan melakukan check in di dalam kamar hotel tersebut saksi adam dan saksi suhandi meminum minuman ber alkohol ol ao bersama sama dan pada kamar tersebut terdapat pula terdakwa",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 303,
+      "id": "p226"
+    },
+    {
+      "text": "menimbang bahwa kemudian saksi adam meminjam sepeda motor yang digunakan saksi suhandi dengan berpura pura untuk membeli rokok saat meminjam sepeda motor yang digunakan oleh saksi suhandi yaitu honda beatwarna biru putih saksi adam menggandakan kunci sepeda motor tersebut setelah itu saksi adam kembali ke hotel cahaya murni lagi dan mengembalikan kunci sepeda motor kepada saksi suhandi kemudian saksi adam dengan menggunakan kunci palsu mengambil sepeda motor saksi suhandi dan membawanya ke rumah sakit pelabuhan sedangkan terdakwa dan saksi suhandi tetap berada di kamar hotel tersebut saat itu terdakwa mengetahui ketika saksi adam mengambil sepeda motor yang dikuasai saksi suhandi tersebut tanpa sepengetahuan saksi suhandi",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 731,
+      "id": "p227"
+    },
+    {
+      "text": "menimbang bahwa sepedamotor honda beat warna biru putih tersebu t adalah milik saksi sumarjo yang digadaikan kepada saksi tamsuri kemudian oleh saksi tamsuri sepeda motor tersebut disewakan kepada saksi suhandi",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 210,
+      "id": "p228"
+    },
+    {
+      "text": "menimbang bahwa atas kejadian tersebut saksi sumarjo menderita kerugian sejumlah _unk_ 000 000 00 dua puluh empat juta rupiah",
+      "line": 229,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 125,
+      "id": "p229"
+    },
+    {
+      "text": "menimbang bahwadalam persidangan terdakwa menerangkan pada pokoknya terdakwa tidak pernah menyuruh saksi adam untuk mengambil sepeda motor saksi suhandi terdakwa hanya menyuruh saksi adam untuk mengambil uang saksi suhandi",
+      "line": 230,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 222,
+      "id": "p230"
+    },
+    {
+      "text": "menimbang bahwa atas penyangkalan terdakwa tersebut di satu sisi tidak didukung dengan saksi yang meringankan diri terdakwa di sisi lain saksi adam memberikan keterangan di bawah sumpah dan tidak dibantah oleh terdakwa pada pokoknya saksi adam mengambil sepeda motor honda beat yang dikuasai oleh saksi suhadi karena disuruh oleh terdakwa terdakwa dan saksi adam juga merencanakan pengambilan sepeda motor tersebut terdakwa juga mengetahui ketika saksi adam mengambil sepeda motor yang dikuasai saksi suhandi tersebut tanpa sepengetahuan saksi suhandi",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 551,
+      "id": "p231"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian di atas dapat diketahui bah wa pengambilan sepeda motor tersebut yang dilakukan saksi adam dengan sepengetahuan terdakwa ketika saksi suhandi sedang meminum minuman beralkohol bersama dengan terdakwa dengan demikian majelis hakim berpendapat bahwa memang terdakwa telah menyuruh saksi adam untuk melakukan pengambilan sepeda motor honda beat warna biru putih yang digunakan oleh saksi suhandi dan terdakwa juga ikut berperan serta dalam pengambilan sepeda motor tersebut sehingga unsur mengambil barang sesuatu yang seluruhnya kepunyaan orang lain telah terpenuhi",
+      "line": 232,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 598,
+      "id": "p232"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 233,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p233"
+    },
+    {
+      "text": "menimbang bahwa unsur dengan maksud mengandung pengertian suatu kesengajaan yang dilakukan dengan penuh kesadaran dan juga kehendak dari pelakunya",
+      "line": 234,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "p234"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan memiliki secara melawan hukum adalah menguasai suatu benda seolah olah ia adalah pemilik barang perbuatan itu haruslah dilakukan oleh orang yang menguasai benda itu dan perlakuan terhadap barang tersebut haruslah bertentangan dengan sifat dari hak dengan mana hak atas barang itu dapat berada di bawah kekuasaannya selain itu perbuatan tersebut juga bertentangan dengan hak subyektif seseorang atau bertentangan dengan kewajiban hukum pelaku kesusilaan dan moral dalam lalu lintas pergaulan masyarakat",
+      "line": 235,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 538,
+      "id": "p235"
+    },
+    {
+      "text": "menimbang bahwa unsur ini bersifat alternatif yaitu seluruhnya atau sebagian maka unsur ini akan menjadi terpenuhi apabila salah satu di antaranya saja terpenuhi",
+      "line": 236,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 161,
+      "id": "p236"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan saksi adam mengambil sepeda motor honda beat warna biru putih yang digunakan olehsaksi suhandi tanpa seijin dari pemiliknya yaitu saksi sumarjo maupun tanpa seijin saksi suhandi di mana perbuatan pengambilan sepeda motor tersebut diketahui oleh terdakwa kemudian sepeda motor tersebut dijual oleh saksi adam kepada saksi prayitno seharga rph 300 000 00 satu juta tiga ratus ribu rupiah dengan demikian baik terdakwa maupun saksi adam telah bertindak seolah olah selaku pemilik atas dengan demikian unsur dengan maksud untuk dimiliki secara melawan hukum tersebut telah terpenuhi",
+      "line": 237,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 642,
+      "id": "p237"
+    },
+    {
+      "text": "ad 4 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 238,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p238"
+    },
+    {
+      "text": "menimbang bahwa untuk dapat dituntut menurut pasal ini maka dua orang atau lebih itu harus bertindak sebagai pembuat atau turut melakukan sebagaimana ditentukan dalam pasal 55 ayat 1 ke 1 kuhp",
+      "line": 239,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 192,
+      "id": "p239"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan diketahui peran masing masing baik terdakwa maupun saksi adam yaitu terdakwa dan saksi adam merencanakan pengambilan sepeda motor tersebut dengan cara saksi adam berpura pura sebagai anak terdakwa bernama dedi untuk kemudian mengambil 1 satu unit sepeda motor honda beat warna biru putihyang digunakan oleh saksi suhandi yang merupakan suami siri dari terdakwa dengan mendapat upah sejumlah _unk_ 000 00 lima puluh ribu rupiah dari terdakwa karena telah bersedia membantu terdakwa setelah saksi adam bersedia membantu terdakwa maka terdakwa dan saksi adam pergi menghampiri saksi suhandi dengan sepeda motor suzuki satria fu tanpa nomor polisi kemudian terdakwa saksi adam dan saksi suhandi pergi bersama ke hotel cahaya murni di jalan cemara kota cirebon dan melakukan check in di dalam kamar saksi adam dan saksi suhandi meminum minuman beralkohal ao bersama sama dan pada kamar tersebut terdapat pula terdakwa kemudian saksi adam meminjam sepeda motor yang digunakan saksi suhandi yaitu honda beat warna biru putih lalu saksi adam menggandakan kunci sepeda motor tersebut setelah itu saksi adam kembali ke hotel cahaya murni lagi dan mengembalikan kunci sepeda motor tersebut kepada saksi suhandi kemudian saksi adam dengan menggunakan kunci palsu mengambil sepeda motor saksi suhandi dan membawanya ke rumah sakit pelabuhan sedangkan terdakwa dan saksi suhandi tetap berada di kamar hotel tersebut saat itu terdakwa mengetahui ketika saksi adam mengambil sepeda motor yang dikuasai saksi suhandi tersebut tanpa sepengetahuan saksi suhandi",
+      "line": 240,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1606,
+      "id": "p240"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian di atas dapat diketahui adanya kerja sama antara terdakwa dengan saksi adam sedemikian rupa sehingga pengambilan 1 satu unit sepeda motor honda beat warna biru putih tersebut terwujud dan telah sempurna dilakukan sehingga baik terdakwa maupu n saksi adam merupakan orang yang turut serta melakukan dengan demikian unsur yang dilakukan oleh dua orang dengan bersekutu telah terpenuhi",
+      "line": 241,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 417,
+      "id": "p241"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 211,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c211"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan subsidaritas maka majelis hakim terlebih dahulu mempertimbangkan dakwaan primair sebagaimana diatur dalam pasal 363 ayat 1 ke 4 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 248,
+      "id": "c212"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c213"
+    },
+    {
+      "text": "2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "c214"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c215"
+    },
+    {
+      "text": "4 yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "c216"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 217,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c217"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke 4 KUHP"
+      ],
+      "charge": "dakwaan primair",
+      "source_span": {
+        "start_line": 212,
+        "start_column": 0,
+        "end_line": 241,
+        "end_column": 417
+      },
+      "passage_ids": [
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238",
+        "p239",
+        "p240",
+        "p241"
+      ],
+      "context_ids": [
+        "c212",
+        "c213",
+        "c214",
+        "c215",
+        "c216",
+        "c217"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 218,
+            "start_column": 0,
+            "end_line": 221,
+            "end_column": 404
+          },
+          "passage_ids": [
+            "p218",
+            "p219",
+            "p220",
+            "p221"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsurmengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 222,
+            "start_column": 0,
+            "end_line": 232,
+            "end_column": 598
+          },
+          "passage_ids": [
+            "p222",
+            "p223",
+            "p224",
+            "p225",
+            "p226",
+            "p227",
+            "p228",
+            "p229",
+            "p230",
+            "p231",
+            "p232"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 233,
+            "start_column": 0,
+            "end_line": 237,
+            "end_column": 642
+          },
+          "passage_ids": [
+            "p233",
+            "p234",
+            "p235",
+            "p236",
+            "p237"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 238,
+            "start_column": 0,
+            "end_line": 241,
+            "end_column": 417
+          },
+          "passage_ids": [
+            "p238",
+            "p239",
+            "p240",
+            "p241"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 211,
+    "end_line": 241,
+    "source_span": {
+      "start_line": 211,
+      "start_column": 0,
+      "end_line": 241,
+      "end_column": 417
+    },
+    "notes": [
+      "The primary analysis is examined and complete; the judgment later says the subsidiary charge need not be considered.",
+      "Ad 2 conclusion says the property belonged wholly to another, while its heading states wholly or partly; both source formulations are preserved."
+    ]
+  }
+}

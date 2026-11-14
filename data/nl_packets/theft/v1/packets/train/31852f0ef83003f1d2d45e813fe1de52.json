@@ -1,0 +1,165 @@
+{
+  "packet_id": "31852f0ef83003f1d2d45e813fe1de52",
+  "case_id": "31852f0ef83003f1d2d45e813fe1de52",
+  "case_label": "31852f0ef83003f1d2d45e813fe1de52.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/31852f0ef83003f1d2d45e813fe1de52.xml",
+    "sha256": "45faff41881d14ba01a83645c1434a3b0c8396a922e243212a5b342ceabf1317",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa oleh karena semua unsur dari pasal 114 ayat 2 uu ri no 35 tahun 2009 tentang narkotika tidak terpenuhi maka terdakwa haruslah dinyatakan tidak terbukti secara sah dan meyakinkan melakukan tindak pidana sebagaimana didakwakan dalam dakwaan primer",
+      "line": 68,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 261,
+      "id": "p68"
+    },
+    {
+      "text": "menimbang bahwa oleh karena semua unsur dari pasal 112 ayat 2 uu ri no 35 tahun 2009 tentang narkotika telah terpenuhi maka terdakwa haruslah dinyatakan telah terbukti secara sah dan meyakinkan melakukan tindak pidana sebagaimana didakwakan dalam dakwaan subsidiair",
+      "line": 73,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 265,
+      "id": "p73"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 63,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 190,
+      "id": "c63"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan subsideritas maka majelis hakim terlebih dahulu mempertimbangkan dakwaan primer sebagaimana diatur dalam pasal 114 ayat 2 uu ri no 35 tahun 2009 tentang narkotika yang unsur unsurnya adalah sebagai berikut",
+      "line": 64,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 278,
+      "id": "c64"
+    },
+    {
+      "text": "unsur setiap orang",
+      "line": 65,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 18,
+      "id": "c65"
+    },
+    {
+      "text": "unsur tanpa hak atau melawan hukum",
+      "line": 66,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 34,
+      "id": "c66"
+    },
+    {
+      "text": "unsur menawarkan untuk dijual menjual membeli menjadi perantara dalam jual beli menukar menyerahkan atau menerima narkotika golongan i",
+      "line": 67,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 134,
+      "id": "c67"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim mempertimbangkan dakwaan subsidiar sebagaimana diatur dalam pasal 112 ayat 2 uu ri no 35 tahun 2009 tentang narkotika yang unsur unsurnya adalah sebagai berikut",
+      "line": 69,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 202,
+      "id": "c69"
+    },
+    {
+      "text": "unsur setiap orang",
+      "line": 70,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 18,
+      "id": "c70"
+    },
+    {
+      "text": "unsur tanpa hak atau melawan hukum",
+      "line": 71,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 34,
+      "id": "c71"
+    },
+    {
+      "text": "unsur memiliki menyimpan menguasai atau menyediakan narkotika golongan i bukan tanaman",
+      "line": 72,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "c72"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 114 ayat 2 uu ri no 35 tahun 2009 tentang narkotika"
+      ],
+      "charge": "dakwaan primer",
+      "source_span": {
+        "start_line": 64,
+        "start_column": 0,
+        "end_line": 68,
+        "end_column": 261
+      },
+      "passage_ids": [
+        "p68"
+      ],
+      "context_ids": [
+        "c64",
+        "c65",
+        "c66",
+        "c67"
+      ],
+      "elements": []
+    },
+    {
+      "id": "a2",
+      "articles": [
+        "pasal 112 ayat 2 uu ri no 35 tahun 2009 tentang narkotika"
+      ],
+      "charge": "dakwaan subsidiar",
+      "source_span": {
+        "start_line": 69,
+        "start_column": 0,
+        "end_line": 73,
+        "end_column": 265
+      },
+      "passage_ids": [
+        "p73"
+      ],
+      "context_ids": [
+        "c69",
+        "c70",
+        "c71",
+        "c72"
+      ],
+      "elements": []
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 63,
+    "end_line": 73,
+    "source_span": {
+      "start_line": 63,
+      "start_column": 0,
+      "end_line": 73,
+      "end_column": 265
+    },
+    "notes": [
+      "Pertimbangan hukum memuat inventaris unsur dan kesimpulan tiap dakwaan, tetapi tidak memuat pembahasan faktual terpisah untuk unsur-unsurnya."
+    ]
+  }
+}

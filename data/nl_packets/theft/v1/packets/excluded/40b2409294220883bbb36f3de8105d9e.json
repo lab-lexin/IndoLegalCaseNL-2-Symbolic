@@ -1,0 +1,975 @@
+{
+  "packet_id": "40b2409294220883bbb36f3de8105d9e",
+  "case_id": "40b2409294220883bbb36f3de8105d9e",
+  "case_label": "40b2409294220883bbb36f3de8105d9e.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/40b2409294220883bbb36f3de8105d9e.xml",
+    "sha256": "2bf435a6f235f05ced96a50f586fde0b0226a37df9d76cb17b973d06b05cc131",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad",
+      "line": 179,
+      "section": "fakta_hukum",
+      "column_start": 51,
+      "column_end": 53,
+      "id": "p179"
+    },
+    {
+      "text": "1 unsur barangsiapa",
+      "line": 180,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "p180"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan kata barangsiapa dalam ketentuan hukum pidana adalah setiap orang baik manusia sebagai individu perorangan ataupun badan hukum yang menjadi subyek hukum dan yang diduga sebagai pelaku tindak pidana",
+      "line": 181,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 234,
+      "id": "p181"
+    },
+    {
+      "text": "menimbang bahwa penuntut umum telah menghadapkan ke persidangan terdakwa buari bin sutris sebagai orang selaku subyek hukum yang diduga telah melakukan tindak pidana sebagaimana yang didakwakan penuntut umum dalam surat dakwaannya",
+      "line": 182,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 230,
+      "id": "p182"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur barangsiapa telah terpenuhi",
+      "line": 183,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "p183_1"
+    },
+    {
+      "text": "ad",
+      "line": 183,
+      "section": "fakta_hukum",
+      "column_start": 66,
+      "column_end": 68,
+      "id": "p183_2"
+    },
+    {
+      "text": "2 unsur membantu melakukan tindak pidana",
+      "line": 184,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 40,
+      "id": "p184"
+    },
+    {
+      "text": "menimbang bahwa syarat yang harus dipenuhi dalam unsur ini adalah bantuan yang diberikan oleh pelaku pada waktu atau sebelum tindak pidana tersebut dilakukan dan niat untuk melakukan tindak pidana harus timbul dari orang yang diberi bantuan tersebut",
+      "line": 185,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 249,
+      "id": "p185"
+    },
+    {
+      "text": "menimbang bahwa di persidangan telah ditemukan fakta fakta hukum sebagai berikut",
+      "line": 186,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 80,
+      "id": "p186"
+    },
+    {
+      "text": "bahwa benar terdakwa pernah berkunjung ke rumah saksi muhamad andri alias andre bin tohir saat itu saksi muhamad andri alias andre bin tohir meminta terdakwa mengantar saksi muhamad andri alias andre bin tohir ke rumah saksi jumadi alias jemadi jika saksi muhamad andri alias andre bin tohir berniat melakukan pencurian di rumah saksi jumadi alias jemadi",
+      "line": 187,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 354,
+      "id": "p187"
+    },
+    {
+      "text": "bahwa benar terdakwa menyanggupi permintaan saksi muhamad andri alias andre bin tohir dengan maksud agar mendapat imbalan atau bagian dari hasil kejahatan yang akan dilakukan oleh saksi",
+      "line": 188,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 185,
+      "id": "p188"
+    },
+    {
+      "text": "bahwa benar kemudian pada hari rabu tanggal 9 desember 2015 sekira jam 20 00 wib terdakwa bertemu dengan saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi di desa tamanayu kecamatan pronojiwo kabupaten lumajang kemudian saksi muhamad andri alias andre bin tohir meminta terdakwa mengantarkan saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi menuju rumah saksi jumadi alias jemadi dengan cara saksi muhamad andri alias andre bin tohir dan saksi rusmadi alias beh bin samin diantar terlebih dahulu ke rumah saksi jumadi alias jemadi setelah itu terdakwa menjemput lagi misnawi dan mengantarkannya ke tempat saksi muhamad andri alias andre bin tohir dan saksi rusmadi alias beh bin samin yang telah menunggunya di rumah saksi jumadi alias jemadi",
+      "line": 189,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 819,
+      "id": "p189"
+    },
+    {
+      "text": "bahwa benar setelah mengantar saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi terdakwa pulang ke rumah sambil membawa sepeda motor vario milik saksi rusmadi alias beh bin samin",
+      "line": 190,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 216,
+      "id": "p190"
+    },
+    {
+      "text": "bahwa benar setelah terdakwa pulang saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi melakukan pencurian di rumah saksi jumadi alias jemadi dan berhasil membawa 2 dua sak cengkeh kering 1 satu unit sepeda motor yamaha vega r warna biru nomor polisi n 2716 zc serta uang tunai milik saksi jumadi alias jemadi sejumlah _unk_ 000 000 00 dua belas juta rupiah",
+      "line": 191,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 394,
+      "id": "p191"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum di atas majelis hakim berpendapat bahwa perbuatan terdakwa mengantar saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi untuk melakukan tindak pidana pencurian di rumah saksi jumadi alias jemadi merupakan perbuatan yang dilakukan sebelum tindak pidana pencurian di rumah saksi jumadi alias jemadi tersebut dilakukan oleh saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi dan perbuatan tersebut terdakwa lakukan setelah diminta oleh saksi muhamad andri alias andre bin tohir sehingga dengan demikian niatuntuk melakukan pencurian tersebut bukanlah berasal dari diri terdakwa melainkan dari saksi muhamad andri alias andre bin tohir",
+      "line": 192,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 751,
+      "id": "p192"
+    },
+    {
+      "text": "bahwa saat tindak pidana pencurian dilakukan oleh saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi terdakwa tidak berada di lokasi kejadian karena terdakwa langsung pulang ke rumahnya setelah mengantar saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi ke lokasi kejadian sehingga menurut majelis hakim terdakwa tidak mempunyai peran langsung dan aktif dalam pencurian yang terjadi di rumah saksi jumadi alias jemadi tersebut",
+      "line": 193,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 501,
+      "id": "p193"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan di atas majelis hakim berkesimpulan peran terdakwa dalam pencurian yang terjadi di rumah saksi jumadi alias jemadi adalah sebagai orang yang membantu melakukan tindak pidana",
+      "line": 194,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 214,
+      "id": "p194"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur membantu melakukan tindak pidana telah terpenuhi",
+      "line": 195,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 91,
+      "id": "p195_1"
+    },
+    {
+      "text": "ad",
+      "line": 195,
+      "section": "fakta_hukum",
+      "column_start": 92,
+      "column_end": 94,
+      "id": "p195_2"
+    },
+    {
+      "text": "3 unsur mengambil suatu barang",
+      "line": 196,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 30,
+      "id": "p196"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil dalam teori hukum pidana adalah perbuatan yang menyebabkan berpindahnya sesuatu dari tempat asalnya sedangkan yang dimaksud dengan barang adalah segala sesuatu yang berujud maupun tak berujud yang mempunyai nilai ekonomis atau memiliki kegunaan bagi pemiliknya",
+      "line": 197,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 307,
+      "id": "p197"
+    },
+    {
+      "text": "menimbang bahwa di persidangan telah terungkap fakta fakta hukum sebagai berikut",
+      "line": 198,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 80,
+      "id": "p198"
+    },
+    {
+      "text": "bahwa benar kemudian pada hari rabu tanggal 9 desember 2015 sekira jam 20 00 wib terdakwa bertemu dengan saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi di desa tamanayu kecamatan pronojiwo kabupaten lumajang kemudian saksi muhamad andri alias andre bin tohir meminta terdakwa mengantarkan saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi menuju rumah saksi jumadi alias jemadi dengan cara saksi muhamad andri alias andre bin tohir dan saksi rusmadi alias beh bin samin diantar terlebih dahulu ke rumah saksi jumadi alias mengantarkan nya ke tempat saksi muhamad andri alias andre bin tohir dan saksi rusmadi alias beh bin samin yang telah menunggunya di rumah saksi jumadi alias jemadi",
+      "line": 199,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 765,
+      "id": "p199"
+    },
+    {
+      "text": "bahwa benar setelah mengantar saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi terdakwa pulang ke rumah sambil membawa sepeda motor vario milik saksi rusmadi alias beh bin samin",
+      "line": 200,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 216,
+      "id": "p200"
+    },
+    {
+      "text": "bahwa benar setelah terdakwa pulang saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi masuk ke dalam rumah saksi jumadi alias jemadi dan berhasil membawa 2 dua sak cengkeh kering 1 satu unit sepeda motor yamaha vega r warna biru nomor polisi n 2716 zc serta uang tunai milik saksi jumadi alias jemadi sejumlah _unk_ 000 000 00 dua belas juta rupiah",
+      "line": 201,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 386,
+      "id": "p201"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian di atas majelis hakim berpendapat perbuatan saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi sebagaimana terurai di atas merupakan perbuatan yang mengakibatkan berpindahnya 2 dua sak cengkeh kering 1 satu unit sepeda motor yamaha vega r warna biru nomor polisi n 2716 zc serta uang tunai sejumlah _unk_ 000 000 00 dua belas juta rupiah milik saksi jumadi alias jemadi yang semula berada di rumah saksi jumadi alias jemadi tetapi berpindah menjadi berada dalam penguasaan saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi oleh karena itu perbuatan saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi tersebut dapat digolongkan sebagai perbuatan mengambil",
+      "line": 202,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 801,
+      "id": "p202"
+    },
+    {
+      "text": "menimbang bahwa menurut hemat majelis hakim 2 dua sak cengkeh kering 1 satu unit sepeda motor yamaha vega r warna biru nomor polisi n 2716 zc serta uang tunai sejumlah _unk_ 000 000 00 dua belas juta rupiah yang diambil oleh saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi tersebut adalah sesuatu yang berujud dan bernilai ekonomis bagi saksi jumadi alias jemadi sehingga dapat digolongkan sebagai suatu barang",
+      "line": 203,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 450,
+      "id": "p203"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur mengambil barang telah terpenuhi",
+      "line": 204,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 75,
+      "id": "p204_1"
+    },
+    {
+      "text": "ad",
+      "line": 204,
+      "section": "fakta_hukum",
+      "column_start": 76,
+      "column_end": 78,
+      "id": "p204_2"
+    },
+    {
+      "text": "4 unsur yang sama sekali atau sebagiannya termasuk kepunyaan orang lain",
+      "line": 205,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 71,
+      "id": "p205"
+    },
+    {
+      "text": "menimbang bahwa untuk dapat memenuhi unsur ini maka barang yang dimiliki oleh pelaku tidak perlu harus sama sekali milik orang lain tapi walaupun sebagian dari barang tersebut adalah milik pelaku namun barang tersebut tidak dapat diambil utuh seluruhnya oleh pelaku",
+      "line": 206,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 265,
+      "id": "p206"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan ternyata barang berupa 2 dua sak cengkeh kering 1 satu unit sepeda motor yamaha vega r warna biru nomor polisi n 2716 zc serta uang tunai sejumlah _unk_ 000 000 00 dua belas juta rupiah bukanlah milik saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi melainkan seutuhnya adalah milik saksi jumadi alias jemadi sehingga perbuatan saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi mengambil 2 dua sak cengkeh kering 1 satu unit sepeda motor yamaha vega r warna biru nomor polisi n 2716 zc serta uang tunai sejumlah _unk_ 000 000 00 dua belas juta rupiah tersebut telah mengakibatkan kerugian materiil bagi saksi jumadi alias jemadi",
+      "line": 207,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 769,
+      "id": "p207"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur yang sama sekali atau sebagiannya termasuk kepunyaan orang lain telah terpenuhi",
+      "line": 208,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 122,
+      "id": "p208_1"
+    },
+    {
+      "text": "ad",
+      "line": 208,
+      "section": "fakta_hukum",
+      "column_start": 123,
+      "column_end": 125,
+      "id": "p208_2"
+    },
+    {
+      "text": "5 unsur dengan maksud untuk memiliki dengan melawan hak",
+      "line": 209,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "p209"
+    },
+    {
+      "text": "menimbang bahwa agar terpenuhi unsur ini maka harus ada niat dari pelaku untuk memiliki barang yang diambilnya tersebut dan perbuatan itu haruslah bertentangan dengan hak subyektif orang lain",
+      "line": 210,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "p210"
+    },
+    {
+      "text": "menimbang bahwa di persidangan telah terungkap fakta fakta hukum sebagai berikut",
+      "line": 211,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 80,
+      "id": "p211"
+    },
+    {
+      "text": "bahwa benar 1 satu sak cengkeh kering yang berhasil dibawa oleh saksi rusmadi alias beh bin samin bersama dengan misnawi dari rumah saksi jumadi alias jemadi laku dijual di pasar senduro dengan harga rph 825 000 00 tiga juta delapan ratus dua puluh telah dibagi untuk saksi rusmadi alias beh bin samin mendapat bagian sebesar rph 500 000 00 satu juta lima ratus ribu rupiah sedangkan sisanya dipakai oleh misnawi",
+      "line": 212,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 412,
+      "id": "p212"
+    },
+    {
+      "text": "bahwa benar 1 satu unit sepeda motor yamaha vega r warna biru nomor polisi n 2716 zc yang diambil dari rumah saksi jumadi alias jemadi telah ditinggal di tengah perjalanan oleh saksi muhamad andri alias andre bin tohir saat saksi muhamad andri alias andre bin tohir pulang ke rumah sedangkan uang sebesar _unk_ 000 000 00 dua belas juta rupiah saksi muhamad andri alias andre bin tohir pergunakan sebesar rph 500 000 00 dua juta lima ratus ribu rupiah untuk membayar hutang sedangkan sisanya sebesar rph 500 000 00 sembilan juta rupiah akhirnya disita oleh petugas kepolisian saat saksi muhamad andri alias andre bin tohir tertangkap",
+      "line": 213,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 633,
+      "id": "p213"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum di atas majelis hakim berpendapat perbuatan saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi menggunakan dan memanfaatkan barang barang yang mereka ambil dari rumah saksi jumadi alias jemadi merupakan perbuatan yang seolah olah mereka adalah pemilik dari barang barang tersebut sehingga dapat disimpulkan maksud saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi mengambil barang barang tersebut adalah untuk mereka miliki",
+      "line": 214,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 544,
+      "id": "p214"
+    },
+    {
+      "text": "menimbang bahwa oleh karena barang barang tersebut bukanlah milik saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi melainkan milik dari saksi jumadi alias jemadi dan saat mengambil barang barang tersebut saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi tidak memperoleh izin dari saksi jumadi alias jemadi maka perbuatan saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi tersebut dapat dinyatakan sebagai perbuatan yang melawan hak",
+      "line": 215,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 547,
+      "id": "p215"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian di atas majelis hakim berkesimpulan bahwa maksud saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi mengambil barang barang milik saksi jumadi alias jemadi adalah untuk memiliki dengan melawan hak",
+      "line": 216,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 268,
+      "id": "p216"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur dengan maksud untuk memiliki dengan melawan hak telah terpenuhi",
+      "line": 217,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 106,
+      "id": "p217"
+    },
+    {
+      "text": "ad 6 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicurinya",
+      "line": 218,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 308,
+      "id": "p218"
+    },
+    {
+      "text": "menimbang bahwa unsur ini bersifat alternatif sehingga apabila salah satu dari perbuatan yang terdapat dalam unsur ini terbukti dilakukan maka unsur ini dianggap telah terpenuhi dan perbuatan lainnya tidak perlu dipertimbangkan lagi",
+      "line": 219,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 232,
+      "id": "p219"
+    },
+    {
+      "text": "menimbang bahwa di persidangan terungkap fakta bahwa untuk dapat memperoleh barang barang dari rumah saksi jumadi alias jemadi misnawi mengalungkan sebuah clurit yang dipegangnya ke leher ervin indriyani sambil berkata jangan berteriak kalau berteriak saya bacok selanjutnya saksi muhamad andri alias andre bin tohir dan saksi rusmadi alias beh bin samin mengikat tangan dan menutup mulut saksi eko yuswanto dan ervin indriyani dengan mengggunakan lakban",
+      "line": 220,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 454,
+      "id": "p220"
+    },
+    {
+      "text": "bahwa setelah itu saksi muhamad andri alias andre bin tohir membawa saksi lalu saksi eko yuswanto ke dalam sebuah kamar kemudian saksi muhamad andri alias andre bin tohir menanyakan di mana brankas namun tidak menjawab oleh saksi eko yuswanto",
+      "line": 221,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 242,
+      "id": "p221"
+    },
+    {
+      "text": "bahwa selanjutnya saksi muhamad andri alias andre bin tohir membuka lemari yang tidak terkunci dan mencari sesuatu dalam lemari tersebut namun tidak menemukan barang berharga saat itu saksi eko yuswanto tidak sadarkan diri",
+      "line": 222,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 222,
+      "id": "p222"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta tersebut di atas majelis hakim berpendapat bahwa perbuatan misnawi mengalungkan senjata tajam jenis clurit ke arah leher ervin indriyani sambil mengancam akan membacoknya apabila berteriak dan perbuatan saksi muhamad andri alias andre bin tohir dan saksi rusmadi alias beh bin samin mengikat tangan dan meng gunakan lakban merupakan perbuatan yang menimbulkan rasa takut pada diri ervin indriyani dan saksi eko yuswanto karena diri mereka merasa terancam hingga akhirnya saksi eko yuswanto tidak sadarkan diri sehingga saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi dapat mengambil barang berupa 2 dua sak cengkeh kering 1 satu unit sepeda motor yamaha vega r warna biru nomor polisi n 2716 zc serta uang tunai sejumlah _unk_ 000 000 00 dua belas juta rupiah milik saksi jumadi alias jemadi",
+      "line": 223,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 871,
+      "id": "p223"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian di atas majelis hakim berkesimpulan untuk mempermudah menguasai 2 dua sak cengkeh kering 1 satu unit sepeda motor yamaha vega r warna biru nomor polisi n 2716 zc serta uang tunai sejumlah _unk_ 000 000 00 dua belas juta rupiah milik saksi jumadi alias jemadi tersebut saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi mendahuluinya dengan ancaman kekerasan terhadap saksi eko yuswanto dan ervin indriyani",
+      "line": 224,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 477,
+      "id": "p224"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur yang didahului dengan ancaman kekerasan terhadap orang dengan maksud untuk mempermudah pencurian telah terpenuhi",
+      "line": 225,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 155,
+      "id": "p225"
+    },
+    {
+      "text": "ad 7 unsur dilakukan pada malam hari di dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya atau di jalan umum atau di dalam kereta api atau trem yang sedang berjalan",
+      "line": 226,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 181,
+      "id": "p226"
+    },
+    {
+      "text": "menimbang bahwa unsur ini bersifat alternatif sehingga apabila salah satu ketentuan tempat yang terdapat dalam unsur ini terpenuhi dalam perbuatan yang dilakukan oleh terdakwa maka ketentuan tempat lainnya yang terdapat dalam unsur ini tidak perlu dipertimbangkan lagi",
+      "line": 227,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 268,
+      "id": "p227"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pasal 98 kuhp yang dimaksud dengan malam adalah masa antara matahari terbenam dan matahari terbit",
+      "line": 228,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 125,
+      "id": "p228"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan rumah adalah tempat yang digunakan untuk berdiam siang dan malam sedangkan yang dimaksud dengan pekarangan tertutup adalah suatu pekarangan yang sekelilingnya ada tanda tanda batas yang kelihatan nyata seperti selokan pagar bambu pagar hidup pagar kawat dan sebagainya",
+      "line": 229,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 305,
+      "id": "p229"
+    },
+    {
+      "text": "menimbang bahwa di persidangan telah terungkap fakta bahwa perbuatan mengambil barang barang berupa 2 dua sak cengkeh kering 1 satu unit sepeda motor yamaha vega r warna biru nomor polisi n 2716 zc serta uang tunai sejumlah _unk_ 000 000 00 dua belas juta rupiah dari dalam rumah saksi jumadi alias jemadi yang terletak di dusun tamanayu rt 16 rw 06 desa tamanayu kecamatan pronojiwo kabupaten lumajang dilakukan oleh saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi pada hari rabu tanggal 9 desember 2015 sekira jam 20 00 wib",
+      "line": 230,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 565,
+      "id": "p230"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta tersebut di atas majelis hakim berpendapat sebagai berikut",
+      "line": 231,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "p231"
+    },
+    {
+      "text": "bahwa waktu sekira jam 20 00 wib masuk dalam masa antara matahari terbenam dan matahari terbit sehingga masih dalam waktu malam hari",
+      "line": 232,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 132,
+      "id": "p232"
+    },
+    {
+      "text": "bahwa rumah tempat diambilnya barang barang berupa 2 dua sak cengkeh kering 1 satu unit sepeda motor yamaha vega r warna biru nomor polisi n 2716 zc serta uang tunai sejumlah _unk_ 000 000 00 dua belas juta rupiah tersebut biasa didiami oleh saksi jumadi alias jemadi",
+      "line": 233,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 267,
+      "id": "p233"
+    },
+    {
+      "text": "menimbang bahwa oleh karena itu majelis hakim berkesimpulan bahwa perbuatan mengambil 2 dua sak cengkeh kering 1 satu unit sepeda motor yamaha vega r warna biru nomor polisi n 2716 zc serta uang tunai sejumlah _unk_ 000 000 00 dua belas juta rupiah milik saksi jumadi alias jemadi dilakukan oleh saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi pada malam hari di dalam sebuah rumah",
+      "line": 234,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 421,
+      "id": "p234"
+    },
+    {
+      "text": "menimbang bahwa oleh karena di sebuah rumah sebagai salah satu dari ketentuan tempat yang terdapat dalam unsur ini telah terpenuhi maka ketentuan tempat lainnya tidak perlu dipertimbangkan lagi",
+      "line": 235,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 193,
+      "id": "p235"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur dilakukan pada malam hari di sebuah rumah telah terpenuhi",
+      "line": 236,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 100,
+      "id": "p236"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan dilakukan oleh dua orang atau lebih adalah adanya kerjasama antara pelaku yang satu dengan yang lainnya dan para pelaku tindak pidana tersebut berperan aktif hingga tindak pidana tersebut selesai",
+      "line": 237,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 232,
+      "id": "p237"
+    },
+    {
+      "text": "menimbang bahwa di persidangan telah terungkap fakta untuk masuk ke dalam rumah saksi jumadi alias jemadi dan mengambil barang barang berupa 2 dua sak cengkeh kering 1 satu unit sepeda motor yamaha vega r warna biru nomor polisi n 2716 zc serta uang tunai sejumlah _unk_ 000 000 00 dua belas juta rupiah saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi masuk ke rumah tersebut secara bersama sama dengan cara sebagai berikut",
+      "line": 238,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 463,
+      "id": "p238"
+    },
+    {
+      "text": "bahwa awalnya misnawi memanggil orang di dalam rumah dengan kata kata jum jum dari luar rumah ketika ervin indriyani membuka pintu rumah misnawi langsung mengalungkan sebuah clurit yang dipegangnya ke leher ervin indriyani sambil berkata jangan berteriak kalau berteriak saya bacok",
+      "line": 239,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 281,
+      "id": "p239"
+    },
+    {
+      "text": "bahwa selanjutnya saksi muhamad andri alias andre bin tohir dan saksi rusmadi alias beh bin samin mengikat tangan dan menutup mulut saksi eko yuswanto dan ervin indriyani dengan mengggunakan lakban",
+      "line": 240,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 197,
+      "id": "p240"
+    },
+    {
+      "text": "bahwa saksi muhamad andri alias andre bin tohir membawa saksi lalu saksi eko yuswanto ke dalam sebuah kamar kemudian saksi muhamad andri alias andre bin tohir menanyakan di mana brankas namun tidak menjawab oleh saksi eko yuswanto",
+      "line": 241,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 230,
+      "id": "p241"
+    },
+    {
+      "text": "bahwa selanjutnya saksi muhamad andri alias andre bin tohir membuka lemari yang tidak terkunci dan mencari sesuatu dalam lemari tersebut namun tidak menemukan barang berharga saat itu saksi eko yuswanto tidak sadarkan diri",
+      "line": 242,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 222,
+      "id": "p242"
+    },
+    {
+      "text": "bahwa saksi rusmadi alias beh bin samin membawa ervin indriyani ke lantai atas dan mengambil 2 dua sak cengkeh kering sementara misnawi berhasil menemukan sebuah dompet dan memberikannya kepada saksi muhamad andri alias andre bin tohir",
+      "line": 243,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 235,
+      "id": "p243"
+    },
+    {
+      "text": "bahwa selanjutnya saksi rusmadi alias beh bin samin dan misnawi pergi dari rumah tersebut sambil membawa 2 dua sak cengkeh kering dengan menggunakan sepeda motor yamaha vega r warna biru nomor polisi n 2716 zc milik saksi jumadi alias jemadi sementara saksi muhamad andri alias andre bin tohir tetap tinggal di rumah tersebut",
+      "line": 244,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 325,
+      "id": "p244"
+    },
+    {
+      "text": "bahwa di perjalanan 1 satu sak cengkeh kering yang dibawa oleh saksi rusmadi alias beh bin samin dan misnawi terjatuh dan ditinggalkan setelah berada di tempat yang sepi misnawi turun dari sepeda motor dan bersembunyi sambil membawa 1 satu sak cengkeh kering sementara itu saksi rusmadi alias beh bin samin kembali ke rumah saksi jumadi alias jemadi untuk menjemput saksi muhamad andri alias andre bin tohir",
+      "line": 245,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 407,
+      "id": "p245"
+    },
+    {
+      "text": "bahwa setelah tiba di rumah saksi jumadi alias jemadi saksi rusmadi alias beh bin samin bersama sama dengan saksi muhamad andri alias andre bin tohir akhirnya meninggalkan rumah saksi jumadi alias jemadi menuju rumah terdakwa untuk mengambil sepeda motor vario milik saksi rusmadi alias beh bin samin",
+      "line": 246,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 300,
+      "id": "p246"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta tersebut di atas majelis hakim berpendapat terlihat adanya kerjasama dan kesamaan tujuan antara saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi dan dalam melakukan tindak pidana tersebut saksi muhamad andri alias andre bin tohir saksi rusmadi alias beh bin samin dan misnawi mempunyai peran yang aktif hingga akhirnya tindak pidana tersebut selesai dilakukan sehingga majelis hakim berkesimpulan perbuatan mengambil 2 dua sak cengkeh kering 1 satu unit sepeda motor yamaha vega r warna biru nomor polisi n 2716 zc serta uang tunai sejumlah _unk_ 000 000 00 dua belas juta rupiah milik saksi jumadi alias jemadi dilakukan oleh dua orang atau lebih secara bersama sama",
+      "line": 247,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 746,
+      "id": "p247"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur dilakukan oleh dua orang atau lebih secara bersama sama telah terpenuhi",
+      "line": 248,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 114,
+      "id": "p248"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa oleh karena penuntut umum menyusun dakwaannya secara alternatif maka majelis hakim akan mempertimbangkan dakwaan yang paling bersesuaian dengan fakta fakta hukum di persidangan",
+      "line": 170,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 192,
+      "id": "c170"
+    },
+    {
+      "text": "menimbang bahwa setelah mempelajari surat dakwaan penuntut umum dan dihubungkan dengan fakta fakta hukum di persidangan majelis hakim berpendapat dakwaan yang paling bersesuaian dengan fakta fakta hukum tersebut adalah dakwaan alternatif kedua yaitu sebagaimana diatur dalam pasal 365 ayat 2 ke 1 dan ke 2 kuhp jo pasal 56 ke 1 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 171,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 375,
+      "id": "c171"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 172,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c172"
+    },
+    {
+      "text": "2 membantu melakukan tindak pidana",
+      "line": 173,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 34,
+      "id": "c173"
+    },
+    {
+      "text": "3 mengambil suatu barang",
+      "line": 174,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 24,
+      "id": "c174"
+    },
+    {
+      "text": "4 yang sama sekali atau sebagian kepunyaan orang lain",
+      "line": 175,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 53,
+      "id": "c175"
+    },
+    {
+      "text": "5 dengan maksud memiliki barang itu dengan melawan hak",
+      "line": 176,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "c176"
+    },
+    {
+      "text": "6 didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicurinya",
+      "line": 177,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 294,
+      "id": "c177"
+    },
+    {
+      "text": "7 dilakukan pada malam hari di dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya atau di jalan umum atau di dalam kereta api atau trem yang sedang berjalan",
+      "line": 178,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 172,
+      "id": "c178"
+    },
+    {
+      "text": "8 dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 179,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 50,
+      "id": "c179"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat (2) ke-1 dan ke-2 KUHP jo. Pasal 56 ke-1 KUHP"
+      ],
+      "charge": "dakwaan alternatif kedua",
+      "source_span": {
+        "start_line": 171,
+        "start_column": 0,
+        "end_line": 248,
+        "end_column": 114
+      },
+      "passage_ids": [
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183_1",
+        "p183_2",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195_1",
+        "p195_2",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204_1",
+        "p204_2",
+        "p205",
+        "p206",
+        "p207",
+        "p208_1",
+        "p208_2",
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238",
+        "p239",
+        "p240",
+        "p241",
+        "p242",
+        "p243",
+        "p244",
+        "p245",
+        "p246",
+        "p247",
+        "p248"
+      ],
+      "context_ids": [
+        "c171",
+        "c172",
+        "c173",
+        "c174",
+        "c175",
+        "c176",
+        "c177",
+        "c178",
+        "c179"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 179,
+            "start_column": 51,
+            "end_line": 183,
+            "end_column": 66
+          },
+          "passage_ids": [
+            "p179",
+            "p180",
+            "p181",
+            "p182",
+            "p183_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur membantu melakukan tindak pidana",
+          "source_span": {
+            "start_line": 183,
+            "start_column": 66,
+            "end_line": 195,
+            "end_column": 92
+          },
+          "passage_ids": [
+            "p183_2",
+            "p184",
+            "p185",
+            "p186",
+            "p187",
+            "p188",
+            "p189",
+            "p190",
+            "p191",
+            "p192",
+            "p193",
+            "p194",
+            "p195_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur mengambil suatu barang",
+          "source_span": {
+            "start_line": 195,
+            "start_column": 92,
+            "end_line": 204,
+            "end_column": 76
+          },
+          "passage_ids": [
+            "p195_2",
+            "p196",
+            "p197",
+            "p198",
+            "p199",
+            "p200",
+            "p201",
+            "p202",
+            "p203",
+            "p204_1"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur yang sama sekali atau sebagiannya termasuk kepunyaan orang lain",
+          "source_span": {
+            "start_line": 204,
+            "start_column": 76,
+            "end_line": 208,
+            "end_column": 123
+          },
+          "passage_ids": [
+            "p204_2",
+            "p205",
+            "p206",
+            "p207",
+            "p208_1"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur dengan maksud untuk memiliki dengan melawan hak",
+          "source_span": {
+            "start_line": 208,
+            "start_column": 123,
+            "end_line": 217,
+            "end_column": 106
+          },
+          "passage_ids": [
+            "p208_2",
+            "p209",
+            "p210",
+            "p211",
+            "p212",
+            "p213",
+            "p214",
+            "p215",
+            "p216",
+            "p217"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "ad 6 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicurinya",
+          "source_span": {
+            "start_line": 218,
+            "start_column": 0,
+            "end_line": 225,
+            "end_column": 155
+          },
+          "passage_ids": [
+            "p218",
+            "p219",
+            "p220",
+            "p221",
+            "p222",
+            "p223",
+            "p224",
+            "p225"
+          ]
+        },
+        {
+          "id": "a1_u7",
+          "heading": "ad 7 unsur dilakukan pada malam hari di dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya atau di jalan umum atau di dalam kereta api atau trem yang sedang berjalan",
+          "source_span": {
+            "start_line": 226,
+            "start_column": 0,
+            "end_line": 236,
+            "end_column": 100
+          },
+          "passage_ids": [
+            "p226",
+            "p227",
+            "p228",
+            "p229",
+            "p230",
+            "p231",
+            "p232",
+            "p233",
+            "p234",
+            "p235",
+            "p236"
+          ]
+        },
+        {
+          "id": "a1_u8",
+          "heading": null,
+          "source_span": {
+            "start_line": 237,
+            "start_column": 0,
+            "end_line": 248,
+            "end_column": 114
+          },
+          "passage_ids": [
+            "p237",
+            "p238",
+            "p239",
+            "p240",
+            "p241",
+            "p242",
+            "p243",
+            "p244",
+            "p245",
+            "p246",
+            "p247",
+            "p248"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 170,
+    "end_line": 248,
+    "source_span": {
+      "start_line": 170,
+      "start_column": 0,
+      "end_line": 248,
+      "end_column": 114
+    },
+    "notes": [
+      "The element inventory ends with an Ad 1 marker on line 179; the numbered discussion headings for Ad 2 through Ad 5 begin with trailing ad markers on lines 183, 195, 204, and 208. The final discussion begins with a definition on line 237 and has no separate Ad 8 heading. Preserve source-internal amount discrepancies and malformed wording."
+    ]
+  }
+}

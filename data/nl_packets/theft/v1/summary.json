@@ -1,0 +1,248 @@
+{
+  "version": "1.2.0",
+  "dataset_id": "v1",
+  "status": "complete",
+  "collection": "theft",
+  "categories_any": [
+    "pencurian"
+  ],
+  "configuration": {
+    "path": "configs/data_preparation/theft_export.json",
+    "sha256": "f9fe8bf18d26614c4dff81504c969d95cc1f613ede69047a42b7efe60bb48488",
+    "effective": {
+      "format_version": 1,
+      "dataset_id": "v1",
+      "collection": "theft",
+      "categories_any": [
+        "pencurian"
+      ],
+      "policy": "configs/data_preparation/export.json",
+      "review_policy": "allow_pending",
+      "batch_dirs": [
+        "data_preparation/codex_luna_sectionizer/outputs/theft_001/run_001",
+        "data_preparation/codex_luna_sectionizer/outputs/theft_002",
+        "data_preparation/codex_luna_sectionizer/outputs/theft_003",
+        "data_preparation/codex_luna_sectionizer/outputs/theft_004",
+        "data_preparation/codex_luna_sectionizer/outputs/theft_005",
+        "data_preparation/codex_luna_sectionizer/outputs/theft_006",
+        "data_preparation/codex_luna_sectionizer/outputs/theft_007",
+        "data_preparation/codex_luna_sectionizer/outputs/theft_008",
+        "data_preparation/codex_luna_sectionizer/outputs/theft_009",
+        "data_preparation/codex_luna_sectionizer/outputs/theft_010"
+      ]
+    }
+  },
+  "created_at_utc": "2026-11-09T07:14:05.339218+00:00",
+  "export_code_sha256": "24477d523e91bdc2101f45944b29514f80f797da2830af00f383cf2918adb659",
+  "policy": {
+    "path": "configs/data_preparation/export.json",
+    "sha256": "7a68fb9ede45281e68cc5dbfe8a3e359eb0ac1d0d1200e9c13a949f2be303c3f",
+    "effective": {
+      "version": "nl-export-v1",
+      "review_policy": "allow_pending",
+      "exclude_source_csvs": [
+        "configs/data_preparation/development_sources.csv"
+      ],
+      "article_labels_any": []
+    },
+    "exclusion_inputs": [
+      {
+        "path": "configs/data_preparation/development_sources.csv",
+        "sha256": "894c42ea37f64606e0c996f5c82af3cd79485dbc5642c3c38652a92bc37475ab",
+        "rows": 163
+      }
+    ],
+    "excluded_source_count": 163
+  },
+  "reviews": null,
+  "batches": [
+    {
+      "batch_dir": "data_preparation/codex_luna_sectionizer/outputs/theft_001/run_001",
+      "progress_sha256": "c1c9fc225b5fabbbfb0d0865f0453e7fb6f1da50a7449bf63053fcdeafba566f",
+      "metadata_sha256": "7e89688e199136961c4b0c07174cd8d6ce4f3c1ddb758eb77e78093da6218fdb",
+      "assignment_sha256": "ba42ea159b58efdd2b8539dae4fadaa36ea4755304487589f4fd0bdc220ab9d7",
+      "code_sha256": "9de470750cb7cf992f44f93029d5367970e3b29b202c3b3c3b520fc70f180b6c",
+      "builder_version": "0.8.0",
+      "rows": 250
+    },
+    {
+      "batch_dir": "data_preparation/codex_luna_sectionizer/outputs/theft_002",
+      "progress_sha256": "c1109c030adcccd160fe9fcdcc04b13d14d87526d3ef1fae1d9ebf7cd002cb53",
+      "metadata_sha256": "362e8b760d1affe5586bc277ad367466cd6467c1271a5ae637da7365936564cc",
+      "assignment_sha256": "12f1234dd425164a0df209fe21d9efff98091ee1a790029b970df14a96d9332d",
+      "code_sha256": "d026e81a9f9ceb9f632b0ab6b53d9d377615f407c18aaa670e6a88b73e831c75",
+      "builder_version": "0.9.0",
+      "rows": 250
+    },
+    {
+      "batch_dir": "data_preparation/codex_luna_sectionizer/outputs/theft_003",
+      "progress_sha256": "201810958e97136a8c7fe0ca120100a511473c5c3fc2aca8836c14fb6dcaad55",
+      "metadata_sha256": "45e3274bd0bf6e215a83a25ef74bb4a01679e1a3433a609ee3a300f0fdcab5c8",
+      "assignment_sha256": "5ec8ed1239a5d2fec1abc26933104c0670d6f49ff4dc2907e6b6dc689831255b",
+      "code_sha256": "7406042136fc046e7b69d32a5714d1d26cf99b99c863bbb968a47b47327065dd",
+      "builder_version": "0.9.0",
+      "rows": 250
+    },
+    {
+      "batch_dir": "data_preparation/codex_luna_sectionizer/outputs/theft_004",
+      "progress_sha256": "9591aec1cc4cc0cbcf929312587960b684cfb672b0cd85d4f4c144f18dd5c69e",
+      "metadata_sha256": "8bd36e7b2cad271b00ff30181414aaccc15edd00023f0a7f10f7d12f14215856",
+      "assignment_sha256": "dbfe9420a91ff599f3d0b34d26a9dfd3a72330296775013fb979fd16100fdde0",
+      "code_sha256": "b378e17a0dde0ba386ce6e44da73c07fb0586b99781aa28b0820148bb2ac8c92",
+      "builder_version": "0.9.2",
+      "rows": 250
+    },
+    {
+      "batch_dir": "data_preparation/codex_luna_sectionizer/outputs/theft_005",
+      "progress_sha256": "76cea2b2458accfeb03e6b5ca2929e64eb1bb9f0771f8c0553cda2df65e86db2",
+      "metadata_sha256": "4f53cdd7f54ac85c5380fea87b3229eaf1080179c81e5fe7b733b146a6ca1907",
+      "assignment_sha256": "ecb53578dbf19ad75d377f2f53ff8f97f8f371d6dc4406b61acfeb4ca48c3e50",
+      "code_sha256": "45bafca53a69b87b53f991197b0df6366810c9b99b2da1a9efbdb68a43fc57e8",
+      "builder_version": "0.9.3",
+      "rows": 250
+    },
+    {
+      "batch_dir": "data_preparation/codex_luna_sectionizer/outputs/theft_006",
+      "progress_sha256": "a398922aa007e49ad7094da9df82b936613d4436a35a400137e774b66994d121",
+      "metadata_sha256": "24e92ff06e2fbf8713dbfb0882385262edb66d5e2be77fea3e2a807d4a1b383d",
+      "assignment_sha256": "4a8232822f16cfdb23af95008c4fbac1a4d956a02b473f8a978c9312756ba112",
+      "code_sha256": "648b163268fca3236462d9f6c897322f526d7a05ede3bef8cefd6a30a5feec6e",
+      "builder_version": "0.9.3",
+      "rows": 250
+    },
+    {
+      "batch_dir": "data_preparation/codex_luna_sectionizer/outputs/theft_007",
+      "progress_sha256": "76b3bd196672992282293417987e20f32c954dfb0e7e96fc03a6c5b8e6fc6865",
+      "metadata_sha256": "1737789dc5975b7519316e149c798430ddba112e7092ddb7ac6b4c2deed3f4d7",
+      "assignment_sha256": "3afd85c4bd6573609dff2949a8be6aea4ab9b4e060f322b347fd9a2128192961",
+      "code_sha256": "cfaa9a139a3ef571d0c81d7eee1f1a392f9ad3ece366fa6e267e737773619bea",
+      "builder_version": "0.9.3",
+      "rows": 250
+    },
+    {
+      "batch_dir": "data_preparation/codex_luna_sectionizer/outputs/theft_008",
+      "progress_sha256": "92fb2fffa97c6d76a5f27458e63296e744b1f494f62fe89464f1582d779db6e5",
+      "metadata_sha256": "39746e8325154cbc0f1a908af23326088b146f5816d31e548ad2e4834af86704",
+      "assignment_sha256": "223c40e98257310a5e5b708423ecec6112c32f3f682c39076058422eaeb3b5ca",
+      "code_sha256": "21407f41c4d728f59735521731c55f37f4b0550113540c557b74bd212f49539b",
+      "builder_version": "0.9.3",
+      "rows": 250
+    },
+    {
+      "batch_dir": "data_preparation/codex_luna_sectionizer/outputs/theft_009",
+      "progress_sha256": "afcf40c5c33f290958816bdf6808250a47e83c3ae6317d9da825bce1c3cb8b6a",
+      "metadata_sha256": "72d2044d980752eb07565e4229f070d75856f433949f327e9edf2cd339090433",
+      "assignment_sha256": "f04c7c36ddb119b15d8fcea8272b6d7ced4fc2ed1f0c66b0826c1c03209c6b2c",
+      "code_sha256": "a8a76a872b7ea873f4bb4a1c7343071b055452c37247217d8e9155e861dfe1b0",
+      "builder_version": "0.9.3",
+      "rows": 250
+    },
+    {
+      "batch_dir": "data_preparation/codex_luna_sectionizer/outputs/theft_010",
+      "progress_sha256": "cae7d2851bb56c67b36ac53ac9436928852ffa50e5e458a2f5a741312ac45e50",
+      "metadata_sha256": "083d9f41a0d1e99f9958483222caf3fd071492d1b5a868583812dd77c0df3d0f",
+      "assignment_sha256": "a9f696abb55d6cebb62ea4d7168f2400e59218e68c8b19f169a704cc3f6b5671",
+      "code_sha256": "a26dee98c7b6154b63da15a656835c78adf3ae2e7a0364be2d8d4b89d30dc030",
+      "builder_version": "0.9.3",
+      "rows": 148
+    }
+  ],
+  "reference_audit": {
+    "path": "data_preparation/outputs/xml_audit/20261020-baseline-v1/xml_quality.csv",
+    "sha256": "6dc294fb023221d89f0d186377350d67eb0ed9f4563f6600a0312f0211ab9a91",
+    "category_column": "meta_sub_klasifikasi",
+    "rows": 22630,
+    "parsed_sources": 22630,
+    "category_counts": {
+      "anak": 425,
+      "farmasi": 107,
+      "fidusia": 7,
+      "ham": 1,
+      "illegal-logging": 5,
+      "ite": 44,
+      "kdrt": 20,
+      "kealfaan-mengakibatkan-kematianluka": 143,
+      "kehutanan": 18,
+      "keimigrasian": 3,
+      "kejahatan-merek": 2,
+      "kejahatan-terhadap-asal-usul-perkawinan": 6,
+      "kejahatan-terhadap-keamanan-negara": 1322,
+      "kejahatan-terhadap-kemerdekaan-orang-lain": 10,
+      "kejahatan-terhadap-kesusilaan": 84,
+      "kejahatan-terhadap-keteriban-umum": 35,
+      "kepabeanan": 2,
+      "ketenagakerjaan": 2,
+      "ketenagalistrikan": 1,
+      "konservasi-sda": 4,
+      "korupsi": 403,
+      "lain-lain": 183,
+      "lalu-lintas": 54,
+      "lingkungan-hidup": 137,
+      "mata-uang": 25,
+      "migas": 5,
+      "narkotika-dan-psikotropika": 9194,
+      "pangan": 2,
+      "pelayaran": 4,
+      "pemalsuan": 220,
+      "pemalsuan-uang": 29,
+      "pembunuhan": 339,
+      "pemerasaan-dan-pengancaman": 7,
+      "pemerasan-dan-pengancaman": 63,
+      "pemerintah-daerah": 1,
+      "pemilu": 5,
+      "penadahan": 198,
+      "pencucian-uang": 6,
+      "pencurian": 2398,
+      "penempatan-dan-perlindungan-tki": 1,
+      "penganiayaan": 447,
+      "pengelolaan-wilayah-pesisir": 1,
+      "penggelapan": 1284,
+      "penghinaan": 1420,
+      "penipuan": 1250,
+      "penyiaran": 1,
+      "peradilan-anak-abh": 109,
+      "perbankan": 10,
+      "perdagangan-orang": 23,
+      "perikanan": 18,
+      "perjudian": 328,
+      "perpajakan": 2,
+      "pertambangan": 30,
+      "perusakan": 27,
+      "pidsus-cukai": 11,
+      "pidsus-industri": 1,
+      "pidsus-kehutanan": 13,
+      "pidsus-pra-peradilan": 1,
+      "pidsus-terorisme": 12,
+      "pornografi": 5,
+      "pra-peradilan": 2,
+      "senjata-api": 33,
+      "sumpah-palsu-dan-keterangan-palsu": 4,
+      "uang-palsu": 16,
+      "unknown": 2067
+    },
+    "interpretation": "Supplied audit metadata, not reviewed legal classifications."
+  },
+  "considered": 2398,
+  "included": 2208,
+  "excluded": 190,
+  "decision_counts": {
+    "included": 2208,
+    "skipped": 23,
+    "development_or_explicit_exclusion": 102,
+    "failed": 45,
+    "worker_not_finished": 20
+  },
+  "content_review_performed_by_exporter": false,
+  "splits_assigned": true,
+  "split_reset": {
+    "created_at_utc": "2026-11-10T15:37:45.270994+00:00",
+    "archive": "deprecated/data_preparation/theft_v1_before_screening_20261110.zip",
+    "packets": 2208,
+    "reason": "Return to exported candidates for rule-based screening before new allocation.",
+    "archive_sha256": "08062e3255358f35fd707fa2caa37f8cee14977b60ad0291c117ba7fee9b1a55"
+  },
+  "packet_layout": "split_folders",
+  "split_directory": "data/nl_packets/theft/v1/splits",
+  "packet_layout_updated_at_utc": "2026-11-10T16:08:24.352766+00:00",
+  "manifest_sha256_before_layout": "8c3b4e6f225aff28b6dc7ceff525fbeca9138a728f978e7536e82700b1d794e6"
+}

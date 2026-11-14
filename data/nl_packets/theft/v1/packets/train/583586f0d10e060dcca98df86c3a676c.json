@@ -1,0 +1,580 @@
+{
+  "packet_id": "583586f0d10e060dcca98df86c3a676c",
+  "case_id": "583586f0d10e060dcca98df86c3a676c",
+  "case_label": "583586f0d10e060dcca98df86c3a676c.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/583586f0d10e060dcca98df86c3a676c.xml",
+    "sha256": "0a921845604d5db387437f23d68666e56ee65c3fb6516057f7280ecf5b81bba8",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur pencurian",
+      "line": 123,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "p123"
+    },
+    {
+      "text": "menimbang bahwa pasal 365 kitab undang undang hukum pidana tidak menyebutkan apa yang dimaksud dengan pencurian maka dengan menggunakan interpretasi sistematik majelis hakim berpendapat bahwa yang dimaksud dengan pencurian dalam pasal 365 kitab undang undang hukum pidana adalah suatu tindakan terlarang seperti dimaksud dalam pasal 362 kitab undang undang hukum pidana",
+      "line": 124,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 369,
+      "id": "p124"
+    },
+    {
+      "text": "menimbang bahwa oleh karena itu untuk membuktikan unsur delik pencurian ini maka harus dibuktikan unsur unsur delik yang terdapat dalam pasal 362 kitab undang undang hukum pidana dan untuk dapat diterapkannya unsur unsur delik pasal 362 kitab undang undang hukum pidana tersebut maka hakim akan menguraikan unsur unsur delik yang terdapat dalam pasal 362 kitab undang undang hukum pidana yaitu",
+      "line": 125,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 393,
+      "id": "p125"
+    },
+    {
+      "text": "1 1 barangsiapa",
+      "line": 126,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 15,
+      "id": "p126"
+    },
+    {
+      "text": "1 2 mengambil barang sesuatu seluruh atau sebagian kepunyaan orang lain",
+      "line": 127,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 71,
+      "id": "p127"
+    },
+    {
+      "text": "1 3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 128,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 53,
+      "id": "p128"
+    },
+    {
+      "text": "bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 129,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "p129"
+    },
+    {
+      "text": "ad 1 1 unsur barangsiapa",
+      "line": 130,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 24,
+      "id": "p130"
+    },
+    {
+      "text": "menimbang bahwa unsur barangsiapa dalam tindak pidana menunjuk kepada subyek hukum dari straafbaar feit dalam hal ini manusia pribadi natuurlijke persoon selaku pendukung hak dan kewajiban dan bukan sebagai badan hukum yang didakwa melakukan tindak pidana sebagaimana yang dimaksud dalam surat dakwaan penuntut umum pada dasarnya kata barangsiapa menunjuk kepada orang yang harus bertanggung jawab atas perbuatan kejadian yang didakwakan itu atau setidak tidaknya mengenai siapa orangnya yang harus dijadikan terdakwa dalam perkara ini tegasnya menurut putusan mahkamah agung ri nomor 1398 k pid 1994 tanggal 30 juni 1995 terminologi kata barangsiapa atau hij sebagai siapa saja yang harus dijadikan terdakwa dader atau setiap orang sebagai subyek hukum pendukung hak dan kewajiban yang dapat diminta pertanggungjawaban dalam segala tindakannya",
+      "line": 131,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 844,
+      "id": "p131"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian perkataan barangsiapa secara historis kronologis manusia sebagai subyek hukum telah dengan sendirinya ada kemampuan bertanggung jawab kecuali secara tegas undang undang menentukan lain",
+      "line": 132,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 216,
+      "id": "p132"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian konsekuensi logis anasir ini maka adanya kemampuan bertanggung jawab toerekenings vaanbaarheid tidak perlu dibuktikan lagi oleh karena setiap subyek hukum melekat erat dengan kemampuan bertanggung jawab sebagaimana ditegaskan dalam memorie van toelichting mv t",
+      "line": 133,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 292,
+      "id": "p133"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi di depan persidangan keterangan terdakwa barang bukti surat perintah penyidikan surat dakwaan dan tuntutan pidana penuntut umum dan pembenaran terdakwa terhadap pemeriksaan identitasnya pada sidang pertama sebagaimana termaktub dalam berita acara sidang dalam perkara ini membenarkan bahwa yang sedang diadili di depan persidangan pengadilan negeri bangkalan adalah terdakwa yunus bin abdul mannan maka jelaslah sudah pengertian barangsiapa yang dimaksudkan dalam aspek ini adalah terdakwa yunus bin abdul mannan yang dihadapkan ke depan persidangan pengadilan negeri bangkalan maka dengan demikian sub unsur barangsiapa telah terpenuhi",
+      "line": 134,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 681,
+      "id": "p134"
+    },
+    {
+      "text": "ad 1 2 unsur mengambil barang sesuatu seluruh atau sebagian kepunyaan orang lain",
+      "line": 135,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 80,
+      "id": "p135"
+    },
+    {
+      "text": "menimbang bahwa menurut s r sianturi pengertian mengambil adalah memindahkan sesuatu dari satu tempat ke tempat yang lain sedangkan yang dimaksud dengan barang adalah benda baik itu benda berwujud maupun benda tidak berwujud yang mempunyai nilai ekonomis",
+      "line": 136,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 254,
+      "id": "p136"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi dan keterangan terdakwa di persidangan pada hari senin tanggal 7 januari 2019 sekitar pukul 20 30 wib di depan warung milik saksi ridoi yang terletak di desa petong kecamatan tanah merah kabupaten bangkalan telah terjadi perampasan sepeda motor milik saksi muhammad faisal yang dilakukan oleh terdakwa yunus bin abdul mannan",
+      "line": 137,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 374,
+      "id": "p137"
+    },
+    {
+      "text": "menimbang bahwa barang yang dirampas oleh terdakwa adalah 1 satu unit sepeda motor honda scoopy warna merah hitam tahun 2018 no pol l 5394 ce atas nama linda herlina d a pasar babaan 47 rt 05 rw 06 kelurahan krembangan utara kecamatan pabean cantian kodya surabaya",
+      "line": 138,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 264,
+      "id": "p138"
+    },
+    {
+      "text": "menimbang bahwa awalnya pada hari senin tanggal 7 januari 2019 sekira jam 17 00 wib sewaktu saksi muhammad faisal pulang dari mengantar penumpang di daerah platuk donomulyo surabaya dan lewat di daerah kapas madya surabaya saksi muhammad faisal diberhentikan oleh terdakwa yang kemudian meminta diantar ke sebuah anjungan tunai mandiri atm di daerah kenjeran surabaya",
+      "line": 139,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 367,
+      "id": "p139"
+    },
+    {
+      "text": "menimbang bahwa kemudian setelah terdakwa diantarkan oleh saksi muhammad faisal selanjutnya terdakwa menyatakan hendak memesan ojek secara offline dan meminta diantar ke kecamatan tanah merah kabupaten bangkalan dan setelah disepakati ongkosnya yaitu rp 150 000 seratus lima puluh ribu rupiah selanjutnya saksi muhammad faisal berangkat mengantarkan terdakwa ke kecamatan tanah merah kabupaten bangkalan",
+      "line": 140,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 403,
+      "id": "p140"
+    },
+    {
+      "text": "menimbang bahwa sesampainya di desa petong kecamatan tanah merah selanjutnya saksi muhammad faisal diajak berhenti di sebuah warung dengan alasan istirahat dan beli minum dan tidak berapa lama kemudian datang 2 dua orang laki laki yang kemudian menemui dan ngobrol dengan terdakwa dan tidak lama kemudian 2 dua orang laki laki tersebut pergi dan beberapa saat kemudian datang lagi 1 satu orang laki laki berbeda yang juga menemui terdakwa dan setelah itu terdakwa pergi dengan naik sepeda motor berboncengan dengan temannya tersebut sedangkan saksi muhammad faisal disuruh menunggu di warung tersebut",
+      "line": 141,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 600,
+      "id": "p141"
+    },
+    {
+      "text": "menimbang bahwa tidak lama kemudian terdakwa kembali lagi menemui saksi muhammad faisal di warung dan kemudian mengajak saksi muhammad faisal pergi menemui temannya di sebuah pertigaan jalan yang ada bangunan seperti mushola di pinggir sungai dan di tempat tersebut terdakwa ngobrol dengan temannya dengan menggunakan bahasa madura yang saksi muhammad faisal tidak tahu apa artinya dan tidak lama kemudian saksi muhammad faisal diajak terdakwa kembali lagi ke warung bertiga dengan teman terdakwa tersebut",
+      "line": 142,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 505,
+      "id": "p142"
+    },
+    {
+      "text": "menimbang bahwa sesampainya di warung tidak lama kemudian teman terdakwa tersebut langsung pergi dan setelah itu terdakwa mengatakan ingin meminjam sepeda motor milik saksi muhammad faisal dengan alasan untuk menagih hutang kepada temannya namun karena saksi muhammad faisal tidak kenal dengan terdakwa maka saksi muhammad faisal tidak bersedia menyerahkan sepeda motor tersebut",
+      "line": 143,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 378,
+      "id": "p143"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya terdakwa merampas secara paksa kunci kontak sepeda motor milik saksi muhammad faisal dengan cara menarik dan berusaha merebut kunci kontak sepeda motor yang ada di genggaman saksi muhammad faisal dengan menggunakan tangan kanannya namun saksi berusaha mempertahankan kunci kontak tersebut sehingga tangan kiri terdakwa kemudian memegangi tangan kanan saksi yang sedang mempertahankan dan menggenggam kunci kontak sambil membentak dengan menggunakan bahasa madura dan terjadilah tarik menarik antara saksi muhammad faisal dengan terdakwa",
+      "line": 144,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 564,
+      "id": "p144"
+    },
+    {
+      "text": "menimbang bahwa karena saksi muhammad faisal khawatir dengan keselamatan dirinya maka akhirnya saksi muhammad faisal melepaskan kunci kontak tersebut dan setelah kunci kontak berhasil dikuasai oleh terdakwa selanjutnya terdakwa langsung membawa sepeda motor milik saksi muhammad faisal pergi dari tempat kejadian",
+      "line": 145,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 312,
+      "id": "p145"
+    },
+    {
+      "text": "menimbang bahwa kemudian terdakwa menggadaikan sepeda motor milik saksi muhammad faisal kepada rokib senilai rp 4 000 000 empat juta rupiah",
+      "line": 146,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 139,
+      "id": "p146"
+    },
+    {
+      "text": "menimbang berdasarkan uraian di atas telah terjadi perpindahan barang berupa sepeda motor dari penguasaan saksi muhammad faisal kepada terdakwa sejak kunci kontak sepeda motor tersebut berhasil dirampas oleh terdakwa dari tangan saksi muhammad faisal dan kemudian dengan kunci yang telah didapat terdakwa tersebut terdakwa dapat membawa pergi sepeda motor milik saksi muhammad faisal yang kemudian sepeda motor tersebut terdakwa gadaikan kepada rokib dengan demikian perbuatan mengambil telah terpenuhi",
+      "line": 147,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 502,
+      "id": "p147"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi muhammad faisal harga motor yang dirampas oleh terdakwa adalah senilai rp 19 500 000 sembilan belas juta lima ratus ribu rupiah dan sudah merupakan pengetahuan umum notoir feit bahwa sepeda motor merupakan barang yang bernilai ekonomis dengan demikian majelis hakim berkeyakinan bahwa motor milik saksi muhammad faisal tersebut memenuhi kriteria barang sebagaimana yang dimaksud dalam unsur ini",
+      "line": 148,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 439,
+      "id": "p148"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi dan keterangan terdakwa serta barang bukti yang diajukan di persidangan motor yang dirampas oleh terdakwa adalah milik saksi muhammad faisal dengan demikian sub unsur seluruh atau sebagian kepunyaan orang lain telah terpenuhi",
+      "line": 149,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 275,
+      "id": "p149"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan serta uraian pertimbangan sebagaimana tersebut di atas maka sub unsurmengambil barang sesuatu seluruh atau sebagian kepunyaan orang lain telah terpenuhi",
+      "line": 150,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 216,
+      "id": "p150"
+    },
+    {
+      "text": "ad 1 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 151,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 62,
+      "id": "p151"
+    },
+    {
+      "text": "menimbang bahwa dimiliki berarti membawa sesuatu barang di bawah kekuasaannya yang nyata sebagaimana dilakukan pemiliknya atas barang tersebut sehingga barang tersebut lepas dari pemilliknya secara bertentangan dengan kemauan orang yang berhak",
+      "line": 152,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 243,
+      "id": "p152"
+    },
+    {
+      "text": "menimbang bahwa kata dengan maksud adalah merupakan terjemahan dari met het oogmerk yang berarti bahwa opzet atau kesengajaan dalam pasal ini haruslah ditafsirkan sebagai opzet als oogmerk sehingga maksud dari si pelaku itu tidaklah boleh ditafsirkan lain kecuali dengan maksud untuk menguntungkan diri sendiri atau orang lain secara melawan hukum sedangkan istilah melawan hukum dapat diartikan sebagai suatu perbuatan yang bertentangan dengan kewajiban hukum pelaku melanggar hak subyektif orang lain atau bertentangan dengan aturan aturan hukum pada umumnya",
+      "line": 153,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 560,
+      "id": "p153"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi muhammad faisal dan keterangan terdakwa di depan persidangan terdakwa memperoleh motor tersebut dengan cara merampas secara paksa kunci kontak motor tersebut dari tangan saksi dan terjadi tarik menarik antara terdakwa dan saksi muhammad faisal dikarenakan saksi muhammad faisal tidak bersedia menyerahkan motor miliknya kepada terdakwa kemudian setelah terdakwa berhasil merampas kunci kontak tersebut dari tangan saksi muhammad faisal terdakwa membawa pergi motor tersebut dan menggadaikannya kepada rokib senilai rp 4 000 000 empat juta rupiah",
+      "line": 154,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 590,
+      "id": "p154"
+    },
+    {
+      "text": "perbuatan terdakwa membawa pergi motor tersebut di bawah kekuasaannya dan kemudian menggadaikan motor tersebut merupakan perbuatan yang hanya boleh dilakukan oleh pemilik barang orang yang berhak atas barang tersebut sedangkan terdakwa bukanlah orang yang berhak atas motor tersebut dan perbuatan terdakwa bertentangan dengan kemauan orang yang berhak yaitu saksi muhammad faisal",
+      "line": 155,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 379,
+      "id": "p155"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan terdakwa di muka persidangan motor yang telah dirampas dari saksi muhammad faisal kemudian digadaikan oleh terdakwa dan uang hasil menggadaikan motor tersebut digunakan terdakwa untuk menebus sepeda motor terdakwa sendiri",
+      "line": 156,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 260,
+      "id": "p156"
+    },
+    {
+      "text": "dengan demikian menurut majelis hakim perbuatan menguntungkan diri sendiri secara melawan hukum telah terpenuhi dalam perbuatan terdakwa",
+      "line": 157,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 136,
+      "id": "p157"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi muhammad faisal dan keterangan terdakwa motor yang dirampas terdakwa merupakan milik saksi muhammad faisal dan terdakwa tidak memiliki izin dari saksi muhammad faisal untuk mengambil motor tersebut ataupun menggadaikan motor tersebut maka dengan demikian perbuatan terdakwa telah bertentangan dengan kewajiban terdakwa untuk menghormati hak milik orang lain dan juga bertentangan dengan aturan hukum dalam kitab undang undang hukum pidana yang melarang mengambil barang milik orang lain",
+      "line": 158,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 531,
+      "id": "p158"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan serta uraian pertimbangan sebagaimana tersebut di atas maka sub unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 159,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "p159"
+    },
+    {
+      "text": "menimbang bahwa oleh karena unsur delik barangsiapa mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dan dengan maksud untuk dimiliki secara melawan hukum yang ketiganya merupakan unsur delik yang membentuk kriteria pencurian telah terpenuhi maka dengan demikian unsur delik pencurian telah terpenuhi dalam perbuatan terdakwa",
+      "line": 160,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 352,
+      "id": "p160"
+    },
+    {
+      "text": "ad 2 unsur didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 161,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 300,
+      "id": "p161"
+    },
+    {
+      "text": "menimbang bahwa kitab undang undang hukum pidana tidak memberikan pengertian yang otentik tentang apa yang dimaksud dengan kekerasan hanya dalam pasal 89 kitab undang undang hukum pidana disebutkan bahwa yang disamakan dengan melakukan kekerasan itu adalah membuat orang menjadi pingsan atau tidak berdaya lagi lemah pada penjelasan pasal 89 kitab undang undang hukum pidana dijelaskan bahwa melakukan kekerasan artinya mempergunakan tenaga atau kekuatan jasmani tidak kecil secara tidak sah r soesilo 1984",
+      "line": 162,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 506,
+      "id": "p162"
+    },
+    {
+      "text": "84",
+      "line": 163,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 2,
+      "id": "p163"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi muhammad faisal saat peristiwa tersebut terdakwa mengatakan ingin meminjam sepeda motor milik saksi muhammad faisal dengan alasan untuk menagih hutang kepada temannya namun karena saksi muhammad faisal tidak kenal dengan terdakwa maka saksi muhammad faisal tidak bersedia menyerahkan sepeda motor tersebut",
+      "line": 164,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 350,
+      "id": "p164"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya terdakwa merampas secara paksa kunci kontak sepeda motor milik saksi muhammad faisal dengan cara menarik dan berusaha merebut kunci kontak sepeda motor yang ada di genggaman saksi muhammad faisal dengan menggunakan tangan kanannya namun saksi berusaha mempertahankan kunci kontak tersebut sehingga tangan kiri terdakwa kemudian memegangi tangan kanan saksi yang sedang mempertahankan dan menggenggam kunci kontak sambil membentak dengan menggunakan bahasa madura dan terjadilah tarik menarik antara saksi muhammad faisal dengan terdakwa",
+      "line": 165,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 564,
+      "id": "p165"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi muhammad faisal perbuatan terdakwa tersebut membuat saksi muhammad faisal khawatir dengan keselamatan dirinya sehingga akhirnya saksi muhammad faisal melepaskan kunci kontak tersebut dan setelah kunci kontak berhasil dikuasai oleh terdakwa selanjutnya terdakwa langsung membawa sepeda motor milik saksi muhammad faisal pergi dari tempat kejadian",
+      "line": 166,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 390,
+      "id": "p166"
+    },
+    {
+      "text": "menimbang bahwa menurut majelis hakim perbuatan terdakwa menarik secara paksa dan berusaha merebut kunci kontak sepeda motor dari tangan saksi muhammad faisal hingga terjadi tarik menarik antara saksi muhammad faisal dan terdakwa serta perbuatan terdakwa membentak saksi muhammad faisal hingga membuat saksi muhammad faisal takut dan khawatir dengan keselamatan dirinya merupakan tindakan kekerasan karena mempergunakan tenaga atau kekuatan jasmani serta kekerasan verbal yang mengakibatkan korban menjadi lemah sehingga barang milik korban dapat diambil oleh terdakwa",
+      "line": 167,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 568,
+      "id": "p167"
+    },
+    {
+      "text": "menimbang bahwa dikarenakan unsur ini bersifat alternatif maka majelis hakim berkeyakinan bahwa sub unsur yang terpenuhi dalam perkara ini adalah didahului dengan kekerasan terhadap orang dengan maksud untuk mempermudah pencurian",
+      "line": 168,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 229,
+      "id": "p168"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan serta uraian pertimbangan sebagaimana tersebut di atas maka unsur didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri telah terpenuhi",
+      "line": 169,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 435,
+      "id": "p169"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut di atas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 119,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "c119"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan yang berbentuk alternatif sehingga majelis hakim dengan memperhatikan fakta fakta hukum tersebut di atas memilih langsung dakwaan alternatif ke satu sebagaimana diatur dalam pasal 365 ayat 1 kitab undang undang hukum pidana yang unsur unsurnya adalah sebagai berikut",
+      "line": 120,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 339,
+      "id": "c120"
+    },
+    {
+      "text": "1 unsur pencurian",
+      "line": 121,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "c121"
+    },
+    {
+      "text": "2 unsur didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan ataumempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 122,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 296,
+      "id": "c122"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat (1) KUHP"
+      ],
+      "charge": "dakwaan alternatif ke satu",
+      "source_span": {
+        "start_line": 120,
+        "start_column": 0,
+        "end_line": 169,
+        "end_column": 435
+      },
+      "passage_ids": [
+        "p123",
+        "p124",
+        "p125",
+        "p126",
+        "p127",
+        "p128",
+        "p129",
+        "p130",
+        "p131",
+        "p132",
+        "p133",
+        "p134",
+        "p135",
+        "p136",
+        "p137",
+        "p138",
+        "p139",
+        "p140",
+        "p141",
+        "p142",
+        "p143",
+        "p144",
+        "p145",
+        "p146",
+        "p147",
+        "p148",
+        "p149",
+        "p150",
+        "p151",
+        "p152",
+        "p153",
+        "p154",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169"
+      ],
+      "context_ids": [
+        "c120",
+        "c121",
+        "c122"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur pencurian",
+          "source_span": {
+            "start_line": 123,
+            "start_column": 0,
+            "end_line": 160,
+            "end_column": 352
+          },
+          "passage_ids": [
+            "p123",
+            "p124",
+            "p125",
+            "p126",
+            "p127",
+            "p128",
+            "p129",
+            "p130",
+            "p131",
+            "p132",
+            "p133",
+            "p134",
+            "p135",
+            "p136",
+            "p137",
+            "p138",
+            "p139",
+            "p140",
+            "p141",
+            "p142",
+            "p143",
+            "p144",
+            "p145",
+            "p146",
+            "p147",
+            "p148",
+            "p149",
+            "p150",
+            "p151",
+            "p152",
+            "p153",
+            "p154",
+            "p155",
+            "p156",
+            "p157",
+            "p158",
+            "p159",
+            "p160"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+          "source_span": {
+            "start_line": 161,
+            "start_column": 0,
+            "end_line": 169,
+            "end_column": 435
+          },
+          "passage_ids": [
+            "p161",
+            "p162",
+            "p163",
+            "p164",
+            "p165",
+            "p166",
+            "p167",
+            "p168",
+            "p169"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 119,
+    "end_line": 169,
+    "source_span": {
+      "start_line": 119,
+      "start_column": 0,
+      "end_line": 169,
+      "end_column": 435
+    },
+    "notes": [
+      "The court expressly selects dakwaan alternatif ke satu under Pasal 365 ayat (1); the alternative Pasal 378 is not examined in the legal-reasoning block.",
+      "The first element discussion includes the court's nested Pasal 362 sub-element headings and findings."
+    ]
+  }
+}

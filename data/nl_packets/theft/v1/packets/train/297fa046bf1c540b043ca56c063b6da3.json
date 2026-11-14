@@ -1,0 +1,620 @@
+{
+  "packet_id": "297fa046bf1c540b043ca56c063b6da3",
+  "case_id": "297fa046bf1c540b043ca56c063b6da3",
+  "case_label": "297fa046bf1c540b043ca56c063b6da3.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/297fa046bf1c540b043ca56c063b6da3.xml",
+    "sha256": "308a52ed9afdbc22ee8be8b3b3d8a70f0df69c0da5d44696fbfd9dfe437938b5",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 230,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p230"
+    },
+    {
+      "text": "menimbang bahwa adapun unsur barang siapa mengandung pengertian orang atau manusia sebagai subyek hukum pelaku tindak pidana yang dalam hal ini adalah terdakwa dan di muka persidangan identitasnya telah dicocokkan dengan identitas sebagaimana surat dakwaan penuntut umum ternyata adanya kecocokan antara satu dengan lainnya sehingga dalam perkara ini tidak terdapat kesalahan orang error in persona yang diajukan ke muka persidangan",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 432,
+      "id": "p231"
+    },
+    {
+      "text": "menimbang bahwa selama pemeriksaan di muka persidangan ternyata terdakwa faisol aroni bin nordin adalah orang yang mampu dengan tanggap dan tegas menjawab pertanyaan majelis sehingga majelis berkesimpulan terdakwa adalah orang yang mampu bertanggung jawab atas perbuatannya",
+      "line": 232,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 273,
+      "id": "p232"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut di atas majelis berkeyakinan unsur pertama ini telah terpenuhi",
+      "line": 233,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 112,
+      "id": "p233"
+    },
+    {
+      "text": "ad 2 mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 234,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 80,
+      "id": "p234"
+    },
+    {
+      "text": "menimbang bahwa unsur ini mengandung pengertian mengambil adalah suatu perbuatan memindahkan barang dari suatu tempat ke tempat lain sedangkan pengertian keseluruhan atau sebagian milik orang lain adalah barang barang tersebut sebagian atau seluruhnya bukan milik terdakwa melainkan milik orang lain",
+      "line": 235,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 299,
+      "id": "p235"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum yang terungkap di persidangan bahwa kejadiannya pada hari jumat tanggal 7 oktober 2016 sekira pukul 05 30 wib di atm mandiri depan carefour jalan s parman kota madiun terdakwa bersama temannya yang bernama iwan dan erik mendatangi mesin atm mandiri yang terletak di depan carefour jalan s parman kota madiun berniat untuk mengambil uang milik nasabah di atm tersebut",
+      "line": 236,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 399,
+      "id": "p236"
+    },
+    {
+      "text": "menimbang bahwa untuk maksud tersebut teman terdakwa yang bernama erik telah mempersiapkan alat alat yang digunakan untuk melakukan pencurian tersebut yaitu berupa 1 satu buah lem g warna putih 2 dua buah obeng 1 satu bendel potongan plastik mika warna putih 1 satu buah potongan gergaji 1 satu gulung double tip 1 satu buah gunting warna hitam 1 satu buah pinset 2 dua buah bolpoint 5 lima buah stiker call center pengaduan bank bri 021 40314000 3 tiga buah stiker call center pengaduan bank bni 021 40600046 5 lima buah stiker call center pengaduan bank bca 021 5026088 2 dua buah stiker call center pengaduan bank danamon 021 50260888 1 satu buah stiker call center pengaduan bank muamalat 021 50260888 5 lima buah stiker call center pengaduan bank mandiri 021 40314000 2 dua buah atm bni 1 satu buah atm danamon 1 satu buah atm bri warna merah putih 1 satu buah atm rabo bank yang di taruh di dalam jok sepeda motor honda beat",
+      "line": 237,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 930,
+      "id": "p237"
+    },
+    {
+      "text": "menimbang bahwa yang membagi tugas adalah teman terdakwa yang bernama iwan dengan peran masing masing sebagai berikut",
+      "line": 238,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 117,
+      "id": "p238"
+    },
+    {
+      "text": "1 iwan bertugas memasukkan mika yang telah diberi lem g kedalam mesin atm dan yang kedua menempelkan stiker palsu yang sudah disiapkan untuk menutupi stiker layanan gangguan call center yang asli",
+      "line": 239,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 195,
+      "id": "p239"
+    },
+    {
+      "text": "2 terdakwa bertugas menunggu didepan atau disekitar ruang atm untuk memberitahu kepada korban yang atm nya tertelan agar menghubungi nomor telepon call center yang tertera di stiker yang telah ditempel pada mesin atm tersebut",
+      "line": 240,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 225,
+      "id": "p240"
+    },
+    {
+      "text": "3 erik bertugas sebagai petugas bank yang menerima telepon dan meminta pin kepada korban yang kartu atm nya tertelan di atm tersebut yang selanjutnya mengambil paksa kartu atm tersebut dengan cara membongkar menggunakan obeng",
+      "line": 241,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 225,
+      "id": "p241"
+    },
+    {
+      "text": "menimbang bahwa sesampainya di atm mandiri depan carefour jalan s parman kota madiun terdakwa beserta erik dan iwan melakukan aksinya dengan cara iwan pertama kali memasukkan mika yang telah diberi lem g kedalam mesin atm dengan maksud agar apabila ada korban orang yang akan mengambil uang di atm tersebut kartu atm nya tersangkut atau tertelan dan yang kedua menempelkan stiker palsu yang sudah disiapkan untuk menutupi stiker layanan gangguan call center yang asli selanjutnya terdakwa menunggu didepan atau disekitar ruang atm untuk memberitahu kepada korban yang atm nya tertelan agar menghubungi nomor telepon call center yang tertera di stiker yang telah ditempel pada mesin atm tersebut dan erik bertugas sebagai petugas bank yang menerima telepon dan meminta pin kepada korban yang kartu atm nya tertelan di atm tersebut yang selanjutnya mengambil paksa kartu atm tersebut dengan cara membongkar menggunakan obeng selanjutnya kartu atm tersebut dipakai untuk mengambil uang di lokasi yang lain",
+      "line": 242,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1002,
+      "id": "p242"
+    },
+    {
+      "text": "menimbang bahwa pada sekitar pukul 05 30 wib saksi rizqi afid yang merupakan petugas monitoring mesin atm mandiri pt wiratanu melihat ada monitor yang memantau mesin atm mandiri terdapat pemberitahuan bahwa mesin atm mandiri yang berada di jalan s parman kota madiun tepatnya di depan carefour madiun telah terjadi kesalahan maintenance dibuka mesin atm nya padahal team dari pt wiratanu tidak ada dilokasi tersebut selanjutnya saksi rizqi afid menghubungi security pt wiratanu yaitu saksi yohanis maurits dan saksi suryadi surya utama untuk mengecek lokasi atm tersebut",
+      "line": 243,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 570,
+      "id": "p243"
+    },
+    {
+      "text": "menimbang bahwa saksi yohanis maurits dan saksi suryadi surya utama mendatangi lokasi dan mendapati bahwa terdakwa sedang berdiri diluar didepan mesin atm sesaat setelah mengganjal mesin atm dengan menggunakan kertas plastik mika sedangkan dua pelaku lainnya yaitu iwan dan erik yang berada di luar atm melarikan diri dengan mengendarai sepeda motor karena mengetahui bahwa perbuatannya diketahui oleh security",
+      "line": 244,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 410,
+      "id": "p244"
+    },
+    {
+      "text": "menimbang bahwa atas kejadian tersebut belum ada nasabah bank mandiri yang melaporkan kehilangan uangnya namun pihak bank mandiri mengalami kerugian berupa kerusakan mesin atm",
+      "line": 245,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 175,
+      "id": "p245"
+    },
+    {
+      "text": "menimang bahwa terdakwa melakukan pencurian di atm mandiri sudah 3 tiga kali pertama mendapat rp 800 000 00 delapan ratus ribu rupiah dari atm mandiri daerah maospati magetan terdakwa diberi rp 100 000 00 seratus ribu rupiah kedua pada tanggal 6 oktober 2016 mendapat rp 1 500 000 00 satu juta rupiah dari atm mandiri jalan diponegoro kota madiun dan ketiga pada hari jumat tanggal 7 oktober 2016 di atm mandiri jalan s parman kota madiun belum berhasil keburu ditangkap hasil pencurian tersebut sudah terdakwa pergunakan untuk keperluan sehari hari",
+      "line": 246,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 549,
+      "id": "p246"
+    },
+    {
+      "text": "menimbang bahwa terdakwa mengambil barang barang tersebut tanpa ijin dari pemiliknya",
+      "line": 247,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 84,
+      "id": "p247"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum tersebut di atas terdakwa bersama iwan dan erik berniat untuk mengambil barang berupa uang milik nasabah bank mandiri yang berada di dalam mesin atm mandiri yang terletak di jalan s parman depan carrefour kota madiun perbuatan tersebut sudah dilaksanakan dengan memasukkan mika yang telah diberi lem g kedalam mesin atm dengan maksud agar apabila ada korban orang yang akan mengambil uang di atm tersebut kartu atm nya tersangkut atau tertelan dan yang kedua menempelkan stiker palsu yang sudah disiapkan untuk menutupi stiker layanan gangguan call center yang asli selanjutnya terdakwa menunggu didepan ruang atm namun belum berhasil perbuatan terdakwa keburu tertangkap oleh petugas",
+      "line": 248,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 724,
+      "id": "p248"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut di atas maka dengan demikian unsur mengambil sesuatu barang yang keseluruhan atau sebagian milik orang lain ini secara sah dan meyakinkan telah terpenuhi",
+      "line": 249,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "p249"
+    },
+    {
+      "text": "ad 3 dengan maksud untuk dimiliki secara melawan hak",
+      "line": 250,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "p250"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap di persidangan terdakwa beserta iwan dan erik tanpa seijin pemiliknya berniat mengambil uang milik nasabah bank mandiri yang berada di dalam mesin atm mandiri yang terletak di jalan s parman depan carrefour kota madiun dan hasilnya akan dipergunakan terdakwa untuk memenuhi kebutuhan sehari hari namun belum berhasil perbuatan terdakwa keburu tertangkap oleh petugas",
+      "line": 251,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 421,
+      "id": "p251"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut di atas majelis berpendapat unsur dengan maksud untuk dimiliki secara melawan hak ini secara sah dan meyakinkan telah terpenuhi",
+      "line": 252,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 177,
+      "id": "p252"
+    },
+    {
+      "text": "ad 4 unsur dilakukan oleh 2 dua orang atau lebih secara bersekutu",
+      "line": 253,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "p253"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana fakta hukum yang terungkap di persidangan terdakwa melakukan aksinya bersama erik dan iwan dengan pembagian tugas sebagai berikut",
+      "line": 254,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 157,
+      "id": "p254"
+    },
+    {
+      "text": "1 iwan bertugas memasukkan mika yang telah diberi lem g kedalam mesin atm dan yang kedua menempelkan stiker palsu yang sudah disiapkan untuk menutupi stiker layanan gangguan call center yang asli",
+      "line": 255,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 195,
+      "id": "p255"
+    },
+    {
+      "text": "2 terdakwa bertugas menunggu didepan atau disekitar ruang atm untuk memberitahu kepada korban yang atm nya tertelan agar menghubungi nomor telepon call center yang tertera di stiker yang telah ditempel pada mesin atm tersebut",
+      "line": 256,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 225,
+      "id": "p256"
+    },
+    {
+      "text": "3 erik bertugas sebagai petugas bank yang menerima telepon dan meminta pin kepada korban yang kartu atm nya tertelan di atm tersebut yang selanjutnya mengambil paksa kartu atm tersebut dengan cara membongkar menggunakan obeng",
+      "line": 257,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 225,
+      "id": "p257"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur dilakukan oleh 2 dua orang atau lebih secara bersekutu telah terpenuhi",
+      "line": 258,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 108,
+      "id": "p258"
+    },
+    {
+      "text": "ad 5 unsur untuk masuk ketempat kejahatan atau untuk dapat mencapai barang untuk diambilnya dengan jalan membongkar memecah atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 259,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 217,
+      "id": "p259"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana fakta hukum tersebut diatas para terdakwa mengambil barang dilakukan dengan cara memasukkan mika yang telah diberi lem g kedalam mesin atm dengan maksud agar apabila ada korban orang yang akan mengambil uang di atm tersebut kartu atm nya tersangkut atau tertelan dan yang kedua menempelkan stiker palsu yang sudah disiapkan untuk menutupi stiker layanan gangguan call center yang asli selanjutnya terdakwa menunggu didepan atau disekitar ruang atm untuk memberitahu kepada korban yang atm nya tertelan agar menghubungi nomor telepon call center yang tertera di stiker yang telah ditempel pada mesin atm tersebut dan erik bertugas sebagai petugas bank yang menerima telepon dan meminta pin kepada korban yang kartu atm nya tertelan di atm tersebut yang selanjutnya mengambil paksa kartu atm tersebut dengan cara membongkar menggunakan obeng selanjutnya kartu atm tersebut dipakai untuk mengambil uang di lokasi yang lain",
+      "line": 260,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 947,
+      "id": "p260"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur untuk masuk ketempat kejahatan atau untuk dapat mencapai barang untuk diambilnya dengan jalan membongkar telah terpenuhi",
+      "line": 261,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 158,
+      "id": "p261"
+    },
+    {
+      "text": "ad 6 unsur perbuatan itu tidak sampai selesai oleh karena terhalang oleh sebab sebab yang timbul kemudian tidak atas kemauan pelaku sendiri",
+      "line": 262,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 139,
+      "id": "p262"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pendapat r soesilo dalam bukunya kitab undang undang hukum pidana kuhp halaman 69 penerbit politeia bogor cetak ulang tahun 1993 menyebutkan supaya percobaan pada kejahatan dapat dihukum harus memenuhi syarat syarat sebagai berikut",
+      "line": 263,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 259,
+      "id": "p263"
+    },
+    {
+      "text": "niat sudah ada untuk berbuat kejahatan",
+      "line": 264,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 38,
+      "id": "p264"
+    },
+    {
+      "text": "orang sudah memulai berbuat kejahatan tersebut",
+      "line": 265,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 46,
+      "id": "p265"
+    },
+    {
+      "text": "perbuatan kejahatan itu tidak sampai selesai oleh karena terhalang oleh sebab sebab yang timbul kemudian tidak terletak dalam kemauan pelaku itu sendiri",
+      "line": 266,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 152,
+      "id": "p266"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan bahwa terdakwa berniat mengambil uang nasabah bank mandiri yang berada mesin atm mandiri di jalan s parman depan carrefour madiun terdakwa beserta erik dan iwan melakukan aksinya dengan cara iwan pertama kali memasukkan mika yang telah diberi lem g kedalam mesin atm dengan maksud agar apabila ada korban orang yang akan mengambil uang di atm tersebut kartu atm nya tersangkut atau tertelan dan yang kedua menempelkan stiker palsu yang sudah disiapkan untuk menutupi stiker layanan gangguan call center yang asli selanjutnya terdakwa menunggu didepan atau disekitar ruang atm untuk memberitahu kepada korban yang atm nya tertelan agar menghubungi nomor telepon call center yang tertera di stiker yang telah ditempel pada mesin atm tersebut",
+      "line": 267,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 803,
+      "id": "p267"
+    },
+    {
+      "text": "menimbang bahwa pada saat terdakwa sedang menunggu di depan mesin atm terdakwa telah ditangkap oleh security pt wiratanu yaitu saksi yohanis maurits dan saksi suryadi surya utama sebelum mendapatkan hasil",
+      "line": 268,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 204,
+      "id": "p268"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan hal tersebut maka unsur perbuatan itu tidak sampai selesai oleh karena terhalang oleh sebab sebab yang timbul kemudian tidak atas kemauan pelaku sendiri telah terpenuhi",
+      "line": 269,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 196,
+      "id": "p269"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c219"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal 363 ayat 1 ke 4 dan ke 5 kitab undang undang hukum pidana kuhp jo pasal 53 ayat 1 kitab undang undang hukum pidana yang unsur unsurnya adalah sebagai berikut",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 269,
+      "id": "c220"
+    },
+    {
+      "text": "barang siapa",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 12,
+      "id": "c221"
+    },
+    {
+      "text": "1",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1,
+      "id": "c222"
+    },
+    {
+      "text": "mengambil sesuatu barang yang seluruhnya atau sebagian 2 kepunyaaan orang lain",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 78,
+      "id": "c223"
+    },
+    {
+      "text": "dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 224,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 49,
+      "id": "c224"
+    },
+    {
+      "text": "3",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1,
+      "id": "c225"
+    },
+    {
+      "text": "dilakukan oleh 2 dua orang atau lebih secara bersekutu",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "c226"
+    },
+    {
+      "text": "4 5 untuk masuk ketempat kejahatan atau untuk dapat mencapai barang untuk diambilnya dengan jalan membongkar memecah atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 210,
+      "id": "c227"
+    },
+    {
+      "text": "6 perbuatan itu tidak sampai selesai oleh karena terhalang oleh sebab sebab yang timbul kemudian tidak atas kemauan pelaku sendiri",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "c228"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 229,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c229"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-4 dan ke-5 KUHP jo. Pasal 53 ayat (1) KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 220,
+        "start_column": 0,
+        "end_line": 269,
+        "end_column": 196
+      },
+      "passage_ids": [
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238",
+        "p239",
+        "p240",
+        "p241",
+        "p242",
+        "p243",
+        "p244",
+        "p245",
+        "p246",
+        "p247",
+        "p248",
+        "p249",
+        "p250",
+        "p251",
+        "p252",
+        "p253",
+        "p254",
+        "p255",
+        "p256",
+        "p257",
+        "p258",
+        "p259",
+        "p260",
+        "p261",
+        "p262",
+        "p263",
+        "p264",
+        "p265",
+        "p266",
+        "p267",
+        "p268",
+        "p269"
+      ],
+      "context_ids": [
+        "c220",
+        "c221",
+        "c222",
+        "c223",
+        "c224",
+        "c225",
+        "c226",
+        "c227",
+        "c228",
+        "c229"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barang siapa",
+          "source_span": {
+            "start_line": 230,
+            "start_column": 0,
+            "end_line": 233,
+            "end_column": 112
+          },
+          "passage_ids": [
+            "p230",
+            "p231",
+            "p232",
+            "p233"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 234,
+            "start_column": 0,
+            "end_line": 249,
+            "end_column": 203
+          },
+          "passage_ids": [
+            "p234",
+            "p235",
+            "p236",
+            "p237",
+            "p238",
+            "p239",
+            "p240",
+            "p241",
+            "p242",
+            "p243",
+            "p244",
+            "p245",
+            "p246",
+            "p247",
+            "p248",
+            "p249"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 dengan maksud untuk dimiliki secara melawan hak",
+          "source_span": {
+            "start_line": 250,
+            "start_column": 0,
+            "end_line": 252,
+            "end_column": 177
+          },
+          "passage_ids": [
+            "p250",
+            "p251",
+            "p252"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur dilakukan oleh 2 dua orang atau lebih secara bersekutu",
+          "source_span": {
+            "start_line": 253,
+            "start_column": 0,
+            "end_line": 258,
+            "end_column": 108
+          },
+          "passage_ids": [
+            "p253",
+            "p254",
+            "p255",
+            "p256",
+            "p257",
+            "p258"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur untuk masuk ketempat kejahatan atau untuk dapat mencapai barang untuk diambilnya dengan jalan membongkar memecah atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 259,
+            "start_column": 0,
+            "end_line": 261,
+            "end_column": 158
+          },
+          "passage_ids": [
+            "p259",
+            "p260",
+            "p261"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6 unsur perbuatan itu tidak sampai selesai oleh karena terhalang oleh sebab sebab yang timbul kemudian tidak atas kemauan pelaku sendiri",
+          "source_span": {
+            "start_line": 262,
+            "start_column": 0,
+            "end_line": 269,
+            "end_column": 196
+          },
+          "passage_ids": [
+            "p262",
+            "p263",
+            "p264",
+            "p265",
+            "p266",
+            "p267",
+            "p268",
+            "p269"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 219,
+    "end_line": 269,
+    "source_span": {
+      "start_line": 219,
+      "start_column": 0,
+      "end_line": 269,
+      "end_column": 196
+    },
+    "notes": [
+      "Line 246 spells the transition verb as 'menimang'; the selected source text is retained unchanged."
+    ]
+  }
+}

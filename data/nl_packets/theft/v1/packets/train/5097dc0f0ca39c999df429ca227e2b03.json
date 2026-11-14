@@ -1,0 +1,672 @@
+{
+  "packet_id": "5097dc0f0ca39c999df429ca227e2b03",
+  "case_id": "5097dc0f0ca39c999df429ca227e2b03",
+  "case_label": "5097dc0f0ca39c999df429ca227e2b03.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/5097dc0f0ca39c999df429ca227e2b03.xml",
+    "sha256": "9491870bd2d616a98bf60d8be058e9eb1c476e152033f6b3acbd53ac02c6092f",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "1 unsur barangsiapa",
+      "line": 218,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "p218"
+    },
+    {
+      "text": "menimbang bahwa berpedoman pada teori hukum yang dimaksud dengan barang siapa menunjuk kepada subyek hukum baik orang maupun badan hukum sebagai penyandang hak dan kewajiban yang padanya dapat dikenai pertanggungjawaban hukum atas perbuatannya",
+      "line": 219,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 243,
+      "id": "p219"
+    },
+    {
+      "text": "menimbang bahwa dalam perkara ini penuntut umum telah mengajukan terdakwa bambang agus irawan als sugeng agus kastono yang dalam hal ini majelis hakim berpendapat bahwa terdakwa termasuk kriteria orang perorangan",
+      "line": 220,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 212,
+      "id": "p220"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan keterangan terdakwa sendiri dalam pemeriksaan identitas terdakwa tidak terdapat kekeliruan tentang orang yang diajukan error in persona dipersidangan dengan kata lain terdakwa bambang agus irawan als sugeng agus kastono yang diajukan kepersidangan adalah benar",
+      "line": 221,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 315,
+      "id": "p221"
+    },
+    {
+      "text": "menimbang bahwa dipersidangan juga terungkap fakta bahwa terdakwa adalah sehat dan cakap menurut hukum hal demikian dibuktikan bahwa terdakwa mampu menjawab setiap pertanyaan dipersidangan secara lancar demikian pula terhadap diri terdakwa tiada melekat alasan alasan pemaaf maupun alasan pembenar yang dapat menghapuskan sifat perbuatan pidana",
+      "line": 222,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 344,
+      "id": "p222"
+    },
+    {
+      "text": "menimbang bahwa namun demikian untuk menentukan apakah bambang agus irawan als sugeng agus kastono dapat dikatakan sebagi orang yang melakukan tindak pidana atau sebagai pelaku tindak pidana ini tentunya akan dibuktikan apakah ada perbuatan yang dilakukan terdakwa tersebut hal ini tentunya yang menyangkut apakah ada unsur unsur essensi dari dakwaan ini yang telah dilanggar oleh terdakwa",
+      "line": 223,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 389,
+      "id": "p223"
+    },
+    {
+      "text": "menimbang bahwa unsur yang paling essensi dalam pasal ini adalah unsur dengan maksud untuk menguntungkan dirinya sendiri atau orang lain secara melawan hukum dengan mempergunakan sebuah nama palsu atau sifat palsu dengan mempergunakan tipu muslihat ataupun dengan mempergunakan kata kata bohong menggerakkan seseorang untuk menyerahkan sesuatu benda untuk mengadakan perjanjian hutang ataupun untuk meniadakan piutang",
+      "line": 224,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 417,
+      "id": "p224"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim akan terlebih dahulu mempertimbangkan unsur essensi tersebut dan jika unsur essensi tersebut telah terpenuhi maka dengan sendirinya unsur barang siapa terpenuhi pula berdasarkan pertimbangan tersebut diatas",
+      "line": 225,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 252,
+      "id": "p225"
+    },
+    {
+      "text": "menimbang bahwa oleh karenanya unsur ke 1 satu ini telah terpenuhi",
+      "line": 226,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 66,
+      "id": "p226"
+    },
+    {
+      "text": "2 unsur dengan memakai nama palsu atau keadaan palsu baik dengan akal atau dan tipu muslihat maupun dengan karangan perkataan perkataan bohong membujuk orang supaya memberikan sesuatu barang membuat utang atau menghapuskan piutang",
+      "line": 227,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 230,
+      "id": "p227"
+    },
+    {
+      "text": "menimbang bahwa unsur ini bersifat alternatif dalam artian jika salah satu alternatif perbuatan pidananya terbukti maka terbukti juga unsur tersebut",
+      "line": 228,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 148,
+      "id": "p228"
+    },
+    {
+      "text": "menimbang bahwa menurut profesor van bemmelen van hattum kata met het oogmerk atau dengan maksud harus diartikan orang lain secara melawan hukum yang tidak perlu telah tercapai pada waktu pelaku selesai melakukan tindak pidananya yaitu dengan",
+      "line": 229,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 242,
+      "id": "p229"
+    },
+    {
+      "text": "diserahkan suatu benda",
+      "line": 230,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p230"
+    },
+    {
+      "text": "diadakannya suatu perikatan hutang atau ditiadakannya piutang oleh orang yang digerakan oleh pelaku untuk perbuatan demikian",
+      "line": 231,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 124,
+      "id": "p231"
+    },
+    {
+      "text": "menimbang bahwa sedangkan yang di maksud menguntungkan atau bevoordelen menurut profesor van bemmelen van hattum adalah setiap perbaikan yang dicapai orang atau yang secara pantas dapat diharapkan akan dicapai orang atau perbaikan tersebut hampir selalu bersifat hukum ke harta kekayaan akan tetapi menurut van bemmelen van hattum hal tersebut tidak selalu harus demikian beliau sependapat dengan noyon langen meijer bahwa keuntungan tersebut merupakan keuntungan yang sifatnya terbatas di bidang kehidupan ekonomi",
+      "line": 232,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 514,
+      "id": "p232"
+    },
+    {
+      "text": "menimbang bahwa menurut majelis hakim dapat dikatakan dengan maksud menguntungkan diri sendiri atau orang lain adalah bahwa perbuatan yang dilakukan secara sadar akan menimbulkan akibat berupa keuntungan bagi dirinya ataupun orang lain baik secara materi dan atau immateri",
+      "line": 233,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 272,
+      "id": "p233"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan menguntungkan diri sendiri dengan melawan hak adalah menguntungkan diri sendiri dengan tidak berhak",
+      "line": 234,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 136,
+      "id": "p234"
+    },
+    {
+      "text": "menimbang bahwa unsur kesalahan disini berbentuk dolus yang dirumuskan dengan istilah dengan maksud yang juga tersimpulkan dari tindakannya berupa menggerakkan penggunaan istilah dengan maksud yang ditempatkan di awal perumusannya berfungsi rangkap yaitu baik sebagai pengganti dari kesengajaan maupun sebagai pernyataan tujuan",
+      "line": 235,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 327,
+      "id": "p235"
+    },
+    {
+      "text": "sebagai unsur sengaja maka si pelaku menyadari menghendaki suatu keuntungan untuk diri sendiri orang lain bahkan dia juga menyadari ketidakberhakannya atas suatu keuntungan tersebut dikutip dari buku tindak pidana di kuhp berikut uraiannya oleh s r sianturi sh hal",
+      "line": 236,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 264,
+      "id": "p236"
+    },
+    {
+      "text": "632",
+      "line": 237,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 3,
+      "id": "p237"
+    },
+    {
+      "text": "menurut profesor profesor van bemmelen van hattum yang dimaksud dengan melawan hukum atau wederrechtelijk itu ialah bertentangan dengan kepatutan didalam pergaulan b e r masyarakat berkata l a h profesor profesor van bemmelen van hattum antara lain",
+      "line": 238,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 248,
+      "id": "p238"
+    },
+    {
+      "text": "dengan demikian maka suatu keuntungan itu dapat disebut bertentangan dengan kepatutan didalam pergaulan bermasyarakat jika pada keuntungan tersebut masih terdapat cacat tentang bagaimana caranya keuntungan itu dapat diperoleh juga hingga saat orang menikmatinya atau jika keuntungan itu sendiri sifatnya bertentangan dengan kepatutan didalam pergaulan bermasyarakat tanpa orang perlu memperhatikan tentang bagaimana caranya keuntungan itu dapat diperoleh delik delik khusus kejahatan kejahatan terhadap harta kekayaan oleh drs p a f lamintang sh hal",
+      "line": 239,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 549,
+      "id": "p239"
+    },
+    {
+      "text": "145",
+      "line": 240,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 3,
+      "id": "p240"
+    },
+    {
+      "text": "menimbang bahwa memakai nama palsu misalnya mengaku suatu nama yang dikenal baik oleh orang yang ditipu martabat palsu misalnya mengaku sebagai kyai dengan tipu muslihat misalnya mengaku akan membelikan barang yang sangat murah kepada orang yang ditipu",
+      "line": 241,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 252,
+      "id": "p241"
+    },
+    {
+      "text": "rangkaian kebohongan artinya banyak pokoknya kebohongan itu maksudnya sebagai upaya penipuan misalnya cerita bahwa dia kenal baik dengan seseorang sedangkan orang yang ditipu mempunyai urusan dengan orang itu meminta uang untuk diserahkan kepada seseorang yang menentukan penerimaan pegawai pernah seorang bekas pegawai kejaksaan agung menipu seorang calon siswa pendidikan pembentukan jaksa dengan mengatakan perlu dibelikan kain wol untuk stelan jas baharudin lopa yang pada waktu itu menjabat kepala pusat pendidikan dan pelatihan kejaksaan uang itu dia pakai sendiri dia tidak kenal dengan baharuddin lopa orang itu pernah juga meminta bantuan uang kepada penulis untuk ongkos pulang ke jawa karena orang tuanya meninggal yang sebenarnya sudah lama meninggal ini semua merupakan rangkaian kebohongan andi hamzah delik delik tertentu speciale delicten di dalam kuhp jakarta sinar grafika 2009 hal 111",
+      "line": 242,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 903,
+      "id": "p242"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan tipu muslihat adalah suatu tipu yang demikian liciknya sehingga seseorang yang berpikiran normal dapat tertipu sedangkan yang dimaksud dengan rangkaian kebohongan adalah serangkaian karangan perkataan bohong yang tersusun sedemikian rupa sehingga kebohongan yang satu dapat ditutupi dengan kebohongan yang lain sehingga keseluruhannya merupakan cerita sesuatu yang seakan akan benar",
+      "line": 243,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 419,
+      "id": "p243"
+    },
+    {
+      "text": "menimbang bahwa menurut hoge raad tanggal 21 pebruari itu telah dilepaskan tidak tergantung pada masalah untuk berapa lama si pelaku ingin menguasai benda tersebut dan tidak tergantung pula pada masalah apa yang akan diperbuat oleh si pelaku dengan benda itu",
+      "line": 244,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 258,
+      "id": "p244"
+    },
+    {
+      "text": "didalam pengertian pasal ini menyerahkan adalah tidak sama dengan memperlihatkan",
+      "line": 245,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 80,
+      "id": "p245"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian menurut majelis hakim yang harus dibuktikan dari unsur ini adalah apakah benar terdakwa dengan maksud untuk menguntungkan dirinya sendiri atau orang lain secara melawan hukum dengan mempergunakan sebuah nama palsu atau sifat palsu dengan mempergunakan tipu muslihat ataupun dengan mempergunakan kata kata bohong menggerakkan seseorang untuk menyerahkan sesuatu benda untuk mengadakan perjanjian hutang ataupun untuk meniadakan piutang",
+      "line": 246,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 466,
+      "id": "p246"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta di persidangan ternyata bahwa",
+      "line": 247,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 69,
+      "id": "p247"
+    },
+    {
+      "text": "bahwa terdakwa bambang agus irawan als sugeng agus kastono pada sekitar tanggal 24 oktober 2015 sekitar pukul 19 30 wib di hotel pelangi ji merdeka malang bertempat di hotel pelangi ji merdeka kota malang telah dengan maksud untuk menguntungkan diri sendiri atau orang lain secara melawan hukum dengan memakai nama palsu atau martabat palsu dengan tipu muslihat atau rangkaian kebohongan menggerakkan orang iain orang iain untuk menyerahkan barang sesuatu kepadanya atau supaya memberi hutang maupun menghapuskan piutang perbuatan terdakwa dilakukan dengan cara sebagai berikut",
+      "line": 248,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 577,
+      "id": "p248"
+    },
+    {
+      "text": "bahwa pada waktu dan tempat tersebut diatas saksi romy widianto mempunyai proyek di kalimantan balikpapan yang mana saat itu saksi romy widianto kekurangan uang selanjutnya saksi romy widianto bercerita pada kakak saksi romy widianto yang bemama erie triawan untuk mencarikan investor kemudian oleh kakak saksi romy widianto dikenalkan pada sdr wasmana kaunang yang mempunyai calon investor",
+      "line": 249,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 390,
+      "id": "p249"
+    },
+    {
+      "text": "bahwa selanjutnya saksi romy widianto menemui sdr wasmana kaunang untuk menanyakan apakah mempunyai calon investor kemudian dijawab ada serta rumahnya di malang selanjutnya saksi romy widianto minta tolong pada sdr wasmana kanan g untuksaksi romy widianto disuruh membawa uang tunai oleh sdr wasmana kaunang untuk menunjukkan pada calon investor agar percaya jika proyek saksi romy widianto benar benar ada sehingga saksi romy widianto membawa uang rp 300 000 000 berangkat ke malang",
+      "line": 250,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 483,
+      "id": "p250"
+    },
+    {
+      "text": "bahwa sesampainya di malang selanjutnya saksi memesan kamar hotel di hotel pelangi ji merdeka kota malang selang beberapa waktu di hotel pelangi sdr wasmana kaunang dan temannya yaitu terdakwa datang ke hotel yang mana terdakwa mengatakan bahwa dia adalah suruhan calon investor selanjutnya saksi romy widianto berunding di kamar hotel dan kemudian saksi romy widianto menunjukkan proposal proyek serta perjanjian perjanjian investasi tersebut serta saksi romy widianto menunjukkan uang tunai pada terdakwa",
+      "line": 251,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 506,
+      "id": "p251"
+    },
+    {
+      "text": "bahwa selanjutnya saksi diajak oleh terdakwa menemui calon investor yang mana saksi romy widianto tidak boleh membawa teman seorang pun kemudian saksi romy widianto dan terdakwa menyewa mikrolet untuk menemui calon investor selanjutnya saksi romy widianto berhenti di suatu tempat dan menuju sebuah warung selanjutnya saksi romy widianto disuruh duduk oleh terdakwa dan memesan minuman sedangkan terdakwa menelepon calon investor",
+      "line": 252,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 429,
+      "id": "p252"
+    },
+    {
+      "text": "bahwa beberapa saat kemudian terdakwa menemui saksi romy widianto dan mengambil tas berisi uang dan buku proyek proposal dengan mengatakan pada saksi romy widianto bahwa uang tersebut akan terdakwa bawa untuk ditunjukkan pada calon investor saat itu saksi romy widianto menuruti saja perkataan terdakwa setelah ditunggu tunggu terdakwa tidak kembali dan saksi romy widianto menelepon terdakwa terdakwa kemudian mengatakan calon investor mau bertemu di hotel saja selanjutnya saksi kembali ke hotel namun terdakwa tidak juga kembali kemudian saksi romy widianto melaporkan hal tersebut pada pihak kepolisian",
+      "line": 253,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 606,
+      "id": "p253"
+    },
+    {
+      "text": "bahwa akibat perbuatan terdakwa kerugian yang dialami saksi korban romy widianto adalah sebesar rp 300 000 000 tiga ratus juta rupiah",
+      "line": 254,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 133,
+      "id": "p254"
+    },
+    {
+      "text": "menimbang bahwa dari rangkaian pertimbangan di atas majelis hakim berpendapat dan berkeyakinan bahwasannya benar terdakwa telahdengan karangan perkataan perkataan bohong membujuk orang supaya memberikan sesuatu barang ketika terdakwa menemui saksi romy widianto dan mengambil tas berisi uang dan buku proyek proposal dengan mengatakan pada saksi romy widianto bahwa uang tersebut akan terdakwa bawa untuk ditunjukkan pada calon investor saat itu saksi romy widianto menuruti saja perkataan terdakwa namun setelah ditunggu tunggu terdakwa tidak kembali dan saksi romy widianto menelepon terdakwa terdakwa kemudian mengatakan calon investor mau bertemu di hotel saja selanjutnya saksi kembali ke hotel namun terdakwa tidak juga kembali sehingga dengan demikian majelis hakim meyakini bahwa unsur ini telah terpenuhi dan terbukti",
+      "line": 255,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 826,
+      "id": "p255"
+    },
+    {
+      "text": "3 unsur dengan maksud hendak menguntungkan diri sendiri atau orang lain dengan melawan hak",
+      "line": 256,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 90,
+      "id": "p256"
+    },
+    {
+      "text": "menimbang bahwa unsur ini menghendaki bahwasannya perbuatan yang terdakwa lakukan semata mata adalah untuk mendatangkan keuntungan baik bagi dirinya sendiri maupun orang lain perbuatan mana dalam hal ini tentunya secara melawan hak",
+      "line": 257,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 231,
+      "id": "p257"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta yang telah terurai dalam pertimbangan diatas telah ternyata bahwasannya perbuatan terdakwa semata mata telah dilakukan dengan maksud mendatangkan sejumlah keuntungan materi bagi dirinya sendiri melalui cara cara seperti",
+      "line": 258,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 252,
+      "id": "p258"
+    },
+    {
+      "text": "bahwa beberapa saat kemudian terdakwa menemui saksi romy widianto dan mengambil tas berisi uang dan buku proyek proposal dengan mengatakan pada saksi romy widianto bahwa uang tersebut akan terdakwa bawa untuk ditunjukkan pada calon investor saat itu saksi romy widianto menuruti saja perkataan terdakwa setelah ditunggu tunggu terdakwa tidak kembali dan saksi romy widianto menelepon terdakwa terdakwa kemudian mengatakan calon investor mau bertemu di hotel saja selanjutnya saksi kembali ke hotel namun terdakwa tidak juga kembali kemudian saksi romy widianto melaporkan hal tersebut pada pihak kepolisian",
+      "line": 259,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 606,
+      "id": "p259"
+    },
+    {
+      "text": "bahwa akibat perbuatan terdakwa kerugian yang dialami saksi korban romy widianto adalah sebesar rp 300 000 000 tiga ratus juta rupiah sehingga akibat perbuatan terdakwa maka saksi korban romy ratus juta rupiah yang juga berarti memberikan keuntungan materi bagi terdakwa dalam jumlah yang sama",
+      "line": 260,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 293,
+      "id": "p260"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur ini telah terbukti terpenuhi",
+      "line": 261,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 71,
+      "id": "p261"
+    },
+    {
+      "text": "menimbang bahwa oleh karena unsur unsur hukum dalam dakwaan alternatif pertama jaksa penuntut umum semua telah terpenuhi dan majelis hakim memperoleh keyakinan bahwa terdakwa adalah orang yang melakukan tindak pidana sebagaimana dakwaan alternatif pertama penuntut umum tersebut maka dengan demikian dakwaan alternatif kedua dari penuntut umum telah terbukti",
+      "line": 262,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 358,
+      "id": "p262"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa terdakwa dipersidangan oleh penuntut umum didakwa secara alternatif yaitu pertama melakukan tindak pidana sebagaimana diatur dalam pasal 378 kuhp atau kedua sebagaimana diatur dalam pasal 372 kuhp",
+      "line": 203,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 212,
+      "id": "c203"
+    },
+    {
+      "text": "menimbang bahwa untuk memeriksa meneliti dan mempertimbangkan dakwaan yang bersifat alternatif terdapat 3 tiga macam teknik yaitu",
+      "line": 204,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 129,
+      "id": "c204"
+    },
+    {
+      "text": "1 memeriksa meneliti dan mempertimbangkan semua dakwaan lalu dipilih atau diambil satu dakwaan mana yang terbukti secara sah dan meyakinkan serta paling sesuai dengan fakta fakta hukum yang didapat dari hasil pemeriksaan perkara di persidangan",
+      "line": 205,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 243,
+      "id": "c205"
+    },
+    {
+      "text": "2 memeriksa meneliti dan mempertimbangkan dakwaan alternatif kesatu pertama terlebih dahulu jika dakwaan alternatif kesatu pertama yang terbukti secara sah dan meyakinkan serta paling sesuai dengan fakta fakta hukum yang didapat dari hasil pemeriksaan perkara di persidangan maka dipilih atau diambil dakwaan alternatif kesatu pertama jika tidak terbukti maka dakwaan alternatif kedua atau seterusnya yang dipertimbangkan seperti halnya pada teknik jika dakwaan bersifat berlapis subsidaritas",
+      "line": 206,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 492,
+      "id": "c206"
+    },
+    {
+      "text": "3 majelis hakim langsung memilih dan mengambil salah satu dakwaan dari dakwaan alternatif yang ada secara langsung tetapi tetap dengan berpegangan pada ketentuan terhadap satu dakwaan alternatif yang memang terbukti secara sah dan meyakinkan serta paling sesuai dengan fakta hukum yang didapat dari hasil pemeriksaan perkara di persidangan",
+      "line": 207,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 339,
+      "id": "c207"
+    },
+    {
+      "text": "menimbang bahwa majelis hakim akan menggunakan teknik yang ke 3 yaitu majelis hakim akan langsung memilih dan mengambil salah satu dakwaan dari dakwaan alternatif yang ada secara langsung tetapi tetap dengan berpegangan pada ketentuan terhadap satu dakwaan alternatif yang memang terbukti secara sah dan meyakinkan serta paling sesuai dengan fakta fakta hukum yang didapat dari hasil pemeriksaan perkara di persidangan",
+      "line": 208,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 418,
+      "id": "c208"
+    },
+    {
+      "text": "menimbang bahwa majelis hakim seperti telah dikemukakan sebelumnya akan langsung memilih dan mengambil salah satu dakwaan dari dakwaan alternatif yang ada yang menurut majelis hakim paling sesuai dengan fakta fakta hukum yang didapat dari hasil pemeriksaan perkara di persidangan yaitu",
+      "line": 209,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 285,
+      "id": "c209"
+    },
+    {
+      "text": "menimbang bahwa majelis hakim selanjutnya akan memeriksa meneliti dan mempertimbangkan dakwaan alternatif pertama pasal 378 kuhp",
+      "line": 210,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 128,
+      "id": "c210"
+    },
+    {
+      "text": "menimbang bahwa dalam pasal 378 kuhp merumuskan",
+      "line": 211,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 47,
+      "id": "c211"
+    },
+    {
+      "text": "barang siapa dengan maksud untuk menguntungkan diri sendiri atau orang lain secara melawan hukum dengan memakai nama palsu atau martabat palsu dengan tipu muslihat ataupun rangkaian kebohongan menggerakkan orang lain untuk menyerahkan barang sesuatu kepadanya atau supaya memberi hutang maupun menghapuskan piutang diancam karena penipuan dengan pidana penjara paling lama empat tahun",
+      "line": 212,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 384,
+      "id": "c212"
+    },
+    {
+      "text": "menimbang bahwa untuk dapat dipidana atas dasar melanggar pasal 378 kuhp yang harus dipenuhi unsur unsurnya sebagaimana berikut",
+      "line": 213,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "c213"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 214,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c214"
+    },
+    {
+      "text": "2 unsur dengan maksud hendak menguntungkan diri sendiri atau orang lain dengan melawan hak",
+      "line": 215,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 90,
+      "id": "c215"
+    },
+    {
+      "text": "3 unsur dengan memakai nama palsu atau keadaan palsu baik dengan akal atau dan tipu muslihat maupun dengan karangan perkataan perkataan bohong membujuk orang supaya memberikan sesuatu barang membuat utang atau menghapuskan piutang",
+      "line": 216,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 230,
+      "id": "c216"
+    },
+    {
+      "text": "menimbang bahwa mengenai pembuktian unsur unsur dimaksud adalah sebagaimana pertimbangan pertimbangan dibawah ini",
+      "line": 217,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 113,
+      "id": "c217"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 378 KUHP"
+      ],
+      "charge": "dakwaan alternatif pertama",
+      "source_span": {
+        "start_line": 203,
+        "start_column": 0,
+        "end_line": 262,
+        "end_column": 358
+      },
+      "passage_ids": [
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238",
+        "p239",
+        "p240",
+        "p241",
+        "p242",
+        "p243",
+        "p244",
+        "p245",
+        "p246",
+        "p247",
+        "p248",
+        "p249",
+        "p250",
+        "p251",
+        "p252",
+        "p253",
+        "p254",
+        "p255",
+        "p256",
+        "p257",
+        "p258",
+        "p259",
+        "p260",
+        "p261",
+        "p262"
+      ],
+      "context_ids": [
+        "c203",
+        "c204",
+        "c205",
+        "c206",
+        "c207",
+        "c208",
+        "c209",
+        "c210",
+        "c211",
+        "c212",
+        "c213",
+        "c214",
+        "c215",
+        "c216",
+        "c217"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 218,
+            "start_column": 0,
+            "end_line": 226,
+            "end_column": 66
+          },
+          "passage_ids": [
+            "p218",
+            "p219",
+            "p220",
+            "p221",
+            "p222",
+            "p223",
+            "p224",
+            "p225",
+            "p226"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "2 unsur dengan memakai nama palsu atau keadaan palsu baik dengan akal atau dan tipu muslihat maupun dengan karangan perkataan perkataan bohong membujuk orang supaya memberikan sesuatu barang membuat utang atau menghapuskan piutang",
+          "source_span": {
+            "start_line": 227,
+            "start_column": 0,
+            "end_line": 255,
+            "end_column": 826
+          },
+          "passage_ids": [
+            "p227",
+            "p228",
+            "p229",
+            "p230",
+            "p231",
+            "p232",
+            "p233",
+            "p234",
+            "p235",
+            "p236",
+            "p237",
+            "p238",
+            "p239",
+            "p240",
+            "p241",
+            "p242",
+            "p243",
+            "p244",
+            "p245",
+            "p246",
+            "p247",
+            "p248",
+            "p249",
+            "p250",
+            "p251",
+            "p252",
+            "p253",
+            "p254",
+            "p255"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "3 unsur dengan maksud hendak menguntungkan diri sendiri atau orang lain dengan melawan hak",
+          "source_span": {
+            "start_line": 256,
+            "start_column": 0,
+            "end_line": 261,
+            "end_column": 71
+          },
+          "passage_ids": [
+            "p256",
+            "p257",
+            "p258",
+            "p259",
+            "p260",
+            "p261"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 203,
+    "end_line": 262,
+    "source_span": {
+      "start_line": 203,
+      "start_column": 0,
+      "end_line": 262,
+      "end_column": 358
+    },
+    "notes": [
+      "Only the alternative first, Pasal 378 KUHP, is substantively examined; the Pasal 372 charge is mentioned in the indictment but not analyzed.",
+      "The opening element inventory orders intent as item 2 and deceit as item 3, while the later element headings label deceit as 2 and intent as 3; source spans preserve the court text.",
+      "Line 262 says the alternative second is proven after saying all elements of the first are satisfied; line 263 identifies Pasal 378 as the proven offense and is excluded as the overall charge conclusion."
+    ]
+  }
+}

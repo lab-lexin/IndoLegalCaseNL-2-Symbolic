@@ -1,0 +1,862 @@
+{
+  "packet_id": "47daf23c32dc597cc0a3c44a44a50c7c",
+  "case_id": "47daf23c32dc597cc0a3c44a44a50c7c",
+  "case_label": "47daf23c32dc597cc0a3c44a44a50c7c.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/47daf23c32dc597cc0a3c44a44a50c7c.xml",
+    "sha256": "d07c0b83094cdd011a06e0d60554d50b2b738fe90d695049f33c11cf87abe007",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 269,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p269"
+    },
+    {
+      "text": "menimbang bahwa unsur ini merupakan unsur yang menuntut terpenuhinya suatu keadaan persyaratan bagi individu untuk dapat dikualifikasikan cakap bertindak sebagai subjek hukum sehingga terhadap subjek hukum tersebut dapat dimintakan pertanggung jawaban secara pidana",
+      "line": 270,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 265,
+      "id": "p270"
+    },
+    {
+      "text": "menimbang bahwa keadaan tersebut dapat dirangkum menjadi beberapa bagian essensial yaitu berkaitan dengan persesuaian identitas terdakwa yang sesungguhnya dengan subjek hukum yang dimaksudkan penuntut umum dalam dakwaannya dan terdakwa cakap untuk bertindak sebagai subjek hukum",
+      "line": 271,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 278,
+      "id": "p271"
+    },
+    {
+      "text": "menimbang bahwa dalam pemeriksaan persidangan majelis hakim telah memeriksa identitas terdakwa ade supriatna alias ade gojin bin yoyo alm yang ternyata diakui kebenarannya oleh terdakwa serta bersesuaian dengan identitas subjek hukum yang termuat dalam surat dakwaan penuntut umum",
+      "line": 272,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 280,
+      "id": "p272"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pemeriksaan persidangan diperoleh pula fakta bahwa terdakwa merupakan individu yang sehat secara jasmani dan rohani dan merupakan subjek hukum yang dimaksudkan oleh penuntut umum dalam surat dakwaan dimana berdasarkan latar belakang pengetahuannya terdakwa dipandang mampu mempertimbangkan apakah perbuatannya merupakan suatu perbuatan yang benar ataupun tidak menurut hukum sehingga majelis hakim berkesimpulan dan berkeyakinan bahwa terdakwa merupakan orang yang cakap untuk bertindak sebagai subjek hukum serta cakap pula untuk melakukan pertanggung jawaban pidana",
+      "line": 273,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 595,
+      "id": "p273"
+    },
+    {
+      "text": "dengan demikian unsur ini telah terpenuhi",
+      "line": 274,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 41,
+      "id": "p274"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang sesuatu yang sebagian atau seluruhnya kepunyaan orang lain",
+      "line": 275,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "p275"
+    },
+    {
+      "text": "menimbang bahwa dalam persidangan telah diperoleh fakta hukum sebagai berikut",
+      "line": 276,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "p276"
+    },
+    {
+      "text": "1 bahwa pada hari sabtu tanggal 15 maret 2014 saksi mastur alias endang bin togri menemukan 2 buah gembok yang menepel pada pintu toko miliknya sudah dalam keadaan rusak dan pintu toko bagian depan sudah terbuka dan saksi telah kehilangan rokok milik saksi yang disimpan dalam toko tersebut",
+      "line": 277,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 290,
+      "id": "p277"
+    },
+    {
+      "text": "2 bahwa rokok yang hilang dari toko milik saksi mastur alias endang bin togri adalah",
+      "line": 278,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 84,
+      "id": "p278"
+    },
+    {
+      "text": "1 satu bal rokok djarum coklat",
+      "line": 279,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 30,
+      "id": "p279"
+    },
+    {
+      "text": "10 sepuluh slop pak rokok merk djarum coklat",
+      "line": 280,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 44,
+      "id": "p280"
+    },
+    {
+      "text": "18 delapan belas slop pak rokok merk djarum super",
+      "line": 281,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 49,
+      "id": "p281"
+    },
+    {
+      "text": "8 delapan slop pak rokok merk clas mild",
+      "line": 282,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 39,
+      "id": "p282"
+    },
+    {
+      "text": "4 empat slop pak rokok merk dunhil",
+      "line": 283,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 34,
+      "id": "p283"
+    },
+    {
+      "text": "2 dua slop pak rokok merk marlboro",
+      "line": 284,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 34,
+      "id": "p284"
+    },
+    {
+      "text": "2 dua pak slop djarum super 16",
+      "line": 285,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 30,
+      "id": "p285"
+    },
+    {
+      "text": "1 satu slop pak rokok merk gudang garam filter",
+      "line": 286,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 46,
+      "id": "p286"
+    },
+    {
+      "text": "3 tiga slop pak rokok merk surya pro mild 20",
+      "line": 287,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 44,
+      "id": "p287"
+    },
+    {
+      "text": "1 satu slop pak rokok merk u mild",
+      "line": 288,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 33,
+      "id": "p288"
+    },
+    {
+      "text": "2 dua slop pak rokok merk gg mild",
+      "line": 289,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 33,
+      "id": "p289"
+    },
+    {
+      "text": "2 dua slop pak rokok merk dji sam soe",
+      "line": 290,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 37,
+      "id": "p290"
+    },
+    {
+      "text": "1 satu slop pak rokok merk sampoerna kretek",
+      "line": 291,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 43,
+      "id": "p291"
+    },
+    {
+      "text": "1 satu pak slop rokok merk gudang garam surya",
+      "line": 292,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 45,
+      "id": "p292"
+    },
+    {
+      "text": "2 dua slop pak rokok merk gudang garam internasional",
+      "line": 293,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "p293"
+    },
+    {
+      "text": "2 dua slop pak rokok merk la light",
+      "line": 294,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 34,
+      "id": "p294"
+    },
+    {
+      "text": "1 satu slop pak djarum black",
+      "line": 295,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 28,
+      "id": "p295"
+    },
+    {
+      "text": "3 bahwa pada hari jumat tanggal 14 maret 2014 sekitar pukul 22 00 terdakwa ade supriatna alias ade gojin bin yoyo alm bersama saksi dadang bunyamin alias abud bin taslim alan maman alias tompel dan saksi ade sulaeman alias kiclik sampai di pasar banjar lingk jadimulya kel hegarsari kec pataruman kota banjar dengan menggunakan 1 satu unit kendaraan mobil merk suzuki type carry futura gx 1 5 mt warna merah metalik no pol d 1599 xp tahun 2010 no ka _unk_ no sin _unk_",
+      "line": 296,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 468,
+      "id": "p296"
+    },
+    {
+      "text": "4 bahwa terdakwa ade supriatna alias ade gojin bin yoyo alm bersama sama dengan alan saksi ade sulaeman dan saksi dadang bunyamin alias abud bin taslim bertugas mengawasi situasi di dekat toko ruko sasaran sedangkan maman alias tompel masuk kedalam pasar banjar dengan membawa 1 buah linggis ukuran sedang dengan panjang 37 cm",
+      "line": 297,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 326,
+      "id": "p297"
+    },
+    {
+      "text": "5 bahwa kemudian maman alias tompel kembali ke mobil dengan membawa sebuah karung warna putih ukuran besar yang sudah terisi beberapa pak slop rokok berbagai merk dan terdakwa ade supriatna alias ade gojin bin yoyo alm bersama sama dengan alan saksi ade sulaeman dan saksi dadang bunyamin alias abud bin taslim masuk kedalam mobil lalu semuanya pergi menggunakan mobil tersebut",
+      "line": 298,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 377,
+      "id": "p298"
+    },
+    {
+      "text": "6 bahwa dalam perjalanan menuju tasikmalaya ketika berada di daerah cibeureum kota tasikmalaya kendaraan mobil yang dikemudikan oleh saksi dadang bunyamin alias abud bin taslim dihentikan oleh petugas kepolisian polsek cibeureum yang sedang mengadakan operasi kemudian anggota polsek cibeureum memeriksa kelengkapan surat kendaraan dan mengecek ke dalam mobil ditemukan sebuah karung warna putih ukuran besar yang sudah terisi beberapa pak slop rokok berbagai merk",
+      "line": 299,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 464,
+      "id": "p299"
+    },
+    {
+      "text": "menimbang bahwa dengan memperhatikan barang bukti yang diajukan ke persidangan yang merupakan barang barang yang ditemukan didalam mobil yang dikemudikan oleh terdakwa majelis hakim menemukan kesamaan antara barang bukti berupa rokok yang diajukan dengan jenis dan jumlah rokok yang hilang dari toko milik saksi mastur alias endang bin togri",
+      "line": 300,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 341,
+      "id": "p300"
+    },
+    {
+      "text": "menimbang bahwa dalam persidangan terdakwa telah memberikan pengakuan bahwa barang bukti berupa rokok tersebut merupakan barang yang berhasil diambil oleh maman alias togel dan dibawa ke mobil yang dikemudiakan oleh terdakwa",
+      "line": 301,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 224,
+      "id": "p301"
+    },
+    {
+      "text": "menimbang bahwa majelis hakim berkesimpulan bahwa telah terdapat dua alat bukti tentang adanya rokok milik saksi mastur alias endang bin togri yang diambil oleh terdakwa",
+      "line": 302,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 169,
+      "id": "p302"
+    },
+    {
+      "text": "dengan demikian unsur ini telah terpenuhi",
+      "line": 303,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 41,
+      "id": "p303"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 304,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p304"
+    },
+    {
+      "text": "menimbang bahwa terdakwa ade supriatna alias ade gojin bin yoyo alm saksi ade sulaeman dan saksi dadang bunyamin alias abud bin taslim masing masing telah memberikan keterangan pengakuan dipersidangan bahwa atas barang barang yang berhasil diambil akan dijual kepada orang lain dan uang hasil penjualannya akan dibagi bagi untuk saksi dadang terdakwa ade supriatna alias gojin alan maman alias tompel dan saksi ade sulaeman alias kiclik tetapi sebelum berhasil dijual terdakwa dan yang lainnya telah ditangkap oleh angota kepolisian dan terdakwa bersedia ikut serta karena membutuhkan uang untuk kebutuhan hidup terdakwa dan keluarga sehari hari dan terdakwa mengharapkan dari hasil pengambilan barang tersebut akan mendapatkan uang",
+      "line": 305,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 732,
+      "id": "p305"
+    },
+    {
+      "text": "menimbang bahwa atas keterangan pengakuan tersebut majelis hakim berpendapat bahwa tujuan yang dimiliki oleh para saksi dan terdakwa adalah untuk memperoleh uang dari hasil penjualan barang barang yang berhasil diambil dari dalam toko maksud tersebut merupakan suatu maksud untuk memperoleh nilai ekonomis dari suatu benda yang merupakan milik orang lain dengan memperoleh nilai dari benda yang bukan miliknya maka terdakwa telah bertindak seakan akan merupakan pemilik yang sah dan menentukan perbuatan apa yang hendak dilakukannya terhadap barang tersebut dan perbuatan terdakwa tersebut merupakan suatu perbuatan yang bertentangan dengan hak kepemilikan saksi mastur alias endang bin togri oleh karena merupakan suatu perbuatan yang melawan hukum",
+      "line": 306,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 749,
+      "id": "p306"
+    },
+    {
+      "text": "dengan demikian unsur ini telah terpenuhi",
+      "line": 307,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 41,
+      "id": "p307"
+    },
+    {
+      "text": "ad 4 unsur yang dilakukan pada waktu malam hari dalam sebuah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang adanya disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 308,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 204,
+      "id": "p308"
+    },
+    {
+      "text": "menimbang bahwa dalam persidangan diperoleh fakta hukum sebagai berikut",
+      "line": 309,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 71,
+      "id": "p309"
+    },
+    {
+      "text": "1 bahwa pada hari sabtu tanggal 15 maret 2014 saksi mastur alias endang bin togri menemukan 2 buah gembok yang menepel pada pintu toko miliknya sudah dalam keadaan rusak dan pintu toko bagian depan sudah terbuka dan saksi telah kehilangan rokok milik saksi yang disimpan dalam toko tersebut",
+      "line": 310,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 290,
+      "id": "p310"
+    },
+    {
+      "text": "2 bahwa pada hari jumat tanggal 14 maret 2014 sekitar pukul 22 00 saksi ade supriatna alias ade gojin bin yoyo alm bersama terdakwa dadang bunyamin alias abud bin taslim alan maman alias tompel dan saksi ade sulaeman alias kiclik sampai di pasar banjar lingk jadimulya kel hegarsari kec pataruman kota banjar dengan menggunakan 1 satu unit kendaraan mobil merk suzuki type carry futura gx 1 5 mt warna merah metalik no pol d 1599 xp tahun 2010 no ka _unk_ no sin _unk_",
+      "line": 311,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 468,
+      "id": "p311"
+    },
+    {
+      "text": "3 bahwa terdakwa ade supriatna alias ade gojin bin yoyo alm bersama sama dengan alan saksi ade sulaeman dan saksi dadang bunyamin alias abud bin taslim bertugas mengawasi situasi di dekat toko ruko sasaran sedangkan maman alias tompel masuk kedalam pasar banjar dengan membawa 1 buah linggis ukuran sedang dengan panjang 37 cm",
+      "line": 312,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 326,
+      "id": "p312"
+    },
+    {
+      "text": "4 bahwa kemudian maman alias tompel kembali ke mobil dengan membawa sebuah karung warna putih ukuran besar yang sudah terisi beberapa pak slop rokok berbagai merk dan terdakwa ade supriatna alias ade gojin bin yoyo alm bersama sama dengan alan saksi ade sulaeman dan saksi dadang bunyamin alias abud bin taslim masuk kedalam mobil lalu semuanya pergi menggunakan mobil tersebut",
+      "line": 313,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 377,
+      "id": "p313"
+    },
+    {
+      "text": "menimbang bahwa dalam persidangan saksi mastur alias endang bin togri telah memberikan keterangan bahwa pada hari sabtu tanggal 15 maret 2014 sekira jam 03 00 wib ketika saksi sedang berada dirumah saksi engkus kuswanda menghubungi menelpon melalui hp dan memberitahukan bahwa toko ruko milik saksi yang berada di blok pasar banjar lingk jadimulya kel hegarsari kec pataruman kota banjar pada pintu toko bagian depan sudah terbuka dimana 2 buah gembok yang menepel pada pintu toko milik saksi tersebut sudah dalam keadaan rusak dan setiap harinya toko saksi buka sejak jam 05 30 wib dini hari dan tutup jam 21 00 wib",
+      "line": 314,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 616,
+      "id": "p314"
+    },
+    {
+      "text": "menimbang bahwa di persidangan telah didengar pula keterangan saksi e kuswanda bin alm abdul yang menerangkan bahwa setiap harinya warung kopi milik saksi buka mulai jam 03 00 wib sampai jam 15 00 wib dan pada hari sabtu tanggal 15 maret 2014 sekira jam 03 00 wib ketika saksi akan membuka warung kopi di lingk jadimulya kel hegarsari kec pataruman kota banjar saksi melihat pintu toko klontongan milik saksi mastur alias endang dalam keadaan terbuka kemudian timbul kecurigaan saksi karena biasanya toko tersebut buka jam 05 30 wib saksi kemudian menelpon ke hp saksi mastur alias endang yang masih berada dirumahnya dan memberitahukan bahwa pintu toko sudah dalam keadaan terbuka",
+      "line": 315,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 681,
+      "id": "p315"
+    },
+    {
+      "text": "menimbang bahwa dengan menghubungkan fakta hukum yang diperoleh dengan kedua keterangan saksi tersebut maka majelis hakim berpendapat bahwa tempus delictie terjadi setelah saksi mastur alias endang menutup tokonya dan sebelum saksi e kuswanda bin alm abdul membuka tokonya yaitu dalam kurun waktu sejak pukul 21 00 wib sampai dengan pukul 03 wib",
+      "line": 316,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 345,
+      "id": "p316"
+    },
+    {
+      "text": "menimbang bahwa dengan memperhatikan barang bukti berupa 1 satu buah gembok merk h s g warna silver dalam keadaan rusak dan 1 satu buah gembok merk hardened warna hitam dalam keadaan rusak yang telah disita dihubungkan dengan keterangan saksi serta fakta hukum maka majelis hakim berkesimpulan bahwa toko milik saksi mastur alias endang bin togri telah dalam keadaan tertutup dan terkunci dengan gembok fakta bahwa saksi mastur alias endang bin togri ddan saksi e kuswanda bin alm abdul menemukan toko dalam keadaan pintu terbuka dan gembok telah rusak menunjukkan adanya suatu upaya paksa untuk masuk yang bertentangan dengan keinginan saksi mastur alias endang bin togri sebagai pemilik toko",
+      "line": 317,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 693,
+      "id": "p317"
+    },
+    {
+      "text": "dengan demikian unsur ini telah terpenuhi",
+      "line": 318,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 41,
+      "id": "p318"
+    },
+    {
+      "text": "ad 5 unsur yang dilakukan oleh dua orang atau lebih secara bersama sama",
+      "line": 319,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 71,
+      "id": "p319"
+    },
+    {
+      "text": "menimbang bahwa telah diperoleh fakta hukum bahwa",
+      "line": 320,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 49,
+      "id": "p320"
+    },
+    {
+      "text": "1 bahwa pada hari jumat tanggal 14 maret 2014 sekitar pukul 22 00 terdakwa ade supriatna alias ade gojin bin yoyo alm bersama saksi dadang bunyamin alias abud bin taslim alan maman alias tompel dan saksi ade sulaeman alias kiclik sampai di pasar banjar lingk jadimulya kel hegarsari kec pataruman kota banjar dengan menggunakan 1 satu unit kendaraan mobil merk suzuki type carry futura gx 1 5 mt warna merah metalik no pol d 1599 xp tahun 2010 no ka _unk_ no sin _unk_",
+      "line": 321,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 468,
+      "id": "p321"
+    },
+    {
+      "text": "2 bahwa didalam mobil tersebut telah dipersiapkan alat alat berupa 1 buah linggis ukuran sedang dengan panjang 37 cm pada bagian ujung bawah lancip dan pada bagian ujung atas berbentuk kail dan selain itu juga ada alat yang sudah disiapkan berupa buah pahat ukuran besar dengan panjang 45 cm dan buah gunting behel beton ukuran besar dengan panjang 1 meter dan 1 buah karung ukuran besar ukuran 50 kg",
+      "line": 322,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 400,
+      "id": "p322"
+    },
+    {
+      "text": "3 bahwa terdakwa ade supriatna alias ade gojin bin yoyo alm bersama sama dengan alan saksi ade sulaeman dan saksi dadang bunyamin alias abud bin taslim bertugas mengawasi situasi di dekat toko ruko sasaran sedangkan maman alias tompel masuk kedalam pasar banjar dengan membawa 1 buah linggis ukuran sedang dengan panjang 37 cm",
+      "line": 323,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 326,
+      "id": "p323"
+    },
+    {
+      "text": "4 bahwa kemudian maman alias tompel kembali ke mobil dengan membawa sebuah karung warna putih ukuran besar yang sudah terisi beberapa pak slop rokok berbagai merk dan terdakwa ade supriatna alias ade gojin bin yoyo alm bersama sama dengan alan saksi ade sulaeman dan saksi dadang bunyamin alias abud bin taslim masuk kedalam mobil lalu semuanya pergi menggunakan mobil tersebut",
+      "line": 324,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 377,
+      "id": "p324"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum tersebut maka majelis hakim berpendapat bahwa diantara terdakwa ade supriatna alias ade gojin bin yoyo alm alan saksi ade sulaeman maman alias togel dan saksi dadang bunyamin alias abud bin taslim telah memiiki pembagian tugas masing masing kesepakatan pembagian tugas tersebut kemudian telah dijalankan sesuai dengan kesepakatan dimana perbuatan terdakwa patut dipandang sebagai suatu perbuatan yang saling berhubungan dengan perbuatan saksi lainnya demi mencapai suatu maksud yang telah disepakati bersama yaitu melakukan pengambilan barang didalam toko milik saksi mastur alias endang",
+      "line": 325,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 627,
+      "id": "p325"
+    },
+    {
+      "text": "dengan demikian unsur ini telah terpenuhi",
+      "line": 326,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 41,
+      "id": "p326"
+    },
+    {
+      "text": "ad 6 unsur dengan masuk ketempat kejahatan atau dapat mencapai barang untuk diambilnya dengan jalan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 327,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 209,
+      "id": "p327"
+    },
+    {
+      "text": "menimbang bahwa dalam persidangan telah diajukan barang bukti berupa 1 satu buah gembok merk h s g warna silver dalam keadaan rusak dan 1 satu buah gembok merk hardened warna hitam dalam keadaan rusak dan satu buah linggis ukuran sedang dengan panjang 37 cm pada bagian ujung bawah lancip dan pada bagian ujung atas berbentuk kail",
+      "line": 328,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 330,
+      "id": "p328"
+    },
+    {
+      "text": "menimbang bahwa dalam persidangan telah didengar keterangan saksi mastur alias endang bin togri bahwa pada hari sabtu tanggal 15 maret 2014 sekira jam 03 00 wib ketika saksi sedang berada dirumah saksi engkus kuswanda menghubungi menelpon melalui hp dan memberitahukan bahwa toko ruko milik saksi yang berada di blok pasar banjar lingk jadimulya kel hegarsari kec pataruman kota banjar pada pintu toko bagian depan sudah terbuka dimana 2 buah gembok yang menepel pada pintu toko milik saksi tersebut sudah dalam keadaan rusak",
+      "line": 329,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 525,
+      "id": "p329"
+    },
+    {
+      "text": "menimbang bahwa dalam persidangan telah didengar keterangan saksi e kuswanda bin alm abdul bahwa pada hari sabtu tanggal 15 maret 2014 sekira jam 03 00 wib ketika saksi akan membuka warung kopi di lingk",
+      "line": 330,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 202,
+      "id": "p330"
+    },
+    {
+      "text": "jadimulya kel hegarsari kec pataruman kota banjar saksi melihat pintu toko klontongan milik saksi mastur alias endang dalam keadaan terbuka",
+      "line": 331,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 139,
+      "id": "p331"
+    },
+    {
+      "text": "menimbag bahwa dipersidangan terdakwa telah memberikan pengakuan bahwa sesampainya disana alan dan maman alias tompel lalu turun dan menuju ke dalam pasar dengan membawa 1 buah linggis ukuran sedang dengan panjang 37 cm dan maman alias tompel telah menggunakan 1 buah linggis ukuran sedang dengan panjang 37 cm untuk membongkar gembok yang menempel pada pintu ruko toko klontongan tersebut",
+      "line": 332,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 389,
+      "id": "p332"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan barang bukti yang diajukan dihubungkan dengan keterangan saksi dan pengakuan terdakwa maka majelis hakim berkesimpulan bahwa untuk dapat mencapai niat terdakwa telah digunakan sebuah linggis untuk merusak 2 dua buah gembok yang dipergunakan untuk mengunci toko milik saksi mastur alias endang bin togri setelah merusak gembok tersebut kemudian pintu toko dapat terbuka dan barang berupa rokok dapat diambil dari dalam toko",
+      "line": 333,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 450,
+      "id": "p333"
+    },
+    {
+      "text": "dengan demikian unsur ini telah terpenuhi",
+      "line": 334,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 41,
+      "id": "p334"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 260,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c260"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa dengan surat dakwaan tunggal yang disusun berdasarkan ketentuan 363 ayat 1 ke 3 ke 4 dan ke 5 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 261,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 180,
+      "id": "c261"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 262,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c262"
+    },
+    {
+      "text": "2 mengambil barang sesuatu yang sebagian atau seluruhnya kepunyaan orang lain",
+      "line": 263,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "c263"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 264,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c264"
+    },
+    {
+      "text": "4 yang dilakukan pada waktu malam hari dalam sebuah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang adanya disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 265,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 195,
+      "id": "c265"
+    },
+    {
+      "text": "5 yang dilakukan oleh dua orang atau lebih secara bersama sama",
+      "line": 266,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 62,
+      "id": "c266"
+    },
+    {
+      "text": "6 dengan masuk ketempat kejahatan atau dapat mencapai barang untuk diambilnya dengan jalan merusak memotong atau memanjat atau dengan me makai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 267,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 201,
+      "id": "c267"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 268,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c268"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-3, ke-4, dan ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 261,
+        "start_column": 0,
+        "end_line": 334,
+        "end_column": 41
+      },
+      "passage_ids": [
+        "p269",
+        "p270",
+        "p271",
+        "p272",
+        "p273",
+        "p274",
+        "p275",
+        "p276",
+        "p277",
+        "p278",
+        "p279",
+        "p280",
+        "p281",
+        "p282",
+        "p283",
+        "p284",
+        "p285",
+        "p286",
+        "p287",
+        "p288",
+        "p289",
+        "p290",
+        "p291",
+        "p292",
+        "p293",
+        "p294",
+        "p295",
+        "p296",
+        "p297",
+        "p298",
+        "p299",
+        "p300",
+        "p301",
+        "p302",
+        "p303",
+        "p304",
+        "p305",
+        "p306",
+        "p307",
+        "p308",
+        "p309",
+        "p310",
+        "p311",
+        "p312",
+        "p313",
+        "p314",
+        "p315",
+        "p316",
+        "p317",
+        "p318",
+        "p319",
+        "p320",
+        "p321",
+        "p322",
+        "p323",
+        "p324",
+        "p325",
+        "p326",
+        "p327",
+        "p328",
+        "p329",
+        "p330",
+        "p331",
+        "p332",
+        "p333",
+        "p334"
+      ],
+      "context_ids": [
+        "c261",
+        "c262",
+        "c263",
+        "c264",
+        "c265",
+        "c266",
+        "c267",
+        "c268"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1",
+          "source_span": {
+            "start_line": 269,
+            "start_column": 0,
+            "end_line": 274,
+            "end_column": 41
+          },
+          "passage_ids": [
+            "p269",
+            "p270",
+            "p271",
+            "p272",
+            "p273",
+            "p274"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2",
+          "source_span": {
+            "start_line": 275,
+            "start_column": 0,
+            "end_line": 303,
+            "end_column": 41
+          },
+          "passage_ids": [
+            "p275",
+            "p276",
+            "p277",
+            "p278",
+            "p279",
+            "p280",
+            "p281",
+            "p282",
+            "p283",
+            "p284",
+            "p285",
+            "p286",
+            "p287",
+            "p288",
+            "p289",
+            "p290",
+            "p291",
+            "p292",
+            "p293",
+            "p294",
+            "p295",
+            "p296",
+            "p297",
+            "p298",
+            "p299",
+            "p300",
+            "p301",
+            "p302",
+            "p303"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3",
+          "source_span": {
+            "start_line": 304,
+            "start_column": 0,
+            "end_line": 307,
+            "end_column": 41
+          },
+          "passage_ids": [
+            "p304",
+            "p305",
+            "p306",
+            "p307"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4",
+          "source_span": {
+            "start_line": 308,
+            "start_column": 0,
+            "end_line": 318,
+            "end_column": 41
+          },
+          "passage_ids": [
+            "p308",
+            "p309",
+            "p310",
+            "p311",
+            "p312",
+            "p313",
+            "p314",
+            "p315",
+            "p316",
+            "p317",
+            "p318"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5",
+          "source_span": {
+            "start_line": 319,
+            "start_column": 0,
+            "end_line": 326,
+            "end_column": 41
+          },
+          "passage_ids": [
+            "p319",
+            "p320",
+            "p321",
+            "p322",
+            "p323",
+            "p324",
+            "p325",
+            "p326"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6",
+          "source_span": {
+            "start_line": 327,
+            "start_column": 0,
+            "end_line": 334,
+            "end_column": 41
+          },
+          "passage_ids": [
+            "p327",
+            "p328",
+            "p329",
+            "p330",
+            "p331",
+            "p332",
+            "p333",
+            "p334"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 260,
+    "end_line": 334,
+    "source_span": {
+      "start_line": 260,
+      "start_column": 0,
+      "end_line": 334,
+      "end_column": 41
+    },
+    "notes": [
+      "The court expressly identifies one dakwaan tunggal and analyzes six numbered elements."
+    ]
+  }
+}

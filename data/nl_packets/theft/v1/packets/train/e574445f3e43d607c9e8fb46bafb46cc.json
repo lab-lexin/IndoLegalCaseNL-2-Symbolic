@@ -1,0 +1,387 @@
+{
+  "packet_id": "e574445f3e43d607c9e8fb46bafb46cc",
+  "case_id": "e574445f3e43d607c9e8fb46bafb46cc",
+  "case_label": "e574445f3e43d607c9e8fb46bafb46cc.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/e574445f3e43d607c9e8fb46bafb46cc.xml",
+    "sha256": "b4216c9da727d8d532e30b46ede95afdcd4bcde3d1ccd7b057f0af26da4b5c9a",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 170,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p170"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barangsiapa dalam ketentuan ini adalah setiap orang sebagai subjek hukum yang diajukan ke persidangan karena adanya dakwaan jaksa penuntut umum dan berdasarkan fakta yang terungkap di persidangan bahwa terdakwa muhammad nur huda bin sulistiyono adalah benar orang yang identitasnya sebagaimana tersebut dalam surat dakwaan",
+      "line": 171,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 359,
+      "id": "p171"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta tersebut maka majelis hakim berpendapat bahwa tidak ditemukan adanya eror in persona pada identitas terdakwa in casu sehingga terdakwa adalah benar sebagai orang yang didakwa melakukan perbuatan sebagaimana tersebut dalam surat dakwaan jaksa penuntut umum dalam perkara ini",
+      "line": 172,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 307,
+      "id": "p172"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut maka majelis hakim berpendapat bahwa unsur barangsiapa telah terpenuhi",
+      "line": 173,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 120,
+      "id": "p173"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang yang sama sekali atau sebagian kepunyaan orang lain",
+      "line": 174,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 87,
+      "id": "p174"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah memindahkan suatu barang dari satu tempat ke tempat lain yang dimaksud dengan barang adalah sesuatu benda baik yang terwujud maupun tidak berwujud baik bernilai ekonomis maupun tidak bernilai ekonomis yang dimaksud dengan sebagian atau seluruhnya kepunyaan orang lain dalam hal ini adalah sebagian atau sama sekali bukan miliknya tetapi milik orang lain",
+      "line": 175,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 407,
+      "id": "p175"
+    },
+    {
+      "text": "menimbang bahwa sebelumnya telah diuraikan fakta bahwa pada hari senin tanggal 5 oktober 2015 sekitar pukul 21 00 wib saksi ulfa nur wahyu anggraini mengendarai sepeda motor honda beat dari pulang kerja melewati jalan raya takeran jurusan kawedanan dan sesampainya di pertigaan dukuh kambingan desa kuwonharjo kecamatan takeran kabupaten magetan saksi ulfa nur wahyu anggraini hendak membelok kanan tiba tiba saksi ulfa nur wahyu anggraini dipepet oleh terdakwa yang mengendarai sepeda motor honda revo terkena bagian kiri dari terdakwa sampai saksi ulfa nur wahyu anggraini terjatuh hingga lecet lecet",
+      "line": 176,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 602,
+      "id": "p176"
+    },
+    {
+      "text": "menimbang bahwa kemudian terdakwa mengambil tas milik saksi ulfa nur wahyu anggraini yang berada di gantungan sepeda motor bagian depan secara paksa tetapi saksi ulfa nur wahyu anggraini berusaha mempertahankannya hingga tali tas tersebut putus selanjutnya terdakwa melarikan diri ke arah madiun yang mana barang barang yang ada di dalam tas yang diambil terdakwa yaitu 1 satu buah handphone blackberry curve type 8520 warna casing ungu dan 1 satu buah dompet warna merah kombinasi warna biru bertuliskan burberry berisikan sim c ktp stnk sepeda motor ae 3062 ro dan uang tunai rp 750 000 00 tujuh ratus ribu rupiah lalu terdakwa membuang tas tersebut ke sungai",
+      "line": 177,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 661,
+      "id": "p177"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta tersebut majelis hakim berpendapat bahwa terdakwa telah mengambil barang yang bernilai ekonomis milik saksi ulfa nur wahyu anggraini dan barang tersebut bukan milik terdakwa dengan demikian unsur mengambil sesuatu barang yang sama sekali atau sebagian kepunyaan orang lain telah terpenuhi",
+      "line": 178,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 322,
+      "id": "p178"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud akan memiliki barang itu dengan melawan hak",
+      "line": 179,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p179"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan melawan hak dalam ketentuan ini adalah melawan hukum dan atau di luar kehendak dari pemilik barang",
+      "line": 180,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 135,
+      "id": "p180"
+    },
+    {
+      "text": "menimbang bahwa sebelumnya telah diuraikan fakta bahwa sebelum terdakwa mengambil barang milik saksi ulfa nur wahyu anggraini terdakwa memepet sepeda motor yang dikendarai saksi ulfa nur wahyu anggraini dengan sepeda motor yang dikendarai terdakwa hingga bagian kanan sepeda motor yang dikendarai saksi ulfa wahyu nur anggraini terkena pada bagian kiri sepeda motor yang dikendarai terdakwa hingga saksi ulfa nur wahyu anggraini terjatuh dan lecet kemudian terdakwa mengambil tas milik saksi ulfa nur wahyu anggraini yang berada di gantungan sepeda motor bagian depan secara paksa tetapi saksi ulfa nur wahyu anggraini berusaha mempertahankannya hingga tali tas tersebut putus selanjutnya terdakwa melarikan diri ke arah madiun yang mana barang barang yang ada di dalam tas yang diambil terdakwa yaitu 1 satu buah handphone blackberry curve type 8520 warna casing ungu dan 1 satu buah dompet warna merah kombinasi warna biru bertuliskan burberry berisikan sim c ktp stnk sepeda motor ae 3062 ro dan uang tunai rp 750 000 00 tujuh ratus ribu rupiah lalu terdakwa membuang tas tersebut ke sungai dan terdakwa mengambil barang milik saksi ulfa nur wahyu anggraini tersebut tanpa ada izin dari saksi ulfa nur wahyu anggraini",
+      "line": 181,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1220,
+      "id": "p181"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta tersebut majelis hakim berpendapat bahwa terdakwa mengambil barang milik saksi ulfa nur wahyu anggraini tanpa izin dari pemilik barang tersebut dan terlebih lagi terdakwa mengambil barang tersebut dari pemiliknya secara paksa sehingga perbuatan yang dilakukan terdakwa tersebut dilakukan di luar kehendak dari pemilik barang tersebut dengan demikian unsur dengan maksud akan memiliki barang itu dengan melawan hak telah terpenuhi",
+      "line": 182,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 463,
+      "id": "p182"
+    },
+    {
+      "text": "ad 4 unsur didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud akan menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan supaya ada kesempatan bagi dirinya sendiri atau bagi kawannya yang turut melakukan kejahatan itu akan melarikan diri atau supaya barang yang dicuri itu tetap ada di tangannya",
+      "line": 183,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 360,
+      "id": "p183"
+    },
+    {
+      "text": "menimbang bahwa sebelumnya telah diuraikan fakta bahwa sebelum terdakwa mengambil barang milik saksi ulfa nur wahyu anggraini terdakwa memepet sepeda motor yang dikendarai saksi ulfa nur wahyu anggraini dengan sepeda motor yang dikendarai terdakwa hingga bagian kanan sepeda motor yang dikendarai saksi ulfa wahyu nur anggraini terkena pada bagian kiri sepeda motor yang dikendarai terdakwa hingga saksi ulfa nur wahyu anggraini terjatuh dan lecet kemudian terdakwa mengambil tas milik saksi ulfa nur wahyu anggraini yang berada di gantungan sepeda motor bagian depan secara paksa tetapi saksi ulfa nur wahyu anggraini berusaha mempertahankannya hingga tali tas tersebut putus",
+      "line": 184,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 676,
+      "id": "p184"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta tersebut majelis hakim berpendapat bahwa cara yang dilakukan terdakwa untuk memperoleh barang milik saksi ulfa nur wahyu anggraini tergolong cara yangmemenuhi definisi dari sub unsur didahului dengan kekerasan serta dengan maksud memudahkan pencurian itu dan oleh karena sub unsur yang dipertimbangkan dalam unsur ini bersifat alternatif maka unsur didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud akan menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan supaya ada kesempatan bagi dirinya sendiri atau bagi kawannya yang turut melakukan kejahatan itu akan melarikan diri atau supaya barang yang dicuri itu tetap ada di tangannya telah terpenuhi",
+      "line": 185,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 748,
+      "id": "p185"
+    },
+    {
+      "text": "ad 5 unsur dilakukan pada waktu malam hari di dalam sebuah rumah atau pekarangan yang tertutup yang ada di rumahnya atau di jalan umum atau di dalam kereta api atau trem yang sedang berjalan",
+      "line": 186,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 190,
+      "id": "p186"
+    },
+    {
+      "text": "menimbang bahwa sebelumnya telah diuraikan fakta bahwa terdakwa mengambil barang milik saksi ulfa nur wahyu anggraini pada hari senin tanggal 5 oktober 2015 sekitar pukul 21 00 wib di melewati jalan raya takeran jurusan kawedanan dan sesampainya di pertigaan dukuh kambingan desa kuwonharjo kecamatan takeran kabupaten magetan",
+      "line": 187,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 326,
+      "id": "p187"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta tersebut maka majelis hakim berpendapat bahwa waktu kejadian tempus delicti adalah pada waktu malam hari yaitu sekitar pukul 21 00 wib dan tempat kejadian locus delicti adalah di jalan umum sehingga sub unsur pada waktu malam hari serta di jalan umum telah terpenuhi dan oleh karena sub unsur yang dipertimbangkan dalam unsur ini bersifat alternatif maka unsur dilakukan pada waktu malam hari di dalam sebuah rumah atau pekarangan yang tertutup yang ada di rumahnya atau di jalan umum atau di dalam kereta api atau trem yang sedang berjalan telah terpenuhi",
+      "line": 188,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 590,
+      "id": "p188"
+    }
+  ],
+  "context": [
+    {
+      "text": "perbuatan terdakwa tersebut diatur dan diancam pidana dalam pasal 365 ayat 2 ke 1 kuhp",
+      "line": 59,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "c59"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut di atas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 161,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "c161"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan yang berbentuk subsidiaritas maka majelis hakim akan mempertimbangkan dakwaan primair terlebih dahulu dan jika dakwaan primair tidak terpenuhi maka majelis hakim akan mempertimbangkan dakwaan subsidair dan jika dakwaan subsidair tidak terpenuhi maka majelis hakim akan mempertimbangkan dakwaan lebih subsidair",
+      "line": 162,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 382,
+      "id": "c162"
+    },
+    {
+      "text": "menimbang bahwa dakwaan primair unsur unsurnya sebagai berikut",
+      "line": 163,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 62,
+      "id": "c163"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 164,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c164"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang sama sekali atau sebagian kepunyaan orang lain",
+      "line": 165,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 78,
+      "id": "c165"
+    },
+    {
+      "text": "3 dengan maksud akan memiliki barang itu dengan melawan hak",
+      "line": 166,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "c166"
+    },
+    {
+      "text": "4 didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud akan menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan supaya ada kesempatan bagi dirinya sendiri atau bagi kawannya yang turut melakukan kejahatan itu akan melarikan diri atau supaya barang yang dicuri itu tetap ada di tangannya",
+      "line": 167,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 351,
+      "id": "c167"
+    },
+    {
+      "text": "5 dilakukan pada waktu malam hari di dalam sebuah rumah atau pekarangan yang tertutup yang ada di rumahnya atau di jalan umum atau di dalam kereta api atau trem yang sedang berjalan",
+      "line": 168,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 181,
+      "id": "c168"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 169,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c169"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat 2 ke 1 KUHP"
+      ],
+      "charge": "dakwaan primair",
+      "source_span": {
+        "start_line": 163,
+        "start_column": 0,
+        "end_line": 188,
+        "end_column": 590
+      },
+      "passage_ids": [
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188"
+      ],
+      "context_ids": [
+        "c163",
+        "c164",
+        "c165",
+        "c166",
+        "c167",
+        "c168",
+        "c169"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 170,
+            "start_column": 0,
+            "end_line": 173,
+            "end_column": 120
+          },
+          "passage_ids": [
+            "p170",
+            "p171",
+            "p172",
+            "p173"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu barang yang sama sekali atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 174,
+            "start_column": 0,
+            "end_line": 178,
+            "end_column": 322
+          },
+          "passage_ids": [
+            "p174",
+            "p175",
+            "p176",
+            "p177",
+            "p178"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur dengan maksud akan memiliki barang itu dengan melawan hak",
+          "source_span": {
+            "start_line": 179,
+            "start_column": 0,
+            "end_line": 182,
+            "end_column": 463
+          },
+          "passage_ids": [
+            "p179",
+            "p180",
+            "p181",
+            "p182"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud akan menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan supaya ada kesempatan bagi dirinya sendiri atau bagi kawannya yang turut melakukan kejahatan itu akan melarikan diri atau supaya barang yang dicuri itu tetap ada di tangannya",
+          "source_span": {
+            "start_line": 183,
+            "start_column": 0,
+            "end_line": 185,
+            "end_column": 748
+          },
+          "passage_ids": [
+            "p183",
+            "p184",
+            "p185"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur dilakukan pada waktu malam hari di dalam sebuah rumah atau pekarangan yang tertutup yang ada di rumahnya atau di jalan umum atau di dalam kereta api atau trem yang sedang berjalan",
+          "source_span": {
+            "start_line": 186,
+            "start_column": 0,
+            "end_line": 188,
+            "end_column": 590
+          },
+          "passage_ids": [
+            "p186",
+            "p187",
+            "p188"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 161,
+    "end_line": 188,
+    "source_span": {
+      "start_line": 161,
+      "start_column": 0,
+      "end_line": 188,
+      "end_column": 590
+    },
+    "notes": [
+      "The source wording in lines 176 and 187 is malformed; the selected text is retained exactly."
+    ]
+  }
+}

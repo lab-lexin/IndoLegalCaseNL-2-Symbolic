@@ -1,0 +1,330 @@
+{
+  "packet_id": "8714dfd2f266d540de7595d30e705eb1",
+  "case_id": "8714dfd2f266d540de7595d30e705eb1",
+  "case_label": "8714dfd2f266d540de7595d30e705eb1.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/8714dfd2f266d540de7595d30e705eb1.xml",
+    "sha256": "02aed2544ddaa8f849f93d0e240c9963d9dca38d1735bcb3728d1801522ac16c",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 128,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p128"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa dalam unsur ini adalah orang sebagai subyek hukum yang mampu bertanggung jawab atas perbuatannya",
+      "line": 129,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "p129"
+    },
+    {
+      "text": "bahwa yang dimaksud barang siapa dalam perkara ini adalah terdakwa kuswandi alias vicky bin cece yang identitasnya telah disebutkan dalam surat dakwaan dan telah dibenarkan pula oleh terdakwa",
+      "line": 130,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "p130"
+    },
+    {
+      "text": "menimbang bahwa terdakwa selama menghadiri persidangan perkara ini ternyata dapat memahami dengan terang segala sesuatu yang berhubungan dengan dakwaan yang diajukan kepadanya dan dapat memberikan keterangan tentang apa apa yang telah diperbuatnya sehingga tidak ditemukan hal hal yang menerangkan bahwa terdakwa tidak mampu untuk bertanggung jawab terhadap perbuatannya",
+      "line": 131,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 370,
+      "id": "p131"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berkesimpulan bahwa unsur ini telah terpenuhi",
+      "line": 132,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 91,
+      "id": "p132"
+    },
+    {
+      "text": "ad 2 unsur mengambil suatu barang yang sebagian atau seluruhnya kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum yang dilakukan oleh dua orang bersama sama atau lebih dan dilakukan dengan masuk ke tempat kejahatan itu atau dapat mencapai barang yang diambilnya dengan jalan membongkar memecah atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 133,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 408,
+      "id": "p133"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah setiap tindakan yang membuat sebagian harta kekayaan orang lain menjadi berada dalam penguasaannya tanpa bantuan atau tanpa seijin orang lain tersebut atau untuk memutuskan hubungan yang masih ada antara orang lain itu dengan bagian harta kekayaan yang dimaksud",
+      "line": 134,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 315,
+      "id": "p134"
+    },
+    {
+      "text": "menimbang bahwa tentang pengertian benda yang dapat menjadi obyek tindak pidana pencurian adalah segala sesuatu yang merupakan bagian dari harta kekayaan seseorang yang dapat diambil oleh orang lain",
+      "line": 135,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "p135"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan kepunyaan orang lain tidaklah perlu bahwa orang lain tersebut harus diketahui secara pasti melainkan cukup jika pelaku mengetahui bahwa benda benda yang diambilnya tersebut bukan kepunyaan pelaku",
+      "line": 136,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 232,
+      "id": "p136"
+    },
+    {
+      "text": "menimbang bahwa menguasai barang secara melawan hukum berarti penguasaan secara sepihak oleh pemegang sebuah barang seolah olah ia adalah pemiliknya bertentangan dengan hak yang membuat benda tersebut berada padanya",
+      "line": 137,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 215,
+      "id": "p137"
+    },
+    {
+      "text": "menimbang bahwa hal itu berarti bahwa karena pelaku bukanlah merupakan pemilik dari benda yang telah diambilnya dari orang lain dengan sendirinya ia tidak berhak melakukan perbuatan perbuatan tertentu yang berkenaan dengan benda tersebut seolah olah ia adalah pemiliknya",
+      "line": 138,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 270,
+      "id": "p138"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dalam unsur ini maka dua orang atau lebih itu semuanya harus bertindak sebagai pembuat atau turut melakukan kitab undang undang hukum pidana kuhp r soesilo hal",
+      "line": 139,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 189,
+      "id": "p139"
+    },
+    {
+      "text": "253",
+      "line": 140,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 3,
+      "id": "p140"
+    },
+    {
+      "text": "menimbang bahwa dari fakta yang terungkap di persidangan cara yang paling mendekati telah dilakukan dalam perbuatan ini adalah membongkar",
+      "line": 141,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 137,
+      "id": "p141"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi keterangan terdakwa dan barang bukti maka didapat fakta ternyata pada hari senin tanggal 02 mei 2016 sekitar jam 02 00 wib terdakwa dan saksi usup datang ke counter handphone mandiri cell milik saksi heri kusnandar bin uttajudin yang terletak di kampung kedung desa titisan kecamatan sukalarang kabupaten sukabumi",
+      "line": 142,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 364,
+      "id": "p142"
+    },
+    {
+      "text": "menimbang bahwa awalnya terdakwa dan saksi usup berniat melakukan pencurian di cianjur tetapi saat melihat counter handphone tersebut kemudian terdakwa dan saksi usup melihat counter tersebut dalam keadaan tertutup lalu saksi usup menghentikan sepeda motor setelah itu saksi usup menunggu di luar counter untuk berjaga jaga lalu terdakwa mencongkel gembok counter menggunakan obeng dan masuk ke dalam counter dan setelah terdakwa mengambil handphone kemudian terdakwa dan saksi usup berputar arah dan kembali ke arah kota sukabumi",
+      "line": 143,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 530,
+      "id": "p143"
+    },
+    {
+      "text": "menimbang bahwa handphone yang terdakwa ambil adalah 2 dua unit handphone merk mito warna putih 1 satu unit handphone merk mito warna pink 1 satu handphone merk mito warna hitam putih 1 satu unit handphone merk evercoss warna hitam 1 satu unit handphone merk evercoss type q warna merah 2 dua unit handphone merk cross warna hitam 1 satu unit handphone merk asiafone warna hitam 1 satu unit handphone merk cross warna putih 1 satu unit handphone merk samsung warna hitam 1 satu unit handphone merk blackberry curve warna hitam putih 1 satu unit handphone merk blackberry bold warna hitam dan 1 satu unit handphone merk zenfone 2 lanser warna hitam",
+      "line": 144,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 647,
+      "id": "p144"
+    },
+    {
+      "text": "menimbang bahwa tidak ada ijin dari saksi heri kusnandar bin uttajudin terdakwa dan saksi usup mengambil handphone tersebut",
+      "line": 145,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 123,
+      "id": "p145"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta tersebut di atas maka terbukti bahwa terdakwa dan saksi usup telah memiliki niat untuk mengambil handphone milik saksi heri kusnandar bin uttajudin untuk menjadi dalam kekuasaan terdakwa dan saksi usup tanpa seijin saksi heri kusnandar bin uttajudin dimana handphone tersebut termasuk kategori benda karena merupakan bagian dari harta kekayaan dan seluruhnya milik saksi heri kusnandar bin uttajudin dan oleh karena barang barang tersebut bukan milik terdakwa maupun saksi usup sehingga dengan demikian terdakwa dan saksi usup telah menguasai secara melawan hukum",
+      "line": 146,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 597,
+      "id": "p146"
+    },
+    {
+      "text": "menimbang bahwa terdakwa dan saksi usup telah melakukan perbuatan tersebut secara bersama sama dimana terdakwa dan saksi usup pergi ke counter handphone milik saksi heri kusnandar bin uttajudin lalu saksi usup menunggu di atas motor untuk mengawasi keadaan sekitar sementara terdakwa mencongkel gembok counter menggunakan obeng dan masuk ke dalam counter kemudian mengambil handphone lalu terdakwa dan saksi usup berputar arah dan kembali ke arah kota sukabumi",
+      "line": 147,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 460,
+      "id": "p147"
+    },
+    {
+      "text": "menimbang bahwa dari fakta yang terungkap di persidangan cara yang paling mendekati telah dilakukan dalam perbuatan ini adalah membongkar yaitu mencongkel gembok counter",
+      "line": 148,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 169,
+      "id": "p148"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta tersebut majelis berkesimpulan bahwa dengan demikian unsur ini telah terbukti",
+      "line": 149,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 111,
+      "id": "p149"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan yang berbentuk tunggal sehingga majelis hakim akan membuktikan dakwaan sebagaimana diatur dalam pasal 363 ayat 1 ke 4 dan 5 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 124,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 244,
+      "id": "c124"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 125,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c125"
+    },
+    {
+      "text": "2 mengambil suatu barang yang sebagian atau seluruhnya kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum yang dilakukan oleh dua orang bersama sama atau lebih dan dilakukan dengan masuk ke tempat kejahatan itu atau dapat mencapai barang yang diambilnya dengan jalan membongkar memecah atau memanjat atau dengan jalan memakai kunci palsu peintah palsu atau pakaian jabatan palsu",
+      "line": 126,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 398,
+      "id": "c126"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 127,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c127"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-4 dan ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 124,
+        "start_column": 0,
+        "end_line": 149,
+        "end_column": 111
+      },
+      "passage_ids": [
+        "p128",
+        "p129",
+        "p130",
+        "p131",
+        "p132",
+        "p133",
+        "p134",
+        "p135",
+        "p136",
+        "p137",
+        "p138",
+        "p139",
+        "p140",
+        "p141",
+        "p142",
+        "p143",
+        "p144",
+        "p145",
+        "p146",
+        "p147",
+        "p148",
+        "p149"
+      ],
+      "context_ids": [
+        "c124",
+        "c125",
+        "c126",
+        "c127"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 128,
+            "start_column": 0,
+            "end_line": 132,
+            "end_column": 91
+          },
+          "passage_ids": [
+            "p128",
+            "p129",
+            "p130",
+            "p131",
+            "p132"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil suatu barang ...",
+          "source_span": {
+            "start_line": 133,
+            "start_column": 0,
+            "end_line": 149,
+            "end_column": 111
+          },
+          "passage_ids": [
+            "p133",
+            "p134",
+            "p135",
+            "p136",
+            "p137",
+            "p138",
+            "p139",
+            "p140",
+            "p141",
+            "p142",
+            "p143",
+            "p144",
+            "p145",
+            "p146",
+            "p147",
+            "p148",
+            "p149"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 124,
+    "end_line": 149,
+    "source_span": {
+      "start_line": 124,
+      "start_column": 0,
+      "end_line": 149,
+      "end_column": 111
+    },
+    "notes": [
+      "Rujukan R. Soesilo pada Ad 2 terpisah antara baris 139 dan 140 (hal / 253); teks sumber dipertahankan."
+    ]
+  }
+}

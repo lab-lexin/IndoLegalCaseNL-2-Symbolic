@@ -1,0 +1,347 @@
+{
+  "packet_id": "b1e8bab1a30260acd0ebc4e721f0dec9",
+  "case_id": "b1e8bab1a30260acd0ebc4e721f0dec9",
+  "case_label": "b1e8bab1a30260acd0ebc4e721f0dec9.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/b1e8bab1a30260acd0ebc4e721f0dec9.xml",
+    "sha256": "8876bce8536a34896383f40293df401ca5f24660e8701b8b2171390963d9f8c6",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 105,
+      "section": "fakta",
+      "column_start": 87,
+      "column_end": 104,
+      "id": "p105"
+    },
+    {
+      "text": "menimbang bahwa menurut buku pedoman pelaksanaan tugas dan administrasi buku ii edisi revisi tahun 1997 halaman 209 dari mahkamah agung ri dan putusan mahkamah agung ri no 1398 k pid 1994 tanggal 30 juni 1995 kata setiap orang atau hij disamakan pengertiannnya dengan kata barang siapa adalah setiap orang atau siapa saja yang menjadi subjek hukum sebagai pendukung hak dan kewajiban dan dapat diminta langsung pertanggung jawabannya dalam segala tindakan",
+      "line": 106,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 455,
+      "id": "p106"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur barang siapa mengandung pengertian orang atau manusia sebagai subyek hukum pelaku tindak pidana dalam hal ini dimuka persidangan identitasnya cocok dengan identitas sebagaimana tercantum dalam surat dakwaan sehingga dalam perkara ini tidak terdapat kesalahan orang terdakwa",
+      "line": 107,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 311,
+      "id": "p107"
+    },
+    {
+      "text": "menimbang bahwa dipersidangan atas pertanyaan majelis hakim terdakwa ricky alias kiki bin alm johan mampu dan tanggap serta tegas menjawab semua pertanyaan yang diajukan oleh majelis hakim sehingga berpendapat dipandang sebagai orang yang dapat mempertanggungjawabkan perbuatan yang dilakukannnya",
+      "line": 108,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 296,
+      "id": "p108"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas majelis hakim berkeyakinan unsur kesatu ini telah terpenuhi menurut hukum",
+      "line": 109,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "p109"
+    },
+    {
+      "text": "ad 2 mengambil barang sesuatu",
+      "line": 110,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 29,
+      "id": "p110"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta dipersidangan yaitu dari keterangan seluruh saksi yang bersesuaian satu dengan lainnya dikaitkan dengan barang bukti diperoleh fakta hukum bahwa benar pada hari jumat tanggal 15 juni 2018 sekira pukul 14 00 wib di jalan lurah no 65 rt 01 rw 17 kel karang mekar kec cimahi tengah kota cimahi terdakwa bersama sama dengan alex dpo telah mengambil barang barang milik saksi erick bastian karnasetia bin alm rida karnasetia berupa 1 satu buah laptop merk acer beserta tas laptop dan chargernya 1 satu buah perhiasan cincin batu akik warna biru 1 satu buah jam tangan merk guess dan teman terdakwa alex dpo yang berhasil melarikan diri dengan membawa 2 dua buah kamera merk go pro dan cannon dan 1 satu buah hp merk i phone yang bernilai ekonomis kurang lebih rp 15 000 000 lima belas juta rupiah dari dalam rumah rumah saksi erick bastian karnasetia bin alm rida karnasetia yang sedang ditinggal oleh saksi erick dan keluarga dan barang tersebut telah berpindah dari tempat semula",
+      "line": 111,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1016,
+      "id": "p111"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas majelis hakim berkeyakinan unsur kedua ini telah terpenuhi menurut hukum",
+      "line": 112,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 129,
+      "id": "p112"
+    },
+    {
+      "text": "ad 3 yang sebagian atau seluruhnya milik orang lain dengan barang bukti diperoleh fakta hukum bahwa berdasarkan keterangan saksi saksi dan terdakwa didalam persidangan bahwa benar pada hari jumat tanggal 15 juni 2018 sekira pukul 14 00 wib di jalan lurah no 65 rt 01 rw 17 kel karang mekar kec cimahi tengah kota cimahi terdakwa bersama sama dengan alex dpo telah mengambil barang barang berupa 1 satu buah laptop merk acer beserta tas laptop dan chargernya 1 satu buah perhiasan cincin batu akik warna biru 1 satu buah jam tangan merk guess dan teman terdakwa alex dpo yang berhasil melarikan diri dengan membawa 2 dua buah kamera merk go pro dan cannon dan 1 satu buah hp merk i phone dimana 1 satu buah laptop merk acer beserta tas laptop dan chargernya 1 satu buah perhiasan cincin batu akik warna biru 1 satu buah jam tangan merk guess dan teman terdakwa alex dpo yang berhasil melarikan diri dengan membawa 2 dua buah kamera merk go pro dan cannon dan 1 satu buah hp merk i phone adalah milik saksi erick bastian karnasetia bin alm rida karnasetia bukan milik terdakwa",
+      "line": 113,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1074,
+      "id": "p113"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas majelis hakim berkeyakinan unsur ketiga ini telah terpenuhi menurut hukum",
+      "line": 114,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "p114"
+    },
+    {
+      "text": "ad 4 dengan maksud untuk dimiliki dengan melawan hak",
+      "line": 115,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "p115"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta dipersidangan yaitu dari keterangan seluruh saksi yang bersesuaian satu dengan lainnya dikaitkan dengan barang bukti diperoleh fakta hukum bahwa berdasarkan keterangan saksi fauzi nur setiabudi bin aa setiabudi dan saksi erick bastian karnasetia bin alm rida karnasetia dan ditambah pula dengan keterangan dari terdakwa yang pada pokoknya menerangkan bahwa barang berupa 1 satu buah laptop merk acer beserta tas laptop dan chargernya 1 satu buah perhiasan cincin batu akik warna biru 1 satu buah jam tangan merk guess dan teman terdakwa alex dpo yang berhasil melarikan diri dengan membawa 2 dua buah kamera merk go pro dan cannon dan 1 satu buah hp merk i phone yang diambil terdakwa bersama sama dengan alex dpo dari dari dalam rumah saksi erick bastian karnasetia bin alm rida karnasetia yang sedang ditinggal oleh saksi erick dan keluarga milik dari saksi erick bastian karnasetia bin alm rida karnasetia tersebut dengan maksud untuk dimiliki terdakwa dan alex dpo dan nantinya untuk dijual oleh alex dan terdakwa dan uangnya akan dibagi berdua dan terdakwa menyadari bahwa atas barang tersebut terdakwa tidak mempunyai hak dan juga tidak mendapat ijin dari pemiliknya yakni saksi erick bastian karnasetia bin alm rida karnasetia",
+      "line": 116,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1273,
+      "id": "p116"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas majelis hakim berkeyakinan unsur keempat ini telah terpenuhi menurut hukum",
+      "line": 117,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "p117"
+    },
+    {
+      "text": "ad 5 dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 118,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p118"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta dipersidangan yaitu dari keterangan seluruh saksi yang bersesuaian satu dengan lainnya dikaitkan dengan barang bukti diperoleh fakta hukum bahwa terdakwa dalam melakukan perbuatannya dilakukan secara bersama sama dengan alex dpo pada hari jumat tanggal 15 juni 2018 sekira pukul 14 00 wib di jalan lurah no 65 rt 01 rw 17 kel karang mekar kec cimahi tengah kota cimahi terdakwa bersama sama dengan alex dpo dilakukan dengan cara bermula pada hari rabu tanggal 13 juni 2018 sekira pukul 16 00 wib teman terdakwa alex dpo menelepon terdakwa lalu mengatakan akan ke tempat terdakwa hari kamis tanggal 14 juni 2018 dan alex mengajak terdakwa untuk mencari sasaran rumah kosong lalu terdakwa menjawab siap kemudian pada hari kamis 14 juni 2018 alex menelepon terdakwa dan minta dijemput dari terminal leuwipanjang bandung selenjutnya setelah terdakwa menjemput alex kemudian terdakwa bawa ke kontrakan terdakwa dan bermalam di kontrakan terdakwa lalu di kontrakan alex dan terdakwa berbincang bincang mematangkan rencana untuk mencari rumah kosong yang ditinggal penghuninya untuk mengambil barang barang yang apabila dapat barang barang tersebut akan dijual oleh alex dan terdakwa dan uangnya akan dibagi berdua",
+      "line": 119,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1247,
+      "id": "p119"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas majelis hakim berkeyakinan unsur kelima ini telah terpenuhi menurut hukum",
+      "line": 120,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "p120"
+    },
+    {
+      "text": "ad 6 untuk sampai pada barang yang diambil dilakukan dengan cara merusak atau mencongkel dibawa setelah terbuka kemudian alex masuk ke dalam rumah kemudian mencari dan mengacak ngacak isi lemari kemudian mengambil 1 satu buah laptop merk acer beserta tas laptop dan chargernya 1 satu buah perhiasan cincin batu akik warna biru 1 satu buah jam tangan merk guess 2 dua buah kamera merk go pro dan cannon dan 1 satu buah hp merk i phone milik saksi eric dan alex berada di dalam rumah selama kurang lebih setengah jam kemudian alex keluar rumah melalui jendela depan lagi dan menyerahkan tas punggung serta tas yang isinya laptop kepada terdakwa lalu naik motor berboncengan dengan posisi terdakwa dibelakang sambil membawa tas punggung dan tas yang ada laptopnya sedangkan alex membawa tas kamera berikut isinya dengan cara diselendangkan di dadanya dan tidak lama setelah menginggalkan rumah terdakwa dan alex berpapasan dengan saksi fauzi nur setiabudi bin aa setiabudi yang baru pulang dari bekasi dengan memakai kendaraan",
+      "line": 121,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1023,
+      "id": "p121"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas majelis hakim berkeyakinan unsur ke enam ini telah terpenuhi menurut hukum",
+      "line": 122,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "p122"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa dari fakta fakta yang terungkap dipersidangan tersebut majelis hakim akan meneliti apakah terdakwa tersebut telah terbukti secara dan meyakinkan melakukan perbuatan sebagaimana didakwakan oleh penuntut umum",
+      "line": 101,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 222,
+      "id": "c101"
+    },
+    {
+      "text": "menimbang bahwa terdakwa oleh penuntut umum telah didakwa melakukan perbuatan sebagaimana diatur dan diancam pidana melanggar pasal 363 ayat 1 ke 4 kuhp idana yang mengandung unsur unsur sebagai berikut",
+      "line": 102,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 202,
+      "id": "c102"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 103,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c103"
+    },
+    {
+      "text": "2 mengambil barang sesuatu 3 yang sebagian atau seluruhnya milik orang lain 4 dengan maksud untuk dimiliki secara melawan hukum 5 yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 104,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 187,
+      "id": "c104"
+    },
+    {
+      "text": "6 untuk sampai pada barang yang diambil dilakukan dengan jalan merusak atau mencongkel",
+      "line": 105,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "c105"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke 4 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 102,
+        "start_column": 0,
+        "end_line": 122,
+        "end_column": 131
+      },
+      "passage_ids": [
+        "p105",
+        "p106",
+        "p107",
+        "p108",
+        "p109",
+        "p110",
+        "p111",
+        "p112",
+        "p113",
+        "p114",
+        "p115",
+        "p116",
+        "p117",
+        "p118",
+        "p119",
+        "p120",
+        "p121",
+        "p122"
+      ],
+      "context_ids": [
+        "c102",
+        "c103",
+        "c104",
+        "c105"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 barang siapa",
+          "source_span": {
+            "start_line": 105,
+            "start_column": 87,
+            "end_line": 109,
+            "end_column": 130
+          },
+          "passage_ids": [
+            "p105",
+            "p106",
+            "p107",
+            "p108",
+            "p109"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 mengambil barang sesuatu",
+          "source_span": {
+            "start_line": 110,
+            "start_column": 0,
+            "end_line": 112,
+            "end_column": 129
+          },
+          "passage_ids": [
+            "p110",
+            "p111",
+            "p112"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 yang sebagian atau seluruhnya milik orang lain",
+          "source_span": {
+            "start_line": 113,
+            "start_column": 0,
+            "end_line": 114,
+            "end_column": 130
+          },
+          "passage_ids": [
+            "p113",
+            "p114"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 dengan maksud untuk dimiliki dengan melawan hak",
+          "source_span": {
+            "start_line": 115,
+            "start_column": 0,
+            "end_line": 117,
+            "end_column": 131
+          },
+          "passage_ids": [
+            "p115",
+            "p116",
+            "p117"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "ad 5 dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 118,
+            "start_column": 0,
+            "end_line": 120,
+            "end_column": 130
+          },
+          "passage_ids": [
+            "p118",
+            "p119",
+            "p120"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "ad 6 untuk sampai pada barang yang diambil dilakukan dengan cara merusak atau mencongkel",
+          "source_span": {
+            "start_line": 121,
+            "start_column": 0,
+            "end_line": 122,
+            "end_column": 131
+          },
+          "passage_ids": [
+            "p121",
+            "p122"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 101,
+    "end_line": 122,
+    "source_span": {
+      "start_line": 101,
+      "start_column": 0,
+      "end_line": 122,
+      "end_column": 131
+    },
+    "notes": [
+      "The analysis introduction at line 102 cites Pasal 363 ayat 1 ke 4, while the indictment and the element inventory/final citation include ke 5; the source inconsistency is preserved.",
+      "The Ad 6 text begins mid-sentence after its heading; its source wording is preserved."
+    ]
+  }
+}

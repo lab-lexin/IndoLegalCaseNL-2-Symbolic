@@ -1,0 +1,380 @@
+{
+  "packet_id": "28348da33d32a02dab268351c191518d",
+  "case_id": "28348da33d32a02dab268351c191518d",
+  "case_label": "28348da33d32a02dab268351c191518d.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/28348da33d32a02dab268351c191518d.xml",
+    "sha256": "8e0040077c5099cbdbca8b9f39337ab81610c1d0b63d98648338739acab6aeda",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa menimbang bahwa yang dimaksud dengan unsur di atas adalah orang sebagai subjek hukum baik laki laki maupun perempuan dimana orang tersebut mampu bertindak sendiri dihadapan hukum sehat jasmani dan rohani yang dalam perkara ini penuntut umum telah menghadapkan terdakwa heru kusnadi bin aceng suparman ke depan persidangan dengan identitas terdakwa sebagaimana dalam surat dakwaan penuntut umum serta terdakwa mampu menjawab seluruh pertanyaan dengan baik serta mampu mengikuti persidangan dengan baik pula",
+      "line": 110,
+      "section": "fakta_hukum",
+      "column_start": 93,
+      "column_end": 622,
+      "id": "p110"
+    },
+    {
+      "text": "dengan demikian menurut majelis hakim unsur ini telah terpenuhi",
+      "line": 111,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 63,
+      "id": "p111_1"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap mengusai barang yang dicuri",
+      "line": 111,
+      "section": "fakta_hukum",
+      "column_start": 64,
+      "column_end": 494,
+      "id": "p111_2"
+    },
+    {
+      "text": "menimbang bahwa sebelum mempertimbangkan dan menilai apakah unsur unsur tersebut telah terpenuhi atau tidak maka sebelumnya majelis hakim akan mendefinisikan terlebih dahulu hal hal sebagai berikut",
+      "line": 112,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 197,
+      "id": "p112"
+    },
+    {
+      "text": "mengambil memindahkan suatu barang secara fisik atau non fisik baik dilakukan secara langsung atau tidak langsung barang mana sebelumnya tidak berada di dalam penguasaannya",
+      "line": 113,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 172,
+      "id": "p113"
+    },
+    {
+      "text": "barang sesuatu adalah sesuatu objek yang dalam lalu lintas perdagangan benda tetap atau bergerak berwujud atau tidak berwujud",
+      "line": 114,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 125,
+      "id": "p114"
+    },
+    {
+      "text": "yang sama sekali milik orang lain bahwa definisi dari frase ini memiliki keterkaitan yang erat dengan definisi sebelumnya yaitu bahwa suatu barang adalah sepenuhnya bukan milik terdakwa oleh karena adanya alas hak yang cukup dari orang lain yang menyatakan bahwa barang tersebut adalah miliknya",
+      "line": 115,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 294,
+      "id": "p115"
+    },
+    {
+      "text": "dengan maksud akan memiliki barang itu secara melawan hak adalah suatu kehendak atau niat yang sejak semula sudah ada pada diri terdakwa untuk mendapatkan kenikmatan dari suatu barang yang akan didapatkan dengan cara cara tertentu yang tidak diperbolehkan secara hukum dalam memperoleh suatu hak atas barang dan memperlakukan barang tersebut seolah olah miliknya sendiri",
+      "line": 116,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 370,
+      "id": "p116"
+    },
+    {
+      "text": "kekerasan atau ancaman kekerasan tersebut harus dilakukan kepada orang bukan kepada barang dan dapat dilakukan sebelumnya pada saat atau setelah pencurian itu dilakukan menurut doktrin kekerasaan adalah setiap perbuatan yang terdiri atas digunakan nya kekuatan badan yang tidak ringan atau agak berat yang ditujukan kepada orang yang menjadikan tidak berdaya penggunaan kekuatan fisik adalah ciri dari kekerasan yang membedakan nya dengan ancaman kekerasan yang membuat secara psikis pada orang menjadi tidak berdaya",
+      "line": 117,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 516,
+      "id": "p117"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi terdakwa dihubungkan dengan barang bukti terungkap fakta hukum sebagai berikut",
+      "line": 118,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 129,
+      "id": "p118"
+    },
+    {
+      "text": "bahwa pada hari kamis tanggal 05 juli 2018 atau sekitar pukul 12 30 wib anak saksi wenda irawan sedang ada di belakang rumah dan sedang memegang 1 satu buah handphone oppo _unk_ warna emas dengan nomer sim",
+      "line": 119,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 205,
+      "id": "p119"
+    },
+    {
+      "text": "089 535 826 9009 milik saksi wawan irawan bin alm taryadi kemudian datang terdakwa heru kusnadi bina aceng suparman dengan mengendarai sepeda motor honda beat warna hitam no pol d 4462 hy bersama dengan sdr yudi rudiana selanjutnya sdr yudi rudiana menunggu dipinggir jalan untuk mengawasi keadaan sekitar",
+      "line": 120,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 305,
+      "id": "p120"
+    },
+    {
+      "text": "bahwa terdakwa heru kusnadi bin aceng suparman menghampiri saksi wenda irawan",
+      "line": 121,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "p121"
+    },
+    {
+      "text": "bahwa terdakwa heru kusnadi bin aceng suparman meminjam handphone yang dipegang oleh saksi wenda irawan dan karena tidak diberikan handphone tersebut kemudian dengan menggunakan tangan terdakwa heru kusnadi bin aceng suparman merebut dengan cara menarik 1 satu buah handphone oppo _unk_ warna emas dari tangan saksi wenda irawan kemudian mendorong dada saksi wenda irawan dan menendang kaki kiri saksi wenda irawan hingga jatuh setelah itu terdakwa heru kusnadi bin aceng suparman kabur menggunakan sepeda motor dengan membawa handphone milik saksi wawan irawan bin alm taryadi tanpa seizin saksi wawan irawan bin alm taryadi",
+      "line": 122,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 625,
+      "id": "p122"
+    },
+    {
+      "text": "bahwa anak saksi wenda irawan teriak maling tidak berapa lama kemudian terdakwa heru kusnadi bin aceng suparman berhasil diamankan oleh warga sekitar sedangkan handphone milik saksi wawan irawan bin alm taryadi hilang pada saat di keramaian selanjutnya terdakwa heru kusnadi bin aceng suparman di serahkan ke pihak kepolisian",
+      "line": 123,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 325,
+      "id": "p123"
+    },
+    {
+      "text": "bahwa akibat perbuatan terdakwa heru kusnadi bin aceng suparman bersama sama dengan sdr yudi rudiana belum tertangkap menyebabkan saksi wawan irawan bin alm taryadi mengalami kerugian sebesar rp 4 000 000 empat juta rupiah dan anak saksi wenda irawan mengalami luka memer di bagian kaki kiri dan sempat mendapatkan perawat medis di rsud al ihsan baleendah berdasarkan surat visum et repertum nomer",
+      "line": 124,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 397,
+      "id": "p124"
+    },
+    {
+      "text": "1099 vii 2018 rsud al ihsan pada rumah sakit umum daerah al ihsan provinsi jawa barat tertanggal 05 juli 2018 oleh dokter eri suhaeri telah memeriksa nama wenda irawan alias bebek dengan hasil pemeriksaan luka dibagian lutut kaki dengan kesimpulan berdasarkan hasil pemeriksaan bahwa pasien mengalami luka dibagian lutut kaki yang diduga akibat benturan dengan benda tumpul",
+      "line": 125,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 373,
+      "id": "p125"
+    },
+    {
+      "text": "bahwa keluarga terdakwa telah memberikan uang sebesar rp 2 000 000 dua juta rupiah kepada saksi wawan untuk penggantian 1 satu buah handphone oppo _unk_ yang hilang dengan demikian majelis hakim berpendapat bahwa unsur ini telah terpenuhi pada diri terdakwa",
+      "line": 126,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 257,
+      "id": "p126_1"
+    },
+    {
+      "text": "ad 3 unsur dilakukan bersama sama oleh dua orang atau lebih twee of meerverenigde personen",
+      "line": 126,
+      "section": "fakta_hukum",
+      "column_start": 258,
+      "column_end": 348,
+      "id": "p126_2"
+    },
+    {
+      "text": "menimbang bahwa unsur tersebut bersifat alternatif apabila salah satu telah terbukti maka unsur lainnya tidak perlu dipertimbangkan lagi",
+      "line": 127,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 136,
+      "id": "p127"
+    },
+    {
+      "text": "menimbang bahwa istilah bersama sama verenigde personen menunjukkan bahwa dua orang atau lebih mempunyai kehendak melakukan pencurian bersama sama jadi di sini diperlukan unsur bahwa para pelaku bersama sama mempunyai kesengajaan gezamenlijk opzet untuk melakukan pencurian tidak cukup apabila para pelaku itu secara kebetulan bersama sama melakukan pencurian di tempat yang sama apabila seorang pencuri melakukan pencurian di suatu tempat kemudian seorang pencuri lain ingin melakukan juga di tempat tersebut tanpa sepengatahuan pencuri yang pertama maka hal ini tidak pula termasuk istilah mencuri bersama sama sebagaimana diisyaratkan oleh pasal 363 1 butir 4 kuhp",
+      "line": 128,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 667,
+      "id": "p128"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi terdakwa dihubungkan dengan barang bukti yang diajukan dipersidangan terungkap fakta hukum bahwa terdakwa heru kusnadi bin aceng suparman bersama sama dengan sdr yudi rudiana belum tertangkap pada hari kamis tanggal 05 juli 2018 jam 12 30 wib bertempat kp bojongmalaka rt 01 03 desa bojongmalaka kecamatan baleendah kabupaten bandung terdakwa melihat saksi wenda irawan sedang ada di belakang rumah dan sedang memegang 1 satu buah handphone oppo _unk_ warna emas dengan nomer sim",
+      "line": 129,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 530,
+      "id": "p129"
+    },
+    {
+      "text": "089 535 826 9009 milik saksi wawan irawan bin alm taryadi kemudian datang terdakwa heru kusnadi bin aceng suparman dengan mengendarai sepeda motor honda beat warna hitam no pol d 4462 hy bersama dengan sdr yudi rudiana selanjutnya sdr yudi rudiana menunggu dipinggir jalan untuk mengawasi keadaan sekitar",
+      "line": 130,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 304,
+      "id": "p130"
+    },
+    {
+      "text": "bahwa terdakwa heru kusnadi bin aceng suparman menghampiri saksi wenda irawan kemudian terdakwa heru kusnadi bin aceng suparman meminjam handphone yang dipegang oleh saksi wenda irawan dan karena tidak diberikan handphone tersebut kemudian dengan menggunakan tangan terdakwa heru kusnadi bin aceng suparman merebut dengan cara menarik 1 satu buah handphone oppo _unk_ warna emas dari tangan saksi wenda irawan kemudian mendorong dada saksi wenda irawan dan menendang kaki kiri saksi wenda irawan hingga jatuh setelah itu terdakwa heru kusnadi bin aceng suparman kabur menggunakan sepeda motor dengan membawa handphone milik saksi wawan irawan bin alm taryadi tanpa seizin saksi wawan irawan bin alm taryadi",
+      "line": 131,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 706,
+      "id": "p131"
+    },
+    {
+      "text": "dengan demikian majelis hakim berpendapat bahwa unsur ini telah terpenuhi pada diri terdakwa",
+      "line": 132,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "p132"
+    }
+  ],
+  "context": [
+    {
+      "text": "bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 106,
+      "section": "fakta_hukum",
+      "column_start": 63,
+      "column_end": 251,
+      "id": "c106"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan yang berbentuk tunggal yaitu melakukan perbuatan sebagaimana diatur dalam pasal 365 ayat 1 dan ayat 2 ke 2 kuhp yang unsur unsurnya adalah sebagai berikut 1 unsur barang siapa",
+      "line": 107,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 248,
+      "id": "c107"
+    },
+    {
+      "text": "2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap mengusai barang yang dicuri",
+      "line": 108,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 427,
+      "id": "c108"
+    },
+    {
+      "text": "3 unsur perbuatan dilakukan oleh dua orang atau lebih",
+      "line": 109,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 53,
+      "id": "c109"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 110,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c110"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat (1) dan ayat (2) ke-2 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 107,
+        "start_column": 0,
+        "end_line": 132,
+        "end_column": 92
+      },
+      "passage_ids": [
+        "p110",
+        "p111_1",
+        "p111_2",
+        "p112",
+        "p113",
+        "p114",
+        "p115",
+        "p116",
+        "p117",
+        "p118",
+        "p119",
+        "p120",
+        "p121",
+        "p122",
+        "p123",
+        "p124",
+        "p125",
+        "p126_1",
+        "p126_2",
+        "p127",
+        "p128",
+        "p129",
+        "p130",
+        "p131",
+        "p132"
+      ],
+      "context_ids": [
+        "c107",
+        "c108",
+        "c109",
+        "c110"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 110,
+            "start_column": 93,
+            "end_line": 111,
+            "end_column": 64
+          },
+          "passage_ids": [
+            "p110",
+            "p111_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap mengusai barang yang dicuri",
+          "source_span": {
+            "start_line": 111,
+            "start_column": 64,
+            "end_line": 126,
+            "end_column": 258
+          },
+          "passage_ids": [
+            "p111_2",
+            "p112",
+            "p113",
+            "p114",
+            "p115",
+            "p116",
+            "p117",
+            "p118",
+            "p119",
+            "p120",
+            "p121",
+            "p122",
+            "p123",
+            "p124",
+            "p125",
+            "p126_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur dilakukan bersama sama oleh dua orang atau lebih",
+          "source_span": {
+            "start_line": 126,
+            "start_column": 258,
+            "end_line": 132,
+            "end_column": 92
+          },
+          "passage_ids": [
+            "p126_2",
+            "p127",
+            "p128",
+            "p129",
+            "p130",
+            "p131",
+            "p132"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 106,
+    "end_line": 132,
+    "source_span": {
+      "start_line": 106,
+      "start_column": 63,
+      "end_line": 132,
+      "end_column": 92
+    },
+    "notes": [
+      "Fakta pada baris 120 menulis nama terdakwa sebagai heru kusnadi bina aceng suparman; ejaan sumber dipertahankan."
+    ]
+  }
+}

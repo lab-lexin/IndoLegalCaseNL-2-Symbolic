@@ -1,0 +1,336 @@
+{
+  "packet_id": "80f710f48bd11941344f51f1b0cd3f0a",
+  "case_id": "80f710f48bd11941344f51f1b0cd3f0a",
+  "case_label": "80f710f48bd11941344f51f1b0cd3f0a.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/80f710f48bd11941344f51f1b0cd3f0a.xml",
+    "sha256": "27a7e0f92e69b1df51f61e43bd8819eefb42d710e6d888a5a57affefead30c61",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 113,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p113"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barangsiapa dalam perkara ini adalah terdakwa rasim bin ating yang dipersidangan telah membenarkan identitas mereka bahwa mereka adalah terdakwa yang dimaksudkan oleh penuntut umum dalam dakwaannya oleh karena itu unsur ini telah terpenuhi",
+      "line": 114,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 276,
+      "id": "p114"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang yang sama sekali atau sebagian kepunyaan orang lain",
+      "line": 115,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 87,
+      "id": "p115"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum tersebut diatas terdakwa mengambil 1 satu unit hp mito type t 66 milik saksi tarsinih binti carita 1 satu unit hp samsung type gt _unk_ milik saksi khusnul khotimah binti toni 1 satu unit hp samsung type j milik saksi atun tunera binti tosim 1 satu unit hp merk nokia express musik dan 1 satu unit hp advan tab 3 milik saksi tardi bin alm catim di rumah para saksi tersebut di desa wirapanjunan blok sabrang rt 10 rw 02 kec kandanghaur kab indramayu terdakwa masuk ke dalam rumah saksi tarsinih binti carita pada hari minggu tanggal 22 mei 2016 sekira jam 02 00 wib dengan cara mencongkel jendela kamar dengan menggunakan obeng terdakwa masuk ke dalam rumah saksi khusnul khotimah pada hari jumat tanggal 25 april 2016 sekira jam 24 00 wib dengan cara mencongkel jendela rumah menggunakan obeng terdakwa masuk kedalam rumah saksi atun tunera dan saksi tardi masing masing pada hari selasa tanggal 5 april 2016 sekira pukul 03 00 wib dan 04 00 wib dengan cara merusak pintu rumah saksi atun tunera dan mencongkel jendela rumah saksi tardi",
+      "line": 116,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1083,
+      "id": "p116"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian terdakwa telah terbukti mengambil barang yang seluruhnya kepunyaan saksi tarsinih binti carita saksi khusnul khotimah saksi atun tunera dan saksi tardi oleh karena itu unsur ini telah terpenuhi",
+      "line": 117,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 225,
+      "id": "p117"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud akan memiliki barang itu dengan melawan hak",
+      "line": 118,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p118"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana fakta hukum diatas tujuan terdakwa mengambil barang barang tersebut untuk terdakwa jual dan uangnya akan terdakwa gunakan untuk keperluan sehari hari namun barang yang terdakwa curi tersebut belum sempat terdakwa jual karena terdakwa terlebih dahulu diamankan dan ditangkap oleh polisi",
+      "line": 119,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 313,
+      "id": "p119"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian terdakwa tentulah mengambil barang barang tersebut dengan tanpa ijin dari saksi paino dengan maksud digunakan untuk keperluan sehari hari terdakwa oleh karena itu unsur ini telah terpenuhi",
+      "line": 120,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 220,
+      "id": "p120"
+    },
+    {
+      "text": "ad 4 unsur pada waktu malam dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya dilakukan oleh orang yang ada disitu tiada dengan setahunya atau bertentangan dengan kemauannya orang yang berhak yang punya",
+      "line": 121,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 219,
+      "id": "p121"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum diatas terdakwa mengambil hp milik saksi tarsinih pada hari minggu tanggal 22 mei 2016 sekira jam 02 00 wib hp milik saksi khusnul khotimah pada hari jumat tanggal 25 april 2016 sekira jam 24 00 wib hp milik saksi atun tunera dan saksi tardi pada hari selasa tanggal 5 april 2016 sekira jam 03 00 wib dan 04 00 wib di rumah masing masing para saksi tersebut",
+      "line": 122,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 390,
+      "id": "p122"
+    },
+    {
+      "text": "menimbang bahwa waktu antara jam 24 00 wib sampai 04 00 wib masih dikatakan malam karena matahari sudah terbenam dan matahari belum terbit",
+      "line": 123,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 138,
+      "id": "p123"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian telah terbukti terdakwa mengambil barang barang milik saksi tarsinih saksi khusnul khotimah saksi atun tunera dan saksi tardi pada waktu malam hari dan tanpa sepengetahuan dari para saksi tersebut oleh karena itu unsur ini telah terpenuhi",
+      "line": 124,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 270,
+      "id": "p124"
+    },
+    {
+      "text": "ad 5 unsur yang dilakukan oleh tersalah dengan masuk ketempat kejahatan itu atau dapat mencapai barang untuk diambilnya dengan jalan membongkar memecah atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 125,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 245,
+      "id": "p125"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum diatas terdakwa masuk ke dalam rumah saksi tarsinih saksi khusnul khotimah dan saksi tardi dengan caramencongkel jendela dengan menggunakan obeng sedangkan terdakwa masuk ke dalam rumah saksi atun tunera dengan cara merusak pintu rumah",
+      "line": 126,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 268,
+      "id": "p126"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian terdakwa agar dapat mengambil barang barang milik saksi tarsinih saksi khusnul khotimah saksi atun tunera dan saksi tardi dengan cara membongkar jendela dan pintu rumah oleh karena itu unsur ini telah terpenuhi",
+      "line": 127,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 242,
+      "id": "p127"
+    },
+    {
+      "text": "ad 6 unsur dalam gabungan dari beberapa perbuatan yang masing masing harus dipandang sebagai perbuatan tersendiri sendiri dan yang masing masing menjadi kejahatan yang terancam dengan hukuman utama yang sejenis",
+      "line": 128,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 210,
+      "id": "p128"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana fakta fakta tersebut diatas terdakwa telah mengambil hp milik saksi tarsinih saksi khusnul khotimah saksi atun tunera dan saksi tardi pada waktu yang berbeda maka perbuatan terdakwa tersebut haruslah dipandang sebagai perbuatan tersendiri sendiri yang terancam dengan hukuman yang sejenis dengan demikian unsur ini telah terpenuhi",
+      "line": 129,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 358,
+      "id": "p129"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 108,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c108"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal 363 ayat 1 ke 3 dan ke 5 kuhp jo pasal 65 ayat 1 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 109,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 208,
+      "id": "c109"
+    },
+    {
+      "text": "1 barangsiapa 2 mengambil sesuatu barang yang sama sekali atau sebagian kepunyaan orang lain 3 dengan maksud akan memiliki barang itu dengan melawan hak 4 pada waktu malam dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya dilakukan oleh orang yang ada disitu tiada dengan setahunya atau bertentangan dengan kemauannya orang yang berhak yang punya",
+      "line": 110,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 363,
+      "id": "c110"
+    },
+    {
+      "text": "5 yang dilakukan oleh tersalah dengan masuk ketempat kejahatan itu atau dapat mencapai barang untuk diambilnya dengan jalan membongkar memecah atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu 6 dalam gabungan dari beberapa perbuatan yang masing masing harus dipandang sebagai perbuatan tersendiri sendiri dan yang masing masing menjadi kejahatan yang terancam dengan hukuman utama yang sejenis",
+      "line": 111,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 438,
+      "id": "c111"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 112,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c112"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-3 dan ke-5 KUHP jo. Pasal 65 ayat (1) KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 109,
+        "start_column": 0,
+        "end_line": 129,
+        "end_column": 358
+      },
+      "passage_ids": [
+        "p113",
+        "p114",
+        "p115",
+        "p116",
+        "p117",
+        "p118",
+        "p119",
+        "p120",
+        "p121",
+        "p122",
+        "p123",
+        "p124",
+        "p125",
+        "p126",
+        "p127",
+        "p128",
+        "p129"
+      ],
+      "context_ids": [
+        "c109",
+        "c110",
+        "c111",
+        "c112"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 113,
+            "start_column": 0,
+            "end_line": 114,
+            "end_column": 276
+          },
+          "passage_ids": [
+            "p113",
+            "p114"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu barang yang sama sekali atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 115,
+            "start_column": 0,
+            "end_line": 117,
+            "end_column": 225
+          },
+          "passage_ids": [
+            "p115",
+            "p116",
+            "p117"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur dengan maksud akan memiliki barang itu dengan melawan hak",
+          "source_span": {
+            "start_line": 118,
+            "start_column": 0,
+            "end_line": 120,
+            "end_column": 220
+          },
+          "passage_ids": [
+            "p118",
+            "p119",
+            "p120"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur pada waktu malam dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya dilakukan oleh orang yang ada disitu tiada dengan setahunya atau bertentangan dengan kemauannya orang yang berhak yang punya",
+          "source_span": {
+            "start_line": 121,
+            "start_column": 0,
+            "end_line": 124,
+            "end_column": 270
+          },
+          "passage_ids": [
+            "p121",
+            "p122",
+            "p123",
+            "p124"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur yang dilakukan oleh tersalah dengan masuk ketempat kejahatan itu atau dapat mencapai barang untuk diambilnya dengan jalan membongkar memecah atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 125,
+            "start_column": 0,
+            "end_line": 127,
+            "end_column": 242
+          },
+          "passage_ids": [
+            "p125",
+            "p126",
+            "p127"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6 unsur dalam gabungan dari beberapa perbuatan yang masing masing harus dipandang sebagai perbuatan tersendiri sendiri dan yang masing masing menjadi kejahatan yang terancam dengan hukuman utama yang sejenis",
+          "source_span": {
+            "start_line": 128,
+            "start_column": 0,
+            "end_line": 129,
+            "end_column": 358
+          },
+          "passage_ids": [
+            "p128",
+            "p129"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 108,
+    "end_line": 129,
+    "source_span": {
+      "start_line": 108,
+      "start_column": 0,
+      "end_line": 129,
+      "end_column": 358
+    },
+    "notes": [
+      "Pada baris 120, pertimbangan menyebut saksi paino meski korban yang disebut di dakwaan dan fakta hukum adalah Tarsinih, Khusnul Khotimah, Atun Tunera, dan Tardi."
+    ]
+  }
+}

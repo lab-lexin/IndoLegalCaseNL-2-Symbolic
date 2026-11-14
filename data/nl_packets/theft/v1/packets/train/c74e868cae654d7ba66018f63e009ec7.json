@@ -1,0 +1,722 @@
+{
+  "packet_id": "c74e868cae654d7ba66018f63e009ec7",
+  "case_id": "c74e868cae654d7ba66018f63e009ec7",
+  "case_label": "c74e868cae654d7ba66018f63e009ec7.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/c74e868cae654d7ba66018f63e009ec7.xml",
+    "sha256": "84e86fe7bd02ced2ef13678c96df790aea56f6b9488876c5e04ffc324e2f996e",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 134,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p134"
+    },
+    {
+      "text": "menimbang bahwa mengenai unsur barang siapa yang identik dengan unsur setiap orang dalam tindak pidana yang lain majelis hakim berpendapat unsur tersebut menunjuk kepada subyek hukum dari straafbaar feit dalam hal ini manusia pribadi natuurlijke persoon selaku pendukung hak dan kewajiban dan bukan sebagai badan hukum yang didakwa melakukan suatu perbuatan pidana sebagaimana yang dimaksud dalam surat dakwaan jaksa penuntut umum",
+      "line": 135,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 430,
+      "id": "p135"
+    },
+    {
+      "text": "menimbang bahwa majelis hakim berpendapat mengenai istilah barang siapa setiap orang sebagai unsur tindak pidana maka yang harus dipertimbangkan cukup apakah orang yang dihadapkan dipersidangan ini telah nyata dan sesuai dengan yang disebut dalam dakwaan dari jaksa penuntut umum",
+      "line": 136,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 279,
+      "id": "p136"
+    },
+    {
+      "text": "menimbang bahwa selama persidangan telah dihadapkan terdakwa bernama jasuli yang merupakan subyek hukum tersebut jika hal tersebut dikaitkan denganidentitas terdakwa dengan identitas sebagaimana tersebut dalam surat dakwaan jaksa penuntut umum bahwa dialah yang dimaksud oleh jaksa penuntut umum dalam surat dakwaan nya serta hal tersebut telah dibenarkan oleh terdakwa dan berdasarkan keterangan saksi saksi yang lain tidak terdapat sangkalan bahwa terdakwa adalah subyek atau pelaku dari tindak pidana ini sehingga dalam perkara ini tidak terdapat kesalahan orang error in persona yang diajukan ke muka persidangan",
+      "line": 137,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 616,
+      "id": "p137"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut diatas majelis berkeyakinan unsur pertama yaitu barang siapa telah terpenuhi",
+      "line": 138,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 126,
+      "id": "p138"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian milik orang lain",
+      "line": 139,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "p139"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud mengambil adalah memindahkan penguasaan nyata terhadap suatu barang ke dalam penguasaan nyata sendiri dari penguasaan nyata orang lain sedangkan yang dimaksud barang dalam hal ini merupakan segala sesuatu yang berwujud atau benda benda tidak berwujud bernilai ekonomis dan perbuatan mengambil sudah dikatakan selesai apabila barang tersebut sudah pindah tempat",
+      "line": 140,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 390,
+      "id": "p140"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta yang terungkap dipersidangan dari keterangan saksi saksi dan keterangan terdakwa dihubungkan pula dengan barang bukti terungkap fakta hukum bahwa terdakwa bersama sama saksi akhmad jasuli mohammad hotib irul pada hari selasa tanggai 26 agustus 2014 sekitar nopol l 4829 jf wama putih tahun 2013 milik saksi samuin di jalan raya desa jukong kec labang kab bangkalan",
+      "line": 141,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 397,
+      "id": "p141"
+    },
+    {
+      "text": "menimbang bahwa awalnya pada hari selasa tanggai 26 agustus 2014 sekitar jam 19 30 wib semua berkumpul di gardu di desa sanggra agung termasuk terdakwa saksi akhmad bukhori mohammad hotib irul sambil membicarakan masalah perampasan yang dilakukan sebelumnya setelah berkumpul akhirnya terdakwa bersama teman temannya berencana melakukan perampasan sepeda motor selanjutnya terdakwa membonceng sepeda motor honda beat saksi akhmad bukhori dengan posisi jasuli menyetir dan terdakwa ditengah serta hotib dibelakang sedangkan mohammat berboncengan dengan irul mengendarai sepeda motor suzuki satria kemudian bersama sama berangkat mencari sasaran",
+      "line": 142,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 643,
+      "id": "p142"
+    },
+    {
+      "text": "menimbang bahwa terdakwa selanjutnya bersama sama saksi akhmad bukhori mohammat irul dan hotib keliling mencari sasaran mulai dari jalan desa sendang desa jukong kamal socah pabrik es ujung piring dan kembali lagi ke kamal lalu kejalan desa jukong saat keliling mencari sasaran posisi terdakwa bersama teman temannya selalu bergantian dan saat terjadi perampasan posisi sepeda motor satria disetir saksi jasuli dan mohammat membonceng sedangkan sepeda motor honda beat disetri hotib terdakwa bonceng tengah dan irul bonceng dibelakang",
+      "line": 143,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 534,
+      "id": "p143"
+    },
+    {
+      "text": "menimbang bahwa setibanya di jalan raya desa jukong terdakwa bersama teman temannya menemukan sasaran yaitu seorang pengendara sepedfa motor yamaha mio soul terdakwa yang berboncengan dengansaksi samuin berhenti sedangkan terdakwa bersama hotib dan irul berada di belakang posisi saksi samuin perampasan dan pergi meninggalkan saksi samuin saksi jasuli sekitar jarak 100 meter ban sepeda motor honda beat bocor sehingga kemudian terdakwa bersama jasuli mohammat irul dan hotib berhenti saksi jasuli lalu mohammat megajak kembali menghadang saksi samuin sambil berkata masak orang lima pegang senjata tajam takut dengan satu orang biar nanti saya yang tengkar",
+      "line": 144,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 658,
+      "id": "p144"
+    },
+    {
+      "text": "menimbang bahwa kemudian terdakwa mendekati saksi samuin sambil menantangnya ayo kalau berani kalau mau tengkar dan saksi samuin merobohkan sepeda motomya lalu mundur sambil mengeluarkan clurit saat itu saksi jasuli membawa sebilah pisau terdakwa membawa sebilah pisau mohammat membawa sebilah clurit hotib membawa sebilah pisau dan irul membawa sebilah clurit",
+      "line": 145,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 360,
+      "id": "p145"
+    },
+    {
+      "text": "menimbang bahwa tidak lama kemudian datang seorang warga mendekat lalu bertanya ada apa ini lalu hotib membalasnya jangan ikut ikut ini masalah dendam tapi oleh saksi samuin membantahnya sambil berkata bukan masalah dendam tapi mau merampas sepeda motor saya mendengar hal tersebut lalu orang tersebut teriak rampok hingga akhimya terdengar oleh beberapa warga desa jukong kec labang yang berdatangan mengejar terdakwa bersama sama akhmad bukhori mohammad hotib irul saksi jasuli lalu melarikan diri membonceng mohammat dengan sepeda motor satria sedangkan hotib mengendarai honda beat sementara terdakwa dan irul tertinggal lari entah kemana dan akhirnya tertangkap oleh",
+      "line": 146,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 671,
+      "id": "p146"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa mengambil sepeda motor milik saksi samuin layaknya motor sendiri tanpa ijin dari pemiliknya majelis hakim yakini terdakwa telah mengambil barang milik orang lain yang bukan milik terdakwa",
+      "line": 147,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 222,
+      "id": "p147"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berkesimpulan unsur mengambil sesuatu barang yang seluruhnya atau sebagian milik orang lain telah terpenuhi",
+      "line": 148,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 153,
+      "id": "p148"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 149,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p149"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dalam unsur ini adalah bahwa terdakwa bermaksud menguasai barang yang diambilnya untuk dikuasainya seperti barang kepunyaan terdakwa sendiri hal ini dilakukan di luar cara cara yang ditentukan untuk memperoleh hak milik atas suatu barang menurut hukum",
+      "line": 150,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 281,
+      "id": "p150"
+    },
+    {
+      "text": "menimbang bahwa unsur ini mensyaratkan bahwa pengambilan barang dimaksud haruslah dilakukan dengan maksud untuk dimiliki artinya terdakwa haruslah memiliki niat untuk memiliki barang tersebut",
+      "line": 151,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "p151"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta yang terungkap dipersidangan dari keterangan saksi saksi dan keterangan terdakwa dihubungkan pula dengan barang bukti terungkap fakta hukum bahwa terdakwa bersama sama saksi akhmad jasuli mohammad hotib irul pada hari selasa tanggai 26 agustus 2014 sekitar jam nopol l 4829 jf wama putih tahun 2013 milik saksi samuin di jalan raya desa jukong kec labang kab bangkalan",
+      "line": 152,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 401,
+      "id": "p152"
+    },
+    {
+      "text": "menimbang bahwa awalnya pada hari selasa tanggai 26 agustus 2014 sekitar jam 19 30 wib semua berkumpul di gardu di desa sanggra agung termasuk terdakwa saksi akhmad bukhori mohammad hotib irul sambil membicarakan masalah perampasan yang dilakukan sebelumnya setelah berkumpul akhirnya terdakwa bersama teman temannya berencana melakukan perampasan sepeda motor selanjutnya terdakwa membonceng sepeda motor honda beat saksi akhmad bukhori dengan posisi jasuli menyetir dan terdakwa ditengah serta hotib dibelakang sedangkan mohammat berboncengan dengan irul mengendarai sepeda motor suzuki satria kemudian bersama sama berangkat mencari sasaran",
+      "line": 153,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 643,
+      "id": "p153"
+    },
+    {
+      "text": "menimbang bahwa terdakwa selanjutnya bersama sama saksi akhmad bukhori mohammat irul dan hotib keliling mencari sasaran mulai dari jalan desa sendang desa jukong kamal socah pabrik es ujung piring dan kembali lagi ke kamal lalu kejalan desa jukong saat keliling mencari sasaran posisi terdakwa bersama teman temannya selalu bergantian dan saat terjadi perampasan posisi sepeda motor satria disetir saksi jasuli dan mohammat membonceng sedangkan sepeda motor honda beat disetri hotib terdakwa bonceng tengah dan irul bonceng dibelakang",
+      "line": 154,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 534,
+      "id": "p154"
+    },
+    {
+      "text": "menimbang bahwa setibanya di jalan raya desa jukong terdakwa bersama teman temannya menemukan sasaran yaitu seorang pengendara sepedfa motor yamaha mio soul terdakwa yang berboncengan dengansaksi samuin berhenti sedangkan terdakwa bersama hotib dan irul berada di belakang posisi saksi samuin perampasan dan pergi meninggalkan saksi samuin saksi jasuli sekitar jarak 100 meter ban sepeda motor honda beat bocor sehingga kemudian terdakwa bersama jasuli mohammat irul dan hotib berhenti saksi jasuli lalu mohammat megajak kembali menghadang saksi samuin sambil berkata masak orang lima pegang senjata tajam takut dengan satu orang biar nanti saya yang tengkar",
+      "line": 155,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 658,
+      "id": "p155"
+    },
+    {
+      "text": "menimbang bahwa kemudian terdakwa mendekati saksi samuin sambil menantangnya ayo kalau berani kalau mau tengkar dan saksi samuin merobohkan sepeda motomya lalu mundur sambil mengeluarkan clurit saat itu saksi jasuli membawa sebilah pisau terdakwa membawa sebilah pisau mohammat membawa sebilah clurit hotib membawa sebilah pisau dan irul membawa sebilah clurit",
+      "line": 156,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 360,
+      "id": "p156"
+    },
+    {
+      "text": "menimbang bahwa tidak lama kemudian datang seorang warga mendekat lalu bertanya ada apa ini lalu hotib membalasnya jangan ikut ikut ini masalah dendam tapi oleh saksi samuin membantahnya sambil berkata bukan masalah dendam tapi mau merampas sepeda motor saya mendengar hal tersebut lalu orang tersebut teriak rampok hingga akhimya terdengar oleh beberapa warga desa jukong kec labang yang berdatangan mengejar terdakwa bersama sama akhmad bukhori mohammad hotib irul saksi jasuli lalu melarikan diri membonceng mohammat dengan sepeda motor satria sedangkan hotib mengendarai honda beat sementara terdakwa dan irul tertinggal lari entah kemana dan akhirnya tertangkap olehterdakwa mengambil sepeda motor milik dengan melakukan pengancaman menggunakan kekerasan senjata tajam terhadap pemiliknya yaitu saksi samuin majelis hakim yakini terdakwa telah melakukan perbuatan melawan hukum",
+      "line": 157,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 882,
+      "id": "p157"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berkesimpulan unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 158,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "p158"
+    },
+    {
+      "text": "ad 4 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 159,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p159"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta yang terungkap dipersidangan dari keterangan saksi saksi dan keterangan terdakwa dihubungkan pula dengan barang bukti terungkap fakta hukum bahwa terdakwa bersama sama saksi akhmad jasuli mohammad hotib irul pada hari selasa tanggai 26 agustus 2014 sekitar jam 23 00 wib melakukan percobaan perampasan sepeda motor yamaha mio soul nopol l 4829 jf wama putih tahun 2013 milik saksi samuin di jalan raya desa jukong kec labang kab bangkalan",
+      "line": 160,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 471,
+      "id": "p160"
+    },
+    {
+      "text": "menimbang bahwa awalnya pada hari selasa tanggai 26 agustus 2014 sekitar jam 19 30 wib semua berkumpul di gardu di desa sanggra agung termasuk terdakwa saksi akhmad bukhori mohammad hotib irul sambil membicarakan masalah perampasan yang dilakukan sebelumnya setelah berkumpul akhirnya terdakwa bersama teman temannya berencana melakukan perampasan sepeda motor selanjutnya terdakwa membonceng sepeda motor honda beat saksi akhmad bukhori dengan posisi jasuli menyetir dan terdakwa ditengah serta hotib dibelakang sedangkan mohammat berboncengan dengan irul mengendarai",
+      "line": 161,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 568,
+      "id": "p161"
+    },
+    {
+      "text": "menimbang bahwa terdakwa selanjutnya bersama sama saksi akhmad bukhori mohammat irul dan hotib keliling mencari sasaran mulai dari jalan desa sendang desa jukong kamal socah pabrik es ujung piring dan kembali lagi ke kamal lalu kejalan desa jukong saat keliling mencari sasaran posisi terdakwa bersama teman temannya selalu bergantian dan saat terjadi perampasan posisi sepeda motor satria disetir saksi jasuli dan mohammat membonceng sedangkan sepeda motor honda beat disetri hotib terdakwa bonceng tengah dan irul bonceng dibelakang",
+      "line": 162,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 534,
+      "id": "p162"
+    },
+    {
+      "text": "menimbang bahwa setibanya di jalan raya desa jukong terdakwa bersama teman temannya menemukan sasaran yaitu seorang pengendara sepedfa motor yamaha mio soul terdakwa yang berboncengan dengan mohammat memepet saksi samuin sambil mengacungkan sebilah clurit supaya saksi samuin berhenti sedangkan terdakwa bersama hotib dan irul berada di belakang posisi saksi samuin perampasan dan pergi meninggalkan saksi samuin saksi jasuli sekitar jarak 100 meter ban sepeda motor honda beat bocor sehingga kemudian terdakwa bersama jasuli mohammat irul dan hotib berhenti saksi jasuli lalu mohammat megajak kembali menghadang saksi samuin sambil berkata masak orang lima pegang senjata tajam takut dengan satu orang biar nanti saya yang tengkar",
+      "line": 163,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 731,
+      "id": "p163"
+    },
+    {
+      "text": "menimbang bahwa kemudian terdakwa mendekati saksi samuin sambil menantangnya ayo kalau berani kalau mau tengkar dan saksi samuin merobohkan sepeda motomya lalu mundur sambil mengeluarkan clurit saat itu membawa sebilah clurit hotib membawa sebilah pisau dan irul membawa sebilah clurit",
+      "line": 164,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 285,
+      "id": "p164"
+    },
+    {
+      "text": "menimbang bahwa tidak lama kemudian datang seorang warga mendekat lalu bertanya ada apa ini lalu hotib membalasnya jangan ikut ikut ini masalah dendam tapi oleh saksi samuin membantahnya sambil berkata bukan masalah dendam tapi mau merampas sepeda motor saya mendengar hal tersebut lalu orang tersebut teriak rampok hingga akhimya terdengar oleh beberapa warga desa jukong kec labang yang berdatangan mengejar terdakwa bersama sama akhmad bukhori mohammad hotib irul saksi jasuli lalu melarikan diri membonceng mohammat dengan sepeda motor satria sedangkan hotib mengendarai honda beat sementara terdakwa dan irul tertinggal lari entah kemana dan akhirnya tertangkap oleh massa",
+      "line": 165,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 677,
+      "id": "p165"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa melakukan perampasan sepeda motor milik saksi samuin bersama sama dengan saksi jasuli muhammad hotib dan inul majelis hakim yakini terdakwa telah bersama sama melakukan pencurian yang dilakukan 2 dua orang atau lebih",
+      "line": 166,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 251,
+      "id": "p166"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berkesimpulan unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu telah terpenuhi",
+      "line": 167,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 139,
+      "id": "p167"
+    },
+    {
+      "text": "ad 5 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 168,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 239,
+      "id": "p168"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta yang terungkap dipersidangan dari keterangan saksi saksi dan keterangan terdakwa dihubungkan pula dengan barang bukti terungkap fakta hukum bahwa terdakwa bersama sama saksi akhmad jasuli mohammad hotib irul pada hari selasa tanggai 26 agustus 2014 sekitar jam 23 00 wib melakukan percobaan perampasan sepeda motor yamaha mio soul nopol l 4829 jf wama putih tahun 2013 milik saksi samuin di jalan raya desa jukong kec labang kab bangkalan",
+      "line": 169,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 471,
+      "id": "p169"
+    },
+    {
+      "text": "menimbang bahwa awalnya pada hari selasa tanggai 26 agustus 2014 sekitar jam 19 30 wib semua berkumpul di gardu di desa sanggra agung termasuk terdakwa saksi akhmad bukhori mohammad hotib irul sambil membicarakan masalah perampasan yang dilakukan sebelumnya setelah berkumpul akhirnya terdakwa bersama teman temannya berencana melakukan perampasan sepeda motor selanjutnya terdakwa membonceng sepeda motor honda beat saksi akhmad bukhori dengan posisi jasuli menyetir dan terdakwa ditengah serta hotib dibelakang sedangkan mohammat berboncengan dengan irul mengendarai sepeda motor suzuki satria kemudian bersama sama berangkat mencari sasaran",
+      "line": 170,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 643,
+      "id": "p170"
+    },
+    {
+      "text": "menimbang bahwa terdakwa selanjutnya bersama sama saksi akhmad bukhori mohammat irul dan hotib keliling mencari sasaran mulai dari jalan desa sendang desa jukong kamal socah pabrik es ujung piring dan kembali lagi ke kamal lalu kejalan desa jukong saat keliling mencari sasaran posisi terdakwasepeda motor satria disetir saksi jasuli dan mohammat membonceng sedangkan sepeda motor honda beat disetri hotib terdakwa bonceng tengah dan irul bonceng dibelakang",
+      "line": 171,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 457,
+      "id": "p171"
+    },
+    {
+      "text": "menimbang bahwa setibanya di jalan raya desa jukong terdakwa bersama teman temannya menemukan sasaran yaitu seorang pengendara sepedfa motor yamaha mio soul terdakwa yang berboncengan dengan mohammat memepet saksi samuin sambil mengacungkan sebilah clurit supaya saksi samuin berhenti sedangkan terdakwa bersama hotib dan irul berada di belakang posisi saksi samuin perampasan dan pergi meninggalkan saksi samuin saksi jasuli sekitar jarak 100 meter ban sepeda motor honda beat bocor sehingga kemudian terdakwa bersama jasuli mohammat irul dan hotib berhenti saksi jasuli lalu mohammat megajak kembali menghadang saksi samuin sambil berkata masak orang lima pegang senjata tajam takut dengan satu orang biar nanti saya yang tengkar",
+      "line": 172,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 731,
+      "id": "p172"
+    },
+    {
+      "text": "menimbang bahwa kemudian terdakwa mendekati saksi samuin sambil menantangnya ayo kalau berani kalau mau tengkar dan saksi samuin merobohkan sepeda motomya lalu mundur sambil mengeluarkan clurit saat itu saksi jasuli membawa sebilah pisau terdakwa membawa sebilah pisau mohammat membawa sebilah clurit hotib membawa sebilah pisau dan irul membawa sebilah clurit",
+      "line": 173,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 360,
+      "id": "p173"
+    },
+    {
+      "text": "menimbang bahwa tidak lama kemudian datang seorang warga mendekat lalu bertanya ada apa ini lalu hotib membalasnya jangan ikut ikut ini masalah dendam tapi mau merampas sepeda motor saya mendengar hal tersebut lalu orang tersebut teriak rampok hingga akhimya terdengar oleh beberapa warga desa jukong kec labang yang berdatangan mengejar terdakwa bersama sama akhmad bukhori mohammad hotib irul saksi jasuli lalu melarikan diri membonceng mohammat dengan sepeda motor satria sedangkan hotib mengendarai honda beat sementara terdakwa dan irul tertinggal lari entah kemana dan akhirnya tertangkap oleh massa",
+      "line": 174,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 605,
+      "id": "p174"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa mengambil sepeda motor milik saksi samuin dengan dengan menlakukan pengancaman menggunakan senjata tajam majelis hakim yakini terdakwa telah melakukan pencurian dengan kekerasan",
+      "line": 175,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 212,
+      "id": "p175"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berkesimpulan unsur ini telah terbukti",
+      "line": 176,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 84,
+      "id": "p176"
+    },
+    {
+      "text": "ad 6 unsur jika niat untuk itu ternyata dari adanya permulaan pelaksanaan dan tidak selesainya pelaksanaan itu bukan semata mata disebabkan karena kehendaknya sendiri",
+      "line": 177,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 166,
+      "id": "p177"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta yang terungkap dipersidangan dari keterangan saksi saksi dan keterangan terdakwa dihubungkan pula dengan barang bukti terungkap fakta hukum bahwa terdakwa bersama sama saksi akhmad jasuli mohammad hotib irul pada hari selasa tanggai 26 agustus 2014 sekitar jam nopol l 4829 jf wama putih tahun 2013 milik saksi samuin di jalan raya desa jukong kec labang kab bangkalan",
+      "line": 178,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 401,
+      "id": "p178"
+    },
+    {
+      "text": "menimbang bahwa awalnya pada hari selasa tanggai 26 agustus 2014 sekitar jam 19 30 wib semua berkumpul di gardu di desa sanggra agung termasuk terdakwa saksi akhmad bukhori mohammad hotib irul sambil membicarakan masalah perampasan yang dilakukan sebelumnya setelah berkumpul akhirnya terdakwa bersama teman temannya berencana melakukan perampasan sepeda motor selanjutnya terdakwa membonceng sepeda motor honda beat saksi akhmad bukhori dengan posisi jasuli menyetir dan terdakwa ditengah serta hotib dibelakang sedangkan mohammat berboncengan dengan irul mengendarai sepeda motor suzuki satria kemudian bersama sama berangkat mencari sasaran",
+      "line": 179,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 643,
+      "id": "p179"
+    },
+    {
+      "text": "menimbang bahwa terdakwa selanjutnya bersama sama saksi akhmad bukhori mohammat irul dan hotib keliling mencari sasaran mulai dari jalan desa sendang desa jukong kamal socah pabrik es ujung piring dan kembali lagi ke kamal lalu kejalan desa jukong saat keliling mencari sasaran posisi terdakwa bersama teman temannya selalu bergantian dan saat terjadi perampasan posisi sepeda motor satria disetir saksi jasuli dan mohammat membonceng sedangkan sepeda motor honda beat disetri hotib terdakwa bonceng tengah dan irul bonceng dibelakang",
+      "line": 180,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 534,
+      "id": "p180"
+    },
+    {
+      "text": "menimbang bahwa setibanya di jalan raya desa jukong terdakwa bersama teman temannya menemukan sasaran yaitu seorang pengendara sepedfa motor yamaha mio soul terdakwa yang berboncengan dengansaksi samuin berhenti sedangkan terdakwa bersama hotib dan irul berada di belakang posisi saksi samuin perampasan dan pergi meninggalkan saksi samuin saksi jasuli sekitar jarak 100 meter ban sepeda motor honda beat bocor sehingga kemudian terdakwa bersama jasuli mohammat irul dan hotib berhenti saksi jasuli lalu mohammat megajak kembali menghadang saksi samuin sambil berkata masak orang lima pegang senjata tajam takut dengan satu orang biar nanti saya yang tengkar",
+      "line": 181,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 658,
+      "id": "p181"
+    },
+    {
+      "text": "menimbang bahwa kemudian terdakwa mendekati saksi samuin sambil menantangnya ayo kalau berani kalau mau tengkar dan saksi samuin merobohkan sepeda motomya lalu mundur sambil mengeluarkan clurit saat itu saksi jasuli membawa sebilah pisau terdakwa membawa sebilah pisau mohammat membawa sebilah clurit hotib membawa sebilah pisau dan irul membawa sebilah clurit",
+      "line": 182,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 360,
+      "id": "p182"
+    },
+    {
+      "text": "menimbang bahwa tidak lama kemudian datang seorang warga mendekat lalu bertanya ada apa ini lalu hotib membalasnya jangan ikut ikut ini masalah dendam tapi oleh saksi samuin membantahnya sambil berkata bukan masalah dendam tapi mau merampas sepeda motor saya mendengar hal tersebut lalu orang tersebut teriak rampok hingga akhimya terdengar oleh beberapa warga desa jukong kec labang yang berdatangan mengejar terdakwa bersama sama akhmad bukhori mohammad hotib irul saksi jasuli lalu melarikan diri membonceng mohammat dengan sepeda motor satria sedangkan hotib mengendarai honda beat sementara terdakwa dan irul tertinggal lari entah kemana dan akhirnya tertangkap oleh",
+      "line": 183,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 671,
+      "id": "p183"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa melakukan perampasan sepeda motor milik saksi samuin yang pada akhirnya tidak selesai karena saksi samuin meminta tolong warga dan terdakwa tertangkap oleh masaa majelis hakim yakini perbuatan terdakwa tersebut tidak selesai bukan semata mata karena keinginan terdakwa sendiri",
+      "line": 184,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 311,
+      "id": "p184"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berkesimpulan unsur ini telah terpenuhi",
+      "line": 185,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 85,
+      "id": "p185"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 125,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 190,
+      "id": "c125"
+    },
+    {
+      "text": "menimbang bahwa terdakwa di persidangan telah didakwa oleh jaksa penuntut umum dengan dakwaan alternatif yaitu kesatu melanggar pasal 365 ayat 1 2 ke 2 kuhp jo pasal 53 ayat 1 kuhp atau kedua melanggar pasal 2 ayat 1 uu no 12 drt 1951 sehingga majelis hakim akan memilih membuktikan salah satu dakwaan tersebut",
+      "line": 126,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 310,
+      "id": "c126"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap di persidangan dan setelah meneliti berkas perkara majelis hakim berkeyakinan membuktikan dakwaan kesatu penuntut umum melanggar pasal 365 ayat 1 2 kuhp jo pasal 53 ayat 1 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 127,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 274,
+      "id": "c127"
+    },
+    {
+      "text": "1 unsur barang siapa",
+      "line": 128,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "c128"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang seluruhnya atau sebagian milik orang lain",
+      "line": 129,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 73,
+      "id": "c129"
+    },
+    {
+      "text": "3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 130,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "c130"
+    },
+    {
+      "text": "5 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 131,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 302,
+      "id": "c131"
+    },
+    {
+      "text": "6 unsur jika niat untuk itu ternyata dari adanya permulaan pelaksanaan dan tidak selesainya pelaksanaan itu bukan semata mata disebabkan karena kehendaknya sendiri",
+      "line": 132,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 163,
+      "id": "c132"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis akan mempertimbangkannya sebagai berikut",
+      "line": 133,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 94,
+      "id": "c133"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat 1 jo ayat 2 ke-2 KUHP jo Pasal 53 ayat 1 KUHP"
+      ],
+      "charge": "dakwaan kesatu",
+      "source_span": {
+        "start_line": 127,
+        "start_column": 0,
+        "end_line": 185,
+        "end_column": 85
+      },
+      "passage_ids": [
+        "p134",
+        "p135",
+        "p136",
+        "p137",
+        "p138",
+        "p139",
+        "p140",
+        "p141",
+        "p142",
+        "p143",
+        "p144",
+        "p145",
+        "p146",
+        "p147",
+        "p148",
+        "p149",
+        "p150",
+        "p151",
+        "p152",
+        "p153",
+        "p154",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185"
+      ],
+      "context_ids": [
+        "c127",
+        "c128",
+        "c129",
+        "c130",
+        "c131",
+        "c132",
+        "c133"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 134,
+            "start_column": 0,
+            "end_line": 138,
+            "end_column": 126
+          },
+          "passage_ids": [
+            "p134",
+            "p135",
+            "p136",
+            "p137",
+            "p138"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian milik orang lain",
+          "source_span": {
+            "start_line": 139,
+            "start_column": 0,
+            "end_line": 148,
+            "end_column": 153
+          },
+          "passage_ids": [
+            "p139",
+            "p140",
+            "p141",
+            "p142",
+            "p143",
+            "p144",
+            "p145",
+            "p146",
+            "p147",
+            "p148"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 149,
+            "start_column": 0,
+            "end_line": 158,
+            "end_column": 131
+          },
+          "passage_ids": [
+            "p149",
+            "p150",
+            "p151",
+            "p152",
+            "p153",
+            "p154",
+            "p155",
+            "p156",
+            "p157",
+            "p158"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 159,
+            "start_column": 0,
+            "end_line": 167,
+            "end_column": 139
+          },
+          "passage_ids": [
+            "p159",
+            "p160",
+            "p161",
+            "p162",
+            "p163",
+            "p164",
+            "p165",
+            "p166",
+            "p167"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+          "source_span": {
+            "start_line": 168,
+            "start_column": 0,
+            "end_line": 176,
+            "end_column": 84
+          },
+          "passage_ids": [
+            "p168",
+            "p169",
+            "p170",
+            "p171",
+            "p172",
+            "p173",
+            "p174",
+            "p175",
+            "p176"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6 unsur jika niat untuk itu ternyata dari adanya permulaan pelaksanaan dan tidak selesainya pelaksanaan itu bukan semata mata disebabkan karena kehendaknya sendiri",
+          "source_span": {
+            "start_line": 177,
+            "start_column": 0,
+            "end_line": 185,
+            "end_column": 85
+          },
+          "passage_ids": [
+            "p177",
+            "p178",
+            "p179",
+            "p180",
+            "p181",
+            "p182",
+            "p183",
+            "p184",
+            "p185"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 125,
+    "end_line": 185,
+    "source_span": {
+      "start_line": 125,
+      "start_column": 0,
+      "end_line": 185,
+      "end_column": 85
+    },
+    "notes": [
+      "The element inventory at lines 128–132 omits Ad 4 and numbers the later discussions Ad 5 and Ad 6; the detailed discussions at lines 159–185 contain Ad 4, Ad 5, and Ad 6.",
+      "The citation in line 127 omits “ke 2” that appears in lines 126 and 186; the article label follows the fuller cited provision."
+    ]
+  }
+}

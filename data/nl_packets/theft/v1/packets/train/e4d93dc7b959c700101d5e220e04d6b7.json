@@ -1,0 +1,605 @@
+{
+  "packet_id": "e4d93dc7b959c700101d5e220e04d6b7",
+  "case_id": "e4d93dc7b959c700101d5e220e04d6b7",
+  "case_label": "e4d93dc7b959c700101d5e220e04d6b7.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/e4d93dc7b959c700101d5e220e04d6b7.xml",
+    "sha256": "d698435caaf62d86370ecd4eb3994c9196d5a27051ca80c01da2c49c52cce07e",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 323,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p323"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barang siapa disini adalah siapa saja sebagai subyek hukum baik orang maupun badan hukum yang melakukan suatu perbuatan tindak pidana dan perbuatan itu dapat dipertanggungjawabkan kepadanya",
+      "line": 324,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 219,
+      "id": "p324"
+    },
+    {
+      "text": "bahwa terdakwa the jou an anak dari the kie tiang yang dihadapkan di muka persidangan dengan identitas sebagaimana tersebut dalam surat dakwaan setelah dilakukan pemeriksaan dipersidangan tentang nama dan identitas terdakwa the jou an anak dari the kie tiang ternyata telah cocok dan sesuai maka berdasarkan fakta tersebut unsur barang siapa telah terpenuhi",
+      "line": 325,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 357,
+      "id": "p325"
+    },
+    {
+      "text": "ad 2 unsur mengambil",
+      "line": 326,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "p326"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud mengambil adalah memindahkan barang dari tempat semula ke tempat yang lain",
+      "line": 327,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 104,
+      "id": "p327"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta di persidangan baik dari keterangan saksi saksi koen tjahjono tanto hans koe cahyono darni anak dari sri prihati nur wakhid se sumarni se hanif fajrianto se faqih udin subkhi sip agus cahyono se serta keterangan terdakwa sebagai berikut",
+      "line": 328,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 276,
+      "id": "p328"
+    },
+    {
+      "text": "bahwa benar terdakwa the jou an adalah pelayan toko mas doro milik saksi korban koe wahyono tanto yang beralamat di jl dr rajiman no 80 kauman kec pasar kliwon surakarta yang bertugas melayani konsumen yaitu mengambilkan emas yang ditunjuk dipilih oleh konsumen kemudian mengembalikan lagi pada etalase manakala konsumen tidak jadi beli",
+      "line": 329,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 336,
+      "id": "p329"
+    },
+    {
+      "text": "bahwa benar cara terdakwa tanpa seijin pemiliknya telah mengambil perhiasan emas yang berada di dalam etalase yatu dengan cara pada waktu suasana toko sepi terdakwa membuka kaca etalase lalu mengambil beberapa perhiasan yang ada di dalam etalase kemudian terdakwa masukkan ke dalam sakucelana terdakwa selanjutnya terdakwa bawa pulang ke rumah tempat tinggal terdakwa di daerah mangkubumen banjarsari surakarta lalu peang dari perhiasan yang terdakwa ambil tersebut terdakwa lepas baru keesokkan harinya perhiasan terdakwa gadaikan di tempat pegadaian yaitu pegadaian purwotomo surakarta pegadaian cokronegaran surakarta pegadaian pasar kembang surakarta pegadaian pajang surakarta pegadaian gentan sukoharjo",
+      "line": 330,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 708,
+      "id": "p330"
+    },
+    {
+      "text": "bahwa benar perhiasan yang diambil terdakwa dari etalase toko mas doro yang dilakukan secara terus menerus dari kurun waktu tahun 2009 sampai dengan bulan januari 2018 tersebut total jumlah keseluruhannya mencapai berat kurang lebih 10 kg yang terdiri dari kalung gelang cincin emas sebanyak 755 buah ditafsir senilai rp 4 500 000 000 empat milyar lima ratus juta rupiah",
+      "line": 331,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 370,
+      "id": "p331"
+    },
+    {
+      "text": "bahwa pada waktu terdakwa menggadaikan perhiasan tersebut tidak diminta bukti kepemilikan sehingga terdakwa dengan mudah menggadaikan secara terus menerus dan setiap 4 bulan memperpanjang gadai tersebut hingga pada akhir tahun 2017 bunga pinjaman terdakwa kepada pihak pegadaian mencapai rp 30 000 000 bulan",
+      "line": 332,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 307,
+      "id": "p332"
+    },
+    {
+      "text": "bahwa untuk menutup bunga pinjaman di pegadaian yang sudah menumpuk banyak tersebu akhirnya terdakwa mengambil perhiasan di etalase toko mas doro yang semula hanya sedikit sedikit menjadi mengambil dalam jumlah yang banyak sehingga pemilik toko mas doro curiga karena jumlah perhiasan yang berada di etalase berkurang banyak setelah ditelusuri terdakwa mengakui perbuatannya atas kejadian tersebut saksi korban kemudian melaporkan ke pihak yang berwajib",
+      "line": 333,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 453,
+      "id": "p333"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta tersebut maka unsur mengambil telah terpenuhi",
+      "line": 334,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 79,
+      "id": "p334"
+    },
+    {
+      "text": "add",
+      "line": 335,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 3,
+      "id": "p335"
+    },
+    {
+      "text": "3 unsur sesuatu barang yang seluruhnya atau sebagaian kepunyaan orang lain",
+      "line": 336,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 74,
+      "id": "p336"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang adalah barang dalam hal ini berupa segala barang baik yang berwujud maupun yang tidak berwujud yang mempunyai nilai ekonomis",
+      "line": 337,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 168,
+      "id": "p337"
+    },
+    {
+      "text": "bahwa di dalam kuhp erdata barang termasuk di dalam benda yang berdasarkan pasal 499 kuhp erdata ialah segala sesuatu yang dapat menjadi objek hak milik",
+      "line": 338,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 152,
+      "id": "p338"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan baik dari keterangan saksi saksi koen tjahjono tanto hans koe cahyono darni anak dari sri prihati nur wakhid se sumarni se hanif fajrianto se faqih udin subkhi sip agus cahyono se serta keterangan terdakwa sebagai berikut",
+      "line": 339,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 285,
+      "id": "p339"
+    },
+    {
+      "text": "bahwa benar barang berupa perhiasan emas yang diambil terdakwa dari dalam etalase toko mas doro tanpa seijin pemiliknya tersebut adalah seluruhnya milik saksi korban koe wahyono tanto pemilik toko mas doro",
+      "line": 340,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 205,
+      "id": "p340"
+    },
+    {
+      "text": "bahwa benar pada perhiasan toko mas doro ada kode khusus yang merupakan ciri dari barang milik toko mas doro",
+      "line": 341,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 108,
+      "id": "p341"
+    },
+    {
+      "text": "bahwa benar pada kertas peang kertas kecil yang diikat pada perhiasan yang ditemukan di dalam kamar terdakwa dan dijadikan barang bukti adalah peang yang sebelumnya menempel pada perhiasan yang diambil terdakwa dari dalam etalase toko mas doro yang kemudian dilepas terdakwa sebelum digadaikan ke tempat pegadaian tersebut terdapat kode khusus yang ditulis oleh hans koentjahyono tanto anak saksi korban sebagai kode toko mas doro",
+      "line": 342,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 430,
+      "id": "p342"
+    },
+    {
+      "text": "bahwa benar saksi korban koentjahyono tanto masih mengenali barang bukti yang diperlihatkan di persidangan terhadap barang bukti perhiasan emas yang diambil terdakwa dari toko mas doro dan kertas peang yang dilepas oleh terdakwa",
+      "line": 343,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 228,
+      "id": "p343"
+    },
+    {
+      "text": "menimbang bahwa dari fakta tersebut maka unsur sesuatu barang yang seluruhnya atau sebagian milik orang lain telah terpenuhi",
+      "line": 344,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 124,
+      "id": "p344"
+    },
+    {
+      "text": "add",
+      "line": 345,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 3,
+      "id": "p345"
+    },
+    {
+      "text": "4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 346,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p346"
+    },
+    {
+      "text": "menimbang bahwa maksud unsur ini adalah tertuju pada perbuatan terdakwa dalam mengambil barang milik saksi korban",
+      "line": 347,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 113,
+      "id": "p347"
+    },
+    {
+      "text": "bahwa terdakwa selaku pelayan tidak adalah tanpa ada ijin atau alas hak yang sah dengan tujuan memiliki barang tersebut",
+      "line": 348,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 119,
+      "id": "p348"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta di persidangan baik dari keterangan saksi saksi koen tjahjono tanto hans koe cahyono darni anak dari sri prihati nur wakhid se sumarni se hanif fajrianto se faqih udin subkhi sip agus cahyono se serta keterangan terdakwa sebagai berikut",
+      "line": 349,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 270,
+      "id": "p349"
+    },
+    {
+      "text": "bahwa terdakwa the jou an sebagai pelayan toko mas doro milik saksi korban koe wahyono tanto yang beralamat di jl dr rajiman no 80 kauman kec pasar kliwon surakarta hanya bertugas melayani konsumen yaitu mengambilkan emas yang ditunjuk dipilih oleh konsumen kemudian mengembalikan lagi pada etalase manakala konsumen tidak jadi beli",
+      "line": 350,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 332,
+      "id": "p350"
+    },
+    {
+      "text": "berhak untuk menentukan harga perhiasan yang dibeli konsumen",
+      "line": 351,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p351"
+    },
+    {
+      "text": "bahwa terdakwa tidak diberi kunci etalase karena semua kunci etalase yang membawa adalah pemilik toko saksi korban sehinga yang membuka dan menutup etalase adalah pemilik toko",
+      "line": 352,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 175,
+      "id": "p352"
+    },
+    {
+      "text": "bahwa yang menyimpan perhiasan dalam etalase setelah toko tutup adalah pemilik toko mas doro sendiri yaitu tjahjo tanto atau hans kuncahyono tanto bukan terdakwa",
+      "line": 353,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 161,
+      "id": "p353"
+    },
+    {
+      "text": "bahwa pada waktu mengambil perhiasan emas dari dalam etalase toko mas doro tersebut terdakwa tanpa seijin pemiliknya",
+      "line": 354,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 116,
+      "id": "p354"
+    },
+    {
+      "text": "bahwa tujuan terdakwa mengambil perhiasan emas sebanyak 755 buah yang terdiri kalung gelang cincin emas dari tahun 2009 sampai dengan januari 2018 dari dalam etalase tanpa seijin pemiliknya lalu perhiasan kalung gelang cincin tersebut digadaikan di tempat pegadaian adalah karena terdakwa butuh uang untuk menutupi kebutuhan hidup terdakwa dan untuk main judi singapura",
+      "line": 355,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 369,
+      "id": "p355"
+    },
+    {
+      "text": "menimbang bahwa dari fakta tersebut maka unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 356,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 112,
+      "id": "p356"
+    },
+    {
+      "text": "unsur beberapa perbuatan dengan demikian harus add 5 dipandang sebagai satu perbuatan berlanjut",
+      "line": 357,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "p357"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta di persidangan baik dari keterangan saksi saksi koen tjahjono tanto hans koe cahyono darni anak dari sri prihati nur wakhid se sumarni se hanif fajrianto se faqih udin subkhi sip agus cahyono se serta keterangan terdakwa sebagai berikut",
+      "line": 358,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 270,
+      "id": "p358"
+    },
+    {
+      "text": "bahwa perbuatan terdakwa mengambil perhiasan emas sebanyak 755 buah yang terdiri dari kalung gelang cincin emas tanpa seijin pemiliknya dari etalase toko mas doro tersebut dilakukan secara terus menerus dari kurun waktu tahun 2009 sampai dengan bulan januari 2018 tersebut total jumlah keseluruhannya mencapai berat kurang lebih 10 kg yang ditafsir senilai rp 4 500 000 000 empat milyar lima ratus juta rupiah",
+      "line": 359,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 409,
+      "id": "p359"
+    },
+    {
+      "text": "bahwa pada waktu terdakwa menggadaikan perhiasan tersebut tidak diminta bukti kepemilikan sehingga terdakwa dengan mudah menggadaikan secara terus menerus dan setiap 4 bulan memperpanjang gadai tersebut hingga pada akhir tahun 2017 bunga pinjaman terdakwa kepada pihak pegadaian mencapai rp 30 000 000 bulan",
+      "line": 360,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 307,
+      "id": "p360"
+    },
+    {
+      "text": "bahwa untuk menutup bunga pinjaman di pegadaian yang sudah menumpuk banyak tersebu akhirnya terdakwa mengambil perhiasan di etalase toko mas doro yang semula hanya sedikit sedikit menjadi mengambil dalam jumlah yang banyak sehingga pemilik toko mas doro curiga karena jumlah perhiasan yang berada di etalase berkurang banyak setelah ditelusuri terdakwa mengakui perbuatannya atas kejadian tersebut saksi korban kemudian melaporkan ke pihak yang berwajib",
+      "line": 361,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 453,
+      "id": "p361"
+    },
+    {
+      "text": "menimbang bahwa dari fakta tersebut maka unsur beberapa perbuatan dengan demikian harus dipandang sebagai satu perbuatan berlanjut telah terpenuhi",
+      "line": 362,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "p362"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa dari rangkaian fakta fakta tersebut apakah terdakwa dapat dinyatakan telah terbukti bersalah melakukan tindak pidana sebagaimana dakwaan jaksa penuntut umum",
+      "line": 312,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 172,
+      "id": "c312"
+    },
+    {
+      "text": "menimbang bahwa untuk menyatakan terdakwa telah terbukti bersalah maka perbuatan terdakwa harus memenuhi unsur unsur pasal pasal yang didakwakan kepadanya",
+      "line": 313,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 154,
+      "id": "c313"
+    },
+    {
+      "text": "menimbang bahwa terdakwa didakwa oleh jaksa penuntut umum dengan dakwaa sebagai berikut kesatu melanggar pasal 362 kuhp jo pasal 64 ayat 1 kuhp atau kedua melanggar pasal 374 kuhp jo pasal 64 ayat 1 kuhp",
+      "line": 314,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "c314"
+    },
+    {
+      "text": "menimbang bahwa setelah mempelajari dan meneliti surat dakwaan jaksa penuntut umum majelis berpendapat bahwa surat dakwaan jaksa penuntut umum disusun berbentuk dakwaan alternatif yang artinya dakwaan yang satu mengecualikan dakwaan yang lain apabila dakwaan yang satu telah terbukti maka dakwaan yang lain tidak perlu dibuktikan lagi dan oleh karena dakwaan berbentuk alternatif atau pilihan maka majelis hakim bebas memilih salah satu dari dakwaan tersebut menurut fakta fakta yang terungkap dipersidangan serta keyakinan dari majelis hakim",
+      "line": 315,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 542,
+      "id": "c315"
+    },
+    {
+      "text": "menimbang bahwa oleh karena jaksa penuntut umum didalam surat tuntutannya berpendapat bahwa terdakwa telah terbukti secara sah dan meyakinkan bersalah melakukan tindak pidana pencurian secara berlanjut sebagaimana pasal 362 kuhp jo 64 ayat 1 kuhp dalam dakwaan kesatu maka majelis hakim terlebih dahulu akan mempertimbangkan dakwaan kesatu melanggar pasal 362 kuhp jo pasal 64 ayat 1 kuhp yang unsur unsurnya sebagai berikut",
+      "line": 316,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 424,
+      "id": "c316"
+    },
+    {
+      "text": "barang siapa",
+      "line": 317,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 12,
+      "id": "c317"
+    },
+    {
+      "text": "mengambil",
+      "line": 318,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 9,
+      "id": "c318"
+    },
+    {
+      "text": "sesuatu barang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 319,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "c319"
+    },
+    {
+      "text": "dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 320,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 49,
+      "id": "c320"
+    },
+    {
+      "text": "beberapa perbuatan yang dilakukan terus menerus dengan demikian harus dipandang sebagai satu perbuatan berlanjut",
+      "line": 321,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 112,
+      "id": "c321"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 322,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c322"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 362 KUHP jo Pasal 64 ayat 1 KUHP"
+      ],
+      "charge": "dakwaan kesatu",
+      "source_span": {
+        "start_line": 316,
+        "start_column": 0,
+        "end_line": 362,
+        "end_column": 146
+      },
+      "passage_ids": [
+        "p323",
+        "p324",
+        "p325",
+        "p326",
+        "p327",
+        "p328",
+        "p329",
+        "p330",
+        "p331",
+        "p332",
+        "p333",
+        "p334",
+        "p335",
+        "p336",
+        "p337",
+        "p338",
+        "p339",
+        "p340",
+        "p341",
+        "p342",
+        "p343",
+        "p344",
+        "p345",
+        "p346",
+        "p347",
+        "p348",
+        "p349",
+        "p350",
+        "p351",
+        "p352",
+        "p353",
+        "p354",
+        "p355",
+        "p356",
+        "p357",
+        "p358",
+        "p359",
+        "p360",
+        "p361",
+        "p362"
+      ],
+      "context_ids": [
+        "c316",
+        "c317",
+        "c318",
+        "c319",
+        "c320",
+        "c321",
+        "c322"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1: unsur barangsiapa",
+          "source_span": {
+            "start_line": 323,
+            "start_column": 0,
+            "end_line": 325,
+            "end_column": 357
+          },
+          "passage_ids": [
+            "p323",
+            "p324",
+            "p325"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2: unsur mengambil",
+          "source_span": {
+            "start_line": 326,
+            "start_column": 0,
+            "end_line": 334,
+            "end_column": 79
+          },
+          "passage_ids": [
+            "p326",
+            "p327",
+            "p328",
+            "p329",
+            "p330",
+            "p331",
+            "p332",
+            "p333",
+            "p334"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3: unsur sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 335,
+            "start_column": 0,
+            "end_line": 344,
+            "end_column": 124
+          },
+          "passage_ids": [
+            "p335",
+            "p336",
+            "p337",
+            "p338",
+            "p339",
+            "p340",
+            "p341",
+            "p342",
+            "p343",
+            "p344"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4: unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 345,
+            "start_column": 0,
+            "end_line": 356,
+            "end_column": 112
+          },
+          "passage_ids": [
+            "p345",
+            "p346",
+            "p347",
+            "p348",
+            "p349",
+            "p350",
+            "p351",
+            "p352",
+            "p353",
+            "p354",
+            "p355",
+            "p356"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5: unsur beberapa perbuatan sebagai satu perbuatan berlanjut",
+          "source_span": {
+            "start_line": 357,
+            "start_column": 0,
+            "end_line": 362,
+            "end_column": 146
+          },
+          "passage_ids": [
+            "p357",
+            "p358",
+            "p359",
+            "p360",
+            "p361",
+            "p362"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 312,
+    "end_line": 362,
+    "source_span": {
+      "start_line": 312,
+      "start_column": 0,
+      "end_line": 362,
+      "end_column": 146
+    },
+    "notes": [
+      "Penanda dan teks heading Ad 3 sampai Ad 5 tampak rusak atau tergabung oleh OCR; rentang sumber dipertahankan apa adanya."
+    ]
+  }
+}

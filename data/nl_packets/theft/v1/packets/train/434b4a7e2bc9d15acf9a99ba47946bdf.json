@@ -1,0 +1,493 @@
+{
+  "packet_id": "434b4a7e2bc9d15acf9a99ba47946bdf",
+  "case_id": "434b4a7e2bc9d15acf9a99ba47946bdf",
+  "case_label": "434b4a7e2bc9d15acf9a99ba47946bdf.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/434b4a7e2bc9d15acf9a99ba47946bdf.xml",
+    "sha256": "b31788bc39dad7e618578ea5fa4828097d8635cb78eecf052c6a16bc3a76c3e1",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 91,
+      "column_end": 114,
+      "id": "p218"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa disini adalah setiap orang subjek hukum sebagai pendukung hak dan kewajiban yang kepadanya dapat dipertanggungjawabkan perbuatan yang dilakukannya jadi unsur ini mengacu kepada siapa saja yang didakwa sebagai pelaku tindak pidana tersebut",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 288,
+      "id": "p219"
+    },
+    {
+      "text": "menimbang bahwa terdakwa dipersidangan pada pokoknya telah menerangkan bahwa keseluruhan identitas yang tercantum dalam dakwaan penuntut umum adalah benar diri terdakwa demikia n pula saksi saksi pada pokoknya menerangkan bahwa yang dimaksudkan dengan supia roni bin syamsudin adalah benar diri terdakwa yang saat ini dihadapkan dan diperiksa di persidangan umum pengadilan negeri sumedang",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 389,
+      "id": "p220"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian menjadi jelas bahwa yang dimaksud dengan unsur barang siapa dalam hal ini adalah terdakwa sedangkan apakah benar ia dapat dinyatakan telah terbukti secara sah dan meyakinkan bersalah melakukan suatu tindak pidana sebagaimana yang didakwakan penuntut umum tentunya akan dipertimbangkan terlebih dahulu apakah keseluruhan unsur unsur dari pasal yang didakwakan kepadanya telah terbukti secara sah dan meyakinkan dalam perbuatannya sehingga majelis hakim tidak sependapat dengan penuntut umum yang langsung berpendapat bahwa unsur barang siapa ini telah terpenuhi tanpa terlebih dahulu mempertimbangkan keseluruhan unsur unsur yang lain oleh karena itulah walaupun unsur barang siapa ini terletak di bagian awal dari rumusan tindak pidana yang didakwakan namun pembahasan terhadap unsur barang siapa akan dipertimbangkan lebih lanjut dalam bagian akhir putusan ini nantinya setelah keseluruhan unsur unsur dalam rumusan tindak pidana yang didakwakan atas diri terdakwa tersebut dipertimbangkan",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1022,
+      "id": "p221_1"
+    },
+    {
+      "text": "ad",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 1023,
+      "column_end": 1025,
+      "id": "p221_2"
+    },
+    {
+      "text": "2 unsur mengambil sesuatu barang",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 32,
+      "id": "p222"
+    },
+    {
+      "text": "menimbang bahwa unsur mengambil mengalami berbagai penafsiran sesuai dengan perkembangan masyarakat semula mengambil diartikan memindahkan barang dari tempat semula ke tempat lain sehingga mengakibatkan barang berada di bawah kekuasaan yang melakukan atau yang mengakibatkan barang berada diluar kekuasaan pemiliknya dan pada umumnya perbuatan mengambil dianggap selesai terlaksana apabila barang itu sudah berpindah dari tempatnya semula",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 438,
+      "id": "p223"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang adalah benda berwujud maupun tidak berwujud benda hidup maupun benda mati yang merupakan benda bergerak ataupun tidak bergerak dan dapat memiliki nilai dalam kehidupan ekonomis seseorang",
+      "line": 224,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 230,
+      "id": "p224"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang in cassu adalah 1 satu buah kartu atm mandiri yang berdasarkan keterangan saksi saksi serta keterangan terdakwa kartu atm mandiri tersebut digunakan korban yakni seorang perempuan tak dikenal untuk mengambil uangnya di mesin atm mandiri di alfamart tungturunan jln raya tanjungsari no 345 rt 03 04 desa gudang kec tanjungsari kab sumedang oleh karena itu dapat disimpulkan kalau kartu atm mandiri ini merupakan benda bergerak yang memiliki nilai ekonomis bagi pemiliknya",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 514,
+      "id": "p225"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum di persidangan bahwa sdr sahrul yang sebelumnya telah bersepakat dengan terdakwa dan sdr azwansyah dan sdr madroni telah berpura pura membantu korban dengan mengambil kartu atm korban karena telah terganjal pada mesin atm yang sebelumnya telah diganjal dengan tusuk gigi oleh sdr zahrul tetapi sdr zahrul kemudian berusaha menukarkannya dengan kartu atm sdr zahrul tetapi diketahui oleh korban sehingga korban mengambil kembali kartu atm miliknya",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 479,
+      "id": "p226"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan perbuatan sdr zahrul tersebut mengakibatkan kartu atm mandiri berada di bawah kekuasaan sdr zahrul teman terdakwa atau dengan kata lain berada diluar kekuasaan pemiliknya dalam hal ini seorang perempuan tak dikenal dan kartu atm mandiri tersebut sudah berpindah dari tempatnya yakni dari tangan pemiliknya seorang perempuan tak dikenal ke sdr zahrul teman terdakwa",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 392,
+      "id": "p227"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim memandang bahwa unsur mengambil sesuatu barang telah terpenuhi menurut hukum atas diri terdakwa dan teman temannya",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 160,
+      "id": "p228"
+    },
+    {
+      "text": "ad 3 unsur barang sesuatu yang seluruhnya atau sebagian milik orang lain",
+      "line": 229,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 72,
+      "id": "p229"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang harus seluruh atau sebagiannya merupakan kepunyaan orang lain berarti barang tersebut bukanlah milik dari terdakwa sendiri melainkan milik orang lain bahkan barang tidak perlu seluruhnya milik dari orang lain sebagian saja dari barang dapat menjadi objek pencurian",
+      "line": 230,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 308,
+      "id": "p230"
+    },
+    {
+      "text": "menimbang bahwa dari fakta persidangan barang berupa kartu atm mandiri yang diambil oleh sdr zahrul yang dalam melaksanakan perbuatannya bersama sama dengan terdakwa sdr irwansyah dan sdr madroni bukanlah kepunyaan dari sdr zahrul atau terdakwa ataupun sdr azwansyah dan sdr madroni tersebut melainkan milik dari orang lain yakni seorang perempuan tak dikenal sehingga berdasarkan uraian tersebut maka majelis hakim memandang unsur ini telah terpenuhi menurut hukum atas diri terdakwa dan teman temannya",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 503,
+      "id": "p231_1"
+    },
+    {
+      "text": "ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 504,
+      "column_end": 564,
+      "id": "p231_2"
+    },
+    {
+      "text": "menimbang bahwa pengertian dengan maksud adalah adanya kesadaran dari pelaku akan akibat perbuatannya sebagai sesuatu hal yang memang dikehendaki",
+      "line": 232,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 145,
+      "id": "p232"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud melawan hukum dalam hukum pidana dikenal dengan istilah wederrechtelijk yang dapat ditafsirkan dalam dua bentuk yakni in strijd met het recht bertentangan dengan hukum dan niet steuhend op het recht tidak berdasarkan hukum atau zonder bevoegdheid tanpa hak sehingga mengenai unsur tanpa hak dan melawan hukum dapat ditujukan tidak hanya kepada satu perbuatan yang bertentangan dengan hukumdalam pengertian yang umum akan tetapi juga dapat ditujukan kepada adanya suatu perbuatan yang dilakukan tanpa hak sedangkan memiliki atau menguasai adalah setiap perbuatan penguasaan atas barang atau setiap tindakan yang mewujudkan suatu kehendak untuk melakukan kekuasaan yang nyata dan mutlak atas barang itu sehingga berakibat bahwa kekuasaan benda barang itu menjadi dilepaskan dari pemiliknya oleh karena itu yang dimaksud dengan unsur memiliki secara melawan hukum adalah bahwa pemegang barang bertindak seolah oleh sebagai pemilik dari barang tersebut dan tindakan mana tanpa didasarkan pada suatu alas hak yang sah yang seharusnya tidak boleh dilakukan dimana pengambilan itu harus dengan sengaja dan dengan maksud untuk memilikinya tanpa seizin tanpa sepengetahuan ataupun tidak dikehendaki oleh pemiliknya",
+      "line": 233,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1235,
+      "id": "p233"
+    },
+    {
+      "text": "menimbang bahwa bahwa pada hari minggu tanggal 4 oktober 2015 sekira pukul 11 30 wib di alfamart tungturunan jln raya tanjungsari no 345 rt 03 04 desa gudang kec ta tanjungsari kab sumedang terdakwa bersama sama sdr syahrul sdr azwansyah dan sdr madroni datang ke alfamart tungturunan tanjungsari dengan menggunakan mobil toyota avanza warna hitam dengan nopol b 7506 xi setelah itu sdr sahrul dan sdr madroni masuk ke dalam alfamart sedangkan terdakwa bersama dengan sdr alamsyah tetap berada di mobil sambil mengawasi situasi sdr sahrul mengganjal mesin atm menggunakan tusuk gigi dan sdr madroni diam berpura pura mengantri atm lalu datang seorang ibu ibu yang akan mengambil uang di atm oleh karena mesin atm nya telah diganjal dengan tusuk gigi oleh sdr sahrul sehingga kartu atm si ibu tersebut tidak bisa masuk kemudian sdr sahrul menawarkan bantuan kepada si ibu tersebut sambil mengambil kartu atm si ibu dan akan ditukar dengan kartu atm palsu yang sudah dipersiapkan terdakwa akan tetapi perbuatan terseb ut diketahui oleh si ibu kemudian berteriak maling sehingga sdr sahrul dan sdr madroni lari keluar sdr sahrul masuk ke dalam mobil yang kemudian sdr azwansyah langsung menjalankan mobil melarikan diri akan tetapi akhirnya tertangkap sedangkan sdr madroni melarikan diri dan tidak tertangkap",
+      "line": 234,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1306,
+      "id": "p234"
+    },
+    {
+      "text": "menimbang bahwa terdakwa dan teman temannya ketika mengambil kartu atm mandiri tersebut telah lebih dahulu direncanakan dengan pembagian tugas masing masing dan rencananya jika berhasil uang yang akan diambil dari kartu atm milik korban akan digunakan terdakwa dan teman temannya untuk memenuhi kebutuhan hidup sehari hari dan hal tersebut dilakukan terdakwa dan teman temannya tanpa sepengetahuan tanpa seizin dari pemiliknya yakni seorang perempuan yang tidak dikenal",
+      "line": 235,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 469,
+      "id": "p235"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum telah terbukti dan terpenuhi pada perbuatan terdakwa",
+      "line": 236,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 216,
+      "id": "p236_1"
+    },
+    {
+      "text": "ad 5 unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 236,
+      "section": "pertimbangan_hukum",
+      "column_start": 217,
+      "column_end": 280,
+      "id": "p236_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan hooge raad 10 desember 1894 dijelaskan bahwa pencurian yang dilakukan oleh dua orang atau lebih secara bersekutu harus dilakukan secara turut serta bukan secara pembantuan",
+      "line": 237,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "p237"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta persidangan terdakwa bersama dengan saudara zahrul sdr irwansyah dan sdr madroni melakukan perbuatannya secara bersama sama tanpa ada yang menyuruh dan dilakukan atas keinginan masing masing dan dengan peran masing masing yakni terdakwa sebagai orang orang yang berjaga jaga dan memperhatikan situasi atm dari mobil sdr zahrul sebagai orang yang mengganjal atm dengan tusuk gigi dan berpura pura menolong korban padahal selanjutnya akan berusaha menukarkan kartu atm milik korban dengan kartu atm yang sudah dipersiapkan oleh sdr madroni sdr madroni akan berpura pura sebagai orang yang antri di atm padahal selanjutnya akan berusaha mengingat pin atm korban dan sdr azwansyah sebagai yang maupun saudara zahrul terdakwa dalam perkara terpisah sdr irwansyah terdakwa dalam perkara terpisah dan sdr madroni dpo menyadari perbuatan mereka tanpa ada yang melerai atau setidak tidaknya menghalangi perbuatan tersebut hal mana membuktikan bahwa ada kerja sama dari masing masing mereka dalam melaksanakan perbuatan tersebut hal mana dapat terlihat dari sebelum dilakukannya perbuatannya terdakwa maupun saudara zahrul terdakwa dalam perkara terpisah sdr azwansyah terdakwa dalam perkara terpisah dan sdr madroni dpo telah terlebih dahulu bersepakat dan terdakwa juga mengetahui dan menginginkan perbuatan tersebut terlaksana dengan tujuan bisa mendapatkan uang yang rencananya akan dihunakan untuk keperluan sehari hari",
+      "line": 238,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1454,
+      "id": "p238"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat bahwa unsur dilakukan oleh dua orang atau lebih secara bersama sama telah terpenuhi menurut hukum atas diri terdakwa",
+      "line": 239,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 174,
+      "id": "p239"
+    },
+    {
+      "text": "ad 4 unsur perbuatan tersebut tidak selesai bukan semata mata disebabkan karena kehendaknya sendiri",
+      "line": 240,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 99,
+      "id": "p240"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana telah dipertimbangkan diatas maka menurut majelis hakim telah terdapat permulaan pelaksanaan dari perbuatan terdakwa dan teman temannya dimana sebelumnya telah direncanakan terlebih dahulu terdakwa bersama sama sdr syahrul sdr azwansyah dan sdr madroni datang ke alfamart tungturunan tanjungsari dengan menggunakan mobil toyota avanza warna hitam dengan nopol b 7506 xi setelah itu sdr sahrul dan sdr madroni masuk ke dalam alfamart sedangkan terdakwa bersama dengan sdr azwansyah tetap berada di mobil sambil mengawasi situasi sdr sahrul mengganjal mesin atm menggunakan tusuk gigi dan sdr madroni diam berpura pura mengantri atm lalu datang seorang ibu ibu yang akan mengambil uang di atm oleh karena mesin atm nya telah diganjal dengan tusuk gigi oleh sdr sahrul sehingga kartu atm si ibu tersebut tidak bisa masuk kemudian sdr sahrul menawarkan bantuan kepada si ibu tersebut sambil mengambil kartu atm si ibu dan akan ditukar dengan kartu atm palsu yang sudah dipersiapkan terdakwa akan tetapi perbuatan tersebut diketahui oleh si ibu kemudian berteriak maling sehingga sdr sahrul dan sdr madroni lari keluar sdr sahrul masuk ke dalam mobil yang kemudian sdr irwansyah langsung menjalankan mobil melarikan diri akan tetapi akhirnya tertangkap sedangkan sdr madroni melarikan diri dan tidak tertangkap",
+      "line": 241,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1333,
+      "id": "p241"
+    },
+    {
+      "text": "menimbang bahwa tidak selesainya perbuatan terdakwa dan teman temannya tersebut oleh karena diketahui oleh korban yakni seorang perempuan tidak dikenal dan bukan semata mata karena kehendak terdakwa dan teman temannya sendiri",
+      "line": 242,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 225,
+      "id": "p242"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ini telah terpenuhi menurut hukum atas diri terdakwa",
+      "line": 243,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 90,
+      "id": "p243"
+    },
+    {
+      "text": "menimbang bahwa nyata selama persidangan berlangsung tidak ditemukan adanya alasan alasan pembenar ataupun pemaaf bagi perbuatan terdakwa tersebut maka berarti terdakwa adalah orang yang sehat akal dan jiwanya serta mampu bertanggung jawab atas perbuatan yang dilakukannya dan dapat dipersalahkan dengan demikian maka unsur barang siapa telah terpenuhi dalam diri terdakwa supia roni bin syamsudin tersebut",
+      "line": 244,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 406,
+      "id": "p244"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 211,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c211"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan yang berbentuk tunggal sebagaimana diatur dalam pasal 363 ayat 1 ke 4 jo pasal 53 ayat 1 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 209,
+      "id": "c212"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c213"
+    },
+    {
+      "text": "2 mengambil sesuatu barang",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "c214"
+    },
+    {
+      "text": "3 barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 67,
+      "id": "c215"
+    },
+    {
+      "text": "4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c216"
+    },
+    {
+      "text": "5 dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 217,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "c217"
+    },
+    {
+      "text": "6 perbuatan tersebut tidak selesai bukan semata mata disebabkan karena kehendaknya sendiri",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 90,
+      "id": "c218"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-4 KUHP jo Pasal 53 ayat (1) KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 212,
+        "start_column": 0,
+        "end_line": 244,
+        "end_column": 406
+      },
+      "passage_ids": [
+        "p218",
+        "p219",
+        "p220",
+        "p221_1",
+        "p221_2",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231_1",
+        "p231_2",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236_1",
+        "p236_2",
+        "p237",
+        "p238",
+        "p239",
+        "p240",
+        "p241",
+        "p242",
+        "p243",
+        "p244"
+      ],
+      "context_ids": [
+        "c212",
+        "c213",
+        "c214",
+        "c215",
+        "c216",
+        "c217",
+        "c218"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 218,
+            "start_column": 91,
+            "end_line": 221,
+            "end_column": 1023
+          },
+          "passage_ids": [
+            "p218",
+            "p219",
+            "p220",
+            "p221_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 221,
+            "start_column": 1023,
+            "end_line": 228,
+            "end_column": 160
+          },
+          "passage_ids": [
+            "p221_2",
+            "p222",
+            "p223",
+            "p224",
+            "p225",
+            "p226",
+            "p227",
+            "p228"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur barang sesuatu yang seluruhnya atau sebagian milik orang lain",
+          "source_span": {
+            "start_line": 229,
+            "start_column": 0,
+            "end_line": 231,
+            "end_column": 504
+          },
+          "passage_ids": [
+            "p229",
+            "p230",
+            "p231_1"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 231,
+            "start_column": 504,
+            "end_line": 236,
+            "end_column": 217
+          },
+          "passage_ids": [
+            "p231_2",
+            "p232",
+            "p233",
+            "p234",
+            "p235",
+            "p236_1"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 236,
+            "start_column": 217,
+            "end_line": 239,
+            "end_column": 174
+          },
+          "passage_ids": [
+            "p236_2",
+            "p237",
+            "p238",
+            "p239"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 4 unsur perbuatan tersebut tidak selesai bukan semata mata disebabkan karena kehendaknya sendiri",
+          "source_span": {
+            "start_line": 240,
+            "start_column": 0,
+            "end_line": 243,
+            "end_column": 90
+          },
+          "passage_ids": [
+            "p240",
+            "p241",
+            "p242",
+            "p243"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 211,
+    "end_line": 244,
+    "source_span": {
+      "start_line": 211,
+      "start_column": 0,
+      "end_line": 244,
+      "end_column": 406
+    },
+    "notes": [
+      "Ad 2 heading is split across the end of XML line 221 and the start of line 222.",
+      "The final discussion is labeled Ad 4 in the source although the opening inventory lists it as item 6; the source label is retained."
+    ]
+  }
+}

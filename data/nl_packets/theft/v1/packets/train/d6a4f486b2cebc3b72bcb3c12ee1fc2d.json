@@ -1,0 +1,512 @@
+{
+  "packet_id": "d6a4f486b2cebc3b72bcb3c12ee1fc2d",
+  "case_id": "d6a4f486b2cebc3b72bcb3c12ee1fc2d",
+  "case_label": "d6a4f486b2cebc3b72bcb3c12ee1fc2d.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/d6a4f486b2cebc3b72bcb3c12ee1fc2d.xml",
+    "sha256": "47c508c302188438ba7d091cb383c69166057f224531a3b7fbf07ec50a57c80e",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa seseorang dapat dikatakan terbukti melakukan tindak pidana yang didakwakan kepadanya apabila perbuatan para terdakwa tersebut dapat memenuhi semua unsur yang terdapat dalam pasal yang didakwakan oleh penuntut umum",
+      "line": 124,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 229,
+      "id": "p124"
+    },
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 133,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p133"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barang siapa adalah subyek hukum yaitu orang yang didakwa sebagai pelaku dader dari suatu tindak pidana",
+      "line": 134,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "p134"
+    },
+    {
+      "text": "menimbang bahwa di persidangan telah dihadapkan dua orang yang didakwa melakukan suatu tindak pidana dan kedua orang tersebut telah mengakui dan membenarkan identitasnya sebagaimana yang tercantum dalam surat dakwaan penuntut umum dan pengakuan tersebut diperkuat dengan keterangan saksi saksi",
+      "line": 135,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 293,
+      "id": "p135"
+    },
+    {
+      "text": "menimbang bahwa dengan adanya kesesuaian kesamaan identitas tersebut di atas maka adalah benar bahwa terdakwa i bernama ali imron als buron dan terdakwa ii bernama agus priyanto als antok adalah orang yang diduga melakukan tindak pidana",
+      "line": 136,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 236,
+      "id": "p136"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan tersebut maka unsur barangsiapa dalam pasal ini terpenuhi",
+      "line": 137,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 98,
+      "id": "p137"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian milik orang lain",
+      "line": 138,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "p138"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud engan mengambil adalah memindahkan barang dari tempat semula ke tempat lain sedangkan barang dalam hal ini harus ditafsirkan sebagai sesuatu yang mempunyai nilai ekonomis dan barang tersebut bukan kepunyaan terdakwa sendiri",
+      "line": 139,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 253,
+      "id": "p139"
+    },
+    {
+      "text": "menimbang bahwa fakta hukum yang terungkap dalam persidangan menyebutkan bahwa pada hari rabu tanggal 18 mei 2016 sekira pukul 19 45 wib para terdakwa mengambil 1 satu unit sepeda motor honda beat type _unk_ at nopol n 3222 aab warna putih terparkir di depan rumah di jalan mergan raya no 03 rt 003 rw 006 kel tanjungrejo kec sukun kota malang dengan menggunakan kunci t lalu para terdakwa membawa sepeda motor tersebut untuk dijual pada hari jumat tanggal 09 september 2016 sekira pukul 18 30 wib di jalan la sucipto no 22 b kec blimbing kota malang para terdakwa dengan cara yang sama yaitu menggunakan kunci t untuk merusak kunci 1 satu unit sepeda motor yamaha vixion warna hitam tahun 2016 nopol",
+      "line": 140,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 700,
+      "id": "p140"
+    },
+    {
+      "text": "n 5001 een noka _unk_ nosin _unk_ yang dalam keadaan terkunci dan setelah dapat dibuka kontaknya para terdakwa membawa pergi sepeda motor tersebut dan pada hari selasa tanggal 22 november 2016 sekira pukul 05 00 wib di depan pasar jalan candi iii rt 011 rw 003 kel karangbesuki kec sukun kota malang para terdakwa kembali mengambil sepeda motor dengan menggunakan kunci t yaitu 1 satu unit sepeda motor yamaha vega r 110 _unk_ tahun 2008 warna biru nopol n 2360 bb noka",
+      "line": 141,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 469,
+      "id": "p141"
+    },
+    {
+      "text": "_unk_ nosin _unk_",
+      "line": 142,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p142"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum tersebut di atas rangkaian perbuatan yang telah dilakukan oleh para terdakwa merupakan perbuatan mengambil karena para terdakwa telah memindahkan 1 satu unit sepeda motor honda beat type _unk_ at nopol n 3222 aab warna putih 1 satu unit sepeda motor yamaha vixion warna hitam tahun 2016 nopol n 5001 een noka _unk_ nosin _unk_ dan 1 satu unit sepeda motor yamaha vega r 110 _unk_ tahun 2008 warna biru nopol n 2360 bb noka _unk_ nosin _unk_ dari tempat semula di depan rumah di jalan mergan raya no 03 rt 003 rw 006 kel tanjungrejo kec sukun kota malang di di depan rumah di jalan mergan raya no 03 rt 003 rw 006 kel tanjungrejo kec sukun kota malang dan di di depan pasar jalan candi iii rt 011 rw 003 kel karangbesuki kec sukun kota malang kemudian para terdakwa membawa pergi dan menjual semua sepeda motor tersebut kepada orang lain sedangkan yang dimaksud dengan barang disini adalah 1 satu unit sepeda motor honda beat type _unk_ at nopol n 3222 aab warna putih 1 satu unit sepeda motor yamaha vixion warna hitam tahun 2016 nopol n 5001 een noka _unk_ nosin _unk_ dan 1 satu unit sepeda motor yamaha vega r 110 _unk_ tahun 2008 warna biru nopol n 2360 bb noka _unk_ nosin _unk_ tersebut mempunyai nilai ekonomis",
+      "line": 143,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 1257,
+      "id": "p143"
+    },
+    {
+      "text": "menimbang bahwa 1 satu unit sepeda motor honda beat type _unk_ at nopol n 3222 aab warna putih 1 satu unit sepeda motor yamaha vixion warna hitam tahun 2016 nopol n 5001 een noka",
+      "line": 144,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 178,
+      "id": "p144"
+    },
+    {
+      "text": "_unk_ nosin _unk_ dan 1 satu unit sepeda motor yamaha vega r 110 _unk_ tahun 2008 warna biru nopol n 2360 bb noka",
+      "line": 145,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 113,
+      "id": "p145"
+    },
+    {
+      "text": "_unk_ nosin _unk_ yang diambil oleh para terdakwa tersebut adalah milik saksi matthew marcelieno saksi eko hadi wijaya dan milik saksi muchammad taufik",
+      "line": 146,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 151,
+      "id": "p146"
+    },
+    {
+      "text": "menimbang bahwa dari uraian di atas jelas terlihat bahwa para terdakwa telah mengambil barang yang bukan kepunyaan para terdakwa dengan demikian unsur ini telah terpenuhi",
+      "line": 147,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 170,
+      "id": "p147"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 148,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p148"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur adalah si pelaku memiliki tujuan untuk memiliki sesuatu barang dengan cara yang menyimpang dari aturan hukum yang berlaku serta merugikan orang lain",
+      "line": 149,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "p149"
+    },
+    {
+      "text": "menimbang bahwa fakta hukum di persidangan menyebutkan bahwa para terdakwa telah mengambil 1 satu unit sepeda motor honda beat type _unk_ at nopol n 3222 aab warna putih 1 satu unit sepeda motor yamaha vixion warna hitam tahun 2016 nopol n 5001 een noka",
+      "line": 150,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 253,
+      "id": "p150"
+    },
+    {
+      "text": "_unk_ nosin _unk_ dan 1 satu unit sepeda motor yamaha vega r 110 _unk_ tahun 2008 warna biru nopol n 2360 bb noka",
+      "line": 151,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 113,
+      "id": "p151"
+    },
+    {
+      "text": "_unk_ nosin _unk_ dan setelah membawa sepeda motor tersebut para terdakwa menjual ketiga sepeda motor tersebut kepada orang lain",
+      "line": 152,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 128,
+      "id": "p152"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum tersebut di atas jelas bahwa perbuatan yang para terdakwa lakukan tersebut bertujuan untuk memiliki dan setelah sepeda motor tersebut berada dalam penguasaannya para terdakwa menjual sepeda motor tersebut kepada orang lain dan uang hasil penjualan sepeda motor tersebut dibagi berdua dan perbuatan itu dilakukan oleh para terdakwa tanpa mendapat ijin dari pemiliknya masing masing yaitu saksi matthew marcelieno saksi eko hadi wijaya dan saksi muchammad taufik dengan demikian hal ini merupakan perbuatan melanggar aturan hukum yang berlaku dan perbuatan tersebut juga bertentangan dengankehendak pemilik sepeda motor tersebut dan hal ini jelas telah menimbulkan kerugian bagi pemiliknya dengan demikian unsur ini telah terpenuhi",
+      "line": 153,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 762,
+      "id": "p153"
+    },
+    {
+      "text": "ad 4 unsur dilakukan oleh dua orang atau lebih secara bersama sama",
+      "line": 154,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 66,
+      "id": "p154"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta di persidangan pada hari rabu tanggal 18 mei 2016 sekira pukul 19 45 wib ketika terdakwa ali imron als buron bersama dengan terdakwa agus priyanto als antok dengan mengendarai sepeda motor melintas di jalan mergan raya no 03 rt 003 rw 006 kel tanjungrejo kec sukun kota malang terdakwa ali imron als buron dan terdakwa agus priyanto als antok melihat 1 satu unit sepeda motor honda beat type _unk_ at nopol n 3222 aab warna putih terparkir di depan rumah lalu terdakwa ali imron als buron dengan menggunakan kunci t membuka kunci sepeda motor sedangkan terdakwa agus priyanto als antok mengawasi keadaan sekitar setelah berhasil membuka kunci sepeda motor tersebut kemudian terdakwa ali imron als buron dan terdakwa agus priyanto als antok membawa sepeda motor tersebut kemudian pada hari jumat tanggal 09 september 2016 sekira pukul 18 30 wib di jalan la sucipto no 22 b kec blimbing kota malang terdakwa ali imron als buron dan terdakwa agus priyanto als antok dengan cara yang sama yaitu menggunakan kunci t untuk merusak kunci 1 satu unit sepeda motor yamaha vixion warna hitam tahun 2016 nopol n 5001 een noka _unk_ nosin _unk_ yang dalam keadaan terkunci dan setelah dapat dibuka kontaknya terdakwa ali imron als buron dan terdakwa agus priyanto als antok membawa pergi sepeda motor tersebut dan pada hari selasa tanggal 22 november 2016 sekira pukul 05 00 wib di depan pasar jalan candi iii rt 011 rw 003 kel karangbesuki kec sukun kota malang terdakwa ali imron als buron bersama dengan terdakwa agus priyanto als antok kembali mengambil 1 satu unit sepeda motor dengan menggunakan kunci t yaitu sepeda motor yamaha vega r 110 _unk_ tahun 2008 warna biru nopol n 2360 bb noka",
+      "line": 155,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 1717,
+      "id": "p155"
+    },
+    {
+      "text": "_unk_ nosin _unk_",
+      "line": 156,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p156"
+    },
+    {
+      "text": "menimbang bahwa dari rangkaian fakta hukum di atas terlihat adanya kesepakatan antara terdakwa i ali imron als buron dan terdakwa ii agus priyanto als antok untuk mengambil sepeda motor dan para terdakwa bekerjasama dan membagi tugas masing masing yaitu terdakwa i ali imron als buron bertugas mengambil sepeda motor sedangkan terdakwa ii agus priyanto als antok menunggu di atas sepeda motor dan mengawasi keadaan sekitar dan setelah berhasil mengambil sepeda motor tersebut para terdakwa menjual sepeda motor dan uang hasil penjualan sepeda motor tersebut dibagi berdua para terdakwa dan dengan adanya kerja masa m para terdakwa tersebut membuktikan bahwa perbuatan tersebut dilakukan oleh dua orang secara bersama sama dengan demikian unsur ini telah terpenuhi",
+      "line": 157,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 763,
+      "id": "p157"
+    },
+    {
+      "text": "ad 5 unsur untuk sampai pada barang yang diambil dilakukan dengan cara merusak memotong atau memanjat atau dengan memakai anak kunci palsu",
+      "line": 158,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 138,
+      "id": "p158"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta di persidangan para terdakwa mengambil 1 satu unit sepeda motor honda beat type _unk_ at nopol n 3222 aab warna putih 1 satu unit sepeda motor yamaha vixion warna hitam tahun 2016 nopol n 5001 een noka _unk_ nosin _unk_ dan 1 satu unit sepeda motor yamaha vega r 110 _unk_ tahun 2008 warna biru nopol n 2360 bb noka _unk_ nosin _unk_ dengan cara memasukkan kunci t ke kunci kontak sepeda motor tersebut dan membuka kunci setang sepeda motor dengan paksa dan setelah berhasil membuka kunci stang sepeda motor terdakwa menghidupkan sepeda motor setelah itu terdakwa membawa sepeda motor tersebut untuk dijual",
+      "line": 159,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 640,
+      "id": "p159"
+    },
+    {
+      "text": "menimbang bahwa kunci t yang digunakan oleh para terdakwa untuk membuka kunci kontak dan menyalakan sepeda motor tersebut adalah kunci palsu karena kunci asli sepeda motor tersebut ada pada pemilik sepeda motor masing masing dengan demikian unsur untuk sampai pada barang yang diambil dilakukan dengan cara merusak memotong atau memanjat atau dengan memakai anak kunci palsu dalam pasal ini pun telah ter sen zuhri",
+      "line": 160,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 414,
+      "id": "p160"
+    },
+    {
+      "text": "ad 6 unsur perbarengan beberapa perbuatan yang dipandang sebagai perbuatan yang berdiri sendiri",
+      "line": 161,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "p161"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum di persidangan para terdakwa telah melakukan perbuatan mengambil barang milik orang lain dengan maksud untuk dimiliki secara melawan hukum dengan cara memakai anak kunci palsu dan perbuatan terdakwa tersebut dilakukan pada hari rabu tanggal 18 mei 2016 sekira pukul 19 45 wib di depan rumah di jalan mergan raya no 03 rt 003 rw 006 kel tanjungrejo kec sukun kota malang pada hari jumat tanggal 09 september 2016 sekira pukul 18 30 wib di jalan la sucipto no 22 b kec blimbing kota dan pada hari selasa tanggal 22 november 2016 sekira pukul 05 00 wib di depan pasar jalan candi iii rt 011 rw 003 kel karangbesuki kec sukun kota malang dengan demikian unsur perbarengan beberapa perbuatan yang dipandang sebagai perbuatan yang berdiri sendiri tersebut telah terpenuhi",
+      "line": 162,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 805,
+      "id": "p162"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa fakta fakta hukum tersebut di atas maka majelis akan mempertimbangkan sejauh manakah fakta hukum yang terungkap di persidangan dapat menjadi penilaian hukum bagi majelis dalam menentukan apakah perbuatan para terdakwa memenuhi semua unsur dalam dakwaan penuntut umum",
+      "line": 123,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 282,
+      "id": "c123"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal yaitu perbuatan para terdakwa sebagaimana diatur dan diancam pidana dalam pasal 363 ayat 1 ke 4 dan ke 5 kuhp jo pasal 65 ayat 1 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 125,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 262,
+      "id": "c125"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 126,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c126"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang seluruhnya atau sebagian milik orang lain",
+      "line": 127,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 73,
+      "id": "c127"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 128,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c128"
+    },
+    {
+      "text": "4 dilakukan oleh dua orang atau lebih secara bersama sama",
+      "line": 129,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "c129"
+    },
+    {
+      "text": "5 untuk sampai pada barang yang diambil dilakukan dengan cara merusak memotong atau memanjat atau dengan memakai anak kunci palsu",
+      "line": 130,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 129,
+      "id": "c130"
+    },
+    {
+      "text": "6 perbarengan beberapa perbuatan yang dipandang sebagai perbuatan yang berdiri sendiri",
+      "line": 131,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "c131"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 132,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c132"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-4 dan ke-5 KUHP jo Pasal 65 ayat (1) KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 123,
+        "start_column": 0,
+        "end_line": 162,
+        "end_column": 805
+      },
+      "passage_ids": [
+        "p124",
+        "p133",
+        "p134",
+        "p135",
+        "p136",
+        "p137",
+        "p138",
+        "p139",
+        "p140",
+        "p141",
+        "p142",
+        "p143",
+        "p144",
+        "p145",
+        "p146",
+        "p147",
+        "p148",
+        "p149",
+        "p150",
+        "p151",
+        "p152",
+        "p153",
+        "p154",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162"
+      ],
+      "context_ids": [
+        "c123",
+        "c125",
+        "c126",
+        "c127",
+        "c128",
+        "c129",
+        "c130",
+        "c131",
+        "c132"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 133,
+            "start_column": 0,
+            "end_line": 137,
+            "end_column": 98
+          },
+          "passage_ids": [
+            "p133",
+            "p134",
+            "p135",
+            "p136",
+            "p137"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian milik orang lain",
+          "source_span": {
+            "start_line": 138,
+            "start_column": 0,
+            "end_line": 147,
+            "end_column": 170
+          },
+          "passage_ids": [
+            "p138",
+            "p139",
+            "p140",
+            "p141",
+            "p142",
+            "p143",
+            "p144",
+            "p145",
+            "p146",
+            "p147"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 148,
+            "start_column": 0,
+            "end_line": 153,
+            "end_column": 762
+          },
+          "passage_ids": [
+            "p148",
+            "p149",
+            "p150",
+            "p151",
+            "p152",
+            "p153"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 unsur dilakukan oleh dua orang atau lebih secara bersama sama",
+          "source_span": {
+            "start_line": 154,
+            "start_column": 0,
+            "end_line": 157,
+            "end_column": 763
+          },
+          "passage_ids": [
+            "p154",
+            "p155",
+            "p156",
+            "p157"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "ad 5 unsur untuk sampai pada barang yang diambil dilakukan dengan cara merusak memotong atau memanjat atau dengan memakai anak kunci palsu",
+          "source_span": {
+            "start_line": 158,
+            "start_column": 0,
+            "end_line": 160,
+            "end_column": 414
+          },
+          "passage_ids": [
+            "p158",
+            "p159",
+            "p160"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "ad 6 unsur perbarengan beberapa perbuatan yang dipandang sebagai perbuatan yang berdiri sendiri",
+          "source_span": {
+            "start_line": 161,
+            "start_column": 0,
+            "end_line": 162,
+            "end_column": 805
+          },
+          "passage_ids": [
+            "p161",
+            "p162"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 123,
+    "end_line": 162,
+    "source_span": {
+      "start_line": 123,
+      "start_column": 0,
+      "end_line": 162,
+      "end_column": 805
+    },
+    "notes": [
+      "Dakwaan tunggal Pasal 363 jo Pasal 65 KUHP; all six element discussions are explicit and retained. Source wording damage is preserved, including the Ad 3 formulation 'yang dimaksud dengan unsur' and garbled text at the Ad 4 and Ad 5 conclusions."
+    ]
+  }
+}

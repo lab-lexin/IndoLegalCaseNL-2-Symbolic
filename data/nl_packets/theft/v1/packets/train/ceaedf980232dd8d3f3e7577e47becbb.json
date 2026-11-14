@@ -1,0 +1,250 @@
+{
+  "packet_id": "ceaedf980232dd8d3f3e7577e47becbb",
+  "case_id": "ceaedf980232dd8d3f3e7577e47becbb",
+  "case_label": "ceaedf980232dd8d3f3e7577e47becbb.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/ceaedf980232dd8d3f3e7577e47becbb.xml",
+    "sha256": "788227fd8d60ee2c0b18c6f11a9b4756d524bf0f7d1a9050d140f9e57ff91939",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa pengertian barang siapa di dalam rumusan undang undang adalah orang sebagai subyek hukum yang dapat mempertanggungjawabkan terhadap perbuatannya dalam perkara ini yang dimaksud barang siapa adalah terdakwa siswanto dan terdakwa manarul huda para terdakwa mampu menjawab semua pertanyaan menyebut identitas yang ditujukan kepadanya berdasarkan keterangan saksi saksi keterangan para terdakwa yang terungkap dipersidangan dapat disimpulkan bahwa terdakwalah pelaku dari tindak pidana yang dimaksud",
+      "line": 112,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 513,
+      "id": "p112"
+    },
+    {
+      "text": "dengan demikian unsur ini telah terbukti",
+      "line": 113,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 40,
+      "id": "p113"
+    },
+    {
+      "text": "ad 2 mengambil sesuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain berdasarkan keterangan saksi saksi petunjuk dan keterangan para terdakwa didepan persidangan bahwa terdakwa adalah terdakwa siswanto dan terdakwa manarul huda telah melakukan pencurian sepeda motor sebanyak lebih dari 5 kali dimana dalam melakukan pencurian tersebut terdakwa siswanto selama melakukan pencurian dengan ditemani oleh terdakwa manarul huda dengan demikian unsur ini telah terbukti",
+      "line": 114,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 486,
+      "id": "p114_1"
+    },
+    {
+      "text": "ad 3 dengan maksud akan memiliki barang tersebut dengan melawan hak",
+      "line": 114,
+      "section": "fakta_hukum",
+      "column_start": 487,
+      "column_end": 554,
+      "id": "p114_2"
+    },
+    {
+      "text": "berdasarkan keterangan saksi saksi petunjuk dan keterangan para terdakwa didepan persidangan bahwa perbuatan para terdakwa adalah untuk menguasai sepeda motor curian tersebut karena setelah berhasil mencuri dan membawa pulang lalu mengganti plat nomornya selanjutnya menjualnya dengan demikian unsur ini telah terbukti",
+      "line": 115,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 318,
+      "id": "p115"
+    },
+    {
+      "text": "ad 4 dilakukan oleh dua orang atau lebih",
+      "line": 116,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 40,
+      "id": "p116"
+    },
+    {
+      "text": "berdasarkan keterangan saksi saksi petunjuk dan keterangan para terdakwa didepan persidangan bahwa perbuatan para terdakwa tersebut selalu dilakukan oleh para terdakwa secara bersamaan dimana terdakwa siswanto dan soleh hudin dpo bertugas mencuri sepeda motor sedangkan terdakwa manarul huda dan amin dpo menunggu disepeda motor sambil mengawasi keadaan sekeliling dengan demikian unsur ini telah terbukti",
+      "line": 117,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 405,
+      "id": "p117"
+    },
+    {
+      "text": "ad 5 yang untuk sampai pada barang yang diambilnya dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu yang dilakukan secara berdiri sendiri sehingga merupakan perbuatan yang diancam dengan pidana pokok berdasarkan keterangan saksi saksi petunjuk dan keterangan para terdakwa didepan persidangan bahwa terdakwa siswanto dan soleh hudin dpo dalam melakukan aksinya menggunakan kunci t dan gunting untuk merusak kunci kontak sepeda motor dan bila sepeda motor berhasil dinyalakan lalu dinaiki dan dibawa pulang perbuatan para terdakwa ini dilakukan berulang ulang sampai lebih dari 5 lima kali sehingga perbuatan para terdakwa adalah perbuatan yang berlanjut dengan demikian unsur ini telah terbukti",
+      "line": 118,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 730,
+      "id": "p118"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya berdasarkan keterangan para saksi keterangan terdakwa dihubungkan dengan barang bukti yang diajukan ke persidangan majelis akan mempertimbangkan apakah perbuatan terdakwa memenuhi unsur unsur dari perbuatan pidana yang didakwakan oleh penuntut umum",
+      "line": 105,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 276,
+      "id": "c105"
+    },
+    {
+      "text": "menimbang bahwa terdakwa diajukan ke persidangan dengan dakwaan tunggal pasal 363 ayat 1 ke 4 dan 5 kuhp jo pasal 65 ayat 1 kuhp yang unsurnya adalah",
+      "line": 106,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 149,
+      "id": "c106"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 107,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c107"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain",
+      "line": 108,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 87,
+      "id": "c108"
+    },
+    {
+      "text": "3 dengan maksud akan memiliki barang tersebut dengan melawan hak",
+      "line": 109,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 64,
+      "id": "c109"
+    },
+    {
+      "text": "4 dilakukan oleh dua orang atau lebih",
+      "line": 110,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 37,
+      "id": "c110"
+    },
+    {
+      "text": "5 yang untuk sampai pada barang yang diambilnya dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu yang dilakukan secara berdiri sendiri sehingga merupakan perbuatan yang diancam dengan pidana pokok",
+      "line": 111,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 232,
+      "id": "c111"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-4 dan ke-5 KUHP jo. Pasal 65 ayat (1) KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 106,
+        "start_column": 0,
+        "end_line": 118,
+        "end_column": 730
+      },
+      "passage_ids": [
+        "p112",
+        "p113",
+        "p114_1",
+        "p114_2",
+        "p115",
+        "p116",
+        "p117",
+        "p118"
+      ],
+      "context_ids": [
+        "c106",
+        "c107",
+        "c108",
+        "c109",
+        "c110",
+        "c111"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barang siapa",
+          "source_span": {
+            "start_line": 112,
+            "start_column": 0,
+            "end_line": 113,
+            "end_column": 40
+          },
+          "passage_ids": [
+            "p112",
+            "p113"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil sesuatu barang yang sama sekali atau sebagian termasuk kepunyaan orang lain",
+          "source_span": {
+            "start_line": 114,
+            "start_column": 0,
+            "end_line": 114,
+            "end_column": 487
+          },
+          "passage_ids": [
+            "p114_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 dengan maksud akan memiliki barang tersebut dengan melawan hak",
+          "source_span": {
+            "start_line": 114,
+            "start_column": 487,
+            "end_line": 115,
+            "end_column": 318
+          },
+          "passage_ids": [
+            "p114_2",
+            "p115"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 dilakukan oleh dua orang atau lebih",
+          "source_span": {
+            "start_line": 116,
+            "start_column": 0,
+            "end_line": 117,
+            "end_column": 405
+          },
+          "passage_ids": [
+            "p116",
+            "p117"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 yang untuk sampai pada barang yang diambilnya dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu yang dilakukan secara berdiri sendiri sehingga merupakan perbuatan yang diancam dengan pidana pokok",
+          "source_span": {
+            "start_line": 118,
+            "start_column": 0,
+            "end_line": 118,
+            "end_column": 730
+          },
+          "passage_ids": [
+            "p118"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 105,
+    "end_line": 118,
+    "source_span": {
+      "start_line": 105,
+      "start_column": 0,
+      "end_line": 118,
+      "end_column": 730
+    },
+    "notes": []
+  }
+}

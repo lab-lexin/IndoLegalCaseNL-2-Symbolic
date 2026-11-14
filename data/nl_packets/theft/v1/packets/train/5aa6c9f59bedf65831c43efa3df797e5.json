@@ -1,0 +1,591 @@
+{
+  "packet_id": "5aa6c9f59bedf65831c43efa3df797e5",
+  "case_id": "5aa6c9f59bedf65831c43efa3df797e5",
+  "case_label": "5aa6c9f59bedf65831c43efa3df797e5.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/5aa6c9f59bedf65831c43efa3df797e5.xml",
+    "sha256": "e5d78db631a83c602141f4a5d927e04e4a9bdb3f410bd9f93e99ad3fa72917f1",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "1 unsur barang siapa",
+      "line": 383,
+      "section": "fakta",
+      "column_start": 381,
+      "column_end": 401,
+      "id": "p383"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah unsur yang menunjuk pada subyek hukum atau pelaku dari suatu tindak pidana yang mampu bertanggung jawab dan dapat dipertanggungjawabkan perbuatannya karena pada hakekatnya subyek hukum mempunyai hak dan kewajiban yang dapat dipertanggungjawabkan pelaksanaannya dan yang dimaksud oleh undang undang adalah orang sebagai subyek hukum yang dapat mempertanggung jawabkan atas perbuatan yang dilakukannya",
+      "line": 384,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 456,
+      "id": "p384"
+    },
+    {
+      "text": "menimbang bahwa dalam persidangan telah diajukan lima orang laki laki bernama terdakwa i yusuf pangoloi sihotang bin martin sihotang terdakwa ii al rahman ambarita als leo bin bisli terdakwa iii ucup suriana als ceper bin udin terdakwa iv trimo pujianto als intip bin sukidi terdakwa v anwarudin bin fatoni sebagai subyek hukum dan selama persidangan dapat menjawab dengan baik segala sesuatu yang berkaitan dengan dakwaan yang diajukan kepadanya dengan demikian mereka adalah subyek hukum yang mampu bertanggung jawab atas perbuatannya",
+      "line": 385,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 536,
+      "id": "p385"
+    },
+    {
+      "text": "menimbang dengan pertimbangan di atas maka unsur barang siapa dalam hal ini",
+      "line": 386,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 75,
+      "id": "p386_1"
+    },
+    {
+      "text": "unsur mengambil sesuatu barang",
+      "line": 386,
+      "section": "fakta",
+      "column_start": 76,
+      "column_end": 106,
+      "id": "p386_2"
+    },
+    {
+      "text": "menimbang bahwa menurut r soesilo unsur pengambilan dapat dikatakan selesai apabila barang barang yang diambil tersebut sudah pindah tempat dan hal tersebut harus dilakukan secara sengaja",
+      "line": 387,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 187,
+      "id": "p387"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksudkan dengan sengaja dalam hal ini adalah suatu perbuatan terdakwa yaitu dalam pengambilan barang barang milik saksi korban yang dilakukannya secara sadar dan tanpa ada tekanan atau paksaan dari luar orang lain dan akibat dari perbuatan tersebut dapat diperkirakan sendiri oleh terdakwa",
+      "line": 388,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 313,
+      "id": "p388"
+    },
+    {
+      "text": "menimbang yang dimaksud dengan mengambil adalah mengambil untuk dikuasainya maksudnya waktu terdakwa mengambil barang tersebut belum ada dalam kekuasaannya",
+      "line": 389,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 155,
+      "id": "p389"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang diperoleh dipersidangan",
+      "line": 390,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p390"
+    },
+    {
+      "text": "bahwa para terdakwa atas ajakan hasibuan kemudian pada hari sabtu tanggal 3 nopember 2012 telah melakukan perampokan di pt sinar niaga sejahtera yang berlokasi di jl ring road barat nogotirto gamping sleman",
+      "line": 391,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 206,
+      "id": "p391"
+    },
+    {
+      "text": "bahwa para terdakwa memasuki lokasi pt sinar niaga sejahtera dengan melewati tembok belakang dan kemudian menggunting kawat berduri masuk kedalam lokasi gudang pt sinar niaga sejahtera",
+      "line": 392,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 184,
+      "id": "p392"
+    },
+    {
+      "text": "bahwa para terdakwa setelah masuk kedalam gudang kemudian melakukan penyekapan dengan cara mengikat tangan dan kaki para saksi korban juga melakban mulut serta mata para korban sehingga para korban tidak mengetahui apa yang telah dilakukan para terdakwa",
+      "line": 393,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 253,
+      "id": "p393"
+    },
+    {
+      "text": "bahwa setelah berhasil memperdaya para korban kemudian para terdakwa dengan menggunakan alat yang berupa linggis gergaji juga gerinda merusak 3 buah brankas milik pt sinar niaga sejahtera dan mengambil uang yang tersimpan didalamnya sejumlah rp 130 000 000 seratus tiga puluh juta rupiah",
+      "line": 394,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 287,
+      "id": "p394"
+    },
+    {
+      "text": "bahwa selain itu salah satu pelaku perampokan juga telah melakukan perampasan hp milik saksi korban juga lcd dan laptop",
+      "line": 395,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 119,
+      "id": "p395"
+    },
+    {
+      "text": "bahwa hasil dari perampokan tersebut masing masing terdakwa menerima uang sebesar rp 12 000 000 dua belas juta rupiah",
+      "line": 396,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 117,
+      "id": "p396"
+    },
+    {
+      "text": "bahwa sekarang ini 2 dua pelaku dalam perampokan tersebut masih buron belum tertangkap",
+      "line": 397,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "p397"
+    },
+    {
+      "text": "bahwa atas pengakuan para terdakwa yang telah melakukan perencanaan perampokan adalah hasibuan buron",
+      "line": 398,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 100,
+      "id": "p398"
+    },
+    {
+      "text": "bahwa dipersidangan para terdakwa mengakui dan membenarkan atas barang bukti yang dihadirkan dipersidangan berupa",
+      "line": 399,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 113,
+      "id": "p399"
+    },
+    {
+      "text": "1 satu buah palu besar 1 satu buah palu sedang 1 satu buah gulung rafia warna biru 1 satu gulung lakban warna bening 1 satu gulung lakban warna coklat 2 dua buah linggis 2 dua buah golok 1 satu gergaji besi 2 dua betel 1 satu tang 3 tiga obeng 1 satu mesin grinda 1 satu gulung rol jek",
+      "line": 400,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 285,
+      "id": "p400"
+    },
+    {
+      "text": "menimbang bahwa dengan pertimbangan di atas maka unsur mengambil sesuatu barang dalam hal ini telah terpenuhi",
+      "line": 401,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 109,
+      "id": "p401"
+    },
+    {
+      "text": "3 seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 402,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 47,
+      "id": "p402"
+    },
+    {
+      "text": "menimbang bahwa barang yang diambil tersebut adalah barang yang telah menjadi hak kepunyaan orang lain baik untuk seluruhnya maupun untuk sebagian artinya barang tersebut bukan kepunyaan terdakwa dan bukan merupakan barang yang bebas dimiliki atau yang telah dibuang oleh pemiliknya",
+      "line": 403,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 282,
+      "id": "p403"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang diperoleh dipersidangan",
+      "line": 404,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 62,
+      "id": "p404"
+    },
+    {
+      "text": "bahwa pada hari sabtu tanggal 3 nopember 2013 para terdakwa telah mengambil uang tunai milik pt sinar niaga sejahtera sebesar rp 130 000 000 seratus tiga puluh juta rupiah lcd serta laptop juga hp milik para saksi korban dan bukan milik para terdakwa",
+      "line": 405,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 250,
+      "id": "p405"
+    },
+    {
+      "text": "menimbang dengan pertimbangan di atas maka unsur yang seluruhnya atau sebagian kepunyaan orang lain telah terpenuhi",
+      "line": 406,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 115,
+      "id": "p406"
+    },
+    {
+      "text": "4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 407,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p407"
+    },
+    {
+      "text": "menimbang bahwa pengambilan barang tersebut harus dengan sengaja serta para terdakwa dalam melakukan pengambilan itu dan tidak mempunyai hak terhadap barang tersebut",
+      "line": 408,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 165,
+      "id": "p408"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang diperoleh fakta fakta",
+      "line": 409,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p409"
+    },
+    {
+      "text": "bahwa pada hari sabtu tanggal 3 nopember 2013 para terdakwa telah seratus tiga puluh juta rupiah lcd serta laptop juga hp milik para saksi korban dan bukan milik para terdakwa",
+      "line": 410,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 175,
+      "id": "p410"
+    },
+    {
+      "text": "bahwa setelah berhasil memperdaya para korban kemudian para terdakwa dengan menggunakan alat yang berupa linggis gergaji juga gerinda merusak 3 buah brankas milik pt sinar niaga sejahtera dan mengambil uang yang tersimpan didalamnya sejumlah rp 130 000 000 seratus tiga puluh juta rupiah",
+      "line": 411,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 287,
+      "id": "p411"
+    },
+    {
+      "text": "bahwa selain itu salah satu pelaku perampokan juga telah melakukan perampasan hp milik saksi korban juga lcd dan laptop",
+      "line": 412,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 119,
+      "id": "p412"
+    },
+    {
+      "text": "bahwa hasil dari perampokan tersebut masing masing terdakwa menerima uang sebesar rp 12 000 000 dua belas juta rupiah",
+      "line": 413,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 117,
+      "id": "p413"
+    },
+    {
+      "text": "menimbang dengan pertimbangan di atas maka unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 414,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 114,
+      "id": "p414"
+    },
+    {
+      "text": "5 unsur dilakukan pada malam hari dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya",
+      "line": 415,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "p415"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan kepada fakta yang terungkap dipersidangan bahwasanya para terdakwa pada hari sabtu tanggal 03 nopember 2012 pada malam hari sekitar pukul 02 00 wib telah melakukan perampokan di pt sinar niaga sejahtera dengan cara memanjat melalui tembok bagian belakang kemudian pelaku menggunting kawat berduri yang dipasang diatas tembok lokasi pt sinar niaga sejahtera masuk kedalam dan merusak 3 brankas serta mengambil isi brankas berupa uang tunai sebesar rp 130 000 000 seratus tiga puluh juta rupiah",
+      "line": 416,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 520,
+      "id": "p416"
+    },
+    {
+      "text": "menimbang bahwa dengan pertimbangan diatas maka unsur dilakukan pada malam hari dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya telah terpenuhi",
+      "line": 417,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 157,
+      "id": "p417"
+    },
+    {
+      "text": "6 unsur dilakukan oleh dua orang bersama sama atau lebih dengan bersekutu",
+      "line": 418,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 73,
+      "id": "p418"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan kepada fakta yang terungkap dipersidangan bahwasanya perampokan yang terjadi di pt sinar niaga sejahtera pada hari sabtu tanggal 03 nopember 2012 dilakukan oleh lebih dari satu orang berdasarkan fakta yang terungkap dipersidangan bahwa pelaku perampokan berjumlah 7 tujuh orang yang tertangkap adalah 5 lima orang dan 2 dua pelaku yang lain berhasil melarikan diri buron",
+      "line": 419,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 398,
+      "id": "p419"
+    },
+    {
+      "text": "menimbang bahwa dengan pertimbangan diatas maka unsur dilakukan oleh dua orang bersama sama atau lebih dengan bersekutu telah terpenuhi",
+      "line": 420,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 135,
+      "id": "p420"
+    },
+    {
+      "text": "7 unsur masuk ketempat melakukan kejahatan dengan merusak atau memanjat atau dengan anak kunci palsu",
+      "line": 421,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 100,
+      "id": "p421"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan kepada fakta yang terungkap dipersidangan bahwasanya para terdakwa dalam melakukan perampokan di pt sinar niaga sejahtera masuk kelokasi gudang milik pt sinar niaga sejahtera dengan cara memanjat melewati tembok bagian belakang kemudian menggunting kawat berduri yang terpasang diatas tembok dengan alat berupa tang dan kemudian para terdakwa saling menarik satu dengan yang lain dan akhirnya para terdakwa berhasil masuk kedalam gudang pt sinar niaga sejahtera",
+      "line": 422,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 489,
+      "id": "p422"
+    },
+    {
+      "text": "menimbang bahwa dengan pertimbangan diatas maka unsur masuk ketempat melakukan kejahatan dengan merusak atau memanjat atau dengan anak kunci palsu telah terpenuhi",
+      "line": 423,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 162,
+      "id": "p423"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa terdakwa diajukan di persidangan dengan dakwaan tunggal yaitu melanggar pasal 365 ayat 1 ayat 2 ke 1 ke 2 ke 3 kuhp",
+      "line": 380,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "c380"
+    },
+    {
+      "text": "menimbang bahwa karena dakwaan bersifat tunggal maka hakim akan langsung membuktikan dakwaan tersebut yaitu dakwaan melanggar pasal 365 ayat 1 ayat 2 ke 1 ke 2 ke 3 kuhp",
+      "line": 381,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 169,
+      "id": "c381"
+    },
+    {
+      "text": "menimbang bahwa dakwaan tunggal yaitu melangggar pasal 365 ayat 1 ayat 2 ke 1 ke 2 ke 3 kuhp tersebut haruslah dipenuhi unsur unsur sebagai berikut",
+      "line": 382,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 147,
+      "id": "c382"
+    },
+    {
+      "text": "1 barang siapa 2 mengambil sesuatu barang 3 yang seluruhnya atau sebagian kepunyaan orang lain 4 dengan maksud untuk dimiliki secara melawan hukum 5 dilakukan pada malam hari dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya 6 dilakukan oleh dua orang bersama sama lebih dengan bersekutu 7 masuk ketempat melakukan kejahatan dengan merusak atau dengan anak kunci palsu",
+      "line": 383,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 380,
+      "id": "c383"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 365 ayat 1 ayat 2 ke 1 ke 2 ke 3 kuhp"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 380,
+        "start_column": 0,
+        "end_line": 423,
+        "end_column": 162
+      },
+      "passage_ids": [
+        "p383",
+        "p384",
+        "p385",
+        "p386_1",
+        "p386_2",
+        "p387",
+        "p388",
+        "p389",
+        "p390",
+        "p391",
+        "p392",
+        "p393",
+        "p394",
+        "p395",
+        "p396",
+        "p397",
+        "p398",
+        "p399",
+        "p400",
+        "p401",
+        "p402",
+        "p403",
+        "p404",
+        "p405",
+        "p406",
+        "p407",
+        "p408",
+        "p409",
+        "p410",
+        "p411",
+        "p412",
+        "p413",
+        "p414",
+        "p415",
+        "p416",
+        "p417",
+        "p418",
+        "p419",
+        "p420",
+        "p421",
+        "p422",
+        "p423"
+      ],
+      "context_ids": [
+        "c380",
+        "c381",
+        "c382",
+        "c383"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "1 unsur barang siapa",
+          "source_span": {
+            "start_line": 383,
+            "start_column": 381,
+            "end_line": 386,
+            "end_column": 76
+          },
+          "passage_ids": [
+            "p383",
+            "p384",
+            "p385",
+            "p386_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "unsur mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 386,
+            "start_column": 76,
+            "end_line": 401,
+            "end_column": 109
+          },
+          "passage_ids": [
+            "p386_2",
+            "p387",
+            "p388",
+            "p389",
+            "p390",
+            "p391",
+            "p392",
+            "p393",
+            "p394",
+            "p395",
+            "p396",
+            "p397",
+            "p398",
+            "p399",
+            "p400",
+            "p401"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "3 seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 402,
+            "start_column": 0,
+            "end_line": 406,
+            "end_column": 115
+          },
+          "passage_ids": [
+            "p402",
+            "p403",
+            "p404",
+            "p405",
+            "p406"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 407,
+            "start_column": 0,
+            "end_line": 414,
+            "end_column": 114
+          },
+          "passage_ids": [
+            "p407",
+            "p408",
+            "p409",
+            "p410",
+            "p411",
+            "p412",
+            "p413",
+            "p414"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "5 unsur dilakukan pada malam hari dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya",
+          "source_span": {
+            "start_line": 415,
+            "start_column": 0,
+            "end_line": 417,
+            "end_column": 157
+          },
+          "passage_ids": [
+            "p415",
+            "p416",
+            "p417"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "6 unsur dilakukan oleh dua orang bersama sama atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 418,
+            "start_column": 0,
+            "end_line": 420,
+            "end_column": 135
+          },
+          "passage_ids": [
+            "p418",
+            "p419",
+            "p420"
+          ]
+        },
+        {
+          "id": "a1_u7",
+          "heading": "7 unsur masuk ketempat melakukan kejahatan dengan merusak atau memanjat atau dengan anak kunci palsu",
+          "source_span": {
+            "start_line": 421,
+            "start_column": 0,
+            "end_line": 423,
+            "end_column": 162
+          },
+          "passage_ids": [
+            "p421",
+            "p422",
+            "p423"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 380,
+    "end_line": 423,
+    "source_span": {
+      "start_line": 380,
+      "start_column": 0,
+      "end_line": 423,
+      "end_column": 162
+    },
+    "notes": [
+      "Pada baris 386, kalimat unsur pertama berlanjut langsung ke heading unsur mengambil sesuatu barang; teks sumber pada bagian itu tidak menyatakan kesimpulan unsur barang siapa secara lengkap.",
+      "Fakta pada baris 405 dan 410 menyebut 3 nopember 2013, sementara uraian kejadian dan analisis lainnya menyebut 2012."
+    ]
+  }
+}

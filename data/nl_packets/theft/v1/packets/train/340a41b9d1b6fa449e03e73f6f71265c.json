@@ -1,0 +1,472 @@
+{
+  "packet_id": "340a41b9d1b6fa449e03e73f6f71265c",
+  "case_id": "340a41b9d1b6fa449e03e73f6f71265c",
+  "case_label": "340a41b9d1b6fa449e03e73f6f71265c.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/340a41b9d1b6fa449e03e73f6f71265c.xml",
+    "sha256": "07d74dd349b2041fe9915670c4782e179995608d380128c9d85d6a11735de209",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "add 1 unsur barangsiapa",
+      "line": 143,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p143"
+    },
+    {
+      "text": "menimbang bahwa unsur barangsiapa menunjuk pada manusia selaku subyek hukum yang mempunyai hak dan kewajiban serta dapat mempertangungjawabkan perbuatannya",
+      "line": 144,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 155,
+      "id": "p144"
+    },
+    {
+      "text": "menimbang bahwa dalam pemeriksaan perkara ini penuntut umum telah mengajukan muhamad jarwono als awok als unyil bin parman selaku terdakwa mengingat peranannya dalam suatu peristiwa tindak pidana yang didakwakan dalam perkara ini serta tidak terdapat satu petunjuk pun bahwa akan terjadi kekeliruan orang error in persona sebagai subyek atau pelaku tindak pidana yang sedang diperiksa dalam perkara ini sehingga unsur ini telah terpenuhi",
+      "line": 145,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 437,
+      "id": "p145"
+    },
+    {
+      "text": "add 2 unsur mengambil",
+      "line": 146,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 21,
+      "id": "p146"
+    },
+    {
+      "text": "menimbang bahwa untuk dapat terpenuhinya u nsur mengambil haru s terbukti adanya suatu rangkaian perbuatan berupa berpindahnya sesuatu barang tersebut dari suatu tempat atau dari suatu penguasaan yang sah kepada orang lain yang tidak mempunyai hak untuk menguasai atau memilikinya secara sah menurut hukum",
+      "line": 147,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 305,
+      "id": "p147"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum no iii diatas benda yang menjadi objek dalam perkara ini telah berpindah dari tempatnya semula dimana perpindahan tersebut bukan dilakukan oleh pemiliknya sehingga dapat disimpulkan benda tersebut telah berpindah dari tempatnya semula dan telah terlepas dari kekuasaan pemiliknya dengan demikian cukup beralasan bagi majelis hakim untuk menyatakan unsur ini telah terpenuhi oleh perbuatan terdakwa",
+      "line": 148,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 437,
+      "id": "p148"
+    },
+    {
+      "text": "add 3 unsur barang yang seluruhnya atau sebagian milik orang lain",
+      "line": 149,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "p149"
+    },
+    {
+      "text": "menimbang bahwa pengertian barang adalah segala sesuatu yang berwujud termasuk pula binatang manusia tidak masuk misalnya uang baju kalung dan sebagainya dalam pengertian barang masuk pula daya listrik dan gas meskipun tidak berwujud namun memiliki harga nilai ekonomi",
+      "line": 150,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 268,
+      "id": "p150"
+    },
+    {
+      "text": "menimbang bahwa dari fakta persidangan no ii dan vii diatas bahwa yang menjadi objek dari perkara ini adalah 2 dua karung beras dengan berat masing masing 20 kg dua puluh kilogram milik saksi urip 2 dua buah cin cin emas milik saksi sumadi 1 satu unit sepeda mini merek phoenix warna merah hitam milik sodik bin parmanab dan 1 satu karung gabah kering seberat sekitar 40 empat puluh kg milik saksi puji rokhman merupakan benda benda yang dapat ditukar dengan sejumlah uang memiliki nilai ekonomis sehingga dapat dikategorikan sebagai barang dan telah terbukti pula bahwa benda ben da yang menjadi objek dalam perkara ini yang sudah dinyatakan termasuk dalam kategori barang adalah bukan milik terdakwa melainkan milik orang lain",
+      "line": 151,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 728,
+      "id": "p151"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian pertimbangan tersebut diatas cukup beralasan bagi majelis hakim untu k menyatakan unsur ini telah terpenuhi",
+      "line": 152,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 142,
+      "id": "p152"
+    },
+    {
+      "text": "add 4 unsur dengan maksud untuk memiliki secara melawan hukum",
+      "line": 153,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "p153"
+    },
+    {
+      "text": "menimbang bahwa memiliki adalah kehendak menguasai sesuatu",
+      "line": 154,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "p154"
+    },
+    {
+      "text": "kehendak ini dalam hukum pidana dapat berwujud tindakan menjual mengadaikan memberikan memakai sendiri tindakan tersebut hanya dapat dilakukan oleh pemiliknya sehingga dalam hal ini si pelaku bertindak seolah olah sebagai pemilik",
+      "line": 155,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 229,
+      "id": "p155"
+    },
+    {
+      "text": "menimbang bahwa secara melawan hukum mengandung pengertian adanya perbuatan pelaku untuk memiliki sesuatu barang tanpa didasarkan alas hak yang sah atau perbuatan pelaku dilakukan tanpa hak atau kekuasaan karena pelaku bukanlah pemilik",
+      "line": 156,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 235,
+      "id": "p156"
+    },
+    {
+      "text": "menimbang bahwa yang dikehendaki oleh unsur ini adalah si pelaku atau terdakwa mempunyai niat atau kehendak untuk mempunyai dalam dirinya atau memiliki suatu benda yang bukan miliknya dimana terdakwa bukanlah orang yang berwenang untuk itu sehingga apa yang ia lakukan bertentangan dengan hukum atau bertentangan dengan kehendak orang lain kehendak untuk memiliki tersebut selain dari kenyataan kehendak terdakwa untuk benar benar memakai mempergunakan juga dapat terlihat apabila kehendak tersebut berupa maksud untuk menjual atau menggadaikan karena hal ini seolah olah ia sebagai pemilik dari barang tersebut",
+      "line": 157,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 611,
+      "id": "p157"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta persidangan no i dan v dikaitkan dengan uraian pada unsur sebelumnya bahwa benar terdakwa telah mengambil tanpa ijin 2 dua karung beras dengan berat masing masing 20 kg dua puluh kilogram milik saksi urip pada hari rabu tanggal 15 mei 2019 sekirapukul 19 30 wib di desa brenggong rt 01 rw 05 kecamatan purworejo kabupaten purworejo 2 dua buah cincin emas milik saksi sumadi pada hari senin tanggal 06 mei 2019 sekira pukul 00 00 wib di dusun brenggong lor rt 01 rw 05 desa brenggong kecamatan purworejo kabupaten purworejo 1 satu unit sepeda mini merek phoenix warna merah hitam sodik bin parmanab pada hari rabu tanggal 15 mei 2019 sekira pukul 09 00 wib di ladang sawah di desa brenggong kecamatan purworejo kabupaten purworejo dan 1 satu karung gabah kering seberat sekitar 40 empat puluh kg milik saksi puji rokhman pada hari minggu tanggal 21 april 2019 sekira pukul 23 30 wib di brenggong kidul rt 01 rw 04 desa brenggong kecamatan purworejo kabupaten purworejo",
+      "line": 158,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1001,
+      "id": "p158"
+    },
+    {
+      "text": "menimbang bahwa maksud atau kehendak terdakwa mengambil barang barang tersebut adalah untuk dijual dimana maksud tersebut dapat dikategorikan sebagai kehendak untuk memiliki dan oleh karena kehendaknya tanpa seijin dari pemilik barang disamping itu terdakwa bukan pula orang yang berwenang atas kekuasaan sendiri untuk mengambil barang tersebut maka sudah barang tentu maksud atau kehendak terdakwa mengambil barang tersebut bertentangan dengan hukum dan kehendak orang lain dengan demikian cukup beralasan bagi majelis hakim untuk menyatakan unsur in i telah terpenuhi oleh perbuatan terdakwa",
+      "line": 159,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 593,
+      "id": "p159"
+    },
+    {
+      "text": "add 5 unsur yang dilakukan pada malam hari di sebuah rumah atau di suatu pekarangan tertutup yang ada rumahnya ataupun dilakukan oleh seseorang yang berada disana tanpa sepengetahuan atau bertentangan dengan keinginan orang yang berhak",
+      "line": 160,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 235,
+      "id": "p160"
+    },
+    {
+      "text": "menimbang bahwa unsur ini bersifat alternatif artinnya apabila salah salu komponen dari unsur tersebut terbukti maka terpenuhilah apa yang dikehendaki oleh unsur tersebut",
+      "line": 161,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 170,
+      "id": "p161"
+    },
+    {
+      "text": "menimbang bahwa menurut pasal 98 kuhp yang dimaksud dengan malam adalah waktu antara matahari terbenam dan terbit sedangkan yang dimaksud dengan rumah adalah tempat yang dipergunakan untuk berdiam siang dan malam dimana ditempat ini terdapat juga kegiatan kehidupan rumah tangga",
+      "line": 162,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 278,
+      "id": "p162"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta nomor i tindak pidana ini dilakukan terdakwa dilakukan pada hari rabu tanggal 15 mei 2019 sekira pukul 19 30 wib di desa brenggong rt 01 rw 05 kecamatan purworejo kabupaten purworejo pada hari senin tanggal 06 mei 2019 sekira pukul 00 00 wib di dusun brenggong lor rt 01 rw 05 desa brenggong kecamatan purworejo kabupaten purworejo dan pada hari minggu tanggal 21 april 2019 sekira pukul 23 30 wib di brenggong kidul rt 01 rw 04 desa brenggong kecamatan purworejo kabupaten purworejo sebagaimana diketahui jam jam sebagaiman a tersebut adalah waktu antara matahari terbenam dan terbit sehingga dapat disimpulkan perbuatan yang dilakukan terdakwa adalah malam hari",
+      "line": 163,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 697,
+      "id": "p163"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta nomor iii tersebut juga terlihat terdakwa melakukan perbuatannya di rumah saksi urip saksi sumadi dan saksi puji rokhman dimana tempat tersebut merupakan tempat tinggal tetap dan tempat kediaman kehidupan rumah tangga dari para saksi karenanya tempat tersebut termasuk dalam kategori rumah",
+      "line": 164,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 323,
+      "id": "p164"
+    },
+    {
+      "text": "menimbang bahwa dari pertimbangan di atas dapatlah disimpulkan terdakwa telah melakukan perbuatannya pada malam hari dalam sebuah rumah dan oleh karena berdasarkan fakta nomor i terdakwa melakukan tanpa seijin pemiliknya maka cukup beralasan bagi majelis hakim untuk menyatakan unsur ini telah terpenuhi oleh perbuatan terdakwa",
+      "line": 165,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 327,
+      "id": "p165"
+    },
+    {
+      "text": "add 6 unsur dalam hal perbarengan beberapa perbuatan yang harus dipandang sebagai perbuatan yang berdiri sendiri sehingga merupakan beberapa kejahatan",
+      "line": 166,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 150,
+      "id": "p166"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap di persidangan bahwa benar terdakwa telah mengambil tanpa ijin 2 dua karung beras den gan berat masing masing 20 kg dua puluh kilogram milik saksi urip pada hari rabu tanggal 15 mei 2019 sekira pukul 19 30 wib di desa brenggong rt 01 rw 05 kecamatan purworejo kabupaten purworejo 2 dua buah cincin emas milik saksi sumadi pada hari senin tanggal 06 mei 2019 sekira pukul 00 00 wib di dusun brenggong lor rt 01 rw 05 desa brenggong kecamatan purworejo kabupaten purworejo 1 satu unit sepeda mini merek phoenix warna merah hitam milik sodik bin parmanab pada hari rabu tanggal 15 mei 2019 sekira pukul 09 00 wib di ladang sawah di desa brenggong kecamatan purworejo kabupaten purworejo dan 1 satu karung gabah kering seberat sekitar 40 empat puluh kg milik saksi puji rokhman pada hari minggu tanggal 21 april 2019 sekira pukul 23 30 wib di brenggong kidul rt 01 rw 04 desa trenggono g kecamatan purworejo kabupaten purworejo",
+      "line": 167,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 972,
+      "id": "p167"
+    },
+    {
+      "text": "menimbang bahwa 2 dua karung beras dengan berat masing masing 20 kg dua puluh kilogram milik saksi urip pada awalnya diletakkan didalam rumah saksi urip 2 dua buah cincin emas milik saksi sumadi awalnya diletakkan diletakkan diatas meja dalam kamar tidur rumah saksi sumadi 1 satu unit sepeda mini merek phoenix warna merah hitam milik sodik bin parmanab awalnya diletakkan di ladang sawah di desa brenggong kecamatan purworejo kabupaten purworejo dan 1 satu karung gabah kering seberat sekitar 40 empat puluh kg milik saksi puji rokhman awalnya diletakkan di depan teras rumah saksi puji rokhman namun akhirnya barang barang tersebu t sudah tidak berada lagi ditempat semula dan hal tersebut dilakukan oleh terdakwa",
+      "line": 168,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 716,
+      "id": "p168"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian pertimbangan diatas maka unsur ini telah terpenuhi",
+      "line": 169,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 85,
+      "id": "p169"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 134,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c134"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum yang terungkap di persidangan majelis hakim mempergunakannya untuk mempertimbangkan surat dakwaan penuntut umum yakni pasal 363 ayat 1 ke 3 kuhp jo pasal 65 ayat 1 kuhp yang unsur unsurnya sebagai berikut",
+      "line": 135,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 250,
+      "id": "c135"
+    },
+    {
+      "text": "1 unsur barangsiapa",
+      "line": 136,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "c136"
+    },
+    {
+      "text": "2 unsur mengambil",
+      "line": 137,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "c137"
+    },
+    {
+      "text": "3 unsur barang yang seluruhnya atau sebagian milik orang lain",
+      "line": 138,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "c138"
+    },
+    {
+      "text": "4 unsur dengan maksud untuk memiliki secara melawan hukum",
+      "line": 139,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "c139"
+    },
+    {
+      "text": "5 unsur yang dilakukan pada malam hari di sebuah rumah atau di suatu pekarangan tertutup yang ada rumahnya ataupun dilakukan oleh seseorang yang berada disana tanpa sepengetahuan atau bertentangan dengan keinginan orang yang berhak",
+      "line": 140,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 231,
+      "id": "c140"
+    },
+    {
+      "text": "6 unsur dalam hal perbarengan beberapa perbuatan yang harus dipandang sebagai perbuatan yang berdiri sendiri sehingga merupakan beberapa kejahatan",
+      "line": 141,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "c141"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 142,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c142"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-3 KUHP jo. Pasal 65 ayat (1) KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 135,
+        "start_column": 0,
+        "end_line": 169,
+        "end_column": 85
+      },
+      "passage_ids": [
+        "p143",
+        "p144",
+        "p145",
+        "p146",
+        "p147",
+        "p148",
+        "p149",
+        "p150",
+        "p151",
+        "p152",
+        "p153",
+        "p154",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169"
+      ],
+      "context_ids": [
+        "c135",
+        "c136",
+        "c137",
+        "c138",
+        "c139",
+        "c140",
+        "c141",
+        "c142"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 143,
+            "start_column": 0,
+            "end_line": 145,
+            "end_column": 437
+          },
+          "passage_ids": [
+            "p143",
+            "p144",
+            "p145"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil",
+          "source_span": {
+            "start_line": 146,
+            "start_column": 0,
+            "end_line": 148,
+            "end_column": 437
+          },
+          "passage_ids": [
+            "p146",
+            "p147",
+            "p148"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur barang yang seluruhnya atau sebagian milik orang lain",
+          "source_span": {
+            "start_line": 149,
+            "start_column": 0,
+            "end_line": 152,
+            "end_column": 142
+          },
+          "passage_ids": [
+            "p149",
+            "p150",
+            "p151",
+            "p152"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur dengan maksud untuk memiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 153,
+            "start_column": 0,
+            "end_line": 159,
+            "end_column": 593
+          },
+          "passage_ids": [
+            "p153",
+            "p154",
+            "p155",
+            "p156",
+            "p157",
+            "p158",
+            "p159"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur malam hari/rumah",
+          "source_span": {
+            "start_line": 160,
+            "start_column": 0,
+            "end_line": 165,
+            "end_column": 327
+          },
+          "passage_ids": [
+            "p160",
+            "p161",
+            "p162",
+            "p163",
+            "p164",
+            "p165"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6 unsur perbarengan",
+          "source_span": {
+            "start_line": 166,
+            "start_column": 0,
+            "end_line": 169,
+            "end_column": 85
+          },
+          "passage_ids": [
+            "p166",
+            "p167",
+            "p168",
+            "p169"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 134,
+    "end_line": 169,
+    "source_span": {
+      "start_line": 134,
+      "start_column": 0,
+      "end_line": 169,
+      "end_column": 85
+    },
+    "notes": [
+      "Unsur 5 menyatakan seluruh perbuatan malam hari, meski fakta persidangan mencatat pengambilan sepeda pukul 09.00 WIB."
+    ]
+  }
+}

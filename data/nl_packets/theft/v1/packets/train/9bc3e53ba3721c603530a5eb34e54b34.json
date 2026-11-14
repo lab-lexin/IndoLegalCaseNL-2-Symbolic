@@ -1,0 +1,442 @@
+{
+  "packet_id": "9bc3e53ba3721c603530a5eb34e54b34",
+  "case_id": "9bc3e53ba3721c603530a5eb34e54b34",
+  "case_label": "9bc3e53ba3721c603530a5eb34e54b34.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/9bc3e53ba3721c603530a5eb34e54b34.xml",
+    "sha256": "2d44f1ad8f52c6fbb4c4232e4650206bf350ebdd99f954f924ba7aedfefc6b7a",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "1 unsur barang siapa enimbang bahwa unsur barang siapa dalam pasal 363 ayat 1 ke 5 kuhp perlu diuraikan subyek hukumnya bahwa kata barang siapa ini artinya hanya orang selaku subyek hukum yang dapat diajukan kepersidangan sebagai orang yang didakwa melakukan perbuatan pidana",
+      "line": 107,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 275,
+      "id": "p107"
+    },
+    {
+      "text": "menimbang bahwa dalam kasus ini penuntut umum telah mengahadapkan dipersidangan terdakwa bambang suhaya bin uyi sebagai subjek hukum pelaku perbuatan pidana sehingga unsur ini sepanjang menyangkut subjek hukum orang sebagai pelaku perbuatan pidana telah terpenuhi namun tetap kebenaran bahwa terdakwalah yang melakukan perbuatan pidana melanggar pasal 363 ayat 1 ke 5 kuhp masih perlu dipertimbangkan secara bersamaan dengan pertimbangan unsur ke 2 unsur ke 3 unsur ke 4 unsur ke 5 dan unsur ke 6 seperti diuraikan dibawah ini d",
+      "line": 108,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 528,
+      "id": "p108"
+    },
+    {
+      "text": "2 unsur mengambil suatu barang enimbang bahwa mengambil suatu barang merupakan suatu perbuatan yang berwujud yang bernilai bagi pemiliknya sesuai yang dikehendaki yang dilakukan secara sengaja yang menimbulkan kerugian terhadap orang lain",
+      "line": 109,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 238,
+      "id": "p109"
+    },
+    {
+      "text": "bahwa berdasarkan fakta benar pada hari rabu tanggal 20 mei 2009 sekira jam 12 30 wib bertempat di komplek lapangan olahraga dadaha kelurahan nagarawangi kecamatan cihideung kota tasikmalaya terdakwa telah mengambil sepeda motor sepeda motor merk vega r 110 cc warna hitam tahun 2008 no pol z 4012 hu no rangka _unk_ no mesin _unk_ milik sdr darus salam",
+      "line": 110,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 353,
+      "id": "p110"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian terbuktilah terdakwa telah mengambil sesuatu barang",
+      "line": 111,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 83,
+      "id": "p111"
+    },
+    {
+      "text": "perbuatan terdakwa telah memenuhi stir ad 2 mengambil suatu barang",
+      "line": 112,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 66,
+      "id": "p112"
+    },
+    {
+      "text": "ad 3 unsur sebagian atau seturuhnya milik orang lain",
+      "line": 113,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "p113"
+    },
+    {
+      "text": "menimbang bahwa sebagian atau seluruhnya milik orang lain adalah suatu perbuatan memindahkan sesuatu barang baik sebagian atau seluruhnya termasuk kepunyaan orang lain",
+      "line": 114,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 167,
+      "id": "p114"
+    },
+    {
+      "text": "bahwa berdasarkan fakta benar barang yang telah diambil oleh terdakwa yaitu sepeda motor merk vega r 110 cc warna hitam tahun 2008 no pol z 4012 hu no rangka _unk_ no mesin _unk_ stnk bpkb atas nama darus salam",
+      "line": 115,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 210,
+      "id": "p115"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum diatas dapat disimpulkan bahwa terdakwa telah mengambil barang yang seluruhnya atau sebagian milik orang lain",
+      "line": 116,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 148,
+      "id": "p116"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian telah terbukti perbuatan terdakwa memenuhi unsur ad 3 yang seluruh atau sebagian milik orang lain",
+      "line": 117,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 129,
+      "id": "p117_1"
+    },
+    {
+      "text": "ad 4 unsur dengan maksud untuk dimiliki",
+      "line": 117,
+      "section": "fakta",
+      "column_start": 130,
+      "column_end": 169,
+      "id": "p117_2"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah mengambil suatu barang yang seluruhnya atau sebagian milik orang lain dengan maksud untuk dimiliki",
+      "line": 118,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 129,
+      "id": "p118"
+    },
+    {
+      "text": "bahwa berdasarkan fakta benar terdakwa mengambil sepeda motor merk vega no mesin _unk_ milik sdr darus salam dengan maksud untuk dijual dan hasilnya untuk keperluan sehari hari",
+      "line": 119,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 176,
+      "id": "p119"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum diatas dapat disimpulkan bahwa terdakwa telah mengambil suatu barang yang seluruhnya atau sebagian milik orang lain dengan maksud untuk dimiliki",
+      "line": 120,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 183,
+      "id": "p120"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian telah terbukti perbuatan terdakwa memenuhi unsur ad 4 dengan maksud untuk dimiliki d",
+      "line": 121,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 116,
+      "id": "p121"
+    },
+    {
+      "text": "5 unsur dengan melawan hukum enimbang bahwa terdakwa telah mengambil suatu barang yang seluruhnya atau sebagian milik orang lain dengan maksud untuk dimiliki dengan melawan hukum",
+      "line": 122,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 178,
+      "id": "p122"
+    },
+    {
+      "text": "bahwa berdasarkan fakta benar pada hari rabu tanggal 20 mei 2009 sekira jam 12 30 wib bertempat di komplek lapangan olahraga di dadaha kota tasikmalaya terdakwa telah melakukan pencurian dengan mengambil sepeda motor merk vega r 110 cc warna hitam tahun 2008 no pol z 4012 hu noka _unk_ nosin _unk_ stnk bpkb atas nama sdr darus salam dan terdakwa mengambil sepeda motor tersebut tanpa seijin dari sdr darus",
+      "line": 123,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 407,
+      "id": "p123"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum diatas dapat disimpulkan bahwa terdakwa telah mengambil suatu barang yang seluruhnya atau sebagian milik orang lain dengan maksud untuk dimiliki dengan melawan hukum",
+      "line": 124,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "p124"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian telah terbukti perbuatan terdakwa memenuhi unsur ad 5 dengan melawan hukum d",
+      "line": 125,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 108,
+      "id": "p125"
+    },
+    {
+      "text": "6 unsur dilakukan dengan cara membongkar enimbang bahwa terdakwa telah mengambil suatu barang seluruh atau sebagian milik orang dengan maksud untuk dimiliki dengan melawan hukum dilakukan dengan cara membogkar",
+      "line": 126,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 209,
+      "id": "p126"
+    },
+    {
+      "text": "2009 sekira jam 12 30 wib bertempat di komplek lapangan olahraga dadaha kota tasikmalaya telah mengambil sepeda motor merk vega r 110 cc warna hitam tahun 2008 no pol z 4012 hu noka _unk_ nosin _unk_ milik sdr darus salam dilakukan dengan cara membongkar yaitu merusak lubang kunci kontak sepeda motor tersebut dengan menggunakan kunci leter t yang telah disiapkannya",
+      "line": 127,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 367,
+      "id": "p127"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum diatas dapat disimpulkan bahwa terdakwa telah mengambil suatu barang seluruh atau sebagian milik orang lain dengan maksud untuk dimiliki dengan melawan hukum dilakukan dengan cara membongkar yaitu merusak kunci kontak sepeda motor menggunakan leter t",
+      "line": 128,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 283,
+      "id": "p128"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian telah terbukti perbuatan terdakwa memenuhi unsur ad 6 dilakukan dengan cara membongkar",
+      "line": 129,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 118,
+      "id": "p129"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya akan dipertimbangkan apakah terdakwa dapat dinyatakan terbukti bersalah ataukah tidak untuk itu terlebih dulu akan dipertimbangkan terbukti tidaknya dakwaan penuntut umum dilakukan oleh",
+      "line": 98,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 213,
+      "id": "c98"
+    },
+    {
+      "text": "menimbang bahwa terdakwa diajukan kepersidangan dengan dakwaan tunggal seperti tersebut diatas melanggar pasal 363 ayat 1 ke 5 kuhp",
+      "line": 99,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "c99"
+    },
+    {
+      "text": "menimbang bahwa terdakwa dapat dinyatakan terbukti bersalah apabila perbuatan terdakwa memenuhi unsur unsur pasal 363 ayat 1 ke 5 kuhp yang unsur unsurya adalah",
+      "line": 100,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 160,
+      "id": "c100"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 101,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c101"
+    },
+    {
+      "text": "2 mengambil suatu barang",
+      "line": 102,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 24,
+      "id": "c102"
+    },
+    {
+      "text": "3 sebagian atau seluruhnya milik orang lain",
+      "line": 103,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 43,
+      "id": "c103"
+    },
+    {
+      "text": "4 dengan maksud untuk dimiliki",
+      "line": 104,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 30,
+      "id": "c104"
+    },
+    {
+      "text": "5 dengan melawan hukum",
+      "line": 105,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "c105"
+    },
+    {
+      "text": "6 dilakukan dengan cara membongkar d",
+      "line": 106,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 36,
+      "id": "c106"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke 5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 99,
+        "start_column": 0,
+        "end_line": 129,
+        "end_column": 118
+      },
+      "passage_ids": [
+        "p107",
+        "p108",
+        "p109",
+        "p110",
+        "p111",
+        "p112",
+        "p113",
+        "p114",
+        "p115",
+        "p116",
+        "p117_1",
+        "p117_2",
+        "p118",
+        "p119",
+        "p120",
+        "p121",
+        "p122",
+        "p123",
+        "p124",
+        "p125",
+        "p126",
+        "p127",
+        "p128",
+        "p129"
+      ],
+      "context_ids": [
+        "c99",
+        "c100",
+        "c101",
+        "c102",
+        "c103",
+        "c104",
+        "c105",
+        "c106"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "1 unsur barang siapa",
+          "source_span": {
+            "start_line": 107,
+            "start_column": 0,
+            "end_line": 108,
+            "end_column": 528
+          },
+          "passage_ids": [
+            "p107",
+            "p108"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "2 unsur mengambil suatu barang",
+          "source_span": {
+            "start_line": 109,
+            "start_column": 0,
+            "end_line": 112,
+            "end_column": 66
+          },
+          "passage_ids": [
+            "p109",
+            "p110",
+            "p111",
+            "p112"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 unsur sebagian atau seturuhnya milik orang lain",
+          "source_span": {
+            "start_line": 113,
+            "start_column": 0,
+            "end_line": 117,
+            "end_column": 130
+          },
+          "passage_ids": [
+            "p113",
+            "p114",
+            "p115",
+            "p116",
+            "p117_1"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 unsur dengan maksud untuk dimiliki",
+          "source_span": {
+            "start_line": 117,
+            "start_column": 130,
+            "end_line": 121,
+            "end_column": 116
+          },
+          "passage_ids": [
+            "p117_2",
+            "p118",
+            "p119",
+            "p120",
+            "p121"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "5 unsur dengan melawan hukum",
+          "source_span": {
+            "start_line": 122,
+            "start_column": 0,
+            "end_line": 125,
+            "end_column": 108
+          },
+          "passage_ids": [
+            "p122",
+            "p123",
+            "p124",
+            "p125"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "6 unsur dilakukan dengan cara membongkar",
+          "source_span": {
+            "start_line": 126,
+            "start_column": 0,
+            "end_line": 129,
+            "end_column": 118
+          },
+          "passage_ids": [
+            "p126",
+            "p127",
+            "p128",
+            "p129"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 98,
+    "end_line": 129,
+    "source_span": {
+      "start_line": 98,
+      "start_column": 0,
+      "end_line": 129,
+      "end_column": 118
+    },
+    "notes": [
+      "The source has joined or damaged heading text and trailing fragments; selected wording and boundaries follow the XML without repair."
+    ]
+  }
+}

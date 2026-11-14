@@ -1,0 +1,430 @@
+{
+  "packet_id": "6c669672e90161d634bd0f5811e005a6",
+  "case_id": "6c669672e90161d634bd0f5811e005a6",
+  "case_label": "6c669672e90161d634bd0f5811e005a6.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/6c669672e90161d634bd0f5811e005a6.xml",
+    "sha256": "2529c99532e33bfb477da7fe60d74c4bdd257ed21c0b46ba0d8d794dead4462b",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "add 1 unsur barang siapa",
+      "line": 153,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 24,
+      "id": "p153"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barang siapa ditujukan kepada setiap subyek hukum tertentu yang dalam melakukan suatu perbuatan dapat dimintakan pertanggungjawabannya yaitu badan hukum rechts persoon dan orang atau manusia een natuurlijk persoon",
+      "line": 154,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 256,
+      "id": "p154"
+    },
+    {
+      "text": "menimbang bahwa dengan adanya terdakwa dedi susantio alias siwil bin nurjan dengan segala identitasnya dan diakui oleh para terdakwa sebagai dirinya sendiri yang diajukan dalam perkara ini dalam keadaan sehat jasmani dan rohani serta mampu mempertanggung jawabkan semua perbuatannya didepan hukum dengan demikian unsur ini telah terpenuhi menurut hukum",
+      "line": 155,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 352,
+      "id": "p155"
+    },
+    {
+      "text": "2 unsur mengambil sesuatu barang",
+      "line": 157,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 32,
+      "id": "p157"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan perbuatan mengambil dalam pasal ini adalah bahwa perbuatan tersebut telah selesai dilakukan apabila telah berpindah tempat sedangkan sesuatu barang adalah segala sesuatu baik yang berwujud maupun tidak berwujud",
+      "line": 158,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 247,
+      "id": "p158"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dihubungkan dengan keterangan terdakwa ternyata benar terdakwa telah melakukan pencurian pada hari jumat tanggal 23 januari 2015 sekitar pukul 02 00 wib di rumah saksi h jaenudin yang masuk desa keboledan kecamatan wanasari kabupaten brebes",
+      "line": 159,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 291,
+      "id": "p159"
+    },
+    {
+      "text": "menimbang bahwa barang yang diambil oleh terdakwa adalah sebuah tas kotak",
+      "line": 160,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 73,
+      "id": "p160"
+    },
+    {
+      "text": "menimbang bahwa cara terdakwa mengambil sebuah tas kotak warna coklat muda berisikan 1 satu set album pernikahan anak saksi h jaenudin tersebut adalah bermula dengan memanjat pintu pagar depan setelah berhasil masuk ke dalam halaman rumah saksi h jaenudin terdakwa kemudian menuju kearah rumah melalui pintu bagian belakang yang kemudian diketahui bahwa pintu belakang rumah dalam keadaan tidak terkunci maka terdakwa kemudian masuk ke dalam rumah menuju ke bagian tengah rumah dimana terdakwa melihat kotak berwarna coklat di bawah rak televise yang terdakwa sangka kotak tersebut adalah laptop sehingga terdakwa kemudian mengambil kotak tersebut dan membawanya ke luar rumah",
+      "line": 161,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 676,
+      "id": "p161"
+    },
+    {
+      "text": "menimbang bahwa sesampainya terdakwa di luar rumah pada saat terdakwa memanjat tembok pagar rumah terdakwa melihat lampu rumah menyala dan saksi h jaenudin keluar rumah dan saksi h jaenudin berusaha menangkap terdakwa kemudian terdakwa mengambil batu dan melempar saksi h jaenudin dengan batu tersebut dan mengenai punggung saksi h jaenudin kemudian datanglah saksi hendra yang kemudian menolong saksi h jaenudin untuk menangkap terdakwa dan akhirnya akhirnya terdakwa tertangkap dan kemudian diamankan ke kantor polisi wanasari maka hakim berpendapat bahwa mengambil sesuatu barang sebagaimana yang dimaksud dalam unsur ini telah terpenuhi",
+      "line": 162,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 640,
+      "id": "p162"
+    },
+    {
+      "text": "3 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 164,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "p164"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan terdakwa yang dihubungkan dengan barang bukti yang diajukan dipersidangan diperoleh fakta bahwa barang tersebut diambil dari di rumah saksi h jaenudin yang masuk desa keboledan kecamatan wanasari kabupaten brebes",
+      "line": 165,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 267,
+      "id": "p165"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah mengambil barang berupa sebuah tas kotak warna coklat muda berisikan 1 satu set album pernikahan anak saksi h jaenudin",
+      "line": 166,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 149,
+      "id": "p166"
+    },
+    {
+      "text": "menimbang bahwa barang berharga tersebut diambil bukanlah merupakan milik terdakwa melainkan milik saksi korban h jaenudin sehingga unsur ini pun telah terpenuhi",
+      "line": 167,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 161,
+      "id": "p167"
+    },
+    {
+      "text": "ad 4 unsur untuk dimiliki secara melawan hukum",
+      "line": 168,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 46,
+      "id": "p168"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan maksud untuk memilikinya secara melawan hukum adalah suatu perbuatan yang bertujuan untuk menjadikan sesuatu sebagai kepunyaannya secara tidak sah atau bertentangan tidak sesuai dengan undang undang atau peraturan yang berlaku",
+      "line": 169,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 263,
+      "id": "p169"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi yang sesuai antara satu dengan lainnya dan telah dibenarkan pula oleh terdakwa serta didukung oleh barang buktibarang berupa sebuah tas kotak warna coklat muda berisikan 1 satu set album pernikahan anak saksi h jaenudin",
+      "line": 170,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 270,
+      "id": "p170"
+    },
+    {
+      "text": "menimbang bahwa terdakwa mengambil dan membawa barang berupa sebuah tas kotak warna coklat muda berisikan 1 satu set album pernikahan anak saksi h jaenudin tersebut tanpa ada ijin dari saksi korban h jaenudin selaku pemiliknya maka unsur ini pun telah terpenuhi",
+      "line": 171,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 261,
+      "id": "p171"
+    },
+    {
+      "text": "ad 5 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud akan menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan terpergok supaya ada kesempatan bagi dirinya sendiri atau kawannya yang turut melakukan kejahatan itu akan melarikan diri atau supaya barang yang dicuri itu tetap ada ditangannya",
+      "line": 172,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 369,
+      "id": "p172"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi yang sesuai antara satu dengan lainnya dan telah dibenarkan pula oleh terdakwa serta didukung oleh barang bukti yang diajukan dalam persidangan diperoleh fakta bahwa terdakwa berhasil membawa sebuah kotak yang disangkanya laptop keluar rumah dan sesampainya di luar rumah pada saat terdakwa memanjat tembok pagar rumah terdakwa melihat lampu rumah menyala dan saksi h jaenudin keluar rumah dan saksi h jaenudin berusaha menangkap terdakwa kemudian terdakwa mengambil batu dan melempar saksi h jaenudin dengan batu tersebut dan mengenai punggung saksi h jaenudin sehingga saksi h jaenudin mengalami luka sebagaimana visum et repertum nomor 018 med rsba i 2015 tanggal 30 januari 2015 yang dibuat oleh dr dian damai yanti dengan kesimpulan pemeriksaan diketemukan lebam kemerahan disertai dua luka lecet di bagian punggung atas kiri dengan ukuran 3 x 1 cm maka dengan demikian unsur ini pun telah terpenuhi",
+      "line": 173,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 955,
+      "id": "p173"
+    },
+    {
+      "text": "ad 6 unsur yang dilakukan pada waktu malam di dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya atau di jalan umum atau didalam kereta api atau trem yang sedang berjalan",
+      "line": 174,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 186,
+      "id": "p174"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dihubungkan dengan keterangan terdakwa ternyata benar terdakwa telah melakukan pencurian pada hari jumat tanggal 23 januari 2015 sekitar pukul 02 00 wib di rumah saksi h jaenudin yang masuk desa keboledan kecamatan wanasari kabupaten brebes maka dengan demikian unsur ini pun telah terpenuhi",
+      "line": 175,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 342,
+      "id": "p175"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa dari fakta hukum sebagaimana disebutkan diatas maka akan dipertimbangkan apakah perbuatan terdakwa dapat dipersalahkan melakukan tindak pidana sebagaimana yang didakwakan oleh penuntut umum",
+      "line": 144,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 205,
+      "id": "c144"
+    },
+    {
+      "text": "menimbang bahwa terdakwa diajukan kepersidangan dengan dakwaan subsidaritas yaitu dakwaan primer melanggar pasal pasal 365 ayat 2 ke 1 kuhp dan dakwaan subsidair melanggar pasal 363 ayat 1 ke 3 dan ke 5",
+      "line": 145,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 202,
+      "id": "c145"
+    },
+    {
+      "text": "menimbang bahwa untuk membuktikan dakwaan penuntut umum tersebut makatersebut yaitu melanggar pasal 365 ayat 1 ke 1 yang unsur unsur tindak pidananya adalah sebagai berikut",
+      "line": 146,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 172,
+      "id": "c146"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 147,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c147"
+    },
+    {
+      "text": "2 mengambil sesuatu barang",
+      "line": 148,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "c148"
+    },
+    {
+      "text": "3 yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 149,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "c149"
+    },
+    {
+      "text": "4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 150,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c150"
+    },
+    {
+      "text": "5 yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud akan menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan terpergok supaya ada kesempatan bagi dirinya sendiri atau kawannya yang turut melakukan kejahatan itu akan melarikan diri atau supaya barang yang dicuri itu tetap ada ditangannya",
+      "line": 151,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 360,
+      "id": "c151"
+    },
+    {
+      "text": "6 yang dilakukan pada waktu malam di dalam sebuah rumah atau pekarangan yang tertutup yang ad rumahnya atau di jalan umum atau didalam kereta api atau trem yang sedang berjalan",
+      "line": 152,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 176,
+      "id": "c152"
+    },
+    {
+      "text": "add",
+      "line": 156,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 3,
+      "id": "c156"
+    },
+    {
+      "text": "add",
+      "line": 163,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 3,
+      "id": "c163"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat (2) ke-1 KUHP"
+      ],
+      "charge": "dakwaan primer",
+      "source_span": {
+        "start_line": 145,
+        "start_column": 0,
+        "end_line": 175,
+        "end_column": 342
+      },
+      "passage_ids": [
+        "p153",
+        "p154",
+        "p155",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175"
+      ],
+      "context_ids": [
+        "c145",
+        "c146",
+        "c147",
+        "c148",
+        "c149",
+        "c150",
+        "c151",
+        "c152",
+        "c156",
+        "c163"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Add 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 153,
+            "start_column": 0,
+            "end_line": 155,
+            "end_column": 352
+          },
+          "passage_ids": [
+            "p153",
+            "p154",
+            "p155"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "2 unsur mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 157,
+            "start_column": 0,
+            "end_line": 162,
+            "end_column": 640
+          },
+          "passage_ids": [
+            "p157",
+            "p158",
+            "p159",
+            "p160",
+            "p161",
+            "p162"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "3 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 164,
+            "start_column": 0,
+            "end_line": 167,
+            "end_column": 161
+          },
+          "passage_ids": [
+            "p164",
+            "p165",
+            "p166",
+            "p167"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 168,
+            "start_column": 0,
+            "end_line": 171,
+            "end_column": 261
+          },
+          "passage_ids": [
+            "p168",
+            "p169",
+            "p170",
+            "p171"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud akan menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan terpergok supaya ada kesempatan bagi dirinya sendiri atau kawannya yang turut melakukan kejahatan itu akan melarikan diri atau supaya barang yang dicuri itu tetap ada ditangannya",
+          "source_span": {
+            "start_line": 172,
+            "start_column": 0,
+            "end_line": 173,
+            "end_column": 955
+          },
+          "passage_ids": [
+            "p172",
+            "p173"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6 unsur yang dilakukan pada waktu malam di dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya atau di jalan umum atau didalam kereta api atau trem yang sedang berjalan",
+          "source_span": {
+            "start_line": 174,
+            "start_column": 0,
+            "end_line": 175,
+            "end_column": 342
+          },
+          "passage_ids": [
+            "p174",
+            "p175"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 144,
+    "end_line": 175,
+    "source_span": {
+      "start_line": 144,
+      "start_column": 0,
+      "end_line": 175,
+      "end_column": 342
+    },
+    "notes": [
+      "The element inventory and analysis introduce Pasal 365 ayat (2) ke-1, but line 146 refers to Pasal 365 ayat (1) ke-1; the discrepancy is preserved."
+    ]
+  }
+}

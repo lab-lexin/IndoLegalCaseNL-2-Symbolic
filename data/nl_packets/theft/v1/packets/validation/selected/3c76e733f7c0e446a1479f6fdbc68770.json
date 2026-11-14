@@ -1,0 +1,249 @@
+{
+  "packet_id": "3c76e733f7c0e446a1479f6fdbc68770",
+  "case_id": "3c76e733f7c0e446a1479f6fdbc68770",
+  "case_label": "3c76e733f7c0e446a1479f6fdbc68770.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/3c76e733f7c0e446a1479f6fdbc68770.xml",
+    "sha256": "4242a67e824c8353624702f361218e3d600340d5621bc8e79332d88a29db8ca5",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 92,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p92"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah subyek hukum pelaku hak dan kewajiban yang mampu dipertanggungjawabkan dipersidangan mengaku yang identitasnya yang bernama ach junaidi als didik dan hal tersebut barang siapa telah terbukti secara sah dan meyakinkan",
+      "line": 93,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 273,
+      "id": "p93"
+    },
+    {
+      "text": "ad 2 mengambil suatu barang yang sebagian atau seluruhnya milik orang lain dengan maksud dimiliki secara melawan hukum",
+      "line": 94,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 118,
+      "id": "p94"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan dilihat dari keterangan saksi dan terdakwa membuktikan bahwa pada hari",
+      "line": 95,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 139,
+      "id": "p95"
+    },
+    {
+      "text": "bahwa pada hari rabu tanggal 18 maret 2015 sekitar pukul 05 10 wib atau setidak tidaknya pada suatu waktu masih dalam bulan maret 2015 atau setidak tidaknya dalam tahun 2015 bertempat di jl kh moch kholil gg v kelurahan demangan kabupaten bangkalan bertempat ahmad mansyur mengambil mengambil sepeda motor honda beat warna pink tahun 2009 no pol f 3453 lq noka _unk_ nosin _unk_ an tari lestari alamat kampung puspanegara kecamatan citerup kab bogor dan 3 hp yaitu yaitu hp merk samsung hp merk black ber tipe davis dan hp merk lenovo warna putih serta saya juga mengambil jam tangan dan uang milik orang lain yang ada di kamar rumah tersebut dengan maksud untuk mengambil suatu barang dengan demikian usaha terdakwa untuk menguasai barang tersebut dan barang yang diambil terdakwa sebagian atau seluruhnya milik orang lain bukan merupakan milik terdakwa dan terdakwa bermaksud untuk menguasai barang tersebut seperti kepunyaan terdakwa sendiri yang dilakukan dengan cara caranya sendiri maka dengan uraian tersebut",
+      "line": 96,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1015,
+      "id": "p96_1"
+    },
+    {
+      "text": "unsure unsur pada waktu malam hari",
+      "line": 96,
+      "section": "fakta",
+      "column_start": 1016,
+      "column_end": 1050,
+      "id": "p96_2"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud unsure malam hari bahwa terdakwa mencuri mengambil sepeda motor honda beat warna pink tahun 2009 no pol f 3453 lq noka _unk_ nosin _unk_ an tari lestari alamat kampung puspanegara kecamatan citerup kab bogor dan 3 hp yaitu yaitu hp merk samsung hp merk black ber tipe davis dan hp merk lenovo warna putih serta terdakwa juga mengambil jam tangan dan uang milik orang lain yang ada di kamar rumah tersebut lalu terdakwa tanpa ijin masuk kedalam perkarangan rumah saksi korban dan melaporkan kejadian tersebut di polres bangkalan sehingga unsure tersebut diatas terbukti secara sah dan meyakinkan terbukti",
+      "line": 97,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 633,
+      "id": "p97"
+    },
+    {
+      "text": "4 unsur dalam sebuah rumah dalam perkarangan tertutup",
+      "line": 98,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 53,
+      "id": "p98"
+    },
+    {
+      "text": "menimbang bahwa terdakwa mencuri disebuah rumah yang bukan rumahnya dan rumah milik orang lain milik soleh dalam sebuah perkarangan yang tetutup yang orang lain tidak berhak mengambilnya dan terdakwa melakukan pencurian dalam perkarangan tertutup tersebut sehingga unsure tersebut diatas terbukti secara sah dan meyakinkan bersalah",
+      "line": 99,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 331,
+      "id": "p99"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap dipersidangan maka majelis hakim berpendapat unsure ini telah terbukti secara sah dan meyakinkan",
+      "line": 100,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 145,
+      "id": "p100"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum sebagaimana tersebut diatas selanjutnya majelis akan mempertimbangkan apakah terdakwa dapat dikatakan bersalah atau tidak untuk itu terlebih dahulu akan dipertimbangkan terbukti tidaknya dakwaan penuntut umum kepada terdakwa",
+      "line": 85,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 263,
+      "id": "c85"
+    },
+    {
+      "text": "menimbang bahwa walaupun telah terbukti adanya fakta fakta sebagaimana telah diuraikan diatas namun untuk dapat terdakwa dinyatakn bersalah melakukan perbuatan yang didakwakan tersebut maka harus dibuktikan bahwa terdakwa telah memenuhi unsur unsur dari pasal undang undang yang didakwakan",
+      "line": 86,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 289,
+      "id": "c86"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum tersebut di atas selanjutnya majelis hakim akan mempertimbangkan apakah perbuatan yang dilakukan terdakwa telah memenuhi unsur unsur dari pasal yang didakwakan oleh penuntut umum atau tidak",
+      "line": 87,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 228,
+      "id": "c87"
+    },
+    {
+      "text": "menimbang bahwa dakwaan penuntut umum adalah dakwaan tunggal pasal 363 1 ke 3 kuhp menimbang bahwa majelis akan mempertimbangkan dakwaan selanjutnya yaitu kedua melanggar pasal 363 1 oke kuhp dengan unsur unsur sebagai berikut 1 barang siapa",
+      "line": 89,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 241,
+      "id": "c89"
+    },
+    {
+      "text": "2 mengambil suatu barang yang sebagian atau seluruhnya milik orang lain dengan maksud dimiliki secara melawan hukum",
+      "line": 90,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 115,
+      "id": "c90"
+    },
+    {
+      "text": "4 dalam sebuah rumah atau perkarangan tertutup",
+      "line": 91,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 46,
+      "id": "c91"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-3 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 89,
+        "start_column": 0,
+        "end_line": 100,
+        "end_column": 145
+      },
+      "passage_ids": [
+        "p92",
+        "p93",
+        "p94",
+        "p95",
+        "p96_1",
+        "p96_2",
+        "p97",
+        "p98",
+        "p99",
+        "p100"
+      ],
+      "context_ids": [
+        "c89",
+        "c90",
+        "c91"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barang siapa",
+          "source_span": {
+            "start_line": 92,
+            "start_column": 0,
+            "end_line": 93,
+            "end_column": 273
+          },
+          "passage_ids": [
+            "p92",
+            "p93"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil suatu barang yang sebagian atau seluruhnya milik orang lain dengan maksud dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 94,
+            "start_column": 0,
+            "end_line": 96,
+            "end_column": 1016
+          },
+          "passage_ids": [
+            "p94",
+            "p95",
+            "p96_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "unsure unsur pada waktu malam hari",
+          "source_span": {
+            "start_line": 96,
+            "start_column": 1016,
+            "end_line": 97,
+            "end_column": 633
+          },
+          "passage_ids": [
+            "p96_2",
+            "p97"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "4 unsur dalam sebuah rumah dalam perkarangan tertutup",
+          "source_span": {
+            "start_line": 98,
+            "start_column": 0,
+            "end_line": 100,
+            "end_column": 145
+          },
+          "passage_ids": [
+            "p98",
+            "p99",
+            "p100"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 85,
+    "end_line": 100,
+    "source_span": {
+      "start_line": 85,
+      "start_column": 0,
+      "end_line": 100,
+      "end_column": 145
+    },
+    "notes": [
+      "The opening inventory skips element number 3; the source also gives inconsistent wording for the examined provision in its introduction."
+    ]
+  }
+}

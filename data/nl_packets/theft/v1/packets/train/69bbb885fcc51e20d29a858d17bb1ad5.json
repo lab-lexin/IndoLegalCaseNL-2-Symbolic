@@ -1,0 +1,434 @@
+{
+  "packet_id": "69bbb885fcc51e20d29a858d17bb1ad5",
+  "case_id": "69bbb885fcc51e20d29a858d17bb1ad5",
+  "case_label": "69bbb885fcc51e20d29a858d17bb1ad5.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/69bbb885fcc51e20d29a858d17bb1ad5.xml",
+    "sha256": "a52518f0ea50fc3243977d72e67289df62e266cc4fa286451f655415ca82257e",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa berdasarkan praktek peradilan dan doktrin hukum acara pidana yang diikuti hingga sekarang ini bahwa apabila surat dakwaan penuntut umum disusun secara alternatif maka dapat memberikan pilihan kepada majelis hakim untuk mempertimbangkan dakwaan mana yang dianggap sesuai dengan fakta fakta hukum yang terungkap dipersidangan",
+      "line": 89,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 339,
+      "id": "p89"
+    },
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 94,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p94"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksudkan dengan barangsiapa dalam hal ini adalah orang perseorangan selaku subyek hukum yang didakwa melakukan suatu tindak pidana dimana yang bersangkutan sedang dihadapkan kepersidangan dan apabila perbuatannya memenuhi unsur unsur dari tindak pidana yang didakwakan maka orang tersebut akan dinyatakan sebagai pelaku tindak pidana",
+      "line": 95,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 357,
+      "id": "p95"
+    },
+    {
+      "text": "menimbang bahwa dalam persidangan terdakwa m hopit bin sani lam telah membenarkan identitas dirinya sebagaimana yang termuat dalam surat dakwaan penuntut umum dan pengakuan para terdakwa sepanjang mengenai identitas dirinya tersebut didukung oleh keterangan para saksi diantaranya saksi anisa sumiati dan saksi muhammad maka majelis hakim berpendapat dalam perkara ini tidak terdapat error in persona kekeliruan dalam mengadili orang sehingga yang dimaksudkan dengan barangsiapa dalam perkara ini adalah terdakwa m hopit bin sani lam yang lebih lanjut akan diteliti apakah perbuatan terdakwa tersebut memenuhi seluruh unsur dari tindak pidana yang didakwakan kepadanya",
+      "line": 96,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 668,
+      "id": "p96"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur barangsiapa telah terpenuhi",
+      "line": 97,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "p97"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 98,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "p98"
+    },
+    {
+      "text": "menimbang bahwa unsur ini mengandung tiga elemen antara lain elemen mengambil barang sesuatu dan barang tersebut seluruhnya atau sebagian adalah kepunyaan orang lain",
+      "line": 99,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 165,
+      "id": "p99"
+    },
+    {
+      "text": "menimbang bahwa untuk membuktikan unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain maka majelis hakim akan menguraikan satu demi satu elemen yang terdapat dalam unsur ini sebagai berikut",
+      "line": 100,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 219,
+      "id": "p100"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan elemen mengambil yakni memindahkan barang sesuatu yang belum ada dalam kekuasaannya pelaku ke sesuatu tempat dari tempat semula barang tersebut berada sehingga barang tersebut menjadi ada dalam kekuasaannya pelaku",
+      "line": 101,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 250,
+      "id": "p101"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterngan saksi saksi keterangan terdakwa dan barang bukti dipersidangan terungkap fakta hukum sebagai berikut",
+      "line": 102,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 138,
+      "id": "p102"
+    },
+    {
+      "text": "bahwa kejadiannya pada hari selasa tanggal 20 januari 2015 sekitar pukul 18 00 wib bertempat di rumah saksi sutarmi ibu tiri terdakwa masih termasuk dusun watugentong desa ngentungan kecamatan pasrepan kabupaten pasuruan",
+      "line": 103,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 220,
+      "id": "p103"
+    },
+    {
+      "text": "bahwa barang yang diambil adalah uang tunai sebesar rp 700 000 tujuh ratus ribu rupiah yang ditaruhnya di dalam tas jinjing perempuan warna dasar putih dengan motif kotak kotak milik saksi anisa sumiati",
+      "line": 104,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 202,
+      "id": "p104"
+    },
+    {
+      "text": "menimbang bahwa awalnya terdakwa mengajak saksi anisa sumiati ke rumah saksi sutarmi ibu tiri terdakwa masih termasuk dusun watugentong desa ngentungan kecamatan pasrepan kabupaten pasuruan pada hari senin tanggal 19 januari 2015 untuk menginap",
+      "line": 105,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 244,
+      "id": "p105"
+    },
+    {
+      "text": "menimbang bahwa kemudian pada hari rabu tanggal 21 januari 2015 sekitar pukul 07 00 wib saksi mendapati uang tunai milik saksi anisa sumiati yang ditaruhnya di dalam tas jinjing perempuan warna dasar putih dengan motif kotak kotak sebesar rp 700 000 tujuh ratus ribu rupiah telah diambil oleh",
+      "line": 106,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 292,
+      "id": "p106"
+    },
+    {
+      "text": "menimbang bahwa setelah berhasil menguasai uang tunai tersebut terdakwa pamit meninggalkan saksi anisa sumiati yang pada saat itu sedang tidur tiduran tanpa sepengetahuan dan seijin saksi anisa sumiati",
+      "line": 107,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 201,
+      "id": "p107"
+    },
+    {
+      "text": "bahwa terdakwa mengakui uang tunai sebesar rp 700 000 tujuh ratus ribu rupiah yang diambil dari saksi anisa sumiati dipergunakan untuk membeli beras sebanyak 5 kg seharga rp 22 500 dan sebungkus nasi dan lauk pauk seharga rp 7 500 untuk dikirimkan ke ibu tiri terdakwa yaitu saksi sutarmi sedangkan sisa uangnya dipergunakan terdakwa untuk kebutuhan hidup sehari hari terdakwa",
+      "line": 108,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 376,
+      "id": "p108"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa yang memindahkan barang tersebut dari tempatnya semula dan membawanya pergi menjadikan barang tersebut yang sebelumnya tidak berada dalam kekuasaannya menjadi berada dalam kekuasaannya terdakwa dengan demikian elemen mengambil dalam unsur ini telah terpenuhi",
+      "line": 109,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 293,
+      "id": "p109"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan elemen barang sesuatu yakni segala jenis barang yang berwujud maupun tidak berwujud yang mempunyai nilai ekonomis",
+      "line": 110,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 150,
+      "id": "p110"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan sebagaimana telah dipertimbangkan dimuka bahwa barang yang diambil oleh terdakwa diatas adalah uang sejumlah sekitar rp 700 000 tujuh ratus ribu rupiah",
+      "line": 111,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 220,
+      "id": "p111"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian dapatlah disimpulkan bahwa barang barang sebagaimana diuraikan dimuka adalah barang yang mempunyai nilai ekonomis sehingga elemen barang sesuatu telah terpenuhi",
+      "line": 112,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 192,
+      "id": "p112"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan elemen barang tersebut sebagian atau seluruhnya adalah kepunyaan orang lain mengandung arti bahwa barang tersebut haruslah nyata merupakan hak milik orang lain dan berada dalam kekuasaannya orang itu",
+      "line": 113,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 236,
+      "id": "p113"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan bahwa barang yang diambil oleh terdakwa tersebut adalah milik saksi suaibah sehingga dengan demikian elemen barang tersebut sebagian atau seluruhnya adalah kepunyaan orang lain telah terpenuhi pula",
+      "line": 114,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 266,
+      "id": "p114"
+    },
+    {
+      "text": "menimbang bahwa oleh karena semua elemen dalam unsur ini telah terpenuhi berdasarkan pertimbangan tersebut diatas maka majelis berpendapat unsur ke 2 ini telah terpenuhi dan terbukti menurut hukum",
+      "line": 115,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 196,
+      "id": "p115"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 116,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p116"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum dipersidangan terungkap bahwa terdakwa mengambil barang barang tersebut adalah tanpa sepengetahuan seijin dari pemiliknya yaitu anisa sumiati dan adapun maksud dan niat terdakwa mengambil barang tersebut adalah untuk dipakai sendiri dan digunakan untuk memenuhi kebutuhan hidupnya sehari hari",
+      "line": 117,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 332,
+      "id": "p117"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan dan fakta hukum tersebut diatas maka memberikan keyakinan kepada majelis hakim bahwa unsur ini telah terpenuhi dan terbukti menurut hukum",
+      "line": 118,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 178,
+      "id": "p118"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa untuk menentukan apakah terdakwa dapat dipersalahkan atas perbuatan yang didakwakan kepadanya majelis hakim terlebih dahulu akan mempertimbangkan unsur unsur pasal yang menjadi dasar dakwaan dalam perkara ini",
+      "line": 83,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 224,
+      "id": "c83"
+    },
+    {
+      "text": "menimbang bahwa untuk menentukan apakah terdakwa dapat dipersalahkan atas perbuatan yang didakwakan kepadanya majelis hakim terlebih dahulu akan mempertimbangkan unsur unsur pasal yang menjadi dasar dakwaan dalam perkara ini",
+      "line": 84,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 224,
+      "id": "c84"
+    },
+    {
+      "text": "menimbang bahwa terdakwa dihadapkan kepersidangan dengan",
+      "line": 85,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 56,
+      "id": "c85"
+    },
+    {
+      "text": "kesatu melanggar pasal 362 kuhp",
+      "line": 86,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 31,
+      "id": "c86"
+    },
+    {
+      "text": "atau",
+      "line": 87,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 4,
+      "id": "c87"
+    },
+    {
+      "text": "kedua melanggar pasal 372 kuhp",
+      "line": 88,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 30,
+      "id": "c88"
+    },
+    {
+      "text": "menimbang bahwa terdakwa oleh penuntut umum telah didakwa dengan dakwaan tunggal yaitu melanggar pasal 362 kuhp yang unsur unsurnya sebagai berikut",
+      "line": 90,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 147,
+      "id": "c90"
+    },
+    {
+      "text": "1 unsur barangsiapa",
+      "line": 91,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "c91"
+    },
+    {
+      "text": "2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 92,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 83,
+      "id": "c92"
+    },
+    {
+      "text": "3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 93,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "c93"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 362 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 85,
+        "start_column": 0,
+        "end_line": 118,
+        "end_column": 178
+      },
+      "passage_ids": [
+        "p89",
+        "p94",
+        "p95",
+        "p96",
+        "p97",
+        "p98",
+        "p99",
+        "p100",
+        "p101",
+        "p102",
+        "p103",
+        "p104",
+        "p105",
+        "p106",
+        "p107",
+        "p108",
+        "p109",
+        "p110",
+        "p111",
+        "p112",
+        "p113",
+        "p114",
+        "p115",
+        "p116",
+        "p117",
+        "p118"
+      ],
+      "context_ids": [
+        "c85",
+        "c86",
+        "c87",
+        "c88",
+        "c90",
+        "c91",
+        "c92",
+        "c93"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 94,
+            "start_column": 0,
+            "end_line": 97,
+            "end_column": 65
+          },
+          "passage_ids": [
+            "p94",
+            "p95",
+            "p96",
+            "p97"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 98,
+            "start_column": 0,
+            "end_line": 115,
+            "end_column": 196
+          },
+          "passage_ids": [
+            "p98",
+            "p99",
+            "p100",
+            "p101",
+            "p102",
+            "p103",
+            "p104",
+            "p105",
+            "p106",
+            "p107",
+            "p108",
+            "p109",
+            "p110",
+            "p111",
+            "p112",
+            "p113",
+            "p114",
+            "p115"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 116,
+            "start_column": 0,
+            "end_line": 118,
+            "end_column": 178
+          },
+          "passage_ids": [
+            "p116",
+            "p117",
+            "p118"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 83,
+    "end_line": 118,
+    "source_span": {
+      "start_line": 83,
+      "start_column": 0,
+      "end_line": 118,
+      "end_column": 178
+    },
+    "notes": [
+      "The source first describes kesatu Pasal 362 atau kedua Pasal 372, then calls the Pasal 362 charge dakwaan tunggal; only Pasal 362 is analyzed. This inconsistency is preserved.",
+      "The source line 106 ends with the incomplete wording telah diambil oleh; line 114 names saksi suaibah as owner while surrounding source identifies Anisa Sumiati. These source inconsistencies are preserved."
+    ]
+  }
+}

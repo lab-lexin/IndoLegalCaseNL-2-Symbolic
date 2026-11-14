@@ -1,0 +1,338 @@
+{
+  "packet_id": "3bbc018a62a48475dda1a56e5e618ed9",
+  "case_id": "3bbc018a62a48475dda1a56e5e618ed9",
+  "case_label": "3bbc018a62a48475dda1a56e5e618ed9.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/3bbc018a62a48475dda1a56e5e618ed9.xml",
+    "sha256": "a19d1440aaa520e52f7a80328c8632c601ae31ddf46e0c6d4c6a034dfb6ff938",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa oleh karena dakwaan penuntut umum tersebut bersifat alternative maka majelis akan memilih dakwaan yang sesuai dengan perbuatan terdakwa yaitu melanggar pasal 363 ayat 1 ke 3 kuhp yang unsur unsurnya sebagai berikut",
+      "line": 100,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 230,
+      "id": "p100"
+    },
+    {
+      "text": "ad 1 barangsiapa",
+      "line": 105,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 16,
+      "id": "p105"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barang siapa adalah subjek hukum pendukung hak dan kewajiban yang padanya dapat dimintakan pertanggungjawaban atas perbuatan yang dilakukannya",
+      "line": 106,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 185,
+      "id": "p106"
+    },
+    {
+      "text": "menimbang bahwa di persidangan terdakwa budiansyah alias pelem bin aan membenarkan serta tidak membantah identitasnya ketika diperiksa oleh majelis hakim dan terdakwa mampu menjawab semua pertanyaaan yang diajukan kepadanya sehingga majelis berpendapat terdakwa sehat jasmani dan rohani serta mampu mempertanggungjawabkan perbuatannya dengan demikian unsur ini telah terpenuhi",
+      "line": 107,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 376,
+      "id": "p107"
+    },
+    {
+      "text": "ad 2 mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 108,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 80,
+      "id": "p108"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan yang didapat dari keterangan saksi saksi pengakuan terdakwa serta barang bukti pada hari azizah di kampung babakan alun alun rt 04 rw 01 desa pangalengan kecamatan pangalengan kabupaten bandung terdakwa telah mengambil barang barang milik sdr azizah",
+      "line": 109,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 318,
+      "id": "p109"
+    },
+    {
+      "text": "bahwa barang barang milik sdr azizah yang diambil oleh terdakwa tersebut yaitu berupa 2 dua buah handphone 2 dua buah kartu handphone tersebut sim card dan 1 satu buah memori",
+      "line": 110,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 174,
+      "id": "p110"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian perbuatan mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain tersebut telah terpenuhi dalam perbuatan terdakwa",
+      "line": 111,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 167,
+      "id": "p111"
+    },
+    {
+      "text": "ad 3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 112,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "p112"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan yang didapat dari keterangan saksi saksi pengakuan terdakwa serta barang bukti pada hari rabu tanggal 19 agustus 2015 sekira pukul 19 45 wib bertempat di rumah sdr azizah di kampung babakan alun alun rt 04 rw 01 desa pangalengan kecamatan pangalengan kabupaten bandung terdakwa telah mengambil barang barang milik sdr azizah berupa 2 dua buah handphone 2 dua buah kartu handphone tersebut sim card dan 1 satu buah memori dan tanpa seijin dari pemiliknya yaitu sdr azizah",
+      "line": 113,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 539,
+      "id": "p113"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian perbuatan dengan maksud untuk dimiliki secara melawan hukum tersebut telah terpenuhi dalam perbuatan terdakwa",
+      "line": 114,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 141,
+      "id": "p114"
+    },
+    {
+      "text": "ad 4 pada waktu malam dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya dilakukan oleh orang yang ada disitu tiada dengan setahunya ataau bertentangan dengan kemauannya orang yang berhak",
+      "line": 115,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "p115"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dipersidangan yang didapat dari keterangan saksi saksi pengakuan terdakwa serta barang bukti pada hari rabu tanggal 19 agustus 2015 sekira pukul 19 45 wib bertempat di rumah saksi di kampung babakan alun alun rt 04 rw 01 desa pangalengan kecamatan pangalengan kabupaten bandung terdakwa telah mengambil barang barang milik sdr azizah berupa 2 dua buah handphone 2 dua buah kartu handphone tersebut sim",
+      "line": 116,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 456,
+      "id": "p116"
+    },
+    {
+      "text": "bahwa awalnya terdakwa sedang jalan dan melewati rumah sdr azizah dan melihat pintu rumah tersebut terbuka kemudian terdakwa masuk kedalam rumah dan selanjutnya masuk kedalam kamar dan mengambil 2 dua buah handphone selanjutnya tpada waktu terdakwa mau keluar datang sdr azizah bersama dengan kakak dan menghampiri kamar selanjutnya terdakwa keluar dari dalam kamar mendorong sdr azizah kemudian langsung melarikan diri lewat pintu masuk semula sambil membawa 2 dua buah handphone",
+      "line": 117,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 480,
+      "id": "p117"
+    },
+    {
+      "text": "bahwa kemudian keesokan harinya yaitu pada hari kamis tanggal 20 agustus 2015 sekira jam 19 30 wib terdakwa sedang berjalan dan tepat didepan kantor kud kp babakan desa pangalengan kecamatan pangalengan kabupaten bandung dipanggil oleh sdr junaedi dan memberhentikan terdakwa dan menanyakan mengenai pencurian hp tersebut namun awalnya terdakwa tidak mengakui perbuatannya kemudian sdr azizah didatangkan oleh warga dan akhirnya terdakwa mengakui perbuatannya telah mengambil 2 dua buah hp tanpa seizin pemiliknya yaitu saksi azizah kemudian terdakwa diserahkan kepihak kepolisian",
+      "line": 118,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 580,
+      "id": "p118"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian perbuatan pada waktu malam dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya dilakukan oleh orang yang ada disitu tiada dengan setahunya ataau bertentangan dengan kemauannya orang yang berhak tersebut telah terpenuhi dalam perbuatan terdakwa",
+      "line": 119,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 290,
+      "id": "p119"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum tersebut majelis hakim akan membuktikan apakah dakwaan penuntut umum dapat dibuktikan di depan persidangan atau tidak",
+      "line": 95,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 157,
+      "id": "c95"
+    },
+    {
+      "text": "menimbang bahwa terdakwa diajukan kepersidangan oleh penuntut umum pertama",
+      "line": 96,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 74,
+      "id": "c96"
+    },
+    {
+      "text": "pasal 363 ayat 1 ke 3 kuhp",
+      "line": 97,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "c97"
+    },
+    {
+      "text": "kedua",
+      "line": 98,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 5,
+      "id": "c98"
+    },
+    {
+      "text": "pasal 362 kuhp",
+      "line": 99,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c99"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 101,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c101"
+    },
+    {
+      "text": "2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 102,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "c102"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 103,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c103"
+    },
+    {
+      "text": "4 dilakukan pada waktu malam dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya dilakukan oleh orang yang ada disitu tiada dengan setahunya ataau bertentangan dengan kemauannya orang yang berhak",
+      "line": 104,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 210,
+      "id": "c104"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke 3 KUHP"
+      ],
+      "charge": "dakwaan pertama",
+      "source_span": {
+        "start_line": 96,
+        "start_column": 0,
+        "end_line": 119,
+        "end_column": 290
+      },
+      "passage_ids": [
+        "p100",
+        "p105",
+        "p106",
+        "p107",
+        "p108",
+        "p109",
+        "p110",
+        "p111",
+        "p112",
+        "p113",
+        "p114",
+        "p115",
+        "p116",
+        "p117",
+        "p118",
+        "p119"
+      ],
+      "context_ids": [
+        "c96",
+        "c97",
+        "c98",
+        "c99",
+        "c101",
+        "c102",
+        "c103",
+        "c104"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barangsiapa",
+          "source_span": {
+            "start_line": 105,
+            "start_column": 0,
+            "end_line": 107,
+            "end_column": 376
+          },
+          "passage_ids": [
+            "p105",
+            "p106",
+            "p107"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 108,
+            "start_column": 0,
+            "end_line": 111,
+            "end_column": 167
+          },
+          "passage_ids": [
+            "p108",
+            "p109",
+            "p110",
+            "p111"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 112,
+            "start_column": 0,
+            "end_line": 114,
+            "end_column": 141
+          },
+          "passage_ids": [
+            "p112",
+            "p113",
+            "p114"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 pada waktu malam dalam sebuah rumah atau pekarangan yang tertutup yang ada rumahnya dilakukan oleh orang yang ada disitu tiada dengan setahunya ataau bertentangan dengan kemauannya orang yang berhak",
+          "source_span": {
+            "start_line": 115,
+            "start_column": 0,
+            "end_line": 119,
+            "end_column": 290
+          },
+          "passage_ids": [
+            "p115",
+            "p116",
+            "p117",
+            "p118",
+            "p119"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 95,
+    "end_line": 119,
+    "source_span": {
+      "start_line": 95,
+      "start_column": 0,
+      "end_line": 119,
+      "end_column": 290
+    },
+    "notes": [
+      "The court lists Pasal 362 KUHP as the second alternative but selects and examines only Pasal 363 ayat 1 ke 3 KUHP.",
+      "Source text contains apparent damage in the first element discussion at line 109 (pada hari azizah) and the fourth-element discussion repeats tpada at line 117; retained as written."
+    ]
+  }
+}

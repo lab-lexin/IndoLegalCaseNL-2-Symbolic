@@ -1,4 +1,4 @@
-"""Select category mixtures, stratify whole-case splits and save reusable CSV lists."""
+"""Assign whole-case splits and move each packet into its one split folder."""
 
 from __future__ import annotations
 
@@ -14,11 +14,13 @@ from datetime import datetime, timezone
 from fractions import Fraction
 from pathlib import Path
 
+from spo_legal.storage import atomic_json, atomic_write
+
 from .catalog import DEFAULT_AUDIT, THEFT_CATEGORY, UNKNOWN_CATEGORY, read_catalog
 from .export import POOL_ROOT, fingerprint, json_object, project_path, relative, write_json
 from .sampling import allocate, available_allocation, bounded_allocation, shuffled, stratified_order
 
-VERSION = "1.0.0"
+VERSION = "1.3.0"
 DEFAULT_CONFIG = Path(__file__).resolve().parents[1] / "configs/data_preparation/splits.json"
 ROLES = ("train", "validation", "test")
 LIST_COLUMNS = [
@@ -277,18 +279,115 @@ def write_list(path: Path, rows: list[dict], columns: list[str] = LIST_COLUMNS) 
             "category_counts": dict(sorted(Counter(row["category"] for row in rows).items()))}
 
 
+def organize_packets(
+    manifest_path: Path, rows: list[dict], roles: dict[str, str], *,
+    holdout_subsets: dict[str, str] | None = None, allow_assigned: bool = False,
+    screening_excluded: set[str] | None = None,
+) -> dict[str, str]:
+    """Organize packet paths and pool references without copies or byte changes.
+
+    Validate every source/destination before moving. An ordinary operation failure
+    restores the old pool metadata and rolls back moves; original batch evidence is
+    never changed. Unselected packets stay in an explicit unassigned folder.
+    Refining assigned holdout folders must preserve each packet's existing role.
+    """
+    base = project_path(manifest_path.parent)
+    packet_root = project_path(base / "packets")
+    metadata_files = [manifest_path, base / "index.csv", base / "summary.json"]
+    originals = {path: path.read_bytes() for path in metadata_files}
+    manifest = json_object(originals[manifest_path])
+    pool_summary = json_object(originals[base / "summary.json"])
+    if pool_summary.get("splits_assigned") and not allow_assigned:
+        raise ValueError("This collection already has assigned packet folders; preserve its membership.")
+    if set(roles) - {row["packet_id"] for row in rows} or any(role not in ROLES for role in roles.values()):
+        raise ValueError("Split membership refers to an unknown packet or role.")
+    subsets = holdout_subsets or {}
+    rejected = screening_excluded or set()
+    if rejected - {row["packet_id"] for row in rows} or rejected.intersection(roles):
+        raise ValueError("Screening exclusions must be known packets outside assigned roles.")
+    if (set(subsets) - set(roles) or any(
+        value not in {"selected", "remainder"} or roles[key] not in {"validation", "test"}
+        for key, value in subsets.items()
+    )):
+        raise ValueError("Holdout folders need known validation/test packets and selected/remainder labels.")
+    if pool_summary.get("splits_assigned") and any(
+        entry.get("split") != roles.get(entry["packet_id"], "unassigned")
+        for entry in manifest["entries"]
+    ):
+        raise ValueError("Folder organization cannot change existing split membership.")
+    moves, paths = [], {}
+    for row in rows:
+        source = project_path(row["packet_path"])
+        role = roles.get(row["packet_id"], "unassigned")
+        parent = packet_root / ("excluded" if row["packet_id"] in rejected else role)
+        if row["packet_id"] in subsets:
+            parent /= subsets[row["packet_id"]]
+        target = project_path(parent / f"{row['packet_id']}.json")
+        if not source.is_relative_to(packet_root) or not target.is_relative_to(packet_root):
+            raise ValueError("Packet relocation escapes its collection.")
+        if not source.is_file() or (target != source and target.exists()):
+            raise ValueError("Packet source is missing or its split destination already exists.")
+        if target != source:
+            moves.append((source, target))
+        paths[row["packet_id"]] = relative(target)
+    if {entry["packet_id"] for entry in manifest["entries"]} != set(paths):
+        raise ValueError("Packet membership differs from its pool manifest.")
+    reader = csv.DictReader(io.StringIO(originals[base / "index.csv"].decode("utf-8-sig")))
+    columns, index = reader.fieldnames, list(reader)
+    if not columns or {row["packet_id"] for row in index} != set(paths):
+        raise ValueError("Packet index differs from its pool manifest.")
+    for entry in manifest["entries"]:
+        entry["packet_path"] = paths[entry["packet_id"]]
+        entry["split"] = roles.get(entry["packet_id"], "unassigned")
+        if entry["packet_id"] in subsets:
+            entry["holdout_subset"] = subsets[entry["packet_id"]]
+    manifest["split"] = "assigned"
+    for row in index:
+        row["packet_path"] = paths[row["packet_id"]]
+    text = io.StringIO(newline="")
+    writer = csv.DictWriter(text, fieldnames=columns, lineterminator="\n")
+    writer.writeheader()
+    writer.writerows(index)
+    pool_summary.update(
+        splits_assigned=True, packet_layout="split_folders",
+        split_directory=relative(base / "splits"),
+        packet_layout_updated_at_utc=datetime.now(timezone.utc).isoformat(),
+        manifest_sha256_before_layout=fingerprint(originals[manifest_path]),
+    )
+    completed = []
+    try:
+        for source, target in moves:
+            target.parent.mkdir(parents=True, exist_ok=True)
+            source.rename(target)
+            completed.append((source, target))
+        atomic_json(manifest_path, manifest)
+        atomic_write(base / "index.csv", text.getvalue().encode("utf-8-sig"))
+        atomic_json(base / "summary.json", pool_summary)
+    except Exception:
+        for path, raw in originals.items():
+            atomic_write(path, raw)
+        for source, target in reversed(completed):
+            target.rename(source)
+        raise
+    for row in rows:
+        row["packet_path"] = paths[row["packet_id"]]
+    return paths
+
+
 def make_splits(args: argparse.Namespace) -> dict:
-    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]*", args.split_id):
-        raise ValueError("split-id must contain only letters, digits, _ or -.")
     config, config_record = read_config(project_path(args.config), args)
     catalog = read_catalog(project_path(args.audit))
     manifest_path = project_path(args.pool_manifest)
     rows, pool_record = load_pool(manifest_path, catalog)
-    output = project_path(manifest_path.parent / "splits" / args.split_id)
+    from .screening import eligible_ids
+
+    screened_ids, screening_record = eligible_ids(manifest_path, rows)
+    output = project_path(manifest_path.parent / "splits")
     if not output.is_relative_to(manifest_path.parent) or output.exists():
         raise ValueError("Split output must be a new directory inside its packet collection.")
     excluded, exclusion_records = read_exclusions(config["exclude_source_csvs"])
-    eligible = [row for row in rows if row["corpus_source_path"].casefold() not in excluded]
+    eligible = [row for row in rows if row["corpus_source_path"].casefold() not in excluded
+                and row["packet_id"] in screened_ids]
     picked, selection_record = pick_dataset(eligible, catalog.counts, config["selection"], config["seed"])
     splits = partition(picked, config["ratios"], config["seed"])
     sizes, size_record = subset_sizes(config["train_subset_sizes"], len(splits["train"]))
@@ -301,13 +400,15 @@ def make_splits(args: argparse.Namespace) -> dict:
         reason = "selected" if role else "not_selected"
         if row["corpus_source_path"].casefold() in excluded:
             reason = "development_excluded"
+        elif row["packet_id"] not in screened_ids:
+            reason = "packet_screening_excluded"
         elif row["category"] == UNKNOWN_CATEGORY and not config["selection"]["include_unknown"]:
             reason = "unknown_excluded"
         elif config["selection"]["mode"] == "theft_only" and row["category"] != THEFT_CATEGORY:
             reason = "outside_scope"
         membership.append({**row, "selected": bool(role), "split": role, "reason": reason})
     summary = {
-        "version": VERSION, "status": "building", "split_id": args.split_id,
+        "version": VERSION, "status": "building", "packet_layout": "split_folders",
         "created_at_utc": datetime.now(timezone.utc).isoformat(),
         "code_sha256": {
             relative(Path(__file__).with_name(name)): fingerprint(Path(__file__).with_name(name).read_bytes())
@@ -323,12 +424,24 @@ def make_splits(args: argparse.Namespace) -> dict:
         "train_subsets": size_record,
         "rare_categories": {key: len(value) for key, value in pools_by_category(picked).items() if len(value) < 3},
         "files": {}, "content_quality_assessed": False,
+        "packet_screening": screening_record,
     }
     if fingerprint(manifest_path.read_bytes()) != pool_record["sha256"]:
         raise ValueError("Pool manifest changed during split preparation.")
     output.mkdir(parents=True, exist_ok=False)
     write_json(output / "summary.json", summary)
     try:
+        paths = organize_packets(
+            manifest_path, rows, roles,
+            screening_excluded={row["packet_id"] for row in rows} - screened_ids,
+        )
+        for row in membership:
+            row["packet_path"] = paths[row["packet_id"]]
+        summary["input_pool"] = pool_record
+        summary["pool"] = {
+            **pool_record, "sha256": fingerprint(manifest_path.read_bytes()),
+            "summary_sha256": fingerprint((manifest_path.parent / "summary.json").read_bytes()),
+        }
         summary["files"]["membership"] = write_list(output / "membership.csv", membership, MEMBERSHIP_COLUMNS)
         for role, values in splits.items():
             summary["files"][role] = write_list(output / f"{role}.csv", values)
@@ -352,7 +465,6 @@ def make_splits(args: argparse.Namespace) -> dict:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--pool-manifest", type=Path, required=True, help="Exported NL pool manifest.json.")
-    parser.add_argument("--split-id", required=True, help="New immutable selection/split name within that pool.")
     parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
     parser.add_argument("--audit", type=Path, default=DEFAULT_AUDIT)
     parser.add_argument("--seed", type=int)

@@ -1,0 +1,591 @@
+{
+  "packet_id": "bfcd1a1fc520283033d5efb8a268df38",
+  "case_id": "bfcd1a1fc520283033d5efb8a268df38",
+  "case_label": "bfcd1a1fc520283033d5efb8a268df38.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/bfcd1a1fc520283033d5efb8a268df38.xml",
+    "sha256": "14297d50c0a681572cd902f062c60fe520bebbdd8b8c77f9086d035262af6b99",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "unsur ke 1 barang siapa",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p213"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barang siapa adalah setiap orang atau badan hukum yang mampu berbuat dan dapat dipertanggungjawabkan perbuatannya",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 143,
+      "id": "p214"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta dipersidangan yang dimaksud barang siapa dalam perkara ini mempunyai identitas yang sama dengan terdakwa yang dimaksud dalam surat dakwaan yakni terdakwa nugroho nopan saputro bin syafii nang kecik serta ternyata terdakwa mampu untuk bertanggung jawab dan tidak mempunyai alasan pemaaf dan pembenar yang dapat menjadi alasan untuk menghapuskan tanggung jawab pidana atas perbuatan yang telah dilakukan berdasarkan uraian di atas maka unsur barang siapa telah terpenuhi",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 502,
+      "id": "p215"
+    },
+    {
+      "text": "unsur ke 2 mengambil sesuatu barang",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 35,
+      "id": "p216"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil dalam unsur ini adalah mengambil dalam rangka untuk dikuasai dan perbuatan mengambil telah dianggap selesai apabila barang yang diambil telah berada di tangan pelaku",
+      "line": 217,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 212,
+      "id": "p217"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan keterangan terdakwa dipersidangan yang bersesuaian satu sama lain serta dihubungkan pula dengan barang bukti yang diajukan dalam persidangan diperoleh fakta hukum pada hari minggu tanggal 29 maret 2015 sekira pukul 00 30 wib terdakwa masuk kedalam rumah saksi amad sahri dan kemudian mengambil tas ransel warna coklat milik saksi amad sahri yang berada dilantai dekat almari rias di ruang tengah tas tersebut berisi",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 470,
+      "id": "p218"
+    },
+    {
+      "text": "1 satu buah laptop merk acer aspire one warna hitam beserta chargernya",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 70,
+      "id": "p219"
+    },
+    {
+      "text": "2 dua buah power bank merk vigen dan samsung warna hitam",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 56,
+      "id": "p220"
+    },
+    {
+      "text": "1 satu buah flash disk merk thosiba 4 gb warna putih",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 52,
+      "id": "p221"
+    },
+    {
+      "text": "1 satu buah batu baterai handphone merk xiomi bm 42 warna orange",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 64,
+      "id": "p222"
+    },
+    {
+      "text": "2 buah amplop putih berisi uang tunai sebesar rp 4 000 000 empat juta rupiah dan sebesar rp 3 250 000 tiga juta dua ratus lima puluh ribu rupiah",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 144,
+      "id": "p223"
+    },
+    {
+      "text": "1 satu buah amplop coklat berisi voucher bbm non subsidi",
+      "line": 224,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 56,
+      "id": "p224"
+    },
+    {
+      "text": "2 dua buah stnk sepeda motor honda win",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 38,
+      "id": "p225"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa tersebut terungkap ketika terdakwa didatangi oleh petugas polisi dari polsek bambanglipuro pada hari mengenai asal usul uang yang diserahkan oleh terdakwa kepada saksi suraji dan kakak saksi yang bernama mutmainah untuk membayar hutang",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 270,
+      "id": "p226"
+    },
+    {
+      "text": "selanjutnya petugas melakukan penggeladahan dirumah terdakwa hingga menemukan tas ransel berisi 1 buah laptop dan 2 buah power bank serta flash disk selanjutnya polisi menanyakan mengenai asal usul barang barang tersebut dan terdakwa mengakui bahwa barang barang tersebut serta uang yang digunakan untuk membayar hutang diambil dari rumah saksi amad sahri",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 355,
+      "id": "p227"
+    },
+    {
+      "text": "menimbang bahwa dari uraian tersebut diatas terbukti bahwa barang barang milik saksi korban amad sahri yang semula berada rumah saksi korban telah berpindah tempat yaitu berada dalam kekuasaan terdakwa",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 201,
+      "id": "p228"
+    },
+    {
+      "text": "dengan demikian terdakwa terbukti mengambil sesuatu barang sebagaimana dimaksud unsur kedua ini",
+      "line": 229,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "p229"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat bahwa unsur kedua ini telah terpenuhi",
+      "line": 230,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "p230"
+    },
+    {
+      "text": "unsur ke 3 yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "p231"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan keterangan terdakwa dipersidangan diperoleh fakta hukum barang barang berupa 1 satu buah laptop merk acer aspire one warna hitam beserta chargernya 2 dua buah power bank merk vigen dan samsung warna hitam 1 satu buah flash disk merk thosiba 4 gb warna putih 1 satu buah batu baterai handphone merk xiomi bm 42 warna orange 2 buah amplop putih berisi uang tunai sebesar rp 4 000 000 empat juta rupiah dan sebesar rph 250 000 tiga juta dua ratus lima puluh ribu rupiah 1 satu buah amplop coklat berisi voucher bbm non subsidi serta 2 dua buah stnk sepeda motor honda win yang telah diambil oleh terdakwa dari dalam rumah saksi korban amad sahri bukanlah milik terdakwa tetapi adalah milik saksi korban amad sahri dan ada yang merupakan milik dinas perkebunan kabupaten bantul yaitu berupa 2 dua buah stnk sepeda motor honda win dengan demikian salah satu unsur yaitu yang seluruhnya kepunyaan orang lain telah terbukti",
+      "line": 232,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 971,
+      "id": "p232"
+    },
+    {
+      "text": "bahwa oleh karena unsur ini bersifat alternatif maka dengan terbuktinya salah satu unsur yaitu yang seluruhnya kepunyaan orang lain maka menjadikan unsur ini terpenuhi",
+      "line": 233,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 167,
+      "id": "p233"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ketiga ini juga telah terpenuhi",
+      "line": 234,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 69,
+      "id": "p234"
+    },
+    {
+      "text": "unsur ke 4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 235,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p235"
+    },
+    {
+      "text": "menimbang bahwa unsur dengan maksud untuk dimiliki artinya terhadap barang itu ia bertindak seperti yang punya pemilik",
+      "line": 236,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 118,
+      "id": "p236"
+    },
+    {
+      "text": "bahwa secara melawan hukum dalam unsur ini maksudnya dengan memperkosa hak orang lain atau berlawanan dengan hak orang lain",
+      "line": 237,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 123,
+      "id": "p237"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi dan keterangan terdakwa dipersidangan diperoleh fakta hukum tas ransel berisi barang barang berupa 1 satu buah laptop merk acer aspire one warna hitam beserta chargernya 2 dua buah power bank merk vigen dan samsung warna hitam 1 satu buah flash disk merk thosiba 4 gb warna putih 1 satu buah batu baterai handphone merk xiomi bm 42 warna orange 2 buah amplop putih berisi uang tunai sebesar rp 4 000 000 empat juta rupiah dan sebesar rph 250 000 tiga juta dua ratus lima puluh ribu rupiah 1 satu buah amplop coklat berisi voucher bbm non subsidi serta 2 dua buah stnk sepeda motor honda win diambil oleh terdakwa tanpa sepengetahuan dan seijin dari pemiliknya",
+      "line": 238,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 710,
+      "id": "p238"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya barang berupa amplop coklat berisi voucer bbm non subsidi dan 2 dua buah stnk sepeda motor yang ada dalam tas ransel milik saksi korban dibuang ke sungai sementara barang barang lainnya berupa 1 satu buah laptop merk acer aspire one warna hitam 2 dua buah power bank merk vigen dan samsung 1 satu buah flask disk merk toshiba serta 1 satu buah baterai handphone merk xiomi warna oranye dipindahkan kedalam tas gendong milik terdakwa dan kemudian disimpan didapur sedangkan uang tunai yang ada dalam amplop putih total sebesar rph 250 000 tujuh juta dua ratus lima puluh ribu rupiah digunakan oleh terdakwa untuk keperluan",
+      "line": 239,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 649,
+      "id": "p239"
+    },
+    {
+      "text": "membeli 1 satu buah jaket merk brave style bertuliskan search 89 warna abu abu dengan kombinasi hitam seharga _unk_ 000 seratus enam puluh lima ribu rupiah",
+      "line": 240,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 155,
+      "id": "p240"
+    },
+    {
+      "text": "untuk bermain play station dan membayar hutang kepada saksi herman sebesar _unk_ 000 enam ratus dua puluh ribu rupiah",
+      "line": 241,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 117,
+      "id": "p241"
+    },
+    {
+      "text": "membayar hutang kepada saksi suraji sebesar rp 1 050 000 satu juta lima puluh ribu rupiah",
+      "line": 242,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 89,
+      "id": "p242"
+    },
+    {
+      "text": "dititipkan kepada kakaknya yaitu saksi siti mutmainah untuk membayar angsuran pinjaman di bank bmt sebesar rp 2 250 000",
+      "line": 243,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 119,
+      "id": "p243"
+    },
+    {
+      "text": "untuk jajan sebesar rph 030 000 satu juta tiga puluh ribu rupiah",
+      "line": 244,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 64,
+      "id": "p244"
+    },
+    {
+      "text": "sisanya sebesar rp 2 135 000 dua juta seratus tiga puluh lima ribu rupiah masih disimpan oleh terdakwa",
+      "line": 245,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 102,
+      "id": "p245"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa menggunakan uang yang diambilnya tersebut untuk keperluan pribadinya juga dilakukan tanpa setahun dan seijin dari pemiliknya yaitu saksi amad sahri",
+      "line": 246,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 182,
+      "id": "p246"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa yang tidak diketahui dan tidak mendapat izin dari pemiliknya tersebut berarti terdakwa telah bertindak seperti pemilik dan memperkosa hak orang lain yaitu hak pemiliknya yang sah sehingga perbuatan yang demikian itu merupakan perbuatan melawan hukum",
+      "line": 247,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 284,
+      "id": "p247"
+    },
+    {
+      "text": "dengan demikian unsur keempat telah terpenuhi",
+      "line": 248,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 45,
+      "id": "p248"
+    },
+    {
+      "text": "unsur ke 5 yang dilakukan diwaktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada di situ tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 249,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 200,
+      "id": "p249"
+    },
+    {
+      "text": "menimbang bahwa pengertian di waktu malam sebagaimana diatur dalam pasal 98 kuhp yaitu masa diantara matahari terbenam dan matahari terbit",
+      "line": 250,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 138,
+      "id": "p250"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa mengambil barang barang didalam rumah saksi korban amad sahri dilakukan pada malam hari sekira pukul 00 30 wib dengan cara terdakwa lebih dulu mematikan mcb meteran lampu listrik rumah saksi korban selanjutnya setelah lampu padam terdakwa berjalan kaki melalui samping utara rumah saksi korban menuju pintu dapur",
+      "line": 251,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 347,
+      "id": "p251"
+    },
+    {
+      "text": "terdakwa kemudian melepaskan kunci pintu dengan cara tangan kanan terdakwa dimasukkan melalui dinding bambu yang berlubang dan kemudian meraih kunci grendel pintu dapur lalu menariknya selanjutnya setelah berhasil membukanya terdakwa masuk ke dapur kemudian menuju ruang utama danmengambil tas gendong warna coklat berisi barang barang berharga yang saat itu ada dilantai dekat almari rias",
+      "line": 252,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 389,
+      "id": "p252"
+    },
+    {
+      "text": "menimbang bahwa dari uraian diatas terbukti perbuatan terdakwa mengambil barang barang milik saksi korban amad sahri dilakukan waktu malam dalam sebuah rumah yang dilakukan oleh orang yang ada di situ tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 253,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 256,
+      "id": "p253"
+    },
+    {
+      "text": "menimbang bahwa oleh karena unsur kelima ini bersifat alternatif maka dengan terbuktinya perbuatan terdakwa yang dilakukan diwaktu malam dalam sebuah rumah yang dilakukan oleh orang yang ada di situ tidak diketahui atau tidak dikehendaki oleh yang berhak menjadikan unsur kelima ini telah terpenuhi",
+      "line": 254,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 298,
+      "id": "p254"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 206,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c206"
+    },
+    {
+      "text": "menimbang bahwa untuk menyatakan seseorang telah melakukan suatu tindak pidana maka perbuatan orang tersebut haruslah memenuhi seluruh unsur unsur dari tindak pidana yang didakwakan kepadanya",
+      "line": 207,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "c207"
+    },
+    {
+      "text": "menimbang bahwa terdakwa oleh penuntut umum telah didakwa dengan dakwaan tunggal sebagaimana diatur dalam pasal 363 ayat 1 ke 3 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 208,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 175,
+      "id": "c208"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 209,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c209"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain 3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 210,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 129,
+      "id": "c210"
+    },
+    {
+      "text": "4 didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicurinya",
+      "line": 211,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 294,
+      "id": "c211"
+    },
+    {
+      "text": "5 dilakukan pada waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya di jalan umum atau dalam kereta api atau trem yang sedang berjalan",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 157,
+      "id": "c212"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-3 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 208,
+        "start_column": 0,
+        "end_line": 254,
+        "end_column": 298
+      },
+      "passage_ids": [
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238",
+        "p239",
+        "p240",
+        "p241",
+        "p242",
+        "p243",
+        "p244",
+        "p245",
+        "p246",
+        "p247",
+        "p248",
+        "p249",
+        "p250",
+        "p251",
+        "p252",
+        "p253",
+        "p254"
+      ],
+      "context_ids": [
+        "c208",
+        "c209",
+        "c210",
+        "c211",
+        "c212"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "unsur ke 1 barang siapa",
+          "source_span": {
+            "start_line": 213,
+            "start_column": 0,
+            "end_line": 215,
+            "end_column": 502
+          },
+          "passage_ids": [
+            "p213",
+            "p214",
+            "p215"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "unsur ke 2 mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 216,
+            "start_column": 0,
+            "end_line": 230,
+            "end_column": 95
+          },
+          "passage_ids": [
+            "p216",
+            "p217",
+            "p218",
+            "p219",
+            "p220",
+            "p221",
+            "p222",
+            "p223",
+            "p224",
+            "p225",
+            "p226",
+            "p227",
+            "p228",
+            "p229",
+            "p230"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "unsur ke 3 yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 231,
+            "start_column": 0,
+            "end_line": 234,
+            "end_column": 69
+          },
+          "passage_ids": [
+            "p231",
+            "p232",
+            "p233",
+            "p234"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "unsur ke 4 dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 235,
+            "start_column": 0,
+            "end_line": 248,
+            "end_column": 45
+          },
+          "passage_ids": [
+            "p235",
+            "p236",
+            "p237",
+            "p238",
+            "p239",
+            "p240",
+            "p241",
+            "p242",
+            "p243",
+            "p244",
+            "p245",
+            "p246",
+            "p247",
+            "p248"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "unsur ke 5 yang dilakukan diwaktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada di situ tidak diketahui atau tidak dikehendaki oleh yang berhak",
+          "source_span": {
+            "start_line": 249,
+            "start_column": 0,
+            "end_line": 254,
+            "end_column": 298
+          },
+          "passage_ids": [
+            "p249",
+            "p250",
+            "p251",
+            "p252",
+            "p253",
+            "p254"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 206,
+    "end_line": 254,
+    "source_span": {
+      "start_line": 206,
+      "start_column": 0,
+      "end_line": 254,
+      "end_column": 298
+    },
+    "notes": [
+      "The opening inventory includes a violence clause, but the five actual discussions cover identity, taking, ownership, unlawful intent, and nighttime entry; it also merges numbered inventory items on one line."
+    ]
+  }
+}

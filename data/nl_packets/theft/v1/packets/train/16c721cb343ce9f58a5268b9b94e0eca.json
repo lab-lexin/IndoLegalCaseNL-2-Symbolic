@@ -1,0 +1,702 @@
+{
+  "packet_id": "16c721cb343ce9f58a5268b9b94e0eca",
+  "case_id": "16c721cb343ce9f58a5268b9b94e0eca",
+  "case_label": "16c721cb343ce9f58a5268b9b94e0eca.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/16c721cb343ce9f58a5268b9b94e0eca.xml",
+    "sha256": "5e0aa9f30860d1ca258ce9d4a964d27559dfb22143170e168463db614ca799f6",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 170,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p170"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barang siapa adalah siapa saja pelaku dari suatu tindak pidana yang dalam hal ini ditujukan kepada seseorang atau manusia selaku subyek hukum yang dapat dipertanggungjawabkan secara hukum",
+      "line": 171,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 217,
+      "id": "p171"
+    },
+    {
+      "text": "menimbang bahwa dari hasil pemeriksaan dipersidangan ketika identitas dakwaan dibacakan para terdakwa membenarkannya bahwa identitas tersebut adalah dirinya dan para terdakwa selama pemeriksaan di persidangan dapat menjawab segala pertanyaan yang diajukan kepadanya dengan baik dan lancar sehingga para terdakwa orang yang sehat jasmani dan rohani dan oleh karenanya dapat dipertanggungjawabkan secara hukum sehingga unsur kesatu telah terpenuhi secara sah menurut hukum",
+      "line": 172,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 470,
+      "id": "p172"
+    },
+    {
+      "text": "ad 2 mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud memiliki secara melawan hukum",
+      "line": 173,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 124,
+      "id": "p173"
+    },
+    {
+      "text": "menimbang bahwa secara hukum pengambilan dikatakan selesai apabila barang yang diambil tersebuit sudah berpindah tempat",
+      "line": 174,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 119,
+      "id": "p174"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan para saksi maupun para terdakwa di persidangan dihubungkan dengan barang bukti dapat diambil fakta hukum sebagai berikut",
+      "line": 175,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 152,
+      "id": "p175"
+    },
+    {
+      "text": "bahwa benar pada hari senin 21 oktober 2013 sekira jam 02 00 wib ada orang masuk kandang sapi milik saksi korban armuji yang terletak di dsn konkokon ds kertagenah tengah kec kadur kab pamekasan dan berhasil mengeluarkan sapinya dimana yang satu kecil betina dan satu lagi jantan besar",
+      "line": 176,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 285,
+      "id": "p176"
+    },
+    {
+      "text": "bahwa sapi tersebut milik pak amse dimana saksi cuma memelihara saja",
+      "line": 177,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p177"
+    },
+    {
+      "text": "bahwa awalnya malam itu saksi armuji tidur di langgar miliknya mendengar suara bunyi sapi di kandangnya sehingga saksi mengintip dan melihat ada orang dalam kandang dan setelah mendekat ke kandang melihat sapi tinggal satu kemudian saksi menghadang maling yang di kandang dan saksi juga melihat di pojok kandang ada orang lain yang berjaga jaga sehingga spontan arah saksi sambil lari ke arah selatan lalu ditangkis dengan senter sehingga terjadilah ledakan kemudian menjerit minta tolong dan tidak sadarkan diri",
+      "line": 178,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 512,
+      "id": "p178"
+    },
+    {
+      "text": "bahwa sesuai keterangan para terdakwa bahwa ketika saksi armuji mengetahui aksinya dan ada teriakan maling khusus sapi yang besar jantan sudah keluar kandang dibawa oleh terdakwa ii sedangkan yang kecil sudah lepas talinya mau dikeluarkan dari kandang tiba tiba ada ledakan yang mengenai tangan kanan saksi armuji dan disusul lagi ledakan kedua yang mengenai terdakwa i sehingga sapi yang kecil dilepas sedangkan yang besar juga terlepas karena sapi meronta ronta mendengar ledakan",
+      "line": 179,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 481,
+      "id": "p179"
+    },
+    {
+      "text": "bahwa pada saat para terdakwa mengambil sapi tersebut tidak ijin dari pemiliknya",
+      "line": 180,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 80,
+      "id": "p180"
+    },
+    {
+      "text": "menimbang bahwa dari uraian tersebut di atas majelis hakim berpendapat unsur kedua telah terpenuhi secara sah menurut hukum",
+      "line": 181,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 123,
+      "id": "p181"
+    },
+    {
+      "text": "ad 3 didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud akan menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan supaya ada kesempatan bagi dirinya sendiri atau bagi kawannya yang turut melakukan kejahatan akan melarikan diri atau supaya barang yang dicuri itu tetap ada ditangannya",
+      "line": 182,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 349,
+      "id": "p182"
+    },
+    {
+      "text": "menimbang bahwa unsur ketiga ini sifatnya adalah alternative artinya apabila salah satu unsur saja telah terpenuhi maka unsur yang lainnya tidak perlu dibuktikan lagi",
+      "line": 183,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 166,
+      "id": "p183"
+    },
+    {
+      "text": "menimbang bahwa saksi armuji menerangkan benar pada hari senin 21 oktober 2013 sekira jam 02 00 wib ada orang masuk kandang sapi milik saksi korban armuji yang terletak di dsn konkokon ds kertagenah tengah kec kadur kab pamekasan dan berhasil mengeluarkan sapinya dimana yang satu kecil betina dan satu lagi jantan besar",
+      "line": 184,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 320,
+      "id": "p184"
+    },
+    {
+      "text": "menimbang bahwa awalnya malam itu saksi armuji tidur di langgar miliknya mendengar suara bunyi sapi di kandangnya sehingga saksi mengintip dan melihat ada orang dalam kandang dan setelah mendekat ke kandang melihat sapi tinggal satu kemudian saksi menghadang maling yang di kandang dan saksi juga melihat di pojok kandang ada orang lain yang berjaga jaga sehingga spontan berteriak maling dan bersamaan itu pula orang tersebut melempar potas ke arah saksi sambil lari ke arah selatan lalu ditangkis dengan kanannya yang pegang senter sehingga terjadilah ledakan menimbang bahwa saksi fauzah menerangkan ketika saksi tidur dalam kamar mendengar ledakan yang keras kemudian keluar dan melihat suaminya luka parah di tangan kanannya dalam keadaan pingsan sehingga saksi langsung berteriak maling kemudian orang tersebut melempar lagi sebanyak 2 kali dari arah selatan yang diarahkan di depan dan belakang kandang dan ledakan tersebut berbau belerang",
+      "line": 185,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 946,
+      "id": "p185"
+    },
+    {
+      "text": "menimbang bahwa keterangan kedua saksi di atas juga diperkuat dengan keterangan saksi jalal saksi rawa r saksi nurul hadi dan saksi moh sahri pada malam kejadian yaitu pada hari senin 21 oktober 2013 memang ada mendengar suara ledakan yang sangat keras dari arah rumah armuji",
+      "line": 186,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 275,
+      "id": "p186"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa juga menerangkan dengan adanya bunyi ledakan dari arah kandang sapi milik saksi armuji menyebabkan sapi yang yang telah dipegang oleh terdakwa ii dan terdakwa i terlepas dan akhirnya para terdakwa melarikan diri kea rah rumah saksi jalal tempat para terdakwa menitipkan sepeda motornya",
+      "line": 187,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 315,
+      "id": "p187"
+    },
+    {
+      "text": "menimbang bahwa dari keterangan para saksi dan para terdakwa di atas dapat diambil suatu petunjuk bahwa potas peledak yang dilempar ke arah saksi armuji lantaran para terdakwa kepergok saat mengambil sapi yang diikuti dengan teriakan maling tidak lain tujuannya adalah agar supaya sapi yang yang diambil tersebut tetap berada di tangannya serta memberikan kesempatan bagi diri para terdakwa dan temannya untuk melarikan diri agar tidak tertangkap bahkan akibat lemparan potas tersebut saksi armuji mengalami luka lecet luka robek dan patah tulang patah bagian tangan kanan dan dadanya sebagaimana visum et repertum nomor 445 l 432 403 x 2013 yang ditandatangani oleh dr h moh nadlir fakhri spot m kes dengan kesimpulan luka lecet luka terbakar patah tulang terbuka kerusakan tersebut diatas disebabkan oleh persentuhan dengan hawa panas dan atau benda panas",
+      "line": 188,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 857,
+      "id": "p188"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur ketiga yaitu unsur disertai kekerasan untuk memudahkan pencurian serta supaya ada kesempatan melarikan diri telah terpenuhi secara sah menurut hukum",
+      "line": 189,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 186,
+      "id": "p189"
+    },
+    {
+      "text": "ad 4 dilakukan pada malam hari dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya atau dijalan umum atau dalam kereta api atau",
+      "line": 190,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 137,
+      "id": "p190"
+    },
+    {
+      "text": "menimbang bahwa unsur keempat ini sifatnya adalah alternative artinya apabila salah satu unsur saja telah terpenuhi maka unsur yang lainnya tidak perlu dibuktikan lagi",
+      "line": 191,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 167,
+      "id": "p191"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud malam hari adalah waktu antara matahari terbenam dan terbit",
+      "line": 192,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 89,
+      "id": "p192"
+    },
+    {
+      "text": "menimbang bahwa saksi armuji saksi fauzah dan saksi moh sahri dan saksi nurul hadi maupun keterangan terdakwa i pengambilan sapi di kandang saksi armuji terjadi pada hari senin 21 oktober 2013 sekira jam 02 00 wib di dsn konkokon ds kertagenah tengah kec kadur kab pamekasan",
+      "line": 193,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 274,
+      "id": "p193"
+    },
+    {
+      "text": "menimbang bahwa saksi armuji saksi fauzah dan saksi moh sahri dan saksi nurul hadi juga menerangkan bahwa sapi yang diambil oleh para terdakwa sebelumnya berada dalam kandang dekat langgar tempat saksi armuji tidur untuk menjaga sapi dan bahkan posisi kandang tersebut berdempetan dengan rumah saksi armuji sehingga masih dalam satu pekarangan",
+      "line": 194,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 343,
+      "id": "p194"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur keempat yaitu unsur pada malam hari dalam pekarangan tertutup telah terpenuhi secara sah menurut hukum",
+      "line": 195,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 140,
+      "id": "p195"
+    },
+    {
+      "text": "ad 5 dilakukan dua orang bersama sama atau lebih",
+      "line": 196,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 48,
+      "id": "p196"
+    },
+    {
+      "text": "menimbang bahwa para terdakwa di persidangan menerangkan bahwa ketika para terdakwa melakukan pengambilan 2 dua sapi di kandang milik saksi armuji bersama sama dengan yudik dpo dan sugik dpo dimana yang masuk ke kandang pertama kali adalah terdakwa i dan setelah berhasil masuk lalu terdakwa ii membawa sapi yang besar keluar kandang sedangkan tugas yudik dan sugik berjaga jaga di luar kandang untuk mengawasi dan keterangan para terdakwa tersebut juga diperkuat oleh keterangan saksi jalal bahwa pada malam kejadian tersebut para terdakwa bersana sugik dan yudik sempat menitipkan sepeda motornya di rumah saksi jalal",
+      "line": 197,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 619,
+      "id": "p197"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur kelima telah terpenuhi secara sah menurut hukum",
+      "line": 198,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 85,
+      "id": "p198"
+    },
+    {
+      "text": "ad 6 masuk ke tempat kejahatan dengan membongkar atau memanjat atau memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 199,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 129,
+      "id": "p199"
+    },
+    {
+      "text": "menimbang bahwa unsur keenam ini sifatnya adalah alternative artinya apabila",
+      "line": 200,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 76,
+      "id": "p200"
+    },
+    {
+      "text": "menimbang bahwa terdakwa i menerangkan bahwa terdakwa i masuk ke kandang dengan cara melobangi tembok kandang dengan menggunakan potongan kawat besi cor dan selanjutnya setelah masuk lalu membuka pintu kandang yang terkunci dengan cara dirusak selanjutnya tali sapi dilepas lalu memberi aba aba ke terdakwa ii lalu terdakwa ii masuk kandang mengeluarkan sapi yang besar sedangkan terdakwa i yang kecil",
+      "line": 201,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 401,
+      "id": "p201"
+    },
+    {
+      "text": "menimbang bahwa keterangan terdakwa i tersebut juga diperkuat oleh keterangan saksi armuji saksi fauzah dan saksi moh sahri bahwa setelah kejadian kandang sapi tersebut temboknya berlobang dan bahkan menurut keterangan saksi armuji pintu kandangnya sempat dirusak dan hal ini juga dibenarkan oleh terdakwa i bahwa sebelum mengambil sapi sempat merusak pintu kandang terlebih dahulu",
+      "line": 202,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 381,
+      "id": "p202"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur keenam yaitu dengan cara membongkar telah terpenuhi secara sah menurut hukum",
+      "line": 203,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 114,
+      "id": "p203"
+    },
+    {
+      "text": "menimbang bahwa dengan telah terpenuhinya segala unsur dalam dakwaan kesatu primair maka majelis hakim berpendapat bahwa para terdakwa telah terbukti secara sah dan meyakinkan bersalah melakukan tindak pidana pencurian dengan kekerasan dalam keadaan memberatkan",
+      "line": 204,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 261,
+      "id": "p204"
+    },
+    {
+      "text": "menimbang bahwa dengan terbuktinya dakwaan kesatu primair maka dakwaan kesatu subsider tidak perlu dipertimbangkan lebih lanjut",
+      "line": 205,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "p205"
+    },
+    {
+      "text": "ad 1 barang siapa",
+      "line": 208,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p208"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud barang siapa adalah siapa saja pelaku dari suatu tindak pidana yang dalam hal ini ditujukan kepada seseorang atau manusia selaku subyek hukum yang dapat dipertanggungjawabkan secara hukum",
+      "line": 209,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 217,
+      "id": "p209"
+    },
+    {
+      "text": "menimbang bahwa dari hasil pemeriksaan dipersidangan ketika identitas dirinya dan para terdakwa selama pemeriksaan di persidangan dapat menjawab segala pertanyaan yang diajukan kepadanya dengan baik dan lancar sehingga para terdakwa orang yang sehat jasmani dan rohani dan oleh karenanya dapat dipertanggungjawabkan secara hukum sehingga unsur kesatu telah terpenuhi secara sah menurut hukum",
+      "line": 210,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 391,
+      "id": "p210"
+    },
+    {
+      "text": "ad 2 tanpa hak memasukkan ke indonesia membuat menerima mencoba memperoleh menyerahkan atau mencoba menyerahkan menguasai membawa mempunyai persediaan padanya atau mempunyai dalam miliknya menyimpan mengangkut menyembunyikan mempergunakan atau mengeluarkan dari indonesia sesuatu senjata api amunisi atau suatu bahan peledak",
+      "line": 211,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 324,
+      "id": "p211"
+    },
+    {
+      "text": "menimbang bahwa unsur kedua ini sifatnya adalah alternative artinya apabila salah satu unsur saja telah terpenuhi maka unsur yang lainnya tidak perlu dibuktikan lagi",
+      "line": 212,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 165,
+      "id": "p212"
+    },
+    {
+      "text": "menimbang bahwa saksi armuji menerangkan benar pada hari senin 21 oktober 2013 sekira jam 02 00 wib ada orang masuk kandang sapi milik saksi korban armuji yang terletak di dsn konkokon ds kertagenah tengah kec kadur kab pamekasan dan berhasil mengeluarkan sapinya dimana yang satu kecil betina dan satu lagi jantan besar",
+      "line": 213,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 320,
+      "id": "p213"
+    },
+    {
+      "text": "menimbang bahwa awalnya malam itu saksi armuji tidur di langgar miliknya mendengar suara bunyi sapi di kandangnya sehingga saksi mengintip dan melihat ada orang dalam kandang dan setelah mendekat ke kandang melihat sapi tinggal satu kemudian saksi menghadang maling yang di kandang dan saksi juga melihat di pojok kandang ada orang lain yang berjaga jaga sehingga spontan berteriak maling dan bersamaan itu pula orang tersebut melempar potas ke arah saksi sambil lari ke arah selatan lalu ditangkis dengan kanannya yang pegang senter sehingga terjadilah ledakan kemudian menjerit minta tolong dan tidak sadarkan diri",
+      "line": 214,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 616,
+      "id": "p214"
+    },
+    {
+      "text": "menimbang bahwa saksi fauzah menerangkan ketika saksi tidur dalam kamar mendengar ledakan yang keras kemudian keluar dan melihat suaminya luka parah di tangan kanannya dalam keadaan pingsan sehingga saksi langsung berteriak maling kemudian orang tersebut melempar lagi sebanyak 2 kali dari arah selatan yang diarahkan di depan dan belakang kandang dan ledakan tersebut berbau belerang",
+      "line": 215,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 384,
+      "id": "p215"
+    },
+    {
+      "text": "menimbang bahwa keterangan kedua saksi di atas juga diperkuat denagn keterangan saksi jalal saksi rawa r saksi nurul hadi dan saksi moh sahri pada malam kejadian yaitu pada hari senin 21 oktober 2013 memang ada mendengar suara ledakan",
+      "line": 216,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 234,
+      "id": "p216"
+    },
+    {
+      "text": "menimbang bahwa meskipun para terdakwa menerangkan tidak membawa peledak saat melakukan pencurian dan juga mengetahui siapa pemilik peledak tersebut namun pertama kali ledakan berbunyi di saat saksi armuji berteriak maling dan bahkan ledakan kedua dan ketiga juga menyusul dari arah selatan yang diarahkan di depan dan belakang kandang disaat saksi fauzah juga berteriak maling karena melihat suaminya saksi armuji kena ledakan yang pertama apalagi pada malam itu sesuai keterangan para terdakwa sendiri yang melakukan pengambilan sapi di kandang milik saksi armuji ada empat orang yaitu para terdakwa sugik dan yudik sehingga dari keterangan saksi armuji saksi fauzah dan keterangan para terdakwa dapat diambil suatu petunjuk bahwa yang membawa bahan peladak adalah orang orang yang mengambil sapi tersebut yang tidak lain adalah para terdakwa bersama temannya yang bernama sugik dan yudik",
+      "line": 217,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 890,
+      "id": "p217"
+    },
+    {
+      "text": "menimbang bahwa ketika para terdakwa bersama temanya menggunakan bahan peledak tidak dilengkapi ijin dari pejabat yang berwenang",
+      "line": 218,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 128,
+      "id": "p218"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur kedua yaitu tanpa hak menggunakan bahan peledak telah terpenuhi secara sah menurut hukum",
+      "line": 219,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 126,
+      "id": "p219"
+    },
+    {
+      "text": "menimbang bahwa dengan telah terpenuhinya segala unsur dalam dakwaan kedua maka majelis hakim berpendapat bahwa para terdakwa telah terbukti secara sah dan meyakinkan bersalah melakukan tindak pidana tanpa hak mempergunakan bahan peledak",
+      "line": 220,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 237,
+      "id": "p220"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa para terdakwa diajukan ke persidangan oleh penuntut umum dengan dakwaan yang disusun secara kombinasi antara subsidaritas dan kumulatif yaitu kesatu primair melanggar pasal 365 ayat 2 ke 1 2 dan 3 kuhp subsider melanggar pasal 363 ayat 1 ke 1 3 4 dan 5 kuhp dan kedua melanggar pasal 1 uu drt no 12 tahun 1951",
+      "line": 166,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 325,
+      "id": "c166"
+    },
+    {
+      "text": "menimbang bahwa dengan bentuk dakwaan yang disusun seperti tersebut diatas maka pertama tama majelis hakim akan membuktikan terlebih dahulu dakwaan kesatu primair dan manakala tidak terbukti dilanjutkan ke dakwaan kesatu subsider",
+      "line": 167,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 229,
+      "id": "c167"
+    },
+    {
+      "text": "menimbang bahwa dakwaan kesatu primair para terdakwa didakwa melanggar pasal 365 ayat 2 ke 1 2 dan 3 kuhp yang unsur unsurnya",
+      "line": 168,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 125,
+      "id": "c168"
+    },
+    {
+      "text": "1 barang siapa 2 mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud memiliki secara melawan hokum 3 didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud akan menyiapkan atau memudahkan pencurian itu atau jika tertangkap tangan supaya ada kesempatan bagi dirinya sendiri atau bagi kawannya yang turut melakukan kejahatan akan melarikan diri atau supaya barang yang dicuri itu tetap ada ditangannya 4 dilakukan pada malam hari dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya atau dijalan umum atau dalam kereta api atau trem yang sedang berjalan masuk ke tempat kejahatan dengan membongkar atau memanjat atau memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 169,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 769,
+      "id": "c169"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan membuktikan yang dakwaan kedua yaitu melanggar pasal 1 uu drt no 12 tahun 1951 yang unsur unsurnya",
+      "line": 206,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 145,
+      "id": "c206"
+    },
+    {
+      "text": "1 barang siapa 2 tanpa hak memasukkan ke indonesia membuat menerima mencoba memperoleh menyerahkan atau mencoba menyerahkan menguasai membawa mempunyai persediaan padanya atau mempunyai dalam miliknya menyimpan mengangkut menyembunyikan mempergunakan atau mengeluarkan dari indonesia sesuatu senjata api amunisi atau suatu bahan peledak",
+      "line": 207,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 336,
+      "id": "c207"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat 2 ke-1, 2, dan 3 KUHP"
+      ],
+      "charge": "dakwaan kesatu primair",
+      "source_span": {
+        "start_line": 168,
+        "start_column": 0,
+        "end_line": 205,
+        "end_column": 127
+      },
+      "passage_ids": [
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204",
+        "p205"
+      ],
+      "context_ids": [
+        "c168",
+        "c169"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 barang siapa",
+          "source_span": {
+            "start_line": 170,
+            "start_column": 0,
+            "end_line": 172,
+            "end_column": 470
+          },
+          "passage_ids": [
+            "p170",
+            "p171",
+            "p172"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud memiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 173,
+            "start_column": 0,
+            "end_line": 181,
+            "end_column": 123
+          },
+          "passage_ids": [
+            "p173",
+            "p174",
+            "p175",
+            "p176",
+            "p177",
+            "p178",
+            "p179",
+            "p180",
+            "p181"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 didahului, disertai atau diikuti dengan kekerasan atau ancaman kekerasan",
+          "source_span": {
+            "start_line": 182,
+            "start_column": 0,
+            "end_line": 189,
+            "end_column": 186
+          },
+          "passage_ids": [
+            "p182",
+            "p183",
+            "p184",
+            "p185",
+            "p186",
+            "p187",
+            "p188",
+            "p189"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 dilakukan pada malam hari dalam sebuah rumah atau pekarangan tertutup",
+          "source_span": {
+            "start_line": 190,
+            "start_column": 0,
+            "end_line": 195,
+            "end_column": 140
+          },
+          "passage_ids": [
+            "p190",
+            "p191",
+            "p192",
+            "p193",
+            "p194",
+            "p195"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Ad 5 dilakukan dua orang bersama-sama atau lebih",
+          "source_span": {
+            "start_line": 196,
+            "start_column": 0,
+            "end_line": 198,
+            "end_column": 85
+          },
+          "passage_ids": [
+            "p196",
+            "p197",
+            "p198"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "Ad 6 masuk ke tempat kejahatan dengan membongkar atau memanjat atau memakai kunci palsu, perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 199,
+            "start_column": 0,
+            "end_line": 203,
+            "end_column": 114
+          },
+          "passage_ids": [
+            "p199",
+            "p200",
+            "p201",
+            "p202",
+            "p203"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "articles": [
+        "Pasal 1 UU Darurat No. 12 Tahun 1951"
+      ],
+      "charge": "dakwaan kedua",
+      "source_span": {
+        "start_line": 206,
+        "start_column": 0,
+        "end_line": 220,
+        "end_column": 237
+      },
+      "passage_ids": [
+        "p208",
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220"
+      ],
+      "context_ids": [
+        "c206",
+        "c207"
+      ],
+      "elements": [
+        {
+          "id": "a2_u1",
+          "heading": "Ad 1 barang siapa",
+          "source_span": {
+            "start_line": 208,
+            "start_column": 0,
+            "end_line": 210,
+            "end_column": 391
+          },
+          "passage_ids": [
+            "p208",
+            "p209",
+            "p210"
+          ]
+        },
+        {
+          "id": "a2_u2",
+          "heading": "Ad 2 tanpa hak memasukkan ke Indonesia, membuat, menerima, mencoba memperoleh, menyerahkan, menguasai, membawa, menyimpan, mempergunakan atau mengeluarkan senjata api, amunisi atau bahan peledak",
+          "source_span": {
+            "start_line": 211,
+            "start_column": 0,
+            "end_line": 219,
+            "end_column": 126
+          },
+          "passage_ids": [
+            "p211",
+            "p212",
+            "p213",
+            "p214",
+            "p215",
+            "p216",
+            "p217",
+            "p218",
+            "p219"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 166,
+    "end_line": 220,
+    "source_span": {
+      "start_line": 166,
+      "start_column": 0,
+      "end_line": 220,
+      "end_column": 237
+    },
+    "notes": []
+  }
+}

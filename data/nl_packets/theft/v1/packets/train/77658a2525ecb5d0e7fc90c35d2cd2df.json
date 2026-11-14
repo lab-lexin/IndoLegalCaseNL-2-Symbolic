@@ -1,0 +1,691 @@
+{
+  "packet_id": "77658a2525ecb5d0e7fc90c35d2cd2df",
+  "case_id": "77658a2525ecb5d0e7fc90c35d2cd2df",
+  "case_label": "77658a2525ecb5d0e7fc90c35d2cd2df.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/77658a2525ecb5d0e7fc90c35d2cd2df.xml",
+    "sha256": "f0e73e673232c23e3de95ab8b655c4cd7e03a3f4bec389bf09db736db7f6c97d",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 196,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p196"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan pengertian barang siapa ditujukan kepada perbuatan setiap orang atau badan hukum yang dianggap sebagai pelaku suatu tindak pidana dan terhadap sipelaku dapat dibebani pertanggung jawaban pidana",
+      "line": 197,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 230,
+      "id": "p197"
+    },
+    {
+      "text": "menimbang bahwa terdakwa kurdi bin alm ujang telah didakwa oleh jakwa penuntut umum sebagai pelaku tindak pidana dalam perkara ini dan sesuai dengan identitas terdakwa yang tercantum dalam surat dakwaan jakwa penuntut umum yang telah dibacakan pada permulaan persidangan dimana identitas tersebut telah dibenarkan oleh terdakwa dengan demikian maka adalah benar yang telah dianggap sebagai pelaku tindak pidana dalam perkara ini adalah benar terdakwa oleh karena itu maka majelis berpendapat bahwa tidak terjadi kesalahan ataupun kekeliruan error in persona terhadap orang yang telah diajukan sebagai terdakwa dalam perkara ini",
+      "line": 198,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 627,
+      "id": "p198"
+    },
+    {
+      "text": "menimbang bahwa selama proses persidangan majelis menilai terdakwa mampu menjawab semua pertanyaan yang diajukan dengan baik dengan demikian terdakwa berada dalam keadaan sehat jasmani dan rohani oleh karena itu maka terdakwa mampu dibebani pertanggungan jawab pidana",
+      "line": 199,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 267,
+      "id": "p199"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan diatas maka unsur ke 1 barang siapa telah terpenuhi",
+      "line": 200,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "p200"
+    },
+    {
+      "text": "ad 2 mengambil barang sesuatu",
+      "line": 201,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 29,
+      "id": "p201"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan pengertian barang sesuatu yaitu segala sesuatu yang terwujud misalnya binatang uang baju kalung dan sebagainya termasuk juga aliran listrik dan gas meskipun tidak terwujud akan tetapi dialirkan melalui kawat atau pipa",
+      "line": 202,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 254,
+      "id": "p202"
+    },
+    {
+      "text": "menimbang bahwa karena terdakwa telah didakwa mengambil air milik pt palyja maka menurut majelis air juga termasuk dalam pengertian barang sesuatu yang dimaksudkan dalam pasal ini",
+      "line": 203,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 179,
+      "id": "p203"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis berpendapat bahwa unsur mengambil barang sesuatu juga telah terpenuhi",
+      "line": 204,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 109,
+      "id": "p204"
+    },
+    {
+      "text": "ad 3 unsur seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 205,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 56,
+      "id": "p205"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dalam persidangan yang diperoleh dari keterangan saksi saksi keterangan terdakwa dan barang bukti maka telah diperoleh fakta fakta sebagai berikut",
+      "line": 206,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 201,
+      "id": "p206"
+    },
+    {
+      "text": "bahwa benar terdakwa adalah sebagai pelanggan air pt palyja sesuai dengan no rek",
+      "line": 207,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 80,
+      "id": "p207"
+    },
+    {
+      "text": "000635382 atas nama kurdi alamat muara angke no 10 a rt 007 rw 01 nova",
+      "line": 208,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 70,
+      "id": "p208"
+    },
+    {
+      "text": "180390121 001655 golongan tarif 2 a status sambungan reguler",
+      "line": 209,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p209"
+    },
+    {
+      "text": "bahwa benar terdakwa berlangganan air yang dahulu pt pam jaya sejak tahun 1995 sampai sekarang",
+      "line": 210,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 94,
+      "id": "p210"
+    },
+    {
+      "text": "bahwa benar berdasar bukti bukti tagihan rekening air dari pt palyja kepada terdakwa yaitu sejak tahun 2008 sampai dengan tahun 2010 dan bukti bukti pembayaran yang dilakukan oleh terdakwa membuktikan bahwa benar terdakwa telah mengambil air pam dari pt palyja",
+      "line": 211,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 260,
+      "id": "p211"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta diatas majelis berpendapat bahwa unsur ke 3 seluruhnya atau sebagian kepunyaan orang lain telah terpenuhi",
+      "line": 212,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 138,
+      "id": "p212"
+    },
+    {
+      "text": "ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 213,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p213"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan pengertian melawan hukum adalah sama dengan pengertian melawan hak atau tidak berhak",
+      "line": 214,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 121,
+      "id": "p214"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta yang terungkap dalam persidangan yang diperoleh dari keterangan saksi saksi keterangan terdakwa barang bukti baik yang diajukan oleh jaksa penuntut umum maupun oleh terdakwa serta dari hasil sidang pemeriksaan setempat di tkp maka terbukti adanya peristiwa peristiwa atau hal hal sebagai berikut",
+      "line": 215,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 328,
+      "id": "p215"
+    },
+    {
+      "text": "1 bahwa benar pada hari kamis tanggal 27 agustus 2009 meteran air ledeng no rek 000635382 dengan alamat muara angke no 12 rt 007 rw 01 atas nama pelanggan terdakwa kurdi telah dilakukan pemutusan oleh tim departemen security pt palyja dan tim bagian pemutusan karena ada indikasi ilegal conection dan penggunaannya tidak sesuai dengan peruntukannya yang seharusnya untuk kebutuhan rumah tangga akan tetapi oleh terdakwa dipergunakan untuk disisihkan dengan membuka tempat pencucian motor",
+      "line": 216,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 487,
+      "id": "p216"
+    },
+    {
+      "text": "2 bahwa benar selama meteran air terdakwa diputus oleh para saksi pihak pt palyja tetap melakukan penagihan uang langganan management kepada terdakwa selama 2 bulan yaitu bulan oktober dan bulan november 2010 3 bahwa benar selanjutnya meteran air terdakwa telah dipasang atau disambung kembali oleh pt palyja pada sekitar bulan november 2010 dan yang memasangnya adalah karyawan pt palyja yaitu saksi pandapotan marbun",
+      "line": 217,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 418,
+      "id": "p217"
+    },
+    {
+      "text": "4 bahwa benar pada hari jumat tanggal 12 november majelis telah melakukan sidang pemeriksaan setempat dan benar di tkp para saksi tidak dapat menunjukkan bekas lokasi penggalian pipa dengan menggunakan alat berat yang dilakukan oleh para saksi",
+      "line": 218,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 243,
+      "id": "p218"
+    },
+    {
+      "text": "5 bahwa benar di tkp para saksi juga tidak dapat menunjukkan saluran pipa yang mengalir ke tandon tangki penampungan air yang disambungkan oleh terdakwa dengan menggunakan pipa letter t yang tidak melalui meter air",
+      "line": 219,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 214,
+      "id": "p219"
+    },
+    {
+      "text": "6 bahwa di tkp majelis telah menyuruh terdakwa agar mengalirkan air dari meter ternyata meter air berjalan dengan baik dan tidak ada air yang mengalir ke dalam tangki penampungan tandon air terdakwa",
+      "line": 220,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "p220"
+    },
+    {
+      "text": "7 bahwa di tkp majelis juga telah menyuruh terdakwa agar mematikan meter air",
+      "line": 221,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 76,
+      "id": "p221"
+    },
+    {
+      "text": "kemudian menyuruh terdakwa agar mengalirkan air dari tangki penampungan tandon air ternyata air yang ada di dalam tangki penampungan mengalir keluar tetapi ternyata tidak ada air yang mengalir masuk melalui pipa milik pt palyja ke dalam tangki penampungan air milik terdakwa",
+      "line": 222,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 274,
+      "id": "p222"
+    },
+    {
+      "text": "8 bahwa di tkp majelis tidak menemukan adanya tanda tanda adanya pipa air yang dapat dialirkan selain pipa air yang melalui meter air ledeng terdakwa yang di pasang secara resmi oleh pt palyja",
+      "line": 223,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 192,
+      "id": "p223"
+    },
+    {
+      "text": "9 bahwa benar majelis telah mendatangi lokasi rumah terdakwa di lokasi tersebut majelis menemukan ada 1 satu sambungan meter air pam atas nama istri terdakwa yang dipasang secara sah oleh pt palyja",
+      "line": 224,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 197,
+      "id": "p224"
+    },
+    {
+      "text": "10 bahwa benar meteran",
+      "line": 225,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p225"
+    },
+    {
+      "text": "11 bahwa benar terdakwa telah mengajukan bukti bukti surat yaitu berupa tagihan bulan januari 2008 februari 2008 maret 2008 april 2008 mei 2008 juli 2008 agustus 2008 september 2008 oktober 2008 desember 2008 januari 2009 februari 2009 maret 2009 april 2009 mei 2009 juli 2009 september 2009 oktober 2009 november 2009 desember 2009 januari 2010 februari 2010 maret 2010 mei 2010 juli 2010 agustus 2010 september 2010 november 2010 dan bukti bukti pembayaran tagihan rekening air terdakwa serta bukti bukti pembelian air bersih dari pt sukses global abadi pd doa bersama dan dari patmono",
+      "line": 226,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 587,
+      "id": "p226"
+    },
+    {
+      "text": "12 bahwa terhadap bukti bukti yang diajukan oleh terdakwa jaksa penuntut umum menyatakan tidak akan menyampaikan pendapat atau tanggapan dan menyatakan tetap pada tuntutannya",
+      "line": 227,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 174,
+      "id": "p227"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta diatas majelis berpendapat bahwa apa yang diterangkan saksi saksi dalam persidangan yaitu",
+      "line": 228,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 122,
+      "id": "p228"
+    },
+    {
+      "text": "1 darisman bin wahid 2 rita hutahaean sh 3 slamet subagio bin alm rekso wardoyo 4",
+      "line": 229,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 81,
+      "id": "p229"
+    },
+    {
+      "text": "harri budiman sh adalah tidak sesuai dengan keadaan di tkp dan kebenaran yang sejati",
+      "line": 230,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 84,
+      "id": "p230"
+    },
+    {
+      "text": "menimbang bahwa dari hasil pemeriksaan di tkp majelis tidak menemukan adanya bekas para saksi melakukan penggalian dengan menggunakan alat berat untuk menggali pipa yang disambungkan oleh terdakwa dari pipa induk dan dialirkan oleh terdakwa ke tangki penampungan tandon air terdakwa dengan menggunakan pipa letter t tanpa melalui meter air terdakwa disamping itu majelis juga tidak menemukan ada air yang mengalir dari pipa milik pt palyja baik yang langsung maupun yang melalui meteran yang dialirkan oleh terdakwa ke dalam tangki penampungan tandon air terdakwa",
+      "line": 231,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 563,
+      "id": "p231"
+    },
+    {
+      "text": "bahwa satu satunya pipa milik pt palyja yang mengalirkan air adalah pipa yang melalui meter air milik terdakwa yang dipasang secara sah dan resmi oleh pt palyja",
+      "line": 232,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 160,
+      "id": "p232"
+    },
+    {
+      "text": "menimbang bahwa dari bukti bukti surat yang diajukan oleh terdakwa dalam persidangan terbukti bahwa terdakwa terdaftar sebagai pelanggan pt palyja yang resmi atau yang sah hal ini sesuai dengan nomor pelanggan milik terdakwa yaitu no rek",
+      "line": 233,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 237,
+      "id": "p233"
+    },
+    {
+      "text": "000635382 atas nama pelanggan kurdi alamat muara angke no 10 a rt 004 rw 01 nova 180390121 001655 golongan tarif 2 a status sambungan reguler",
+      "line": 234,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 141,
+      "id": "p234"
+    },
+    {
+      "text": "menimbang bahwa sesuai dengan bukti bukti tagihan yang dilakukan oleh pt palyja terhadap rekening pemakaian air terdakwa yang diajukan oleh terdakwa dalam persidangan yaitu tagihan rekening pemakaian air sejak tahun 2008 sampai dengan tahun 2010 serta bukti pembayaran tagihan tersebut yang telah dilakukan oleh terdakwa hal ini menunjukkan bahwa terdakwa memang terdaftar sebagai pelanggan atau konsumen yang resmi dan sah pada pt palyja",
+      "line": 235,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 438,
+      "id": "p235"
+    },
+    {
+      "text": "menimbang bahwa dari bukti bukti surat yang diajukan oleh terdakwa dalam persidangan yaitu berupa nota pembelian air bersih dari pt sukses global abadi dari pd doa bersama cv mandiri karya jaya dari patmono terbukti bahwa untuk mengisi tangki penampungan tandon air ternyata tidak peroleh dengan cara membeli dari para sub liter air bersih tersebut diatas bukan diperoleh oleh terdakwa dengan cara mengambil air milik pt palyja secara tidak sah atau dengan cara melawan hukum",
+      "line": 236,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 475,
+      "id": "p236"
+    },
+    {
+      "text": "menimbang bahwa dari keseluruhan bukti bukti yang diajukan oleh jaksa penuntut umum baik keterangan saksi saksi maupun bukti bukti surat ternyata tidak ada satupun yang dapat melemahkan ataupun melumpuhkan bukti bukti surat yang diajukan oleh terdakwa bahkan jaksa penuntut umum telah tidak menanggapi ataupun menyangkal kebenaran bukti bukti yang diajukan oleh terdakwa",
+      "line": 237,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 370,
+      "id": "p237"
+    },
+    {
+      "text": "menimbang bahwa dari bukti bukti surat yang diajukan oleh terdakwa tersebut maka majelis berpendapat bahwa terdakwa memang terbukti terdakwa mengambil air ledeng milik pt palyja akan tetapi perbuatan terdakwa tersebut bukan merupan perbuatan yang bersifat melawan hukum perbuatan terdakwa adalah sah karena terdakwa adalah merupakan pelanggan atau konsumen yang resmi dan sah dari pt palyja terdakwa sudah memenuhi kewajibannya yaitu telah membayar semua tagihan rekening air yang dipakai oleh terdakwa",
+      "line": 238,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 502,
+      "id": "p238"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan atas keseluruhan pertimbangan hukum diatas maka majelis berkesimpulan bahwa unsur ke 4 dengan maksud untuk dimiliki secara melawan hukum ternyata tidak terpenuhi oleh perbuatan terdakwa",
+      "line": 239,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 213,
+      "id": "p239"
+    },
+    {
+      "text": "menimbang bahwa karena salah satu unsur telah dinayatakan tdak terpenuhi maka majelis tidak akan mempertimbangkan lagi unsur unsur selanjutnya dari dakwaan alternatif kesatu yaitu pasal 363 ayat 1 ke 5 kuhp",
+      "line": 240,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 206,
+      "id": "p240"
+    },
+    {
+      "text": "menimbang bahwa karena salah satu unsur dari pasal 363 ayat 1 ke 5 sebagaimana yang didakwakan oleh jaksa penuntut umum dalam dakwaan alternatif kesatu telah dinyatakan tidak terpenuhi maka terdakwa harus dibebaskan dari dakwaan alternatif kesatu tersebut",
+      "line": 241,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 255,
+      "id": "p241"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur ke 1 2 dan 3 dari dakwaan alternatif kedua majelis akan mengambil alih secara mutatis mutandis pertimbangan hukum unsur ke 1 2 dan 3 daridakwaan alternatif kesatu untuk dijadikan pertimbangan hukum dari unsur ke 1 2 dan 3 dari dakwaan alternatif kedua",
+      "line": 247,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 282,
+      "id": "p247"
+    },
+    {
+      "text": "menimbang bahwa oleh karena unsur ke 1 2 dan 3 dari dakwaan alternatif kesatu telah dinyatakan terpenuhi maka majelis berpendapat bahwa unsur ke 1 2 dan 3 dari dakwaan alternatif kedua juga dinyatakan telah terpenuhi",
+      "line": 248,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 216,
+      "id": "p248"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur ke 4 dari dakwaan alternatif kedua majelis juga akan mengambil alih secara mutatis mutandis pertimbangan hukum unsur ke 4 dari dakwaan alternatif kesatu dan untuk dijadikan pertimbangan hukum dari unsur ke 4 dari dakwaan alternatif kedua",
+      "line": 250,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 268,
+      "id": "p250"
+    },
+    {
+      "text": "menimbang bahwa karena unsur ke 4 dari dakwaan alternatif kesatu telah dinyatakan tidak terpenuhi oleh perbuatan terdakwa maka majelis berpendapat bahwa unsur ke 4 dari dakwaan alternatif kedua juga harus dinyatakan tidak terpenuhi",
+      "line": 251,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 231,
+      "id": "p251"
+    },
+    {
+      "text": "menimbang bahwa karena salah satu unsur dari pasal 362 kuhp sebagaimana yang didakwakan oleh jaksa penuntut umum pada dakwaan alternatif kedua telah dinyatakan tidak terpenuhi oleh perbuatan terdakwa maka terdakwa harus dibebaskan pula dari dakwaan alternatif kedua tersebut",
+      "line": 252,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 274,
+      "id": "p252"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan dakwaan kesatu pasal 363 ayat 1 ke 5 yang unsur unsurnya sebagai berikut",
+      "line": 194,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 136,
+      "id": "c194"
+    },
+    {
+      "text": "1 barang siapa 2 mengambil barang sesuatu 3 seluruhnya atau sebagian kepunyaan orang lain 4 dengan maksud untuk dimiliki secara melawan hukum 5 untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 195,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 355,
+      "id": "c195"
+    },
+    {
+      "text": "menimbang bahwa karena terdakwa telah dinyatakan tidak terbukti bersalah dan dibebaskan dari dakwaan kesatu maka selanjutnya majelis akan mempertimbangkan dakwaan alternatif kedua pasal 362 kuhp yang unsur unsurnya sebagai berikut",
+      "line": 242,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 230,
+      "id": "c242"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 243,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c243"
+    },
+    {
+      "text": "2 mengambil barang sesuatu",
+      "line": 244,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 26,
+      "id": "c244"
+    },
+    {
+      "text": "3 seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 245,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 47,
+      "id": "c245"
+    },
+    {
+      "text": "4 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 246,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c246"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya majelis akan mempertimbangkan tentang unsur ke 4 dari dakwaan alternatif kedua sebagai berikut",
+      "line": 249,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 122,
+      "id": "c249"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke 5 KUHP"
+      ],
+      "charge": "dakwaan alternatif kesatu",
+      "source_span": {
+        "start_line": 194,
+        "start_column": 0,
+        "end_line": 241,
+        "end_column": 255
+      },
+      "passage_ids": [
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204",
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238",
+        "p239",
+        "p240",
+        "p241"
+      ],
+      "context_ids": [
+        "c194",
+        "c195"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 196,
+            "start_column": 0,
+            "end_line": 200,
+            "end_column": 92
+          },
+          "passage_ids": [
+            "p196",
+            "p197",
+            "p198",
+            "p199",
+            "p200"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil barang sesuatu",
+          "source_span": {
+            "start_line": 201,
+            "start_column": 0,
+            "end_line": 204,
+            "end_column": 109
+          },
+          "passage_ids": [
+            "p201",
+            "p202",
+            "p203",
+            "p204"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 205,
+            "start_column": 0,
+            "end_line": 212,
+            "end_column": 138
+          },
+          "passage_ids": [
+            "p205",
+            "p206",
+            "p207",
+            "p208",
+            "p209",
+            "p210",
+            "p211",
+            "p212"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 213,
+            "start_column": 0,
+            "end_line": 239,
+            "end_column": 213
+          },
+          "passage_ids": [
+            "p213",
+            "p214",
+            "p215",
+            "p216",
+            "p217",
+            "p218",
+            "p219",
+            "p220",
+            "p221",
+            "p222",
+            "p223",
+            "p224",
+            "p225",
+            "p226",
+            "p227",
+            "p228",
+            "p229",
+            "p230",
+            "p231",
+            "p232",
+            "p233",
+            "p234",
+            "p235",
+            "p236",
+            "p237",
+            "p238",
+            "p239"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "articles": [
+        "Pasal 362 KUHP"
+      ],
+      "charge": "dakwaan alternatif kedua",
+      "source_span": {
+        "start_line": 242,
+        "start_column": 0,
+        "end_line": 252,
+        "end_column": 274
+      },
+      "passage_ids": [
+        "p247",
+        "p248",
+        "p250",
+        "p251",
+        "p252"
+      ],
+      "context_ids": [
+        "c242",
+        "c243",
+        "c244",
+        "c245",
+        "c246",
+        "c249"
+      ],
+      "elements": []
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 194,
+    "end_line": 252,
+    "source_span": {
+      "start_line": 194,
+      "start_column": 0,
+      "end_line": 252,
+      "end_column": 274
+    },
+    "notes": [
+      "Fakta section states a reconnection around November 2010 after describing 2009 cutoffs; source dates retained as written."
+    ]
+  }
+}

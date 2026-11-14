@@ -1,0 +1,574 @@
+{
+  "packet_id": "fb1b272a22422414e43eba30a2083474",
+  "case_id": "fb1b272a22422414e43eba30a2083474",
+  "case_label": "fb1b272a22422414e43eba30a2083474.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/fb1b272a22422414e43eba30a2083474.xml",
+    "sha256": "459c84be8a7204d890c98e88adce4859a80832431d8b11ba50f5978813ff3b5a",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad",
+      "line": 217,
+      "section": "fakta",
+      "column_start": 98,
+      "column_end": 100,
+      "id": "p217"
+    },
+    {
+      "text": "1 unsur barangsiapa",
+      "line": 218,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "p218"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan unsur barangsiapa adalah setiap orang sebagai subyek hukum dalam hal ini adalah pelaku tindak pidana di mana perbuatan pelaku tersebut dapat dipertanggungjawabkan sesuai dengan pasal 44 kuhp",
+      "line": 219,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 227,
+      "id": "p219"
+    },
+    {
+      "text": "menimbang bahwa dalam dakwaan penuntut umum tercantum identitas terdakwa yaitu terdakwa sofyan bin ali alias pian dan setelah diperiksa di persidangan identitas tersebut telah cocok dan sesuai sehat jasmani dan rohani dibuktikan para terdakwa dapat menjawab semua pertanyaan yang diajukan majelis hakim serta para terdakwa termasuk orang yang cakap atau dapat mempertanggung jawabkan perbuatan hukumnya",
+      "line": 220,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 402,
+      "id": "p220"
+    },
+    {
+      "text": "bahwa dengan dibenarkan semua identitas dalam surat dakwaan penuntut umum maka pengajuan terdakwa dalam perkara a quo tidak terdapat error in persona sehingga terhadap unsur ini majelis hakim berpendapat telah terbukti",
+      "line": 221,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "p221"
+    },
+    {
+      "text": "menimbang dengan demikian unsur ini telah terpenuhi menurut hukum",
+      "line": 222,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "p222_1"
+    },
+    {
+      "text": "ad",
+      "line": 222,
+      "section": "fakta",
+      "column_start": 66,
+      "column_end": 68,
+      "id": "p222_2"
+    },
+    {
+      "text": "2 unsur telah mengambil sesuatu barang yang sebagian atau seluruhnya milik orang lain",
+      "line": 223,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 85,
+      "id": "p223"
+    },
+    {
+      "text": "bahwa menurut keterangan para saksi diperkuat oleh keterangan terdakwa sendiri bahwa terdakwa bersama dengan dedi pada medio bulan agustus 2016 sampai dengan september 2016 telah mengambil barang yang bernilai ekonomis yakni uang dari mesin atm bank bri cabang ponorogo",
+      "line": 224,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 269,
+      "id": "p224"
+    },
+    {
+      "text": "bahwa terdakwa bersama dengan dedi melakukan perbuatan tersebut dengan cara dedi ataupun terdakwa melakukan kegiatan seolah olah menarik uang dari tabungan milik terdakwa dengan menggunakan kartu atm bank bri milik terdakwa kemudian setelah kartu atm dimasukkan dan selanjutnya terdakwa melakukan penarikan sesuai dengan keinginannya dan setelah itu ketika mesin penghitung uang berbunyi dan kemudian berhenti selanjutnya jari terdakwa memaksa mesin exit shuter uang agar tidak berfungsi",
+      "line": 225,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 487,
+      "id": "p225"
+    },
+    {
+      "text": "bahwa hal tersebut apabila berhasil maka terdakwa mendapatkan uang namun",
+      "line": 226,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 72,
+      "id": "p226"
+    },
+    {
+      "text": "bahwa frasa kalimat mengambil didefinisikan apabila posisi barang yang diambil menjadi berpindah dari posisi semula dan dalam perkara aquo barang yang diambil adalah uang milik bank bri cabang ponorogo",
+      "line": 227,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 201,
+      "id": "p227"
+    },
+    {
+      "text": "bahwa sesuatu barang yang diambil haruslah kepunyaan orang lain hal ini menurut keterangan saksi dimana uang tersebut milik bank bri cabang ponorogo",
+      "line": 228,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 148,
+      "id": "p228"
+    },
+    {
+      "text": "menimbang bahwa dari uraian tersebut majelis hakim berpendapat terhadap unsur ini telah terpenuhi dan terbukti",
+      "line": 229,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 110,
+      "id": "p229_1"
+    },
+    {
+      "text": "ad",
+      "line": 229,
+      "section": "fakta",
+      "column_start": 111,
+      "column_end": 113,
+      "id": "p229_2"
+    },
+    {
+      "text": "3 unsur dengan maksud untuk dimiliki secara melawan hak",
+      "line": 230,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "p230"
+    },
+    {
+      "text": "bahwa menurut keterangan para saksi diperkuat oleh keterangan terdakwa sendiri bahwa terdakwa bersama dengan dedi pada medio bulan agustus 2016 sampai dengan september 2016 telah mengambil barang yang bernilai ekonomis yakni uang dari mesin atm bank bri cabang ponorogo",
+      "line": 231,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 269,
+      "id": "p231"
+    },
+    {
+      "text": "bahwa terdakwa bersama dengan dedi melakukan perbuatan tersebut dengan cara dedi ataupun terdakwa melakukan kegiatan seolah olah menarik uang dari tabungan milik terdakwa dengan menggunakan kartu atm bank bri milik terdakwa kemudian setelah kartu atm dimasukkan dan selanjutnya terdakwa melakukan penarikan sesuai dengan keinginannya dan setelah itu ketika mesin penghitung uang berbunyi dan kemudian berhenti selanjutnya jari terdakwa memaksa mesin exit shuter uang agar tidak berfungsi",
+      "line": 232,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 487,
+      "id": "p232"
+    },
+    {
+      "text": "bahwa hal tersebut apabila berhasil maka terdakwa mendapatkan uang namun saldonya tidak berkurang",
+      "line": 233,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 97,
+      "id": "p233"
+    },
+    {
+      "text": "bahwa frasa kalimat mengambil didefinisikan apabila posisi barang yang diambil menjadi berpindah dari posisi semula dan dalam perkara aquo barang yang diambil adalah uang milik bank bri cabang ponorogo",
+      "line": 234,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 201,
+      "id": "p234"
+    },
+    {
+      "text": "bahwa sesuatu barang yang diambil haruslah kepunyaan orang lain hal ini menurut keterangan saksi dimana uang tersebut milik bank bri cabang ponorogo",
+      "line": 235,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 148,
+      "id": "p235"
+    },
+    {
+      "text": "bahwa perbuatan terdakwa tersebut tanpa seijin dari pihak bank bri cabang ponorogo",
+      "line": 236,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "p236"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian terhadap unsur ini telah terpenuhi dan terbukti",
+      "line": 237,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 79,
+      "id": "p237_1"
+    },
+    {
+      "text": "ad",
+      "line": 237,
+      "section": "fakta",
+      "column_start": 80,
+      "column_end": 82,
+      "id": "p237_2"
+    },
+    {
+      "text": "4 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 238,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "p238"
+    },
+    {
+      "text": "menimbang bahwa dalam rumusan unsur ini menujukan pada dua orang atau lebih yang bekerja sama dalam melakukan tindak pidana pencurian seperti mereka melakukan pencurian bersama sama untuk mengambil barang barang yang adadengan kehendak bersama yang mendahului pencurian akan tetapi tidak cukup apa bila mereka secara kebetulan pada persamaan waktu melakukan pencurian",
+      "line": 239,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 367,
+      "id": "p239"
+    },
+    {
+      "text": "menimbang bahwa bekerja sama ini misalnya apabila mereka merencanakan niatnya untuk bekerja sama dalam melakukan tindak pidana pencurian tetap hal ini bukan syarat mutlak kerja sama secara sadar di anggap ada apabila pada saat mereka melakukan tindak pidana pencurian ada saling pengertian diantara para peserta bahwa mereka bekerja sama untuk melaksanakan kehendak yang sama jadi untuk membuktikan tentang terjadinya suatu pencurian yang dilakukan oleh dua orang atau lebih secara bersama sama adalah cukup apabila disitu sudah jelas bahwa pencurian itu telah secara langsung turut ambil bagian di dalam pencurian tersebut",
+      "line": 240,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 623,
+      "id": "p240"
+    },
+    {
+      "text": "menimbang bahwa dari fakta dan keadaan hukum seperti tersebut diatas dimana antara terdakwa dan dedi sudah ada bentuk kerjasama dalam hal melakukan pencurian di mesin atm bank bri wilayah ponorogo tersebut dimana dedi meminjam kartu atm bri milik terdakwa untuk melakukan perbuatannya dan pula terdakwa juga mempraktekkan dan melakukan perbuatan yang dilakukan dedi tersebut yakni mengambil uang dari mesin atm bank bri wilayah ponorogo dengan tanpa mengurangi saldo di rekeningnya sehingga terhadap unsur ini majelis hakim berpendapat telah terpenuhi",
+      "line": 241,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 551,
+      "id": "p241_1"
+    },
+    {
+      "text": "ad",
+      "line": 241,
+      "section": "fakta",
+      "column_start": 552,
+      "column_end": 554,
+      "id": "p241_2"
+    },
+    {
+      "text": "5 unsur yang untuk masuk ke tempat melakukan kejahatan atau sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat dengan memakai alat kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 242,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 213,
+      "id": "p242"
+    },
+    {
+      "text": "menimbang bahwa maksud dari pasal ini yaitu pencuri yang akan melaksanakan tindak pidana pencurian untuk mencapai pada sasarannya ia harus melakukan pengrusakan yang telah dilakukan barulah ia dapat mencapai barang yang ia inginkan untuk dimiliki secara melawan hukum jadi unsur membongkar atau merusak disini harus benar benar nyata dan terlihat maksudnya lempat dimana barang ilu berada benar benar menjadi rusak berat sehingga tidak dapat dikatakan sebagai pencurian berat dengan cara membongkar atau merusak kalau yang dilakukan hanya memutus suatu rantai yang mengikat pintu atau kunci dari suatu peti dirusak hal seperti ini belum bisa dikategorikan sebagai yang dimaksud oleh pasal 363 ayat 1 sub 5 kuhp selain daripada apa yang ada di atas juga diatur dalam pasal 363 ayat 1 sub 5 kuhp yaitu pencurian yang dilakukan dengan cara memakai kunci palsu untuk dapai mengambil barang yang terdapat di dalamnya misalnya mengambil barang yang ada di lemari dengan mempergunakan anak kunci palsu tanpa seizin yang punya atau dapat juga mengambil mobil dengan mempergunakan kunci palsu hal ini semua termasuk tindak pidana pencurian berat sedangkan pencurian berat dengan cara mempergunakan perintah palsu atau pakaian jabatan palsu juga termasuk dalam pencurian ini hanya saja hal tersebut jarang dijumpai dalam kenyataan sehari hari",
+      "line": 243,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1332,
+      "id": "p243"
+    },
+    {
+      "text": "menimbang bahwa terhadap perkara ini berdasarkan fakta dan keadaan hukum dimana para terdakwa dalam mengambil uang dari mesin atm bank bri wilayah ponorogo tersebut terdakwa memakai kartu atm miliknya dan dengan cara memasukkan kartu atm bri dan kemudian memasukkan pin kartu atm lalu pilih jumlah penarikan sesuai dengan yang dikehendaki dan pada saat mesin atm dalam proses transaksi penutup tempat uang keluar ditahan terdakwa dengan menggunakan jari menunggu suara mesin berhenti dan sambil melihat layar monitor mesin atm setelah ada tampilan transaksi gagal lalu penutup tempat uang keluar terdakwa buka paksa dan kemudian tanpa ijin dari pihak bri ponorogo terdakwa mengambil uang dengan paksa dan dari tindakan tersbut atm yang dilakukan terdakwa saldo di rekening terdakwa tidak berkurang",
+      "line": 244,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 797,
+      "id": "p244"
+    },
+    {
+      "text": "menimbang bahwa selain itu perbuatan terdakwa juga mengakibatkan mesin exit shuter atm bank bri depan kodim ponorogo mengalami kerusakan",
+      "line": 245,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 136,
+      "id": "p245"
+    },
+    {
+      "text": "menimbang bahwa menurut majelis hakim terhadap unsur ini juga telah terpenuhi",
+      "line": 246,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "p246_1"
+    },
+    {
+      "text": "ad",
+      "line": 246,
+      "section": "fakta",
+      "column_start": 78,
+      "column_end": 80,
+      "id": "p246_2"
+    },
+    {
+      "text": "6 unsur dalam hal perbarengan beberapa perbuatan yang harus dipandang sebagai perbuatan yang berdiri sendiri sehingga merupakan beberapa kejahatan menimbang bahwa pengertian dari concursus berlanjut adalah suatu perbuatan yang dilakukan secara berulang ulang atau berangsur angsur dimana perbuatan itu sejenis berhubungan dan dilihat dalam satu perbuatan",
+      "line": 247,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 354,
+      "id": "p247"
+    },
+    {
+      "text": "dalam mv t memorie van toelichting kriteria perbuatan perbuatan itu ada hubungan sedemikian rupa sehingga harus dipandang sebagai satu perbuatan berlanjut adalah",
+      "line": 248,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 161,
+      "id": "p248"
+    },
+    {
+      "text": "harus ada satu keputusan kehendak masing masing perbuatan harus sejenis tenggang waktu antara perbuatan perbuatan itu tidak terlalu lama",
+      "line": 249,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 136,
+      "id": "p249"
+    },
+    {
+      "text": "menimbang bahwa apabila pengertian tersebut diatas dikaitkan dengan fakta dan keadaan hukum sebagaimana tersebut diatas dimana terdakwa melakukan tindakan berupa mengambil uang dari mesin atm bank bri wilayah ponorogo dalam kurun waktu bulan agustus 2016 sampai dengan bulan september 2016 bersama dengan temannya yang bernama dedi dan pula perbuatan yang dilakukan adalah sejenis dan tenggang waktu tidak terlalu lama sehingga dalam unsur ini majelis hakim berpendapat telah terpenuhi",
+      "line": 250,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 485,
+      "id": "p250"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum tersebut di atas maka majelis akan mempertimbangkan dakwaan atas diri terdakwa",
+      "line": 211,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 124,
+      "id": "c211"
+    },
+    {
+      "text": "menimbang bahwa seseorang dapat dikatakan terbukti melakukan tindak pidana yang didakwakan kepadanya apabila perbuatan terdakwa dapat memenuhi semua unsur yang terdapat dalam pasal yang didakwakan oleh jaksa penuntut umum kepadanya",
+      "line": 212,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 231,
+      "id": "c212"
+    },
+    {
+      "text": "menimbang bahwa terdakwa oleh penuntut umum didakwa dengan dakwaan alternatif yakni dalam alternatif kesatu yakni terdakwa didakwa melanggar pasal 49 jo pasal 33 uu nomor 11 tahun 2008 tentang informasi dan transaksi elektronik jo pasal 55 ayat 1 kuhp jo pasal 65 ayat 1 kuhp atau alternatif kedua terdakwa didakwa melanggar pasal 363 ayat 4 dan ayat 5 kuhp jo pasal 65 ayat 1 kuhp dan oleh karena formulasi dakwaan bersifat alternatif sehingga majelis hakim akan membuktikan dakwaan yang relevan dalam pembuktian dipersidangan yakni dalam alternatif kedua dengan unsur unsur sebagai berikut",
+      "line": 213,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 591,
+      "id": "c213"
+    },
+    {
+      "text": "1 barang siapa 2 telah mengambil sesuatu barang yang sebagian atau seluruhnya milik orang lain 3 dengan maksud untuk dimiiki secara melawan hukum 4 yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 214,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 205,
+      "id": "c214"
+    },
+    {
+      "text": "5 yang untuk masuk ke tempat melakukan kejahatan atau sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat dengan memakai alat kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 215,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 207,
+      "id": "c215"
+    },
+    {
+      "text": "6 dalam hal perbarengan beberapa perbuatan yang harus dipandang sebagai perbuatan yang berdiri sendiri sehingga merupakan beberapa kejahatan",
+      "line": 216,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 140,
+      "id": "c216"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim akan mempertimbangkan sebagai berikut",
+      "line": 217,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 97,
+      "id": "c217"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 4 dan ayat 5 KUHP jo Pasal 65 ayat 1 KUHP"
+      ],
+      "charge": "dakwaan alternatif kedua",
+      "source_span": {
+        "start_line": 213,
+        "start_column": 0,
+        "end_line": 250,
+        "end_column": 485
+      },
+      "passage_ids": [
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222_1",
+        "p222_2",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229_1",
+        "p229_2",
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237_1",
+        "p237_2",
+        "p238",
+        "p239",
+        "p240",
+        "p241_1",
+        "p241_2",
+        "p242",
+        "p243",
+        "p244",
+        "p245",
+        "p246_1",
+        "p246_2",
+        "p247",
+        "p248",
+        "p249",
+        "p250"
+      ],
+      "context_ids": [
+        "c213",
+        "c214",
+        "c215",
+        "c216",
+        "c217"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 217,
+            "start_column": 98,
+            "end_line": 222,
+            "end_column": 66
+          },
+          "passage_ids": [
+            "p217",
+            "p218",
+            "p219",
+            "p220",
+            "p221",
+            "p222_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 unsur telah mengambil sesuatu barang yang sebagian atau seluruhnya milik orang lain",
+          "source_span": {
+            "start_line": 222,
+            "start_column": 66,
+            "end_line": 229,
+            "end_column": 111
+          },
+          "passage_ids": [
+            "p222_2",
+            "p223",
+            "p224",
+            "p225",
+            "p226",
+            "p227",
+            "p228",
+            "p229_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hak",
+          "source_span": {
+            "start_line": 229,
+            "start_column": 111,
+            "end_line": 237,
+            "end_column": 80
+          },
+          "passage_ids": [
+            "p229_2",
+            "p230",
+            "p231",
+            "p232",
+            "p233",
+            "p234",
+            "p235",
+            "p236",
+            "p237_1"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 237,
+            "start_column": 80,
+            "end_line": 241,
+            "end_column": 552
+          },
+          "passage_ids": [
+            "p237_2",
+            "p238",
+            "p239",
+            "p240",
+            "p241_1"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "ad 5 unsur yang untuk masuk ke tempat melakukan kejahatan atau sampai pada barang yang diambil dilakukan dengan merusak, memotong atau memanjat, dengan memakai anak kunci palsu, perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 241,
+            "start_column": 552,
+            "end_line": 246,
+            "end_column": 78
+          },
+          "passage_ids": [
+            "p241_2",
+            "p242",
+            "p243",
+            "p244",
+            "p245",
+            "p246_1"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "ad 6 unsur dalam hal perbarengan beberapa perbuatan yang harus dipandang sebagai perbuatan yang berdiri sendiri sehingga merupakan beberapa kejahatan",
+          "source_span": {
+            "start_line": 246,
+            "start_column": 78,
+            "end_line": 250,
+            "end_column": 485
+          },
+          "passage_ids": [
+            "p246_2",
+            "p247",
+            "p248",
+            "p249",
+            "p250"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 211,
+    "end_line": 250,
+    "source_span": {
+      "start_line": 211,
+      "start_column": 0,
+      "end_line": 250,
+      "end_column": 485
+    },
+    "notes": [
+      "The first heading wraps across lines 217-218, and element 6 heading and discussion share line 247.",
+      "The overall conclusion begins on line 251 and is excluded."
+    ]
+  }
+}

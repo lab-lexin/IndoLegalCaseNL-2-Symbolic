@@ -1,0 +1,182 @@
+{
+  "packet_id": "6f099427565fa45558c673cd616af374",
+  "case_id": "6f099427565fa45558c673cd616af374",
+  "case_label": "6f099427565fa45558c673cd616af374.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/6f099427565fa45558c673cd616af374.xml",
+    "sha256": "6a8ffdd6d000caa57d5b3aebfe8798f2c1cadb9b10c892a2e874ba481072b24d",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad barang siapa",
+      "line": 70,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 15,
+      "id": "p70"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud unsur barang siapa dalam hal ini adalah orang atau subyek hukum yang melakukan perbuatan pidana dan yang dapat dikenai akibat hukum dari perbuatan pidana tersebut",
+      "line": 71,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 192,
+      "id": "p71"
+    },
+    {
+      "text": "bahwa dengan dihadapkannya terdakwa topik hidayah als opik bin dedi setiawan ke persidangan yang identitasnya adalah sama dengan terdakwa dan hal tersebut dibenarkan pula oleh saksi saksi maupun terdakwa sehingga unsur barang siapa dalam hal ini adalah terdakwa topik hidayah als opik bin dedi setiawan terdakwa tersebut benar telah melakukan suatu rangkaian perbuatan sebagaimana yang didakwakan jika benar terdakwa melakukan suatu rangkaian perbuatan yang memenuhi semua unsur unsur dari pasal yang didakwakan maka dengan sendirinya unsur barang siapa tersebut telah terpenuhi dan terdakwa adalah pelaku dari perbuatan pidana dimaksud",
+      "line": 72,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 636,
+      "id": "p72"
+    },
+    {
+      "text": "ad 2 mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 73,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "p73"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta yang terungkap dalam persidangan baik keterangan saksi saksi maupun terdakwa sendiri bahwa terdakwa topik hidayah als opik bin dedi setiawan telah melakukan pencurian 1 satu unit sepeda motor merk yamaha mio no pol d 2009 xm warna merah marun tanpa seijin pemiliknya dihalaman parkir mesjid agung batujajar kabupaten bandung barat dan terdakwa mengambil motor tersebut rencananya akan dijual dan uangnya akan dipakai untuk membayar hutang terdakwa kepada temannya dengan demikian unsure mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 74,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 668,
+      "id": "p74_1"
+    },
+    {
+      "text": "ad 3 dilakukan oleh dua orang atau lebih dengan bersekutu telah terpenuhi fakta fakta yang",
+      "line": 74,
+      "section": "riwayat_dakwaan",
+      "column_start": 669,
+      "column_end": 759,
+      "id": "p74_2"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa terdakwa oleh penuntut umum didakwa melanggar pasal 363 ayat 1 ke 5 kuhp yang unsur unsurnya sebagai berikut",
+      "line": 66,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 124,
+      "id": "c66"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 67,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c67"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 68,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "c68"
+    },
+    {
+      "text": "3 dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 69,
+      "section": "riwayat_dakwaan",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "c69"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke 5 KUHP"
+      ],
+      "charge": null,
+      "source_span": {
+        "start_line": 66,
+        "start_column": 0,
+        "end_line": 74,
+        "end_column": 759
+      },
+      "passage_ids": [
+        "p70",
+        "p71",
+        "p72",
+        "p73",
+        "p74_1",
+        "p74_2"
+      ],
+      "context_ids": [
+        "c66",
+        "c67",
+        "c68",
+        "c69"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad barang siapa",
+          "source_span": {
+            "start_line": 70,
+            "start_column": 0,
+            "end_line": 72,
+            "end_column": 636
+          },
+          "passage_ids": [
+            "p70",
+            "p71",
+            "p72"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 73,
+            "start_column": 0,
+            "end_line": 74,
+            "end_column": 669
+          },
+          "passage_ids": [
+            "p73",
+            "p74_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 74,
+            "start_column": 669,
+            "end_line": 74,
+            "end_column": 759
+          },
+          "passage_ids": [
+            "p74_2"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 66,
+    "end_line": 74,
+    "source_span": {
+      "start_line": 66,
+      "start_column": 0,
+      "end_line": 74,
+      "end_column": 759
+    },
+    "notes": [
+      "Ad 3 is an inline heading followed only by the incomplete phrase telah terpenuhi fakta fakta yang; the next line is the overall all-elements finding and is excluded."
+    ]
+  }
+}

@@ -1,0 +1,445 @@
+{
+  "packet_id": "314190b6d17c96fb186f9a9d5177b531",
+  "case_id": "314190b6d17c96fb186f9a9d5177b531",
+  "case_label": "314190b6d17c96fb186f9a9d5177b531.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/314190b6d17c96fb186f9a9d5177b531.xml",
+    "sha256": "cf87ec6a927d81f021472606517b8374cfbbbc1937b2f34bf098bc369c4b96cd",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "1 unsur barang siapa",
+      "line": 118,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "p118"
+    },
+    {
+      "text": "bahwa yang diajukan kedalam persidangan adalah terdakwa pak yani alias jeri bin karim sebagai subyek hukum dimana dalam persidangan terdakwa menyatakan dirinya sehat jasmani dan rohani sehingga dengan demikian terdakwa adalah seorang yang mampu bertanggungjawab sehingga apabila perbuatannya telah memenuhi semua unsur tindak pidana maka terhadap perbuatannya haruslah dipertanggungjawabkan secara hukum",
+      "line": 119,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 403,
+      "id": "p119"
+    },
+    {
+      "text": "demikian juga fakta hukum yang terungkap dipersidangan berdasarkan alat bukti berupa keterangan saksi saksi dan terdakwa yang menerangkan bahwa dialah terdakwa yang melakukan perbuatannya dan apabila hal ini dihubungkan dengan keterangan terdakwa sendiri dipersidangan yang membenarkan identitas dirinya dalam surat dakwaan sehingga hal ini tidak terjadi error in persona",
+      "line": 121,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 371,
+      "id": "p121"
+    },
+    {
+      "text": "dengan demikian unsur barang siapa telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 122,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 89,
+      "id": "p122"
+    },
+    {
+      "text": "2 unsur mengambil barang sesuatu",
+      "line": 123,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 32,
+      "id": "p123"
+    },
+    {
+      "text": "bahwa fakta yang terungkap dipersidangan berdasarkan alat bukti berupa keterangan saksi saksi dan keterangan terdakwa yang pada pokoknya menerangkan bahwa pada hari rabu tanggal 30 desember 2015 sekira pukul 04 00 wib atau pada suatu waktu yang setidak tidaknya masih dalam bulan desember 2015 bertempat di jalan raya desa juntikedokan blok buyut kunir kecamatan juntinyuat kabupaten indramayu terdakwa mencoba mengambil paksa barang berupa sepeda motor honda vario caf a t warna putih silver nopol e 6744 tz milik saksi haikal ahmad riyanto tanpa sepengetahuan dan seijin dari pemiliknya",
+      "line": 124,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 588,
+      "id": "p124"
+    },
+    {
+      "text": "bahwa yang dimaksud sesuatu barang dalam unsur ini adalah barang yang mempunyai nilai jual berharga sehingga apabila terdakwa berhasil melakukan perbuatannya tersebut saksi haikal ahmad riyanto mengalami kerugian sekitar rp 20 385 000 dua puluh juta tiga ratus delapan puluh lima ribu rupiah",
+      "line": 125,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 291,
+      "id": "p125"
+    },
+    {
+      "text": "dengan demikian unsur mengambil barang sesuatu telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 126,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 101,
+      "id": "p126"
+    },
+    {
+      "text": "3 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 127,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 58,
+      "id": "p127"
+    },
+    {
+      "text": "bahwa fakta yang terungkap dipersidangan berdasarkan alat bukti berupa keterangan saksi saksi yang dibawah sumpah dimana keterangan saksi saksi tersebut dibenarkan terdakwa dan juga keterangan terdakwa sendiri dipersidangan yang mengatakan bahwa barang berupa sepeda motor honda vario caf a t warna putih silver nopol e 6744 tz tersebut adalah milik saksi haikal ahmad riyanto bukan milik terdakwa",
+      "line": 128,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 397,
+      "id": "p128"
+    },
+    {
+      "text": "dengan demikian unsur yang seluruhnya atau sebagian kepunyaan orang lain telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 129,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "p129"
+    },
+    {
+      "text": "4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 130,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "p130"
+    },
+    {
+      "text": "bahwa fakta yang terungkap dipersidangan bahwa terdakwa mencoba mengambil paksa sepeda motor honda vario caf a t warna putih silver nopol e 6744 tz milik saksi haikal ahmad riyanto tersebut dengan maksud dipergunakan untuk kebutuhan terdakwa dan terdakwa tahu bahwa perbuatan tersebut adalah melanggar dan tidak dibenarkan menurut hukum",
+      "line": 131,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 336,
+      "id": "p131"
+    },
+    {
+      "text": "dengan demikian unsur dengan maksud untuk dimiliki secara melawan hukum telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 132,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 126,
+      "id": "p132"
+    },
+    {
+      "text": "5 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 133,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 296,
+      "id": "p133"
+    },
+    {
+      "text": "bahwa fakta yang terungkap dipersidangan berdasarkan keterangan para saksi yang dibenarkan oleh terdakwa dimana menjelaskan bahwa awalnya pada hari rabu tanggal 30 desember 2015 sekira pukul 04 00 wib atau pada suatu waktu yang setidak tidaknya masih dalam bulan desember 2015 bertempat di jalan raya desa juntikedokan blok buyut kunir kecamatan juntinyuat kabupaten indramayu terdakwa mencoba mengambil paksa barang berupa sepeda motor honda vario caf a t warna putih silver nopol e 6744 tz milik saksi haikal ahmad riyanto yang sedang dikendarai oleh saksi yayah bin sudin",
+      "line": 134,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 574,
+      "id": "p134"
+    },
+    {
+      "text": "bahwa perbuatan tersebut dilakukan dengan cara awalnya pada hari rabu tanggal 30 desember 2015 sekira pukul 03 00 wib sdr dobil bersama sdr parta mendatangi rumah terdakwa sambil membawa 2 dua buah golok warna coklat bergagang kayu warna hitam dengan panjang kurang lebih 40 cm kemudian sdr dobil dan sdr parta mengajak terdakwa untuk mengambil sepeda motor di jalan raya dan terdakwa menyetujui hingga selanjutnya terdakwa bersama sdr dobil dan sdr parta berangkat dengan menggunakan sepeda motor honda cbr nopol b 3325 ttd milik sdr parta dengan posisi sdr dobil mengemudikan sepeda motor kemudian terdakwa membonceng di tengah dan sdr parta membonceng di belakang lalu sdr dobil mengemudikan sepeda motor tersebut menuju wilayah juntinyuat kabupaten indramayu",
+      "line": 135,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 762,
+      "id": "p135"
+    },
+    {
+      "text": "bahwa selanjutnya sekira pukul 03 40 wib saksi haikal ahmad riyanto bersama saksi johan berlian sh yang sedang mei melaksanakan tugas piket daiam rangka siaga 1 operasi lilin lodaya tahun 2015 di kantor polsek juntinyuat kemudian saksi haikal ahmad riyanto menyuruh saksi yayah bin sudin membeli nasi untuk makan para petugas yang sedang melaksanakan tugas piket tersebut kemudian saksi haikal ahmad riyanto menyerahkan kunci kontak sepeda motor honda vario caf att warna putih silver nopol e 6744 tz tahun 2013 noka muh _unk_ nosin _unk_ miliknya kepada saksi yayah bin sudin lalu saksi yayah bin sudin membawa sepeda motor milik saksi haikal ahmad riyanto menuju arah balongan kabupaten indramayu dan setelah selesai membeli nasi lalu saksi yayah bin sudin kembali menuju kantor polsek juntinyuat",
+      "line": 136,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 798,
+      "id": "p136"
+    },
+    {
+      "text": "bahwa pada waktu terdakwa bersama sdr dobil dan sdr parta melintas di jalan raya desa juntikedokan kecamatan juntinyuat kabupaten indramayu kemudian saksi haikal ahmad riyanto menyuruh saksi yayah bin sudin yang sedang mengendarai sepeda motor honda vario caf a t warna putih silver nopol e 6744 tz dari arah berlawanan melihat hal tersebut kemudian sdr dobil langsung memutar balik arah sepeda motor yang dikemudikannya dan mengejar sepeda motor yang dikendarai saksi yayah bin sudin setelah tiba di jalan raya desa juntikedokan blok buyut kunir kecamatan juntinyuat kabupaten indramayu sdr dobil berhasil mengejar sepeda yang dikendarai saksi yayah bin sudin tersebut kemudian sdr dobil langsung memepetkan sepeda motor yang dikemudikannya ke sepeda motor yang dikendarai saksi yayat bin sudin dari sebelah kanan kemudian sdr parta mengacung acungkan golok yang dibawanya kearah saksi yayah bin sudin kemudian sdr dobil berusaha mencabut kunci kontak sepeda motor yang dikendarai saksi yayah bin sudin tersebut namun belum sempat sdr dobil mencabut kunci kontak tersebut tiba tiba dari arah belakang sepeda motor yang dikendarai sdr dobil bersama terdakwa dan sdr parta ditabrak oleh mobil toyota kijang warna merah yang ditumpangi oleh petugas kepolisian yang salah satunya yaitu saksi uu sugiyanto dimana sebelumnya saksi uu sugiyanto bersama rekan rekannya telah mengetahui aksi terdakwa bersama sdr dobil dan sdr parta tersebut namun saat itu sdr dobil bersama terdakwa dan sdr parta berhasil lolos dan kemudian sdr dobil menambah kecepatan sepeda motornya menuju arah karangampel namun waktu tiba di depan kantor polsek juntinyuat sepeda motor yang dikemudikan sdr dobil diberhentikan oleh petugas kepolisian yang sedang melakukan operasi yang salah satunya yaitu saksi haikal ahmad riyanto serta saksi johan berlian sh namun terdakwa bersama sdr dobil dan sdr parta berusaha kabur dan selanjutnya sdr dobil menabrak saksi haikal ahmad riyanto serta saksi johan berlian sh yang sedang berdiri di pinggir jalan hingga kemudian keduanya terjatuh namun setelah itu sepeda motor yang dikemudikan sdr dobil oleng hingga kemudian terdakwa bersama sdr dobil dan sdr parta berikut sepeda motornya terjatuh kemudian terdakwa bersama sdr dobil dan sdr parta berusaha melarikan diri yang kemudian petugas kepolisian mengarahkan tembakan peringatan kearah ketiganya dan tembakan tersebut berhasil melumpuhkan kaki terdakwa hingga terdakwa berhasil diamankan sedangkan sdr dobil bersama sdr parta berhasil melarikan diri",
+      "line": 137,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 2514,
+      "id": "p137"
+    },
+    {
+      "text": "dengan demikian unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 138,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 365,
+      "id": "p138"
+    },
+    {
+      "text": "6 unsur dilakukan pada waktu malam di jalan umum",
+      "line": 139,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 48,
+      "id": "p139"
+    },
+    {
+      "text": "bahwa fakta yang terungkap dipersidangan yaitu pada hari rabu tanggal 30 desember 2015 sekira pukul 04 00 wib atau pada malam hari bertempat di jalan raya atau jalan umum desa juntikedokan blok buyut kunir kecamatan juntinyuat kabupaten indramayu terdakwa mencoba mengambil paksa barang berupa sepeda motor honda vario caf att warna putih silver nopol e 6744 tz milik saksi haikal ahmad riyanto",
+      "line": 140,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 394,
+      "id": "p140"
+    },
+    {
+      "text": "dengan demikian unsur dilakukan pada waktu malam di jalan umum telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 141,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 117,
+      "id": "p141"
+    },
+    {
+      "text": "7 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 142,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "p142"
+    },
+    {
+      "text": "bahwa fakta yang terungkap dipersidangan yaitu pada waktu terdakwa mencoba mengambil paksa barang berupa sepeda motor honda vario caf a t warna putih silver nopol e 6744 tz milik saksi haikal ahmad riyanto pada hari rabu tanggal 30 desember 2015 sekira pukul 04 00 wib bertempat di jalan raya desa juntikedokan blok buyut kunir kecamatan juntinyuat kabupaten indramayu yaitu bersama sama dengan sdr dobil dan sdr parta keduanya saat ini masih belum tertangkap dpo",
+      "line": 143,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 463,
+      "id": "p143"
+    },
+    {
+      "text": "dengan demikian unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 144,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 134,
+      "id": "p144"
+    },
+    {
+      "text": "8 unsur jika niat untuk itu telah nyata dari adanya permulaan pelaksanaan dan tidak selesainya pelaksanaan itu semata mata bukan disebabkan karena kehendak sendiri",
+      "line": 145,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 163,
+      "id": "p145"
+    },
+    {
+      "text": "bahwa fakta yang terungkap dipersidangan yaitu pada waktu terdakwa bersama sama dengan sdr dobil dan sdr parta mencoba mengambil paksa barang berupa sepeda motor honda vario caf a t warna putih silver nopol e 6744 tz milik saksi haikal ahmad riyanto pada hari rabu tanggal 30 desember 2015 sekira pukul 04 00 wib bertempat di jalan raya desa juntikedokan blok keburu kunir kecamatan juntinyuat kabupaten indramayu tersebut dimana wakti itu sepeda motor tersebut sedang dikendarai oleh saksi yayah namun perbuatan terdakwa bersama sdr dobil dan sdr parta belum terlaksana karena pada waktu sdr dobil mencabut kunci kontak sepeda motor yang dikendarai saksi yayah tersebut tiba tiba dari arah belakang sepeda motor yang dikendarai sdr dobil bersama terdakwa dan sdr parta ditabrak oleh mobil toyota kijang warna merah yang ditumpangi oleh petugas kepolisian yang salah satunya yaitu saksi uu sugiyanto yang sebelumnya telah mengetahui aksi terdakwa bersama sdr dobil dan sdr parta tersebut yang kemudian sdr lolos menuju arah dobil bersama terdakwa dan sdr parta berhasil karangampel namun waktu tiba di depan kantor polsek juntinyuat sepeda motor yang dikemudikan sdr dobil diberhentikan oleh saksi haikal ahmad riyanto serta saksi johan berlian sh namun terdakwa bersama sdr dobil dan sdr parta berusaha untuk kabur hingga kemudian sdr dobil menabrak saksi haikal ahmad riyanto serta saksi johan berlian sh namun setelah itu sepeda motor yang dikemudikan sdr dobil oleng hingga kemudian terdakwa bersama sdr dobil dan sdr parta berikut sepeda motornya terjatuh kemudian terdakwa bersama sdr dobil dan sdr parta berusaha melarikan diri yang kemudian petugas kepolisian mengarahkan tembakan peringatan kearah ketiganya dan tembakan tersebut berhasil melumpuhkan kaki terdakwa hingga terdakwa berhasil diamankan sedangkan sdr dobil bersama sdr parta berhasil melarikan diri",
+      "line": 146,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 1870,
+      "id": "p146"
+    },
+    {
+      "text": "dengan demikian unsur jika niat untuk itu telah nyata dari adanya permulaan pelaksanaan dan tidak selesainya pelaksanaan itu semata mata bukan disebabkan karena kehendak sendiri telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 147,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 232,
+      "id": "p147"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa terdakwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal melanggar pasal 365 ayat 2 ke 1 dan ke 2 kuhp idana jo pasal 53 ayat 1 kuhp idana dengan unsur unsur sebagai berikut",
+      "line": 117,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 206,
+      "id": "c117"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat (2) ke-1 dan ke-2 KUHP jo. Pasal 53 ayat (1) KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 117,
+        "start_column": 0,
+        "end_line": 147,
+        "end_column": 232
+      },
+      "passage_ids": [
+        "p118",
+        "p119",
+        "p121",
+        "p122",
+        "p123",
+        "p124",
+        "p125",
+        "p126",
+        "p127",
+        "p128",
+        "p129",
+        "p130",
+        "p131",
+        "p132",
+        "p133",
+        "p134",
+        "p135",
+        "p136",
+        "p137",
+        "p138",
+        "p139",
+        "p140",
+        "p141",
+        "p142",
+        "p143",
+        "p144",
+        "p145",
+        "p146",
+        "p147"
+      ],
+      "context_ids": [
+        "c117"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "1 unsur barang siapa",
+          "source_span": {
+            "start_line": 118,
+            "start_column": 0,
+            "end_line": 122,
+            "end_column": 89
+          },
+          "passage_ids": [
+            "p118",
+            "p119",
+            "p121",
+            "p122"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "2 unsur mengambil barang sesuatu",
+          "source_span": {
+            "start_line": 123,
+            "start_column": 0,
+            "end_line": 126,
+            "end_column": 101
+          },
+          "passage_ids": [
+            "p123",
+            "p124",
+            "p125",
+            "p126"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "3 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 127,
+            "start_column": 0,
+            "end_line": 129,
+            "end_column": 127
+          },
+          "passage_ids": [
+            "p127",
+            "p128",
+            "p129"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 130,
+            "start_column": 0,
+            "end_line": 132,
+            "end_column": 126
+          },
+          "passage_ids": [
+            "p130",
+            "p131",
+            "p132"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "5 unsur yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+          "source_span": {
+            "start_line": 133,
+            "start_column": 0,
+            "end_line": 138,
+            "end_column": 365
+          },
+          "passage_ids": [
+            "p133",
+            "p134",
+            "p135",
+            "p136",
+            "p137",
+            "p138"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "6 unsur dilakukan pada waktu malam di jalan umum",
+          "source_span": {
+            "start_line": 139,
+            "start_column": 0,
+            "end_line": 141,
+            "end_column": 117
+          },
+          "passage_ids": [
+            "p139",
+            "p140",
+            "p141"
+          ]
+        },
+        {
+          "id": "a1_u7",
+          "heading": "7 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 142,
+            "start_column": 0,
+            "end_line": 144,
+            "end_column": 134
+          },
+          "passage_ids": [
+            "p142",
+            "p143",
+            "p144"
+          ]
+        },
+        {
+          "id": "a1_u8",
+          "heading": "8 unsur jika niat untuk itu telah nyata dari adanya permulaan pelaksanaan dan tidak selesainya pelaksanaan itu semata mata bukan disebabkan karena kehendak sendiri",
+          "source_span": {
+            "start_line": 145,
+            "start_column": 0,
+            "end_line": 147,
+            "end_column": 232
+          },
+          "passage_ids": [
+            "p145",
+            "p146",
+            "p147"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 117,
+    "end_line": 147,
+    "source_span": {
+      "start_line": 117,
+      "start_column": 0,
+      "end_line": 147,
+      "end_column": 232
+    },
+    "notes": [
+      "Satu analisis dakwaan tunggal memuat delapan unsur yang dibahas; simpulan keseluruhan mulai pada baris 148 dan dikecualikan."
+    ]
+  }
+}

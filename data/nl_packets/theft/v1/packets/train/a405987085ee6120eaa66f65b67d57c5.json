@@ -1,0 +1,1021 @@
+{
+  "packet_id": "a405987085ee6120eaa66f65b67d57c5",
+  "case_id": "a405987085ee6120eaa66f65b67d57c5",
+  "case_label": "a405987085ee6120eaa66f65b67d57c5.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/a405987085ee6120eaa66f65b67d57c5.xml",
+    "sha256": "0d759b9586496fd19626ae607fc9e799208a0aa5a77cfd7903d66a8a8f68c265",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa untuk dapat dinyatakan terbukti bersalah maka seluruh unsur pasal yang didakwakan haruslah terpenuhi pada perbuatan terdakwa yang dibuktikan dengan adanya setidak tidaknya dua alat bukti yang sah sehingga menimbulkan keyakinan bagi pengadilan bahwa benar terdakwa telah melakukan tindak pidana dimaksud",
+      "line": 253,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 318,
+      "id": "p253"
+    },
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 255,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p255"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa dalam ketentuan pasal ini adalah ditujukan kepada subyek hukum pemegang hak dan kewajiban yang dalam hal ini adalah orang perorangan naturlijke persoon yang mampu untuk mempertanggungjawabkan perbuatannya secara pidana",
+      "line": 256,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 268,
+      "id": "p256"
+    },
+    {
+      "text": "menimbang bahwa dipersidangan telah dihadapkan dua orang laki laki yang bernama selamet ady wibowo bin sandik wibowo yang beridentitas sama dan bersesuaian dengan yang tercantum pada surat dakwaan penuntut umum dan pada awal putusan yang mana identitas tersebut dibenarkan sendiri oleh terdakwa dipersidangan",
+      "line": 257,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 308,
+      "id": "p257"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi serta keterangan para terdakwa maka dapat diperoleh fakta bahwa terdakwa rachmad sandi putra bin amirul mukminin dan bagus setyo nugroho bin rudianto wijaya alm adalah benar orang yang didakwa melakukan perbuatan sebagaimana dalam surat dakwaan penuntut umum",
+      "line": 258,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 309,
+      "id": "p258"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian tidaklah terjadi kesalahan mengenai orang error in persona dalam perkara ini",
+      "line": 259,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 108,
+      "id": "p259"
+    },
+    {
+      "text": "menimbang bahwa selama persidangan terdakwa mampu mengikuti persidangan mampu memberikan tanggapannya serta mampu menjawab segala pertanyaan yang diajukan kepadanya dengan baik maka pengadilan berpendapatbahwa terdakwa adalah orang yang sehat jasmani dan rohani sehingga dinilai mampu serta cakap untuk mempertanggungjawabkan perbuatannya",
+      "line": 260,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 338,
+      "id": "p260"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian pertimbangan diatas pengadilan berpendapat bahwa unsur ini telah terpenuhi",
+      "line": 261,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 109,
+      "id": "p261"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian termasuk kepunyaan orang lain dengan maksud akan memiliki barang itu dengan melawan hak",
+      "line": 262,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 153,
+      "id": "p262"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah perbuatan untuk menguasai maksudnya bahwa barang tersebut sebelumnya belum ada dalam kekuasaannya pengambilan dapat dikatakan selesai bila barang tersebut telah berpindah tempat barang mana sebagian atau seluruhnya haruslah kepunyaan orang lain sedangkan sesuatu barang adalah segala sesuatu yang berwujud termasuk pula daya listrik dan gas baik yang bernilai ekonomis maupun tidak",
+      "line": 263,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 435,
+      "id": "p263"
+    },
+    {
+      "text": "menimbang bahwa pengertian dengan maksud adalah telah dengan sengaja hendak memiliki barang yang tidak berada dalam kekuasaannya itu tanpa adanya suatu izin dari yang berhak atas barang tersebut",
+      "line": 264,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 194,
+      "id": "p264"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi keteragan terdakwa serta barang bukti yag dihubungkan antara yang satu dengan yang lainnya maka dapat diperoleh fakta fakta hukum sebagai berikut",
+      "line": 265,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 196,
+      "id": "p265"
+    },
+    {
+      "text": "bahwa benar para terdakwa pernah diperiksa oleh penyidik dan memberikan keterangan di bap benar semua dan ditandatangan dan tanpa paksaan",
+      "line": 266,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 137,
+      "id": "p266"
+    },
+    {
+      "text": "bahwa benar pada awalnya sekira hari kamis tanggal 31 mei 2018 terdakwa yang merupakan pacar dari saksi lailatul indri agustin yang merupakan admin di kantor kursus mengemudi private dan terdakwa bagus setyo nugroho yang merupakan mantan karyawan di kantor kursus mengemudi private mengetahui bahwa ditempat kursus mengemudi private ada mobil kantor baru yaitu toyota avansa veloz warna putih nomor polisi n 911 c milik saksi jimmy budiman fitriyanto selaku pemilik tempat kursus mengemudi private",
+      "line": 267,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 497,
+      "id": "p267"
+    },
+    {
+      "text": "bahwa selanjutnya para terdakwa mempunyai ide untuk mengambil mobil tersebut karena terdakwa bagus setyo nugroho membutuhkan biaya untuk istri bagus setyo nugroho melahirkan",
+      "line": 268,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 173,
+      "id": "p268"
+    },
+    {
+      "text": "bahwa benar selanjutnya untuk melancarkan niat terdakwa dan terdakwa bagus setyo nugroho pada hari jum at tanggal 01 juni 2018 sekira jam 11 00 wib terdakwa meminjam mobil tersebut kepada sdr kemal dpo instruktur yang saat itu bertugas menggunakan mobil kursus dengan alasan mobil tersebut akan dipergunakan untuk mengantar ibu terdakwa",
+      "line": 269,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 336,
+      "id": "p269"
+    },
+    {
+      "text": "bahwa benar instruktur menyerahkan kunci mobil kepada terdakwa selanjutnya terdakwa membawa mobil tersebut dan langsung menuju ke daerah kebonagung untuk menggandakan kunci kontak mobil dan di kebonagung sudah menunggu terdakwa bagus setyo nugroho namun karena tukang kunci sudah tutup maka terdakwa tidak jadi menggandakan kunci mobil",
+      "line": 270,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 335,
+      "id": "p270"
+    },
+    {
+      "text": "bahwa benar para terdakwa mengembalikan mobil tersebut sekira pukul 12 30 wib ke tempat kur usus mengemudi private",
+      "line": 271,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 114,
+      "id": "p271"
+    },
+    {
+      "text": "bahwa benar pada hari jumat tanggal 01 juni 2018 siang hari terdakwa gagal menggandakan kunci mobil kemudian pada malam harinya sekira jam 20 00 wib tanpa sepengetahuan dari saksi lailatul indri agustin terdakwa mengambil kunci kontak mobil dari kantor kursus mengemudi private dengan cara terdakwa masuk melalui pintu belakang yang tidak terkunci dan setelah berhasil mendapatkan kunci kontak mobil toyota avansa veloz warna putih nomor polisi n 911 c selanjutnya terdakwa langsung membawa kunci kontak mobil tersebut ke tukang kunci di kebonagung untuk digandakan dan di kebonagung terdakwa bagus setyo nugroho sudah menunggu",
+      "line": 272,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 627,
+      "id": "p272"
+    },
+    {
+      "text": "bahwa setelah para terdakwa berhasil menggandakan kunci mobil toyota avansa veloz warna putih nomor polisi n 911 c dan dicoba untuk menghidupkan mobil toyota avansa veloz warna putih nomor polisi n 911 c dengan menggunakan kunci duplikat tersebut namun ternyata mobil tidak bisa hidup",
+      "line": 273,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 284,
+      "id": "p273"
+    },
+    {
+      "text": "bahwa benar para terdakwa gagal menghidupkan mobil toyota avansa veloz warna putih nomor polisi n 911 c kemudian terdakwa dan terdakwa bagus setyo nugroho memikirkan tempat menggandakan kunci yang bisa digunakan untuk menghidupkan mobil dengan searching di google",
+      "line": 274,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 263,
+      "id": "p274"
+    },
+    {
+      "text": "bahwa benar pada hari sabtu tanggal 02 juni 2018 sekira jam 20 00 wib terdakwa dan terdakwa bagus setyo nugroho berangkat menuju surabaya untuk mencari tukang kunci",
+      "line": 275,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 164,
+      "id": "p275"
+    },
+    {
+      "text": "bahwa benar setelah menemukan tukang kunci kemudian terdakwa dan terdakwa bagus setyo nugroho mengajak tukang kunci tersebut ke pasuruan untuk menuju tempat mobil berada yaitu di kantor les kursus mengemudi private karena untuk membuat kunci duplikat mobil harus ada mobilnya untuk mengatur ulang system pengunciannya",
+      "line": 276,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 317,
+      "id": "p276"
+    },
+    {
+      "text": "bahwa benar setelah berhasil membuat kunci duplikat kemudian terdakwa dan terdakwa bagus setyo nugroho meninggalkan kantor kursus mengemudi private",
+      "line": 277,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 147,
+      "id": "p277"
+    },
+    {
+      "text": "bahwa benar pada hari minggu tanggal 03 juni 2018 sekira jam 01 30 wib terdakwa rachmad sandi putra dan terdakwa bagus setyo nugroho datang lagi ke kantor private untuk mengambil mobil toyota avansa veloz warna putih nomor polisi n 911 c dengan menggunakan kunci duplikat yang telah dibuat sebelumnya",
+      "line": 278,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 300,
+      "id": "p278"
+    },
+    {
+      "text": "bahwa benar setelah berhasil mengambil mobil toyota avansa veloz warna putih nomor polisi n 911 c kemudian mobil tersebut dibawa oleh terdakwa bagus setyo nugroho sedangkan terdakwa mengikuti dengan menggunakan sepeda motor dari belakang menuju daerah tol tembokrejo kota pasuruan",
+      "line": 279,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 280,
+      "id": "p279"
+    },
+    {
+      "text": "bahwa benar sesampainya di tembokrejo terdakwa dan terdakwa bagus setyo nugroho berhenti untuk melepas tempelan stiker yang bertuliskan private yang terpasang di body dan kaca mobil",
+      "line": 280,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 181,
+      "id": "p280"
+    },
+    {
+      "text": "bahwa benar terdakwa bagus setyo nugroho yang membawa mobil tersebut",
+      "line": 281,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p281"
+    },
+    {
+      "text": "bahwa benar sekira jam 03 00 wib para terdakwa berpura pura memberitahu sdr indri melalui wa yang memberitahukan bahwa mobil kantor tidak ada hilang",
+      "line": 282,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 148,
+      "id": "p282"
+    },
+    {
+      "text": "bahwa benar sekira jam 5 30 wib terdakwa rachmad sandi putra bin amirul mukminin menjemput saksi lailatul indri agustin untuk ke kantor private saat sampai di kantor private saksi lailatul indri agustin melihat mobil sudah tidak ada di kantor namun kunci kontak mobil masih ada di kantor",
+      "line": 283,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 287,
+      "id": "p283"
+    },
+    {
+      "text": "bahwa benar kemudian para terdakwa berpura pura mencari dengan menghubungi teman teman terdakwa",
+      "line": 284,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "p284"
+    },
+    {
+      "text": "bahwa benar sekira jam 07 00 wib terdakwa rachmad sandi putra bin amirul mukminin memberitahu saksi lailatul indri agustin bahwa mobilnya sudah ditemukan dan tidak lama kemudian terdakwa bagus setyo nugroho datang dengan membawa mobil toyota avansa veloz warna putih nomor polisi n 911 c namun dengan kondisi stiker sudah tidak ada",
+      "line": 285,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 331,
+      "id": "p285"
+    },
+    {
+      "text": "bahwa benar terdakwa menghubungi saksi jimmy budiman fitriyanto selaku pemilik mobil dan pemilik tempat kursus mengemudi private dan terdakwa mengarang cerita bahwa mobil tersebut diperoleh dengan cara menebus karena mobil tersebut sudah digadaikan seharga rp 20 000 000 kepda seseorang yang berada di paserpan kabupaten pasuruan",
+      "line": 286,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 329,
+      "id": "p286"
+    },
+    {
+      "text": "bahwa benar saat saksi jimmy budiman fitriyanto selaku pemilik mobil datang di kantor private mobil tersebut sudah ada di kantor private dan ada dua kunci kontak yang asli dan yang duplikat",
+      "line": 287,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 189,
+      "id": "p287"
+    },
+    {
+      "text": "bahwa benar setelah dilakukan interogasi terhadap terdakwa oleh petugas kepolisian terdakwa mengakui bahwa mendapatkan mobil tersebut dari terdakwa bagus setyo nugroho",
+      "line": 288,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 167,
+      "id": "p288"
+    },
+    {
+      "text": "bahwa benar selanjutnya petugas kepolisian melakukan pencarian terhadap terdakwa bagus setyo nugroho dan berhasil ditangkap di jl sukun kelurahan purutrejo kecamatan purworejo kota pasuruan",
+      "line": 289,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 189,
+      "id": "p289"
+    },
+    {
+      "text": "bahwa benar dari hasil interogasi terhadap terhadap terdakwa bagus setyo nugroho diperoleh keterangan bahwa para terdakwa yang mengambil mobil toyota avansa veloz warna putih nomor polisi n 911 c milik kantor les mengemudi private tanpa ijin dari pemiliknya atau orang yang berhak",
+      "line": 290,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 280,
+      "id": "p290"
+    },
+    {
+      "text": "menimbang bahwa sesuai dengan arrest hoge raad masing masing tanggal 9 februari 1914 nj 1914 halaman 648 w",
+      "line": 291,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 106,
+      "id": "p291"
+    },
+    {
+      "text": "9620 dan tanggal 9 juni 1925 halaman 785 w",
+      "line": 292,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 42,
+      "id": "p292"
+    },
+    {
+      "text": "11437 menegaskan bahwa untuk adanya medeplegen itu disyaratkan bahwa setiap pelaku harus mempunyai maksud yang diperlukan dan pengetahuan yang disyaratkan untuk dapat menyatakan bersalah telah turut melakukan itu harus diselidiki dan terbukti bahwa pengetahuan dan maksud tersebut memang terdapat pada tiap tiap peserta lamintang dan samosir hukum pidana indonesia cetakan pertama halaman 40",
+      "line": 293,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 391,
+      "id": "p293"
+    },
+    {
+      "text": "menimbang bahwa mengenai bewuste samenwerking kerjasama yang disadari dan fisieke samenwerking kerjasama secara fisik adalah tidak perlu telah diperjanjikan sebelum para pelaku melakukan tindak pidana pencurian mereka melainkan cukup jika pada waktu mereka melakukan tindak pidana pencurian tersebut mereka menyadari bahwa mereka telah bekerja sama secara fisik p a f lamintang dan theo lamintang kejahatan terhadap harta benda edisi kedua halaman 47",
+      "line": 294,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 450,
+      "id": "p294"
+    },
+    {
+      "text": "menimbang bahwa akibat perbuatan terdakwa bersama sama dengan teman temannya tersebut saksi dianatul jazila mengalami kerugian sekitar rp 2 700 000 dua juta tujuh ratus ribu rupiah oleh karena itu terdakwa mengambil barang tersebut tanpa adanya izin dari pemiliknya",
+      "line": 295,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 265,
+      "id": "p295"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian pertimbangan diatas maka unsur ini telah pula terpenuhi",
+      "line": 296,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 90,
+      "id": "p296"
+    },
+    {
+      "text": "ad 3 unsur dilakukan oleh dua orang atau lebih secara bersekutu",
+      "line": 297,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 63,
+      "id": "p297"
+    },
+    {
+      "text": "menimbang bahwa pada unsur ini perbuatan tersebut harus dilakukan sedikitnya oleh 3 tiga orang dan diantara mereka terdapat saling pengertian untuk menjalankan niatnya",
+      "line": 298,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 167,
+      "id": "p298"
+    },
+    {
+      "text": "menimbang bahwa dalam unsure ini tidak dipersyaratkan harus harus telah ada persekutuan atau pembicaraan diantara mereka jauh sebelum tindakan tersebut",
+      "line": 299,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 151,
+      "id": "p299"
+    },
+    {
+      "text": "yang penting disini adalah bahwa pada saat tindakan itu dilakukan ada saling pengertian diantara mereka kendati pengertian tersebut tidak harus terperinci lalu terjadi kerjasama dengan satu gerakan berupa isyarat tertentu saja kerjasama itu terjadi tindak pidana di kuhp berikut uraiannya s r sianturi halaman 604",
+      "line": 300,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 313,
+      "id": "p300"
+    },
+    {
+      "text": "menimbang bahwa arrest hoge raad masing masing tertanggal 1 desember 1902 w 7845 dan tanggal 28 agustus 1933 nj 1933 halaman 1649 w",
+      "line": 301,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "p301"
+    },
+    {
+      "text": "12654 menyatakan bahwa untuk membuktikan telah terjadinya pencurian yang dilakukan oleh dua orang atau lebih secara bersama sama sudahlah cukup jika terbukti bahwa tindak pidana tersebut telah mereka lakukan dan bahwa keduanya telah secara langsung turut ambil bagian dalam melakukan tindak pidana yang bersangkutan",
+      "line": 302,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 315,
+      "id": "p302"
+    },
+    {
+      "text": "tidak perlu diketahui tentang peranan masing masing didalam tindak pidana tersebut reserse wetboek halaman 185",
+      "line": 303,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 110,
+      "id": "p303"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi serta dihubungkan pula dengan keterangan yang diberikan oleh terdakwa sendiri di persidangan bahwa yang melakukan pengambilan barang barang saksi korban terdakwa bersama teman temannya",
+      "line": 304,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 235,
+      "id": "p304"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan terdakwa terdakwa bagus setyo nugroho dalam melakukan perbuatannya dilakukan bersama sama dengan dan terdakwa rachmad sandi putra dan perbuatan tersebut dilakukan terdakwa bagus setyo nugroho dan terdakwa rachmad sandi putra dengan cara bahwa pada awalnya sekira hari kamis tanggal 31 mei 2018 terdakwa rachmad sandi putra yang merupakan pacar dari saksi lailatul indri agustin yang merupakan admin di kantor kursus mengemudi private dan terdakwa bagus setyo nugroho yang merupakan mantan karyawan di kantor kursus mengemudi private mengetahui bahwa ditempat kursus mengemudi private ada mobil kantor baru yaitu toyota avansa veloz warna putih nomor polisi n 911 c milik saksi jimmy budiman fitriyanto selaku pemilik tempat kursus mengemudi private bahwa selanjutnya terdakwa bagus setyo nugroho dan terdakwa rachmad sandi putra mempunyai ide untukmengambil mobil tersebut karena terdakwa membutuhkan biaya untuk istri terdakwa melahirkan",
+      "line": 305,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 977,
+      "id": "p305"
+    },
+    {
+      "text": "bahwa kemudian untuk melancarkan niatnya mulai dari membuat kunci duplikat hingga akhirnya pada hari minggu tanggal 03 juni 2018 sekira jam 01 30 wib bertempat di kantor kursus mengemudi private terdakwa bagus setyo nugroho dan terdakwa rachmad sandi putra telah mengambil mobil toyota avansa veloz warna putih nomor polisi n 911 c milik saksi jimmy budiman fitriyanto dengan menggunakan kunci duplikat yang telah dibuat sebelumnya sehingga dengan demikian unsur ini telah pula terpenuhi",
+      "line": 306,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 487,
+      "id": "p306"
+    },
+    {
+      "text": "4 unsur waktu malam dalam sebuah rumah atau diperkarangan tertutup yang ada rumah dilakukan oleh orang yang ada disitu tiada dengan setahunya atau tiada dengan kemauannya yang berhak",
+      "line": 307,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 182,
+      "id": "p307"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan penjelasan unsur ini dalam kuhp yaitu beberapa perbuatan yang antara satu dengan yang lainnya ada kaitannya dapat dianggap sebagai suatu perbuatan yang berkelanjutan yang diteruskan yang apabila menurut pengetahuan dan praktek memenuhi syarat syarat yaitu timbul dari satu niat kehendak atau keputusan dan perbuatan perbuatan itu harus sama atau sama macamnya menimbang bahwa berdasarkan fakta fakta yang terungkap dalam persidangan yaitu keterangan keterangan saksi jimmy budiman fitriyanto saksi lailatul indri agustin saksi zulkifli abdullah sh dan saksi budi triono bahwa bahwa pada hari minggu tanggal 03 juni 2018 sekira jam 01 30 wib bertempat di kantor kursus mengemudi private terdakwa bagus setyo nugroho dan terdakwa rachmad sandi putra telah mengambil 1 unit mobil toyota avansa veloz warna putih nomor polisi n 911 c milik saksi jimmy budiman fitriyanto dengan menggunakan kunci duplikat yang telah dibuat sebelumnya selanjutnya benar terdakwa mengambil 1 unit mobil toyota avansa veloz warna putih nomor polisi n 911 c tersebut adalah milik inventaris kantor kursus mengemudi private yang terletak di jalan pahlawan kelurahan pekuncen kec panggungrejo kota pasuruan dimana 1 unit mobil toyota avansa veloz warna putih nomor polisi n 911 c tersebut diparkir di garasi rumah disebelah kantor kursus mengemudi private yang masih dalam satu halaman dan terdapat pagar yang membatasi dengan jalan umum dan rumah tersebut didiami oleh pemilik rumah",
+      "line": 308,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 1484,
+      "id": "p308"
+    },
+    {
+      "text": "bahwa benar kantor kursus mengemudi private menyewa sebagian dari rumah tersebut dengan demikian dengan demikian unsur ini telah pula terpenuhi",
+      "line": 309,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 143,
+      "id": "p309_1"
+    },
+    {
+      "text": "yang dilakukan untuk dapat masuk ke tempat kejahatan atau untuk 5 unsur dapat mengambil barang yang akan dicuri itu dengan jalan membogkar memecah atau memanjat atau memakai anak kunci palsu perintah palsu atau pakaian pakaian palsu menimbang bahwa berdasarkan keterangan saksi saksi keteragan terdakwa serta barang bukti yag dihubungkan antara yang satu dengan yang lainnya maka dapat diperoleh fakta fakta hukum sebagai berikut",
+      "line": 309,
+      "section": "fakta_hukum",
+      "column_start": 144,
+      "column_end": 573,
+      "id": "p309_2"
+    },
+    {
+      "text": "bahwa benar para terdakwa pernah diperiksa oleh penyidik dan memberikan keterangan di bap benar semua dan ditandatangan dan tanpa paksaan",
+      "line": 310,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 137,
+      "id": "p310"
+    },
+    {
+      "text": "bahwa benar pada awalnya sekira hari kamis tanggal 31 mei 2018 terdakwa yang merupakan pacar dari saksi lailatul indri agustin yang merupakan admin di kantor kursus mengemudi private dan terdakwa bagus setyo nugroho yang merupakan mantan karyawan di kantor kursus mengemudi private mengetahui bahwa ditempat kursus mengemudi private ada mobil kantor baru yaitu toyota avansa veloz warna putih nomor polisi n 911 c milik saksi jimmy budiman fitriyanto selaku pemilik tempat kursus mengemudi private",
+      "line": 311,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 497,
+      "id": "p311"
+    },
+    {
+      "text": "bahwa selanjutnya para terdakwa mempunyai ide untuk mengambil mobil tersebut karena terdakwa bagus setyo nugroho membutuhkan biaya untuk istri bagus setyo nugroho melahirkan",
+      "line": 312,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 173,
+      "id": "p312"
+    },
+    {
+      "text": "bahwa benar selanjutnya untuk melancarkan niat terdakwa dan terdakwa bagus setyo nugroho pada hari jum at tanggal 01 juni 2018 sekira jam 11 00 wib terdakwa meminjam mobil tersebut kepada sdr kemal dpo instruktur yang saat itu bertugas menggunakan mobil kursus dengan alasan mobil tersebut akan dipergunakan untuk mengantar ibu terdakwa",
+      "line": 313,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 336,
+      "id": "p313"
+    },
+    {
+      "text": "bahwa benar instruktur menyerahkan kunci mobil kepada terdakwa selanjutnya terdakwa membawa mobil tersebut dan langsung menuju ke daerah kebonagung untuk menggandakan kunci kontak mobil dan di kebonagung sudah menunggu terdakwa bagus setyo nugroho namun karena tukang kunci sudah tutup maka terdakwa tidak jadi menggandakan kunci mobil",
+      "line": 314,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 335,
+      "id": "p314"
+    },
+    {
+      "text": "bahwa benar para terdakwa mengembalikan mobil tersebut sekira pukul 12 30 wib ke tempat kur usus mengemudi private",
+      "line": 315,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 114,
+      "id": "p315"
+    },
+    {
+      "text": "bahwa benar pada hari jumat tanggal 01 juni 2018 siang hari terdakwa gagal menggandakan kunci mobil kemudian pada malam harinya sekira jam 20 00 wib tanpa sepengetahuan dari saksi lailatul indri agustin terdakwa mengambil kunci kontak mobil dari kantor kursus mengemudi private dengan cara terdakwa masuk melalui pintu belakang yang tidak terkunci dan setelah berhasil mendapatkan kunci kontak mobil toyota avansa veloz warna putih nomor polisi n 911 c selanjutnya terdakwa langsung membawa kunci kontak mobil tersebut ke tukang kunci di kebonagung untuk digandakan dan di kebonagung terdakwa bagus setyo nugroho sudah menunggu",
+      "line": 316,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 627,
+      "id": "p316"
+    },
+    {
+      "text": "bahwa setelah para terdakwa berhasil menggandakan kunci mobil toyota avansa veloz warna putih nomor polisi n 911 c dan dicoba untuk menghidupkan mobil toyota avansa veloz warna putih nomor polisi n 911 c dengan menggunakan kunci duplikat tersebut namun ternyata mobil tidak bisa hidup",
+      "line": 317,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 284,
+      "id": "p317"
+    },
+    {
+      "text": "bahwa benar para terdakwa gagal menghidupkan mobil toyota avansa veloz warna putih nomor polisi n 911 c kemudian terdakwa dan terdakwa bagus setyo nugroho memikirkan tempat menggandakan kunci yang bisa digunakan untuk menghidupkan mobil dengan searching di google",
+      "line": 318,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 263,
+      "id": "p318"
+    },
+    {
+      "text": "bahwa benar pada hari sabtu tanggal 02 juni 2018 sekira jam 20 00 wib terdakwa dan terdakwa bagus setyo nugroho berangkat menuju surabaya untuk mencari tukang kunci",
+      "line": 319,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 164,
+      "id": "p319"
+    },
+    {
+      "text": "bahwa benar setelah menemukan tukang kunci kemudian terdakwa dan terdakwa bagus setyo nugroho mengajak tukang kunci tersebut ke pasuruan untuk menuju tempat mobil berada yaitu di kantor les kursus mengemudi private karena untuk membuat kunci duplikat mobil harus ada mobilnya untuk mengatur ulang system pengunciannya",
+      "line": 320,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 317,
+      "id": "p320"
+    },
+    {
+      "text": "bahwa benar setelah berhasil membuat kunci duplikat kemudian terdakwa dan terdakwa bagus setyo nugroho meninggalkan kantor kursus mengemudi private",
+      "line": 321,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 147,
+      "id": "p321"
+    },
+    {
+      "text": "bahwa benar pada hari minggu tanggal 03 juni 2018 sekira jam 01 30 wib terdakwa rachmad sandi putra dan terdakwa bagus setyo nugroho datang lagi ke kantor private untuk mengambil mobil toyota avansa veloz warna putih nomor polisi n 911 c dengan menggunakan kunci duplikat yang telah dibuat sebelumnya",
+      "line": 322,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 300,
+      "id": "p322"
+    },
+    {
+      "text": "bahwa benar setelah berhasil mengambil mobil toyota avansa veloz warna putih nomor polisi n 911 c kemudian mobil tersebut dibawa oleh terdakwa bagus setyo nugroho sedangkan terdakwa mengikuti dengan menggunakan sepeda motor dari belakang menuju daerah tol tembokrejo kota pasuruan",
+      "line": 323,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 280,
+      "id": "p323"
+    },
+    {
+      "text": "bahwa benar sesampainya di tembokrejo terdakwa dan terdakwa bagus setyo nugroho berhenti untuk melepas tempelan stiker yang bertuliskan private yang terpasang di body dan kaca mobil",
+      "line": 324,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 181,
+      "id": "p324"
+    },
+    {
+      "text": "bahwa benar terdakwa bagus setyo nugroho yang membawa mobil tersebut",
+      "line": 325,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p325"
+    },
+    {
+      "text": "bahwa benar sekira jam 03 00 wib para terdakwa berpura pura memberitahu sdr indri melalui wa yang memberitahukan bahwa mobil kantor tidak ada hilang",
+      "line": 326,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 148,
+      "id": "p326"
+    },
+    {
+      "text": "bahwa benar sekira jam 5 30 wib terdakwa rachmad sandi putra bin amirul mukminin menjemput saksi lailatul indri agustin untuk ke kantor private saat sampai di kantor private saksi lailatul indri agustin melihat mobil sudah tidak ada di kantor namun kunci kontak mobil masih ada di kantor",
+      "line": 327,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 287,
+      "id": "p327"
+    },
+    {
+      "text": "bahwa benar kemudian para terdakwa berpura pura mencari dengan menghubungi teman teman terdakwa",
+      "line": 328,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "p328"
+    },
+    {
+      "text": "bahwa benar sekira jam 07 00 wib terdakwa rachmad sandi putra bin amirul mukminin memberitahu saksi lailatul indri agustin bahwa mobilnya sudah ditemukan dan tidak lama kemudian terdakwa bagus setyo nugroho datang dengan membawa mobil toyota avansa veloz warna putih nomor polisi n 911 c namun dengan kondisi stiker sudah tidak ada",
+      "line": 329,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 331,
+      "id": "p329"
+    },
+    {
+      "text": "bahwa benar terdakwa menghubungi saksi jimmy budiman fitriyanto selaku pemilik mobil dan pemilik tempat kursus mengemudi private dan terdakwa mengarang cerita bahwa mobil tersebut diperoleh dengan cara menebus karena mobil tersebut sudah digadaikan seharga rp 20 000 000 kepda seseorang yang berada di paserpan kabupaten pasuruan",
+      "line": 330,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 329,
+      "id": "p330"
+    },
+    {
+      "text": "bahwa benar saat saksi jimmy budiman fitriyanto selaku pemilik mobil datang di kantor private mobil tersebut sudah ada di kantor private dan ada dua kunci kontak yang asli dan yang duplikat",
+      "line": 331,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 189,
+      "id": "p331"
+    },
+    {
+      "text": "bahwa benar setelah dilakukan interogasi terhadap terdakwa oleh petugas kepolisian terdakwa mengakui bahwa mendapatkan mobil tersebut dari terdakwa bagus setyo nugroho",
+      "line": 332,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 167,
+      "id": "p332"
+    },
+    {
+      "text": "bahwa benar selanjutnya petugas kepolisian melakukan pencarian terhadap terdakwa bagus setyo nugroho dan berhasil ditangkap di jl sukun kelurahan purutrejo kecamatan purworejo kota pasuruan",
+      "line": 333,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 189,
+      "id": "p333"
+    },
+    {
+      "text": "bahwa benar dari hasil interogasi terhadap terhadap terdakwa bagus setyo nugroho diperoleh keterangan bahwa para terdakwa yang mengambil mobil toyota avansa veloz warna putih nomor polisi n 911 c milik kantor les mengemudi private tanpa ijin dari pemiliknya atau orang yang berhak",
+      "line": 334,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 280,
+      "id": "p334"
+    },
+    {
+      "text": "dengan demikian dengan demikian unsur ini telah pula terpenuhi",
+      "line": 335,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 62,
+      "id": "p335"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum tersebut selanjutnya majelis hakim akan mempertimbangkan apakah perbuatan terdakwa telah memenuhi rumusan tindak pidana yang didakwakan kepadanya oleh penuntut umum",
+      "line": 245,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 203,
+      "id": "c245"
+    },
+    {
+      "text": "menimbang bahwa terdakwa di ajukan kepersidangan oleh penuntut umum dengan susunan dakwaan tunggal yaitu dakwaan pertama melanggar pasal 363 ayat 1 ke 3 4 5 kuhp",
+      "line": 246,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 161,
+      "id": "c246"
+    },
+    {
+      "text": "menimbang bahwa terdakwa dihadapkan ke persidangan oleh penuntut umum dengan dakwaan tunggal yaitu melanggar pasal 363 ayat 1 ke 3 4 5 kuhp yang memiliki unsur unsur sebagai berikut",
+      "line": 247,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 181,
+      "id": "c247"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 248,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c248"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang seluruhnya atau sebagian termasuk kepunyaan orang lain dengan maksud akan memiliki barang itu dengan melawan hak",
+      "line": 249,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 144,
+      "id": "c249"
+    },
+    {
+      "text": "3 dilakukan oleh dua orang atau lebih secara bersekutu",
+      "line": 250,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "c250"
+    },
+    {
+      "text": "4 unsur waktu malam dalam sebuah rumah atau diperkarangan tertutup yang ada rumah dilakukan oleh orang yang ada disitu tiada dengan setahunya atau tiada dengan kemauannya yang berhak",
+      "line": 251,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 182,
+      "id": "c251"
+    },
+    {
+      "text": "5 unsur yang dilakukan untuk dapat masuk ke tempat kejahatan atau untuk dapat mengambil barang yang akan dicuri itu dengan jalan membogkar memecah atau memanjat atau memakai anak kunci palsu perintah palsu atau pakaian pakaian palsu",
+      "line": 252,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 232,
+      "id": "c252"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya akan dipertimbangkan mengenai unsur unsur tersebut diatas sebagai berikut",
+      "line": 254,
+      "section": "fakta_hukum",
+      "column_start": 0,
+      "column_end": 101,
+      "id": "c254"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke 3 4 5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 246,
+        "start_column": 0,
+        "end_line": 335,
+        "end_column": 62
+      },
+      "passage_ids": [
+        "p253",
+        "p255",
+        "p256",
+        "p257",
+        "p258",
+        "p259",
+        "p260",
+        "p261",
+        "p262",
+        "p263",
+        "p264",
+        "p265",
+        "p266",
+        "p267",
+        "p268",
+        "p269",
+        "p270",
+        "p271",
+        "p272",
+        "p273",
+        "p274",
+        "p275",
+        "p276",
+        "p277",
+        "p278",
+        "p279",
+        "p280",
+        "p281",
+        "p282",
+        "p283",
+        "p284",
+        "p285",
+        "p286",
+        "p287",
+        "p288",
+        "p289",
+        "p290",
+        "p291",
+        "p292",
+        "p293",
+        "p294",
+        "p295",
+        "p296",
+        "p297",
+        "p298",
+        "p299",
+        "p300",
+        "p301",
+        "p302",
+        "p303",
+        "p304",
+        "p305",
+        "p306",
+        "p307",
+        "p308",
+        "p309_1",
+        "p309_2",
+        "p310",
+        "p311",
+        "p312",
+        "p313",
+        "p314",
+        "p315",
+        "p316",
+        "p317",
+        "p318",
+        "p319",
+        "p320",
+        "p321",
+        "p322",
+        "p323",
+        "p324",
+        "p325",
+        "p326",
+        "p327",
+        "p328",
+        "p329",
+        "p330",
+        "p331",
+        "p332",
+        "p333",
+        "p334",
+        "p335"
+      ],
+      "context_ids": [
+        "c246",
+        "c247",
+        "c248",
+        "c249",
+        "c250",
+        "c251",
+        "c252",
+        "c254"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 255,
+            "start_column": 0,
+            "end_line": 261,
+            "end_column": 109
+          },
+          "passage_ids": [
+            "p255",
+            "p256",
+            "p257",
+            "p258",
+            "p259",
+            "p260",
+            "p261"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian termasuk kepunyaan orang lain dengan maksud akan memiliki barang itu dengan melawan hak",
+          "source_span": {
+            "start_line": 262,
+            "start_column": 0,
+            "end_line": 296,
+            "end_column": 90
+          },
+          "passage_ids": [
+            "p262",
+            "p263",
+            "p264",
+            "p265",
+            "p266",
+            "p267",
+            "p268",
+            "p269",
+            "p270",
+            "p271",
+            "p272",
+            "p273",
+            "p274",
+            "p275",
+            "p276",
+            "p277",
+            "p278",
+            "p279",
+            "p280",
+            "p281",
+            "p282",
+            "p283",
+            "p284",
+            "p285",
+            "p286",
+            "p287",
+            "p288",
+            "p289",
+            "p290",
+            "p291",
+            "p292",
+            "p293",
+            "p294",
+            "p295",
+            "p296"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur dilakukan oleh dua orang atau lebih secara bersekutu",
+          "source_span": {
+            "start_line": 297,
+            "start_column": 0,
+            "end_line": 306,
+            "end_column": 487
+          },
+          "passage_ids": [
+            "p297",
+            "p298",
+            "p299",
+            "p300",
+            "p301",
+            "p302",
+            "p303",
+            "p304",
+            "p305",
+            "p306"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Unsur waktu malam dalam sebuah rumah atau diperkarangan tertutup yang ada rumah dilakukan oleh orang yang ada disitu tiada dengan setahunya atau tiada dengan kemauannya yang berhak",
+          "source_span": {
+            "start_line": 307,
+            "start_column": 0,
+            "end_line": 309,
+            "end_column": 144
+          },
+          "passage_ids": [
+            "p307",
+            "p308",
+            "p309_1"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "Unsur yang dilakukan untuk dapat masuk ke tempat kejahatan atau untuk dapat mengambil barang yang akan dicuri itu dengan jalan membogkar memecah atau memanjat atau memakai anak kunci palsu perintah palsu atau pakaian pakaian palsu",
+          "source_span": {
+            "start_line": 309,
+            "start_column": 144,
+            "end_line": 335,
+            "end_column": 62
+          },
+          "passage_ids": [
+            "p309_2",
+            "p310",
+            "p311",
+            "p312",
+            "p313",
+            "p314",
+            "p315",
+            "p316",
+            "p317",
+            "p318",
+            "p319",
+            "p320",
+            "p321",
+            "p322",
+            "p323",
+            "p324",
+            "p325",
+            "p326",
+            "p327",
+            "p328",
+            "p329",
+            "p330",
+            "p331",
+            "p332",
+            "p333",
+            "p334",
+            "p335"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 245,
+    "end_line": 335,
+    "source_span": {
+      "start_line": 245,
+      "start_column": 0,
+      "end_line": 335,
+      "end_column": 62
+    },
+    "notes": [
+      "XML line 309 concatenates the Ad 4 conclusion with the Ad 5 heading and reasoning; the split is at column 144, before the source phrase yang dilakukan.",
+      "Ad 1 line 257 names a person other than either defendant; preserved as source text.",
+      "Ad 2 lines 295-296 refer to a different witness and a Rp 2,700,000 loss; preserved as source text."
+    ]
+  }
+}

@@ -1,0 +1,440 @@
+{
+  "packet_id": "b6cb4d868a82cdebbe1bbc39a60fa187",
+  "case_id": "b6cb4d868a82cdebbe1bbc39a60fa187",
+  "case_label": "b6cb4d868a82cdebbe1bbc39a60fa187.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/b6cb4d868a82cdebbe1bbc39a60fa187.xml",
+    "sha256": "18635b62b9ca1ab26ecb4192127d94f09b898429df81ba012f9678d4ed130ddb",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 117,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p117"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah subjek hukum yang pendukung hak dan kewajiban yang patut diduga atau disangka atau didakwa melakukan tindak pidana",
+      "line": 118,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 171,
+      "id": "p118"
+    },
+    {
+      "text": "menimbang bahwa terdakwa budi prasongko alias grandong bin sadimin alm orang yang didakwa melakukan tindak pidana dalam perkara ini sebagaimana tersebut dalam dakwaan penuntut umum adalahyang identitasnya tercantum dalam surat dakwaan pada saat persidangan telah disesuaikan dan dicocokkan dengan terdakwa",
+      "line": 119,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 305,
+      "id": "p119"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur barang siapa telah terpenuhi menurut hukum",
+      "line": 120,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 85,
+      "id": "p120"
+    },
+    {
+      "text": "ad 2 unsurmengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 121,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 135,
+      "id": "p121"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah memindahkan penguasaan nyata atas suatu barang ke dalam penguasaan nyata sendiri dari penguasaan nyata orang lain dan perbuatan mengambil itu telah selesai jika benda yang diambilnya sudah berada dalam penguasaanya walaupun benar bahwa pelaku tersebut kemudian telah melepaskannya kembali karena perbuatannya itu diketahui oleh orang lain arrest hoge raad tgl 12 november 1894 dan 04 maret 1935",
+      "line": 122,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 448,
+      "id": "p122"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi ichsan purwanto saksi aris wahyudi alias aris bin mariman saksi ririn eka pratiwi saksi sarjuni dan saksi taufiq nur hidayah alias taufiq serta keterangan terdakwa diketahui jika pada hari rabu tanggal 17 agustus 2016 sekitar pukul 17 15 wib terdakwa diajak oleh irfan untuk menumpang truk pasir pergi dari boyolali menuju ke arah yogyakarta dan selama perjalanan di dalam bak truk pasir tersebut terdakwa dan irfan berencana untuk mencari barang sasaran untuk diambil tanpa ijin pemiliknya dan hasilnya dinikmati bersama dengan pembagian tugas masing masing yaitu irfan yang bertugas mengambil barangnya dan terdakwa bertugas mengawasi situasi apabila ada orang yang mendekati irfan agar terdakwa memberitahukan irfan atau membantu irfan apabila tertangkap tangan oleh warga sekitar",
+      "line": 123,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 828,
+      "id": "p123"
+    },
+    {
+      "text": "menimbang bahwa sesampainya di depan pabrik gula gondang win ang doen pada hari kamis tanggal 18 agustus 2016 sekitar pukul 01 30 wib terdakwa dan irfan turun dari truk kemudian irfan berjalan menuju dukuh karang duren untuk mencari barang sasaran seperti yang sudah direncanakan sebelumnya sementara terdakwa menunggu di depan warung sambil berjaga jaga dan mengawasi keadaan sekitar dengan cara terdakwa memberikan isyarat kepada irfan dengan bertepuk tangan",
+      "line": 124,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 460,
+      "id": "p124"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya terdakwa melihat irfan berjalan sambil menuntun sebuah sepeda motor honda blade tahun 2014 warna oranye hitam dan setelah tiba di jalan raya irfan menyalakan mesin sepeda motor tersebut dan setelah berpesan kepada terdakwa untuk bertemu di perbatasan sragen karanganyar kemudian irfan membawa pergi sepeda motor tersebut",
+      "line": 125,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 348,
+      "id": "p125"
+    },
+    {
+      "text": "menimbang bahwa sebelum kejadian itu yaitu sekitar pukul 21 00 wib saksi ichsan purwanto masih melihat kalau sepeda motor masih terparkir di belakang rumah dan sekitar pukul 02 15 wib saksi ichsan purwanto dibangunkan istri untuk memasukkan motor tetapi ketika saksi ichsan purwanto melihat ke belakang rumah ternyata sepeda motor milik saksi ichsan purwanto sudah tidak ada selanjutnya saksi ichsan purwanto melaporkan kejadian tersebut",
+      "line": 126,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 437,
+      "id": "p126"
+    },
+    {
+      "text": "bahwa sekitar bulan april 2017 saksi ichsan purwanto dihubungi oleh petugas polsek jogonalan untuk memeriksa apakah sepeda motor honda blade tahun 2014 yang ditemukan di sragen adalah miliknya kemudian saksi ichsan purwanto melihat sepeda motor yang dimaksud dan sekalipun telah ada beberapa perubahan yaitu tedeng depan samping kanan kiri dan body samping kanan dan kiri masih utuh namun sudah di cat warna hitam sehingga tulisan blade sudah tidak ada tertutup cat yang masih kelihatan tulisan 125 pada body belakang samping kanan dan kiri karena cat yang semula pada bagian tedeng body dan velg adalah warna oranye walaupun sudah tertutup cat warna hitam namun warna oranye masih sedikit kelihatan dan plat nomor ad 3680 awe yang terpasang adalah palsu saksi ichsan purwanto masih mengenali kalau itu adalah sepeda motor miliknya",
+      "line": 127,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 831,
+      "id": "p127"
+    },
+    {
+      "text": "menimbang bahwa selain itu telah dilakukan pengecekkan pada nomor rangka maupun nomor mesin terhadap sepeda motor tersebut dan ternyata sama dengan nomor rangka dan nomor mesin sepeda motor milik saksi ichsan purwanto yang hilang tersebut yaitu noka _unk_ nosin _unk_",
+      "line": 128,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 267,
+      "id": "p128"
+    },
+    {
+      "text": "menimbang bahwa sepeda motor honda blade tahun 2014 milik saksi ichsan purwanto telah dijual oleh terdakwa dan irfan kepada saksi aris wahyudi alias aris bin mariman dengan harga sejumlah rph 100 000 00 satu juta seratus ribu rupiah dan dari uang hasil penjualan tersebut terdakwa mendapat bagian sejumlah rp 500 000 00 lima ratus ribu rupiah dimana uang tersebut telah habis dipergunakan oleh terdakwa",
+      "line": 129,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 402,
+      "id": "p129"
+    },
+    {
+      "text": "menimbang bahwa diakui oleh terdakwa ketika mengambil sepeda motor honda blade warna oranye hitam tahun 2014 tanpa seijin dan sepengetahuan pemiliknyayaitu saksi ichsan purwanto dan akibat perbuatan terdakwa tersebut saksi ichsan purwanto mengalami kerugian sejumlah rp 16 000 000 00 enam belas juta rupiah",
+      "line": 130,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 306,
+      "id": "p130"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian tersebut diatas dapat disimpulkan jika perbuatan terdakwa telah memenuhi unsur dari pasal ini sehingga patut menurut hukum jika unsur ini telahterpenuhi dan terbukti",
+      "line": 131,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 200,
+      "id": "p131"
+    },
+    {
+      "text": "ad 3 unsur d waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada di situ tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 132,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 185,
+      "id": "p132"
+    },
+    {
+      "text": "menimbang bahwa unsur ini merupakan unsur alternatif maka akan dipertimbangkan terlebih dahulu fakta fakta yang dipersidangan sehingga berdasarkan fakta fakta tersebut akan diketahui unsur mana yang terpenuhi dan dengan dipenuhinya salah satu unsur maka seluruh unsur ini telahpula terpenuhi dan terbukti",
+      "line": 133,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 304,
+      "id": "p133"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan malam hari adalah apa yang dijelaskan dalam pasal 98 kuhp yaitu waktu diantara matahari terbenam hingga matahari terbit",
+      "line": 134,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 156,
+      "id": "p134"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan rumah dalam pasal ini adalah rumah yang ada penghuninya dan bukan rumah kosong s r sianturi tindak pidana di kuhp berikut uraiannya halaman 604 menimbang bahwa berdasarkan keterangan saksi ichsan purwanto saksi ririn eka pratiwi saksi sarjuni dan saksi taufiq nur hidayati alias taufiq serta keterangan terdakwa diketahui jika pada hari kamis tanggal 18 agustus 2016 sekitar pukul 01 30 wib bertempat di rumah saksi ichsan purwanto yaitu di dukuh karang duren rt 001 rw 011 desa plawikan kecamatan jogonalan kabupaten klaten saksi ichsan purwanto telah kehilangan sebuah sepeda motor honda blade warna oranye hitam tahun 2014",
+      "line": 135,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 662,
+      "id": "p135"
+    },
+    {
+      "text": "menimbang bahwa sebelumnya yaitu pada pukul 21 00 wib saksi ichsan purwanto masih sempat melihat jika sepeda motornya tersebut masih terparkir di halaman belakang rumahnya demikian juga sekitar pukul 24 00 wib sepulang saksi ichsan purwanto dari ronda masih melihat sepeda motor tersebut tetapi sekitar pukul 02 15 wib ketika hendak memasukkan sepeda motornya tersebut ke dalam rumah ternyata sudah tidak ada",
+      "line": 136,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 408,
+      "id": "p136"
+    },
+    {
+      "text": "menimbang bahwa sekitar pukul 01 30 wib saksi taufiq nur hidayah alias taufiq melihat seseorang lewat depan rumahnya sambil menuntun sepeda motor yang ciri cirinya mirip dengan sepeda motor milik saksi ichsan purwanto tetapi saat itu saksi taufiq nur hidayah alias taufiq tidak curiga",
+      "line": 137,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 284,
+      "id": "p137"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum tersebut diatas diketahui jika sepeda motor milik saksi ichsan purwanto telah diambil oleh irfan dan terdakwa diantara pukul 24 00 wib sampai dengan pukul 02 15 wib atau sekitar pukul 01 30 wib sebagaimana yang diterangkan oleh saksi taufiq nur hidayah alias taufiq",
+      "line": 138,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 311,
+      "id": "p138"
+    },
+    {
+      "text": "menimbang bahwa waktu antara pukul 24 00 wib sampai dengan pukul 02 15 wib sudah masuk dalam kategori malam hari dalam pasal 98 kuhp yaitu antara matahari terbenam hingga matahari terbit sehingga unsur malam hari telah terpenuhi sedangkan rumah milik saksi ichsan purwanto adalah sebuah rumah dimana sehari harinya ditinggali oleh saksi ichsan purwanto dan istrinya sehingga unsur rumah sebagaimana dimaksud dalam pasal ini telah terpenuhi",
+      "line": 139,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 439,
+      "id": "p139"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian pertimbangan pertimbangan tersebut diatas maka dapat disimpulkan jika dengan terpenuhinya unsur ini maka seluruh unsur dalam pasal ini telah terpenuhi dan terbukti menurut hukum",
+      "line": 140,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 212,
+      "id": "p140"
+    },
+    {
+      "text": "ad 4 unsuryang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 141,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 67,
+      "id": "p141"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi aris wahyudi alias aris bin mariman serta keterangan terdakwa diketahui jika terdakwa dalam melakukan perbuatannya tidak seorang diri melainkan dibantu oleh seseorang yang bernama irfan yang terdakwa kenal sekitar tahun 2015",
+      "line": 142,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 269,
+      "id": "p142"
+    },
+    {
+      "text": "menimbang bahwa perbuatan tersebut dilakukan dengan adanya pembagian tugas antara terdakwa dan irfan yaitu bertugas mengambil barangnya dan terdakwa bertugas mengawasi situasi apabila ada orang yang mendekati irfan agar terdakwa memberitahukan irfan atau membantu irfan apabila tertangkap tangan oleh warga sekitar selanjutnya setelah sepeda motor milik saksi ichsan purwanto tersebut berhasil diambil keduanya yaitu terdakwa dan irfan bersama sama menjualkan kepada saksi aris wahyudi alias aris bin mariman dan uang hasil penjualan dibagi dua dimana terdakwa mendapatkan bagian sejumlag rp 500 000 00 lima ratus ribu rupiah",
+      "line": 143,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 625,
+      "id": "p143"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian fakta fakta hukum tersbeut diatas maka dapat disimpulkan jika unsur ini telah terpenuhi dan terbukti menurut hukum",
+      "line": 144,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 149,
+      "id": "p144"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 110,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c110"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal maka majelis hakim akan mempertimbangkan pasal 363 1 ke 3 dan ke 4 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 111,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 195,
+      "id": "c111"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 112,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c112"
+    },
+    {
+      "text": "2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 113,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 133,
+      "id": "c113"
+    },
+    {
+      "text": "3 unsur d waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada di situ tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 114,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 182,
+      "id": "c114"
+    },
+    {
+      "text": "4 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 115,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "c115"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 116,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c116"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke-3 dan ke-4 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 111,
+        "start_column": 0,
+        "end_line": 144,
+        "end_column": 149
+      },
+      "passage_ids": [
+        "p117",
+        "p118",
+        "p119",
+        "p120",
+        "p121",
+        "p122",
+        "p123",
+        "p124",
+        "p125",
+        "p126",
+        "p127",
+        "p128",
+        "p129",
+        "p130",
+        "p131",
+        "p132",
+        "p133",
+        "p134",
+        "p135",
+        "p136",
+        "p137",
+        "p138",
+        "p139",
+        "p140",
+        "p141",
+        "p142",
+        "p143",
+        "p144"
+      ],
+      "context_ids": [
+        "c111",
+        "c112",
+        "c113",
+        "c114",
+        "c115",
+        "c116"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1: barang siapa",
+          "source_span": {
+            "start_line": 117,
+            "start_column": 0,
+            "end_line": 120,
+            "end_column": 85
+          },
+          "passage_ids": [
+            "p117",
+            "p118",
+            "p119",
+            "p120"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2: unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 121,
+            "start_column": 0,
+            "end_line": 131,
+            "end_column": 200
+          },
+          "passage_ids": [
+            "p121",
+            "p122",
+            "p123",
+            "p124",
+            "p125",
+            "p126",
+            "p127",
+            "p128",
+            "p129",
+            "p130",
+            "p131"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3: unsur di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada di situ tidak diketahui atau tidak dikehendaki oleh yang berhak",
+          "source_span": {
+            "start_line": 132,
+            "start_column": 0,
+            "end_line": 140,
+            "end_column": 212
+          },
+          "passage_ids": [
+            "p132",
+            "p133",
+            "p134",
+            "p135",
+            "p136",
+            "p137",
+            "p138",
+            "p139",
+            "p140"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4: unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 141,
+            "start_column": 0,
+            "end_line": 144,
+            "end_column": 149
+          },
+          "passage_ids": [
+            "p141",
+            "p142",
+            "p143",
+            "p144"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 110,
+    "end_line": 144,
+    "source_span": {
+      "start_line": 110,
+      "start_column": 0,
+      "end_line": 144,
+      "end_column": 149
+    },
+    "notes": [
+      "The source merges words in the Ad 2 and Ad 4 headings and contains spelling inconsistencies in Ad 4; the selected text is preserved unchanged."
+    ]
+  }
+}

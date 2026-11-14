@@ -1,0 +1,742 @@
+{
+  "packet_id": "3e6d7613c8f29b2cf099586e58f607b0",
+  "case_id": "3e6d7613c8f29b2cf099586e58f607b0",
+  "case_label": "3e6d7613c8f29b2cf099586e58f607b0.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/3e6d7613c8f29b2cf099586e58f607b0.xml",
+    "sha256": "e004389bb6560b3e16ca7b6a1864b18f21198187635e6dc81e34404e850e77d2",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 198,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p198"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud unsur barangsiapa dalam perkara ini adalah subyek hukum sebagai pendukung hak dan kewajiban yang mampu mempertanggungjawabkan perbuatannya secara hukum",
+      "line": 199,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 181,
+      "id": "p199"
+    },
+    {
+      "text": "menimbang bahwa dipersidangan telah dihadapkan orang yang bernama abdul wakhid bin alm muhammad mudhofir sebagai subyek pendukung hak dan kewajiban yang mampu mempertanggungjawabkan perbuatannya secara hukum hal ini terlihat dari fakta fakta",
+      "line": 200,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 241,
+      "id": "p200"
+    },
+    {
+      "text": "terdakwa sudah dewasa sehat jasmani dan rohani",
+      "line": 201,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 46,
+      "id": "p201"
+    },
+    {
+      "text": "terdakwa di persidangan telah dapat memberikan keterangan dengan lancar dan jelas tentang apa yang diperbuatnya dengan tanpa ada tekanan fisik atau psikis",
+      "line": 202,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 154,
+      "id": "p202"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian yang dimaksud barangsiapa dalam perkara ini adalah abdul wakhid bin alm muhammad mudhofir dengan identitas sebagaimana tercantum dalam dakwaan penuntut umum yang mana identitas tersebut dibenarkan oleh para saksi dan terdakwa sendiri dengan demikian majelis hakim berpendapat tidak ada kesalahan mengenai orang yang dimaksud dalam dakwaan ini yaitu terdakwa yang telah diajukan kepersidangan sehingga unsur barangsiapa menurut majelis hakim telah terpenuhi",
+      "line": 203,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 488,
+      "id": "p203"
+    },
+    {
+      "text": "ad 2 unsur mengambil suatu barang yang seluruhnya atau sebagian milik orang lain dengan maksud akan dimiliki dengan melawan hukum",
+      "line": 204,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 129,
+      "id": "p204"
+    },
+    {
+      "text": "menimbang bahwa unsur pokok dari perbuatan mengambil adalah harus ada perbuatan aktif ditujukan pada benda dan berpindahnya kekuasaan benda itu ke dalam kekuasaannya berdasarkan hal tersebut maka mengambil dapat dirumuskan sebagai melakukan perbuatan terhadap suatu benda dengan membawa suatu benda tersebut kedalam kekuasaannya secara nyata dan mutlak",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 352,
+      "id": "p205"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan seluruhnya atau sebagian milik orang lain adalah barang benda tersebut yang seluruhnya atau sebagian milik orang lain atau dengan kata lain bukan milik terdakwa",
+      "line": 206,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 197,
+      "id": "p206"
+    },
+    {
+      "text": "menimbang bahwa unsur melawan hukum berarti tiap perbuatan mengambil milik orang lain dengan maksud memiliki dilakukan dengan cara yang bertentangan dengan hukum dan didasarkan pada niat jahat",
+      "line": 207,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 192,
+      "id": "p207"
+    },
+    {
+      "text": "bertentangan dengan hukum maksudnya bertentangan dengan undang undang dan hak subyektif orang lain dan sifat melawan hukum perbuatan dalam pasal 362 kuhp tidak dilihat dari perbuatan lahiriah yang telah dilakukan tetapi dilihat dari niat orang yang mengambil barang tersebut",
+      "line": 208,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 274,
+      "id": "p208"
+    },
+    {
+      "text": "menimbang bahwa fungsi dan tujuan hukum acara adalah untuk menemukan kebenaran materiil materieele waarheid akan tetapi dalam prakteknya mencari kebenaran materiil tidaklah mudah hal ini karena masing masing pihak memiliki kepentingan yang terkadang saling bertentangan",
+      "line": 209,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 269,
+      "id": "p209"
+    },
+    {
+      "text": "menurut wiryono prodjodikoro kebenaran biasa san y hanya mengenai keadaan keadaan tertentu yang sudah lampau makin lama waktu lampau itu makin sulit bagi hakim untuk menyatakan atas keadaan keadaan itu karena roda pengalaman di dunia tidak mungkin d i p u t a r b a l i k k a n lagi kepastian seratus persen tentang apa yang diyakini oleh hakim tentang keadaan yang sesuai dengan keyakinannya tidak mungkin dicapai lilik mulyadi 2008 bunga rampai hukum pidana perspektif teoritis dan praktik alumni bandung hal",
+      "line": 210,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 510,
+      "id": "p210"
+    },
+    {
+      "text": "116",
+      "line": 211,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 3,
+      "id": "p211"
+    },
+    {
+      "text": "menimbang bahwa menghadapi keadaan tersebut hakim berperan dan berwenang menentukan kebenaran materiil atau kebenaran sejati untuk menemukan kebenaran materiil tersebut hakim terikat dan harus berpedoman kepada sistem pembuktian yang telah diatur dalam undang undang yaitu sebagaimana diatur dalam pasal 183 kuhap yang menyebutkan hakim tidakboleh menjatuhkan pidana kepada seorang kecuali apabila dengan sekurang kurangnya dua alat bukti yang sah ia memperoleh keyakinan bahwa suatu tindak pidana benar benar terjadi dan bahwa terdakwalah yang bersalah melakukannya",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 566,
+      "id": "p212"
+    },
+    {
+      "text": "menimbang bahwa menurut pasal 184 kuhap salah satu alat bukti yang sah adalah keterangan saksi dan menurut pasal 185 kuhap menyebutkan keterangan saksi sebagai alat bukti ialah apa yang saksi nyatakan di sidang pengadilan dan keterangan seorang saksi saja tidak cukup untuk membuktikan bahwa terdakwa bersalah terhadap perbuatan yang didakwakan kepadanya",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 354,
+      "id": "p213"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum dipersidangan berdasarkan keterangan para saksi diketahui pada hari rabu tanggal 22 november 2017 sekira pukul 11 00 wib bertempat di jalan pematang sawah di waduk dusun lopang desa lopang yang berawal dari terdakwa sedang mengendarai sepeda motor yamaha nopol w 4096 kd miliknya melihat banyak sepeda motor terparkir di tepi jalan waduk kemudian berhenti dan turun dari motor lalu mendekati salah satu sepeda motor yang paling bagus yaitu sepeda motor honda vario warna hitam nopol s 5613 mx milik saksi tali yang diparkir di jalanan pematang sawah dan ditutup dengan tikar di atasnya",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 625,
+      "id": "p214"
+    },
+    {
+      "text": "menimbang bahwa saksi tali melihat dari jarak 15 meter terdakwa membuka salah satu kaitan tali tikar penutup pada motor saksi tali lalu terdakwa berusaha merusak kunci kontak dengan kunci t di motor dan karena saksi tali takut motornya hilang saksi tali lalu berlari menghampiri terdakwa sambil berteriak maling maling sehingga orang orang lain yang sedang berada di sawah ikut datang",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 384,
+      "id": "p215"
+    },
+    {
+      "text": "menimbang bahwa kemudian saksi tali mengecek kondisi sepeda motor ternyata kunci kontaknya sudah rusak",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 102,
+      "id": "p216"
+    },
+    {
+      "text": "menimbang bahwa saksi sri utami menerangkan melihat terdakwa membuang sesuatu di sawah saat diteriaki maling oleh penduduk orang orang di sawah lalu melakukan pencarian dan setelah warga bergotong royong melakukan pencarian salah satu warga yaitu satar berhasil menemukan kunci t yang dibuang oleh terdakwa tersebut",
+      "line": 217,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 315,
+      "id": "p217"
+    },
+    {
+      "text": "menimbang saksi ahmad menerangkan saat sedang berada di sawah miliknya yang tidak jauh dari jalan pematang sawah tempat para warga dan saksi tali memarkir motornya saksi ahmad sempat melihat terdakwa yang bukan warga setempat mondar mandir di sekitar motor saksi tali namun saatitu saksi ahmad mengira terdakwa adalah petugas pengairan yang sedang mengerjakan proyek irigasi karena kebetulan pada saat itu sedang ada proyek irigasi",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 431,
+      "id": "p218"
+    },
+    {
+      "text": "menimbang bahwa terdakwa tidak mengakui perbuatannya tersebut dan berada di tkp karena salah jalan lalu mendengar suara burung berniat akan menangkap burung saat nanti kembali serta terdakwa tidak pernah membuka kaitan tali tikar penutup pada motor saksi tali maupun merusak kunci kontak motor saksi tali semua keterangan yang diberikan oleh terdakwa dalam bap dan ditandatangani oleh terdakwa semuanya tidak benar terdakwa memberikan keterangan tersebut di polres setelah disiksa dalam perjalanan dari polsek kembangbahu ke polres lamongan",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 540,
+      "id": "p219"
+    },
+    {
+      "text": "menimbang bahwa selain saksi korban saksi tali dan saksi sri utami dan saksi ahmad yang berada di tempat kejadian ketika peristiwa berlangsung maka telah pula diajukan saksi edo rosaidi dan saksi ricky faisol sebagai anggota reskrim polres lamongan yang mendapat permintaan dari polsek kembangbahu untuk pengembangan kasus perkara ini menerangkan pada saat saksi tiba di polsek kembangbahu saat menginterogasi terdakwa terdakwa sudah mengakui hendak melakukan percobaan pengambilan barang bahkan mengakui sudah beberapa kali melakukan pencurian motor meskipun keterangannya berubah ubah sempat menyebut sebanyak enam kali dan menerangkan juga ada temannya dan pada saat itu saksi bersama tim langsung membawa terdakwa melakukan rekonstruksi awal di tkp dan terdakwa membenarkan semua keterangannya bahkan memperagakan cara melempar kunci t ke sawah tanpa diarahkan",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 864,
+      "id": "p220"
+    },
+    {
+      "text": "bahwa para saksi sempat melihat motor milik saksi dan melihat ada kerusakan di kunci kontaknya",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 94,
+      "id": "p221"
+    },
+    {
+      "text": "menimbang bahwa terdakwa juga menyebutkan nama usman fauzi yang beralamat di cerme sebagai penadah dan berhasil menemukan usman fauzi sedang tidur di semacam pos dan keadaannya lusuh seperti orang stress namun usman fauzi tetap dibawa bersama sama terdakwa menuju polres lamongan dan tiba di polres lamongan pada sekitar tengah malam namun setelah diperiksa diketahui bahwa usman fauzi bermasalah kejiwaannya dan setelah dikonfirmasi kepada keluarga dan kepala desanya ternyata memang sudah lama sakit jiwa",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 506,
+      "id": "p222"
+    },
+    {
+      "text": "menimbang bahwa terhadap keterangan saksi edo rosaidi dan saksi ricky faisol tersebut terdakwa membantah bahwa terdakwa memang pernah memberikan keterangan pernah melakukan pencurian sebanyak 6 enam kali dan menyebut nama usman fauzi namun itu semua karena disiksa terdakwa tidak pernah mengakui sama sekali sebelumnya dan terdakwa saat dibawa dari polsek kembangbahu ke polres lamongan dengan dipakaikan penutup mata lalu dibawa ke sebuah rumah kosong dan dipukuli disuruh mengaku terdakwa pada saat dibawa dari polsek kembangbahu ke polres tiba di polres tengah malam karena dibawa ke rumah kosong dan berkeliling bukan menemui usman fauzi usman fauzi dibawa beberapa hari setelahnya 2 minggu dan terdakwa tidak kenal dengan usman fauzi",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 738,
+      "id": "p223"
+    },
+    {
+      "text": "menimbang bahwa terhadap bantahan terdakwa yang menyatakan terdakwa memang pernah memberikan keterangan dan mengakui perbuatannya juga mengatakan pernah melakukan pencurian sebanyak 6 enam kali dan menyebut nama usman fauzi namun itu semua diakuinya karena disiksa maka dihadirkan saksi verbalisan erwin dwi k yang menerangkan melakukan pemeriksaan kepada terdakwa pada hari kamis tanggal 23 november 2017 jam 2 dini hari saat terdakwa sedang piket jaga saksi ricky faisol bersama saksi edmond rosaidi dan satu tim anggota reskrim polres lamongan lainnya datang ke polres lamongan dengan membawa terdakwa dan seseorang bernama usman fauzi yang oleh terdakwa saat itu disebut sebagai penadah terdakwa tiba di polres dalam keadaan baik dan sehat tidak ada tanda tanda kekerasan dalam keadaan tangan terborgol tanpa penutup mata dan berdasarkan keterangannya saat diperiksa terdakwa menerangkan bahwa terdakwa telah melakukan percobaan pencurian sebuah sepeda motor di daerah waduk lopang dengan menggunakan kunci t",
+      "line": 224,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1012,
+      "id": "p224"
+    },
+    {
+      "text": "menimbang terhadap keterangan saksi verbalisan tersebut terdakwa memberikan pendapat memang pernah memberikan keterangan dalam bap membaca bap dan menandatangani bap namun itu semua karena paksaan dipukul dengan sandal sekitar dua jam oleh penyidik terdakwa tidak kenal dengan usman fauzi dan usman fauzi dibawa ke polres untuk pengembangan sekitar 2 dua hari kemudian terdakwa dibawa untuk mencari kunci t tersebut sekitar 2 dua minggu kemudian",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 445,
+      "id": "p225"
+    },
+    {
+      "text": "menimbang dipersidangan telah pula dihadirkan saksi verbalisan abdul kadir jailani s h sebagai penyidik pada saat pemeriksaan tambahan terdakwa di tingkat penyidikan pada tanggal 13 januari 2018 yang menerangkan terdakwa memberikan keterangan tanpa ada tekanan paksaan atau ancaman setelah selesai diperiksa terdakwa membaca sendiri bap nya dan membubuhkan tanda tangannya dalam bap terdakwa saat itu tidak mengakui keterangan yang diberikan sebelumnya bahwa terdakwa pada hari rabu tanggal 22 november 2017 telah melakukan percobaan pencurian di jalan pematang sawah waduk desa lopang kecamatan kembangbahu kab",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 611,
+      "id": "p226"
+    },
+    {
+      "text": "lamongan dan sempat menyebut 6 enam tkp lainnya serta menyebut nama usman fauzi sebagai penadahnya yang ternyata orang gila",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 123,
+      "id": "p227"
+    },
+    {
+      "text": "menimbang bahwa terhadap keterangan tersebut terdakwa menyatakan memang pernah memberikan keterangan pernah melakukan pencurian sebanyak 6 enam kali namun itu semua karena paksaan terdakwa saat dibawa dari polsek kembangbahu ke polres lamongan dengan dipakaikan penutup mata lalu dibawa ke sebuah rumah kosong dan dipukuli disuruh mengaku",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 338,
+      "id": "p228"
+    },
+    {
+      "text": "menimbang bahwa terdakwa mengajukan saksi ade charge yang bernama suyanto bin bonaji yang menerangkan saksi kenal dengan terdakwa saat sama sama ditahan dalam satu sel di polres lamongan sekitar satu bulan dan saksi ditahan lebih dulu daripada terdakwa saksi melihat saat terdakwa datang ke polres dalam keadaan baik baik saja atau sehat dan setelah itu terdakwa sempat dibon pada malam hari lalu waktu kembali ke sel dini hari dalam keadaan memar membiru di paha dan dada sebelah kiri seperti bekas dipukul dan kesakitan dan waktu ditanya oleh saksi terdakwa mengatakan habis dipukul dalam keadaan ditutup matanya dan diplester mulutnya disuruh mengakui dan hanya satu kali itu saja selama ditahan namun sembuhnya agak lama dan sempat diurut urut oleh teman",
+      "line": 229,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 758,
+      "id": "p229"
+    },
+    {
+      "text": "menimbang bahwa atas keterangan saksi tersebut terdakwa menyatakan keberatan dan berpendapat saksi baru tahu terdakwa kesakitan setelah dipukuli pada keesokan harinya bukan saat terdakwa datang",
+      "line": 230,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 193,
+      "id": "p230"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi yang dibantah kebenaran oleh terdakwa maka majelis mempertimbangkan sebagai berikut",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 133,
+      "id": "p231"
+    },
+    {
+      "text": "menimbang bahwa saksi tali saksi sri utami dan saksi ahmad yang saling bersesuaian menerangkan bahwa pada hari rabu tanggal 22 november 2017 sekira pukul 11 00 wib terdakwa berada di jalan pematang sawah di waduk dusun lopang desa lopang dimana sepeda motor honda vario warna hitam nopol s 5613 mx milik saksi tali diparkir saksi tali melihat dari jarak 15 meter terdakwa membuka salah satu kaitan tali tikar penutup pada motor saksi tali lalu terdakwa berusaha merusak kunci kontak dengan kunci t di motor saksi sri utami menerangkan melihat terdakwa membuang sesuatu di sawah dan saksi ahmad sempat melihat terdakwa yang bukan warga setempat mondar mandir di sekitar motor saksi tali maka berdasarkan keterangan para saksi tersebut telah membuktikan bahwa benar terdakwa telah melakukan perbuatannya membuka salah satu kaitan tali tikar penutup pada motor dan merusak kunci kontak dengan kunci t dimana kunci t tersebut kemudian dibuang kesawah sehingga bantahan terdakwa tidak pernah membuka kaitan tali tikar penutup pada motor saksi tali maupun merusak kunci kontak motor saksi tali tidak dapat dibuktikan",
+      "line": 232,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1110,
+      "id": "p232"
+    },
+    {
+      "text": "menimbang bahwa terdakwa dipersidangan telah pula membantah keterangan saksi petugas kepolisian resort lamongan yang membantu polisi sektor kembangbahu dengan tidak mengakui perbuatannya dan telah pula menarik kembali keterangan di penyidik oleh karena saat memberikan keterangan dengan paksaan dipukul dengan sandal sekitar dua jam oleh penyidik dan terhadap bantahan tersebut telah pula didengarkan keterangan dari saksi verbalisan penyidik yaitu saksi erwin dwi k dan saksi abdul kadir jailani s h yang menerangkan ketika diperiksa terdakwa memberikan keterangan tanpa ada tekanan paksaan atau ancaman setelah selesai diperiksa terdakwa membaca sendiri bap nya dan membubuhkan tanda tangannya dalam bap",
+      "line": 233,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 705,
+      "id": "p233"
+    },
+    {
+      "text": "menimbang bahwa saksi ade charge suyanto bin bonaji yang menerangkan saat terdakwa datang paha dan dada sebelah kiri terdakwa seperti bekas dipukul dan kesakitan dan waktu ditanya oleh saksi terdakwa mengatakan habis dipukul dalam keadaan ditutup matanya dan diplester mulutnya disuruh mengakui dan terhadap keterangan ade charge tersebut terdakwa juga keberatan yaitu saksi baru tahu terdakwa kesakitan setelah dipukuli pada keesokan harinya bukan saat terdakwa datang",
+      "line": 234,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 469,
+      "id": "p234"
+    },
+    {
+      "text": "menimbang bahwa keterangan saksi verbalisan telah menerangkan tidak ada paksaan dan tekanan dalam memeriksa sehingga bantahan dari terdakwa tidak dapat dibuktikan dan saksi ade charge pun tidak menerangkan mengenai kejadian pada saat di tkp meskipun saksi ade charge tersebut menerangkan seperti bekas dipukul dan kesakitan dari terdakwa namun keterangan tersebut telah pula dibantah sendiri oleh terdalwa bahwa luka dan kesakitan terdakwa baru diketahui saksi ade charge baru keesokkan harinya bukan pada saat terdakwa datang sehingga bantahan keberatan tersebut tidak cukup meyakinkan hakim akan kebenarannya dan terkait pula dengan pernyataan terdakwa yang menyebutkan usman fauzi sebagai penadah yang beralamat di cerme yang setelah dikonfirmasi ternyata usman fauzi bermasalah kejiwaannya sehingga bantahan terdakwa menurut majelis tidak memenuhi minimal pembuktian akan kebenarannya",
+      "line": 235,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 888,
+      "id": "p235"
+    },
+    {
+      "text": "menimbang bahwa sebagaimana putusan mahkamah agung ri tanggal 23 februari 1960 no 299 k kr 1959 yang menjelaskan pengakuan terdakwa di luar sidang yang kemudian disidang pengadilan dicabut tanpa alasan yang berdasar merupakan petunjuk tentang kesalahan terdakwa dan tanggal 25 pebruari 1960 no 225 k kr 1960 tanggal 25 juni 1961 no 6 k kr 1961 dan tanggal 27 september 1961 no 5 k kr 1961 yang menegaskan pengakuan yang diberikan diluar sidang tidak dapat dicabut kembali tanpa alasan",
+      "line": 236,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 484,
+      "id": "p236"
+    },
+    {
+      "text": "menimbang bahwa dalam keterangannya terdakwa membantah semua keterangan yang telah diberikan dalam bap penyidik maka keterangan pengakuan yang diberikan di luar sidang dapat dipergunakan hakim sebagai petunjuk untuk menetapkan kesalahan terdakwa kaidah ini dapat dibaca dalam putusan mahkamah agung tanggal 20 september 1977 no 177 k kr 1965 yang menegaskan",
+      "line": 237,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 357,
+      "id": "p237"
+    },
+    {
+      "text": "bahwa pengakuan pengakuan para terdakwa dimuka polisi dan jaksa ditinjau dalam hubungannya satu sama lain dapat dipergunakan sebagai petunjuk untuk menetapkan kesalahan terdakwa",
+      "line": 238,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 177,
+      "id": "p238"
+    },
+    {
+      "text": "menimbang bahwa sistem pembuktian pidana di indonesia adalah menganut negatief wettelijk stelsel atau sistem pembuktian berdasarkan undang undang secara negatif sehingga hakim tidak boleh menjatuhkan pidana kecuali apabila dengan sekurang kurangnya dengan dua alat bukti yang sah hakim memperoleh keyakinan bahwa tindak pidana terjadi dan terdakwalah yang bersalah melakukannya",
+      "line": 239,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 377,
+      "id": "p239"
+    },
+    {
+      "text": "menimbang bahwa selain keterangan saksi sesuai pasal 184 kuhap salah satu alat bukti yang sah adalah petunjuk menurut pasal 188 kuhap petunjuk adalah perbuatan kejadian atau keadaan yang karena persesuaian baik antara yang satu dengan yang lain maupun dengan tindak pidana itu sendiri menandakan bahwa telah terjadi tindak pidana dan siapa pelakunya",
+      "line": 240,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 349,
+      "id": "p240"
+    },
+    {
+      "text": "bukti petunjuk tersebut hanya dapat diperoleh dari keterangan saksi surat dan keterangan terdakwa",
+      "line": 241,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 97,
+      "id": "p241"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan para saksi yang saling bersesuaian dihubungkan dengan keterangan pengakuan yang diberikan di luar sidang yang telah mengakui perbuatannya yang kemudian dicabut kembali dipersidangan maka perbuatan terdakwa mengambil milik orang lain dengan maksud memiliki dilakukan dengan cara yang bertentangan dengan hukum dan didasarkan pada niat jahat sehingga berdasarkan keterangan saksi ahmad melihat terdakwa yang bukan warga setempat mondar mandir di sekitar motor saksi tali namun saat itu saksi ahmad mengira terdakwa adalah petugas pengairan yang sedang mengerjakan proyek irigasi karena kebetulan pada saat itu sedang ada proyek irigasi kemudian saksi tali melihat dari jarak 15 meter terdakwa membuka salah satu kaitan tali tikar penutup pada motor saksi tali lalu terdakwa berusaha merusak kunci kontak dengan kunci t di motor dan karena saksi tali takut motornya hilang saksi tali lalu berlari menghampiri terdakwa sambil berteriak maling maling sehingga orang orang lain yang sedang berada di sawah ikut datang dan saksi sri utami menerangkan melihat terdakwa membuang sesuatu di sawah saat diteriaki maling oleh penduduk orang orang di sawah lalu melakukan pencarian dan setelah warga bergotong royong melakukan pencarian salah satu warga yaitu satar berhasil menemukan kunci t yang dibuang oleh terdakwa tersebut maka dapat disimpulkan keterangan para saksi tersebut serta pengingkaran terdakwa terhadap keterangan diluar persidangan merupakan petunjuk bahwa benar keberadaan terdakwa di jalan pematang sawah di waduk dusun lopang desa lopang dimana sepeda motor honda vario warna hitam nopol s 5613 mx milik saksi tali diparkir adalah untuk mengambil sepeda motor tersebut yang dimulai dengan perbuatan permulaan dengan membuka salah satu kaitan tali tikar penutup pada motor dan berusaha merusak kunci kontak dengan kunci t di motor sehingga keterangan para saksi yang saling bersesuaian dan keterangan terdakwa dalam bap yang dicabut tersebut telah menjadikan petunjuk sebagaimana diatur dalam pasal 188 kuhap selain itu petunjuk tersebut ditambah dengan keterangan saksi sehingga telah memenuhi syarat minimal pembuktian sebagaimana diatur dalam pasal 183 kuhap maka berdasarkan hal tersebut diatas unsur mengambil suatu barang yang seluruhnya atau sebagian milik orang lain dengan melawan hukum menurut majelis hakim telah terpenuhi",
+      "line": 242,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 2379,
+      "id": "p242"
+    },
+    {
+      "text": "ad 4 unsur yang dilakukan dengan masuk ke tempat kejahatan itu atau dapat mencapai barang yang diambilnya dengan jalan membongkar memecah atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 243,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 231,
+      "id": "p243"
+    },
+    {
+      "text": "menimbang bahwa unsur ini bersifat alternatif artinya apabila salah satu unsur telah terpenuhi maka dianggap sudah memenuhi unsur ini",
+      "line": 244,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 133,
+      "id": "p244"
+    },
+    {
+      "text": "menimbang bahwa fakta fakta yang terungkap dipersidangan dari keterangan saksi tali melihat dari jarak 15 meter terdakwa membuka salahsatu kaitan tali tikar penutup pada motor saksi tali lalu terdakwa berusaha merusak kunci kontak dengan kunci t di motor dan dibuktikan dengan barang bukti sepeda motor honda vario warna hitam nopol s 5613 mx ternyata kunci kontaknya sudah rusak dan kunci t serta keterangan saksi sri utami yang melihat terdakwa membuang sesuatu di sawah saat diteriaki maling oleh penduduk kemudian salah satu warga yaitu satar berhasil menemukan kunci t yang dibuang oleh terdakwa tersebut yang bersesuai dengan keterangan saksi edo rosaidi dan saksi ricky faisol sebagai anggota reskrim polres lamongan yang mendapat permintaan dari polsek kembangbahu untuk pengembangan kasus perkara ini yang menerangkan saksi bersama tim langsung membawa terdakwa melakukan rekonstruksi awal di tkp dan terdakwa membenarkan semua keterangannya bahkan memperagakan cara melempar kunci t ke sawah tanpa diarahkan",
+      "line": 245,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1017,
+      "id": "p245"
+    },
+    {
+      "text": "bahwa para saksi sempat melihat motor milik saksi tali dan melihat ada kerusakan di kunci kontaknya",
+      "line": 246,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 99,
+      "id": "p246"
+    },
+    {
+      "text": "menimbang bahwa terdakwa tidak mengakui perbuatannya tersebut dan berada di tkp karena salah jalan lalu mendengar suara burung berniat akan menangkap burung saat nanti kembali serta terdakwa tidak pernah membuka kaitan tali tikar penutup pada motor saksi tali maupun merusak kunci kontak motor saksi tali",
+      "line": 247,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 304,
+      "id": "p247"
+    },
+    {
+      "text": "menimbang terhadap bantahan tersebut terdakwa tidak dapat membuktikan karena sebagaimana keterangan para saksi terbukti bahwa motor rusak dan ditemukan kunci t maka dengan demikian unsur dengan cara memakai anak kunci palsu telah terpenuhi",
+      "line": 248,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 239,
+      "id": "p248"
+    },
+    {
+      "text": "ad 4 unsur perbuatan tidak selesai bukan karena kehendak sendiri",
+      "line": 249,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 64,
+      "id": "p249"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan rumusan pasal 53 ayat 1 dapat disimpulkan unsur unsur tindakan yang disebut sebagai percobaan yaitu",
+      "line": 250,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "p250"
+    },
+    {
+      "text": "1 adanya niat",
+      "line": 251,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "p251"
+    },
+    {
+      "text": "menimbang bahwa niat merupakan suatu keinginan untuk melakukan suatu perbuatan dan ia berada di alam batiniah seseorang sangat sulit bagi seseorang untuk mengetahui apa niat yang ada didalam hati orang lain niat seseorang akan dapat diketahui jika ia mengatakan y pada orang lain namun niat itu juga dapat diketahui dari tindakan perbuatan yang merupakan permulaan dari pelaksanaan niat oleh karena itu dalam percobaan niat seseorang untuk melakukan percobaan dihubungkan dengan permulaan pelaksanaan",
+      "line": 252,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 500,
+      "id": "p252"
+    },
+    {
+      "text": "2 adanya permulaan pelaksanaan",
+      "line": 253,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 30,
+      "id": "p253"
+    },
+    {
+      "text": "menimbang bahwa kehendak atau niat saja belum mencukupi agar orang itu dapat dipidana sebab jika hanya berkehendak saja maka orang itu tidak diancam pidana berkehendak adalah bebas permulaan pelaksanaan berarti telah terjadinya perbuatan tertentu",
+      "line": 254,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 246,
+      "id": "p254"
+    },
+    {
+      "text": "3 keadaan yakni tidak selesainya pelaksanaan bukan karena keinginan dalam dirinya",
+      "line": 255,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 81,
+      "id": "p255"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi yang saling bersesuaian yakni keterangan saksi ahmad yang melihat terdakwa yang bukan warga setempat mondar mandir di sekitar motor saksi tali namun saat itu saksi ahmad mengira terdakwa adalah petugas pengairan yang sedang mengerjakan proyek irigasi karena kebetulan pada saat itu sedang ada proyek irigasi kemudian saksi tali melihat dari jarak 15 meter terdakwa membuka salah satu kaitan tali tikar penutup pada motor saksi tali lalu terdakwa berusaha merusak kunci kontak dengan kunci t di motor dan karena saksi tali takut motornya hilang saksi tali lalu berlari menghampiri terdakwa sambil berteriak maling maling sehingga orang orang lain yang sedang berada di sawah ikut datang dan saksi sri utami menerangkan melihat terdakwa membuang sesuatu di sawah saat diteriaki maling oleh penduduk terdakwa berpura pura sedang menangkap belalang sehingga perbuatan terdakwa tidak dilanjutkan bukan keinginannya sendiri karena adanya teriakan dari saksi korban tali maka unsur ini menurut majelis hakim telah terpenuhi yaitu perbuatan tidak selesai bukan karena kehendak sendiri",
+      "line": 256,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1121,
+      "id": "p256"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 192,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c192"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal 363 ayat 1 ke 5 kuhp jo pasal 53 ayat 1 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 193,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "c193"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 194,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c194"
+    },
+    {
+      "text": "2 mengambil suatu barang yang seluruhnya atau sebagian milik orang lain dengan maksud akan dimiliki dengan melawan hukum",
+      "line": 195,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 120,
+      "id": "c195"
+    },
+    {
+      "text": "3 perbuatan tidak selesai bukan karena kehendak sendiri",
+      "line": 196,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "c196"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 197,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c197"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke-5 KUHP jo Pasal 53 ayat 1 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 192,
+        "start_column": 0,
+        "end_line": 256,
+        "end_column": 1121
+      },
+      "passage_ids": [
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204",
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238",
+        "p239",
+        "p240",
+        "p241",
+        "p242",
+        "p243",
+        "p244",
+        "p245",
+        "p246",
+        "p247",
+        "p248",
+        "p249",
+        "p250",
+        "p251",
+        "p252",
+        "p253",
+        "p254",
+        "p255",
+        "p256"
+      ],
+      "context_ids": [
+        "c192",
+        "c193",
+        "c194",
+        "c195",
+        "c196",
+        "c197"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 198,
+            "start_column": 0,
+            "end_line": 203,
+            "end_column": 488
+          },
+          "passage_ids": [
+            "p198",
+            "p199",
+            "p200",
+            "p201",
+            "p202",
+            "p203"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil suatu barang yang seluruhnya atau sebagian milik orang lain dengan maksud akan dimiliki dengan melawan hukum",
+          "source_span": {
+            "start_line": 204,
+            "start_column": 0,
+            "end_line": 242,
+            "end_column": 2379
+          },
+          "passage_ids": [
+            "p204",
+            "p205",
+            "p206",
+            "p207",
+            "p208",
+            "p209",
+            "p210",
+            "p211",
+            "p212",
+            "p213",
+            "p214",
+            "p215",
+            "p216",
+            "p217",
+            "p218",
+            "p219",
+            "p220",
+            "p221",
+            "p222",
+            "p223",
+            "p224",
+            "p225",
+            "p226",
+            "p227",
+            "p228",
+            "p229",
+            "p230",
+            "p231",
+            "p232",
+            "p233",
+            "p234",
+            "p235",
+            "p236",
+            "p237",
+            "p238",
+            "p239",
+            "p240",
+            "p241",
+            "p242"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 4 unsur yang dilakukan dengan masuk ke tempat kejahatan itu atau dapat mencapai barang yang diambilnya dengan jalan membongkar memecah atau memanjat atau dengan jalan memakai kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 243,
+            "start_column": 0,
+            "end_line": 248,
+            "end_column": 239
+          },
+          "passage_ids": [
+            "p243",
+            "p244",
+            "p245",
+            "p246",
+            "p247",
+            "p248"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur perbuatan tidak selesai bukan karena kehendak sendiri",
+          "source_span": {
+            "start_line": 249,
+            "start_column": 0,
+            "end_line": 256,
+            "end_column": 1121
+          },
+          "passage_ids": [
+            "p249",
+            "p250",
+            "p251",
+            "p252",
+            "p253",
+            "p254",
+            "p255",
+            "p256"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 192,
+    "end_line": 256,
+    "source_span": {
+      "start_line": 192,
+      "start_column": 0,
+      "end_line": 256,
+      "end_column": 1121
+    },
+    "notes": [
+      "The opening inventory lists three elements, while the judgment contains four discussions; its two final discussions both carry the source heading Ad 4."
+    ]
+  }
+}

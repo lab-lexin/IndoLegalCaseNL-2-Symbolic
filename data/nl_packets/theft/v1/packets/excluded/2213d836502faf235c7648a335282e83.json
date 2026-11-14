@@ -1,0 +1,312 @@
+{
+  "packet_id": "2213d836502faf235c7648a335282e83",
+  "case_id": "2213d836502faf235c7648a335282e83",
+  "case_label": "2213d836502faf235c7648a335282e83.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/2213d836502faf235c7648a335282e83.xml",
+    "sha256": "1d08af304eab9eaeb0a180a2f02cce2bab4904839241a5e04dd4b8d12c98d057",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa unsur ini bersifat alternatif yang artinya apabila telah memenuhi salah satu unsur maka dianggap telah terbukti dan tidak perlu membuktikan unsur lainnya",
+      "line": 90,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 169,
+      "id": "p90"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barangsiapa di sini adalah subyek hukum yaitu pelaku peristiwa atau pelaku tindak pidana yang didakwa dituntut dan diperiksa dipersidangan untuk mempertanggungjawabkan perbuatannya jadi dalam hal ini adalah terdakwa krisdianto alias dian bin sugiarto yang identitasnya sebagaimana dalam dakwaan penuntut umum",
+      "line": 93,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 345,
+      "id": "p93"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan terdakwa dan saksi saksi dipersidangan terbuktilah bahwa identitas terdakwa tidak disangkal kebenarannya sehingga tidak terjadi error in persona dimana terdakwa adalah tersangka dalam penyidikan yang diduga telah melakukan tindak pidana yang menjadi dasar",
+      "line": 94,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 294,
+      "id": "p94"
+    },
+    {
+      "text": "menimbang bahwa unsur barang siapa masih tergantung dengan unsur lainnya karena untuk menyatakan apakah benar terdakwa yang melakukan perbuatan sebagaimana yang didakwakan penuntut umum maka majelis akan mempertimbangkan terlebih dahulu unsur yang selebihnya sehingga apabila unsur unsur itu telah terpenuhi maka unsur barang siapa akan terpenuhi dengan menunjuk terdakwa sebagai pelakunya dan sebaliknya apabila tidak terpenuhi unsur lainnya maka unsur barang siapa juga tidak terpenuhi",
+      "line": 95,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 487,
+      "id": "p95"
+    },
+    {
+      "text": "ad 1 unsur telah mengambil barang sesuatu dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 96,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 91,
+      "id": "p96"
+    },
+    {
+      "text": "menimbang bahwa dipersidangan telah terungkap kalau terdakwa krisdianto alias dian bin sugiarto bersama sdr setyo budi santosa dpo dan sdr jon dpo pada hari jumat tanggal 03 oktober 2014 sekira pk",
+      "line": 97,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 196,
+      "id": "p97"
+    },
+    {
+      "text": "11 30 wib di jalan raya dusun bongsorejo desa grogol kecamatan diwek kabupaten jombang telah terjadi pencurian dengan kekerasan yang dilakukan oleh terdakwa",
+      "line": 98,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 156,
+      "id": "p98"
+    },
+    {
+      "text": "menimbang bahwa tanpa seijin pemiliknya yaitu saksi korban sutikno bin sumarno dan ksp dimana saksi korban bekerja terdakwa telah mengambil barang berupa 1 satu unit sepeda motor merk suzuki satria f tahun 2013 warna hijau putih no pol s 2511 zd dan uang tagihan nasabah koperasi simpan pinjam bangun jaya makmur sebesar rp 300 000 tiga ratus ribu rupiah sehingga hal ini bertentangan dengan kemauan pemiliknya",
+      "line": 99,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 410,
+      "id": "p99"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan pertimbangan tersebut di atas majelis hakim menilai dan berpendapat unsur ke 1 di atas telah terpenuhi",
+      "line": 100,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 143,
+      "id": "p100_1"
+    },
+    {
+      "text": "ad 2 unsur memaksa seseorang dengan kekerasan atau ancaman kekerasan untuk memberikan barang sesuatu yang seluruhnya atau sebagian kepunyaan orang itu atau orang lain",
+      "line": 100,
+      "section": "riwayat_tuntutan",
+      "column_start": 144,
+      "column_end": 310,
+      "id": "p100_2"
+    },
+    {
+      "text": "menimbang bahwa dipersidangan saksi sutikno bin sumarno dan terdakwa krisdianto alias dian bin sugiarto menerangkan kalau terdakwa dan kawan kawannya melakukan perbuatannya dengan cara terdakwa krisdianto alias dian bin sugiarto meminta kunci sepeda motor merk suzuki satria f tahun 2013 warna hijau putih no pol s _unk_ yang dipakai saksi korban sutikno bin sumarno namun tidak diberikan akhirnya terdakwa memukul saksi korban yang saat itu masih memakai helm sebanyak 1 satu kali sehingga saksi korban merasa ketakutan dan terdakwa berhasil mengambil sepeda motor merk suzuki satria f tahun 2013 warna hijau putih no pol s _unk_ serta uang tagihan nasabah sebesar rp 300 000 tiga ratus ribu rupiah",
+      "line": 101,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 699,
+      "id": "p101"
+    },
+    {
+      "text": "menimbang bahwa dipersidangan saksi kasmi binti kasturi ibu kandung sdr setyo budi santosa dan terdakwa krisdianto alias dian bin sugiarto menerangkan kalau mereka telah menebus sepeda motor merk suzuki satria f tahun 2013 warna hijau putih no pol s _unk_ milik saksi sutikno bin sumarno sebesar rp 2 300 000 dua juta tiga ratus ribu rupiah",
+      "line": 102,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 340,
+      "id": "p102"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan pertimbangan tersebut di atas majelis hakim menilai dan berpendapat unsur ke 2 di atas telah terpenuhi",
+      "line": 103,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 143,
+      "id": "p103_1"
+    },
+    {
+      "text": "ad 3 unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 103,
+      "section": "riwayat_tuntutan",
+      "column_start": 144,
+      "column_end": 207,
+      "id": "p103_2"
+    },
+    {
+      "text": "menimbang bahwa dipersidangan saksi nur hati binti wiro dino t menerangkan kalau pada hari jumat tanggal 03 oktober 2014 sekira pk",
+      "line": 104,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "p104"
+    },
+    {
+      "text": "10 30 wib saksi didatangi tiga orang naik sepeda motor yamaha mio untuk menanyakan apakah saksi korban sutikno bin sumarno sudah datang ke rumah saksi dan sekitar pukul 12 00 wib saksi melihat saksi korban sutikno bin sumarno duduk di depan rumah sambil menelepon setelah saksi bertanya saksi korban menjawab bahwa sepeda motor dan uangnya telah dirampas terdakwa krisdianto alias dian bin sugiarto dan teman temannya di jalan raya dusun bongsorejo desa grogol kecamatan diwek kabupaten jombang",
+      "line": 105,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 494,
+      "id": "p105"
+    },
+    {
+      "text": "menimbang bahwa dipersidangan telah diperoleh fakta kalau terdakwa krisdianto alias dian bin sugiarto melakukan perbuatan mengambil barang milik orang lain korban sutikno bin sumarno dengan didahului ancaman kekerasan tidak dilakukan sendirian namun bersekutu dengan terdakwa yang lain yaitu terdakwa sdr setyo budi santosa dpo dan sdr jon dpo yang telah berhasil melarikan diri",
+      "line": 106,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 378,
+      "id": "p106"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan pertimbangan tersebut di atas majelis hakim menilai dan berpendapat unsur ke 3 di atas telah terpenuhi",
+      "line": 107,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 143,
+      "id": "p107"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa untuk menyatakan seseorang telah melakukan suatu tindak pidana maka perbuatan orang tersebut haruslah memenuhi seluruh unsur unsur dari tindak pidana yang didakwakan kepadanya",
+      "line": 88,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "c88"
+    },
+    {
+      "text": "menimbang bahwa dipersidangan terdakwa telah didakwa oleh jaksa penuntut umum dengan dakwaan alternatif yaitu kesatu pasal 368 ayat 1 kuhp atau kedua pasal 365 ayat 2 ke 2 kuhp",
+      "line": 89,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 176,
+      "id": "c89"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya majelis akan menguraikan dakwaan yang paling mendekati dengan fakta fakta yang terungkap dipersidangan yaitu dakwaan kedua melanggar pasal 365 ayat 2 ke 2 kuhp dengan unsur unsur sebagai berikut",
+      "line": 91,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 222,
+      "id": "c91"
+    },
+    {
+      "text": "barangsiapa telah mengambil barang sesuatu dengan maksud untuk dimiliki secara melawan hukum memaksa seseorang dengan kekerasan atau ancaman kekerasan untuk memberikan barang sesuatu yang seluruhnya atau sebagian kepunyaan orang itu atau orang lain dan dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 92,
+      "section": "riwayat_tuntutan",
+      "column_start": 0,
+      "column_end": 305,
+      "id": "c92"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat 2 ke 2 KUHP"
+      ],
+      "charge": "dakwaan kedua",
+      "source_span": {
+        "start_line": 89,
+        "start_column": 0,
+        "end_line": 107,
+        "end_column": 143
+      },
+      "passage_ids": [
+        "p90",
+        "p93",
+        "p94",
+        "p95",
+        "p96",
+        "p97",
+        "p98",
+        "p99",
+        "p100_1",
+        "p100_2",
+        "p101",
+        "p102",
+        "p103_1",
+        "p103_2",
+        "p104",
+        "p105",
+        "p106",
+        "p107"
+      ],
+      "context_ids": [
+        "c89",
+        "c91",
+        "c92"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": null,
+          "source_span": {
+            "start_line": 93,
+            "start_column": 0,
+            "end_line": 95,
+            "end_column": 487
+          },
+          "passage_ids": [
+            "p93",
+            "p94",
+            "p95"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 1 unsur telah mengambil barang sesuatu dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 96,
+            "start_column": 0,
+            "end_line": 100,
+            "end_column": 144
+          },
+          "passage_ids": [
+            "p96",
+            "p97",
+            "p98",
+            "p99",
+            "p100_1"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 2 unsur memaksa seseorang dengan kekerasan atau ancaman kekerasan untuk memberikan barang sesuatu yang seluruhnya atau sebagian kepunyaan orang itu atau orang lain",
+          "source_span": {
+            "start_line": 100,
+            "start_column": 144,
+            "end_line": 103,
+            "end_column": 144
+          },
+          "passage_ids": [
+            "p100_2",
+            "p101",
+            "p102",
+            "p103_1"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 3 unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 103,
+            "start_column": 144,
+            "end_line": 107,
+            "end_column": 143
+          },
+          "passage_ids": [
+            "p103_2",
+            "p104",
+            "p105",
+            "p106",
+            "p107"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 88,
+    "end_line": 107,
+    "source_span": {
+      "start_line": 88,
+      "start_column": 0,
+      "end_line": 107,
+      "end_column": 143
+    },
+    "notes": [
+      "Ad 1 states plate S 2511 ZD while other passages use _unk_."
+    ]
+  }
+}

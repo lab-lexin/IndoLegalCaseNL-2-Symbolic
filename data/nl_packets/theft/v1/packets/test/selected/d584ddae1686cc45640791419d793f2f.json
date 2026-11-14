@@ -1,0 +1,532 @@
+{
+  "packet_id": "d584ddae1686cc45640791419d793f2f",
+  "case_id": "d584ddae1686cc45640791419d793f2f",
+  "case_label": "d584ddae1686cc45640791419d793f2f.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/d584ddae1686cc45640791419d793f2f.xml",
+    "sha256": "0c6846302425aed1cd5575a192a3e46e834146acb7ae6221e18708196ee0a321",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 99,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p99"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksudkan dengan barangsiapa dalam hal ini adalah orang perseorangan selaku subyek hukum yang didakwa melakukan suatu tindak pidana dimana yang bersangkutan sedang dihadapkan kepersidangan dan apabila perbuatannya memenuhi unsur unsur dari tindak pidana yang didakwakan maka orang tersebut akan dinyatakan sebagai pelaku tindak pidana",
+      "line": 100,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 357,
+      "id": "p100"
+    },
+    {
+      "text": "menimbang bahwa dalam persidangan terdakwa muhammad adi bin miatun telah membenarkan identitas dirinya sebagaimana yang termuat dalam surat dakwaan penuntut umum dan pengakuan para terdakwa sepanjang mengenai identitas dirinya tersebut didukung oleh keterangan para saksi diantaranya saksi mart u alias tur saksi andik widodo saksi joko susilo dan saksi erul hartono maka majelis hakim berpendapat dalam perkara ini tidak terdapat error in persona kekeliruan dalam mengadili orang sehingga yang dimaksudkan dengan barangsiapa dalam perkara ini adalah terdakwa muhammad adi bin miatun yang lebih lanjut akan diteliti apakah perbuatan terdakwa tersebut memenuhi seluruh unsur dari tindak pidana yang didakwakan kepadanya",
+      "line": 101,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 718,
+      "id": "p101"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur barangsiapa telah",
+      "line": 102,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 55,
+      "id": "p102_1"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 102,
+      "section": "fakta",
+      "column_start": 56,
+      "column_end": 142,
+      "id": "p102_2"
+    },
+    {
+      "text": "menimbang bahwa unsur ini mengandung tiga elemen antara lain elemen mengambil barang sesuatu dan barang tersebut seluruhnya atau sebagian adalah kepunyaan orang lain",
+      "line": 103,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 165,
+      "id": "p103"
+    },
+    {
+      "text": "menimbang bahwa untuk membuktikan unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain maka majelis hakim akan menguraikan satu demi satu elemen yang terdapat dalam unsur ini sebagai berikut",
+      "line": 104,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 219,
+      "id": "p104"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan elemen mengambil yakni memindahkan barang sesuatu yang belum ada dalam kekuasaannya pelaku ke sesuatu tempat dari tempat semula barang tersebut berada sehingga barang tersebut menjadi ada dalam kekuasaannya pelaku",
+      "line": 105,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 250,
+      "id": "p105"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterngan saksi saksi keterangan terdakwa dan barang bukti dipersidangan terungkap fakta hukum sebagai berikut",
+      "line": 106,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 138,
+      "id": "p106"
+    },
+    {
+      "text": "bahwa kejadiannya pada hari kamis tanggal 29 januari 2015 sekitar pukul 22 30 wib bertempat di tepi jalan raya malang surabaya sebelah warung nasi bebek goreng termasuk dusun legupit desa karangrejo kecamatan gempol kabupaten pasuruan",
+      "line": 107,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 234,
+      "id": "p107"
+    },
+    {
+      "text": "bahwa barang yang akan diambil adalah 1 satu unit sepeda motor yamaha jupiter z tahun 2007 warna merah hitam no pol n 2877 vd milik mastur alias tur",
+      "line": 108,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 148,
+      "id": "p108"
+    },
+    {
+      "text": "bahwa terdakwa melakukan percobaan pencurian sendirian saja",
+      "line": 109,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "p109"
+    },
+    {
+      "text": "bahwa awalnya terdakwa pada hari kamis tanggal 29 januari 2015 sekitar pukul 22 30 wib sepulang dari garasi truck di desa bareng kecamatan pandaan kabupaten pasuruan lalu terdakwa berhenti dan duduk di pos ojek apollo dusun legupit desa karangrejo kecamatan gempol kabupaten pasuruan sambil membawa alat berupa kunci t yang disimpan disaku celana yang dipakai terdakwa selanjutnya terdakwa melihat 1 satu unit sepeda motor yamaha jupiter z tahun 2007 warna merah hitam no pol n 2877 vd milik saksi mastur alias tur yang diparkirdi tepi jalan raya malang surabaya sebelah warung nasi bebek goreng termasuk dusun legupit desa karangrejo kecamatan gempol kabupaten pasuruan menghadap ke barat dengan posisi dijaga samping dan tidak dikunci stir sedangkan pemiliknya sedang melayani pembeli nasi bebek goreng lalu timbul nia terdakwa untuk memiliki sepeda motor tersebut",
+      "line": 110,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 866,
+      "id": "p110"
+    },
+    {
+      "text": "bahwa kemudian terdakwa berjalan mendekati sepeda motor yang dijadikan sasaran lalu terdakwa menaiki sepeda motor tersebut dan setelah itu terdakwa mengeluarkan kunci t dari dalam saku celana yang dipakai terdakwa lalu terdakwa memasukkan kunci t tersebut ke lubang kontak sepeda motor namun saat terdakwa menghidupkan mesin sepeda motor tersebut perbuatan terdakwa diketahui oleh saksi andik widodo yang saat itu sedang menutup pintu garasi pt jks dengan jarak sekitar 3 tiga meter yang ada di dekat tempat tersebut sehingga membuat terdakwa menjadi ketakutan kemudian terdakwa berdiri dari sepeda motor dan berpura pura menelpon sambil berjalan meninggalkan tempat sepeda motor yang akan diambil oleh terdakwa menuju ke pos ojek apollo lalu terdakwa tidur tiduran",
+      "line": 111,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 765,
+      "id": "p111"
+    },
+    {
+      "text": "bahwa setelah mengetahui perbuatan terdakwa tersebut tanpa sepengetahuan terdakwa perbuatan terdakwa diberitahukan kepada pemiliknya oleh andik widodo lalu melaporkan kejadian tersebut melalui telepon ke petugas polsek gempol dan tidak berapa lama datang dan langsung menangkap terdakwa yang sedang tidur tiduran di pos ojek apollo dan setelah dilakukan penggeledahan terhadap diri terdakwa ditemukan barang bukti berupa 1 satu buah kunci t yang ada disaku celana terdakwa dan setelah ditanya terdakwa mengakui dan berterus terang akan mengambil 1 satu unit sepeda motor yamaha jupiter z tahun 2007 warna merah hitam no pol n 2877 vd milik saksi mastur alias tur selanjutnya terdakwa beserta barang bukti diserahkan kepada penyidik polsek gempol guna pemeriksaan lebih lanjut",
+      "line": 112,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 775,
+      "id": "p112"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan terdakwa awalnya awalnya sepulang dari garasi truck di desa bareng kecamatan pandaan kabupaten pasuruan lalu terdakwa berhenti dan duduk di pos ojek apollo dusun legupit desa karangrejo kecamatan gempol kabupaten pasuruan sambil membawa alat berupa kunci t yang disimpan disaku celana yang dipakai terdakwa selanjutnya terdakwa melihat 1 satu unit sepeda motor yamaha jupiter z tahun 2007 warna merah hitam no pol n 2877 vd milik saksi mastur alias tur yang diparkir di tepi jalan raya malang surabaya sebelah warung nasi bebek goreng termasuk dusun legupit desa karangrejo kecamatan gempol kabupaten pasuruan menghadap ke barat dengan posisi dijaga samping dan tidak dikunci stir sedangkan pemiliknya sedang melayani pembeli nasi bebek goreng lalu timbul nia terdakwa untuk memiliki sepeda motor tersebut",
+      "line": 113,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 844,
+      "id": "p113"
+    },
+    {
+      "text": "menimbang bahwa kemudian terdakwa berjalan mendekati sepeda motor yang dijadikan sasaran lalu terdakwa menaiki sepeda motor tersebut dan setelah itu terdakwa mengeluarkan kunci t dari dalam saku celana yang dipakai terdakwa lalu terdakwa memasukkan kunci t tersebut ke lubang kontak sepeda motor namun saat terdakwa menghidupkan mesin sepeda motor tersebut perbuatan terdakwa diketahui oleh saksi andik widodo yang saat itu sedang menutup pintu garasi pt jks dengan jarak sekitar 3 tiga meter yang ada di dekat tempat tersebut sehingga membuat terdakwa menjadi ketakutan kemudian terdakwa berdiri dari sepeda motor dan berpura pura menelpon sambil berjalan meninggalkan tempat sepeda motor yang akan diambil oleh terdakwa menuju ke pos ojek apollo lalu terdakwa tidur tiduran",
+      "line": 114,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 775,
+      "id": "p114"
+    },
+    {
+      "text": "menimbang bahwa setelah mengetahui perbuatan terdakwa tersebut tanpa sepengetahuan terdakwa perbuatan terdakwa diberitahukan kepada pemiliknya oleh andik widodo lalu melaporkan kejadian tersebut melalui telepon ke petugas polsek gempol dan tidak berapa lama datang dan langsung menangkap terdakwa yang sedang tidur tiduran di pos ojek apollo dan setelah dilakukan penggeledahan terhadap diri terdakwa ditemukan barang bukti berupa 1 satu buah kunci t yang ada disaku celana terdakwa dan setelah ditanya terdakwa mengakui dan berterus terang akan mengambil 1 satu unit sepeda motor yamaha jupiter z tahun 2007 warna merah hitam no pol n 2877 vd milik saksi mastur alias tur selanjutnya terdakwa beserta barang bukti diserahkan kepada penyidik polsek gempol guna pemeriksaan lebih lanjut",
+      "line": 115,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 785,
+      "id": "p115"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa yang bermaksud hendak memindahkan barang tersebut dari tempatnya semula dan membawanya pergi menjadikan barang tersebut yang sebelumnya tidak berada dalam kekuasaannya menjadi berada dalam kekuasaannya terdakwa dengan demikian elemen mengambil dalam unsur ini telah terpenuhi",
+      "line": 116,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 310,
+      "id": "p116"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan elemen barang sesuatu yakni segala jenis barang yang berwujud maupun tidak berwujud yang mempunyai nilai ekonomis",
+      "line": 117,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 150,
+      "id": "p117"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan sebagaimana telah dipertimbangkan dimuka bahwa barang yang diambil oleh terdakwa diatas apabila dinilai dengan sejumlah uang adalah sekitar rp 10 000 000 sepuluh juta rupiah",
+      "line": 118,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 242,
+      "id": "p118"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian dapatlah disimpulkan bahwa barang barang sebagaimana diuraikan dimuka adalah barang yang mempunyai nilai ekonomis sehingga elemen barang sesuatu telah terpenuhi",
+      "line": 119,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 192,
+      "id": "p119"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan elemen barang tersebut sebagian atau seluruhnya adalah kepunyaan orang lain mengandung arti bahwa barang tersebut haruslah nyata merupakan hak milik orang lain dan berada dalam kekuasaannya orang itu",
+      "line": 120,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 236,
+      "id": "p120"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap dipersidangan bahwa barang yang akan diambil oleh terdakwa tersebut adalah milik mastur alias tur sehingga dengan demikian elemen barang tersebut sebagian atau seluruhnya adalah kepunyaan orang lain telah terpenuhi pula",
+      "line": 121,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 274,
+      "id": "p121"
+    },
+    {
+      "text": "menimbang bahwa oleh karena semua elemen dalam unsur ini telah terpenuhi berdasarkan pertimbangan tersebut diatas maka majelis berpendapat unsur ke 2 ini telah terpenuhi dan terbukti menurut hukum",
+      "line": 122,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 196,
+      "id": "p122"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 123,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p123"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum dipersidangan terungkap bahwa terdakwa mengambil barang barang tersebut adalah tanpa sepengetahuan seijin dari pemiliknya yaitu mastur alia tur dan adapun maksud dan niat terdakwa mengambil barang tersebut adalah untuk dijual dan uang hasil penjualannya telah dibagi bagi dan digunakan untuk memenuhi kebutuhan hidupnya sehari hari",
+      "line": 124,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 371,
+      "id": "p124"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan dan fakta hukum tersebut diatas maka memberikan keyakinan kepada majelis hakim bahwa unsur ini",
+      "line": 125,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 135,
+      "id": "p125_1"
+    },
+    {
+      "text": "ad 4 percobaan melakukan kejahatan jika niat itu telah ternyata dari permulaan pelaksanaan dan tidak selesainya pelaksanaan itu bukan semata mata disebabkan karena kehendaknya sendiri",
+      "line": 125,
+      "section": "fakta",
+      "column_start": 136,
+      "column_end": 319,
+      "id": "p125_2"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta di persidangan telah nyata bahwa terdakwa telah mempunyai niat untuk mengambil motor tersebut hal mana dari niat tersebut diwujudkan dengan mengotak atik kunci kontak sepeda motor pada waktu dan tempat sebagaimana diuraikan dalam unsur sebelumnya",
+      "line": 126,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 286,
+      "id": "p126"
+    },
+    {
+      "text": "menimbang bahwa terdakwa tidak jadi mengambil sepeda motor tersebut karena terlebih dahulu diketahui oleh andik widodo",
+      "line": 127,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 118,
+      "id": "p127"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka tidak selesainya pelaksanaan perbuatan terdakwa adalah diluar kehendaknya sendiri",
+      "line": 128,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 118,
+      "id": "p128"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian pertimbangan di atas hakim berpendapat unsur inipun telah terpenuhi dan terbukti menurut hukum",
+      "line": 129,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 129,
+      "id": "p129"
+    },
+    {
+      "text": "ad 5 unsur untuk masuk ketempat kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 130,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 211,
+      "id": "p130"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum dipersidangan terdakwa bermaksud mengambil sepeda motor milik saksi mastur alis tur dengan cara merusak kunci kontak sepeda motor dengan menggunakan kunci t kemudian setelah rusak terdakwa bermaksud menghidupkan mesin sepeda moto tersebut",
+      "line": 131,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 278,
+      "id": "p131"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat unsur inipun telah terpenuhi dan terbukti menurut hukum",
+      "line": 132,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 113,
+      "id": "p132"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa untuk menentukan apakah terdakwa dapat dipersalahkan atas perbuatan yang didakwakan kepadanya majelis hakim terlebih dahulu akan mempertimbangkan unsur unsur pasal yang menjadi dasar dakwaan dalam perkara ini",
+      "line": 92,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 224,
+      "id": "c92"
+    },
+    {
+      "text": "menimbang bahwa terdakwa oleh penuntut umum telah didakwa dengan dakwaan tunggal yaitu melanggar pasal 363 ayat 1 ke 5 jo pasal 53 ayat 1 kuhp yang unsur unsurnya sebagai berikut",
+      "line": 93,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 178,
+      "id": "c93"
+    },
+    {
+      "text": "1 unsur barangsiapa",
+      "line": 94,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "c94"
+    },
+    {
+      "text": "2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 95,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 83,
+      "id": "c95"
+    },
+    {
+      "text": "3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 96,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "c96"
+    },
+    {
+      "text": "4 unsur percobaan melakukan kejahatan jika niat itu telah ternyata dari permulaan pelaksanaan dan tidak selesainya pelaksanaan itu bukan semata mata disebabkan karena kehendaknya sendiri",
+      "line": 97,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 186,
+      "id": "c97"
+    },
+    {
+      "text": "5 unsur untuk masuk ketempat kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 98,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 208,
+      "id": "c98"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 363 ayat 1 ke 5 jo pasal 53 ayat 1 kuhp"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 93,
+        "start_column": 0,
+        "end_line": 132,
+        "end_column": 113
+      },
+      "passage_ids": [
+        "p99",
+        "p100",
+        "p101",
+        "p102_1",
+        "p102_2",
+        "p103",
+        "p104",
+        "p105",
+        "p106",
+        "p107",
+        "p108",
+        "p109",
+        "p110",
+        "p111",
+        "p112",
+        "p113",
+        "p114",
+        "p115",
+        "p116",
+        "p117",
+        "p118",
+        "p119",
+        "p120",
+        "p121",
+        "p122",
+        "p123",
+        "p124",
+        "p125_1",
+        "p125_2",
+        "p126",
+        "p127",
+        "p128",
+        "p129",
+        "p130",
+        "p131",
+        "p132"
+      ],
+      "context_ids": [
+        "c93",
+        "c94",
+        "c95",
+        "c96",
+        "c97",
+        "c98"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 99,
+            "start_column": 0,
+            "end_line": 102,
+            "end_column": 56
+          },
+          "passage_ids": [
+            "p99",
+            "p100",
+            "p101",
+            "p102_1"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 102,
+            "start_column": 56,
+            "end_line": 122,
+            "end_column": 196
+          },
+          "passage_ids": [
+            "p102_2",
+            "p103",
+            "p104",
+            "p105",
+            "p106",
+            "p107",
+            "p108",
+            "p109",
+            "p110",
+            "p111",
+            "p112",
+            "p113",
+            "p114",
+            "p115",
+            "p116",
+            "p117",
+            "p118",
+            "p119",
+            "p120",
+            "p121",
+            "p122"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 123,
+            "start_column": 0,
+            "end_line": 125,
+            "end_column": 136
+          },
+          "passage_ids": [
+            "p123",
+            "p124",
+            "p125_1"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 percobaan melakukan kejahatan jika niat itu telah ternyata dari permulaan pelaksanaan dan tidak selesainya pelaksanaan itu bukan semata mata disebabkan karena kehendaknya sendiri",
+          "source_span": {
+            "start_line": 125,
+            "start_column": 136,
+            "end_line": 129,
+            "end_column": 129
+          },
+          "passage_ids": [
+            "p125_2",
+            "p126",
+            "p127",
+            "p128",
+            "p129"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "ad 5 unsur untuk masuk ketempat kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 130,
+            "start_column": 0,
+            "end_line": 132,
+            "end_column": 113
+          },
+          "passage_ids": [
+            "p130",
+            "p131",
+            "p132"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 92,
+    "end_line": 132,
+    "source_span": {
+      "start_line": 92,
+      "start_column": 0,
+      "end_line": 132,
+      "end_column": 113
+    },
+    "notes": [
+      "The Ad 2 heading begins inline after the Ad 1 conclusion on line 102; the Ad 4 heading begins inline after a fragment completing Ad 3 on line 125. Boundaries split at exact character columns."
+    ]
+  }
+}

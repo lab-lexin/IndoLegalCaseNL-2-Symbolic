@@ -1,0 +1,614 @@
+{
+  "packet_id": "409965780f757c93ca78e7eb3ce1c6e5",
+  "case_id": "409965780f757c93ca78e7eb3ce1c6e5",
+  "case_label": "409965780f757c93ca78e7eb3ce1c6e5.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/409965780f757c93ca78e7eb3ce1c6e5.xml",
+    "sha256": "c8626bb64deda09770380c3e77a95d724c09ee77a12d75efb4ab2d9426495765",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 barang siapa",
+      "line": 285,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 17,
+      "id": "p285"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah orang sebagai manusia atau badan hukum atau korporasi yang dapat dipertanggungjawabkan atas perbuatan yang dilakukan in casu dalam perkara ini yang dimaksud dengan barang siapa adalah terdakwa setiyono alias tiyo bin slamet yang diajukan oleh penuntut umum sebagai terdakwa dalam persidangan dimana baik saksi saksi maupun terdakwa telah menerangkan bahwa baik identitas maupun orangnya terdakwa adalah orang yang bernama terdakwa setiyono alias tiyo bin slamet sehingga oleh karenanya unsur hukum barang siapa ini telah terpenuhi",
+      "line": 286,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 587,
+      "id": "p286"
+    },
+    {
+      "text": "ad 2 mengambil sesuatu barang yang seluruhnya atau sebagian milik orang lain",
+      "line": 287,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 76,
+      "id": "p287"
+    },
+    {
+      "text": "menimbang bahwa perbuatan mengambil barang yang disyaratkan dalam hal ini adalah termasuk juga memindahkan barang yang mempunyai nilai ekonomis dari suatu tempat ke tempat lainnya dan barang tersebut dikuasai sepenuhnya secara nyata dalam pengertian secara meteriil mengambil adalah suatu tingkah laku yang disengaja pada umumnya dengan menggunakan jari jari tangan yang kemudian diarahkan pada suatu benda menyentuh memegang mengangkat lalu membawa dan memindahkan ke tempat lain atau dalam kekuasaannya",
+      "line": 288,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 504,
+      "id": "p288"
+    },
+    {
+      "text": "pengambilan telah selesai jika barang berada pada pelaku",
+      "line": 289,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 56,
+      "id": "p289"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan sebagian kepunyaan orang lain adalah bahwa barang sebagai objek tidak perlu kepunyaan orang lain secara keseluruhan sebagian dari barang tersebut dapat menjadi objek walaupun sebagian lagi adalah kepunyaan pelaku sendiri",
+      "line": 290,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 257,
+      "id": "p290"
+    },
+    {
+      "text": "menimbang bahwa oleh karena unsur ini berkaitan erat dengan pasal 53 maka pertimbangannya juga menyertakan unsur dalam pasal tersebut",
+      "line": 291,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 133,
+      "id": "p291"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta dipersidangan bahwa berawal pada hari sabtu tanggal 3 juni 2017 saksi rasidi alias kantong dalam perkara lain menghubungi terdakwa melalui sms dengan maksud mengajak mencuri didaerah cepogo kab boyolali kemudian terdakwa berangkat menuju rumah saksi rasidi dengan menggunakan sepeda motor suzuki smash",
+      "line": 292,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 341,
+      "id": "p292"
+    },
+    {
+      "text": "bahwa terdakwa diberitahu ciri ciri korban saksi suparmo yaitu seperti pak raden yang akan dicuri uangnya tersebut serta lokasi kios korban saksi suparmo dimana saksi rasidi mendapatkan informasinya dari saksi anik yang pernah berkerja dirumah saksi suparmo",
+      "line": 293,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 257,
+      "id": "p293"
+    },
+    {
+      "text": "bahwa terdakwa diberi tugas untuk mengawasi korban saksi suparmo dipasar cepogo serta memberitahukan jika korban saksi suparmo sudah keluar dari pasar cepogo melalui handphone",
+      "line": 294,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 175,
+      "id": "p294"
+    },
+    {
+      "text": "bahwa terdakwa dan saksi rasidi berangkat bersama sama ke pasar cepogo dengan mengendarai kendaraan sendiri sendiri dimana terdakwa menggunakan sepeda motor suzuki smash dan saksi rasidi menggunakan sepeda motor yamaha mio gt kemudian terdakwa mencari kios korban saksi suparmo untuk mengawasi sedangkan saksi rasidi menunggu di lapangan mliwis cepogo",
+      "line": 295,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 351,
+      "id": "p295"
+    },
+    {
+      "text": "bahwa sekitar jam 15 00 wib terdakwa mengirim sms kepada saksi rasidi yang isinya korban saksi suparmo sudah keluar dari pasar cepogo dan membawa plastik warna hitam serta mengendarai kendaraan _unk_ warna hitam dijawab saksi rasidi mengerti selanjutnya terdakwa pulang kerumah saksi rasidi",
+      "line": 296,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 290,
+      "id": "p296"
+    },
+    {
+      "text": "bahwa saksi rasidi mengikuti korban saksi suparmo sampai saksi suparmo berhenti untuk menjemput istrinya saat itu saksi rasidi berhenti mempersiapkan senjata rakitan yang sudah dibawa",
+      "line": 297,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 183,
+      "id": "p297"
+    },
+    {
+      "text": "bahwa setelah saksi suparmo bersama isterinya sampai dirumah sekitar pukul 15 30 wib di dk krajan rt 04 rw 02 ds paras kec cepogo kab boyolali dan akan keluar dari mobil kemudian saksi rasidi turun dari motor yang diparkir didepan rumah disamping mobil terus mendekati isterinya saksi suparmo dan bilang njaluk duwite bu minta uangnya bu sampai 2 dua kali",
+      "line": 298,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 355,
+      "id": "p298"
+    },
+    {
+      "text": "bahwa saksi rasidi sempat tarik menarik uang tersebut dengan saksi suparmo dan pada saat tarik menarik tersebut saksi suparmo dan isterinya berteriak dan tiba tiba muncul anaknya korban tri darmoko yang mau membantu saksi suparmo karena saksi rasidi panik kemudian saksi menembakan senjata api rakitan kearah korban tri darmoko setelah senjata rakitan tersebut meletus kemudian saksi rasidi panik dan melarikan diri pulang kerumah dan saksi rasidi sempat sms kepada terdakwa kalau zonk tidak dapat",
+      "line": 299,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 497,
+      "id": "p299"
+    },
+    {
+      "text": "menimbang bahwa dari uraian tersebut bahwa saksi rasidi telah berusaha mengambil suatu barang yaitu uang sejumlah rp 10 000 000 00 sepuluh juta rupiah milik saksi suparmo dan sempat ada tarik menarik akan tetapi tidak berhasil karena munculnya korban tri darmoko dengan demikian maka unsur hukum mengambil sesuatu barang seluruhnya atau sebagian milik orang lain telah terpenuhi",
+      "line": 300,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 378,
+      "id": "p300"
+    },
+    {
+      "text": "ad 3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 301,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "p301"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum tersebut diatas bahwa terdakwa diajak bekerja oleh saksi rasidi yang berarti mencuri sudah diketahui oleh terdakwa serta diberitahu akan tugasnya terdakwa yaitu mengawasi dan melaporkan saksi suparmo keluar dari tokonya kepada saksi rasidi dan berdasarkan keterangan saksi rasidi apabila berhasil mengambil barang berupa uang tersebut akan dibagi dua dengan terdakwa serta akan diberikan kepada saksi anik",
+      "line": 302,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 444,
+      "id": "p302"
+    },
+    {
+      "text": "menimbang bahwa perbuatan terdakwa mau bekerja dengan memberi bantuan sesuai dengan tuganya tersebut karena adanya imbalan akan diberikan uang oleh saksi rasidi dengan demikian maka unsur hukum dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi pula",
+      "line": 303,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 264,
+      "id": "p303"
+    },
+    {
+      "text": "ad 4 didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 304,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 294,
+      "id": "p304"
+    },
+    {
+      "text": "menimbang bahwa unsur hukum ini bersifat alternatif hal ini terlihat dari tanda koma dan kata sambung atau dalam perumusannya sehingga dengan terpenuhinya salah satu kriteria dalam unsur hukum ini maka unsur hukum ini telah terpenuhi pula",
+      "line": 305,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 238,
+      "id": "p305"
+    },
+    {
+      "text": "menimbang bahwa arti kekerasan adalah setiap perbuatan yang menggunakan tenaga badan yang tidak ringan dengan menggunakan fisik sedangkan dalam pasal 89 kuhp menyatakan yang disamakan kekerasan yaitu membuat orang pingsan atau tidak berdaya",
+      "line": 306,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 240,
+      "id": "p306"
+    },
+    {
+      "text": "menimbang bahwa ancaman kekerasan adalah perbuatan yang sedimikian rupa hingga menimbulkan akibat rasa takut atau cemas pada orang yang diancam",
+      "line": 307,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 143,
+      "id": "p307"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum tersebut bahwa dari keterangan terdakwa dan keterangan para saksi bahwa bahwa setelah saksi suparmo bersama isterinya sampai dirumah sekitar pukul 15 30 wib di dk krajan rt 04 rw 02 ds paras kec cepogo kab boyolali dan akan keluar dari mobil kemudian saksi rasidi turun dari motor yang diparkir didepan rumah disamping mobil terus mendekati isterinya saksi suparmo dan bilang njaluk duwite bu minta uangnya bu sampai 2 dua kali dijawab isteri saksi suparmo lha kowe sopo kog arep njaluk duitku lah kamu siapa minta uang saya kemudian spontan saksi rasidi mencoba membuka pintu mobil samping kiri sampai adanya tarik menarik setelah terbuka saksi rasidi sempat mengatakan tak tembak yen ra mbok kek ke tak tembak kalau tidak dikasih sambil saksi rasidi meraih uang yang berada di jok tengah mobil",
+      "line": 308,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 834,
+      "id": "p308"
+    },
+    {
+      "text": "mneimbang bahwa saksi rasidi sempat tarik menarik uang tersebut dengan saksi suparmo dan pada saat tarik menarik tersebut saksi suparmo dan isterinya berteriak dan tiba tiba muncul anaknya korban tri darmoko yang mau membantu saksi suparmo karena saksi rasidi panik kemudian saksi menembakan senjata api rakitan kearah korban tri darmoko setelah senjata rakitan tersebut meletus kemudian saksi rasidi panik dan melarikan diri pulang kerumah",
+      "line": 309,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 440,
+      "id": "p309"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian tersebut diatas bahwa sebelum saksi rasidi mengambil uang yang dibungkus plastik hitam saksi rasidi mengeluarkan kata kata tak tembak yen ra mbok kek ke tak tembak kalau tidak dikasih sambil meraih uang sehingga saksi suparmo tarik menarik dengan saksi rasidi akibat tersebut istri saksi suparmo ketakutan dan berteriak minta tolong hingga korban tri darmoko datang sehingga dapat diartikan melakukan ancamankekerasan untuk mempermudah pencurian dengan demikian maka unsur hukum ini telah terpenuhi pula",
+      "line": 310,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 538,
+      "id": "p310"
+    },
+    {
+      "text": "ad 5 mengakibatkan luka berat atau kematian dan dilakukan dua orang atau lebih dengan bersekutu",
+      "line": 311,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "p311"
+    },
+    {
+      "text": "menimbang bahwa unsur hukum ini bersifat alternatif hal ini terlihat dari tanda koma dan kata sambung atau dalam perumusannya sehingga dengan terpenuhinya salah satu kriteria dalam unsur hukum ini maka unsur hukum ini telah terpenuhi pula",
+      "line": 312,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 238,
+      "id": "p312"
+    },
+    {
+      "text": "menimbang bahwa didalam dakwaan penuntut umum juga mencantumkan ayat 3 yaitu mengakibatkan kematian dan oleh karena unsur ini juga terdapat dalam unsur ke 4 sehingga pertimbangannya menjadi satu kesatuan dalam unsur ini",
+      "line": 313,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 219,
+      "id": "p313"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum tersebut dan uraian tersebut diatas bahwa terdakwa sekitar jam 15 00 wib terdakwa mengirim sms kepada saksi rasidi yang isinya korban saksi suparmo sudah keluar dari pasar cepogo dan membawa plastik warna hitam serta mengendarai kendaraan _unk_ warna hitam dijawab saksi rasidi mengerti dengan informasi dari terdakwa tersebut kemudian saksi rasidi mengikuti saksi suparmo sampai kerumah saksi suparmo di dk krajan rt 04 rw 02 ds paras kec cepogo kab boyolali di saat akan keluar dari mobil saksi rasidi turun dari motor yang diparkir didepan rumah disamping mobil terus mendekati isterinya saksi suparmo dan bilang njaluk duwite bu minta uangnya bu sampai 2 dua kali dijawab isteri saksi suparmo lha kowe sopo kog arep njaluk duitku lah kamu siapa minta uang saya kemudian spontan saksi rasidi mencoba membuka pintu mobil samping kiri sampai adanya tarik menarik setelah terbuka saksi rasidi sempat mengatakan tak tembak yen ra mbok kek ke tak tembak kalau tidak dikasih sambil saksi rasidi meraih uang yang berada di jok tengah mobil",
+      "line": 314,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 1074,
+      "id": "p314"
+    },
+    {
+      "text": "mneimbang bahwa saksi rasidi sempat tarik menarik uang tersebut dengan saksi suparmo dan pada saat tarik menarik tersebut saksi suparmo dan isterinya berteriak dan tiba tiba muncul anaknya korban tri darmoko yang mau membantu saksi suparmo karena saksi rasidi panik kemudian saksi rasidi menembakan senjata api rakitan kearah korban tri darmoko setelah senjata rakitan tersebut meletus kemudian saksi rasidi panik dan melarikan diri pulang kerumah",
+      "line": 315,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 447,
+      "id": "p315"
+    },
+    {
+      "text": "menimbang bahwa akibat perbuatan saksi rasidi tersebut mengakibatkan korban tri darmoko meninggal dunia sesuai dengan visum et repertum nomor 042 ikf ml vi ll 2017 yang ditanda tangani oleh dr hari wujoso dr sp f m m dokter jaga pada instalasi kedokteran forensik dan medikolegal rsud dr",
+      "line": 316,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 287,
+      "id": "p316"
+    },
+    {
+      "text": "moewardi dengan kesimpulan korban jenis kelamin laki laki dengan identitas jelas meninggal karena pendarahan akibat ter lubang nya jantung akibat luka tembak",
+      "line": 317,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 157,
+      "id": "p317"
+    },
+    {
+      "text": "menimban bahwa dengan demikian adanya kerjasama antara terdakwa dengan rasidi serta informasi dari saksi anik yang sebelumnya memberikan informasi kepada saksi rasidi kalau saksi suparmo sering membawa uang kalau pulang dari pasar dengan demikian maka unsur hukum ini telah terpenuhi pula",
+      "line": 318,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 288,
+      "id": "p318"
+    },
+    {
+      "text": "ad 6 dilakukan dimalam hari di dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya atau dijalan umum atau diatas kereta atau trem yang bergerak",
+      "line": 319,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 153,
+      "id": "p319"
+    },
+    {
+      "text": "menimbang bahwa unsur hukum ini bersifat alternatif hal ini terlihat dari tanda koma dan kata sambung atau dalam perumusannya sehingga dengan terpenuhinya salah satu kriteria dalam unsur hukum ini maka unsur hukum ini telah terpenuhi pula",
+      "line": 320,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 238,
+      "id": "p320"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum tersebut dan uraian tersebut diatas bahwa terdakwa sekitar jam 15 00 wib terdakwa mengirim sms kepada saksi rasidi yang isinya korban saksi suparmo sudah keluar dari pasar cepogo dan membawa plastik warna hitam serta mengendarai kendaraan _unk_ warna hitam dijawab saksi rasidi mengerti dalam terdakwa memberikan informasi tersebut saat itu terdakwa berada dijalan atau disekita pasar yang artinya dijalan umum sedangkan perbuatan saksi rasidi yang melakukan pengambilan barang berupa uang di rumah saksi suparmo dengan demikian maka unsur hukum ini telah terpenuhi pula",
+      "line": 321,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 609,
+      "id": "p321"
+    },
+    {
+      "text": "ad 7 perbuatan tidak selesai bukan semata mata disebabkan oleh kehendaknya sendiri",
+      "line": 322,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "p322"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum tersebut dan uraian tersebut diatas bahwa saksi rasidi pada akhirnya tidak berhasil mengambil barang berupa uang dari saksi suparmo dikarenakan pada saat saksi rasidi tarik menarik bungkusan yang berupa uang tersebut disaat itu istri saksi suparmo berteriak minta tolong sehingga datanglah korban tri darmoko yang bilang ditangani wae pak rasah wedi karena saksi rasidi panik kemudian saksi rasidi menembak senjata api rakitan kearah korban tri darmoko setelah senjata rakitan tersebut meletus kemudian saksi rasidi panik dan melarikan diri pulang kerumah dan sempat mengirim sms kepada terdakwa zonk dengan demikian maka unsur hukum ini telah terpenuhi pula",
+      "line": 323,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 697,
+      "id": "p323"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis akan mempertimbangkan apakah dari rangkaian perbuatan terdakwa tersebut terdakwa terbukti bersalah atau tidak atas pasal yang didakwakan kepadanya",
+      "line": 275,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 182,
+      "id": "c275"
+    },
+    {
+      "text": "menimbang bahwa terdakwa dipersidangan oleh penuntut umum didakwa secara alternatif maka majelis hakim dapat langsung memilih salah satu dari dakwaan penuntut umum yaitu apakah dakwaan kesatu atau kedua yang cocok dengan fakta hukum dipersidangan majelis hakim akan mempertimbangkan dakwaan kesatu dan dalam hal ini majelis tidak sependapat dengan penuntut umum dalam penulisan pasal yang didakwakan sehingga majelis berpendapat penulisannya adalah sebagai berikut yaitu terdakwa melakukan tindak pidana sebagaimana diatur dalam pasal 365 ayat 3 dan 4 jo pasal 53 kitab undang undang hukum pidana kuhp yang mempunyai unsur unsur hukum sebagai berikut",
+      "line": 276,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 650,
+      "id": "c276"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 277,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c277"
+    },
+    {
+      "text": "2 mengambil sesuatu barang yang seluruhnya atau sebagian milik orang lain",
+      "line": 278,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 73,
+      "id": "c278"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 279,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c279"
+    },
+    {
+      "text": "4 didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 280,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 291,
+      "id": "c280"
+    },
+    {
+      "text": "5 mengakibatkan luka berat atau kematian dan dilakukan dua orang atau lebih dengan bersekutu",
+      "line": 281,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c281"
+    },
+    {
+      "text": "6 dilakukan dimalam hari di dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya atau dijalan umum atau diatas kereta atau trem yang bergerak",
+      "line": 282,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 150,
+      "id": "c282"
+    },
+    {
+      "text": "7 perbuatan tidak selesai bukan semata mata disebabkan oleh kehendaknya sendiri",
+      "line": 283,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 79,
+      "id": "c283"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur hukum tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 284,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 98,
+      "id": "c284"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat 3 dan 4 jo Pasal 53 KUHP"
+      ],
+      "charge": "dakwaan kesatu (primair)",
+      "source_span": {
+        "start_line": 275,
+        "start_column": 0,
+        "end_line": 323,
+        "end_column": 697
+      },
+      "passage_ids": [
+        "p285",
+        "p286",
+        "p287",
+        "p288",
+        "p289",
+        "p290",
+        "p291",
+        "p292",
+        "p293",
+        "p294",
+        "p295",
+        "p296",
+        "p297",
+        "p298",
+        "p299",
+        "p300",
+        "p301",
+        "p302",
+        "p303",
+        "p304",
+        "p305",
+        "p306",
+        "p307",
+        "p308",
+        "p309",
+        "p310",
+        "p311",
+        "p312",
+        "p313",
+        "p314",
+        "p315",
+        "p316",
+        "p317",
+        "p318",
+        "p319",
+        "p320",
+        "p321",
+        "p322",
+        "p323"
+      ],
+      "context_ids": [
+        "c275",
+        "c276",
+        "c277",
+        "c278",
+        "c279",
+        "c280",
+        "c281",
+        "c282",
+        "c283",
+        "c284"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 barang siapa",
+          "source_span": {
+            "start_line": 285,
+            "start_column": 0,
+            "end_line": 286,
+            "end_column": 587
+          },
+          "passage_ids": [
+            "p285",
+            "p286"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 mengambil sesuatu barang yang seluruhnya atau sebagian milik orang lain",
+          "source_span": {
+            "start_line": 287,
+            "start_column": 0,
+            "end_line": 300,
+            "end_column": 378
+          },
+          "passage_ids": [
+            "p287",
+            "p288",
+            "p289",
+            "p290",
+            "p291",
+            "p292",
+            "p293",
+            "p294",
+            "p295",
+            "p296",
+            "p297",
+            "p298",
+            "p299",
+            "p300"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 301,
+            "start_column": 0,
+            "end_line": 303,
+            "end_column": 264
+          },
+          "passage_ids": [
+            "p301",
+            "p302",
+            "p303"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+          "source_span": {
+            "start_line": 304,
+            "start_column": 0,
+            "end_line": 310,
+            "end_column": 538
+          },
+          "passage_ids": [
+            "p304",
+            "p305",
+            "p306",
+            "p307",
+            "p308",
+            "p309",
+            "p310"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "ad 5 mengakibatkan luka berat atau kematian dan dilakukan dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 311,
+            "start_column": 0,
+            "end_line": 318,
+            "end_column": 288
+          },
+          "passage_ids": [
+            "p311",
+            "p312",
+            "p313",
+            "p314",
+            "p315",
+            "p316",
+            "p317",
+            "p318"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "ad 6 dilakukan dimalam hari di dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya atau dijalan umum atau diatas kereta atau trem yang bergerak",
+          "source_span": {
+            "start_line": 319,
+            "start_column": 0,
+            "end_line": 321,
+            "end_column": 609
+          },
+          "passage_ids": [
+            "p319",
+            "p320",
+            "p321"
+          ]
+        },
+        {
+          "id": "a1_u7",
+          "heading": "ad 7 perbuatan tidak selesai bukan semata mata disebabkan oleh kehendaknya sendiri",
+          "source_span": {
+            "start_line": 322,
+            "start_column": 0,
+            "end_line": 323,
+            "end_column": 697
+          },
+          "passage_ids": [
+            "p322",
+            "p323"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 275,
+    "end_line": 323,
+    "source_span": {
+      "start_line": 275,
+      "start_column": 0,
+      "end_line": 323,
+      "end_column": 697
+    },
+    "notes": [
+      "Sumber memuat ejaan rusak pada pertimbangan unsur, termasuk mneimbang dan menimban; rentang dipertahankan persis."
+    ]
+  }
+}

@@ -1,0 +1,824 @@
+{
+  "packet_id": "fdff8743c67710791a8140da4f61c228",
+  "case_id": "fdff8743c67710791a8140da4f61c228",
+  "case_label": "fdff8743c67710791a8140da4f61c228.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/fdff8743c67710791a8140da4f61c228.xml",
+    "sha256": "06336e918fc046009863447fb079882d6c689587cfee113f4fe82144343cd5ec",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 151,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p151"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barangsiapa adalah setiap orang subyek hukum sebagai pendukung hak dan kewajiban dan kepadanya dapat diminta pertanggungjawaban atas perbuatan yang dilakukannya",
+      "line": 152,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 197,
+      "id": "p152"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum di dalam persidangan diperoleh di antara lain",
+      "line": 153,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 91,
+      "id": "p153"
+    },
+    {
+      "text": "bahwa di dalam persidangan terdakwa telah menerangkan bahwa ia adalah orang atau pribadi yang beridentitas seperti yang disebutkan dalam surat dakwaan penuntut umum",
+      "line": 154,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 164,
+      "id": "p154"
+    },
+    {
+      "text": "bahwa berdasarkan fakta yang terungkap dalam persidangan terdakwa mengaku sehat jasmani dan rohani hal ini terbukti bahwa terdakwa dapat mengingat dan menjelaskan secara urut dan rinci segala sesuatu hal yang berkaitan dengan perkara in i sehingga terdakwa dapat mempertanggung jawabkan segala perbuatannya termasuk pula perbuatan yang telah dilakukannya dalam perkara ini",
+      "line": 155,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 372,
+      "id": "p155"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan penjelasan unsur unsur dan fakta fakta hukum diatas majelis hakim berkesimpulan bahwa terdakwa adalah orang atau pribadi yang sama dengan yang disebutkan dalam surat dakwaan yang dalam persidangan terdakwa dapat mengingat dan menjelaskan secara urut dan rinci segala sesuatu hal yang berkaitan dengan perkara ini sehingga terdakwa dapat mempertanggung jawabkan segala perbuatannya termasuk pula perbuatan yang telah dilakukannya dalam perkara ini",
+      "line": 156,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 474,
+      "id": "p156"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan kesimpulan tersebut majelis hakim berpendapat bahwa unsur barangsiapa telah terpenuhi",
+      "line": 157,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 113,
+      "id": "p157"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 158,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 86,
+      "id": "p158"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud oleh unsur kedua tersebut adalah",
+      "line": 159,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 62,
+      "id": "p159"
+    },
+    {
+      "text": "barang adalah setiap benda berwujud maupun tidak berwujud yang sebagian atau seluruhnya milik orang lain adalah barang diambil",
+      "line": 160,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 126,
+      "id": "p160"
+    },
+    {
+      "text": "mengambil adalah memindahkan sesuatu barang dari tempat semula ke tempat lain sehingga barang yang dipindahkan itu berada dibawah penguasaan dan kekuasaan orang yang memindahkannya",
+      "line": 161,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 180,
+      "id": "p161"
+    },
+    {
+      "text": "mempunyai nilai dan berharga serta mempunyai manfaat bagi pemiliknya",
+      "line": 162,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p162"
+    },
+    {
+      "text": "dikuasai disimpan maupun dijual oleh terdakwa bukan milik terdakwa",
+      "line": 163,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 66,
+      "id": "p163"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum di dalam persidangan diperoleh antara lain",
+      "line": 164,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 81,
+      "id": "p164"
+    },
+    {
+      "text": "bahwa terdakwa bersama dengan sdr komari pada hari senin tanggal 27 mei 2019 sekitar pukul 02 30 03 00 wib dirumah saksi retno endah hadiyati jl veteran no 99 ds joho kec mojolaban kab sukoharjo mengambil barang barang berupa burung milik saksi retno endah hadiyati dengan memanjat pagar tembok pembatas dengan menggunakan tangga yang terbuat dari bambu lewat samping kiri rumah saksi retno endah hadiyati setelah berhasil masuk pekarangan rumah korban bagian belakang langsung kemudian terdakwa menuju rumah yang didalamnya banyak burung love bird sesampainya didepan pintu ternyata pintu tersebut dikunci kemudian oleh sdr komari daun pintu yang sony terkunci dirusak dengan cara dicongkel pakai linggis yang sudah terdakwa persiapkan bahwa saksi retno endah hadiyati mengalami kerugian sebesar rp",
+      "line": 165,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 799,
+      "id": "p165"
+    },
+    {
+      "text": "bahwa pada waktu mengambil burung love bird tersebut terdakwa dan bawa dari rumah setelah mengambil burung terdakwa dan sdr komari bergegas pergi dan saat mau keluar lewat pagar tembok aksi pencurian diketahui oleh 3 orang yang tidak terdakwa kenal lalu terdakwa ditangkap",
+      "line": 166,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 272,
+      "id": "p166"
+    },
+    {
+      "text": "bahwa barang barang yang diambil berupa 21 dua puluh satu pasang burung love bird 42 ekor yang jenisnya terdiri dari seplit biola 1 pasang pb 5 pasang biru langit 5 pasang bs vio 2 pasang mouv 3 pasang paskun pasbir 2 pasang dan biru laut 3 pasang",
+      "line": 167,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 247,
+      "id": "p167"
+    },
+    {
+      "text": "30 000 000 tiga puluh juta rupiah",
+      "line": 168,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 33,
+      "id": "p168"
+    },
+    {
+      "text": "sdr komari tidak meminta ijin pemiliknya",
+      "line": 169,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 40,
+      "id": "p169"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan penjelasan unsur unsur dan fakta fakta hukum diatas majelis hakim berkesimpulan bahwa terdakwa bersama dengan sdr komari pada hari senin tanggal 27 mei 2019 sekitar pukul 02 30 03 00 wib dirumah saksi retno endah hadiyati mengambil barang barang berupa 21 dua puluh satu pasang burung love bird 42 ekor yang jenisnya terdiri dari seplit biola 1 pasang pb 5 pasang biru langit 5 pasang bs vio 2 pasang mouv 3 pasang paskun pasbir 2 pasang dan biru laut 3 pasang tanpa seijin dan sepengetahuan dari pemiliknya yaitu retno endah hadiyati yang mengakibatkan kerugian kurang lebih sebesar sebesar rp 30 000 000 tiga puluh juta rupiah",
+      "line": 170,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 656,
+      "id": "p170"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan kesimpulan tersebut majelis hakim berpendapat bahwa unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain telah terpenuhi",
+      "line": 171,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 177,
+      "id": "p171"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 172,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p172"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan maksud untuk dimiliki secara melawan hukum adalah mempunyai kehendak keinginan atau tujuan dari pelaku untuk memiliki barang tanpa hak atau izin dari pemiliknya atau terlebih dahulu mendapat persetujuan dari pemilik barang tersebut atau terdakwa mengetahui dan menyadari barang yang diambilnya tersebut bertentangan dengan hukum dan merugikan pemiliknya",
+      "line": 173,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 390,
+      "id": "p173"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum di dalam persidangan diperoleh antara lain",
+      "line": 174,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 81,
+      "id": "p174"
+    },
+    {
+      "text": "bahwa terdakwa mengambil 21 dua puluh satu pasang burung love bird 42 ekor yang jenisnya terdiri dari seplit biola 1 pasang pb pasang biru langit 5 pasang bs vio 2 pasang mouv 3 pasang paskun pasbir 2 pasang dan biru laut 3 pasang milik saksi retno endah hadiyati adalah untuk menguasai barang barang tersebut kemudian dijual dan uangnya dipakai untuk keperluan atau kebutuhan hidup sehari hari",
+      "line": 175,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 394,
+      "id": "p175"
+    },
+    {
+      "text": "bahwa terdakwa mengambil barang barang tersebut tanpa seijin dan sepengetahuan dari pemiliknya yaitu saksi retno endah hadiyati",
+      "line": 176,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "p176"
+    },
+    {
+      "text": "bahwa saksi retno endah hadiyati akibat kejadian tersebut mengalami kerugian kurang lebih sebesar rp 30 000 000 tiga puluh juta rupiah",
+      "line": 177,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 134,
+      "id": "p177"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan penjelasan unsur unsur dan fakta fakta hukum diatas majelis hakim berkesimpulan bahwa maksud terdakwa mengambil",
+      "line": 178,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 139,
+      "id": "p178"
+    },
+    {
+      "text": "bahwa terdakwa mengambil 21 dua puluh satu pasang burung love bird 42 ekor yang jenisnya terdiri dari seplit biola 1 pasang pb 5 pasang biru langit 5 pasang bs vio 2 pasang mouv 3 pasang paskun pasbir 2 pasang dan biru laut 3 pasang milik saksi retno endah hadiyati adalah untuk menguasai barang barang tersebut kemudian dijual dan uangnya dipakai untuk keperluan atau kebutuhan hidup sehari hari tanpa seijin dan sepengetahuan dari pemiliknya yaitu saksi retno endah hadiyati yang mengakibatkan kerugian kurang lebih sebesar rp 30 000 000 tiga puluh juta rupiah",
+      "line": 179,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 562,
+      "id": "p179"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan kesimpulan tersebut majelis hakim berpendapat bahwa unsur dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi",
+      "line": 180,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 151,
+      "id": "p180"
+    },
+    {
+      "text": "ad 4 unsur di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 181,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 185,
+      "id": "p181"
+    },
+    {
+      "text": "menimbang bahwa unsur ini mengandung beberapa sub unsur yang bersifat alternatif dalam arti jika salah satu sub unsur telah terpenuhi maka unsur ini dianggap terpenuhi",
+      "line": 182,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 167,
+      "id": "p182"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud oleh unsur keempat tersebut adalah",
+      "line": 183,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 64,
+      "id": "p183"
+    },
+    {
+      "text": "waktu malam menurut ketentuan pasal 98 kuhp adalah waktu antara matahari terbenam dan matahari terbit",
+      "line": 184,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 101,
+      "id": "p184"
+    },
+    {
+      "text": "rumah adalah tempat yang dipergunakan sebagai tempat tinggal siang dan malam sebuah gudang toko gubuk gerbong kereta api dan petak petak kamar dalam perahu apabila siang dan malam dipergunakan sebagai tempat tinggal juga termasuk dalam kategori pengertian rumah",
+      "line": 185,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 261,
+      "id": "p185"
+    },
+    {
+      "text": "pekarangan tertutup adalah suatu pekarangan yang sekelilingnya ada pagarnya seperti pagar tembok pagar bambu pagar kawat pagar tumbuh tumbuhan yang hidup dan tanda tanda lain yang dianggap sebagai batas",
+      "line": 186,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 202,
+      "id": "p186"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum di dalam persidangan diperoleh antara lain",
+      "line": 187,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 81,
+      "id": "p187"
+    },
+    {
+      "text": "bahwa peristiwa pencurian terjadi pada hari senin tanggal 27 mei 2019 sekitar pukul 02 30 03 00 wib dirumah saksi retno endah hadiyati jl veteran no 99 ds joho kec mojolaban kab sukoharjo",
+      "line": 188,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 187,
+      "id": "p188"
+    },
+    {
+      "text": "bahwa tempat kejadian peristiwa pencurian tersebut dirumah saksi retno endah hadiyati jl veteran no 99 ds joho kec mojolaban kab sukoharjo",
+      "line": 189,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 138,
+      "id": "p189"
+    },
+    {
+      "text": "bahwa terdakwa mengambil barang barang berupa 21 dua puluh satu pasang burung love bird 42 ekor yang jenisnya terdiri dari seplit biola 1 pasang pb 5 pasang biru langit 5 pasang bs vio 2 pasang mouv 3 pasang paskun pasbir 2 pasang dan biru laut 3 pasang",
+      "line": 190,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 253,
+      "id": "p190"
+    },
+    {
+      "text": "terdakwa mengambil barang barang tersebut tanpa seijin dan sepengetahuan dari pemiliknya yaitu saksi retno endah hadiyati",
+      "line": 191,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 121,
+      "id": "p191"
+    },
+    {
+      "text": "saksi retno endah hadiyati akibat kejadian tersebut mengalami kerugian kurang lebih sebesar rp 30 000 000 tiga puluh juta rupiah",
+      "line": 192,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 128,
+      "id": "p192"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan penjelasan unsur tersebut dan fakta fakta hukum majelis hakim berkesimpulan bahwa terdakwa mengambil barang barang berupa 21 dua puluh satu pasang burung love bird 42 ekor yang jenisnya terdiri dari seplit biola 1 pasang pb 5 pasang biru langit 5 pasang bs vio 2 pasang mouv 3 pasang paskun pasbir 2 pasang dan biru laut 3 pasang pada hari senin tanggal 27 mei 2019 sekitar pukul 02 30 03 00 wib dirumah saksi retno endah hadiyati jl veteran no 99 ds joho kec mojolaban kab sukoharjo tanpa seijin dan sepengetahuan dari pemiliknya saksi retno endah hadiyati yang mengakibatkan kerugian kurang lebih sebesar rp 30 000 000 tiga puluh juta rupiah",
+      "line": 193,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 671,
+      "id": "p193"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan kesimpulan tersebut majelis hakim berpendapat bahwa unsur di waktu malam dalam sebuah rumah atau pekarangan tertutup yang adanya rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak telah terpenuhi",
+      "line": 194,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 279,
+      "id": "p194"
+    },
+    {
+      "text": "ad 4 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 195,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p195"
+    },
+    {
+      "text": "menimbang bahwa untuk dikatakan bekerja sama atau bersekutu sebagaimana disebutkan dalam unsur ini para terdakwa harus memiliki kesadaran secara sadar yang berarti antara terdakwa satu dengan yang lain memiliki kesamaan maksud terhadap tindak pidana yang diperbuat selain itu para terdakwa juga harus memiliki kesadaran secara fisik yang berarti adanya kerjasama yang erat antara para terdakwa untuk melakukan suatu perbuatan tindak pidana",
+      "line": 196,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 439,
+      "id": "p196"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum di dalam persidangan diperoleh antara lain",
+      "line": 197,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 81,
+      "id": "p197"
+    },
+    {
+      "text": "bahwa terdakwa bersama dengan sdr komari pada hari senin tanggal 27 mei 2019 sekitar pukul 02 30 03 00 wib dirumah saksi retno endah hadiyati jl veteran no 99 ds joho kec mojolaban kab sukoharjo mengambil barang barang berupa 21 dua puluh satu pasang burung love bird 42 ekor milik saksi retno endah hadiyati dengan memanjat pagar tembok pembatas dengan menggunakan tangga yang terbuat dari bambu lewat samping kiri rumah saksi retno endah hadiyati setelah berhasil masuk pekarangan rumah korban bagian belakang langsung kemudian terdakwa menuju rumah yang didalamnya banyak burung love bird sesampainya didepan pintu ternyata pintu tersebut dikunci kemudian oleh sdr komari daun pintu yang sony terkunci dirusak dengan cara dicongkel pakai linggis yang sudah terdakwa persiapkan bawa dari rumah setelah mengambil burung terdakwa dan sdr komari bergegas pergi dan saat mau keluar lewat pagar tembok aksi pencurian diketahui oleh 3 orang yang tidak terdakwa kenal lalu terdakwa ditangkap",
+      "line": 198,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 986,
+      "id": "p198"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan penjelasan unsur tersebut dan fakta fakta hukum majelis hakim berkesimpulan terdakwa melaukan pencurian tersebut bersama sama dengan sdr komari mengambil barang barang berupa berupa 21 dua puluh satu pasang burung love bird 42 ekor milik saksi retno endah hadiyati",
+      "line": 199,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 292,
+      "id": "p199"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan kesimpulan tersebut majelis hakim berpendapat bahwa unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu telah terpenuhi",
+      "line": 200,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 159,
+      "id": "p200"
+    },
+    {
+      "text": "ad 5 unsur yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 201,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 227,
+      "id": "p201"
+    },
+    {
+      "text": "menimbang bahwa unsur ini mengandung beberapa sub unsur yang bersifat alternatif dalam arti jika salah satu sub unsur telah terpenuhi maka unsur ini dianggap terpenuhi",
+      "line": 202,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 167,
+      "id": "p202"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud oleh unsur kelima tersebut adalah",
+      "line": 203,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 63,
+      "id": "p203"
+    },
+    {
+      "text": "merusak adalah menimbulkan kerusakan yang tidak berat atau parah yang pada umumnya dapat diperbaiki dengan mudah",
+      "line": 204,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 112,
+      "id": "p204"
+    },
+    {
+      "text": "memanjat adalah masuk melalui lubang yang memang sudah ada tetapi bukan untuk masuk atau masuk melalui lubang di dalam tanah yang dengan sengaja digali begitu juga menyeberangi selokan atau parit yang digunakan sebagai batas penutup berdasarkan ketentuan pasal 99 kuhp",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 268,
+      "id": "p205"
+    },
+    {
+      "text": "anak kunci palsu adalah segala macam anak kunci yang tidak dipergunakan oleh yang berhak untuk membuka kunci dari sesuatu barang bukan anak kunci yang sebenarnya anak kunci duplikat atau segala perkakas yang tidak dimaksud untuk membuka kunci berdasarkan ketentuan pasal 100 kuhp",
+      "line": 206,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 279,
+      "id": "p206"
+    },
+    {
+      "text": "perintah palsu adalah suatu perintah yang kelihatannya seperti surat perintah asli yang dikeluarkan oleh orang yang berwajib tetapi sebenarnya bukan",
+      "line": 207,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 148,
+      "id": "p207"
+    },
+    {
+      "text": "pakaian jabatan palsu adalah pakaian jabatan yang dipakai oleh orang sedang ia tidak berhak untuk itu",
+      "line": 208,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 101,
+      "id": "p208"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum di dalam persidangan diperoleh antara lain",
+      "line": 209,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 81,
+      "id": "p209"
+    },
+    {
+      "text": "bahwa peristiwa pencurian terjadi pada hari senin tanggal 27 mei 2019 sekitar pukul 02 30 03 00 wib dirumah saksi retno endah hadiyati jl veteran no 99 ds joho kec mojolaban kab sukoharjo",
+      "line": 210,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 187,
+      "id": "p210"
+    },
+    {
+      "text": "bahwa terdakwa bersama dengan sdr komari mengambil barang barang berupa 21 dua puluh satu pasang burung love bird 42 ekor milik saksi retno endah hadiyati dengan memanjat pagar tembok pembatas dengan menggunakan tangga yang terbuat dari bambu lewat samping kiri rumah saksi retno endah hadiyati setelah berhasil masuk pekarangan rumah korban bagian belakang langsung kemudian terdakwa menuju rumah yang didalamnya banyak burung love bird sesampainya didepan pintu ternyata pintu tersebut dikunci kemudian oleh sdr komari daun pintu yang sony terkunci dirusak dengan cara dicongkel pakai linggis yang sudah terdakwa persiapkan bawa dari rumah",
+      "line": 211,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 641,
+      "id": "p211"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan penjelasan unsur tersebut dan fakta fakta hukum majelis hakim berkesimpulan bahwa terdakwa bersama dengan sdr komari mengambil barang barang berupa 21 dua puluh satu pasang burung love bird 42 ekor milik saksi retno endah hadiyati dengan memanjat pagar tembok pembatas dengan menggunakan tangga yang terbuat dari bambu lewat samping kiri rumah saksi retno endah hadiyati setelah berhasil masuk pekarangan rumah korban bagian belakang langsung kemudian terdakwa menuju rumah yang didalamnya banyak burung love bird sesampainya didepan pintu ternyata pintu tersebut dikunci kemudian oleh sdr komari daun pintu yang sony terkunci dirusak dengan cara dicongkel pakai linggis yang sudah terdakwa persiapkan bawa dari rumah",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 745,
+      "id": "p212"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan kesimpulan tersebut hakim berpendapat bahwa unsur yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu telah terpenuhi",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 310,
+      "id": "p213"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang majelis hakim bahwa selanjutnya akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 143,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c143"
+    },
+    {
+      "text": "1 barangsiapa",
+      "line": 144,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 13,
+      "id": "c144"
+    },
+    {
+      "text": "mengambil sesuatu barang yang seluruhnya atau sebagian 2 kepunyaan orang lain",
+      "line": 145,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "c145"
+    },
+    {
+      "text": "3 dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 146,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c146"
+    },
+    {
+      "text": "4 di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+      "line": 147,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 176,
+      "id": "c147"
+    },
+    {
+      "text": "5 yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 148,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "c148"
+    },
+    {
+      "text": "6 yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 149,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "c149"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 150,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c150"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-3, ke-4, dan ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 143,
+        "start_column": 0,
+        "end_line": 213,
+        "end_column": 310
+      },
+      "passage_ids": [
+        "p151",
+        "p152",
+        "p153",
+        "p154",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197",
+        "p198",
+        "p199",
+        "p200",
+        "p201",
+        "p202",
+        "p203",
+        "p204",
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p213"
+      ],
+      "context_ids": [
+        "c143",
+        "c144",
+        "c145",
+        "c146",
+        "c147",
+        "c148",
+        "c149",
+        "c150"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 151,
+            "start_column": 0,
+            "end_line": 157,
+            "end_column": 113
+          },
+          "passage_ids": [
+            "p151",
+            "p152",
+            "p153",
+            "p154",
+            "p155",
+            "p156",
+            "p157"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 unsur mengambil sesuatu barang yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 158,
+            "start_column": 0,
+            "end_line": 171,
+            "end_column": 177
+          },
+          "passage_ids": [
+            "p158",
+            "p159",
+            "p160",
+            "p161",
+            "p162",
+            "p163",
+            "p164",
+            "p165",
+            "p166",
+            "p167",
+            "p168",
+            "p169",
+            "p170",
+            "p171"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 172,
+            "start_column": 0,
+            "end_line": 180,
+            "end_column": 151
+          },
+          "passage_ids": [
+            "p172",
+            "p173",
+            "p174",
+            "p175",
+            "p176",
+            "p177",
+            "p178",
+            "p179",
+            "p180"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 unsur di waktu malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya yang dilakukan oleh orang yang ada disitu tidak diketahui atau tidak dikehendaki oleh yang berhak",
+          "source_span": {
+            "start_line": 181,
+            "start_column": 0,
+            "end_line": 194,
+            "end_column": 279
+          },
+          "passage_ids": [
+            "p181",
+            "p182",
+            "p183",
+            "p184",
+            "p185",
+            "p186",
+            "p187",
+            "p188",
+            "p189",
+            "p190",
+            "p191",
+            "p192",
+            "p193",
+            "p194"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "ad 4 unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 195,
+            "start_column": 0,
+            "end_line": 200,
+            "end_column": 159
+          },
+          "passage_ids": [
+            "p195",
+            "p196",
+            "p197",
+            "p198",
+            "p199",
+            "p200"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "ad 5 unsur yang untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 201,
+            "start_column": 0,
+            "end_line": 213,
+            "end_column": 310
+          },
+          "passage_ids": [
+            "p201",
+            "p202",
+            "p203",
+            "p204",
+            "p205",
+            "p206",
+            "p207",
+            "p208",
+            "p209",
+            "p210",
+            "p211",
+            "p212",
+            "p213"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 143,
+    "end_line": 213,
+    "source_span": {
+      "start_line": 143,
+      "start_column": 0,
+      "end_line": 213,
+      "end_column": 310
+    },
+    "notes": [
+      "The element inventory lists six items but the source repeats Ad 4 for the cooperation discussion; source headings are retained as written."
+    ]
+  }
+}

@@ -1,0 +1,629 @@
+{
+  "packet_id": "7a5190df1f6d4e666c0a60bfd77bd524",
+  "case_id": "7a5190df1f6d4e666c0a60bfd77bd524",
+  "case_label": "7a5190df1f6d4e666c0a60bfd77bd524.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/7a5190df1f6d4e666c0a60bfd77bd524.xml",
+    "sha256": "26e809c41e63930251f78f68ce33adb6ae981b670700fb1bdb9b838134143a60",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa berdasarkan fakta persidangan terbukti terdakwa sebagai karyawan pt cakrawala mitra bersama bertugas memperbaiki mesin atm yang bermasalah ketika terdakwa mendapat tugas memperbaiki mesin mesin atm bank mandiri yang bermasalah pada keluarnya uang pada awal bulan desember 2018 setelah selesai melakukan tugasnya ternyata terdakwa mengambil uang uang yang ada dalam kaset mesin atm beberapa kali pada waktu yang berbeda dalam bulan desember 2018 tersebut seluruhnya berjumlah _unk_ 850 000 00 empat ratus lima puluh tiga juta delapan ratus lima puluh ribu rupiah tanpa sepengetahuan dan seijin pt cakrawala mitra bersama kemudian uang tersebut dibawa keluar dari masing masing lokasi atm dan telah habis digunakan untuk pribadi terdakwa",
+      "line": 249,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 751,
+      "id": "p249"
+    },
+    {
+      "text": "berdasarkan fakta hukum ini terbukti meskipun terdakwa melakukan perbuatannya dalam rangka menjalankan tugas sebagai karyawan pt cakrawala mitra bersama tetapi uang yang diambil oleh terdakwa pada kaset mesin mesin atm bank mandiri bukanlah kewenangan terdakwa untuk menguasai uang tersebut tetapi hanya diberi tugas untuk memperbaiki mesin atm yang bermasalah sehingga saat terdakwa mengambil uang tersebut sudah terjadi tindak pidana",
+      "line": 250,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 435,
+      "id": "p250"
+    },
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 256,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p256"
+    },
+    {
+      "text": "menimbang bahwa kata barang siapa bukan unsur melainkan subyek delik tetapi penting dibuktikan untuk menghindari terjadinya kesalahan orang error in persona dalam proses peradilan pidana dalam doktrin hukum pidana barang siapa dimaksudkan adalah siapa saja sebagai subyek hukum yang dapat dimintai pertanggungan jawab menurut hukum pidana terhadap perbuatan pidana yang didakwakan kepadanya",
+      "line": 257,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 390,
+      "id": "p257"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi dan keterangan para terdakwa diperoleh fakta bahwa terdakwa wahyu el rahman bin yohanes komedi alm telah diajukan kepersidangan oleh penuntut umum dalam kaitan dengan dakwaan melakukan perbuatan yang memenuhi rumusan unsur delik pasal diatas terdakwa telah membenarkan identitasnya sebagaimana terurai dalam dakwaan dan foto visual dalam berkas perkara adalah foto terdakwa",
+      "line": 258,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 418,
+      "id": "p258"
+    },
+    {
+      "text": "dalam teori dan klasifikasi hukum terdakwa tersebut merupakan kelompok orang perorangan subyek hukum dan dalam dirinya melekat hak dan kewajiban",
+      "line": 259,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 144,
+      "id": "p259"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta tersebut maka unsur barang siapa telah terpenuhi",
+      "line": 260,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "p260"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang sebagian atau seluruhnya milik orang lain",
+      "line": 261,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 77,
+      "id": "p261"
+    },
+    {
+      "text": "menimbang bahwa menurut kamus bahasa indonesia karangan prof",
+      "line": 262,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p262"
+    },
+    {
+      "text": "dr j s badudu prof sutan mohammad zain penerbit pustaka sinar harapan jakarta 1996 halaman 42 perbuatan mengambil ambil artinya",
+      "line": 263,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "p263"
+    },
+    {
+      "text": "1 memegang sesuatu lalu membawanya memindahkannya meletakkannya ditempat yang sesuai dengan keinginan kita",
+      "line": 264,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 106,
+      "id": "p264"
+    },
+    {
+      "text": "2 memindahkan sesuatu dari tempatnya ke tangan kita untuk kita gunakan",
+      "line": 265,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 70,
+      "id": "p265"
+    },
+    {
+      "text": "3 menaruh sesuatu disuatu wadah atau tempat lalu memindahkannya ke tempat lain selanjutnya putusan hr hoge raad tanggal 12 nopember 1894 sebagaimana ditulis dalam buku kuhp dan kuhap dilengkapi yurisprudensi mahkamah agung dan hoge raad penulis r soenarto soerodibroto s h penerbit pt raja grafindo persada jakarta 2003 hal 224 menyatakan pengambilan telah selesai jika barang berada pada pelaku sekalipun ia kemudian melepaskan karena diketahui",
+      "line": 266,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 445,
+      "id": "p266"
+    },
+    {
+      "text": "menimbang bahwa pengertian sesuatu benda barang enig goed menurut memorie van toelichting antara lain disebut sebagai benda berwujud yang menurut sifatnya dapat dipindahkan yang dimaksud dengan unsur seluruhnya atau sebahagian kepunyaan orang lain adalah lebih ditujukan kepada hak kepemilikan barang yang telah diambil oleh pelaku tindak pidana secara yuridis adalah milik orang lain baik untuk seluruhnya maupun sebahagian",
+      "line": 267,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 424,
+      "id": "p267"
+    },
+    {
+      "text": "menimbang berdasarkan fakta yang terungkap di persidangan bahwa sejak tanggal 1 oktober 2018 terdakwa menjadi karyawan pt cakrawala mitra bersama bertugas dibagian teknisi yakni memperbaiki mesin atm bank mandiri yang mengalami masalah trouble pada awal bulan desember 2018 terdakwa melaksanakan tugas untuk memperbaiki service mesin atm bank mandiri yang bermasalah dengan mendapat surat tugas dari divisi monitoring operator selanjutnya terdakwa mengambil kunci untuk membuka mesin atm di security lalu terdakwa berangkat ke lokasi mesin atm bank mandiri yang bermasalah tersebut sendirian tanpa di dampingi oleh security karena petugas security masih melakukan pengawalan di lokasi atm lain perbaikan mesin atm oleh terdakwa dilakukan pada tanggal 4 desember 2018 pada lokasi atm bank mandiri indomaret bringin desa bringinbendo kecamatan taman kabupaten sidoarjo tanggal 8 desember 2018 atm bank mandiri id santos jalan raya gilang kecamatan taman kabupaten sidoarjo tanggal 9 desember 2018 atm bank mandiri indomaret jalan jenderal s parman kecamatan waru kabupaten sidoarjo tanggal 10 desember 2018 atm bank mandiri geluran trand center 2 jalan raya geluran kecamatan taman kabupaten sidoarjo tanggal 11 desember 2018 di atm bank mandiri indomaret jalan raya jemundo kecamatan taman kabupaten sidoarjo",
+      "line": 268,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1307,
+      "id": "p268"
+    },
+    {
+      "text": "pada saat terdakwa melakukan tugasnya memperbaiki mesin atm yang bermasalah di tempat keluarnya uang terdakwa membuka brankas uang di mesin atm sesuai prosedur dengan mendapatkan kode kunci brankas dari bagian monitoring operator setelah brankas terbuka seharusnya terdakwa hanya melakukan perbaikan mesin atm selanjutnya terdakwa mengambil uang yang ada di dalam kaset mesin atm dengan cara membuka tambur di bagian belakang kaset yang berisi uang setelah mengambil sejumlah uang selanjutnya kaset tersebut diletakkan kembali ke posisi semula sedangkan sejumlah uang yang diambil dari kaset di dalam brankas mesin atm dimasukkan terdakwa ke dalam tas yang dibawanya dan untuk atm bank mandiri indomaret bringin terdakwa mengambil uang bersama 1 satu kasetnya sekaligus",
+      "line": 269,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 769,
+      "id": "p269"
+    },
+    {
+      "text": "uang yang diambil terdakwa seluruhnya berjumlah _unk_ 850 000 00 empat ratus lima puluh tiga juta delapan ratus lima puluh ribu rupiah dengan perincian sebagai berikut",
+      "line": 270,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 167,
+      "id": "p270"
+    },
+    {
+      "text": "atm bank mandiri indomaret bringin desa bringinbendo kecamatan taman kabupaten sidoarjo sejumlah _unk_ 000 000 00 dua ratus lima puluh juta rupiah",
+      "line": 271,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 146,
+      "id": "p271"
+    },
+    {
+      "text": "atm bank mandiri id santos jalan raya gilang kecamatan taman kabupaten sidoarjo sejumlah _unk_ 700 000 00 seratus empat puluh sembilan juta tujuh ratus ribu rupiah",
+      "line": 272,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 163,
+      "id": "p272"
+    },
+    {
+      "text": "atm bank mandiri indomaret jalan jenderal s parman kecamatan waru kabupaten sidoarjo sejumlah _unk_ 200 000 00 dua puluh tiga juta dua ratus ribu rupiah",
+      "line": 273,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 152,
+      "id": "p273"
+    },
+    {
+      "text": "atm bank mandiri geluran trand center 2 jalan raya geluran kecamatan taman kabupaten sidoarjo sejumlah _unk_ 500 000 00 dua puluh empat juta lima ratus ribu rupiah",
+      "line": 274,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 163,
+      "id": "p274"
+    },
+    {
+      "text": "atm bank mandiri indomaret jalan raya jemundo kecamatan taman kabupaten sidoarjo sejumlah rph 450 000 00 enam juta empat ratus lima puluh ribu rupiah",
+      "line": 275,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 149,
+      "id": "p275"
+    },
+    {
+      "text": "semua uang yang diambil oleh terdakwa telah dibawa keluar dari lokasi lokasi mesin atm bank mandiri dan uang tersebut adalah uang bank mandiri yang diserahkan dan dipercayakan kepada pt cakrawala mitra bersama untuk pengisian pengisian atm bank mandiri",
+      "line": 276,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 252,
+      "id": "p276"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian terbukti terdakwa berhasil memindahkan sesuatu barang berupa sejumlah uang yang semula dalam penguasaan sah pt cakrawala mitra bersama milik bank mandiri dari tempat lokasi beberapa atm di sidoarjo dibawa keluar dari tempatnya semula",
+      "line": 277,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 265,
+      "id": "p277"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur mengambil sesuatu barang sebagian atau seluruhnya milik orang lain telah terpenuhi",
+      "line": 278,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 120,
+      "id": "p278"
+    },
+    {
+      "text": "ad 3 unsur dengan maksud untuk memiliki secara melawan hukum",
+      "line": 279,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p279"
+    },
+    {
+      "text": "menimbang bahwa pengertian sub unsur dengan maksud merupakan bentuk khusus dari kesengajaan maksud tidak sama dengan motif motif menjelaskan mengapa pelaku berbuat sedangkan maksud menjelaskan apa yang hendak dicapai oleh pelaku dengan perbuatan yang sadar tujuan j e sahetaphy ed hukum pidana kumpulan bahan penataran hukum dalam rangka kerjasama hukum indonesia dan belanda disusun oleh prof",
+      "line": 280,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 393,
+      "id": "p280"
+    },
+    {
+      "text": "dr d schaffmeister prof dr n keijzer dan mr e p h sitorus liberty yogyakarta 1995 hal 88 97 vide yurisprudensi ma no 572 k pid 2003 tanggal 12 februari 2004",
+      "line": 281,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 156,
+      "id": "p281"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya yang dimaksud dengan sub unsur memiliki sebagai bentuk pengembangan lain sub unsur untuk dimiliki adalah menguasai sepenuhnya sesuatu barang termasuk di dalamnya berupa hak untuk mempergunakan atau mengalih kan barang tersebut kepada pihak lain",
+      "line": 282,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 272,
+      "id": "p282"
+    },
+    {
+      "text": "menimbang bahwa tentang sub unsur melawan hukum dapat diartikan bertentangan melanggar hukum tertulis maupun tidak tertulis melampaui wewenang tanpa mengindahkan cara yang ditentukan dalam aturan umum atau tanpa hak dalam kasus in casu haruslah ditafsirkan bahwa perbuatan tersebut dilakukan tanpa ijin dari pemilik hak dan perbuatan tersebut secara materiil bertentangan dengan hak subyektif orang lain atas barang tersebut dan bertentangan dengan kewajiban hukum pelaku sendiri in casu terdakwa",
+      "line": 283,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 496,
+      "id": "p283"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum diatas juga terungkap bahwa terdakwa dari semula sudah mempunyai niat jahat mens rea untuk mengambil sesuatu barang milik orang lain in casu uang milik bank mandiri tetapi dipercayakan kepada pt cakrawala mitra bersama untuk mengisi atm bank mandiri ketika terdakwa melaksanakan tugas melakukan perbaikan mesin atm bank mandiri pada 5 lima lokasi yang berbeda yakni atm bank mandiri indomaret bringin desa bringinbendo kecamatan taman kabupaten sidoarjo atm bank mandiri id santos jalan raya gilang kecamatan taman kabupaten sidoarjo atm bank mandiri indomaret jalan jenderal s parman kecamatan waru kabupaten sidoarjo atm bank mandiri geluran trand center 2 jalan raya geluran kecamatan taman kabupaten sidoarjo atm bank mandiri indomaret jalan raya jemundo kecamatan taman kabupaten sidoarjo ternyata tanpa seijin dan sepengetahuan pt cakrawala mitra bersama yang memberi tugas kepada terdakwa kemudian terdakwa mengambil uang pada masing masing lokasi atm bank mandiri tersebut seluruhnya berjumlah _unk_ 850 000 00 empat ratus lima puluh tiga juta delapan ratus lima puluh ribu rupiah",
+      "line": 284,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1134,
+      "id": "p284"
+    },
+    {
+      "text": "semua uang yang diambil oleh terdakwa telah habis digunakan untuk pribadi terdakwa antara lain deposit trading melalui aplikasi instaforex main game online dan keperluan pribadi lainnya akibat perbuatan terdakwa pt cakrawala mitra bersama mengalami kerugian sejumlah _unk_ 850 000 00 empat ratus lima puluh tiga juta delapan ratus lima puluh ribu rupiah",
+      "line": 285,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 353,
+      "id": "p285"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur dengan maksud untuk memiliki secara melawan hukum telah terpenuhi",
+      "line": 286,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 103,
+      "id": "p286"
+    },
+    {
+      "text": "ad 4 unsur dilakukan secara berlanjut",
+      "line": 287,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 37,
+      "id": "p287"
+    },
+    {
+      "text": "menimbang bahwa rumusan pasal 64 ayat 1 kitab undang undang hukum pidana menyebutkan jika beberapa perbuatan perhubungan sehingga dengan demikian harus dipandang sebagai satu perbuatan yang diteruskan maka hanya satu ketetuan pidana saja yang digunakan walaupun masing masing perbuatan itu menjadi kejahatan atau pelanggaran jika hukumannya berlainan maka yang digunakan ialah peraturan yang terberat hukuman utamanya ketentuan ini bermaksud untuk menerapkan sanksi pidana dalam hal terjadi beberapa perbuatan yang bersumber dari satu keputusan kehendak yang melanggar hukum yang diancam dengan pidana",
+      "line": 288,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 601,
+      "id": "p288"
+    },
+    {
+      "text": "menimbang bahwa e y kanter sh dan sr sianturi sh dalam buku azas azas hukum pidana di indonesia dan penerapannya penerbit alumni ahm pthm jakarta 1982 hal",
+      "line": 289,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 154,
+      "id": "p289"
+    },
+    {
+      "text": "396 menyatakan berbarengan tindakan berlanjut apabila tindakan itu masing masing merupakan kejahatan atau pelanggaran akan tetapi ada hubungan sedemikian rupa sehingga harus dipandang sebagai perbuatan berlanjut ciri ciri perbarengan tindakan berlanjut",
+      "line": 290,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 252,
+      "id": "p290"
+    },
+    {
+      "text": "1 tindakan yang terjadi adalah sebagai perwujudan dari satu kehendak jahat",
+      "line": 291,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 74,
+      "id": "p291"
+    },
+    {
+      "text": "2 delik yang terjadi itu sejenis",
+      "line": 292,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 32,
+      "id": "p292"
+    },
+    {
+      "text": "3 tenggang waktu antara terjadinya tindakan tindakan tersebut tidak terlampau lama",
+      "line": 293,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 82,
+      "id": "p293"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta hukum terurai diatas telah terungkap bahwa adanya satu keputusan kehendak yang jahat dari terdakwa dalam melakukan perbuatan yang satu sama lain terjadinya tidak terlalu lama yakni ketika terdakwa sebagai petugas flm melakukan perbaikan mesin atm bank mandiri yang bermasalah terdakwa telah melakukan perbuatan perbuatannya sebagaimana dijelaskan pada pembahasan unsur delik diatas mengambil uang pada mesin atm seluruhnya berjumlah rp 453 850 000 00 empat ratus lima puluh tiga juta delapan ratus lima puluh ribu rupiah yakni",
+      "line": 294,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 566,
+      "id": "p294"
+    },
+    {
+      "text": "tanggal 4 desember 2018 atm bank mandiri indomaret bringin desa bringinbendo kecamatan taman kabupaten sidoarjo sejumlah _unk_ 000 000 00 dua ratus lima puluh juta rupiah beserta 1 satu buah kasetnya",
+      "line": 295,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 199,
+      "id": "p295"
+    },
+    {
+      "text": "tanggal 8 desember 2018 atm bank mandiri id santos jalan raya gilang kecamatan taman kabupaten sidoarjo sejumlah _unk_ 700 000 00 seratus empat puluh sembilan juta tujuh ratus ribu rupiah",
+      "line": 296,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 187,
+      "id": "p296"
+    },
+    {
+      "text": "tanggal 9 desember 2018 atm bank mandiri indomaret jalan jenderal s parman kecamatan waru kabupaten sidoarjo sejumlah _unk_ 200 000 00 dua puluh tiga juta dua ratus ribu rupiah",
+      "line": 297,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 176,
+      "id": "p297"
+    },
+    {
+      "text": "tanggal 10 desember 2018 atm bank mandiri geluran trand center 2 jalan raya geluran kecamatan taman kabupaten sidoarjo sejumlah _unk_ 500 000 00 dua puluh empat juta lima ratus ribu rupiah",
+      "line": 298,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 188,
+      "id": "p298"
+    },
+    {
+      "text": "tanggal 11 desember 2018 di atm bank mandiri indomaret jalan raya jemundo kecamatan taman kabupaten sidoarjo sejumlah rph 450 000 00 enam juta empat ratus lima puluh ribu rupiah",
+      "line": 299,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 177,
+      "id": "p299"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian maka unsur dilakukan secara berlanjut tidak terpenuhi",
+      "line": 300,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 85,
+      "id": "p300"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim mempertimbangkan terbukti atau tidaknya dakwaan penuntut umum berdasarkan bukti bukti diatas dengan cara menghubungkan fakta fakta hukum dengan elemen elemen unsur unsur tindak pidana yang didakwakan",
+      "line": 247,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 241,
+      "id": "c247"
+    },
+    {
+      "text": "menimbang bahwa terdakwa diajukan kepersidangan dengan dakwaan alternatif yaitu kesatu pasal 362 jo pasal 64 ayat 1 kitab undang undang hukum pidana atau kedua pasal 374 jo pasal 64 ayat 1 kitab undang undang hukum pidana oleh karena itu majelis hakim terlebih dahulu akan menentukan pilihan mempertimbangkan dakwaan yang paling cocok dengan fakta persidangan",
+      "line": 248,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 359,
+      "id": "c248"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian majelis hakim berpendapat lebih tepat memilih mempertimbangkan dakwaan kesatu yang memiliki unsur unsur",
+      "line": 251,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 135,
+      "id": "c251"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 252,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c252"
+    },
+    {
+      "text": "2 mengambil sesuatu barang sebagian atau seluruhnya milik orang lain",
+      "line": 253,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "c253"
+    },
+    {
+      "text": "3 dengan maksud untuk memiliki secara melawan hukum",
+      "line": 254,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 51,
+      "id": "c254"
+    },
+    {
+      "text": "4 dilakukan secara berlanjut",
+      "line": 255,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 28,
+      "id": "c255"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 362 jo. Pasal 64 ayat (1) KUHP"
+      ],
+      "charge": "dakwaan kesatu",
+      "source_span": {
+        "start_line": 248,
+        "start_column": 0,
+        "end_line": 300,
+        "end_column": 85
+      },
+      "passage_ids": [
+        "p249",
+        "p250",
+        "p256",
+        "p257",
+        "p258",
+        "p259",
+        "p260",
+        "p261",
+        "p262",
+        "p263",
+        "p264",
+        "p265",
+        "p266",
+        "p267",
+        "p268",
+        "p269",
+        "p270",
+        "p271",
+        "p272",
+        "p273",
+        "p274",
+        "p275",
+        "p276",
+        "p277",
+        "p278",
+        "p279",
+        "p280",
+        "p281",
+        "p282",
+        "p283",
+        "p284",
+        "p285",
+        "p286",
+        "p287",
+        "p288",
+        "p289",
+        "p290",
+        "p291",
+        "p292",
+        "p293",
+        "p294",
+        "p295",
+        "p296",
+        "p297",
+        "p298",
+        "p299",
+        "p300"
+      ],
+      "context_ids": [
+        "c248",
+        "c251",
+        "c252",
+        "c253",
+        "c254",
+        "c255"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 256,
+            "start_column": 0,
+            "end_line": 260,
+            "end_column": 82
+          },
+          "passage_ids": [
+            "p256",
+            "p257",
+            "p258",
+            "p259",
+            "p260"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil sesuatu barang sebagian atau seluruhnya milik orang lain",
+          "source_span": {
+            "start_line": 261,
+            "start_column": 0,
+            "end_line": 278,
+            "end_column": 120
+          },
+          "passage_ids": [
+            "p261",
+            "p262",
+            "p263",
+            "p264",
+            "p265",
+            "p266",
+            "p267",
+            "p268",
+            "p269",
+            "p270",
+            "p271",
+            "p272",
+            "p273",
+            "p274",
+            "p275",
+            "p276",
+            "p277",
+            "p278"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur dengan maksud untuk memiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 279,
+            "start_column": 0,
+            "end_line": 286,
+            "end_column": 103
+          },
+          "passage_ids": [
+            "p279",
+            "p280",
+            "p281",
+            "p282",
+            "p283",
+            "p284",
+            "p285",
+            "p286"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "Ad 4 unsur dilakukan secara berlanjut",
+          "source_span": {
+            "start_line": 287,
+            "start_column": 0,
+            "end_line": 300,
+            "end_column": 85
+          },
+          "passage_ids": [
+            "p287",
+            "p288",
+            "p289",
+            "p290",
+            "p291",
+            "p292",
+            "p293",
+            "p294",
+            "p295",
+            "p296",
+            "p297",
+            "p298",
+            "p299",
+            "p300"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 247,
+    "end_line": 300,
+    "source_span": {
+      "start_line": 247,
+      "start_column": 0,
+      "end_line": 300,
+      "end_column": 85
+    },
+    "notes": [
+      "Line 300 finds the continuing-offence element unmet, while the excluded overall conclusion at line 301 says all elements were fulfilled; source inconsistency preserved.",
+      "The selected source contains damaged monetary strings marked _unk_; source text is preserved."
+    ]
+  }
+}

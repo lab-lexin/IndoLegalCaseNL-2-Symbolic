@@ -1,0 +1,339 @@
+{
+  "packet_id": "a590796550cdc920e7ecfee81eef18ef",
+  "case_id": "a590796550cdc920e7ecfee81eef18ef",
+  "case_label": "a590796550cdc920e7ecfee81eef18ef.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/a590796550cdc920e7ecfee81eef18ef.xml",
+    "sha256": "58f36905f577685acdc9342e2a42a50b10e738dcfee9f9da8448262fd488f9c0",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "1 unsur barang siapa",
+      "line": 180,
+      "section": "fakta",
+      "column_start": 214,
+      "column_end": 234,
+      "id": "p180"
+    },
+    {
+      "text": "bahwa pengertian barang siapa disini adalah siapa saja orang atau subjek hukum yang melakukan perbuatan pidana",
+      "line": 181,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 110,
+      "id": "p181"
+    },
+    {
+      "text": "bahwa muhamad rosidi alias ustad bin sambia dan agus gustiana bin ruhiat yang dihadapkan di persidangan ini dengan berdasarkan fakta yang terungkap dipersidangan yang diperoleh dari keterangan saksi saksi barang bukti dan keterangan terdakwa sendiri yang membenarkan identitasnya dalam surat dakwaan jaksa penuntut umum maka terdakwa yang diajukan dalam perkara ini adalah muhamad rosidi alias ustad bin sambia dan agus gustiana bin ruhiat sebagai subjek hukum yang telah mengambil barang milik orang lain sebagaimana akan kami buktikan lebih lanjut dibawah ini",
+      "line": 182,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 561,
+      "id": "p182"
+    },
+    {
+      "text": "bahwa berdasarkan uraian tersebut diatas unsur barang siapa telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 183,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 114,
+      "id": "p183"
+    },
+    {
+      "text": "2 unsur mengambil barang yang seluruhnya atau sebagian kepunyaan orang lain berdasarkan fakta yang terungkap dipersidangan yang diperoleh dari keterangan saksi saksi dan keterangan para terdakwa yang pada pokoknya menerangkan bahwa benar para terdakwa bersama sama dengan saksi nanang supriatna bin didin dilakukan penuntutan secara terpisah pada hari senin tanggal 14 mei 2018 sekitar jam 02 00 wib bertempat di counter gnc jalan raya cijulang km 2 dusun wonoharjo rt 02 rw 08 desa wonoharjo kecamatan pangandaran kabupaten pangandaran telah mengambil barang berupa 15 lima belas unit handphone berbagai merk yaitu 1 satu unit handphone merk huangmi 1 satu unit hanphone merk nokia type 3310 2 dua unit handphone merk mito 2 dua unit handphone merk polytron 8 delapan unit handphone merk prince 1 satu unit handphone merk brand code adalah milik saksi ipung fauzi bin ngalimun dan bukan milik terdakwa maupun teman terdakwa",
+      "line": 184,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 924,
+      "id": "p184"
+    },
+    {
+      "text": "bahwa berdasarkan uraian tersebut diatas unsur mengambil barang yang seluruhnya atau sebagian kepunyaan orang lain telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 185,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 169,
+      "id": "p185"
+    },
+    {
+      "text": "3 unsur dengan maksud akan dimiliki",
+      "line": 186,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 35,
+      "id": "p186"
+    },
+    {
+      "text": "berdasarkan fakta yang terungkap dipersidangan yang diperoleh dari keterangan para terdakwa yang pada pokoknya menerangkan bahwa benar setelah para terdakwa bersama sama dengan saksi nanang supriatna bin didin dilakukan penuntutan secara terpisah telah mengambil 15 lima belas unit handphone berbagai merk yaitu 1 satu unit handphone merk huangmi 1 satu unit hanphone merk nokia type 3310 2 dua unit handphone merk mito 2 dua unit handphone merk polytron 8 delapan unit handphone merk prince 1 satu unit handphone merk brand code kemudian dibawa ke bandung lalu dijual melalui perantara fadli dpo sebanyak 13 tiga belas unit dan 2 dua unit dipergunakan oleh terdakwa muhamad rosidi alias ustad bin sambia dan saksi nanang supriatna bin didin",
+      "line": 187,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 741,
+      "id": "p187"
+    },
+    {
+      "text": "bahwa berdasarkan uraian seperti tersebut di atas maka unsur dengan maksud dimiliki telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 188,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 138,
+      "id": "p188"
+    },
+    {
+      "text": "4 unsur dengan melawan hukum",
+      "line": 189,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 28,
+      "id": "p189"
+    },
+    {
+      "text": "berdasarkan fakta yang terungkap dipersidangan yang diperoleh dari keterangan saksi saksi yang pada pokoknya menerangkan bahwa benar para terdakwa bersama sama saksi nanang supriatna bin didin dilakukan penuntutan secara terpisah telah mengambil 15 lima belas unit handphone berbagai merk yaitu 1 satu unit handphone merk huangmi 1 satu unit hanphone merk nokia type 3310 2 dua unit handphone merk mito 2 dua unit handphone merk polytron 8 delapan unit handphone merk prince 1 satu unit handphone merk brand code tanpa sepengetahuan dan seijin dari pemiliknya",
+      "line": 190,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 559,
+      "id": "p190"
+    },
+    {
+      "text": "bahwa berdasarkan uraian tersebut diatas maka unsur dengan melawan hukum telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 191,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 127,
+      "id": "p191"
+    },
+    {
+      "text": "5 unsur dilakukan oleh dua orang atau lebih",
+      "line": 192,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 43,
+      "id": "p192"
+    },
+    {
+      "text": "berdasarkan fakta yang terungkap dipersidangan yang diperoleh dari keterangan saksi saksi yang pada pokoknya menerangkan bahwa benar pada hari senin tanggal tanggal juni 2017 sekira jam 18 00 wib atau bertempat di counter arya phone di dusun kemplung rt 01 04 desa karangbenda kecamatan parigi kabupaten pangandaran para terdakwa bersama sama dengan ikin dpo cepi dpo dan gopur dpo telah mengambil mengambil 15 lima belas unit handphone berbagai merk yaitu 1 satu unit handphone merk huangmi 1 satu unit hanphone merk nokia type 3310 2 dua unit handphone merk mito 2 dua unit handphone merk polytron 8 delapan unit handphone merk prince 1 satu unit handphone merk brand code dengan cara pada hari sabtu tanggal 12 mei 2018 sekira jam 15 00 wib terdakwa muhamad rosidi alias ustad bersama sama terdakwa agus gustiana dan saksi nanang supriatna berangkat dari bandung ke pangandaran dengan tujuan mengantarkan saudaranya terdakwa agus gustiana dengan menggunakan kendaraan mobil avanza warna hitam nopol d 1456 yg dan sampai di pangandaran sekira jam 24 00 wib selanjutnya para terdakwa bersama saksi nanang supriatna beristirahat di rumah saudaranya terdakwa agus gustiana kemudian pada hari minggu tanggal 13 mei 2018 sekira jam 23 30 wib saksi nanang supriatna sepulang dari membeli melihat counter yang kunci gemboknya diluar lalu hal tersebut diceritakan kepada para terdakwa lalu terdakwa muhamad rosidi mengajak terdakwa agus gustiana dan saksi nanang supriatna untuk mengambil barang yang ada dalam counter tersebut selanjutnya saksi nanang supriatna dan terdakwa agus gustiana menyetujui ajakan terdakwa muhamad rosidi kemudian para terdakwa dan saksi nanang supriatna berangkat menggunakan kendaraan mobil avanza warna hitam nopol d 1456 yg sesampainya di counter gnc hari senin tanggal 14 mei 2018 sekira jam 02 00 wib lalu terdakwa muhamad rosidi masuk kedalam counter gnc dengan cara terdakwa bersama dengan terdakwa agus gustiana menghampiri pintu belakang warung bakso yang bersebelahan dengan counter gnc kemudian terdakwa muhamad rosidi mencongkel pintu warung bakso tersebut kemudian setelahnya pintu dicongkel terdakwa muhamad rosidi bersama dengan terdakwa agus gustiana masuk kemudian terdakwa muhamad rosidi naik ke langit langit warung bakso dengan cara naik melalui pundak terdakwa agus gustiana kemudian terdakwa muhamad rosidi setelah berada di langit langit karena terhubung maka selanjutnya terdakwa muhamad rosidi langsung membuka penutup langit langit counter gnc kemudian terdakwa muhamad rosidi turun dan masuk ke counter gnc lalu terdakwa muhamad rosidi mengambil barang berupa 15 lima belas unit handphone berbagai merk yang berada di etalase di dalam counter tersebut yaitu 1 satu unit handphone merk huangmi 1 satu unit hanphone merk nokia type 3310 2 dua unit handphone merk mito 2 dua unit handphone merk polytron 8 delapan unit handphone merk prince 1 satu unit handphone merk brand code lalu dimasukan kedalam kantong plastic yang ditemukan didalam counter sedangkan terdakwa agus gustiana menunggu di warung bakso tiba tiba saksi nanang supriatna yang mempunyai tugas mengawasi situasi disekitar tempat membunyikan klason mobil sebagai isyarat apabila ada orang yang mengetahui tentang keberadaan para terdakwa dan terdakwa muhamad rosidi serta terdakwa agus gustiana mendengar di luar ada suara orang yang ngobrol dengan saksi nanang supriatna setelah itu terdakwa muhamad rosidi keluar melalui jalan yang sama pada saat masuk kedalam counter dan terdakwa agus gustiana menerima barang hasil mengambil terdakwa muhamad rosidi dari dalam counter tersebut di warung bakso kemudian terdakwa muhamad rosidi bersama dengan terdakwa agus gustiana keluar melalui warung bakso lalu langsung naik ke mobil yang dikemudian oleh saksi nanang supriatna dan para terdakwa bersama saksi nanang supriatna langsung pergi kearah bandung dengan membawa barang hasil mengambil barang dari counter gnc tersebut lalu sesampainya di bandung sebanyak 13 tiga belas handphone dijual melalui fadli dpo namun belum dibayar sedangkan 1 satu unit handphone merk prince pc 9000 dibawa dan dipergunakan oleh terdakwa muhamad rosidi dan 1 satu unit handphone merk brand code dibawa dan dipergunakan oleh saksi nanang supriatna",
+      "line": 193,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 4235,
+      "id": "p193"
+    },
+    {
+      "text": "bahwa berdasarkan uraian tersebut diatas maka unsur dilakukan oleh dua orang atau lebih telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 194,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 142,
+      "id": "p194"
+    },
+    {
+      "text": "6 unsur untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong ataumemanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu berdasarkan fakta yang terungkap dipersidangan yang diperoleh dari keterangan saksi saksi dan keterangan terdakwa yang pada pokoknya menerangkan bahwa benar pada hari sabtu tanggal 12 mei 2018 sekira jam 15 00 wib terdakwa muhamad rosidi alias ustad bersama sama terdakwa agus gustiana dan saksi nanang supriatna berangkat dari bandung ke pangandaran dengan tujuan mengantarkan saudaranya terdakwa agus gustiana dengan menggunakan kendaraan mobil avanza warna hitam nopol d 1456 yg dan sampai di pangandaran sekira jam 24 00 wib selanjutnya para terdakwa bersama saksi nanang supriatna beristirahat di rumah saudaranya terdakwa agus gustiana kemudian pada hari minggu tanggal 13 mei 2018 sekira jam 23 30 wib saksi nanang supriatna sepulang dari membeli melihat counter yang kunci gemboknya diluar lalu hal tersebut diceritakan kepada para terdakwa lalu terdakwa muhamad rosidi mengajak terdakwa agus gustiana dan saksi nanang supriatna untuk mengambil barang yang ada dalam counter tersebut selanjutnya saksi nanang supriatna dan terdakwa agus gustiana menyetujui ajakan terdakwa muhamad rosidi kemudian para terdakwa dan saksi nanang supriatna berangkat menggunakan kendaraan mobil avanza warna hitam nopol d 1456 yg sesampainya di counter gnc hari senin tanggal 14 mei 2018 sekira jam 02 00 wib lalu terdakwa muhamad rosidi masuk kedalam counter gnc dengan cara terdakwa bersama dengan terdakwa agus gustiana menghampiri pintu belakang warung bakso yang bersebelahan dengan counter gnc kemudian terdakwa muhamad rosidi mencongkel pintu warung bakso tersebut kemudian setelahnya pintu dicongkel terdakwa muhamad rosidi bersama dengan terdakwa agus gustiana masuk kemudian terdakwa muhamad rosidi naik ke langit langit warung bakso dengan cara naik melalui pundak terdakwa agus gustiana kemudian terdakwa muhamad rosidi setelah berada di langit langit karena terhubung maka selanjutnya terdakwa muhamad rosidi langsung membuka penutup langit langit counter gnc kemudian terdakwa muhamad rosidi turun dan masuk ke counter gnc lalu terdakwa muhamad rosidi mengambil barang berupa 15 lima belas unit handphone berbagai merk yang berada di etalase di dalam counter tersebut yaitu 1 satu unit handphone merk huangmi 1 satu unit hanphone merk nokia type 3310 2 dua unit handphone merk mito 2 dua unit handphone merk polytron 8 delapan unit handphone merk prince 1 satu unit handphone merk brand code lalu dimasukan kedalam kantong plastic yang ditemukan didalam counter sedangkan terdakwa agus gustiana menunggu di warung bakso tiba tiba saksi nanang supriatna yang mempunyai tugas mengawasi situasi disekitar tempat membunyikan klason mobil sebagai isyarat apabila ada orang yang mengetahui tentang keberadaan para terdakwa dan terdakwa muhamad rosidi serta terdakwa agus gustiana mendengar di luar ada suara orang yang ngobrol dengan saksi nanang supriatna setelah itu terdakwa muhamad rosidi keluar melalui jalan yang sama pada saat masuk kedalam counter dan terdakwa agus gustiana menerima barang hasil mengambil terdakwa muhamad rosidi dari dalam counter tersebut di warung bakso kemudian terdakwa muhamad rosidi bersama dengan terdakwa agus gustiana keluar melalui warung bakso lalu langsung naik ke mobil yang dikemudian oleh saksi nanang supriatna dan para terdakwa bersama saksi nanang supriatna langsung pergi kearah bandung dengan membawa barang hasil mengambil barang dari counter gnc tersebut lalu sesampainya di bandung sebanyak 13 tiga belas handphone dijual melalui fadli dpo namun belum dibayar sedangkan 1 satu unit handphone merk prince pc 9000 dibawa dan dipergunakan oleh terdakwa muhamad rosidi dan 1 satu unit handphone merk brand code dibawa dan dipergunakan oleh saksi nanang supriatna",
+      "line": 195,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 3924,
+      "id": "p195"
+    },
+    {
+      "text": "berdasarkan uraian tersebut diatas maka unsur untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu telah terbukti secara sah dan meyakinkan menurut hukum",
+      "line": 196,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 312,
+      "id": "p196"
+    },
+    {
+      "text": "dengan demikian unsur tersebut telah terbukti dan terpenuhi",
+      "line": 197,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "p197"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa berdasarkan keterangan saksi saksi keterangan terdakwa serta dihubungkan dengan barang bukti majelis hakim akan mempertimbangkan dakwaan penuntut umum yaitu perbuatan terdakwa tersebut sebagaimana diatur dan diancam pidana dalam pasal 363 ayat 1 ke 4 dan ke 5 kuhp mengandung unsur unsur sebagai berikut",
+      "line": 177,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 319,
+      "id": "c177"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 178,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c178"
+    },
+    {
+      "text": "2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain 3 dengan maksud akan dimiliki 4 dengan melawan hukum 5 dilakukan oleh dua orang atau lebih",
+      "line": 179,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 174,
+      "id": "c179"
+    },
+    {
+      "text": "6 untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 180,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 213,
+      "id": "c180"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "pasal 363 ayat 1 ke 4 dan ke 5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 177,
+        "start_column": 0,
+        "end_line": 197,
+        "end_column": 59
+      },
+      "passage_ids": [
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184",
+        "p185",
+        "p186",
+        "p187",
+        "p188",
+        "p189",
+        "p190",
+        "p191",
+        "p192",
+        "p193",
+        "p194",
+        "p195",
+        "p196",
+        "p197"
+      ],
+      "context_ids": [
+        "c177",
+        "c178",
+        "c179",
+        "c180"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "1 unsur barang siapa",
+          "source_span": {
+            "start_line": 180,
+            "start_column": 214,
+            "end_line": 183,
+            "end_column": 114
+          },
+          "passage_ids": [
+            "p180",
+            "p181",
+            "p182",
+            "p183"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "2 unsur mengambil barang yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 184,
+            "start_column": 0,
+            "end_line": 185,
+            "end_column": 169
+          },
+          "passage_ids": [
+            "p184",
+            "p185"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "3 unsur dengan maksud akan dimiliki",
+          "source_span": {
+            "start_line": 186,
+            "start_column": 0,
+            "end_line": 188,
+            "end_column": 138
+          },
+          "passage_ids": [
+            "p186",
+            "p187",
+            "p188"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "4 unsur dengan melawan hukum",
+          "source_span": {
+            "start_line": 189,
+            "start_column": 0,
+            "end_line": 191,
+            "end_column": 127
+          },
+          "passage_ids": [
+            "p189",
+            "p190",
+            "p191"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "5 unsur dilakukan oleh dua orang atau lebih",
+          "source_span": {
+            "start_line": 192,
+            "start_column": 0,
+            "end_line": 194,
+            "end_column": 142
+          },
+          "passage_ids": [
+            "p192",
+            "p193",
+            "p194"
+          ]
+        },
+        {
+          "id": "a1_u6",
+          "heading": "6 unsur untuk masuk ke tempat melakukan kejahatan atau untuk sampai pada barang yang diambil dilakukan dengan merusak memotong ataumemanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 195,
+            "start_column": 0,
+            "end_line": 197,
+            "end_column": 59
+          },
+          "passage_ids": [
+            "p195",
+            "p196",
+            "p197"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 177,
+    "end_line": 197,
+    "source_span": {
+      "start_line": 177,
+      "start_column": 0,
+      "end_line": 197,
+      "end_column": 59
+    },
+    "notes": [
+      "Element 5 reasoning contains an internal date and location inconsistent with the surrounding theft account; source wording is retained.",
+      "Element 6 heading contains the fused source spelling ataumemanjat; source wording is retained."
+    ]
+  }
+}

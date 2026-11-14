@@ -1,0 +1,643 @@
+{
+  "packet_id": "07a52662007a24e0a8278d3db0698de3",
+  "case_id": "07a52662007a24e0a8278d3db0698de3",
+  "case_label": "07a52662007a24e0a8278d3db0698de3.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/07a52662007a24e0a8278d3db0698de3.xml",
+    "sha256": "0d7133ea103309544ce5f27bba41cae531c167dd6228765b92c21d548e07e75d",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 202,
+      "section": "pertimbangan_hukum",
+      "column_start": 129,
+      "column_end": 152,
+      "id": "p202"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan setiap orang adalah subyek hukum baik perseorangan persoonlijke atau badan hukum rechtpersoon sebagai pendukung hak dan kewajiban yang melakukan tindak pidana dan mampu bertanggung jawab atas perbuatan pidana yang dilakukan tersebut secara hukum",
+      "line": 203,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 282,
+      "id": "p203"
+    },
+    {
+      "text": "menimbang bahwa di persidangan telah dihadapkan terdakwa oleh jaksa penuntut umum yang atas pertanyaan majelis hakim terdakwa mengaku bernama aprie indrayana bin untung suarta dengan identitas lain sebagaimana dalam dakwaan jaksa penuntut umum sehingga tidak terjadi kesalahan orang pelaku error in persona dan selama persidangan para terdakwa menunjukkan pribadi yang sehat baik jasmani maupun rokhani serta memiliki kemampuan untuk mengikuti jalannya persidangan mampu menjawab semua pertanyaan majelis hakim dan jaksa penuntut umum oleh karenanya dengan fakta tersebut majelis hakim berpendapat bahwa para terdakwa adalah orang yang cakap dan mampu sebagai subyek hukum yang dapat mempertanggungjawabkan perbuatannya",
+      "line": 204,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 719,
+      "id": "p204"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian berdasar pertimbangan hukum tersebut majelis hakim berpendapat unsur barang siapa dalam perkara ini telah terpenuhi",
+      "line": 205,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 147,
+      "id": "p205"
+    },
+    {
+      "text": "ad 2 unsur mengambil sesuatu barang",
+      "line": 206,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 35,
+      "id": "p206"
+    },
+    {
+      "text": "menimbang bahwa pengertian mengambil adalah memindahkan sesuatu barang dari kekuasaan orang lain ke dalam kekuasaan pelaku dalam artian penguasan secara nyata yaitu sesuatu itu harus sudah pindah dari tempat asalnya berada",
+      "line": 207,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 222,
+      "id": "p207"
+    },
+    {
+      "text": "menimbang bahwa pengertian sesuatu barang adalah segala sesuatu benda berwujud atau tidak berwujud yang dapat dipindahkan atau dikuasai dimana segala sesuatu benda itu mempunyai nilai bagi kehidupan seseorang baik yang bernilai emosional sentimental maupun yang bernilai ekonomis yaitu dapat ditentukan dinyatakan dengan sejumlah uang",
+      "line": 208,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 334,
+      "id": "p208"
+    },
+    {
+      "text": "menimbang bahwa dari fakta yang terungkap di persidangan pada pada hari kamis tanggal 26 desember 2013 sekira pukul 11 30 wib di rumah saksi gregorius yulityas pratyaksa perumahan korpri jl duku i no 28 rt 03 rw 10 kel kramat selatan kec magelang utara kota magelang terdakwa telah mengambil barang barang berupa",
+      "line": 209,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 312,
+      "id": "p209"
+    },
+    {
+      "text": "1 satu unit laptop merk compaq warna hitam ukuran 16 beserta charger berikut warnya warna hitam diletakkan diatas meja kamar anak",
+      "line": 210,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 129,
+      "id": "p210"
+    },
+    {
+      "text": "1 satu buah jam tangan perempuan merk swiss army warna hitam terletak diatas meja kamar anak",
+      "line": 211,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "p211"
+    },
+    {
+      "text": "1 satu buah jam tangan laki laki merk lupa warna kuning keemasan diletakkan diatas almari tv ruang tamu",
+      "line": 212,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 103,
+      "id": "p212"
+    },
+    {
+      "text": "1 satu unit hp nokia seri x cashing warna merah tanpa simcard diletakkan diatas meja computer kamar depan",
+      "line": 213,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 105,
+      "id": "p213"
+    },
+    {
+      "text": "uang tunai sejumlah rp 25 150 000 didalam almari pakaian kamar saksi gregorius yulityas pratyaksa",
+      "line": 214,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 97,
+      "id": "p214"
+    },
+    {
+      "text": "perhiasan didalam box perhiasan warna merah yang berisi 1 satu buah cincin kawin berat 5 5 gram beserta suratnya anting anting berat 14 5 gram beserta suratnya gelang berat 20 gram beserta suratnya 1 satu buah kalung berat 10 gram beserta suratnya 1 satu pasang giwang liontin cincin berat tidak diketahui karena peninggalan orang tua",
+      "line": 215,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 334,
+      "id": "p215"
+    },
+    {
+      "text": "1 satu lembar bilyet giro bank bri muntilan atas nama sugeng waluyo dengan nomor seri gf j 099344 nominal rp 12 000 000 dua belas juta rupiah jatuh tempo 32 desember 2013 diletakkan didalam tas didalam dompet dibagian bawah meja computer kamar anak",
+      "line": 216,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 248,
+      "id": "p216"
+    },
+    {
+      "text": "1 satu buah tas ransel warna hitam bahan terbuat dari kain berisi charger laptop acer charger hp dan 6 enam buah flasdisc cap organisasi komisi liter kunci kantor diletakkan dikursi ruang tamu",
+      "line": 217,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 192,
+      "id": "p217"
+    },
+    {
+      "text": "menimbang bahwa barang barang tersebut setelah berhasil terdakwa ambil kemudian terdakwa bawa pulang ke krumah kontrakan terdakwa dan 1 satu hari kemudian baru terdakwa jual",
+      "line": 218,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 173,
+      "id": "p218"
+    },
+    {
+      "text": "bahwa untuk 1 satu unit laptopmerk compaq oleh terdakwa dijual di pasar klitikan pkl banjir kanal semarang laku rp 1 000 000 satu juta rupiah 1 satu buah gelang emas",
+      "line": 219,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 165,
+      "id": "p219"
+    },
+    {
+      "text": "1 satu buah cincin emas dan 1 satu pasang anting emas dijual dilokasi pasar rejowinangun kota magelang laku rp 4 000 000 empat juta rupiah 1 satu pasang giwang emas 1 satu buah gelang emas 1 satu cincin emas dan 1 satu buah kalung emas dijual di komplek pecinan kota magelang laku rp 3 500 000 tiga juta lima ratus ribu rupiah sedangkan untuk flasdisk dan liontin belum sempat terdakwa jual",
+      "line": 220,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 390,
+      "id": "p220"
+    },
+    {
+      "text": "menimbang bahwa terdakwa menyangkal telah mengambil uang saksi korban hp maupun bilyet giro namun penyangkalan terdakwa tanpa didukung oleh pembuktian sedangkan saksi saksi korban telah memberikan keterangan di bawah sumpah oleh karenanya sudah selayaknya penyangkalan terdakwa tersebut untuk dikesampingkan",
+      "line": 221,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 307,
+      "id": "p221"
+    },
+    {
+      "text": "bahwa atas perbuatan para terdakwa tersebut saksi korban mengalami kerugian gregorius dan istri warung soto semarang milik bapak pandu mengalami kerugian keseluruhan sebesar kira kira rp 100 000 000 seratus juta rupiah",
+      "line": 222,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 218,
+      "id": "p222"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum tersebut telah secara nyata barang barang tersebut elah berpindah tempat dari tempat semula di dalam rumah saksi gregorius yulityas pratyaksa ke rumah kontrakan terdakwa dan selanjutnya sebagian terdakwa jual sehingga secara nyata barang barang tersebut bernilai ekonomis",
+      "line": 223,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 304,
+      "id": "p223"
+    },
+    {
+      "text": "menimbang bahwa berdasar pertimbangan hukum tersebut majelis hakim berpendapat unsur mengambil sesuatu barang dalam perkara ini telah terpenuhi",
+      "line": 224,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 143,
+      "id": "p224"
+    },
+    {
+      "text": "ad 3 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+      "line": 225,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "p225"
+    },
+    {
+      "text": "menimbang pengertian yang sebagian atau seluruhnya kepunyaan orang lain adalah segala sesuatu benda tersebut dimiliki oleh seseorang secara sah dilihat dari segi hukum maupun dari segi haknya baik itu secara utuh menyeluruh benda itu atau hanya secara tidak utuh sebagian benda itu jadi dalam hal ini segala sesuatu benda tersebut bukanlah milik dari pelaku baik seluruhnya maupun sebagian",
+      "line": 226,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 389,
+      "id": "p226"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum yang terungkap di persidangan barang barang berupa",
+      "line": 227,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 89,
+      "id": "p227"
+    },
+    {
+      "text": "1 satu unit laptop merk compaq warna hitam ukuran 16 beserta charger berikut warnya warna hitam",
+      "line": 228,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 95,
+      "id": "p228"
+    },
+    {
+      "text": "1 satu buah jam tangan perempuan merk swiss army warna hitam",
+      "line": 229,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p229"
+    },
+    {
+      "text": "1 satu buah jam tangan laki laki merk lupa warna kuning keemasan",
+      "line": 230,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 64,
+      "id": "p230"
+    },
+    {
+      "text": "1 satu unit hp nokia seri x cashing warna merah tanpa simcard",
+      "line": 231,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 61,
+      "id": "p231"
+    },
+    {
+      "text": "uang tunai sejumlah kurang lebih rp 25 150 000",
+      "line": 232,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 46,
+      "id": "p232"
+    },
+    {
+      "text": "perhiasan didalam box perhiasan warna merah yang berisi 1 satu buah cincin kawin berat 5 5 gram beserta suratnya anting anting berat 14 5 gram beserta suratnya gelang berat 20 gram beserta suratnya 1 satu buah kalung berat 10 gram beserta suratnya 1 satu pasang giwang liontin cincin berat tidak diketahui karena peninggalan orang tua",
+      "line": 233,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 334,
+      "id": "p233"
+    },
+    {
+      "text": "1 satu lembar bilyet giro bank bri muntilan atas nama sugeng waluyo dengan nomor seri gf j 099344 nominal rp 12 000 000 dua belas juta rupiah jatuh tempo 32 desember 2013",
+      "line": 234,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 170,
+      "id": "p234"
+    },
+    {
+      "text": "1 satu buah tas ransel warna hitam bahan terbuat dari kain berisi charger laptop acer charger hp dan 6 enam buah flasdisc cap organisasi komisi liter",
+      "line": 235,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 149,
+      "id": "p235"
+    },
+    {
+      "text": "adalah kepunyaan saksi gregorius yulityas pratyaksa dan saksi yf retno dwi siti",
+      "line": 236,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 79,
+      "id": "p236"
+    },
+    {
+      "text": "menimbang bahwa berdasar pertimbangan hukum tersebut majelis hakim berpendapat unsur yang seluruhnya atau sebagian kepunyaan orang lain dalam perkara ini telah terpenuhi",
+      "line": 237,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 169,
+      "id": "p237"
+    },
+    {
+      "text": "ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 238,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 60,
+      "id": "p238"
+    },
+    {
+      "text": "menimbang bahwa pengertian untuk dimiliki secara melawan hukum juga berarti untuk dimiliki secara melawan hak artinya perbuatan seseorang dilakukan dengan maksud untuk menguasai dan memiliki suatu barang tanpa ijin dari pemiliknya",
+      "line": 239,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 230,
+      "id": "p239"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum yang terungkap di persidangan para terdakwa telah mengambil barang barang berupa 1 satu unit laptop merk compaq warna hitam ukuran 16 beserta charger berikut warnya warna hitam 1 satu buah jam tangan perempuan merk swiss army warna hitam 1 satu buah jam tangan laki laki merk lupa warna kuning keemasan 1 satu unit hp nokia seri x cashing warna merah tanpa simcard uang tunai sejumlah kurang lebih rp 25 150 000 perhiasan didalam box perhiasan warna merah yang berisi 1 satu buah cincin kawin berat 5 5 gram beserta suratnya anting anting berat 14 5 gram beserta suratnya gelang berat 20 gram beserta suratnya 1 satu buah kalung berat 10 gram beserta suratnya 1 satu pasang giwang liontin cincin berat tidak diketahui karena peninggalan orang tua 1 satu lembar bilyet giro bank bri muntilan atas nama sugeng waluyo dengan nomor seri gf j 099344 nominal rp 12 000 000 dua belas juta rupiah jatuh tempo 32 desember 2013 dan 1 satu buah tas ransel warna hitam bahan terbuat dari kain berisi charger laptop acer charger hp dan 6 enam buah flasdisk cap organisasi komisi liter adalah tanpa pernah minta ijin kepada saksi gregorius yulityas pratyaksa dan saksi yf retno dwi siti selaku pemilik barang tersebut",
+      "line": 240,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1242,
+      "id": "p240"
+    },
+    {
+      "text": "menimbang bahwa berdasar pertimbangan hukum tersebut majelis hakim berpendapat unsur dengan maksud untuk dimiliki secara melawan hukum dalam perkara ini telah terpenuhi",
+      "line": 241,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 168,
+      "id": "p241"
+    },
+    {
+      "text": "ad 5 dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 242,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 131,
+      "id": "p242"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu adalah dilakukan untuk sampai pada barang yang akan diambil dilakukan dengan cara merusak atau mendobrak",
+      "line": 243,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 268,
+      "id": "p243"
+    },
+    {
+      "text": "menimbang bahwa dari fakta fakta hukum yang terungkap di pesidangan pada hari kamis tanggal 26 desember 2013 sekitar pukul 11 30 wib rumah saksi gregorius yulityas pratyaksa di perumahan korpri jl duku i no 28 rt 03 rw 10 kel kramat selatan kec magelang utara kota magelang terdakwa telah mengambil barang barang milik saksi gregorius yulityas pratyaksa dan saksi yf retno dwi siti dengan cara pada mulanya pada hari kamis tanggal 26 desember 2013 sekitar pukul 10 30 wib pada mulanya terdakwa barangkat dari rumah dengan mengendarai sepeda motor suzuki satria fu warna hitam lis merah menujuke komplek perumaha korpri",
+      "line": 244,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 618,
+      "id": "p244"
+    },
+    {
+      "text": "bahwa sekitar pukul 11 30 wib terdakwa melihat ada sebuah rumah yang kelihatan sedang sepi selanjutnya terdakwa memarkir sepeda motornya dibawah pohon yang berada didepan pagar rumah tersebut kemudian terdakwa masuk ke halaman rumah tersebut lalu mengetuk pintunya beberapa kali dengan alasan untuk men tawarkan ikan karena tidak ada jawaban dan memastikan bahwa rumah tersebut sedang ditinggal pergi penghuninya selanjutnya terdakwa dengan menggunakan obeng yang telah diambil dari sepeda motornya langsung mencongkel jendela dan setelah grendelnya rusak jendela dapat dibuka lalu terdakwa masuk kedalam rumah melalui jendela tersebut dan selanjutnya terdakwa mengambil barang barang milik saksi gregorius yulityas pratyaksa dan saksi yf retno dwi siti koraban yang berada di ruang tamu dan kamar tidur di rumah saksi",
+      "line": 245,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 818,
+      "id": "p245"
+    },
+    {
+      "text": "setelah terdakwa berhasil mengambil barang barang tersebut kemudian dimasukkan kedalam sebuah tas punggung warna hitam lalu dibawa pulang menuju kerumah kontrakan terdakwa",
+      "line": 246,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 171,
+      "id": "p246"
+    },
+    {
+      "text": "menimbang bahwa dari fakta hukum tersebut di atas terdakwa untuk masuk rumah saksi saksi gregorius yulityas pratyaksa dan kemudian mengambil barang barang tersebut telah secara nyata dengan cara merusak jendela samping kanan pintu depan dengan mencongkel jendela menggunakan obeng",
+      "line": 247,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 280,
+      "id": "p247"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian berdasar pertimbangan hukum tersebut majelis hakim berpendapat unsur dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu dalam perkara ini telah terpenuhi",
+      "line": 248,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 261,
+      "id": "p248"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa terdakwa diajukan dipersidangan dengan dakwaan tunggal melanggar pasal 363 ayat 1 ke 5 kuhp sehingga majelis hakim berdasarkan fakta fakta hukum yang terungkap di persidangan majelis hakim akan membuktikan tentang terbukti tidaknya terdakwa atas dakwaan jaksa penuntut umum tersebut",
+      "line": 196,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 298,
+      "id": "c196"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan dakwaan pasal 363 ayat 1 ke 5 kuhp yang unsur unsurnya",
+      "line": 197,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 118,
+      "id": "c197"
+    },
+    {
+      "text": "1 unsur barang siapa",
+      "line": 198,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 20,
+      "id": "c198"
+    },
+    {
+      "text": "2 unsur mengambil sesuatu barang",
+      "line": 199,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 32,
+      "id": "c199"
+    },
+    {
+      "text": "3 unsur yang seluruhnya sebagian kepunyaan orang lain",
+      "line": 200,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 53,
+      "id": "c200"
+    },
+    {
+      "text": "4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 201,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 57,
+      "id": "c201"
+    },
+    {
+      "text": "5 dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+      "line": 202,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 128,
+      "id": "c202"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat (1) ke-5 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 196,
+        "start_column": 0,
+        "end_line": 248,
+        "end_column": 261
+      },
+      "passage_ids": [
+        "p202",
+        "p203",
+        "p204",
+        "p205",
+        "p206",
+        "p207",
+        "p208",
+        "p209",
+        "p210",
+        "p211",
+        "p212",
+        "p213",
+        "p214",
+        "p215",
+        "p216",
+        "p217",
+        "p218",
+        "p219",
+        "p220",
+        "p221",
+        "p222",
+        "p223",
+        "p224",
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238",
+        "p239",
+        "p240",
+        "p241",
+        "p242",
+        "p243",
+        "p244",
+        "p245",
+        "p246",
+        "p247",
+        "p248"
+      ],
+      "context_ids": [
+        "c196",
+        "c197",
+        "c198",
+        "c199",
+        "c200",
+        "c201",
+        "c202"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 202,
+            "start_column": 129,
+            "end_line": 205,
+            "end_column": 147
+          },
+          "passage_ids": [
+            "p202",
+            "p203",
+            "p204",
+            "p205"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 unsur mengambil sesuatu barang",
+          "source_span": {
+            "start_line": 206,
+            "start_column": 0,
+            "end_line": 224,
+            "end_column": 143
+          },
+          "passage_ids": [
+            "p206",
+            "p207",
+            "p208",
+            "p209",
+            "p210",
+            "p211",
+            "p212",
+            "p213",
+            "p214",
+            "p215",
+            "p216",
+            "p217",
+            "p218",
+            "p219",
+            "p220",
+            "p221",
+            "p222",
+            "p223",
+            "p224"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 unsur yang seluruhnya atau sebagian kepunyaan orang lain",
+          "source_span": {
+            "start_line": 225,
+            "start_column": 0,
+            "end_line": 237,
+            "end_column": 169
+          },
+          "passage_ids": [
+            "p225",
+            "p226",
+            "p227",
+            "p228",
+            "p229",
+            "p230",
+            "p231",
+            "p232",
+            "p233",
+            "p234",
+            "p235",
+            "p236",
+            "p237"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 unsur dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 238,
+            "start_column": 0,
+            "end_line": 241,
+            "end_column": 168
+          },
+          "passage_ids": [
+            "p238",
+            "p239",
+            "p240",
+            "p241"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "ad 5 dilakukan dengan merusak memotong atau memanjat atau dengan memakai anak kunci palsu perintah palsu atau pakaian jabatan palsu",
+          "source_span": {
+            "start_line": 242,
+            "start_column": 0,
+            "end_line": 248,
+            "end_column": 261
+          },
+          "passage_ids": [
+            "p242",
+            "p243",
+            "p244",
+            "p245",
+            "p246",
+            "p247",
+            "p248"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 196,
+    "end_line": 248,
+    "source_span": {
+      "start_line": 196,
+      "start_column": 0,
+      "end_line": 248,
+      "end_column": 261
+    },
+    "notes": [
+      "The bilyet giro due date is stated as 32 December 2013 in the examined reasoning."
+    ]
+  }
+}

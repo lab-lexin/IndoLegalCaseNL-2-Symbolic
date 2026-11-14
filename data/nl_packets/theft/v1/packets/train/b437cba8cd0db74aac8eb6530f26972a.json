@@ -1,0 +1,190 @@
+{
+  "packet_id": "b437cba8cd0db74aac8eb6530f26972a",
+  "case_id": "b437cba8cd0db74aac8eb6530f26972a",
+  "case_label": "b437cba8cd0db74aac8eb6530f26972a.xml",
+  "source": {
+    "path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/b437cba8cd0db74aac8eb6530f26972a.xml",
+    "sha256": "72e4b39f5530ea4cb158cbfbd8db84fb6fb0e1f0f26f2734bef5239f30a5a6a0",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barang siapa",
+      "line": 91,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 23,
+      "id": "p91"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah siapa saja setiap orang sebagai subyek pelaku tindak pidana yang dapat bertanggung jawab atas perbuatannya menurut hukum",
+      "line": 92,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 177,
+      "id": "p92"
+    },
+    {
+      "text": "menimbang bahwa sesuai fakta hukum telah diajukan dipersidangan terdakwa agus sutikno alias sutik dengan identitas yang telah diperiksa pada awal persidangan adalah orang yang secara hukum dapat bertanggung jawab atas perbuatan yang telah dilakukan dengan demikian unsur ini telah terpenuhi",
+      "line": 93,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 290,
+      "id": "p93"
+    },
+    {
+      "text": "ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri menimbang berdasarkan keterangan para saksi dipersidangan serta keterangan terdakwa diperoleh fakta hukum bahwa terdakwa bersama sama dengan teman terdakwa yang bernama suyud bin kawit mengambil barang milik korban surati dan korban karni dengan cara pada saat terdakwa bersama sama dengan suyud berboncengan menggunakan sepeda motor honda beat nomor polisi n 5568 aba milik suyud mencari sasaran pencurian di dusun precet terdakwa menghampiri korban dan mengancam korban bernama surati untuk diam dan tidak berteriak lalu terdakwa langsung merampas 1 satu buah kalung emas seberat 3 8 gram milik korban surati yang sedang dipakai selanjutnya selang beberapa meter terdakwa bersama suyud menghampiri korban bernama karni sambil menyapa korban dengan kata kata bu setelah berada dekat korban tiba tiba tangan terdakwa menarik kalung milik korban yang sedang dipakai hingga kalungnya terlepas dan berhasil dibawa terdakwa kemudian korban berusaha mengambil kembali kalungnya dari tangan terdakwa akan tetapi untuk tetap menguasai barang yang diambil terdakwa mendorong korban hingga terjatuh dan mengalami luka memar di hidung atas dan kaki sebelah kanan korban setelah itu terdakwa dan suyud melarikan diri dengan demikian unsur ini telah terpenuhi",
+      "line": 94,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 1679,
+      "id": "p94"
+    },
+    {
+      "text": "ad 3 unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 95,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 63,
+      "id": "p95"
+    },
+    {
+      "text": "menimbang bahwa sesuai dengan keterangan para saksi dan keterangan terdakwa diperoleh fakta hukum bahwa terdakwa melakukan pencurian dengan kekerasan tersebut dilakukan bersama sama dengan teman terdakwa yang bernama suyud bin kawit berdasarkan uraian pembuktian tersebut diatas maka unsur yang dilakukan oleh dua orang atau lebih dengan bersekutu telah terpenuhi",
+      "line": 96,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 363,
+      "id": "p96"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa selanjutnya majelis hakim akan mempertimbangkan apakah berdasarkan fakta fakta hukum tersebut diatas terdakwa dapat dinyatakan telah melakukan tindak pidana yang didakwakan kepadanya",
+      "line": 86,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 198,
+      "id": "c86"
+    },
+    {
+      "text": "menimbang bahwa terdakwa telah didakwa oleh penuntut umum dengan dakwaan tunggal sebagaimana diatur dalam pasal pasal 365 ayat 1 2 ke 2 kuhp yang unsur unsurnya adalah sebagai berikut",
+      "line": 87,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 183,
+      "id": "c87"
+    },
+    {
+      "text": "1 barang siapa 2 mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum yang didahului disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+      "line": 88,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 437,
+      "id": "c88"
+    },
+    {
+      "text": "3 dilakukan oleh dua orang atau lebih dengan bersekutu",
+      "line": 89,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 54,
+      "id": "c89"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 90,
+      "section": "pertimbangan_hukum",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c90"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 365 ayat (1), (2) ke-2 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 87,
+        "start_column": 0,
+        "end_line": 96,
+        "end_column": 363
+      },
+      "passage_ids": [
+        "p91",
+        "p92",
+        "p93",
+        "p94",
+        "p95",
+        "p96"
+      ],
+      "context_ids": [
+        "c87",
+        "c88",
+        "c89",
+        "c90"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "Ad 1 unsur barang siapa",
+          "source_span": {
+            "start_line": 91,
+            "start_column": 0,
+            "end_line": 93,
+            "end_column": 290
+          },
+          "passage_ids": [
+            "p91",
+            "p92",
+            "p93"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "Ad 2 unsur mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum yang didahului, disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan untuk memungkinkan melarikan diri sendiri atau peserta lainnya atau untuk tetap menguasai barang yang dicuri",
+          "source_span": {
+            "start_line": 94,
+            "start_column": 0,
+            "end_line": 94,
+            "end_column": 1679
+          },
+          "passage_ids": [
+            "p94"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "Ad 3 unsur dilakukan oleh dua orang atau lebih dengan bersekutu",
+          "source_span": {
+            "start_line": 95,
+            "start_column": 0,
+            "end_line": 96,
+            "end_column": 363
+          },
+          "passage_ids": [
+            "p95",
+            "p96"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 86,
+    "end_line": 96,
+    "source_span": {
+      "start_line": 86,
+      "start_column": 0,
+      "end_line": 96,
+      "end_column": 363
+    },
+    "notes": [
+      "Source descriptions of the stolen necklaces vary in weight across the indictment, testimony, findings, and element discussion."
+    ]
+  }
+}

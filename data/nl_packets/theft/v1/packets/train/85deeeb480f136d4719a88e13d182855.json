@@ -1,0 +1,581 @@
+{
+  "packet_id": "85deeeb480f136d4719a88e13d182855",
+  "case_id": "85deeeb480f136d4719a88e13d182855",
+  "case_label": "85deeeb480f136d4719a88e13d182855.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/85deeeb480f136d4719a88e13d182855.xml",
+    "sha256": "229826cbff51f267608944632dd667cee0c8e8c08afcb7fff942ab54b20bc72f",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "ad 1 unsur barangsiapa",
+      "line": 146,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 22,
+      "id": "p146"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barangsiapa adalah setiap pendukung hak dan kewajiban baik orang maupun badan hukum yang dapat mempertanggungjawabkan perbuatannya",
+      "line": 147,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 167,
+      "id": "p147"
+    },
+    {
+      "text": "menimbang bahwa terdakwa munawar bin bunasan di persidangan menyatakan membenarkan identitas yang terurai dalam surat dakwaan jaksa penuntut umum para terdakwa juga dapat menjawab pertanyaan pertanyan yang diajukan kepadanya dengan jelas serta para terdakwa tidak dalam keadaan gila normal akal pikirannya dan tidak berada di bawah pengampuan sehingga para terdakwa mampu untuk mempertanggungjawabkan perbuatannya",
+      "line": 148,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 413,
+      "id": "p148"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum tersebut maka dalam perkara ini tidak terjadi error in persona sehingga majelis hakim berkesimpulan bahwa unsur barangsiapa menunjuk pada diri terdakwa munawar bin bunasan",
+      "line": 149,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 211,
+      "id": "p149"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan pertimbangan pertimbangan tersebut di atas maka unsur barangsiapa telah terpenuhi",
+      "line": 150,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 109,
+      "id": "p150"
+    },
+    {
+      "text": "ad 2 unsur mengambil suatu barang",
+      "line": 151,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 33,
+      "id": "p151"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan mengambil adalah memindahkan sesuatu barang dari tempat semula ke tempat lain atau dengan kata lain membawa barang tersebut di bawah kekuasaannya yang nyata sehingga berada di luar pemiliknya",
+      "line": 152,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 228,
+      "id": "p152"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan sesuatu barang adalah segala sesuatu yang berwujud termasuk binatang manusia tidak termasuk misalnya dompet hp jam tangan dan sebagainya termasuk pula yang tidak berwujud antara lain gas dan aliran listrik serta informasi yang mana barang tersebut mempunyai nilai ekonomis dan bernilai uang lebih dari rp 250 dua ratus lima puluh rupiah",
+      "line": 153,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 373,
+      "id": "p153"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta yang terungkap dipersidangan telah terjadi pencurian itu pada hari rabu tanggal 16 juli 2014 sekitar pukul 21 00 wib bertempat di jalan raya jurusan surabaya malang tepatnya didepan rumah makan cianjur dusun kalitengah desa karangjati kecamatan pandaan kabupaten pasuruan yang dilakukan oleh para terdakwa",
+      "line": 154,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 339,
+      "id": "p154"
+    },
+    {
+      "text": "menimbang bahwa barang yang diambil oleh para terdakwa ini berupa 1 satu buah dompet kain imitasi warna merah yang berisi uang tunai rp 50 000",
+      "line": 155,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 142,
+      "id": "p155"
+    },
+    {
+      "text": "1 satu buah hp mito",
+      "line": 156,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "p156"
+    },
+    {
+      "text": "1 satu buah hp i pone",
+      "line": 157,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 21,
+      "id": "p157"
+    },
+    {
+      "text": "2 dua buah jam tangan yang diletakkan di bawah setir sepeda motor yang dikendarai oleh nanik pujiati adalah milik saksi nanik pujiati",
+      "line": 158,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 133,
+      "id": "p158"
+    },
+    {
+      "text": "menimbang berdasarkan uraian diatas perbuatan terdakwa munawar bin bunasan mengambil 1 satu buah dompet kain imitasi warna merah yang berisi uang tunai rp 50 000",
+      "line": 159,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 161,
+      "id": "p159"
+    },
+    {
+      "text": "1 satu buah hp mito",
+      "line": 160,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "p160"
+    },
+    {
+      "text": "1 satu buah hp i pone",
+      "line": 161,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 21,
+      "id": "p161"
+    },
+    {
+      "text": "2 dua buah jam tangan telah memenuhi pengertian mengambil suatu barang",
+      "line": 162,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 70,
+      "id": "p162"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian diatas menurut hemat majelis unsur ini telah terbukti",
+      "line": 163,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 88,
+      "id": "p163"
+    },
+    {
+      "text": "ad 3 unsur yang seluruhnya atau sebagian termasuk kepunyaan orang lain",
+      "line": 164,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 70,
+      "id": "p164"
+    },
+    {
+      "text": "menimbang bahwa dalam unsur ini tidak perlu orang lain tersebut diketahui secara pasti melainkan cukup jika pelaku mengetahui bahwa benda yang diambilnya tersebut",
+      "line": 165,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 162,
+      "id": "p165"
+    },
+    {
+      "text": "menimbang bahwa barang berupa 1 satu buah dompet kain imitasi warna merah yang berisi uang tunai rp 50 000",
+      "line": 166,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 106,
+      "id": "p166"
+    },
+    {
+      "text": "1 satu buah hp mito",
+      "line": 167,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "p167"
+    },
+    {
+      "text": "1 satu buah hp i pone",
+      "line": 168,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 21,
+      "id": "p168"
+    },
+    {
+      "text": "2 dua buah jam tangan berdasarkan keterangan saksi saksi dan para terdakwa adalah milik saksi nanik pujiati atau setidak tidaknya bukan kepunyaan dari para terdakwa",
+      "line": 169,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 164,
+      "id": "p169"
+    },
+    {
+      "text": "menimbang bahwa dengan demikian unsur inipun telah terbukti",
+      "line": 170,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "p170"
+    },
+    {
+      "text": "ad 4 unsur dengan maksud akan memiliki barang itu dengan melawan hak",
+      "line": 171,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 68,
+      "id": "p171"
+    },
+    {
+      "text": "menimbang bahwa pengertian dengan maksud dimiliki adalah setiap perbuatan penguasaan atas barang tersebut seakan akan miliknya dengan sengaja sedangkan yang dimaksud dengan melawan hukum adalah perbuatan itu memang tanpa hak dari si pelaku pelaku dalam hal ini sadar bahwa barang yang diambilnya adalah milik orang lain",
+      "line": 172,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 319,
+      "id": "p172"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta fakta dipersidangan 1 satu buah dompet kain imitasi warna merah yang berisi uang tunai rp 50 000",
+      "line": 173,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 130,
+      "id": "p173"
+    },
+    {
+      "text": "1 satu buah hp mito",
+      "line": 174,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "p174"
+    },
+    {
+      "text": "1 satu buah hp i pone",
+      "line": 175,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 21,
+      "id": "p175"
+    },
+    {
+      "text": "2 dua buah jam tangan tersebut",
+      "line": 176,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 30,
+      "id": "p176"
+    },
+    {
+      "text": "menimbang bahwa menurut hemat majelis unsur inipun telah terbukti",
+      "line": 177,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "p177"
+    },
+    {
+      "text": "ad 5 unsur dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 178,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 59,
+      "id": "p178"
+    },
+    {
+      "text": "menimbang bahwa supaya dapat dimasukan dalam unsur ini adalah perbuatan dilakukan oleh dua orang atau lebih dua orang atau lebih itu semua harus bertindak sebagai pembuat atau turut melakukan",
+      "line": 179,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "p179"
+    },
+    {
+      "text": "menimbang bahwa pencurian terhadap saksi nanik pujiati dimana saat itu saksi nanik pujiati mengendarai sepeda motor yamaha mio nopol n 4072 tb berjalan dari arah utara pandaan ke arah selatan suwayuwo sukorejo sendirian saat melintas di depan rumah makan cianjur dusun kalitengah desa karangjati kecamatan pandaan kabupaten pasuruan tiba tiba motor yang dikendarainya dipepet oleh terdakwa munawar bin bunasan dan nurhasan bin ruhat dimana dalam aksinya nurhasan bin ruhat yang saat itu sebagai joki sedangkan terdakwa yang diboncengnya dengan mengendarai sepeda motor honda beat warna merah dan saat itu juga terdakwa langsung mengambil 1 satu buah dompet kain imitasi warna merah yang berisi uang tunai rp 50 000",
+      "line": 180,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 714,
+      "id": "p180"
+    },
+    {
+      "text": "1 satu buah hp mito",
+      "line": 181,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "p181"
+    },
+    {
+      "text": "1 satu buah hp i pone",
+      "line": 182,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 21,
+      "id": "p182"
+    },
+    {
+      "text": "2 dua buah jam tangan yang diletakkan di bawah setir sepeda motor yang dikendarai oleh nanik pujiati setelah berhasil mengambil dompet tersebut kemudian nurhasan bin ruhat dan terdakwa berusaha kabur dengan cara menancap gas motornya sambil membawa dompet yang diambilnya namun pada saat berusaha untuk kabur tepatnya di depan taman dayu kecamatan pandaan kabupaten pasuruan sepeda motor yang dikendarai oleh nurhasan dan terdakwa bertabrakan sehingga terjatuh kemudian berhasil terdakwa melarikan diri namun untuk nurhasan bin ruhat berhasil ditangkap warga",
+      "line": 183,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 558,
+      "id": "p183"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian diatas para terdakwa telah memiliki perannya masing masing dalam melakukan suatu tindak pidana pencurian tersebut sehingga dengan demikian menurut majelis unsur ini telah terpenuhi",
+      "line": 184,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 215,
+      "id": "p184"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa terdakwa dihadapkan ke persidangan dengan dakwaan tunggal yaitu pasal 363 ayat 1 ke 4 kuhp",
+      "line": 137,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 106,
+      "id": "c137"
+    },
+    {
+      "text": "menimbang bahwa untuk dapat menentukan bersalah tidaknya terdakwa maka majelis akan mempertimbangkan dakwaan tersebut diatas",
+      "line": 138,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 124,
+      "id": "c138"
+    },
+    {
+      "text": "menimbang bahwa apabila dakwaan tersebut diatas diuraikan memiliki unsur unsur sebagai berikut",
+      "line": 139,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 94,
+      "id": "c139"
+    },
+    {
+      "text": "1 unsur barangsiapa",
+      "line": 140,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 19,
+      "id": "c140"
+    },
+    {
+      "text": "2 unsur mengambil suatu barang",
+      "line": 141,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 30,
+      "id": "c141"
+    },
+    {
+      "text": "3 unsur yang seluruhnya atau sebagian termasuk kepunyaan orang lain",
+      "line": 142,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 67,
+      "id": "c142"
+    },
+    {
+      "text": "4 unsur dengan maksud akan memiliki barang itu dengan melawan hak",
+      "line": 143,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 65,
+      "id": "c143"
+    },
+    {
+      "text": "5 unsur dilakukan oleh dua orang bersama sama atau lebih",
+      "line": 144,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 56,
+      "id": "c144"
+    },
+    {
+      "text": "menimbang bahwa terhadap unsur unsur tersebut majelis hakim mempertimbangkan sebagai berikut",
+      "line": 145,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 92,
+      "id": "c145"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke 4 KUHP"
+      ],
+      "charge": "dakwaan tunggal",
+      "source_span": {
+        "start_line": 137,
+        "start_column": 0,
+        "end_line": 184,
+        "end_column": 215
+      },
+      "passage_ids": [
+        "p146",
+        "p147",
+        "p148",
+        "p149",
+        "p150",
+        "p151",
+        "p152",
+        "p153",
+        "p154",
+        "p155",
+        "p156",
+        "p157",
+        "p158",
+        "p159",
+        "p160",
+        "p161",
+        "p162",
+        "p163",
+        "p164",
+        "p165",
+        "p166",
+        "p167",
+        "p168",
+        "p169",
+        "p170",
+        "p171",
+        "p172",
+        "p173",
+        "p174",
+        "p175",
+        "p176",
+        "p177",
+        "p178",
+        "p179",
+        "p180",
+        "p181",
+        "p182",
+        "p183",
+        "p184"
+      ],
+      "context_ids": [
+        "c137",
+        "c138",
+        "c139",
+        "c140",
+        "c141",
+        "c142",
+        "c143",
+        "c144",
+        "c145"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "ad 1 unsur barangsiapa",
+          "source_span": {
+            "start_line": 146,
+            "start_column": 0,
+            "end_line": 150,
+            "end_column": 109
+          },
+          "passage_ids": [
+            "p146",
+            "p147",
+            "p148",
+            "p149",
+            "p150"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "ad 2 unsur mengambil suatu barang",
+          "source_span": {
+            "start_line": 151,
+            "start_column": 0,
+            "end_line": 163,
+            "end_column": 88
+          },
+          "passage_ids": [
+            "p151",
+            "p152",
+            "p153",
+            "p154",
+            "p155",
+            "p156",
+            "p157",
+            "p158",
+            "p159",
+            "p160",
+            "p161",
+            "p162",
+            "p163"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "ad 3 unsur yang seluruhnya atau sebagian termasuk kepunyaan orang lain",
+          "source_span": {
+            "start_line": 164,
+            "start_column": 0,
+            "end_line": 170,
+            "end_column": 59
+          },
+          "passage_ids": [
+            "p164",
+            "p165",
+            "p166",
+            "p167",
+            "p168",
+            "p169",
+            "p170"
+          ]
+        },
+        {
+          "id": "a1_u4",
+          "heading": "ad 4 unsur dengan maksud akan memiliki barang itu dengan melawan hak",
+          "source_span": {
+            "start_line": 171,
+            "start_column": 0,
+            "end_line": 177,
+            "end_column": 65
+          },
+          "passage_ids": [
+            "p171",
+            "p172",
+            "p173",
+            "p174",
+            "p175",
+            "p176",
+            "p177"
+          ]
+        },
+        {
+          "id": "a1_u5",
+          "heading": "ad 5 unsur dilakukan oleh dua orang bersama sama atau lebih",
+          "source_span": {
+            "start_line": 178,
+            "start_column": 0,
+            "end_line": 184,
+            "end_column": 215
+          },
+          "passage_ids": [
+            "p178",
+            "p179",
+            "p180",
+            "p181",
+            "p182",
+            "p183",
+            "p184"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 137,
+    "end_line": 184,
+    "source_span": {
+      "start_line": 137,
+      "start_column": 0,
+      "end_line": 184,
+      "end_column": 215
+    },
+    "notes": [
+      "The judgment describes a single defendant in the heading but repeatedly uses plural references to the defendants in its element reasoning; source wording is retained."
+    ]
+  }
+}

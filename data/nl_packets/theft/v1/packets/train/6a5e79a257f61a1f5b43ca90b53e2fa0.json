@@ -1,0 +1,387 @@
+{
+  "packet_id": "6a5e79a257f61a1f5b43ca90b53e2fa0",
+  "case_id": "6a5e79a257f61a1f5b43ca90b53e2fa0",
+  "case_label": "6a5e79a257f61a1f5b43ca90b53e2fa0.xml",
+  "source": {
+    "path": "data_preparation/codex_luna_sectionizer/source_snapshots/6a5e79a257f61a1f5b43ca90b53e2fa0.xml",
+    "sha256": "32622492c9b3deb1f48f2ee2bcb5cb53e6a98aa49142e6c90fdedbbce202b629",
+    "representation": "normalized_xml",
+    "original_pdf_verified": false
+  },
+  "passages": [
+    {
+      "text": "menimbang bahwa oleh karena terdakwa terdakwa didakwa oleh penuntut umum melanggar pasal pasal yang telah disebutkan di atas maka berdasarkan fakta hukum yang terungkap di persidangan majelis hakim akan mempertimbangkan apakah dengan fakta hukum tersebut perbuatan terdakwa dapat memenuhi semua unsur dari tindak pidana yang didakwakan kepadanya",
+      "line": 225,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 345,
+      "id": "p225"
+    },
+    {
+      "text": "menimbang bahwa untuk menyatakan seseorang telah melakukan suatu tindak pidana maka perbuatan orang tersebut haruslah memenuhi seluruh unsur unsur dari tindak pidana yang didakwakan kepadanya",
+      "line": 226,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 191,
+      "id": "p226"
+    },
+    {
+      "text": "menimbang bahwa terlebih dahulu majelis hakim akan mempertimbangkan unsur ke 1 satu yaitu barang siapa",
+      "line": 227,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 102,
+      "id": "p227"
+    },
+    {
+      "text": "menimbang bahwa yang dimaksud dengan barang siapa adalah subyek dari suatu delik yaitu pelaku orang atau siapa saja yang melakukan tindak pidana yang mampu berbuat dan perbuatannya tersebut dapat dipertanggung jawabkan secara hukum dalam perkara ini berdasarkan keterangan saksi saksi dan terdakwa terdakwa sendiri pelakunya yang diajukan dalam perkara ini adalah terdakwa sudai bin arjo dengan identitas lengkapnya sebagaimana telah diuraikan di atas",
+      "line": 228,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 451,
+      "id": "p228"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian fakta hukum tersebut di atas majelis hakim berkesimpulan unsur ke 1 satu yaitu barang siapa telah terpenuhi oleh perbuatan terdakwa sudai bin arjo",
+      "line": 229,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 181,
+      "id": "p229"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya dipertimbangkan unsur ke 2 dua yaitu mengambil suatu barang yang sebagian atau seluruhnya kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 230,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 188,
+      "id": "p230"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan fakta hukum yang terungkap persidangan pada hari jumat tanggal 19 juni 2015 sekitar pukul 10 45 wib bertempat di depan toko milik muniah alias hj rofiah yang terletak di dusun kebun desa trasak kecamatan larangan kabupaten pamekasan telah terjadi peristiwa pencurian yang dilakukan oleh terdakwa bersama dengan seorang laki laki lainnya",
+      "line": 231,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 364,
+      "id": "p231"
+    },
+    {
+      "text": "menimbang bahwa adapun barang yang hilang dicuri saat itu adalah 1 satu unit sepeda motor honda beat warna putih dengan nomor polisi m 5632 bd tahun 2013 nomor rangka _unk_ nomor mesin _unk_ milik saksi sulaiha",
+      "line": 232,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 210,
+      "id": "p232"
+    },
+    {
+      "text": "menimbang bahwa sesaat sebelum terjadinya peristiwa tersebut saksi sulaiha mengendari sepeda motor tersebut menuju ke sebelah toko milik saksi muniah alias hj rofiah untuk mengambil rumput sesampainya di depan toko tersebut selanjutnya saksi sulaiha memarkirkan sepeda motornya di depan toko d saat hampir bersamaan terdakwa yang berboncengan dengan seorang laki laki dengan mengendarai sepeda motor yamaha vixion warna merah tanpa nomor polisi juga berhenti di depan toko untuk membeli premium pada saat itu terdakwa mengenakan jaket warna cokelat kekuningan dan sepatu warna hitam kombinasi warna putih",
+      "line": 233,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 604,
+      "id": "p233"
+    },
+    {
+      "text": "menimbang bahwa saat itu yang melayani seorang laki laki dan terdakwa saat membeli premium adalah saksi muniah alias hj rofiah",
+      "line": 234,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 126,
+      "id": "p234"
+    },
+    {
+      "text": "menimbang bahwa saat itu yang membayar premium tersebut adalah seorang laki laki yang bersama dengan terdakwa sedangkan terdakwa menunggu di atas sepeda motor yamaha vixion sambil mengamati keadaan sekitar",
+      "line": 235,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 205,
+      "id": "p235"
+    },
+    {
+      "text": "menimbang bahwa saat itu saksi sulaiha langsung menuju sebidang tanah yang berada di sebelah toko untuk mengambil rumput yang berjarak sekitar 10 sepuluh meter dari tempat sepeda motor saksi sulaiha di parkir",
+      "line": 236,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 208,
+      "id": "p236"
+    },
+    {
+      "text": "menimbang bahwa pada itu tiba tiba mesin sepeda motor saksi sulaiha dinyalakan oleh seorang laki laki tersebut dan selanjutnya membawa sepeda motor saksi sulaiha meninggalkan tempat tersebut dengan didampingi oleh terdakwa yang saat itu mengendarai sepeda motor yamaha vixion melihat hal tersebut saksi sulaiha berusaha mengejarnya sambil berteriak meminta pertolongan namun kedua orang tersebut mengendarai kedua sepeda motor dengan kencang sehingga saksi sulaiha tidak berhasil mengejarnya",
+      "line": 237,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 491,
+      "id": "p237"
+    },
+    {
+      "text": "menimbang bahwa selang beberapa saat kemudian saksi sulaiha diberitahukan oleh saksi h jamil yang mengatakan saksi h jamil melihat seorang laki laki mengendarai sepeda motor saksi sulaiha dengan diiringi oleh terdakwa yang mengendarai sepeda motor yamaha vixion warna merah tanpa nomor polisi melaju di depan rumah saksi h jamil menuju ke arah timur lebih lanjut saksi h jamil mengatakan saat itu melihat terdakwa mengenakan jaket warna warna coklat kekuningan dan sepatu warna hitam kombinasi putih",
+      "line": 238,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 499,
+      "id": "p238"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya saksi sulaiha bersama dengansaksi muniah alias hj rofiah saksi h jamil dan sejumlah warna lainnya mendatangi rumah terdakwa sesampainya di rumah terdakwa saksi sulaiha saksi muniah alias hj rofiah dan saksi h jamil bertemu dengan terdakwa setelah memperhatikan wajah terdakwa ternyata memang terdakwa lah salah satu orang yang mengambil sepeda motor saksi sulaiha saat terparkir di depan toko saksi muniah alias hj rofiah selain itu terdakwa lah yang saksi m jamil lihat melintas di depan rumah saksi m jamil dengan mengendarai sepeda motor yamaha vixion warna merah tanpa nomor polisi beriringan dengan seorang laki laki yang mengendarai sepeda motor honda beat warna putih dengan nomor polisi m 5632 bd milik saksi sulaiha",
+      "line": 239,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 752,
+      "id": "p239"
+    },
+    {
+      "text": "menimbang bahwa selain itu di rumah terdakwa juga ada sepeda motor yamaha vixion warna merah tanpa nomor polisi yang bentuk dan warnanya sama dengan sepeda motor yang sebelumnya dikendarai oleh seorang laki laki dengan terdakwa saat itu terdakwa mengenakan sepatu warna hitam kombinasi warna putih",
+      "line": 240,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 297,
+      "id": "p240"
+    },
+    {
+      "text": "menimbang bahwa saat itu saksi sulaiha meminta terdakwa untuk mengembalikan sepeda motornya yang sebelumnya diambil terdakwa dengan seorang laki laki tersebut namun saat itu terdakwa tidak mengakui perbuatannya sehingga akhirnya saksi sulaiha melaporkan peristiwa tersebut ke kantor kepolisian guna pemeriksaan lebih lanjut",
+      "line": 241,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 323,
+      "id": "p241"
+    },
+    {
+      "text": "menimbang bahwa akibat peristiwa tersebut saksi sulaiha mengalami kerugian sekitar rp 11 000 000 sebelas juta rupiah",
+      "line": 242,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 116,
+      "id": "p242"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian fakta hukum tersebut terlihat dengan tegas dan jelas rangkaian perbuatan terdakwa bersama dengan bersama dengan seorang laki laki lainnya mengambil 1 satu unit sepeda motor honda beat warna putih dengan nomor polisi m 5632 bd tahun 2013 nomor rangka",
+      "line": 243,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 284,
+      "id": "p243"
+    },
+    {
+      "text": "_unk_ nomor mesin _unk_ milik saksi sulaiha dilakukan dengan maksud memiliki sepeda motor tersebut tanpa sepengetahuan dan seijin dari saksi sulaiha selaku pemiliknya",
+      "line": 244,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 166,
+      "id": "p244"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian fakta hukum tersebut di atas majelis hakim berkesimpulan unsur ke 2 dua yaitu mengambil suatu barang yang sebagian atau seluruhnya kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum telah terpenuhi oleh perbuatan terdakwa sudai bin arjo",
+      "line": 245,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 291,
+      "id": "p245"
+    },
+    {
+      "text": "menimbang bahwa selanjutnya dipertimbangkan unsur ke 3 tiga yaitu yang dilakukan oleh dua orang atau lebih dengan bersama sama",
+      "line": 246,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 126,
+      "id": "p246"
+    },
+    {
+      "text": "menimbang bahwa memperhatikan uraian fakta hukum sebagaimana rangkaian aksinya tersebut dilakukan bersama sama oleh terdakwa bersama dengan seorang laki laki lainnya dengan adanya pembagian tugas diantara mereka untuk memuluskan aksinya tersebut",
+      "line": 247,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 245,
+      "id": "p247"
+    },
+    {
+      "text": "menimbang bahwa berdasarkan uraian fakta hukum tersebut di atas majelis hakim berkesimpulan unsur 3 tiga yaitu yang dilakukan oleh dua orang atau lebih dengan bersama sama telah terpenuhi oleh perbuatan terdakwa sudai bin arjo",
+      "line": 248,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 226,
+      "id": "p248"
+    }
+  ],
+  "context": [
+    {
+      "text": "menimbang bahwa terdakwa sudai bin arjo diajukan ke persidangan oleh penuntut umum didakwa dalam dakwaan subsidairitas yaitu sebagai berikut",
+      "line": 218,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 140,
+      "id": "c218"
+    },
+    {
+      "text": "primair melanggar pasal 363 ayat 1 ke 4 kuhp",
+      "line": 219,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 44,
+      "id": "c219"
+    },
+    {
+      "text": "subsidair melanggar pasal 362 kuhp jo pasal 56 ke 2 kuhp",
+      "line": 220,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 56,
+      "id": "c220"
+    },
+    {
+      "text": "menimbang bahwa oleh karena dakwaan tersebut disusun secara subsidairitas maka majelis hakim terlebih dahulu akan mempertimbangkan dakwaan primair yaitu melanggar pasal 363 ayat 1 ke 4 kuhp yang unsur unsurnya sebagai berikut",
+      "line": 221,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 225,
+      "id": "c221"
+    },
+    {
+      "text": "1 barang siapa",
+      "line": 222,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 14,
+      "id": "c222"
+    },
+    {
+      "text": "2 mengambil suatu barang yang sebagian atau seluruhnya kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+      "line": 223,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 125,
+      "id": "c223"
+    },
+    {
+      "text": "3 yang dilakukan oleh dua orang atau lebih dengan bersama sama",
+      "line": 224,
+      "section": "fakta",
+      "column_start": 0,
+      "column_end": 62,
+      "id": "c224"
+    }
+  ],
+  "analyses": [
+    {
+      "id": "a1",
+      "articles": [
+        "Pasal 363 ayat 1 ke 4 KUHP"
+      ],
+      "charge": "dakwaan primair",
+      "source_span": {
+        "start_line": 218,
+        "start_column": 0,
+        "end_line": 248,
+        "end_column": 226
+      },
+      "passage_ids": [
+        "p225",
+        "p226",
+        "p227",
+        "p228",
+        "p229",
+        "p230",
+        "p231",
+        "p232",
+        "p233",
+        "p234",
+        "p235",
+        "p236",
+        "p237",
+        "p238",
+        "p239",
+        "p240",
+        "p241",
+        "p242",
+        "p243",
+        "p244",
+        "p245",
+        "p246",
+        "p247",
+        "p248"
+      ],
+      "context_ids": [
+        "c218",
+        "c219",
+        "c220",
+        "c221",
+        "c222",
+        "c223",
+        "c224"
+      ],
+      "elements": [
+        {
+          "id": "a1_u1",
+          "heading": "1 barang siapa",
+          "source_span": {
+            "start_line": 227,
+            "start_column": 0,
+            "end_line": 229,
+            "end_column": 181
+          },
+          "passage_ids": [
+            "p227",
+            "p228",
+            "p229"
+          ]
+        },
+        {
+          "id": "a1_u2",
+          "heading": "2 mengambil suatu barang yang sebagian atau seluruhnya kepunyaan orang lain dengan maksud untuk dimiliki secara melawan hukum",
+          "source_span": {
+            "start_line": 230,
+            "start_column": 0,
+            "end_line": 245,
+            "end_column": 291
+          },
+          "passage_ids": [
+            "p230",
+            "p231",
+            "p232",
+            "p233",
+            "p234",
+            "p235",
+            "p236",
+            "p237",
+            "p238",
+            "p239",
+            "p240",
+            "p241",
+            "p242",
+            "p243",
+            "p244",
+            "p245"
+          ]
+        },
+        {
+          "id": "a1_u3",
+          "heading": "3 yang dilakukan oleh dua orang atau lebih dengan bersama sama",
+          "source_span": {
+            "start_line": 246,
+            "start_column": 0,
+            "end_line": 248,
+            "end_column": 226
+          },
+          "passage_ids": [
+            "p246",
+            "p247",
+            "p248"
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "method": "agent_proposal",
+    "start_line": 218,
+    "end_line": 248,
+    "source_span": {
+      "start_line": 218,
+      "start_column": 0,
+      "end_line": 248,
+      "end_column": 226
+    },
+    "notes": [
+      "Dakwaan subsidair Pasal 362 KUHP jo Pasal 56 ke-2 KUHP is listed, but the court reaches a complete primary-charge finding and writes no separate subsidiary analysis."
+    ]
+  }
+}
