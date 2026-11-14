@@ -102,11 +102,19 @@ Development cases and prompt demonstrations stay outside the experimental splits
 | Validation | Select settings/checkpoints and assess generated outputs | Fully manually reviewed targets for loss; source-based assessment as well |
 | Test | Final comparison after experimental decisions are frozen | No silver target required for the proposed source-based evaluation |
 
-The local preparation-check theft split inspected during discussion contained 549
-training, 69 validation, and 69 test judgments. It is under
-`data/nl_packets/preparation_check_20261028/splits/theft_seed42/`. Its exported packet
-content was not accepted through full manual review. These numbers illustrate the
-plan; they are not final counts of usable training pairs.
+The earlier preparation-check theft split contained 549 training, 69 validation and
+69 test judgments. That temporary collection was removed on 9 November. The active
+theft-only collection is `data/nl_packets/theft/v1/`, containing 2,208 mechanically
+eligible candidates with content review pending. Its authorized 80/10/10 allocation
+is saved at `splits/`: 1,766 train / 221 validation / 221 test, using seed 42. Packet
+files live once under `packets/train/`, `packets/validation/` and `packets/test/`.
+On 10 November, 100 active cases were selected from each held-out role. Use
+`splits/validation_100.csv` for the active validation selection and `splits/test_100.csv`
+for final test inputs. The remaining 121 in each role stay held out in remainder
+folders. Full 221-case lists are retained; budget scenarios for the full pool below
+are distinct from the active selection.
+Historical counts below illustrate the training plan, not the current dataset allocation
+or accepted training-pair counts.
 
 ### Target acceptance policy
 
@@ -227,8 +235,9 @@ Separate compilation/warm-up from steady-state timing. Record peak memory, updat
 processed/supervised tokens, validation time, checkpoint time and generation time.
 The pilot tests implementation and feasibility, not final translation quality.
 
-For illustration, 549 examples at effective batch size 8 over 3 epochs imply about
-207 optimizer updates, subject to the actual batching policy. Estimate full runtime
+For illustration, if all 1,766 training packets produce accepted pairs, effective
+batch size 8 over 3 epochs implies about 663 optimizer updates, subject to the actual
+batching policy. This replaces the earlier 549-example illustration. Estimate full runtime
 from measured update times plus validation, saving and evaluation overhead. If Spark
 is practical, continue there. Otherwise transfer the same versioned data/model/task
 to a cloud GPU and remeasure a short run before committing to the full job.
@@ -278,14 +287,20 @@ The final test set is not used to choose checkpoints, prompts or hyperparameters
 
 ### Call and token budget
 
-With 69 validation judgments, one SR per condition, one external verbalization call
+With the current 221 validation judgments, one SR per condition, one external verbalization call
 and one external judge call per output:
 
 | Conditions evaluated | Outputs | Verbalizer calls | Judge calls | Total API calls |
 | --- | ---: | ---: | ---: | ---: |
-| One checkpoint | 69 | 69 | 69 | 138 |
-| Two shortlisted checkpoints | 138 | 138 | 138 | 276 |
-| Two checkpoints plus untuned baseline | 207 | 207 | 207 | 414 |
+| One checkpoint | 221 | 221 | 221 | 442 |
+| Two shortlisted checkpoints | 442 | 442 | 442 | 884 |
+| Two checkpoints plus untuned baseline | 663 | 663 | 663 | 1,326 |
+
+These selection counts use one fixed direct prompt. The full final comparison now
+budgets zero-shot and few-shot for all selected models/pipelines: 22 final conditions,
+including both direct prompt styles for the one tuned student. Current staged v0.20
+usage, independent verbalizer/judge choices, 221-versus-100 held-out scenarios and
+price assumptions are detailed in [LLM_USAGE_BUDGET.md](LLM_USAGE_BUDGET.md).
 
 These are planning counts, not executed usage. They exclude final test evaluation,
 retries, chunking, repeat judging and additional conditions. Frequent loss checks do

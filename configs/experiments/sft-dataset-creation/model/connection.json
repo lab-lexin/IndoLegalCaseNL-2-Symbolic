@@ -17,5 +17,12 @@
     "deepseek/deepseek-v4.1-flash-1017": [
       "deepseek/deepseek-v4.1-flash-20261017"
     ]
+  },
+  "stream_guard": {
+    "enabled": true,
+    "max_consecutive_whitespace": 256,
+    "min_repetitions": 32,
+    "min_repeated_characters": 256,
+    "max_pattern_characters": 128
   }
 }

@@ -41,7 +41,7 @@ supplied .env.local via OPENROUTER_API_KEY.
 Five-call staged translation, few-shot, schema output, temperature 1.0, reasoning
 none except low for unpacking. Requested output cap: 262144 tokens per call;
 this is the existing numerical OpenRouter allowance, not a guarantee that every
-request has that much available context. Request timeout is 1200 seconds, idle
+request has that much available context. Request timeout is 7200 seconds (two hours), idle
 timeout 180 seconds, up to three technical HTTP attempts under the existing policy.
 
 Correction, reconstruction and judging are off. Observation records consumable
@@ -105,3 +105,44 @@ The runtime records actual prompt versions and hashes; this plan starts from sta
 than silently treating mixed protocols as identical. Structural acceptance still
 needs source-faithfulness review before SFT export. No training, label-quality
 evaluation or JSONL export is implemented by these batch configs.
+
+
+## Runaway generation guards
+
+New processes stop a request after 256 consecutive whitespace characters
+(outside quoted strings for JSON output, anywhere in reasoning). Ordinary JSON
+formatting is allowed; an empty line is not itself an error. A second guard detects
+short exact patterns repeated at least 32 times and spanning at least 256
+non-whitespace characters. It ignores whitespace for comparison so padding cannot
+hide repeated and/object fragments. Both channels are inspected independently
+across streaming chunks, with bounded detector memory.
+
+These are configurable operational heuristics, not proofs that text is invalid.
+Very repetitive legitimate content may require tuning. stream_guard in the
+connection profile can disable the guards or override their limits. No prompt,
+schema, token cap or reasoning setting is changed by this mechanism.
+
+Abort categories are degenerate_whitespace and degenerate_repetition. The partial
+SSE/output/reasoning and stop details are retained. The connection is closed,
+provider cancellation is not treated as confirmed, and final token usage may be
+unavailable. No automatic retry or partial-JSON repair is attempted. The affected
+case stops dependent stages; other cases continue under stop_on_failure:false.
+
+Already-running processes retain their loaded code/settings. Ctrl-C on concurrent
+runs drains active cases and therefore does not force-stop a runaway active stream.
+
+
+## Observe the improved ETA without restarting generation
+
+Open a separate terminal from the project folder:
+
+~~~powershell
+python -B -X utf8 scripts/run_experiment.py --watch data/sft/theft_v026/silver_generation/train_001 --progress plain
+~~~
+
+This loads the updated observer and reads the current artifacts only. It does not
+restart cases or change the running process. Ctrl-C in this watch terminal stops
+the observer only. The batch ETA is an approximate forecast of all terminal case
+outcomes, with a central estimate, empirical range and explicit tail/fallback notes.
+Source characters are known input volume; future output/reasoning token counts
+are unknown. See docs/CODEBASE.md for the method and its limits.
