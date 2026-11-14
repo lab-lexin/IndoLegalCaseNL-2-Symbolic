@@ -58,3 +58,5 @@ def unpacking_schema() -> dict[str, Any]:
                              obj({"or": {**array(target), "minItems": 2}}, ["or"])]},
     }
     return schema
+
+

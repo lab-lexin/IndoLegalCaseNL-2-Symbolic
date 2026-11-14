@@ -18,3 +18,5 @@ class ProgressLog:
 
     def isatty(self):
         return False
+
+

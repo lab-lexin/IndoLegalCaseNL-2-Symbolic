@@ -2,8 +2,10 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import math
+import statistics
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -47,12 +49,16 @@ def timing_key(summary: dict, evaluation: object = None) -> str:
         "verbalizer_prompt",
         "reference_corrections",
         "concurrency",
+        "request_timeout_seconds",
     )
     return json.dumps(
         {
             "settings": {key: settings.get(key) for key in fields},
             "endpoint": connection.get("endpoint"),
             "backend": connection.get("backend"),
+            "routing": connection.get("upstream_preferences"),
+            "retry": connection.get("retry_policy"),
+            "stream_guard": connection.get("stream_guard"),
             "identity": {
                 key: value for key, value in identity.items() if key != "server_id"
             },
@@ -65,7 +71,7 @@ def timing_key(summary: dict, evaluation: object = None) -> str:
 def source_size(packet: dict) -> int:
     return sum(
         len(passage.get("text", ""))
-        for key in ("passages", "context")
+        for key in ("passages",)
         for passage in packet.get(key, [])
         if isinstance(passage, dict) and isinstance(passage.get("text", ""), str)
     )
@@ -76,6 +82,26 @@ class Estimate:
     low: float
     high: float
     samples: int
+    typical: float | None = None
+    draws: tuple[float, ...] = ()
+    notes: tuple[str, ...] = ()
+
+
+def quantile(values: list[float], fraction: float, *, ordered: bool = False) -> float:
+    values = values if ordered else sorted(values)
+    position = (len(values) - 1) * fraction
+    left = int(position)
+    right = min(left + 1, len(values) - 1)
+    return values[left] + (values[right] - values[left]) * (position - left)
+
+
+def forecast(values: list[float], samples: int, notes=()) -> Estimate:
+    ordered = sorted(values)
+    return Estimate(
+        quantile(ordered, 0.1, ordered=True), quantile(ordered, 0.9, ordered=True),
+        samples, quantile(ordered, 0.5, ordered=True), tuple(values),
+        tuple(sorted(set(notes))),
+    )
 
 
 @dataclass(frozen=True)
@@ -83,6 +109,7 @@ class CaseTiming:
     directory: Path
     characters: int
     seconds: dict[str, float]
+    generated: dict[str, int]
 
 
 class TimingHistory:
@@ -92,7 +119,8 @@ class TimingHistory:
         evaluation = read_record(output / "experiment.json").get("semantic_evaluation")
         self.key = timing_key(summary, evaluation)
         self.samples: dict[Path, CaseTiming] = {}
-        self.seen: set[Path] = set()
+        self.seen: dict[Path, int] = {}
+        self.finished: dict[Path, str] = {}
         # Bound startup work on a checkout that contains many retained experiments.
         try:
             directories = sorted(
@@ -117,77 +145,128 @@ class TimingHistory:
                 break
 
     def add(self, output: Path, summary: dict, *, limit: int | None = None) -> None:
-        """Learn from completed cases in this batch as well as retained runs."""
+        """Completed requests remain timing evidence even when a case fails validation."""
         added = 0
         for row in reversed(summary.get("cases", [])):
             if limit is not None and added >= limit:
                 break
-            if row.get("status") != "completed":
-                continue
             directory = child_path(output, row.get("run_path"))
-            if directory is None or directory in self.seen:
-                continue
-            self.seen.add(directory)
-            run = read_record(directory / "run.json")
-            if run.get("provider") == "fixture":
-                continue
-            seconds = {}
-            for stage, metadata in run.get("stages", {}).items():
-                wall = metadata.get("wall_seconds")
-                if (
-                    metadata.get("request_state") == "completed"
-                    and isinstance(wall, (int, float))
-                    and math.isfinite(wall)
-                    and wall > 0
-                ):
-                    seconds[stage] = wall
-            size = source_size(read_record(directory / "01_inputs/packet.json"))
-            if size and seconds:
-                self.samples[directory] = CaseTiming(directory, size, seconds)
+            if directory is not None and self.add_case(directory):
                 added += 1
-                if len(self.samples) > 80:
-                    self.samples.pop(next(iter(self.samples)))
+
+    def add_case(self, directory: Path) -> bool:
+        """Read a case only when its metadata changes; include passed active stages."""
+        path = directory / "run.json"
+        try:
+            modified = path.stat().st_mtime_ns
+        except OSError:
+            return False
+        if self.seen.get(directory) == modified:
+            return False
+        run = read_record(path)
+        if not run or run.get("provider") == "fixture":
+            return False
+        self.seen[directory] = modified
+        if run.get("finished_at"):
+            self.finished[directory] = run["finished_at"]
+        seconds, generated = {}, {}
+        from spo_legal.artifacts.layout import stage_directory
+
+        for stage, metadata in run.get("stages", {}).items():
+            wall = metadata.get("wall_seconds")
+            if (metadata.get("request_state") != "completed"
+                    or not isinstance(wall, (int, float))
+                    or not math.isfinite(wall) or wall <= 0):
+                continue
+            seconds[stage] = wall
+            try:
+                folder = directory / stage_directory(
+                    stage, layout_version=run.get("artifact_layout_version", 6),
+                ) / "transport/attempts"
+            except ValueError:
+                continue
+            attempts = sorted(folder.glob("*/progress.json"))
+            record = read_record(attempts[-1]) if attempts else {}
+            generated[stage] = (
+                record.get("content_characters", 0) or 0
+            ) + (record.get("reasoning_characters", 0) or 0)
+        if not seconds:
+            return False
+        size = source_size(read_record(directory / "01_inputs/packet.json"))
+        self.samples[directory] = CaseTiming(directory, size, seconds, generated)
+        while len(self.samples) > 80:
+            self.samples.pop(next(iter(self.samples)))
+        return True
 
     def remaining(
-        self,
-        characters: int,
-        stages: list[str],
-        elapsed: float,
+        self, characters: int, stages: list[str], elapsed: float,
+        *, generated: int = 0, speed: float | None = None, seed: str = "",
+        exclude: Path | None = None,
     ) -> Estimate | None:
-        """Estimate the remaining base path, with heuristic rather than statistical bounds.
+        """Condition on an unfinished stage; an overrun widens rather than deletes ETA.
 
-        Source length is a rough proxy for output work. Ignore inputs outside a 2x
-        size neighborhood; use the three closest samples and a 35 percent margin.
-        Once the active step exceeds that upper bound, stop claiming a countdown.
+        The empirical 10-90% band is a heuristic prediction range, not a calibrated
+        confidence interval. Live character speed is only a modest adjustment:
+        final reasoning/output volume is unknown.
         """
         if not stages:
-            return Estimate(0, 0, 0)
-        if not characters:
-            return None
-        nearby = sorted(
-            (
-                sample
-                for sample in self.samples.values()
-                if 0.5 <= characters / sample.characters <= 2
-                and all(stage in sample.seconds for stage in stages)
-            ),
-            key=lambda sample: abs(math.log(characters / sample.characters)),
-        )[:3]
-        if not nearby:
-            return None
-        ratios = [characters / sample.characters for sample in nearby]
-        active_high = max(
-            sample.seconds[stages[0]] * ratio * 1.35
-            for sample, ratio in zip(nearby, ratios)
-        )
-        if elapsed > active_high:
-            return None
-
-        def bound(margin: float) -> list[float]:
-            return [
-                max(0, sample.seconds[stages[0]] * ratio * margin - elapsed)
-                + sum(sample.seconds[stage] * ratio * margin for stage in stages[1:])
-                for sample, ratio in zip(nearby, ratios)
-            ]
-
-        return Estimate(min(bound(0.65)), max(bound(1.35)), len(nearby))
+            return Estimate(0, 0, 0, 0)
+        draws = [0.0] * 48
+        notes, counts = [], []
+        for stage_index, stage in enumerate(stages):
+            samples = [sample for sample in self.samples.values()
+                       if sample.directory != exclude and stage in sample.seconds]
+            if not samples:
+                return None
+            counts.append(len(samples))
+            # Use source-size scaling only when this stage's observed relationship
+            # supports it; shrink its influence with small histories.
+            usable = [sample for sample in samples if sample.characters > 0]
+            power = 0.0
+            if len(usable) >= 8 and characters:
+                xs = [math.log(sample.characters) for sample in usable]
+                ys = [math.log(sample.seconds[stage]) for sample in usable]
+                if statistics.pstdev(xs) > 0 and statistics.pstdev(ys) > 0:
+                    correlation = statistics.correlation(xs, ys)
+                    if correlation > 0.3:
+                        slope = (correlation * statistics.pstdev(ys)
+                                 / statistics.pstdev(xs))
+                        power = min(1.0, max(0.0, slope)) * len(usable) / (len(usable) + 12)
+            values, stream_remaining = [], []
+            active = stage_index == 0 and elapsed > 0
+            for sample in samples:
+                factor = ((characters / sample.characters) ** power
+                          if characters and sample.characters else 1.0)
+                factor = min(2.0, max(0.5, factor))
+                duration = sample.seconds[stage] * factor
+                if not active or duration > elapsed:
+                    values.append(max(0.0, duration - elapsed) if active else duration)
+                count = sample.generated.get(stage, 0) * factor
+                if active and speed and speed > 0 and count > generated:
+                    stream_remaining.append((count - generated) / speed)
+            if active and not values:
+                values = [sample.seconds[stage] for sample in samples]
+                notes.append("active stage exceeds timing history; long-tail fallback")
+            values.sort()
+            stream_remaining.sort()
+            if active and generated:
+                if stream_remaining and speed:
+                    # Do not equate text emitted with known work remaining.
+                    values = [0.75 * value + 0.25 * quantile(
+                        stream_remaining, (index + 0.5) / len(values), ordered=True,
+                    ) for index, value in enumerate(values)]
+                elif (any(sample.generated.get(stage, 0) for sample in samples)
+                      and all(generated > sample.generated.get(stage, 0)
+                              for sample in samples if sample.generated.get(stage, 0))):
+                    notes.append("stream exceeds observed output volume")
+            if len(samples) < 5:
+                notes.append("limited timing history")
+            offset = int.from_bytes(hashlib.sha256(
+                (seed + stage).encode("utf-8"),
+            ).digest()[:4], "big")
+            for index in range(len(draws)):
+                # Stable, differently phased draws avoid random display jitter and
+                # perfectly synchronized optimistic/pessimistic queued cases.
+                fraction = (((index * 37 + offset) % len(draws)) + 0.5) / len(draws)
+                draws[index] += quantile(values, fraction, ordered=True)
+        return forecast(draws, min(counts), notes)

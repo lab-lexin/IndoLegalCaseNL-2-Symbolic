@@ -21,12 +21,14 @@ def duration(seconds: float) -> str:
     return f"{hours}h {minutes:02d}m" if hours else f"{minutes:02d}:{seconds:02d}"
 
 
-def eta_text(estimate: Estimate | None) -> str:
+def eta_text(estimate: Estimate | None, elapsed: float = 0) -> str:
     if estimate is None:
-        return "learning / no current comparable estimate"
+        return "learning; insufficient comparable stage history"
+    typical = estimate.typical if estimate.typical is not None else (estimate.low + estimate.high) / 2
     return (
-        f"~{duration(estimate.low)}-{duration(estimate.high)} remaining "
-        f"(rough, n={estimate.samples})"
+        f"~{duration(typical - elapsed)} remaining "
+        f"| rough range {duration(estimate.low - elapsed)}-{duration(estimate.high - elapsed)} "
+        f"| n={estimate.samples}"
     )
 
 
@@ -39,6 +41,7 @@ def progress_lines(snapshot: dict) -> list[str]:
     if "total" not in snapshot:
         return ["Waiting for experiment progress records..."]
     total = snapshot["total"]
+    forecast_age = max(0.0, time.time() - snapshot.get("estimate_at", time.time()))
     finished = snapshot["completed"] + snapshot["failed"]
     filled = min(20, int(20 * finished / total)) if total else 0
     lines = [
@@ -58,43 +61,53 @@ def progress_lines(snapshot: dict) -> list[str]:
             "Batch ETA: unavailable while optional correction calls are enabled."
         )
     else:
-        lines.append("Batch ETA: " + eta_text(snapshot["estimate"]))
+        estimate = snapshot["estimate"]
+        lines.append("Batch ETA: " + eta_text(estimate, forecast_age))
+        if estimate is not None:
+            basis = snapshot.get("estimate_at", time.time())
+            low = time.strftime("%d %b %H:%M", time.localtime(basis + estimate.low))
+            high = time.strftime("%d %b %H:%M", time.localtime(basis + estimate.high))
+            lines.append(f"Approximate finish window: {low}-{high} local time")
+            if estimate.notes:
+                lines.append("ETA note: " + "; ".join(estimate.notes))
+    rate = snapshot.get("recent_cases_per_hour") or snapshot.get("cases_per_hour")
+    if rate is not None:
+        label = "recent" if snapshot.get("recent_cases_per_hour") else "overall"
+        lines.append(f"Throughput: {rate:.1f} finished cases/hour ({label}, includes failed cases)")
+    if snapshot.get("input_characters") is not None:
+        lines.append(
+            f"Source: {snapshot['input_characters']:,} chars total | "
+            f"{snapshot['remaining_case_characters']:,} chars in unfinished cases"
+        )
     for case in snapshot["cases"]:
-        count, total = case["completed_stages"], case["total_stages"]
-        filled = min(10, int(10 * count / total)) if total else 0
         lines.append(
-            f"{clean(case['packet_id'])} [{'#' * filled}{'-' * (10 - filled)}] "
-            f"{count}/{total} base calls | elapsed {duration(case['elapsed'])}"
+            f"{clean(case.get('label') or case['packet_id'])} | {clean(case['stage'])} "
+            f"| {case['completed_stages']}/{case['total_stages']} calls complete "
+            f"| case elapsed {duration(case['elapsed'])}"
         )
-        lines.append(
-            f"  {clean(case['stage'])} | stage elapsed {duration(case['stage_elapsed'])}"
+        activity = (
+            f"  {case['characters'] or 0:,} output chars; "
+            f"{case['reasoning_characters'] or 0:,} reasoning chars"
         )
-        if case["stream_status"]:
-            activity = f"{case['characters'] or 0:,} output chars"
-            if case["reasoning_characters"]:
-                activity += f", {case['reasoning_characters']:,} reasoning chars"
-            if case["last_output_age"] is None:
-                activity += " | awaiting first output"
-            else:
-                activity += f" | last output {case['last_output_age']:.1f}s ago"
-            if case["attempt"]:
-                activity += f" | attempt {case['attempt']}"
-            lines.append(f"  {case['stream_status']} | {activity}")
+        speed = case.get("characters_per_second")
+        if speed is not None:
+            activity += f" | {speed:.1f} chars/s (recent, both channels)"
+        if case["attempt"]:
+            activity += f" | attempt {case['attempt']}"
+        if case["last_output_age"] is not None:
+            activity += f" | last data {case['last_output_age']:.0f}s ago"
         else:
-            lines.append(
-                "  No live stream counters from this stage yet; watching saved stage records."
-            )
+            activity += " | awaiting first data"
+        lines.append(activity)
         lines.append(
-            "  Case ETA: "
-            + (
-                "unavailable (optional corrections enabled)"
-                if snapshot["conditional"]
-                else eta_text(case["estimate"])
-            )
+            f"  stage elapsed {duration(case['stage_elapsed'])} | Case ETA: "
+            + ("unavailable (optional corrections enabled)" if snapshot["conditional"]
+               else eta_text(case["estimate"], forecast_age))
         )
     for row in snapshot.get("recent_finished", []):
         lines.append(
-            f"Saved outcome: {clean(row.get('packet_id'))} | {clean(row.get('status'))}"
+            f"Saved outcome: {clean(row.get('display_label') or row.get('case_label') or row.get('packet_id'))} "
+            f"| {clean(row.get('status'))}"
         )
     return lines
 
