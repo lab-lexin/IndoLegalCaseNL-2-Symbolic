@@ -1,0 +1,54 @@
+{
+  "version": "retained-development-packets-v1",
+  "split": "development",
+  "selection_name": "retained_v23_five",
+  "source_run": "runs/development/v23_train5_observe",
+  "note": "Reuse five saved development inputs in their historical order. This manifest assigns no current train, validation or test role.",
+  "entries": [
+    {
+      "packet_id": "38e9622a46ea7439f9343a702252705b",
+      "case_id": "38e9622a46ea7439f9343a702252705b",
+      "packet_path": "runs/development/v23_train5_observe/cases/c0001/e435155d/01_inputs/packet.json",
+      "source_path": "data_preparation/codex_luna_sectionizer/source_snapshots/38e9622a46ea7439f9343a702252705b.xml",
+      "source_sha256": "2eb83187486e8baab3574890f8d823f45f3ae847bbe948c34a4549ff3201709b",
+      "start_line": 230,
+      "end_line": 266
+    },
+    {
+      "packet_id": "258e00d0b3c708b52f70559fe8aed44c",
+      "case_id": "258e00d0b3c708b52f70559fe8aed44c",
+      "packet_path": "runs/development/v23_train5_observe/cases/c0002/6b5a8dcf/01_inputs/packet.json",
+      "source_path": "data/indo-law-cleaned/codex-luna-sectionizer/source_snapshots/258e00d0b3c708b52f70559fe8aed44c.xml",
+      "source_sha256": "22c9c463a2c953209e699b85d303ec7e1d20878a64e70058bdd70caad8b79bc1",
+      "start_line": 140,
+      "end_line": 240
+    },
+    {
+      "packet_id": "500f8cdb199e9362ed3daab07f03bf90",
+      "case_id": "500f8cdb199e9362ed3daab07f03bf90",
+      "packet_path": "runs/development/v23_train5_observe/cases/c0003/f5280a37/01_inputs/packet.json",
+      "source_path": "data_preparation/codex_luna_sectionizer/source_snapshots/500f8cdb199e9362ed3daab07f03bf90.xml",
+      "source_sha256": "ad27deeff3ac759dbdefe4e17529e85a68c330004ff01d6144449f95b4ce7815",
+      "start_line": 119,
+      "end_line": 140
+    },
+    {
+      "packet_id": "caa0853fde67c25eaaa4aac2febfd622",
+      "case_id": "caa0853fde67c25eaaa4aac2febfd622",
+      "packet_path": "runs/development/v23_train5_observe/cases/c0004/35d83c1c/01_inputs/packet.json",
+      "source_path": "data_preparation/codex_luna_sectionizer/source_snapshots/caa0853fde67c25eaaa4aac2febfd622.xml",
+      "source_sha256": "808ca12890bc1d781c8b5744dc8c9e822e1e2d1be9d0e9dec0bbd506e2bbc4ca",
+      "start_line": 90,
+      "end_line": 126
+    },
+    {
+      "packet_id": "ac0add92e832f2d276fcbc667b3b667b",
+      "case_id": "ac0add92e832f2d276fcbc667b3b667b",
+      "packet_path": "runs/development/v23_train5_observe/cases/c0005/fdb23cfd/01_inputs/packet.json",
+      "source_path": "data_preparation/codex_luna_sectionizer/source_snapshots/ac0add92e832f2d276fcbc667b3b667b.xml",
+      "source_sha256": "3af9b24b160440760dbb1c9381ce05a860166ae897337a3a96d51625a79808a9",
+      "start_line": 214,
+      "end_line": 229
+    }
+  ]
+}
