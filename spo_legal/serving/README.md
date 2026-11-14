@@ -5,6 +5,13 @@ correction and reconstruction use that endpoint through `models/adapters/chat_en
 and the ordinary `execution/` runner. Serving contains no legal prompts or SR acceptance
 rules. Calling Gemini does not require vLLM, PyTorch or a GPU.
 
+For the current one-model SLM workflow, start with the
+[model/pipeline configurations and launch guide](../../configs/experiments/slm-default/README.md).
+Those new profiles use fixed concurrency 4, native checkpoint context limits,
+remaining-context output budgets and warning-only runtime RAM
+handling. Older profiles below retain their original automatic-stop policy unless
+explicitly configured otherwise. Adaptive dispatch is separate and not implemented.
+
 The 28 October integration is implemented and reviewed statically only. The earlier
 Qwen 4B pilot established that the original environment could serve/generate on Spark;
 it does not verify this new adapter or the refactored launch path. No deployment,
@@ -51,8 +58,8 @@ All profiles use BF16, 32,768 total context tokens, chunked prefill with a 1,024
 iteration budget, and eager execution. The 9B profile now has two sequences and a 4 GiB
 KV pool; existing 4B capacities are unchanged. These are editable starting settings,
 not measured capacity/performance guarantees. Resource watermarks are best-effort
-checks, not memory reservations. One owned engine per workspace is still enforced;
-these profiles use the same port and are alternatives, not simultaneous launches.
+checks, not memory reservations. These baseline profiles use the same port and are
+alternatives. The separate dual-model profiles below use different ports.
 
 `server.reasoning_parser` is explicit and checked against the selected model family.
 Older Qwen version-2 profiles without it retain `qwen3`. Both families accept the
@@ -71,11 +78,11 @@ finish acquisition separately before serving; there is no automatic network fall
 Choose the matching pair below. The launch names are fresh examples; change both
 paths and the experiment's connection reference for another launch.
 
-| Model | `MODEL_PROFILE` | `MODEL_LAUNCH` | Experiment config in `configs/experiments/` |
+| Model | `MODEL_PROFILE` | `MODEL_LAUNCH` | Pilot config under `configs/experiments/slm-default/` |
 | --- | --- | --- | --- |
-| Qwen 9B | `qwen35_9b_bf16` | `qwen35-9b-001` | `qwen35_9b_direct.example.json` |
-| Gemma E4B | `gemma4_e4b_bf16` | `gemma4-e4b-001` | `gemma4_e4b_direct.example.json` |
-| SEA-LION E2B | `sea_lion45_e2b_bf16` | `sea-lion45-e2b-001` | `sea_lion45_e2b_direct.example.json` |
+| Qwen 9B | `qwen35_9b_bf16` | `qwen35-9b-001` | `qwen35_9b/pilots/qwen35_9b_direct.example.json` |
+| Gemma E4B | `gemma4_e4b_bf16` | `gemma4-e4b-001` | `gemma4_e4b/pilots/gemma4_e4b_direct.example.json` |
+| SEA-LION E2B | `sea_lion45_e2b_bf16` | `sea-lion45-e2b-001` | `sea_lion45_e2b/pilots/sea_lion45_e2b_direct.example.json` |
 
 For example, inside a DGX tmux terminal from the project root, after the previous
 owned server has been shut down through its normal `stop` command:
@@ -109,6 +116,250 @@ answer tokens. A seed is recorded, not a guarantee of identical GPU outputs.
 References: [vLLM 0.32 reasoning parsers and thinking controls](https://docs.vllm.ai/en/v0.32.0/features/reasoning_outputs/),
 [pinned Gemma E4B generation config](https://huggingface.co/google/gemma-4-E4B-it/blob/ee0ef6023621cff504d758262d4e04895a5af4a2/generation_config.json),
 [pinned SEA-LION generation config](https://huggingface.co/aisingapore/Gemma-SEA-LION-v4.5-E2B-IT/blob/c028f609f6f84dd0e9b669dad9dc1f9fd61b8bed/generation_config.json).
+
+## One-case eager versus compiled comparison
+
+The 5 November preparation compares Qwen 3.5 9B on Sukoharjo using the current staged
+v0.18 pipeline. The teacher/student training design is unchanged; this is a serving
+performance experiment. Run the two conditions sequentially on an otherwise idle
+GPU. Hosting both copies together would confound the per-request speed comparison.
+
+`configs/serving/qwen35_9b_bf16_eager_bench.json` and
+`qwen35_9b_bf16_compiled_bench.json` differ only in `enforce_eager` (`true` versus
+`false`). Both reuse the same pinned BF16 checkpoint, port 8014, one sequence, 64K
+context, 8 GiB KV pool, 1,024-token scheduling budget, two CPU library threads and
+one-hour startup allowance. Prefix caching stays disabled. The candidate permits
+vLLM's supported compilation/CUDA-graph path; verify actual activation in its engine
+log. A first compilation can make startup slower; report startup separately from
+request generation. Cached compiler artifacts remain under the existing workspace.
+
+The matching experiment configs are
+`configs/experiments/slm-default/qwen35_9b/pilots/staged_v018_qwen9b_sukoharjo_eager.json` and
+`staged_v018_qwen9b_sukoharjo_compiled.json`. Both select the same one-case manifest,
+few-shot/schema translation, non-thinking Qwen generation profile, temperature 0.7,
+seed 42, a 32K output ceiling and concurrency 1. Correction, reconstruction and judging
+are disabled. Each has fresh independent server, connection and case-output paths.
+
+On the DGX, start the eager condition from the project root:
+
+```bash
+cd "$HOME/projects/IndoLegalCaseNL-2-Symbolic"
+ENGINE_PYTHON="$PWD/work/serving/environments/vllm032/bin/python"
+Q9B_MODE=eager
+Q9B_LAUNCH="qwen9b-${Q9B_MODE}-20261105-001"
+
+tmux new-session -s "spo-q9b-${Q9B_MODE}-bench" -c "$PWD" \
+  "$ENGINE_PYTHON" scripts/start_model.py \
+  --config "configs/serving/qwen35_9b_bf16_${Q9B_MODE}_bench.json" \
+  --run-dir "work/serving/servers/$Q9B_LAUNCH" \
+  --connection-output "work/serving/connections/$Q9B_LAUNCH.json"
+```
+
+Wait for `ready`, then Ctrl-b followed by d detaches to the original shell. Submit
+the case there (or define the same variables again in a separate SSH terminal):
+
+```bash
+"$ENGINE_PYTHON" scripts/run_experiment.py \
+  --config "configs/experiments/slm-default/qwen35_9b/pilots/staged_v018_qwen9b_sukoharjo_${Q9B_MODE}.json"
+```
+
+Wait until the case command has returned and its output is recorded, including any
+validation failure. Then stop that server and wait for status `stopped`:
+
+```bash
+"$ENGINE_PYTHON" -m spo_legal.serving stop \
+  --run-dir "work/serving/servers/$Q9B_LAUNCH"
+
+"$ENGINE_PYTHON" -m spo_legal.serving status \
+  --run-dir "work/serving/servers/$Q9B_LAUNCH" --watch
+```
+
+Ctrl-C ends the monitor. Repeat the launch/run/stop sequence with `Q9B_MODE=compiled`
+and `Q9B_LAUNCH="qwen9b-compiled-20261105-002"`. The compiled experiment config now
+selects this fresh retry connection: its earlier `001` launch failed the port check
+before loading a model and remains preserved. The two profiles use the same
+port to prevent the two benchmark engines overlapping. Do not run other model
+workloads during either condition. For a retry, choose fresh server/connection names
+and matching experiment references/IDs; existing evidence is never overwritten.
+
+Results are `runs/development/v18-q9b-suko-eager-20261105-001/` and
+`runs/development/v18-q9b-suko-compiled-20261105-002/`. Inspect stage metadata for
+first-output delay, wall time, actual output tokens and finish reason; server records
+contain aggregate throughput, memory and preemptions. Generation rate derived from
+`(output_tokens - 1) / (wall_seconds - first_output_seconds)` is an approximation
+including end-of-response/recording overhead, not a per-token latency distribution.
+The initial entities call has identical model inputs across conditions. Later inputs
+can diverge if model outputs differ, so compare saved request hashes and actual token
+counts before attributing a stage or full-case time difference to the execution mode.
+A single case is a pilot, not a stable speedup estimate or semantic acceptance.
+
+Only configuration/data/source deployment is prepared by the agent; servers and model
+calls are started by the user. No automatic retry, extra warmup generation, prompt
+changes or final-output repair is introduced by this comparison.
+
+Reference: [vLLM eager execution versus compiled/CUDA-graph startup and decoding](https://docs.vllm.ai/en/v0.32.0/configuration/optimization/).
+
+The port preflight uses `SO_REUSEADDR` to allow normal restarts while connections
+from a stopped listener remain in TCP `TIME_WAIT`. A live conflicting listener
+still fails the bind check; no `SO_REUSEPORT` sharing is enabled. Failed checks retain
+the host, port and OS error number in `server.json`. The probe is closed before vLLM
+binds, so it is a preflight check rather than a reservation. See
+[Python socket restart behavior](https://docs.python.org/3.12/library/socket.html#example).
+
+## Two models with the current staged pipeline
+
+To prepare two additional servers alongside the pair below, use
+`bash scripts/start_sea_lion.sh <fresh-name>` for SEA-LION on port 8013 and
+`bash scripts/start_qwen4b.sh <fresh-name>` for Qwen 4B on port 8010. These start
+only the existing serving supervisor, in the foreground; use separate tmux sessions
+to keep them running. Omit the name for an automatically generated one. Each prints
+its run directory and connection file. Wait for one server to be ready before
+starting the next, because startup is serialized. Each script selects a dedicated
+profile in the codebase: `configs/serving/sea_lion45_e2b_bf16_multi.json` or
+`configs/serving/qwen35_4b_bf16_multi.json`. Both require 48 GiB available before
+startup and retain a 24 GiB running memory watermark. Their context limits are
+32,768 tokens, with two sequences and 4 GiB KV cache each. These configs are authored
+locally and deployed with the scripts; no remote config-generation step is required.
+The baseline profiles remain separate. Four-server capacity and these launch paths
+are not yet runtime-verified; monitor actual memory before and during use.
+
+From the DGX project root, start one at a time in separate tmux sessions:
+
+```bash
+tmux new-session -s spo-qwen4b -c "$PWD" \
+  bash scripts/start_qwen4b.sh qwen4b-extra-001
+```
+
+Wait for `ready`, then detach with Ctrl-b followed by d before starting SEA-LION:
+
+```bash
+tmux new-session -s spo-sealion -c "$PWD" \
+  bash scripts/start_sea_lion.sh sea-lion-extra-001
+```
+
+These fixed names are examples for a first launch; use fresh names for a retry, or
+omit the script's name argument to generate one automatically. Connection files are
+published to `work/serving/connections/<launch-name>.json` after readiness. These
+commands serve models only and do not submit translation requests.
+
+The 4 November setup uses Qwen 3.5 9B and Gemma 4 E4B on separate loopback ports.
+They share the existing private environment and immutable weight cache, with separate
+server/connection records and experiment outputs. Each experiment runs Bondowoso and
+Sukoharjo from `data/development/staged/manifests/v013_two_theft.json` through the
+current staged pipeline (v0.15 at preparation): entities, references, division,
+unpacking and encoding, followed by deterministic SR assembly.
+
+| Model | Serving config in `configs/serving/` | Port | Launch name |
+| --- | --- | --- | --- |
+| Qwen 9B | `qwen35_9b_bf16_dual.json` | 8011 | `qwen9b-v015-20261104-001` |
+| Gemma E4B | `gemma4_e4b_bf16_dual.json` | 8012 | `gemma4-v015-20261104-001` |
+
+Both dual profiles use BF16, 65,536 total context tokens, 8 GiB explicit KV cache,
+two sequences, a 1,024-token iteration budget and eager execution. Before each load,
+at least 64 GiB of system RAM must be available; the running guard stops its own
+engine after three samples below 24 GiB. These limits are best-effort checks, not
+reservations or a measured combined capacity guarantee. KV bytes set the cache pool;
+`gpu_memory_utilization: 0.35` is not an additional total-memory cap when KV bytes are
+explicit. CPU threads remain two per engine.
+
+Serving holds a lifetime lock per port under `work/serving/locks/`. The existing
+`serve.lock` serializes model startup and the single-checkpoint download command.
+A server releases that startup lock only after readiness and connection publication;
+its port lock stays held until its engine has been shut down. Start the second model
+after the first is ready. Simultaneous startup is refused rather than queued. An old
+supervisor using the previous lifetime workspace lock must finish before the updated
+launcher can start a model. Status and stop always select one recorded launch.
+
+On the DGX, from the project root, start Qwen in a detached tmux session:
+
+```bash
+cd "$HOME/projects/IndoLegalCaseNL-2-Symbolic"
+ENGINE_PYTHON="$PWD/work/serving/environments/vllm032/bin/python"
+
+tmux new-session -d -s spo-qwen9b-v15 -c "$PWD" \
+  "$ENGINE_PYTHON scripts/start_model.py --config configs/serving/qwen35_9b_bf16_dual.json --run-dir work/serving/servers/qwen9b-v015-20261104-001 --connection-output work/serving/connections/qwen9b-v015-20261104-001.json"
+
+"$ENGINE_PYTHON" -m spo_legal.serving status \
+  --run-dir work/serving/servers/qwen9b-v015-20261104-001 --watch
+```
+
+After status is `ready`, Ctrl-C ends only the monitor. Start Gemma:
+
+```bash
+tmux new-session -d -s spo-gemma4-v15 -c "$PWD" \
+  "$ENGINE_PYTHON scripts/start_model.py --config configs/serving/gemma4_e4b_bf16_dual.json --run-dir work/serving/servers/gemma4-v015-20261104-001 --connection-output work/serving/connections/gemma4-v015-20261104-001.json"
+
+"$ENGINE_PYTHON" -m spo_legal.serving status \
+  --run-dir work/serving/servers/gemma4-v015-20261104-001 --watch
+```
+
+If `status` briefly reports an unreadable JSON file immediately after the detached
+launch, repeat it once the supervisor has created `server.json`. If the tmux session
+has exited, inspect that launch's `server.json` and `engine.log` before retrying.
+Use fresh launch/connection names for a retry and update the experiment reference.
+
+Once both are ready, start the two experiments. These commands submit model calls:
+
+```bash
+tmux new-session -d -s spo-qwen9b-cases-v15 -c "$PWD" \
+  "$ENGINE_PYTHON scripts/run_experiment.py --config configs/experiments/slm-default/qwen35_9b/pilots/staged_v015_qwen35_9b_two_theft.json"
+
+tmux new-session -d -s spo-gemma4-cases-v15 -c "$PWD" \
+  "$ENGINE_PYTHON scripts/run_experiment.py --config configs/experiments/slm-default/gemma4_e4b/pilots/staged_v015_gemma4_e4b_two_theft.json"
+```
+
+Each experiment has concurrency 2, thinking disabled, a 32,768-token output ceiling
+per stage, and a 14,400-second request deadline. Qwen uses temperature 0.7 and its own
+sampling profile; Gemma uses temperature 1.0 and its Gemma profile. Correction,
+reconstruction and semantic judging are disabled. Failure ends that case's invalid
+dependency chain while the other case may continue; uncertain transport termination
+still follows the shared controller's halt policy. No automatic semantic repair,
+schema fallback or resume is added.
+
+Outputs are saved separately under:
+
+```text
+runs/development/v15-q9b-two-20261104-001/
+runs/development/v15-g4b-two-20261104-001/
+```
+
+`watch -n 5 'cat runs/development/v15-q9b-two-20261104-001/summary.json'` follows one
+experiment; substitute the Gemma directory for the other. Attach to a live session
+with `tmux attach -t spo-qwen9b-cases-v15` or `spo-gemma4-cases-v15`. The summaries
+record active/not-run cases, completed cases and usage; per-stage transport records
+preserve streamed output, progress and errors. Elapsed totals update on completion,
+so they are not a live ETA. Both servers share the GPU; these timings measure that
+combined workload rather than isolated model speed. Ending an experiment does not
+stop its server. Use `python -m spo_legal.serving stop --run-dir ...` with the selected
+server directory when it is no longer needed.
+
+Preparation and deployment do not start either model or experiment. The dual-model
+path has source/static verification only until the user starts it on the DGX.
+
+## Four-model hosting-only trial
+
+`configs/serving/sea_lion45_e2b_bf16_hosting_test.json` is an explicit opt-in for
+loading SEA-LION alongside the three already loaded models. It lowers only the
+startup available-RAM threshold from 48 to 40 GiB; the 24 GiB running watermark,
+BF16 weights, 32K context, two sequences and 4 GiB KV pool stay unchanged. The
+baseline and multi-model profiles retain their normal thresholds. Idle serving
+still allocates model weights and KV memory. This trial does not establish capacity
+for four simultaneous inference workloads.
+
+From the DGX project root, use a fresh launch name; do not reuse a failed directory:
+
+```bash
+ENGINE_PYTHON="$PWD/work/serving/environments/vllm032/bin/python"
+tmux new-session -s spo-sealion-hosting-test -c "$PWD" \
+  "$ENGINE_PYTHON" scripts/start_model.py \
+  --config configs/serving/sea_lion45_e2b_bf16_hosting_test.json \
+  --run-dir work/serving/servers/sea-lion-hosting-test-001 \
+  --connection-output work/serving/connections/sea-lion-hosting-test-001.json
+```
+
+Wait for readiness and inspect available RAM. This command serves the model only;
+it sends no translation requests. Use a new name for another attempt. Preparation
+does not start or restart any server.
 
 ## Start serving with its own configuration
 
@@ -232,8 +483,8 @@ each call; the caller must provide distinct stage artifact directories.
 First compare one engine at concurrency 1 and 2 with the same workload and generation
 settings. Record total batch time, per-request latency, throughput, memory, queueing,
 preemption and failures. The example profile has static verification only, not a
-performance or maximum-context result. Multiple model instances remain separate work:
-the workspace-wide serving lock still deliberately allows only one owned engine.
+performance or maximum-context result. The dual-model setup above uses separate
+ports and per-port lifetime locks, with serialized startup and shared RAM guards.
 
 ## Handoff to the experiment runner
 
@@ -258,7 +509,7 @@ The overall execution layer owns readiness/model checks before dispatch, bounded
 case concurrency, failure/interrupt dispatch policy, aggregate progress and batch ETA.
 It must never automatically start/stop this server. The subsequent execution increment
 now supports bounded case concurrency for `chat_endpoint` (1 to 64; default 1).
-Gemini remains at 1. `configs/experiments/qwen_two_case_concurrent.json` selects the
+Gemini remains at 1. `configs/experiments/slm-default/qwen35_4b/pilots/qwen_two_case_concurrent.json` selects the
 Wonosari/Bale Bandung two-case manifest and the `qwen-concurrent-001` connection with
 concurrency 2. It uses direct few-shot translation, non-thinking, no correction and
 no reconstruction, with a 16,384-token output ceiling. This configuration has not
@@ -299,7 +550,7 @@ selecting `--temperature 0.7`; temperature remains a normal run flag.
 The batch entry point accepts the same connection/generation settings:
 
 ```bash
-"$ENGINE_PYTHON" -m spo_legal.execution.batch \
+"$ENGINE_PYTHON" -m spo_legal.execution.runners.batch \
   --provider chat_endpoint \
   --connection-config work/serving/connections/qwen-integrated-001.json \
   --generation-config configs/generation/qwen35_thinking.json \
@@ -350,6 +601,10 @@ experiment deadline and connection idle timeout for the intended workload. Nativ
 [vLLM metrics](https://docs.vllm.ai/en/v0.32.0/usage/metrics/) and complete samples remain
 in `resources.jsonl`; the startup log remains `engine.log`. A serving endpoint cannot
 estimate a whole experiment's ETA because it does not own its case list.
+
+The configured experiment launcher provides the separate live batch/per-case view
+and historical ETA. See [experiment progress and watch mode](../../docs/CODEBASE.md#live-experiment-progress-and-eta).
+It reads saved execution records and never starts or stops this serving process.
 
 ```bash
 "$ENGINE_PYTHON" -m spo_legal.serving status --run-dir "$SERVER_RUN" --watch
