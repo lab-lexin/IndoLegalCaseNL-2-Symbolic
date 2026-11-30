@@ -8,6 +8,11 @@ import sys
 from pathlib import Path
 from typing import Any
 
+from spo_legal.serving.local_export import (
+    export_path,
+    validate_reference,
+    verify_export,
+)
 from spo_legal.serving.records import EngineError, read_json
 
 _PACKAGE_PARENT = Path(__file__).resolve().parents[2]
@@ -50,7 +55,9 @@ def load_profile(path: Path) -> dict[str, Any]:
     if profile["backend"] != "vllm":
         raise EngineError("unsupported_serving_backend")
     model = profile["model"]
-    keys(model, {"repository", "revision", "served_name", "dtype"})
+    keys(model, {"repository", "revision", "served_name", "dtype"}, {"local_export"})
+    if "local_export" in model:
+        validate_reference(model["local_export"])
     if not isinstance(model["repository"], str) or not re.fullmatch(
         r"[\w.-]+/[\w.-]+", model["repository"]
     ):
@@ -154,6 +161,8 @@ def load_profile(path: Path) -> dict[str, Any]:
 
 def model_snapshot_path(profile: dict[str, Any], workspace: Path) -> Path:
     model = profile["model"]
+    if "local_export" in model:
+        return export_path(model, PROJECT_ROOT)
     repository_cache = "models--" + model["repository"].replace("/", "--")
     return (
         workspace / "cache/weights" / repository_cache / "snapshots" / model["revision"]
@@ -163,6 +172,11 @@ def model_snapshot_path(profile: dict[str, Any], workspace: Path) -> Path:
 def require_cached_model(profile: dict[str, Any], workspace: Path) -> dict[str, Any]:
     """Reject missing weight shards before allocating a GPU engine or starting its timer."""
     directory = model_snapshot_path(profile, workspace)
+    local_export = (
+        verify_export(profile["model"], PROJECT_ROOT)
+        if "local_export" in profile["model"]
+        else None
+    )
     required = ["config.json", "tokenizer.json", "tokenizer_config.json"]
     # Gemma supplies additional EOS IDs here. The pinned Qwen 9B has no such file.
     if MODEL_PARSERS[profile["model"]["repository"]] == "gemma4":
@@ -208,7 +222,10 @@ def require_cached_model(profile: dict[str, Any], workspace: Path) -> dict[str, 
         "weight_shards": sorted(names),
         "weight_file_bytes": actual_bytes,
         "expected_tensor_bytes": expected_bytes,
-        "verification": "cached_file_presence_and_sizes_not_runtime_or_checksum_verification",
+        "verification": "local_export_sha256_and_weight_file_presence"
+        if local_export
+        else "cached_file_presence_and_sizes_not_runtime_or_checksum_verification",
+        **({"local_export": local_export} if local_export else {}),
     }
 
 

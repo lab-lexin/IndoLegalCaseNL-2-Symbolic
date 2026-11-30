@@ -36,7 +36,9 @@ def export_connection(run_dir: Path, output: Path) -> Path:
         "model": endpoint["model"],
         "backend": "vllm",
         "api_key_file": endpoint["api_key_file"],
-        "idle_timeout_seconds": profile["server"].get("client_idle_timeout_seconds", 180),
+        "idle_timeout_seconds": profile["server"].get(
+            "client_idle_timeout_seconds", 180
+        ),
         "context_capacity": profile["server"]["max_model_len"],
         "capabilities": {
             "output_modes": ["text", "json", "schema"],
@@ -64,6 +66,23 @@ def export_connection(run_dir: Path, output: Path) -> Path:
             "server_run": str(run_dir.resolve()),
         },
     }
+    if "local_export" in model:
+        artifact = (record.get("model_cache") or {}).get("local_export")
+        if (
+            not isinstance(artifact, dict)
+            or artifact.get("manifest_sha256")
+            != model["local_export"]["manifest_sha256"]
+        ):
+            raise EngineError("local_export_identity_not_verified")
+        fields = {
+            "local_export_path": artifact.get("path"),
+            "local_export_manifest_sha256": artifact.get("manifest_sha256"),
+            "local_export_kind": artifact.get("kind"),
+            "source_checkpoint": artifact.get("source_checkpoint"),
+        }
+        if any(not isinstance(item, str) or not item for item in fields.values()):
+            raise EngineError("local_export_identity_not_verified")
+        value["model_identity"].update(fields)
     if output.exists() or output.is_symlink():
         raise EngineError("connection_output_already_exists")
     previous = os.umask(0o077)

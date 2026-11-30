@@ -8,8 +8,8 @@ import shutil
 import sys
 from pathlib import Path
 
-from spo_legal.serving.download_progress import ProgressLog
 from spo_legal.serving.config import require_cached_model
+from spo_legal.serving.download_progress import ProgressLog
 from spo_legal.serving.records import (
     EngineError,
     RunLock,
@@ -26,6 +26,8 @@ from spo_legal.serving.server import environment, private_directory
 def download(profile: dict, workspace: Path) -> Path:
     """Fetch complete files into the private cache; no model or CUDA runtime is loaded."""
     linux_required()
+    if "local_export" in profile["model"]:
+        raise EngineError("local_export_requires_training_export_not_hub_download")
     os.umask(0o077)
     workspace = workspace.resolve()
     private_directory(workspace)

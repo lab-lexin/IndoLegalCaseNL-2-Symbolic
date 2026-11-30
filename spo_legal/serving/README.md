@@ -1,5 +1,76 @@
 # Model serving and shared experiment execution
 
+## Select the fine-tuned Qwen3.5-9B
+
+For the existing eight-case throughput setup, choose the `_c8` variants:
+`configs/experiment_plans/sft/qwen35_9b_sft303_validation5_c8.json` (tuned only), or
+`base_vs_sft303_validation5_c8.json` (paired). Their serving profiles use max_num_seqs=8
+and the experiments use concurrency=8. Compiled execution, 16 GiB KV cache, 1024-token
+prefill budget and two CPU threads match the current Qwen 9B SLM/RQ2 profiles.
+The matched 64k context, greedy controls and low-memory stop policy remain intact.
+Five selected cases can occupy at most five of the eight slots. Eight is the existing
+operational configuration, not a newly benchmarked optimum for the tuned model.
+
+The active `sft303-validation5-002` launch was already using the one-slot configs;
+those files are preserved so its source/resume contract is not changed underneath it.
+New concurrency requires a new server launch and fresh run ID after the current
+run has stopped. For example:
+
+```bash
+work/serving/environments/vllm032/bin/python -B scripts/run_experiment_plan.py --config configs/experiment_plans/sft/qwen35_9b_sft303_validation5_c8.json --run-id sft303-validation5-c8-001
+```
+
+`configs/serving/sft/qwen35_9b_sft303.json` serves the merged BF16 export from
+checkpoint-38 of the 303-pair run. The original adapter and training checkpoints
+are preserved. `model.repository`/`revision` identify the base; optional
+`model.local_export` selects the actual local merged weights using a project-relative
+path and a pinned export-manifest SHA256. The served name is `spo-qwen35-9b-sft303`.
+
+Before allocating the engine, the supervisor checks the manifest hash, merged-BF16
+kind, base identity, every exported file hash and complete shard inventory. Hashing
+streams shards through small buffers. A raw adapter directory is rejected: run
+`python -m training export --merge` first. `download` refuses a local-export profile;
+it cannot reconstruct fine-tuned weights by downloading the base checkpoint.
+
+Connection records include the verified local artifact, source checkpoint and
+manifest hash. A base-only connection is not a connection to the tuned model.
+The client identity stays string-valued: local_export_path,
+local_export_manifest_sha256, local_export_kind and source_checkpoint. These four
+fields are validated together; arbitrary nested metadata is not accepted. The first
+SFT launch reached a ready server but was rejected by the older client identity
+contract before translation. That failed run is preserved; use a fresh run ID after
+updating executable code rather than editing an archived resume fingerprint.
+Resource/ownership guards, authentication and ordinary experiment execution remain
+the same. No runtime LoRA injection or dependency upgrade is introduced.
+
+Prepared plans, run from the project root on DGX:
+
+```bash
+# Fine-tuned model only, five frozen validation cases.
+work/serving/environments/vllm032/bin/python -B scripts/run_experiment_plan.py --config configs/experiment_plans/sft/qwen35_9b_sft303_validation5.json --run-id sft303-validation5-001
+
+# Sequential base-versus-tuned comparison on the exact same cases.
+work/serving/environments/vllm032/bin/python -B scripts/run_experiment_plan.py --config configs/experiment_plans/sft/base_vs_sft303_validation5.json --run-id base-vs-sft303-validation5-001
+```
+
+Add `--plan-only` to validate the real config/selection without starting services.
+Use a fresh run ID for a new experiment. Plans own startup, connection binding and
+shutdown; no manual edits to credentials or generated connections are needed.
+The individual experiments under `configs/experiments/sft-inference/` can also use
+an explicitly exported connection from the matching profile. `connection_config`
+there is a destination to bind, not a pre-existing live service.
+
+Both comparison profiles use 64k combined context, one sequence/concurrent case,
+16 GiB KV pool, and a stop policy below the RAM reserve. Both direct few-shot runs
+use temperature zero, thinking off, seed 42, no correction/reconstruction/judge and
+the remaining-context output allowance. The five cases are the first five in the
+existing validation100 CSV order, frozen under data/sft/theft_v026/inference/.
+This is a development selection, not a representative sample or the final test set.
+Future contexts/sampling/selection can be changed through ordinary configs.
+
+Prepared and artifact-verified only: no server startup, generation, semantic
+evaluation or adapter-versus-merged output-equivalence check has been performed.
+
 Serving loads a checkpoint and exposes an authenticated chat endpoint. Translation,
 correction and reconstruction use that endpoint through `models/adapters/chat_endpoint/`
 and the ordinary `execution/` runner. Serving contains no legal prompts or SR acceptance
@@ -36,8 +107,8 @@ requested model stages in a run; different providers per stage are not implement
 
 These editable configs live in the project checkout. For an installed wheel outside
 the checkout, provide copied configuration paths explicitly. Default serving profiles
-cover the four BF16 checkpoints below; local fine-tuned/LoRA loading remains separate
-work. The HTTP adapter can call a separately served compatible
+cover the four BF16 checkpoints below; the optional pinned merged-export path above
+adds fine-tuned weights without runtime LoRA injection. The HTTP adapter can call a separately served compatible
 model when its connection describes the actual supported controls and identity.
 
 ## Select a comparison model
