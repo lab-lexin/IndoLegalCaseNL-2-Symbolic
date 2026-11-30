@@ -6,6 +6,13 @@
 
 # Silver-data SFT for judicial-text-to-SR translation
 
+Implementation update, 15 November 2026: [SFT_IMPLEMENTATION.md](SFT_IMPLEMENTATION.md)
+describes the separate `training/` package and Qwen3.5-9B configs. The initial
+experiment now uses one fixed recipe and lowest-validation-loss checkpoint selection;
+semantic reconstruction/judging assesses the selected output afterward. Earlier
+4B, hyperparameter-search and semantic-shortlist suggestions below remain historical
+draft alternatives. GPU compatibility and training quality have not been established.
+
 ## 1. Purpose and overall workflow
 
 The aim is to train a small language model to translate selected explicit Indonesian

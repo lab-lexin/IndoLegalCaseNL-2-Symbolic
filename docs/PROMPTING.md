@@ -7,66 +7,54 @@ of sentence strings. Code retains ownership, numbers sentences and renders plain
 prose without headings. Source NL is never included. Fictional examples illustrate
 purposes, explicit chronology, attribution and missing participants, not case answers.
 
-Judge v0.6 composes shared element_rules.md with element_binary.md,
-element_partial.md or element_granular.md under evaluation/llm/prompt_templates/.
-The shared rubric sends the full selected document in ONE call and requires ONE
-response with ordered element results. Each unit's verdict and reason express the
-judgment together, using its matching element's units and accepting equivalents
-across them. There are no separate findings, uncertainties or evidence lists.
-Binary/partial make element-level
-decisions; granular assesses every unit and code aggregates. Hashes cover both common
-and selected style text. Partial is categorical, not low confidence or a numeric half.
-The earlier reconstruction_judge.md is historical and no longer selected. Current
-contracts, files and unverified status: [EVALUATION_EXECUTION.md](EVALUATION_EXECUTION.md).
-No tests or model calls ran for this increment.
+Each reconstruction prompt contains its full rubric and response instructions.
+Both check source passages for completeness first, then reconstructed sentences
+for support. Each comparison uses evidence from its own element.
 
-Jev is a separate backend under evaluation/jev. Its rubric.md and criteria.json
-produce one native Choice per existing passage/sentence, sharing the full case
-state. Choices explicitly name the target element/unit. Returned probabilities
-and confidence are retained; reasons are null, and no confidence threshold or
-generated explanation is applied. See the evaluation execution guide for the
-prepared, unrun OpenRouter profile. LLM prompt wording remains unchanged by the move.
+- **Jev v4** loads its
+  [reconstruction prompt](../spo_legal/evaluation/jev/prompt_templates/reconstruction_judge.md).
+  One request contains all Choices in pass order. Each Choice names its element
+  and unit and supplies the relevant verdict descriptions from `criteria.json`.
+  Results carry verdicts, probabilities and confidence.
+- **LLM v0.9** loads its
+  [reconstruction prompt](../spo_legal/evaluation/llm/prompt_templates/reconstruction_judge.md).
+  The selected style determines the JSON shape. Binary and partial report element
+  verdicts, while granular reports unit verdicts. Each verdict has a short reason.
+
+See [EVALUATION_EXECUTION.md](EVALUATION_EXECUTION.md) for configuration and artifacts.
 
 ## Current example banks
 
-Demonstrations are independent input/output pairs, grouped by the general decision
-they illustrate. Each JSON file is an ordered list of principle/guidance/examples
-groups. principle names the decision; guidance explains it in English; each example
-has id, input and output. Indonesian wording is retained in source and representation.
+Each workflow folder under [prompt_templates](../spo_legal/translation/prompt_templates/)
+contains one `prompt.md` and an ordered `examples.json` selection. Hyphens in the
+folder name separate calls. Underscores join tasks done in one call. Selections point
+to explicit input/output views in the [shared story bank](../spo_legal/translation/prompt_templates/examples/).
 
-| Route/stage | Resource | Examples | Coverage |
-| --- | --- | --- | --- |
-| Direct SR | [examples_sr.json](../spo_legal/translation/direct/prompt_templates/examples_sr.json) | 4 | Direct/qualified predicates; dependent event details; bundled alternatives; whole-selection coverage |
-| Direct compiled | [examples_trees.json](../spo_legal/translation/direct/prompt_templates/examples_trees.json) | 4 | The same general decisions in this endpoint's own complete tree format |
-| Entities | [examples_entities.json](../spo_legal/translation/staged/prompt_templates/examples_entities.json) | 3 | Supported identity; identifying specifications/distinct entities; uncertainty |
-| References | [examples_references.json](../spo_legal/translation/staged/prompt_templates/examples_references.json) | 3 | Attached object/possessor references; inner reference versus whole phrase; ambiguity |
-| Division | [examples_division.json](../spo_legal/translation/staged/prompt_templates/examples_division.json) | 4 | Qualification; several predications in one passage; cross-passage descriptions; all elements through the conclusion |
-| Unpacking | [examples_unpacking.json](../spo_legal/translation/staged/prompt_templates/examples_unpacking.json) | 4 | Direct relationships; recursive event properties/time/purpose; complete OR alternatives; unresolved wording/literals |
-| Pending labels | [examples_encoding.json](../spo_legal/translation/staged/prompt_templates/examples_encoding.json) | 3 | Qualified activity heads; unresolved references; empty pending set |
+| Story | What it demonstrates |
+| --- | --- |
+| 01 Defendant and Adi | Mentions of two people with distinct identities |
+| 02 Black camera | A concrete item, a simple action and the literal unknown token |
+| 03 Ambiguous `dia` | Preserve an unresolved pronoun |
+| 04 Camera and house suffixes | Supported `-nya` references with different possessors |
+| 05 Coconut fruit and tree | Keep the fruit distinct from the tree |
+| 06 Apparent ownership | Preserve apparent ownership. Division uses the two-passage version, and other selected views use the extension where applicable. |
+| 07 Warehouse and crate | Keep a dependent qualifier attached to its action |
+| 08 Handover across lines | Preserve a cross-passage purpose and sequence |
+| 09 Six-passage handover | Preserve multi-section reasoning and explicit links |
+| 10 Two alternative actions | Preserve OR between two actions. |
 
-The shared loader/renderer is [prompts/examples.py](../spo_legal/prompts/examples.py).
-It displays each principle once, then visibly separates each example's input and
-required response. Example hashes include principle/guidance as well as the pair.
-Selection is fixed per file; there is no retrieval or additional model call.
+| Workflow | Examples the model receives |
+| --- | --- |
+| a0 Direct SPO | All ten stories, original text ` final SPO |
+| a1 Compiled direct | The same ten stories, original text ` labeled trees |
+| a2 Three calls | Coreference uses the five distinct stories from Entities and References. Division uses the four Division examples. Unpack with labels uses the four distinct stories from Unpack and Label. |
+| a3 Five calls | The original 3 Entities, 3 References, 4 Division, 4 Unpack and 3 Label examples, in their original order |
+| b1 Section unpacking | a3's Entities, References, Division and Label selections. Unpacking shows four stories, including two target sections from story 09. |
+| c1 Progressive unpacking | a3's Entities, References, Division and Label selections. Draft unpacking shows the same four Unpack stories. Optional expansion has one example from story 09. |
 
-Staged [prompts.py](../spo_legal/translation/staged/prompts.py) maps each stage
-explicitly to its file. Downstream example inputs contain their own full stage
-context; compiling a demonstration no longer runs preceding stage consumers.
-Duplication is intentional for inspection. No monolithic five-output chain is loaded.
-
-Direct [prompts.py](../spo_legal/translation/direct/prompts.py) selects only the
-requested endpoint's bank. Each input already shows the actual sections/passages
-shape. It does not load or convert the other endpoint's answer. The whole-selection
-example retains quantities/specifications, source/destination, intended recipients,
-later non-completion, temporal direction, ownership, literal _unk_ and the qualified
-element conclusion. The example does not invent a causal link to that conclusion.
-
-Versions: direct 0.12, direct_compiled 0.2, all staged calls 0.26. Task response
-shapes, five staged calls, provider settings, correction and downstream prompts
-are unchanged. Existing historical runs retain their original prompt snapshots.
-Only source/resource inspection accompanied this update; no tests, compilation,
-prompt/example execution or model calls. Better demonstrations are a design
-improvement, not measured evidence of improved translation.
+The [loader](../spo_legal/translation/prompting.py) resolves these selections for
+few-shot requests and records the selected example IDs and hashes. Each view is
+stored explicitly. Zero-shot requests skip the story bank.
 
 The following version sections document earlier prompt checkpoints; their example
 counts and shared-bank descriptions are historical.
@@ -74,12 +62,12 @@ counts and shared-bank descriptions are historical.
 ## Single-call translation
 
 direct v0.11 and direct_compiled v0.1 share
-[direct/prompts.py](../spo_legal/translation/direct/prompts.py).
+[translation/prompting.py](../spo_legal/translation/prompting.py) (then in `translation/direct/prompts.py`).
 The input is a sections array, each containing its fixed id, heading and ordered
 passages as id/text pairs. Article/element membership comes from packet analyses;
 the translator does not rediscover it. Both methods require that prepared index.
 
-The shared [instructions](../spo_legal/translation/direct/prompt_templates/instructions.md)
+The shared [translation prompt](../spo_legal/translation/prompt_templates/a1-Coreference_Division_Unpack_Label/prompt.md)
 guide internal decisions in order: supported referents, dependent predications,
 recursive atomic relationships, qualification/connectors, then declaration/review.
 They apply the current staged principles without requesting separate rewritten
@@ -90,10 +78,10 @@ independently of this decision guidance.
 
 | Method | Response contract | Local work |
 | --- | --- | --- |
-| direct_compiled | [Complete labels and section-owned trees](../spo_legal/translation/direct/prompt_templates/response_trees.md) | Validate roots/IDs/references, compile every represented edge/group, declare explicit literal values, check retention and final structure |
-| direct | [Final SR v0.2](../spo_legal/translation/direct/prompt_templates/response_sr.md) | Check prepared section IDs/headings/order and final SR structure |
+| direct_compiled | [Complete labels and section-owned trees](../spo_legal/translation/prompt_templates/a1-Coreference_Division_Unpack_Label/prompt.md) | Validate roots/IDs/references, compile every represented edge/group, declare explicit literal values, check retention and final structure |
+| direct | [Direct-to-SPO prompt](../spo_legal/translation/prompt_templates/a0-Coreference_Division_Unpack_FinalSPO/prompt.md) | Check prepared section IDs/headings/order and final SR structure |
 
-The [paired examples](../spo_legal/translation/direct/prompt_templates/examples_sr.json)
+The [paired examples](../spo_legal/translation/prompt_templates/a0-Coreference_Division_Unpack_FinalSPO/examples.json)
 cover ordinary direct SPOs and qualified predicates; nested states/purposes,
 participant AND, temporal links and two elements; and bundled complex OR alternatives.
 Only the selected endpoint's response is supplied to the model. No real reviewed
@@ -126,7 +114,7 @@ from the full original source text and an actual reconstructed candidate. It use
 the shared `CompiledPrompt` and records template/input hashes, keeping instructions
 separate from the two text fields. The compiler itself performs no model calls.
 `evaluation/procedure.py` now uses the compiled prompt through shared recorded calls
-with an independently configured judge. `evaluation/llm/legacy_schema.py` retains those JSON
+with an independently configured judge. `checks/evaluation/llm_judgment_legacy.py` (formerly `evaluation/llm/legacy_schema.py`) retains those JSON
 constraints and local evidence/consistency checks; there is no semantic correction.
 
 The template asks the LLM to detect definite incompleteness and unsupported reasoning,
@@ -346,7 +334,7 @@ contracts, templates, versions/hashes, requests/responses and usage. The first a
 all reference outputs for overlap/nonexistent occurrences. Downstream stages were
 unexercised in that attempt; no fixes, reruns, tests or reconstruction accompanied it.
 
-| Template under `translation/staged/prompt_templates/` | Responsibility |
+| Historical template in staged v0.1 | Responsibility |
 | --- | --- |
 | `references.md` | Entity registry and complete passages changed only through supported reference substitutions; code checks structure and saves a diff audit |
 | `decomposition.md` | Read the whole discussion, recursively unpack descriptions and produce their explicit SPOs/groups with exact spans and preserved scope |
@@ -482,8 +470,8 @@ Prepared passage IDs/text + marked context
 
 | Resource | Responsibility | Current version |
 | --- | --- | --- |
-| [Single-call instructions](../spo_legal/translation/direct/prompt_templates/instructions.md) | Shared source-faithful decisions, composed with a method-specific response contract | direct 0.11 / direct_compiled 0.1 |
-| [Synthetic examples](../spo_legal/translation/direct/prompt_templates/examples_sr.json) | Three paired fictional inputs with endpoint-specific responses | Direct relations/qualification; nesting/connectors/two elements; bundled OR |
+| [Compiled-direct prompt](../spo_legal/translation/prompt_templates/a1-Coreference_Division_Unpack_Label/prompt.md) | Reference resolution and division, composed with shared relationship decisions and the selected output contract | direct 0.13 / direct_compiled 0.3 |
+| [Direct SR examples](../spo_legal/translation/prompt_templates/a0-Coreference_Division_Unpack_FinalSPO/examples.json) | Historical four-example checkpoint | Direct relations, qualification, connectors, alternatives and whole-selection coverage |
 | [Reference correction](../spo_legal/correction/prompt_templates/reference_correction.md) | Proposed edits for flagged records and necessary additions; Python checks scope and assembles the SR | 0.7 |
 | [Verbalizer](../spo_legal/reconstruction/prompt_templates/verbalizer.md) | Reconstruct reasoning records without headings; preserve explicit scope, labels and attachments | 0.11 |
 
@@ -636,10 +624,9 @@ Neither pair supplies a general legal sufficiency rule.
 
 ### How development references stay outside the request
 
-`single_call.prompts.load_examples(target)` reads only the packaged
-translation/direct/prompt_templates/examples.json. It selects the requested
-trees or sr response for each of three fictional inputs. It does not discover
-development drafts, reviewed real-case representations or saved outputs. Shared
+`translation.direct.prompts.load_examples(target)` reads the packaged example
+bank for either labeled trees or the final SR. Each contains fictional input and
+output pairs for that response contract. Shared
 prepared-input selection keeps only the explicit article/element index and
 passage id/text pairs; optional packet annotations are not examples.
 

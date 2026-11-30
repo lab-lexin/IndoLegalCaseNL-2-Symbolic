@@ -1,6 +1,7 @@
 # Translation realization: direct and staged systems
 
-Current demonstration checkpoint: staged 0.26, direct 0.12, direct_compiled 0.2.
+The current prompt versions and file locations are in the
+[prompt guide](PROMPTING.md#current-example-banks).
 Each stage/endpoint owns explicit principle-grouped examples. Staged demonstrations
 no longer derive later-stage inputs by executing earlier consumers. Direct adds a
 whole-selection coverage example; duplicated endpoint answers stay independently
@@ -11,16 +12,16 @@ Earlier checkpoint descriptions below retain their historical example counts.
 
 ## Current code ownership after readability refactor
 
-The model procedure and prompt/example contents are unchanged. Both direct variants
-are in translation/direct; staged/stages.py has named response consumers. Shared
-tree compilation and assembly are translation/compiler.py and assembly.py. Checks
-live in translation/checks. See [the current code guide](CODEBASE.md) for the concise
-input/output and ownership map; earlier version sections below are historical.
+Each workflow has one file in `translation/workflows/` (a0 … c1) listing its
+steps; each model call has one file in `translation/steps/` and its checks in
+the same-named `checks/steps/` module. Tree compilation and assembly use
+`translation/compile/`. See the [current code guide](CODEBASE.md) and the
+[check index](CHECKS.md). Sections below name the modules of their own time.
 
 Division's exact-source audit runs once and is retained through later stages.
 Unpacking checks new tree structure; encoding checks tree-to-SR retention. No
 connector-word heuristic classifies argument counts. require blocks unusable
-structure, while explicit audit_check calls can retain consumable errors in observe.
+structure; repair and diagnose record findings in observe (see CHECKS.md).
 Unresolved source coordinates remain null and dependent checks remain not_checked.
 Final candidate/acceptance policy, five calls, SR format and artifact paths remain.
 
