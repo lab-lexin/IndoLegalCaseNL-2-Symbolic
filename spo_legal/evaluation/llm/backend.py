@@ -8,7 +8,7 @@ from spo_legal.artifacts.recorder import RunRecorder
 from spo_legal.errors import InputError
 from spo_legal.models.calls import RecordedCalls
 from spo_legal.models.contracts import ModelRuntime
-from spo_legal.evaluation.llm.contracts import parse_document_judgment
+from spo_legal.checks.evaluation.llm_judgment import parse_document_judgment
 from spo_legal.evaluation.llm.prompts import compile_reconstruction_judge
 
 

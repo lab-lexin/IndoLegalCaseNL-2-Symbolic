@@ -1,55 +1,30 @@
-"""Simple judge records and deterministic summaries; semantic reasons stay with verdicts."""
+"""Generative judge response: fields, verdicts, full ordered unit inventories, reasons.
+
+Code checks the record shape, not the semantic truth of verdicts or reasons.
+"""
 
 from __future__ import annotations
 
 import json
+from typing import Any
 
-from spo_legal.errors import InputError
-from spo_legal.evaluation.llm.legacy_schema import _unique_object, _invalid_constant
-from spo_legal.evaluation.results import (
-    DIMENSIONS, JUDGE_STYLES, LOCAL_VERDICTS, VERDICTS, overall, summarize_units,
-)
+from spo_legal.evaluation.llm.schema import element_response_schema, verdicts
+from spo_legal.evaluation.results import DIMENSIONS, LOCAL_VERDICTS, overall, summarize_units
 
 VALIDATION_VERSION = "document_element_reasons_v1"
 
 
-def verdicts(style: str) -> tuple[str, ...]:
-    if style not in JUDGE_STYLES:
-        raise InputError("unknown_judge_style")
-    return ("pass", "fail", "uncertain") if style == "binary" else VERDICTS
+def unique_object(pairs: list[tuple[str, Any]]) -> dict:
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError("duplicate_field")
+        result[key] = value
+    return result
 
 
-def response_schema(style: str) -> dict:
-    """One document response containing the ordered judgments for all elements."""
-    return {
-        "type": "object", "additionalProperties": False, "required": ["elements"],
-        "properties": {"elements": {
-            "type": "array", "minItems": 1, "items": _element_response_schema(style),
-        }},
-    }
-
-
-def _element_response_schema(style: str) -> dict:
-    """Keep the chosen assessment granularity inside each element result."""
-    allowed = verdicts(style)
-    properties = {"element_id": {"type": "string"}}
-    if style == "granular":
-        assessment = {
-            "type": "object", "additionalProperties": False,
-            "required": ["id", "verdict", "reason"],
-            "properties": {"id": {"type": "string"}, "reason": {"type": "string"},
-                           "verdict": {"type": "string", "enum": list(LOCAL_VERDICTS)}},
-        }
-        properties.update({key: {"type": "array", "items": assessment}
-                           for key in ("source_assessments", "candidate_assessments")})
-    else:
-        properties.update({key: {"type": "string", "enum": list(allowed)} for key in DIMENSIONS})
-        properties["reasons"] = {
-            "type": "object", "additionalProperties": False, "required": list(DIMENSIONS),
-            "properties": {key: {"type": "string"} for key in DIMENSIONS},
-        }
-    return {"type": "object", "properties": properties,
-            "required": list(properties), "additionalProperties": False}
+def invalid_constant(value: str) -> None:
+    raise ValueError("non_finite_json_number")
 
 
 def parse_element_judgment(raw: str, *, pair: dict, style: str) -> tuple[dict | None, dict]:
@@ -64,11 +39,11 @@ def parse_element_judgment(raw: str, *, pair: dict, style: str) -> tuple[dict | 
                 "validation_version": VALIDATION_VERSION}
 
     try:
-        value = json.loads(raw, object_pairs_hook=_unique_object, parse_constant=_invalid_constant)
+        value = json.loads(raw, object_pairs_hook=unique_object, parse_constant=invalid_constant)
     except (ValueError, TypeError, RecursionError):
         fail("$", "invalid_judgment_json")
         return None, report()
-    schema = _element_response_schema(style)
+    schema = element_response_schema(style)
     if not isinstance(value, dict) or set(value) != set(schema["required"]):
         fail("$", "invalid_judgment_fields")
         return None, report()
@@ -126,7 +101,7 @@ def parse_document_judgment(raw: str, *, pairs: list[dict], style: str) -> tuple
     report = {"valid": False, "errors": [], "elements": [],
               "interpretation_verified": False, "validation_version": VALIDATION_VERSION}
     try:
-        value = json.loads(raw, object_pairs_hook=_unique_object, parse_constant=_invalid_constant)
+        value = json.loads(raw, object_pairs_hook=unique_object, parse_constant=invalid_constant)
     except (ValueError, TypeError, RecursionError):
         report["errors"].append({"path": "$", "code": "invalid_judgment_json"})
         return None, report

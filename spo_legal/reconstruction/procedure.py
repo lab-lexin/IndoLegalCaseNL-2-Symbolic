@@ -9,9 +9,9 @@ from spo_legal.errors import InputError
 from spo_legal.models.calls import RecordedCalls
 from spo_legal.artifacts.layout import stage_file
 from spo_legal.artifacts.recorder import RunRecorder, write_json
-from spo_legal.representation.schema import core_sections, semantic_core
+from spo_legal.checks.final_sr.structure import semantic_core
 from spo_legal.reconstruction.prompts import compile_verbalizer, fixture_rendering, verbalizer_input
-from spo_legal.reconstruction.schema import parse_reconstruction
+from spo_legal.checks.reconstruction import parse_reconstruction, unknown_marker_preservation
 
 
 def reconstruct(representation: dict[str, Any], *, recorder: RunRecorder,
@@ -36,31 +36,14 @@ def reconstruct(representation: dict[str, Any], *, recorder: RunRecorder,
     if reconstruction is None:
         raise InputError("invalid_element_reconstruction")
     write_json(recorder.artifact("verbalizer", "output.json"), reconstruction)
-    preservation = []
-    for section, block in zip(core_sections(core), reconstruction["blocks"]):
-        referenced, content = set(), []
-        for item in section["statements"]:
-            subject, predicate, target = item["spo"]
-            content.append(predicate)
-            referenced.add(subject)
-            if isinstance(target, str):
-                referenced.add(target)
-        for members in core.get("coreference_groups", {}).values():
-            if referenced.intersection(members):
-                referenced.update(members)
-        content.extend(core["objects"][key] for key in referenced if key in core["objects"])
-        text = "\n".join(item["text"] for item in block["sentences"])
-        required = any("_unk_" in value for value in content)
-        preservation.append({
-            "element_id": block["element_id"], "unknown_marker_required": required,
-            "unknown_marker_present": "_unk_" in text, "valid": not required or "_unk_" in text,
-        })
-    marker_preserved = all(item["valid"] for item in preservation)
-    write_json(recorder.artifact("verbalizer", "preservation.json"), {
-        "valid": marker_preserved, "elements": preservation, "meaning_assessed": False,
-    })
-    if not marker_preserved:
-        raise InputError("unknown_marker_not_preserved")
+    preservation = unknown_marker_preservation(core, reconstruction)
+    write_json(recorder.artifact("verbalizer", "preservation.json"), preservation)
+    # 📝 A dropped ``_unk_`` is noted, not rejected: the judge sees the reconstruction as is.
+    recorder.metadata["reconstruction_diagnostics"] = [] if preservation["valid"] else [{
+        "code": "unknown_marker_not_preserved",
+        "element_ids": [item["element_id"] for item in preservation["elements"]
+                        if not item["valid"]],
+    }]
     text = "\n\n".join(
         "\n".join(item["text"] for item in block["sentences"])
         for block in reconstruction["blocks"]

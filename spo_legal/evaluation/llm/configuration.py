@@ -19,7 +19,9 @@ from spo_legal.models.adapters.openrouter.settings import (
     validate_controls as openrouter_controls,
 )
 from spo_legal.evaluation.llm.prompts import RECONSTRUCTION_JUDGE_PROMPT_VERSION, judge_instructions
-from spo_legal.evaluation.llm.contracts import JUDGE_STYLES, VALIDATION_VERSION, response_schema
+from spo_legal.checks.evaluation.llm_judgment import VALIDATION_VERSION
+from spo_legal.evaluation.llm.schema import response_schema
+from spo_legal.evaluation.results import JUDGE_STYLES
 from spo_legal.evaluation.llm.backend import LLMJudge
 
 

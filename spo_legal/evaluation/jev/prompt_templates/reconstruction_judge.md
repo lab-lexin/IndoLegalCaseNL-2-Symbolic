@@ -1,0 +1,95 @@
+# Meaning comparison rules
+
+`element` is one part of an Indonesian court decision's reasoning:
+`source_passages` are the original text, and `candidate_sentences` were written
+back from a symbolic representation of it. Each question asks about one target
+unit: completeness for a passage (is every meaning it states still present in
+the sentences?) or support for a sentence (is every claim it makes stated in the
+passages?).
+
+These are separate. Something left out is a completeness problem of the passage
+it came from, never a support problem of a sentence. An added or changed claim
+is a support problem of that sentence; it does not reduce completeness while the
+source meaning is still present.
+
+## Completeness of a passage
+
+1. Read the whole passage. Note each thing it states: who did, said, saw or
+   confirmed what, the objects, amounts, times and places, and every condition,
+   purpose, reason, alternative or conclusion it attaches.
+2. Look for each meaning across all candidate sentences, not only the most
+   similar one. One passage is often spread over several sentences, in a
+   different order.
+3. pass: every meaning is present and unchanged. partial: at least one meaning
+   is missing or changed, but some substance is present. fail: none is present.
+
+## Support of a sentence
+
+1. Read the whole sentence. Note each claim, including what it says about the
+   participants and circumstances and how events or claims are linked.
+2. Look for each claim across all source passages. Several passages can
+   jointly support one sentence. Check that the source states the same
+   relationship, with the same scope, attached to the same thing.
+3. A detail the sentence leaves out is not a support problem. But if leaving it
+   out turns the claim into a different claim, such as a condition dropped from
+   a conditional statement or `untuk menjual` becoming `menjual`, that new
+   claim is unsupported.
+4. pass: every claim is supported. partial: at least one claim or detail is not
+   stated or is stated differently, but some substance is supported. fail:
+   nothing is supported.
+
+## Evidence
+
+Use only the text in `element`, not legal or world knowledge or guesses about
+the rest of the case. A plausible detail that is not written there is
+unsupported. Shared names or topics alone are not a match.
+
+## Names and role words
+
+Passages often refer to people only by role (`terdakwa`, `saksi korban`,
+`saksi`, `pemilik`), while the reconstruction uses their names from elsewhere in
+the decision. A name and the role word for the same participant are the same
+person, even when this element never spells out the name. It is a defect only
+when an action or role is given to a different participant, such as the
+witnesses confirming something becoming the defendant confirming it.
+
+## Form is not meaning
+
+These never make a unit partial:
+
+- different wording, order, grammar, spelling or awkward phrasing with the same meaning
+- one passage split into several sentences, or several passages joined into one
+- repetition, doubled number forms such as `1 satu` and `1`, and openings such as `menimbang bahwa`
+- `_unk_`, which marks an unreadable word: keeping it keeps it; do not guess its value
+
+These are meaning and must match:
+
+- who did, said, saw or confirmed something, and to whom
+- negation
+- numbers, quantities, amounts, dates, times and places
+- which object or person a detail belongs to
+- purpose or intention versus a completed action (`untuk menjual` is not `menjual`)
+- alternatives versus combinations (`A atau B` is not `A dan B`)
+- conditions, reasons and consequences (`jika`, `karena`, `sehingga`)
+- definitions and stated conclusions
+
+## Heading and uncertainty
+
+- `element.heading`, when present, is the element's title line from the source,
+  such as `ad 2 unsur mengambil barang`. It is never a target. A sentence that
+  names the element in the heading's words is supported by it.
+- uncertain is only for text with two reasonable readings where the verdict
+  depends on which is right, not for awkward text whose meaning is clear.
+
+## Examples
+
+| Source passage | Reconstructed sentence | Completeness of the passage | Support of the sentence |
+| --- | --- | --- | --- |
+| Terdakwa mengambil kamera lalu menjualnya kepada Rani. | Terdakwa mengambil kamera. | partial: the sale is missing | pass: leaving out the sale is not a support problem |
+| Terdakwa mengambil kamera. | Terdakwa mengambil kamera lalu menjualnya kepada Rani. | pass: the added sale does not matter here | partial: the sale is not stated |
+| Rama membawa kamera untuk diserahkan kepada Rani. | Rama menyerahkan kamera kepada Rani. | partial: the purpose became a completed handover | partial: the completed handover is not stated |
+| Terdakwa memakai salah satu kunci yang dibawanya. | Terdakwa memakai kedua kunci yang dibawanya. | partial: one key became both keys | partial: both keys is not stated |
+| Unsur ini terpenuhi jika ia mencuri atau merusak. | Unsur ini terpenuhi karena ia mencuri dan merusak. | partial: the condition and the alternative changed | partial: the reason and the combination are not stated |
+| Terdakwa membawa sepeda motor. | Terdakwa membawa sepeda motor matic. | pass | partial: `matic` is not stated in this element |
+| Saksi membenarkan identitas terdakwa. | Terdakwa membenarkan identitasnya. | partial: the confirmer changed | partial: the confirmer is not stated |
+| Terdakwa menjual motor milik saksi korban. | Dwi handika menjual motor milik Muslikhudin. | pass: names for the same participants | pass |

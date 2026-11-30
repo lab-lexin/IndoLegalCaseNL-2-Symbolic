@@ -1,12 +1,15 @@
-"""Validate native Choice answers and restore the original element/unit ownership."""
+"""Jev Choice answers: full question coverage, probability shape and top choice.
+
+Valid answers are regrouped under their original element and unit IDs.
+"""
 
 from __future__ import annotations
 
 import math
 
-from spo_legal.evaluation.results import LOCAL_VERDICTS, summarize_units
+from spo_legal.evaluation.results import VERDICTS, summarize_units
 
-VALIDATION_VERSION = "jev_choices_v1"
+VALIDATION_VERSION = "jev_choices_v2"  # v2: no not_applicable option
 
 
 def _probability(value) -> bool:
@@ -42,7 +45,7 @@ def parse_answers(
             errors.append({"path": key, "code": "invalid_choice_answer"})
             continue
         probabilities, choice = answer["probabilities"], answer["choice"]
-        if (not isinstance(probabilities, dict) or set(probabilities) != set(LOCAL_VERDICTS)
+        if (not isinstance(probabilities, dict) or set(probabilities) != set(VERDICTS)
                 or not all(_probability(p) for p in probabilities.values())
                 or not math.isclose(sum(probabilities.values()), 1.0, abs_tol=0.001)):
             errors.append({"path": key, "code": "invalid_choice_probabilities"})

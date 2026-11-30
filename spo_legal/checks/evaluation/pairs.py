@@ -1,9 +1,12 @@
-"""Exact element boundaries and numbered text units; never infer prose alignment."""
+"""Judge inputs: explicit element pairs with exact, uniquely numbered text units.
+
+Source and reconstruction are joined by exact ordered element IDs only, never by
+headings, paragraph positions or similarity.
+"""
 
 from __future__ import annotations
 
 from spo_legal.errors import InputError
-from spo_legal.translation.shared.prepared import select_prepared_input, section_layout
 
 
 def _units(value: object, *, empty: bool = False) -> bool:
@@ -21,15 +24,22 @@ def _units(value: object, *, empty: bool = False) -> bool:
     return True
 
 
+PAIR_FIELDS = {"element_id", "source_passages", "candidate_sentences"}
+
+
 def validate_pairs(pairs: object) -> list[dict]:
-    """Accept explicit pairs only; each pair declares exactly one comparison scope."""
+    """Accept explicit pairs only; each pair declares exactly one comparison scope.
+
+    Optional ``heading_passage_ids`` names source passages that are only the
+    element's heading line; judges may leave them out of the comparison.
+    """
     if not isinstance(pairs, list) or not pairs:
         raise InputError("element_pairs_required")
     seen = set()
     for pair in pairs:
-        if not isinstance(pair, dict) or set(pair) != {
-            "element_id", "source_passages", "candidate_sentences",
-        }:
+        if not isinstance(pair, dict) or not (
+            PAIR_FIELDS <= set(pair) <= PAIR_FIELDS | {"heading_passage_ids"}
+        ):
             raise InputError("invalid_element_pair")
         identifier = pair["element_id"]
         if not isinstance(identifier, str) or not identifier.strip() or identifier in seen:
@@ -37,33 +47,35 @@ def validate_pairs(pairs: object) -> list[dict]:
         seen.add(identifier)
         if not _units(pair["source_passages"]) or not _units(pair["candidate_sentences"], empty=True):
             raise InputError("invalid_or_duplicate_text_unit")
+        if "heading_passage_ids" in pair:
+            _require_headings(pair)
     return pairs
 
 
-def source_elements(packet: dict, representation: dict | None = None) -> list[dict]:
-    """Reuse prepared membership, including separate shared blocks; retain exact text."""
-    selected = select_prepared_input(packet)
-    sections = section_layout(selected)
-    if representation is not None and [item["id"] for item in sections] != [
+def _require_headings(pair: dict) -> None:
+    """Headings must be distinct existing passages, and some reasoning must remain."""
+    headings = pair["heading_passage_ids"]
+    passage_ids = [item["id"] for item in pair["source_passages"]]
+    if (not isinstance(headings, list)
+            or any(not isinstance(item, str) or item not in passage_ids for item in headings)
+            or len(set(headings)) != len(headings)
+            or len(headings) >= len(passage_ids)):
+        raise InputError("invalid_heading_passage_ids")
+
+
+def require_matching_sections(sections: list[dict], representation: dict) -> None:
+    """The SR must keep the packet's prepared element sections, in order."""
+    if [item["id"] for item in sections] != [
         item.get("id") for item in representation.get("sections", [])
     ]:
         raise InputError("evaluation_source_sr_element_mismatch")
-    passages = {item["id"]: item for item in selected["passages"]}
-    return [
-        {"element_id": section["id"],
-         "source_passages": [dict(passages[key]) for key in section["passage_ids"]]}
-        for section in sections
-    ]
 
 
-def align_reconstruction(sources: list[dict], reconstruction: dict) -> list[dict]:
-    """Join by exact ordered IDs, never by headings, paragraph positions or similarity."""
+def require_aligned_blocks(sources: list[dict], reconstruction: dict) -> list:
+    """The reconstruction must have one block per source element, in the same order."""
     blocks = reconstruction.get("blocks") if isinstance(reconstruction, dict) else None
     if not isinstance(blocks, list) or [item.get("element_id") for item in blocks if isinstance(item, dict)] != [
         item["element_id"] for item in sources
     ] or len(blocks) != len(sources):
         raise InputError("evaluation_reconstruction_element_mismatch")
-    return validate_pairs([
-        {**source, "candidate_sentences": block.get("sentences")}
-        for source, block in zip(sources, blocks)
-    ])
+    return blocks
