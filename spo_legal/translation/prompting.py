@@ -32,6 +32,7 @@ PROMPT_FOLDERS = {
     "a3": "a3-Entities-References-Division-Unpack-Label",
     "b1": "b1-Entities-References-Division-UnpackBySection-Label",
     "c1": "c1-Entities-References-Division-DraftUnpack-ExpandTargets-Label",
+    "extra-a5": "extra-a5-Coreference-Division-Unpack-Label",
 }
 CALL_MARKER = re.compile(r"(?:\A|(?:\r?\n){2})<!-- call: (\w+) -->\r?\n")
 STORY_SELECTOR = re.compile(r"([a-z0-9-]+):([A-Za-z0-9_]+)")

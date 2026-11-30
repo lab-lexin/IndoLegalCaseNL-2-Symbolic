@@ -1,0 +1,26 @@
+{
+  "Coreference": [
+    "01-defendant-and-adi:Coreference",
+    "02-black-camera:Coreference",
+    "03-ambiguous-dia:Coreference",
+    "04-camera-and-house-suffixes:Coreference",
+    "05-coconut-fruit-and-tree:Coreference"
+  ],
+  "Division": [
+    "06-apparent-ownership:DivisionShort",
+    "07-warehouse-and-crate:Division",
+    "08-handover-across-lines:Division",
+    "09-six-passage-handover:Division"
+  ],
+  "Unpack": [
+    "06-apparent-ownership:Unpack",
+    "09-six-passage-handover:Unpack",
+    "10-two-alternative-actions:Unpack",
+    "03-ambiguous-dia:Unpack"
+  ],
+  "Label": [
+    "09-six-passage-handover:Label",
+    "03-ambiguous-dia:Label",
+    "06-apparent-ownership:Label"
+  ]
+}
