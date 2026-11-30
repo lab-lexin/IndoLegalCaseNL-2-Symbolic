@@ -2,16 +2,16 @@
 
 from __future__ import annotations
 
-import hashlib
 import json
 from collections.abc import Callable
 
+from spo_legal.checks.examples import check_example_pairs
 from spo_legal.errors import InputError
 from spo_legal.prompts.common import digest, json_block, read_resource
 
 
-def load_example_pairs(package: str, filename: str) -> tuple[list[dict], str, dict]:
-    """Flatten grouped input/output pairs while retaining guidance in their hashes."""
+def read_example_resource(package: str, filename: str) -> object:
+    """Read an example resource without silently accepting duplicate JSON fields."""
     raw = read_resource(package, filename)
 
     def unique_fields(items):
@@ -23,51 +23,18 @@ def load_example_pairs(package: str, filename: str) -> tuple[list[dict], str, di
         return result
 
     try:
-        groups = json.loads(raw.decode("utf-8-sig"), object_pairs_hook=unique_fields)
+        return json.loads(raw.decode("utf-8-sig"), object_pairs_hook=unique_fields)
     except InputError:
         raise
     except (UnicodeError, ValueError):
         raise InputError("invalid_example_resource") from None
-    if not isinstance(groups, list) or not groups:
-        raise InputError("invalid_example_groups")
 
-    pairs, hashes, principles = [], {}, set()
-    for group in groups:
-        if not isinstance(group, dict) or set(group) != {
-            "principle", "guidance", "examples",
-        }:
-            raise InputError("invalid_example_group")
-        for field in ("principle", "guidance"):
-            if not isinstance(group[field], str) or not group[field].strip():
-                raise InputError("invalid_example_guidance")
-        if group["principle"] in principles:
-            raise InputError("duplicate_example_principle")
-        principles.add(group["principle"])
-        if not isinstance(group["examples"], list) or not group["examples"]:
-            raise InputError("empty_example_group")
-        for example in group["examples"]:
-            if not isinstance(example, dict) or set(example) != {
-                "id", "input", "output",
-            }:
-                raise InputError("invalid_example_pair")
-            identifier = example["id"]
-            if not isinstance(identifier, str) or not identifier.strip():
-                raise InputError("invalid_example_id")
-            if identifier in hashes:
-                raise InputError("duplicate_example_id")
-            if not all(isinstance(example[key], dict) for key in ("input", "output")):
-                raise InputError("invalid_example_pair")
-            pair = {
-                "principle": group["principle"],
-                "guidance": group["guidance"],
-                **example,
-            }
-            canonical = json.dumps(
-                pair, ensure_ascii=False, sort_keys=True, allow_nan=False,
-            )
-            hashes[identifier] = digest(canonical)
-            pairs.append(pair)
-    return pairs, hashlib.sha256(raw).hexdigest(), hashes
+
+def example_hashes(pairs: list[dict]) -> tuple[str, dict[str, str]]:
+    """Check selected views, then fingerprint only what the call receives."""
+    check_example_pairs(pairs)
+    hashes = {pair["id"]: digest(json_block(pair)) for pair in pairs}
+    return digest(json_block(pairs)), hashes
 
 
 def render_examples(

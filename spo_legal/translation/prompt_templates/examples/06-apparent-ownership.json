@@ -1,0 +1,1058 @@
+{
+  "story": "Budi's apparent ownership and Sari's actual ownership",
+  "views": {
+    "Entities": {
+      "id": "06-apparent-ownership_entities",
+      "principle": "Identify Budi's apparent ownership and Sari's actual ownership",
+      "guidance": "List the referents supported by these passages.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "budi seolah olah memiliki kamera"
+          },
+          {
+            "id": "p2",
+            "text": "kamera sebenarnya milik sari"
+          },
+          {
+            "id": "p3",
+            "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+          }
+        ],
+        "context": [],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian unsur",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "output": {
+        "entities": {
+          "budi": "budi",
+          "kamera": "kamera",
+          "sari": "sari",
+          "unsur_mengambil": "unsur mengambil"
+        }
+      }
+    },
+    "References": {
+      "id": "06-apparent-ownership_references",
+      "principle": "Resolve references in Budi's apparent ownership and Sari's actual ownership",
+      "guidance": "Keep the remaining source wording and passage order.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "budi seolah olah memiliki kamera"
+          },
+          {
+            "id": "p2",
+            "text": "kamera sebenarnya milik sari"
+          },
+          {
+            "id": "p3",
+            "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+          }
+        ],
+        "context": [],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian unsur",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "budi": "budi",
+          "kamera": "kamera",
+          "sari": "sari",
+          "unsur_mengambil": "unsur mengambil"
+        },
+        "issues": []
+      },
+      "output": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "budi seolah olah memiliki kamera"
+          },
+          {
+            "id": "p2",
+            "text": "kamera sebenarnya milik sari"
+          },
+          {
+            "id": "p3",
+            "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+          }
+        ]
+      }
+    },
+    "Division": {
+      "id": "06-apparent-ownership_division",
+      "principle": "Divide Budi's apparent ownership and Sari's actual ownership",
+      "guidance": "Keep a source excerpt for each description.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "budi seolah olah memiliki kamera"
+          },
+          {
+            "id": "p2",
+            "text": "kamera sebenarnya milik sari"
+          },
+          {
+            "id": "p3",
+            "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+          }
+        ],
+        "context": [],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian unsur",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "budi": "budi",
+          "kamera": "kamera",
+          "sari": "sari",
+          "unsur_mengambil": "unsur mengambil"
+        },
+        "issues": []
+      },
+      "output": {
+        "sections": [
+          {
+            "id": "a1_u1",
+            "descriptions": [
+              {
+                "description": "budi seolah olah memiliki kamera",
+                "source_fragments": [
+                  {
+                    "passage_id": "p1",
+                    "text": "budi seolah olah memiliki kamera"
+                  }
+                ]
+              },
+              {
+                "description": "kamera sebenarnya milik sari",
+                "source_fragments": [
+                  {
+                    "passage_id": "p2",
+                    "text": "kamera sebenarnya milik sari"
+                  }
+                ]
+              },
+              {
+                "description": "unsur mengambil telah terpenuhi secara sah dan meyakinkan",
+                "source_fragments": [
+                  {
+                    "passage_id": "p3",
+                    "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "DivisionShort": {
+      "principle": "A description preserves a predication and its qualification",
+      "guidance": "A concise description must not strengthen a comparison or erase a qualified assertion. Exact source excerpts preserve the same qualification.",
+      "id": "kualifikasi_tetap_dalam_deskripsi",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "budi seolah olah memiliki kamera"
+          },
+          {
+            "id": "p2",
+            "text": "kamera sebenarnya milik sari"
+          }
+        ],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian unsur",
+                "passage_ids": [
+                  "p1",
+                  "p2"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "budi": "budi",
+          "kamera": "kamera",
+          "sari": "sari"
+        },
+        "issues": []
+      },
+      "output": {
+        "sections": [
+          {
+            "id": "a1_u1",
+            "descriptions": [
+              {
+                "description": "budi seolah olah memiliki kamera",
+                "source_fragments": [
+                  {
+                    "passage_id": "p1",
+                    "text": "budi seolah olah memiliki kamera"
+                  }
+                ]
+              },
+              {
+                "description": "kamera sebenarnya milik sari",
+                "source_fragments": [
+                  {
+                    "passage_id": "p2",
+                    "text": "kamera sebenarnya milik sari"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "Unpack": {
+      "principle": "Use direct relationships when sufficient and keep qualified predicates intact",
+      "guidance": "Do not create an event merely because a predication exists. Preserve the complete predicate, including comparison and proof qualification; unary conclusions may use null.",
+      "id": "hubungan_langsung_dan_kesimpulan",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "budi seolah olah memiliki kamera"
+          },
+          {
+            "id": "p2",
+            "text": "kamera sebenarnya milik sari"
+          },
+          {
+            "id": "p3",
+            "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+          }
+        ],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian unsur",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "budi": "budi",
+          "kamera": "kamera",
+          "sari": "sari",
+          "unsur_mengambil": "unsur mengambil"
+        },
+        "issues": [],
+        "division": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "units": [
+                {
+                  "id": "d_a1_u1_1",
+                  "description": "budi seolah olah memiliki kamera",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "budi seolah olah memiliki kamera"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_2",
+                  "description": "kamera sebenarnya milik sari",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p2",
+                      "text": "kamera sebenarnya milik sari"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_3",
+                  "description": "unsur mengambil telah terpenuhi secara sah dan meyakinkan",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p3",
+                      "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "output": {
+        "trees": {
+          "d_a1_u1_1": {
+            "id": "budi",
+            "edges": [
+              [
+                "seolah olah memiliki",
+                "kamera"
+              ]
+            ]
+          },
+          "d_a1_u1_2": {
+            "id": "kamera",
+            "edges": [
+              [
+                "sebenarnya milik",
+                "sari"
+              ]
+            ]
+          },
+          "d_a1_u1_3": {
+            "id": "unsur_mengambil",
+            "edges": [
+              [
+                "telah terpenuhi secara sah dan meyakinkan",
+                null
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "Label": {
+      "principle": "An empty pending set requires an empty dictionary",
+      "guidance": "Do not relabel existing objects or introduce unnecessary nodes when no label is requested.",
+      "id": "tidak_ada_objek_baru",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "budi seolah olah memiliki kamera"
+          },
+          {
+            "id": "p2",
+            "text": "kamera sebenarnya milik sari"
+          },
+          {
+            "id": "p3",
+            "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+          }
+        ],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian unsur",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "budi": "budi",
+          "kamera": "kamera",
+          "sari": "sari",
+          "unsur_mengambil": "unsur mengambil"
+        },
+        "issues": [],
+        "division": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "units": [
+                {
+                  "id": "d_a1_u1_1",
+                  "description": "budi seolah olah memiliki kamera",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "budi seolah olah memiliki kamera"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_2",
+                  "description": "kamera sebenarnya milik sari",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p2",
+                      "text": "kamera sebenarnya milik sari"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_3",
+                  "description": "unsur mengambil telah terpenuhi secara sah dan meyakinkan",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p3",
+                      "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "unpacking": {
+          "trees": {
+            "d_a1_u1_1": {
+              "id": "budi",
+              "edges": [
+                [
+                  "seolah olah memiliki",
+                  "kamera"
+                ]
+              ]
+            },
+            "d_a1_u1_2": {
+              "id": "kamera",
+              "edges": [
+                [
+                  "sebenarnya milik",
+                  "sari"
+                ]
+              ]
+            },
+            "d_a1_u1_3": {
+              "id": "unsur_mengambil",
+              "edges": [
+                [
+                  "telah terpenuhi secara sah dan meyakinkan",
+                  null
+                ]
+              ]
+            }
+          }
+        },
+        "pending_objects": []
+      },
+      "output": {
+        "new_objects": {}
+      }
+    },
+    "TranslateToTrees": {
+      "id": "06-apparent-ownership_trees",
+      "principle": "Build labeled trees for Budi's apparent ownership and Sari's actual ownership",
+      "guidance": "Keep all selected sections and preserve the source assertions.",
+      "input": {
+        "sections": [
+          {
+            "id": "a1_u1",
+            "heading": "Pasal 362 KUHP / contoh fiktif / uraian unsur",
+            "passages": [
+              {
+                "id": "p1",
+                "text": "budi seolah olah memiliki kamera"
+              },
+              {
+                "id": "p2",
+                "text": "kamera sebenarnya milik sari"
+              },
+              {
+                "id": "p3",
+                "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+              }
+            ]
+          }
+        ]
+      },
+      "output": {
+        "objects": {
+          "budi": "budi",
+          "kamera": "kamera",
+          "sari": "sari",
+          "unsur_mengambil": "unsur mengambil"
+        },
+        "sections": [
+          {
+            "id": "a1_u1",
+            "trees": {
+              "d_a1_u1_1": {
+                "id": "budi",
+                "edges": [
+                  [
+                    "seolah olah memiliki",
+                    "kamera"
+                  ]
+                ]
+              },
+              "d_a1_u1_2": {
+                "id": "kamera",
+                "edges": [
+                  [
+                    "sebenarnya milik",
+                    "sari"
+                  ]
+                ]
+              },
+              "d_a1_u1_3": {
+                "id": "unsur_mengambil",
+                "edges": [
+                  [
+                    "telah terpenuhi secara sah dan meyakinkan",
+                    null
+                  ]
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "TranslateToSPO": {
+      "id": "06-apparent-ownership_spo",
+      "principle": "Build final SPO for Budi's apparent ownership and Sari's actual ownership",
+      "guidance": "Keep the same relationships and groups in the final sections.",
+      "input": {
+        "sections": [
+          {
+            "id": "a1_u1",
+            "heading": "Pasal 362 KUHP / contoh fiktif / uraian unsur",
+            "passages": [
+              {
+                "id": "p1",
+                "text": "budi seolah olah memiliki kamera"
+              },
+              {
+                "id": "p2",
+                "text": "kamera sebenarnya milik sari"
+              },
+              {
+                "id": "p3",
+                "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+              }
+            ]
+          }
+        ]
+      },
+      "output": {
+        "objects": {
+          "budi": "budi",
+          "kamera": "kamera",
+          "sari": "sari",
+          "unsur_mengambil": "unsur mengambil"
+        },
+        "sections": [
+          {
+            "id": "a1_u1",
+            "heading": "Pasal 362 KUHP / contoh fiktif / uraian unsur",
+            "statements": [
+              {
+                "id": "s_000001",
+                "spo": [
+                  "budi",
+                  "seolah olah memiliki",
+                  "kamera"
+                ]
+              },
+              {
+                "id": "s_000002",
+                "spo": [
+                  "kamera",
+                  "sebenarnya milik",
+                  "sari"
+                ]
+              },
+              {
+                "id": "s_000003",
+                "spo": [
+                  "unsur_mengambil",
+                  "telah terpenuhi secara sah dan meyakinkan",
+                  null
+                ]
+              }
+            ],
+            "groups": []
+          }
+        ]
+      }
+    },
+    "Unpack_Label": {
+      "id": "06-apparent-ownership_unpacklabel",
+      "principle": "Build trees and labels for Budi's apparent ownership and Sari's actual ownership",
+      "guidance": "Return every tree and label only the new semantic IDs.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "budi seolah olah memiliki kamera"
+          },
+          {
+            "id": "p2",
+            "text": "kamera sebenarnya milik sari"
+          },
+          {
+            "id": "p3",
+            "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+          }
+        ],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian unsur",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "budi": "budi",
+          "kamera": "kamera",
+          "sari": "sari",
+          "unsur_mengambil": "unsur mengambil"
+        },
+        "issues": [],
+        "division": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "units": [
+                {
+                  "id": "d_a1_u1_1",
+                  "description": "budi seolah olah memiliki kamera",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "budi seolah olah memiliki kamera"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_2",
+                  "description": "kamera sebenarnya milik sari",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p2",
+                      "text": "kamera sebenarnya milik sari"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_3",
+                  "description": "unsur mengambil telah terpenuhi secara sah dan meyakinkan",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p3",
+                      "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "output": {
+        "trees": {
+          "d_a1_u1_1": {
+            "id": "budi",
+            "edges": [
+              [
+                "seolah olah memiliki",
+                "kamera"
+              ]
+            ]
+          },
+          "d_a1_u1_2": {
+            "id": "kamera",
+            "edges": [
+              [
+                "sebenarnya milik",
+                "sari"
+              ]
+            ]
+          },
+          "d_a1_u1_3": {
+            "id": "unsur_mengambil",
+            "edges": [
+              [
+                "telah terpenuhi secara sah dan meyakinkan",
+                null
+              ]
+            ]
+          }
+        },
+        "new_objects": {}
+      }
+    },
+    "UnpackSection1": {
+      "id": "06-apparent-ownership_section1",
+      "principle": "Unpack section 1 of Budi's apparent ownership and Sari's actual ownership",
+      "guidance": "Read the whole case and return the requested roots with section-scoped new IDs.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "budi seolah olah memiliki kamera"
+          },
+          {
+            "id": "p2",
+            "text": "kamera sebenarnya milik sari"
+          },
+          {
+            "id": "p3",
+            "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+          }
+        ],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian unsur",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "budi": "budi",
+          "kamera": "kamera",
+          "sari": "sari",
+          "unsur_mengambil": "unsur mengambil"
+        },
+        "issues": [],
+        "division": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "units": [
+                {
+                  "id": "d_a1_u1_1",
+                  "description": "budi seolah olah memiliki kamera",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "budi seolah olah memiliki kamera"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_2",
+                  "description": "kamera sebenarnya milik sari",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p2",
+                      "text": "kamera sebenarnya milik sari"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_3",
+                  "description": "unsur mengambil telah terpenuhi secara sah dan meyakinkan",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p3",
+                      "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "target_section": "a1_u1",
+        "target_roots": [
+          "d_a1_u1_1",
+          "d_a1_u1_2",
+          "d_a1_u1_3"
+        ],
+        "introduced_ids": []
+      },
+      "output": {
+        "trees": {
+          "d_a1_u1_1": {
+            "id": "budi",
+            "edges": [
+              [
+                "seolah olah memiliki",
+                "kamera"
+              ]
+            ]
+          },
+          "d_a1_u1_2": {
+            "id": "kamera",
+            "edges": [
+              [
+                "sebenarnya milik",
+                "sari"
+              ]
+            ]
+          },
+          "d_a1_u1_3": {
+            "id": "unsur_mengambil",
+            "edges": [
+              [
+                "telah terpenuhi secara sah dan meyakinkan",
+                null
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "DraftUnpack": {
+      "id": "06-apparent-ownership_draft",
+      "principle": "Draft trees for Budi's apparent ownership and Sari's actual ownership",
+      "guidance": "Complete direct relations and declare pending targets only where needed.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "budi seolah olah memiliki kamera"
+          },
+          {
+            "id": "p2",
+            "text": "kamera sebenarnya milik sari"
+          },
+          {
+            "id": "p3",
+            "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+          }
+        ],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian unsur",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "budi": "budi",
+          "kamera": "kamera",
+          "sari": "sari",
+          "unsur_mengambil": "unsur mengambil"
+        },
+        "issues": [],
+        "division": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "units": [
+                {
+                  "id": "d_a1_u1_1",
+                  "description": "budi seolah olah memiliki kamera",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "budi seolah olah memiliki kamera"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_2",
+                  "description": "kamera sebenarnya milik sari",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p2",
+                      "text": "kamera sebenarnya milik sari"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_3",
+                  "description": "unsur mengambil telah terpenuhi secara sah dan meyakinkan",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p3",
+                      "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "output": {
+        "trees": {
+          "d_a1_u1_1": {
+            "id": "budi",
+            "edges": [
+              [
+                "seolah olah memiliki",
+                "kamera"
+              ]
+            ]
+          },
+          "d_a1_u1_2": {
+            "id": "kamera",
+            "edges": [
+              [
+                "sebenarnya milik",
+                "sari"
+              ]
+            ]
+          },
+          "d_a1_u1_3": {
+            "id": "unsur_mengambil",
+            "edges": [
+              [
+                "telah terpenuhi secara sah dan meyakinkan",
+                null
+              ]
+            ]
+          }
+        },
+        "pending_targets": {}
+      }
+    }
+  }
+}

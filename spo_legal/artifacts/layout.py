@@ -7,6 +7,14 @@ import re
 ARTIFACT_LAYOUT_VERSION = 9
 
 
+_UNPACKING_INVOCATION = re.compile(r"translation_unpacking__([a-z][a-z0-9]*(?:_[a-z0-9]+)*)")
+
+
+def logical_stage(stage: str) -> str:
+    """Repeated unpacking calls share generation settings, not artifact folders."""
+    return "translation_unpacking" if _UNPACKING_INVOCATION.fullmatch(stage) else stage
+
+
 def stage_directory(stage: str, *, layout_version: int = ARTIFACT_LAYOUT_VERSION) -> str:
     """Keep semantic stage names stable while organizing their files on disk."""
     fixed = {
@@ -17,6 +25,13 @@ def stage_directory(stage: str, *, layout_version: int = ARTIFACT_LAYOUT_VERSION
         "translation_division": "02_translation/03_division",
         "translation_unpacking": "02_translation/04_unpacking",
         "translation_encoding": "02_translation/05_encoding",
+        "translation_division_unpacking": "02_translation/03_division_unpacking",
+        "translation_preparation": "02_translation/01_preparation",
+        "translation_coreference": "02_translation/01_coreference",
+        "translation_division_unpacking_labeled": "02_translation/03_division_unpacking",
+        "translation_unpacking_labeled": "02_translation/04_unpacking",
+        "translation_unpacking_draft": "02_translation/04_unpacking/draft",
+        "translation_unpacking_expand": "02_translation/04_unpacking/expansion",
         "translation_tree": "02_translation/01_decomposition",
         "translation_identity": "02_translation/06_identity",
         "translation_decomposition": "02_translation/02_decomposition",
@@ -32,6 +47,9 @@ def stage_directory(stage: str, *, layout_version: int = ARTIFACT_LAYOUT_VERSION
     }
     if stage in fixed:
         return fixed[stage]
+    invocation = _UNPACKING_INVOCATION.fullmatch(stage)
+    if invocation:
+        return fixed["translation_unpacking"] + "/sections/" + invocation.group(1)
     element_judge = re.fullmatch(r"evaluation_reconstruction_([0-9]{4,})", stage)
     if element_judge:
         return fixed["evaluation_reconstruction"] + "/elements/" + element_judge.group(1)
