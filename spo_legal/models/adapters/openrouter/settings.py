@@ -11,7 +11,7 @@ from typing import Any
 from spo_legal.errors import InputError
 from spo_legal.models.generation import validate_generation_controls
 from spo_legal.models.retry import retry_policy
-from spo_legal.models.stream_guard import stream_guard_policy
+from spo_legal.checks.generation.stream import stream_guard_policy
 
 CONTROLS = {
     "reasoning_effort", "top_p", "top_k", "min_p", "seed",

@@ -6,7 +6,7 @@ import hashlib
 from collections.abc import Callable
 from pathlib import Path
 
-from spo_legal.artifacts.layout import stage_directory
+from spo_legal.artifacts.layout import logical_stage, stage_directory
 from spo_legal.artifacts.recorder import RunRecorder, write_json
 from spo_legal.errors import InputError
 from spo_legal.models.checkpoints import Replay, commit
@@ -78,6 +78,7 @@ class RecordedCalls:
                     max_output_tokens=self.max_output_tokens,
                     generation_controls={
                         **self.generation_controls,
+                        **self.stage_generation_controls.get(logical_stage(stage), {}),
                         **self.stage_generation_controls.get(stage, {}),
                     },
                 )

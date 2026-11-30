@@ -18,7 +18,7 @@ from urllib.request import HTTPRedirectHandler, ProxyHandler, Request, build_ope
 from spo_legal.storage import ArtifactIOError, atomic_json, atomic_write
 from spo_legal.models.contracts import Completion, CompletionFailure, PreparedRequest
 from spo_legal.models.streaming import choice_deltas, decode_event
-from spo_legal.models.stream_guard import StreamGuard, StreamGuardError, stream_guard_policy
+from spo_legal.checks.generation.stream import StreamGuard, StreamGuardError, stream_guard_policy
 from spo_legal.models.retry import TRANSIENT_HTTP, retry_after_seconds, retry_policy
 from spo_legal.models.transport import classify_transport
 
@@ -71,7 +71,9 @@ class ChatClient:
         self.guard_policy = stream_guard_policy(connection.get("stream_guard"))
 
     def model_matches(self, requested: str, returned: str | None) -> bool:
-        return returned == requested
+        # Declared aliases name the same snapshot as reported by a hosted gateway.
+        accepted = self.connection.get("model_aliases", {}).get(requested, [])
+        return returned == requested or returned in accepted
 
     def safe_error(self, value: dict) -> dict:
         """Retain bounded provider diagnostics, redacting any echoed bearer token."""
@@ -241,8 +243,11 @@ class ChatClient:
         retryable = False
         retry_after = None
         network_io = False
+        timeout_scope = None
         transport_error = None
         guard_failure = None
+        manual_stop = None
+        next_stop_check = 0.0
         content_guard = StreamGuard(
             self.guard_policy, "content", json_mode="response_format" in request.body,
         )
@@ -256,6 +261,24 @@ class ChatClient:
         effective_request_sha256 = hashlib.sha256(encoded_body).hexdigest()
         effective_request_file = None
 
+        def check_manual_stop(*, force: bool = False) -> None:
+            nonlocal next_stop_check
+            now = time.monotonic()
+            if transport is None or finish is not None or (now < next_stop_check and not force):
+                return
+            next_stop_check = now + 0.5
+            try:
+                stop = json.loads((transport / "stop_request.json").read_text(encoding="utf-8"))
+            except (OSError, ValueError):
+                return
+            if (
+                isinstance(stop, dict)
+                and stop.get("effective_request_sha256") == effective_request_sha256
+                and isinstance(stop.get("reason"), str)
+                and stop["reason"].strip()
+            ):
+                raise StreamGuardError("manual_generation_stop", stop)
+
         def metadata():
             return {
                 "provider": self.provider,
@@ -268,7 +291,7 @@ class ChatClient:
                     else "provider_failed"
                     if provider_failed
                     else "client_aborted"
-                    if guard_failure is not None
+                    if guard_failure is not None or manual_stop is not None
                     else "uncertain"
                     if submitted
                     else "not_submitted"
@@ -284,6 +307,8 @@ class ChatClient:
                 "transport_error": transport_error,
                 "stream_guard": dict(self.guard_policy),
                 "stream_guard_failure": guard_failure,
+                "manual_stop_supported": transport is not None,
+                "manual_stop": manual_stop,
                 "recording_warnings": recording_warnings,
                 "finish_reason": finish,
                 "output_budget": {
@@ -384,6 +409,7 @@ class ChatClient:
                         )
                 remaining = self.timeout - (time.monotonic() - started)
                 if remaining <= 0:
+                    timeout_scope = "request_deadline"
                     raise TimeoutError
                 idle = min(self.connection["idle_timeout_seconds"], remaining)
                 last_saved = time.monotonic()
@@ -399,10 +425,17 @@ class ChatClient:
                     ):
                         raise ValueError("expected_event_stream")
                     while True:
+                        check_manual_stop()
                         if time.monotonic() - started > self.timeout:
+                            timeout_scope = "request_deadline"
                             raise TimeoutError
                         network_io = True
-                        line = response.readline(4 * 1024 * 1024 + 1)
+                        try:
+                            line = response.readline(4 * 1024 * 1024 + 1)
+                        except TimeoutError:
+                            check_manual_stop(force=True)
+                            timeout_scope = "stream_read"
+                            raise
                         network_io = False
                         if not line:
                             break
@@ -475,11 +508,15 @@ class ChatClient:
         except Exception as error:
             if isinstance(error, StreamGuardError):
                 category, retryable = error.code, False
-                guard_failure = {
+                stop_details = {
                     **error.details,
                     "stream_closed": True,
                     "provider_cancellation_confirmed": False,
                 }
+                if category == "manual_generation_stop":
+                    manual_stop = stop_details
+                else:
+                    guard_failure = stop_details
             elif isinstance(error, HTTPError):
                 # Gateways can fail after the backend accepted generation work.
                 rejected = error.code < 500 and error.code != 408
@@ -502,6 +539,8 @@ class ChatClient:
                     **classified, "exception_type": type(error).__name__,
                     "operation": "network" if network_io else "local",
                 }
+                if timeout_scope is not None:
+                    transport_error["timeout_scope"] = timeout_scope
                 # File-writing failures must never cause another paid request.
                 retryable = classified["retryable"] and (
                     network_io or isinstance(

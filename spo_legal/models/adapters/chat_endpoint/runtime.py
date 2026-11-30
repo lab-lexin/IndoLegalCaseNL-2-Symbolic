@@ -44,7 +44,7 @@ class ChatEndpointRuntime:
 
     @property
     def request_policy(self) -> dict:
-        return {
+        policy = {
             "request_timeout_seconds": self.timeout,
             "idle_timeout_seconds": self.connection["idle_timeout_seconds"],
             "max_attempts": self.connection["retry"]["max_attempts"],
@@ -58,6 +58,12 @@ class ChatEndpointRuntime:
             "capabilities": self.connection["capabilities"],
             "capabilities_source": "declared_configuration_not_probed",
         }
+        if self.connection["strict_schema"]:  # recorded only when on: vLLM records stay unchanged
+            policy["strict_schema"] = True
+            policy["strict_schema_rewrite"] = "prefixItems_to_items_anyOf"
+        if self.connection["reasoning_format"] != "openai":  # recorded only when changed
+            policy["reasoning_format"] = self.connection["reasoning_format"]
+        return policy
 
     @property
     def requested_models(self) -> dict:
@@ -93,6 +99,13 @@ class ChatEndpointRuntime:
         if remaining_context:
             # The transport adds an integer after tokenizing these exact messages.
             del body["max_tokens"]
+        if self.connection["reasoning_format"] == "openrouter" and "reasoning_effort" in body:
+            body["reasoning"] = {"effort": body.pop("reasoning_effort")}
+        if self.connection["reasoning_format"] == "deepseek" and "reasoning_effort" in body:
+            # Only "none" was verified against the gateway; other efforts are refused.
+            if body.pop("reasoning_effort") != "none":
+                raise InputError("unsupported_generation_controls")
+            body["thinking"] = {"type": "disabled"}
         if "thinking" in options:
             body["chat_template_kwargs"] = {"enable_thinking": options["thinking"]}
         if request.output_mode == "json":
@@ -103,10 +116,11 @@ class ChatEndpointRuntime:
                 if request.response_schema is not None
                 else provider_schema(request.schema_version or "0.2")
             )
-            body["response_format"] = {
-                "type": "json_schema",
-                "json_schema": {"name": "stage_output", "schema": schema},
-            }
+            json_schema = {"name": "stage_output", "schema": schema}
+            if self.connection["strict_schema"]:
+                json_schema = {"name": "stage_output", "strict": True,
+                               "schema": strict_gateway_schema(schema)}
+            body["response_format"] = {"type": "json_schema", "json_schema": json_schema}
         encoded = json.dumps(
             body, ensure_ascii=False, allow_nan=False, separators=(",", ":")
         ).encode("utf-8")
@@ -151,3 +165,27 @@ class ChatEndpointRuntime:
     ) -> Completion:
         self.configure()
         return self.client.complete(request, artifact_dir)
+
+
+def strict_gateway_schema(schema: dict) -> dict:
+    """The response schema for a gateway's strict mode (``strict_schema``).
+
+    Some gateways (OpenDesign) refuse ``prefixItems`` in strict mode. Each tuple
+    becomes a fixed-length array whose items may be any of the tuple's members,
+    so an edge is still exactly two items, but their order is left to the local
+    edge check (``expected_relation_target_pair``). Every other rule, including
+    ``additionalProperties: false`` at every depth, stays enforced.
+    """
+    def walk(value):
+        if isinstance(value, list):
+            return [walk(item) for item in value]
+        if not isinstance(value, dict):
+            return value
+        value = {key: walk(item) for key, item in value.items()}
+        if "prefixItems" in value:
+            options = []
+            for item in value.pop("prefixItems"):
+                options.extend(item["anyOf"] if set(item) == {"anyOf"} else [item])
+            value["items"] = {"anyOf": options}
+        return value
+    return walk(schema)

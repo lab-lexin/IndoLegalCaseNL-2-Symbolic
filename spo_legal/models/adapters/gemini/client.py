@@ -9,7 +9,7 @@ from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
 from spo_legal.errors import InputError
-from spo_legal.representation.schema import LEGACY_SCHEMA_VERSION, provider_schema
+from spo_legal.representation.schema import SECTION_SCHEMA_VERSION, provider_schema
 from spo_legal.models.contracts import (
     DEFAULT_MAX_OUTPUT_TOKENS,
     DEFAULT_REQUEST_TIMEOUT,
@@ -50,7 +50,7 @@ def generation_config(
     *,
     output_mode: str,
     temperature: float = DEFAULT_TEMPERATURE,
-    schema_version: str = LEGACY_SCHEMA_VERSION,
+    schema_version: str = SECTION_SCHEMA_VERSION,
     response_schema: dict[str, Any] | None = None,
     max_output_tokens: int = DEFAULT_MAX_OUTPUT_TOKENS,
     generation_controls: dict[str, Any] | None = None,
@@ -87,7 +87,7 @@ def build_request(
     *,
     output_mode: str,
     temperature: float = DEFAULT_TEMPERATURE,
-    schema_version: str = LEGACY_SCHEMA_VERSION,
+    schema_version: str = SECTION_SCHEMA_VERSION,
     response_schema: dict[str, Any] | None = None,
     max_output_tokens: int = DEFAULT_MAX_OUTPUT_TOKENS,
     generation_controls: dict[str, Any] | None = None,

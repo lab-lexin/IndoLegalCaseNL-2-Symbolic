@@ -6,7 +6,7 @@ from pathlib import Path
 from typing import Any
 
 from spo_legal.errors import InputError
-from spo_legal.representation.schema import LEGACY_SCHEMA_VERSION
+from spo_legal.representation.schema import SECTION_SCHEMA_VERSION
 from spo_legal.models.contracts import (
     MAX_ATTEMPTS,
     Completion,
@@ -70,7 +70,7 @@ class GeminiRuntime:
             request.user_payload,
             output_mode=request.output_mode,
             temperature=request.temperature,
-            schema_version=request.schema_version or LEGACY_SCHEMA_VERSION,
+            schema_version=request.schema_version or SECTION_SCHEMA_VERSION,
             response_schema=request.response_schema,
             max_output_tokens=request.max_output_tokens,
             generation_controls=request.generation_controls,
