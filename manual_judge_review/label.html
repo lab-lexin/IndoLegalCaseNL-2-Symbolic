@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Judge review labels</title>
+<style>
+:root { --bg:#fafaf9; --fg:#1c1917; --muted:#78716c; --card:#fff; --border:#e7e5e4; --ring:#2563eb;
+        --pass:#16a34a; --partial:#d97706; --fail:#dc2626; --unc:#6b7280; --miss:#fde68a; --accent:#eff6ff; }
+@media (prefers-color-scheme: dark) { :root { --bg:#0c0a09; --fg:#f5f5f4; --muted:#a8a29e; --card:#1c1917; --border:#292524;
+        --ring:#60a5fa; --miss:#713f12; --accent:#172554; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:14px/1.5 system-ui, sans-serif; }
+header { position:sticky; top:0; z-index:5; background:var(--card); border-bottom:1px solid var(--border);
+         padding:8px 16px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+header .grow { flex:1; }
+button, select { font:inherit; font-size:13px; padding:4px 10px; border-radius:6px; border:1px solid var(--border);
+                 background:var(--card); color:var(--fg); cursor:pointer; }
+button.primary { background:var(--ring); color:#fff; border-color:var(--ring); }
+button:disabled { opacity:.45; cursor:not-allowed; }
+main { max-width:1400px; margin:0 auto; padding:14px 16px 80px; }
+.muted { color:var(--muted); } .small { font-size:12px; }
+.dots { display:flex; gap:3px; flex-wrap:wrap; }
+.dot { width:18px; height:18px; border-radius:4px; border:1px solid var(--border); font-size:10px; display:grid; place-items:center; cursor:pointer; }
+.dot.done { background:var(--pass); color:#fff; border-color:var(--pass); } .dot.cur { outline:2px solid var(--ring); }
+.dot.part { background:var(--partial); color:#fff; border-color:var(--partial); }
+.cols { display:grid; grid-template-columns: 1fr 1fr; gap:16px; margin-top:10px; }
+@media (max-width: 900px) { .cols { grid-template-columns: 1fr; } }
+.panel { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:12px; }
+.label { font-size:11px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); margin-bottom:6px; }
+.src { padding:7px 9px; border:1px solid var(--border); border-radius:6px; margin-bottom:6px; }
+.src.head { opacity:.55; font-style:italic; }
+.id { font-family:ui-monospace,monospace; font-size:11px; color:var(--muted); margin-right:6px; }
+.miss { background:var(--miss); border-radius:3px; }
+.tabs { display:flex; gap:4px; margin-bottom:8px; }
+.tab { padding:3px 12px; border-radius:6px; border:1px solid var(--border); cursor:pointer; }
+.tab.on { background:var(--accent); border-color:var(--ring); }
+.sent { padding:5px 9px; border-left:3px solid var(--border); margin-bottom:5px; }
+.modes { display:flex; gap:6px; margin-top:12px; }
+table.grid { width:100%; border-collapse:collapse; margin-top:10px; }
+.grid th, .grid td { border-top:1px solid var(--border); padding:6px; vertical-align:top; text-align:left; }
+.grid th { font-size:12px; color:var(--muted); font-weight:600; }
+.cell { border-radius:8px; padding:4px; border:2px solid transparent; }
+.cell.focus { border-color:var(--ring); }
+.btn { font-size:12px; padding:1px 7px; border-radius:5px; border:1px solid var(--border); background:transparent; color:var(--muted); }
+.btn.on.pass { background:var(--pass); border-color:var(--pass); color:#fff; }
+.btn.on.partial { background:var(--partial); border-color:var(--partial); color:#fff; }
+.btn.on.fail { background:var(--fail); border-color:var(--fail); color:#fff; }
+.btn.on.uncertain { background:var(--unc); border-color:var(--unc); color:#fff; }
+.chips { display:flex; flex-wrap:wrap; gap:3px; margin-top:4px; }
+.chip { font-size:11px; padding:0 7px; border-radius:999px; border:1px dashed var(--border); color:var(--muted); background:transparent; }
+.chip.on { border-style:solid; border-color:var(--ring); color:var(--fg); }
+.note { width:100%; margin-top:4px; font:inherit; font-size:12px; padding:3px 6px; border:1px solid var(--border); border-radius:5px; background:transparent; color:var(--fg); }
+.reveal { margin-top:5px; font-size:12px; padding:5px 7px; border-radius:6px; background:var(--accent); }
+.mismatch { outline:2px solid var(--partial); outline-offset:1px; }
+.kbd { font-family:ui-monospace,monospace; font-size:11px; padding:0 4px; border:1px solid var(--border); border-radius:3px; }
+footer { position:fixed; bottom:0; left:0; right:0; background:var(--card); border-top:1px solid var(--border);
+         padding:8px 16px; display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+.error { padding:20px; color:var(--fail); }
+</style>
+<script src="pack/sections.js"></script>
+<script src="pack/claude_labels.js"></script>
+</head><body>
+<header>
+  <b>Judge review</b>
+  <button id="prev">←</button><span id="where"></span><button id="next">→</button>
+  <div class="dots" id="dots"></div>
+  <span class="grow"></span>
+  <span class="small muted" id="saved"></span>
+  <button id="save">Save labels.json</button>
+  <label class="small"><input type="file" id="load" accept=".json" style="display:none"><button onclick="document.getElementById('load').click()">Load…</button></label>
+</header>
+<main id="main"></main>
+<footer>
+  <span class="small muted">Keys: <span class="kbd">1</span> pass <span class="kbd">2</span> partial <span class="kbd">3</span> fail <span class="kbd">4</span> uncertain
+  · <span class="kbd">↓</span>/<span class="kbd">j</span> next <span class="kbd">↑</span>/<span class="kbd">k</span> previous
+  · <span class="kbd">h</span> highlight · <span class="kbd">a</span><span class="kbd">b</span><span class="kbd">c</span> version</span>
+  <span style="flex:1"></span>
+  <span id="todo" class="small"></span>
+  <button id="commit" class="primary">Commit section → show Claude's labels</button>
+</footer>
+<script>
+"use strict";
+const LABELS = ["pass", "partial", "fail", "uncertain"];
+const CHIPS = { C: ["detail","basis","attribution","role","quantity","negation","scope","intent","other"],
+                S: ["added","detail","basis","attribution","role","quantity","negation","scope","intent","other"] };
+const main = document.getElementById("main");
+if (!window.PACK) { main.innerHTML = '<p class="error">pack/sections.js not found. Run manual_judge_review/sample.py first.</p>'; throw new Error("no pack"); }
+const PACK = window.PACK, CLAUDE = (window.CLAUDE || {sections:{}}).sections;
+const KEY = "judge-review-" + PACK.pack_id;
+let store = load() || {pack_id: PACK.pack_id, annotator: "author", sections: {}};
+let ui = {section: store.last_section || 0, mode: "C", version: "A", focus: 0, highlight: true, opened: Date.now()};
+
+function load() { try { return JSON.parse(localStorage.getItem(KEY)); } catch (e) { return null; } }
+function persist() {
+  store.updated_at = new Date().toISOString(); store.last_section = ui.section;
+  try { localStorage.setItem(KEY, JSON.stringify(store)); document.getElementById("saved").textContent = "saved in browser " + new Date().toLocaleTimeString(); }
+  catch (e) { document.getElementById("saved").textContent = "browser storage unavailable: use Save"; }
+}
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const words = s => s.toLowerCase().replace(/[^a-z0-9_\s]/g, " ").split(/\s+/).filter(Boolean);
+const sec = () => PACK.sections[ui.section];
+function rec(s) { return store.sections[s.uid] ||= {committed_at: null, seconds: 0, units: {}}; }
+function cells(s) {
+  const out = [];
+  for (const p of s.passages) for (const v of Object.keys(s.versions)) out.push({mode:"C", v, id:p.id});
+  for (const v of Object.keys(s.versions)) for (const x of s.versions[v]) out.push({mode:"S", v, id:x.id});
+  return out;
+}
+const ukey = c => `${c.mode}|${c.v}|${c.id}`;
+function claudeFor(s, c) {
+  const e = (((CLAUDE[s.uid] || {})[c.v] || {})[c.mode === "C" ? "completeness" : "support"] || {})[c.id];
+  return e || null;
+}
+function tick() {
+  const s = sec(), r = rec(s);
+  if (!r.committed_at && document.visibilityState === "visible") r.seconds += (Date.now() - ui.opened) / 1000;
+  ui.opened = Date.now();
+}
+// Filler words are never highlighted. Meaning words (atau, tidak, untuk, jika, karena,
+// sehingga, dan) are deliberately not in this list.
+const FILLER = new Set("menimbang bahwa yang di dalam telah tersebut ini itu para pada dari ke oleh adalah sebagai maka apa apakah juga akan mereka nya pun lah".split(" "));
+function highlighted(text, vocab) {
+  return text.split(" ").map(w => {
+    const k = words(w)[0];
+    return !k || vocab.has(k) || FILLER.has(k) ? esc(w) : `<span class="miss">${esc(w)}</span>`;
+  }).join(" ");
+}
+function labelButtons(c, unit, locked) {
+  const value = locked ? unit.final : unit.blind;
+  return LABELS.map(l => `<button class="btn ${l}${value === l ? " on" : ""}" data-set="${ukey(c)}" data-label="${l}">${l}</button>`).join(" ");
+}
+function unitHTML(s, c, idx) {
+  const r = rec(s), u = r.units[ukey(c)] || {}, locked = !!r.committed_at;
+  const current = locked ? u.final : u.blind;
+  let h = `<div class="cell${ui.focus === idx ? " focus" : ""}" data-idx="${idx}">${labelButtons(c, u, locked)}`;
+  if (locked) h += ` <span class="small muted">blind: ${u.blind}</span>`;
+  if (current && current !== "pass") {
+    h += `<div class="chips">` + CHIPS[c.mode].map(x => `<button class="chip${(u.chips||[]).includes(x) ? " on" : ""}" data-chip="${ukey(c)}" data-name="${x}">${x}</button>`).join("") + `</div>`;
+    if ((u.chips||[]).includes("other") || u.note) h += `<input class="note" data-note="${ukey(c)}" placeholder="short note" value="${esc(u.note || "")}">`;
+  }
+  if (locked) {
+    const cl = claudeFor(s, c);
+    const mis = cl && cl.label !== u.blind;
+    h += `<div class="reveal${mis ? " mismatch" : ""}">` + (cl ? `<b>Claude: ${cl.label}</b> · ${esc(cl.reason || "")}` +
+      (mis ? ` <button class="btn" data-final="${ukey(c)}" data-label="${u.blind}">keep mine</button> <button class="btn" data-final="${ukey(c)}" data-label="${cl.label}">take Claude's</button>` : "")
+      : `<span class="muted">no Claude label yet</span>`) + `</div>`;
+  }
+  return h + `</div>`;
+}
+function render() {
+  const s = sec(), r = rec(s), list = cells(s);
+  document.getElementById("where").textContent = `Section ${ui.section + 1} of ${PACK.sections.length}`;
+  document.getElementById("dots").innerHTML = PACK.sections.map((x, i) => {
+    const rr = store.sections[x.uid]; const n = rr ? Object.values(rr.units).filter(u => u.blind).length : 0;
+    return `<span class="dot${rr && rr.committed_at ? " done" : n ? " part" : ""}${i === ui.section ? " cur" : ""}" data-go="${i}">${i + 1}</span>`;
+  }).join("");
+  const versions = Object.keys(s.versions);
+  const vocabVersion = new Set(words(s.versions[ui.version].map(x => x.text).join(" ")));
+  const vocabSource = new Set(words([...s.heading_passages, ...s.passages].map(p => p.text).join(" ") + " " + (s.heading || "")));
+  const hl = ui.highlight;
+  let h = `<div class="small muted">${esc(s.decision)} · ${esc(s.heading || "(shared reasoning)")} · ${r.committed_at ? "committed" : "blind"}</div>`;
+  h += `<div class="modes"><button class="tab${ui.mode === "C" ? " on" : ""}" data-mode="C">Completeness · passages</button><button class="tab${ui.mode === "S" ? " on" : ""}" data-mode="S">Support · sentences</button></div>`;
+  h += `<div class="cols"><div class="panel"><div class="label">Source passages ${ui.mode === "C" && hl ? `· highlighted: words not in version ${ui.version}` : ""}</div>`;
+  h += s.heading_passages.map(p => `<div class="src head"><span class="id">${p.id}</span>${esc(p.text)} · heading, not labelled</div>`).join("");
+  h += s.passages.map(p => `<div class="src"><span class="id">${p.id}</span>${ui.mode === "C" && hl ? highlighted(p.text, vocabVersion) : esc(p.text)}</div>`).join("");
+  h += `</div><div class="panel"><div class="label">Reconstruction ${ui.mode === "S" && hl ? "· highlighted: words not in the source" : ""}</div>`;
+  h += `<div class="tabs">` + versions.map(v => `<span class="tab${v === ui.version ? " on" : ""}" data-version="${v}">Version ${v}</span>`).join("") + `</div>`;
+  if (ui.mode === "C") {
+    h += s.versions[ui.version].map(x => `<div class="sent"><span class="id">${x.id}</span>${esc(x.text)}</div>`).join("");
+  } else {
+    h += s.versions[ui.version].map(x => {
+      const idx = list.findIndex(c => c.mode === "S" && c.v === ui.version && c.id === x.id);
+      return `<div class="sent"><span class="id">${x.id}</span>${hl ? highlighted(x.text, vocabSource) : esc(x.text)}${unitHTML(s, list[idx], idx)}</div>`;
+    }).join("");
+  }
+  h += `</div></div>`;
+  if (ui.mode === "C") {
+    h += `<div class="panel" style="margin-top:12px"><table class="grid"><tr><th>passage</th>` + versions.map(v => `<th>Version ${v}</th>`).join("") + `</tr>`;
+    for (const p of s.passages) {
+      h += `<tr><td><span class="id">${p.id}</span></td>` + versions.map(v => {
+        const idx = list.findIndex(c => c.mode === "C" && c.v === v && c.id === p.id);
+        return `<td>${unitHTML(s, list[idx], idx)}</td>`;
+      }).join("") + `</tr>`;
+    }
+    h += `</table></div>`;
+  }
+  main.innerHTML = h;
+  const missing = list.filter(c => !(r.units[ukey(c)] || {}).blind).length;
+  document.getElementById("todo").textContent = r.committed_at ? "committed" : `${missing} of ${list.length} still to label`;
+  const commit = document.getElementById("commit");
+  commit.disabled = !!r.committed_at || missing > 0;
+  const f = main.querySelector(".cell.focus"); if (f) f.scrollIntoView({block: "nearest"});
+}
+function setFocus(i) {
+  const list = cells(sec()); ui.focus = Math.max(0, Math.min(list.length - 1, i));
+  const c = list[ui.focus]; ui.mode = c.mode; ui.version = c.v; render();
+}
+function setLabel(k, label, advance) {
+  const s = sec(), r = rec(s); const u = r.units[k] ||= {};
+  if (r.committed_at) u.final = label; else { u.blind = label; if (label === "pass") { u.chips = []; u.note = ""; } }
+  persist();
+  if (advance) setFocus(ui.focus + 1); else render();
+}
+document.addEventListener("click", e => {
+  if (e.target.tagName === "INPUT") return;  // typing a note must not re-render
+  const t = e.target.closest("[data-set],[data-chip],[data-go],[data-mode],[data-version],[data-final],.cell");
+  if (!t) return;
+  const s = sec(), r = rec(s), list = cells(s);
+  if (t.dataset.set) { ui.focus = list.findIndex(c => ukey(c) === t.dataset.set); setLabel(t.dataset.set, t.dataset.label, false); }
+  else if (t.dataset.final) { (r.units[t.dataset.final] ||= {}).final = t.dataset.label; persist(); render(); }
+  else if (t.dataset.chip) { const u = r.units[t.dataset.chip] ||= {}; u.chips = u.chips || [];
+    const i = u.chips.indexOf(t.dataset.name); i < 0 ? u.chips.push(t.dataset.name) : u.chips.splice(i, 1); persist(); render(); }
+  else if (t.dataset.go) { tick(); ui.section = +t.dataset.go; ui.focus = 0; ui.mode = "C"; ui.version = "A"; persist(); render(); }
+  else if (t.dataset.mode) { ui.mode = t.dataset.mode; const i = list.findIndex(c => c.mode === ui.mode && c.v === ui.version); if (i >= 0) ui.focus = i; render(); }
+  else if (t.dataset.version) { ui.version = t.dataset.version; render(); }
+  else if (t.classList.contains("cell")) { ui.focus = +t.dataset.idx; render(); }
+});
+document.addEventListener("input", e => {
+  const k = e.target.dataset.note; if (!k) return; (rec(sec()).units[k] ||= {}).note = e.target.value; persist();
+});
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "INPUT") return;
+  const list = cells(sec());
+  if ("1234".includes(e.key) && e.key.length === 1) { setLabel(ukey(list[ui.focus]), LABELS[+e.key - 1], true); e.preventDefault(); }
+  else if (e.key === "ArrowDown" || e.key === "j") { setFocus(ui.focus + 1); e.preventDefault(); }
+  else if (e.key === "ArrowUp" || e.key === "k") { setFocus(ui.focus - 1); e.preventDefault(); }
+  else if (e.key === "h") { ui.highlight = !ui.highlight; render(); }
+  else if ("abc".includes(e.key) && e.key.length === 1 && sec().versions[e.key.toUpperCase()]) { ui.version = e.key.toUpperCase(); render(); }
+});
+document.getElementById("prev").onclick = () => { tick(); ui.section = Math.max(0, ui.section - 1); ui.focus = 0; ui.mode = "C"; ui.version = "A"; persist(); render(); };
+document.getElementById("next").onclick = () => { tick(); ui.section = Math.min(PACK.sections.length - 1, ui.section + 1); ui.focus = 0; ui.mode = "C"; ui.version = "A"; persist(); render(); };
+document.getElementById("commit").onclick = () => {
+  const s = sec(), r = rec(s);
+  if (!confirm("Commit this section? Your labels become your blind labels and can no longer change; Claude's labels appear.")) return;
+  tick(); r.committed_at = new Date().toISOString();
+  for (const c of cells(s)) { const u = r.units[ukey(c)]; u.final = u.blind; }
+  ui.focus = 0; ui.mode = "C"; ui.version = "A"; persist(); render();
+};
+document.getElementById("save").onclick = () => {
+  tick(); persist();
+  const blob = new Blob([JSON.stringify(store, null, 1)], {type: "application/json"});
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "labels.json"; a.click();
+};
+document.getElementById("load").onchange = async e => {
+  const file = e.target.files[0]; if (!file) return;
+  const value = JSON.parse(await file.text());
+  if (value.pack_id !== PACK.pack_id && !confirm("This file is for a different pack. Load anyway?")) return;
+  store = value; persist(); render();
+};
+setInterval(() => { tick(); persist(); }, 30000);
+render();
+</script>
+</body></html>
