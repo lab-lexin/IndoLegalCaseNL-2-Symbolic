@@ -11,15 +11,14 @@ from spo_legal.evaluation.aggregation import save_evaluation_reports
 from spo_legal.models.contracts import CompletionFailure
 from spo_legal.reconstruction.procedure import reconstruct
 from spo_legal.reconstruction.prompts import VERBALIZER_PROMPT_VERSION
-from spo_legal.representation.schema import read_json, semantic_core
+from spo_legal.checks.final_sr.structure import semantic_core
+from spo_legal.representation.schema import read_json
 from spo_legal.storage import atomic_write, preflight_storage, storage_path
 from spo_legal.execution.results import BatchResult
 from spo_legal.models.calls import RecordedCalls
-from spo_legal.execution.runners.evaluation import (
-    evaluation_row,
-    judge_pair,
-)
-from spo_legal.evaluation.inputs import source_elements
+from spo_legal.evaluation.procedure import judge_pair
+from spo_legal.execution.reports.cases import evaluation_row
+from spo_legal.evaluation.units import source_elements
 from spo_legal.artifacts.layout import stage_directory
 from spo_legal.artifacts.recorder import RunRecorder, write_json
 from spo_legal.execution.reports.usage import combine_usage, summarize_usage

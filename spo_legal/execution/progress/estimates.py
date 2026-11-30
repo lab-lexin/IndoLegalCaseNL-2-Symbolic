@@ -45,9 +45,7 @@ def timing_key(summary: dict, evaluation: object = None) -> str:
         "prompt_style",
         "output_mode",
         "translation_prompt_versions",
-        "reference_correction_prompt",
         "verbalizer_prompt",
-        "reference_corrections",
         "concurrency",
         "request_timeout_seconds",
     )

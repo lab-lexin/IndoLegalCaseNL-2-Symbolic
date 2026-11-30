@@ -25,7 +25,7 @@ from spo_legal.config_values import (
     require_fields,
     project_path,
 )
-from spo_legal.execution.runners.evaluation import evaluation_row
+from spo_legal.execution.reports.cases import evaluation_row
 from spo_legal.evaluation.configuration import resolve_judge
 from spo_legal.artifacts.recorder import write_json
 from spo_legal.execution.reports.usage import combine_usage
@@ -137,7 +137,7 @@ def execute_reconstruction_experiment(
     started = monotonic()
     settings = {"mode": "verbalize", "provider": provider, "verbalizer_model": name,
                 "temperature": temperature, "max_output_tokens": allowance,
-                "generation_controls": controls, "concurrency": 1, "enable_correction": False}
+                "generation_controls": controls, "concurrency": 1}
     write_json(output / "experiment.json", {
         "operation": "reconstruct", "project_root": str(root),
         "configuration": fingerprint(config_path), "manifest": fingerprint(manifest_path),
@@ -182,7 +182,7 @@ def execute_reconstruction_experiment(
                 representation_file=paths["representation_file"], packet_file=paths.get("packet_file"),
                 output_dir=output / "cases" / summary["case_directories"][key],
                 verbalizer_model=name, temperature=temperature, max_output_tokens=allowance,
-                request_timeout=timeout, generation_controls=controls, enable_correction=False,
+                request_timeout=timeout, generation_controls=controls,
                 judge_configuration=judge,
                 origin_translation_dir=paths.get("translation_directory"),
             )

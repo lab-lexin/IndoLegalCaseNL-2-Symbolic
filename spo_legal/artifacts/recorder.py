@@ -7,7 +7,11 @@ from pathlib import Path
 from typing import Any
 
 from spo_legal.errors import InputError
-from spo_legal.representation.schema import parse_json, read_json, validate
+from spo_legal.checks.final_sr.repairs import repair_final_sr
+from spo_legal.checks.final_sr.verdict import final_sr_report
+from spo_legal.checks.outcome import stage_status
+from spo_legal.checks.policy import validation_scope
+from spo_legal.representation.schema import parse_json, read_json
 from spo_legal.storage import atomic_json, atomic_write, storage_path
 from spo_legal.artifacts.layout import stage_file
 
@@ -125,6 +129,7 @@ class RunRecorder:
             "inspection.json",
             "candidate.json",
             "compiled.json",
+            "compiled_inspection.json",
             "identity_audit.json",
         }:
             raise InputError("unknown_translation_artifact")
@@ -136,8 +141,7 @@ class RunRecorder:
         )
         if filename == "validation.json":
             self.metadata["stage"] = stage + "_validation"
-            status = ("blocked" if value.get("blocked") else "passed_structure" if value["valid"]
-                      else "continued_with_errors" if value.get("can_continue") else "failed")
+            status = stage_status(value)
             if assembly:
                 self.metadata["translation_assembly"] = {
                     "status": status, "model_call": False,
@@ -152,12 +156,17 @@ class RunRecorder:
         *,
         stage: str = "translator",
         expected_version: str | None = None,
+        selected: dict[str, Any] | None = None,
+        repair_mode: str | None = None,
     ) -> tuple[Any, dict[str, Any]]:
-        """Retain each attempt separately; the caller decides eligibility and acceptance."""
-        is_correction = stage.startswith("reference_correction")
-        self.metadata["stage"] = (
-            stage + "_validation" if is_correction else "validation"
-        )
+        """Retain each attempt separately; the caller decides eligibility and acceptance.
+
+        ``selected`` (translations only) adds the fixed-section check to the verdict.
+        ``repair_mode`` (a translation's validation mode) first applies the final-SR
+        repairs (``checks/final_sr/repairs.py``); the saved SR is the repaired one
+        and ``validation.json`` lists the repairs. The raw response stays as returned.
+        """
+        self.metadata["stage"] = "validation"
         try:
             value = parse_json(raw)
         except InputError as exc:
@@ -170,26 +179,25 @@ class RunRecorder:
                     "meaning_assessed": False,
                 },
             )
-            self.metadata["validation"][
-                "corrected_valid" if is_correction else "initial_valid"
-            ] = False
-            self.metadata["translation_outcome"] = (
-                "invalid_after_reference_correction"
-                if is_correction
-                else "invalid_initial_representation"
-            )
+            self.metadata["validation"]["initial_valid"] = False
             raise InputError("invalid_representation_json") from None
-        report = validate(value, expected_version=expected_version)
+        repairs = None
+        if repair_mode is not None:
+            with validation_scope(repair_mode) as findings:
+                value = repair_final_sr(value, selected)
+            repairs = findings.repairs
+        report = final_sr_report(value, expected_version=expected_version, selected=selected)
+        if repairs is not None:
+            report = {**report, "repairs": repairs}
         if stage in self.metadata.get("translation_stage_statuses", {}):
             self.metadata["translation_stage_statuses"][stage] = (
-                "passed_structure" if report["valid"] else "failed"
+                ("passed_with_findings" if repairs else "passed") if report["valid"]
+                else "graph_invalid"
             )
         self.metadata["schema_version"] = report["schema_version"]
         # Invalid numeric outputs are retained as parsed, never silently repaired.
         write_json(self.artifact(stage, "representation.json"), value, allow_nan=True)
         write_json(self.artifact(stage, "validation.json"), report)
-        self.metadata["validation"][
-            "corrected_valid" if is_correction else "initial_valid"
-        ] = report["valid"]
+        self.metadata["validation"]["initial_valid"] = report["valid"]
         self.save()
         return value, report

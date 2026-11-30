@@ -1,10 +1,9 @@
-"""Standalone evaluation execution and shared evaluation reporting helpers."""
+"""Run and record a standalone evaluation experiment."""
 
 from __future__ import annotations
 
 import hashlib
 import json
-import math
 import re
 from datetime import datetime, timezone
 from pathlib import Path
@@ -13,17 +12,14 @@ from uuid import uuid4
 
 from spo_legal.errors import InputError
 from spo_legal.evaluation.aggregation import save_evaluation_reports
-from spo_legal.evaluation.procedure import EVALUATION_STAGE, evaluate_reconstruction
+from spo_legal.evaluation.procedure import judge_pair
 from spo_legal.models.contracts import CompletionFailure
-from spo_legal.packets import translator_input
-from spo_legal.evaluation.configuration import JudgeConfiguration, resolve_judge
+from spo_legal.inputs.packets import translator_input
+from spo_legal.evaluation.configuration import resolve_judge
 from spo_legal.artifacts.layout import ARTIFACT_LAYOUT_VERSION
 from spo_legal.artifacts.recorder import RunRecorder, write_json
+from spo_legal.execution.reports.cases import evaluation_row
 from spo_legal.execution.reports.usage import summarize_usage
-
-
-def text_hash(text: str) -> str:
-    return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
 
 def original_source_text(packet: dict) -> str:
@@ -32,69 +28,20 @@ def original_source_text(packet: dict) -> str:
     return "\n\n".join(item["text"] for item in passages)
 
 
-def judge_pair(source: list[dict], candidate_text: str | None = None, *,
-               judge: JudgeConfiguration, recorder: RunRecorder) -> dict:
-    """Judge explicit element pairs, or align a newly saved reconstruction sidecar."""
-    from spo_legal.evaluation.inputs import align_reconstruction, validate_pairs
+def _attach_origin_headings(pairs: list[dict], item: dict, root: Path) -> dict | None:
+    """Saved pairs predating heading IDs take them from the origin run's packet, if any."""
+    from spo_legal.config_values import project_path
+    from spo_legal.evaluation.units import attach_headings
     from spo_legal.representation.schema import read_json
 
-    if candidate_text is not None:
-        reconstruction = read_json(recorder.directory / "05_final/reconstruction.json")
-        rendered = "\n\n".join("\n".join(unit["text"] for unit in block["sentences"])
-                               for block in reconstruction["blocks"])
-        if rendered != candidate_text:
-            raise InputError("evaluation_candidate_sidecar_mismatch")
-        pairs = align_reconstruction(source, reconstruction)
-    else:
-        pairs = validate_pairs(source)
-    started = monotonic()
-    recorder.metadata["evaluation_protocol"] = judge.record
-    recorder.metadata["evaluation_inputs"] = {
-        "source_sha256": text_hash(json.dumps(
-            [{"element_id": pair["element_id"], "source_passages": pair["source_passages"]} for pair in pairs],
-            ensure_ascii=False, sort_keys=True,
-        )),
-        "candidate_sha256": text_hash(json.dumps(
-            [{"element_id": pair["element_id"], "candidate_sentences": pair["candidate_sentences"]} for pair in pairs],
-            ensure_ascii=False, sort_keys=True,
-        )),
-    }
-    try:
-        return evaluate_reconstruction(
-            pairs=pairs, recorder=recorder, judge=judge,
-        )
-    except (Exception, KeyboardInterrupt):
-        recorder.metadata["evaluation"] = {
-            **recorder.metadata.get("evaluation", {}),
-            "status": "failed", "method": "reconstruction",
-            "elapsed_seconds": round(monotonic() - started, 3),
-        }
-        recorder.save()
-        raise
-
-
-def evaluation_row(identifier: str, run: dict, *, run_path: str) -> dict:
-    """Keep missing dependencies and technical failures outside semantic verdict counts."""
-    value = run.get("evaluation", {"status": "skipped", "reason": "candidate_unavailable"})
-    usage = summarize_usage({name: value for name, value in run.get("stages", {}).items()
-                             if name.startswith(EVALUATION_STAGE)})
-    stages = [metadata.get("completion_metadata", metadata)
-              for name, metadata in run.get("stages", {}).items() if name.startswith(EVALUATION_STAGE)]
-    costs = [
-        item["usage"].get("cost") if isinstance(item.get("usage"), dict) else None
-        for item in stages
-    ]
-    known_costs = [
-        cost for cost in costs
-        if type(cost) in (int, float) and math.isfinite(cost) and cost >= 0
-    ]
-    return {"evaluation_id": identifier, **value, "run_path": run_path,
-            "protocol_sha256": run.get("evaluation_protocol", {}).get("protocol_sha256"),
-            **run.get("evaluation_inputs", {}), "usage": usage,
-            "reported_cost_usd": sum(known_costs) if known_costs else None,
-            "cost_reporting_complete": bool(stages) and len(known_costs) == len(stages)
-            and usage["request_attempts"] == len(stages),
-            "failure_category": run.get("failure", {}).get("category")}
+    if "origin_run" not in item or all("heading_passage_ids" in pair for pair in pairs):
+        return None
+    packet_path = project_path(item["origin_run"], root) / "01_inputs" / "packet.json"
+    if not packet_path.is_file():
+        return None
+    added = attach_headings(pairs, read_json(packet_path))
+    return {"path": str(packet_path), "sha256": hashlib.sha256(packet_path.read_bytes()).hexdigest(),
+            "heading_passage_ids": added}
 
 
 def execute_evaluation_experiment(
@@ -203,7 +150,7 @@ def execute_evaluation_experiment(
             progress({"event": "evaluation_started", "evaluation_id": item["evaluation_id"]})
         interrupted = False
         try:
-            from spo_legal.evaluation.inputs import validate_pairs
+            from spo_legal.checks.evaluation.pairs import validate_pairs
 
             pair_raw = pair_path.read_bytes()
             recorder.artifact("input", "element_pairs.json").write_bytes(pair_raw)
@@ -214,6 +161,9 @@ def execute_evaluation_experiment(
             metadata["input_files"] = {
                 "element_pairs": {"path": str(pair_path), "sha256": hashlib.sha256(pair_raw).hexdigest()},
             }
+            heading_source = _attach_origin_headings(pairs, item, root)
+            if heading_source is not None:
+                metadata["input_files"]["heading_packet"] = heading_source
             judge_pair(pairs, judge=judge, recorder=recorder)
             metadata["status"] = "completed"
         except (

@@ -12,7 +12,8 @@ from spo_legal.config_values import boolean, require_fields, unique_fields
 from spo_legal.errors import InputError
 from spo_legal.execution.resume import source_hashes
 from spo_legal.models.generation import read_generation_controls
-from spo_legal.packets import check_manifest, read_manifest
+from spo_legal.checks.inputs.packet import check_manifest
+from spo_legal.inputs.packets import read_manifest
 from spo_legal.serving.config import load_profile
 from spo_legal.storage import storage_path
 
@@ -212,6 +213,11 @@ def preview(plan: dict) -> dict:
             {
                 "id": group["id"],
                 "model": group["profile"]["model"]["repository"],
+                **(
+                    {"local_export": group["profile"]["model"]["local_export"]}
+                    if "local_export" in group["profile"]["model"]
+                    else {}
+                ),
                 "context": group["profile"]["server"]["max_model_len"],
                 "serving_sequences": group["profile"]["server"]["max_num_seqs"],
                 "experiments": [

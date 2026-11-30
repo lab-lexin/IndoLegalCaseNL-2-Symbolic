@@ -16,8 +16,9 @@ from spo_legal.storage import atomic_json, storage_path
 from spo_legal.execution.results import BatchResult
 from spo_legal.execution.configuration import PROJECT_ROOT, resolve_experiment
 from spo_legal.execution.experiment import execute_experiment
+from spo_legal.translation.registry import TRANSLATION_WORKFLOWS
 
-SYSTEMS = ("direct", "direct_compiled", "staged")
+SYSTEMS = TRANSLATION_WORKFLOWS
 
 
 def execute_comparison(

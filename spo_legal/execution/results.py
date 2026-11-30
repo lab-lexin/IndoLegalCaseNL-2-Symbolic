@@ -16,7 +16,7 @@ class RunResult:
     exit_code: int
     failure_category: str | None = None
     failure_hint: str | None = None
-    translation_outcome: str | None = None
+    outcome: str | None = None  # translation_report.outcome (checks/outcome.py)
     usage: dict[str, Any] | None = None
 
 

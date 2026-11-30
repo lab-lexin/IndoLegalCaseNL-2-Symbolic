@@ -12,6 +12,7 @@ from threading import Event, Lock, Thread
 from spo_legal.errors import InputError
 from spo_legal.execution.progress.estimates import Estimate, read_record
 from spo_legal.execution.progress.snapshot import TERMINAL, ExperimentSnapshot
+from spo_legal.checks.outcome import TRANSLATION_OUTCOMES
 
 
 def duration(seconds: float) -> str:
@@ -56,10 +57,6 @@ def progress_lines(snapshot: dict) -> list[str]:
         lines.append(
             "Dispatch stopped; waiting for active cases to finish. No completion ETA."
         )
-    elif snapshot["conditional"]:
-        lines.append(
-            "Batch ETA: unavailable while optional correction calls are enabled."
-        )
     else:
         estimate = snapshot["estimate"]
         lines.append("Batch ETA: " + eta_text(estimate, forecast_age))
@@ -79,9 +76,19 @@ def progress_lines(snapshot: dict) -> list[str]:
             f"Source: {snapshot['input_characters']:,} chars total | "
             f"{snapshot['remaining_case_characters']:,} chars in unfinished cases"
         )
+    counts = snapshot.get("translation_outcome_counts")
+    if counts is not None:
+        lines.extend([
+            "",
+            f"Translation | {counts['succeeded']} succeeded clean "
+            f"| {counts['succeeded_with_findings']} succeeded with repairs/diagnostics",
+            f"  {counts['failed_no_sr']} no SR | {counts['failed_final_sr']} final SR invalid",
+        ])
     for case in snapshot["cases"]:
+        lines.append("")
         lines.append(
-            f"{clean(case.get('label') or case['packet_id'])} | {clean(case['stage'])} "
+            f"{clean(case.get('display_label') or case.get('label') or case['packet_id'])} "
+            f"| {clean(case['stage'])} "
             f"| {case['completed_stages']}/{case['total_stages']} calls complete "
             f"| case elapsed {duration(case['elapsed'])}"
         )
@@ -101,14 +108,20 @@ def progress_lines(snapshot: dict) -> list[str]:
         lines.append(activity)
         lines.append(
             f"  stage elapsed {duration(case['stage_elapsed'])} | Case ETA: "
-            + ("unavailable (optional corrections enabled)" if snapshot["conditional"]
-               else eta_text(case["estimate"], forecast_age))
+            + eta_text(case["estimate"], forecast_age)
         )
     for row in snapshot.get("recent_finished", []):
+        lines.append("")
         lines.append(
             f"Saved outcome: {clean(row.get('display_label') or row.get('case_label') or row.get('packet_id'))} "
             f"| {clean(row.get('status'))}"
         )
+        report = row.get("translation_report") or {}
+        outcome = report.get("outcome")
+        if outcome in TRANSLATION_OUTCOMES:
+            lines.append("  " + TRANSLATION_OUTCOMES[outcome])
+        if row.get("failure_category"):
+            lines.append(f"  Case failure: {clean(row['failure_category'])}")
     return lines
 
 

@@ -83,9 +83,11 @@ def setup_contract(root: Path, record: dict, manifest: dict, policy: dict) -> di
     identity = policy.get("model_identity", {})
     for key in ("server_id", "server_run"):
         identity.pop(key, None)
-    if record["model"]["provider"] == "chat_endpoint" and not (
-        identity.get("revision") and identity.get("profile_sha256")
-    ):
+    # Our own vLLM servers must name a pinned checkpoint and serving profile. A hosted
+    # gateway (backend chat_completions) cannot be pinned: its model name, every
+    # request setting and the code are compared instead.
+    if (record["model"]["provider"] == "chat_endpoint" and policy.get("backend") == "vllm"
+            and not (identity.get("revision") and identity.get("profile_sha256"))):
         raise InputError("continuable_requires_pinned_endpoint_identity")
     config = read_json(Path(record["configuration"]["path"]))
     config = copy.deepcopy(config)

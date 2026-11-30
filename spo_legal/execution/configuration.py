@@ -36,8 +36,12 @@ from spo_legal.models.adapters.openrouter.settings import (
 )
 from spo_legal.models.runtime import MODEL_PROVIDERS, create_model_runtime
 from spo_legal.prompts.common import PROMPT_STYLES
-from spo_legal.translation.contracts import correction_limit, validate_validation_mode
-from spo_legal.translation.registry import TRANSLATION_SYSTEMS, get_translation_system
+from spo_legal.translation.settings import (
+    require_correction_off,
+    stops_batch_on_failure,
+    validate_validation_mode,
+)
+from spo_legal.translation.registry import TRANSLATION_WORKFLOWS, get_translation_workflow
 from spo_legal.execution.scheduling import CONCURRENT_PROVIDERS, validate_concurrency
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
@@ -101,17 +105,14 @@ def resolve_experiment(
         required={"system"},
         optional={"prompt_style", "output_mode", "correction", "reference_corrections", "validation_mode"},
     )
-    system_name = choose(translation["system"], TRANSLATION_SYSTEMS)
-    system = get_translation_system(system_name)
+    system_name = choose(translation["system"], TRANSLATION_WORKFLOWS)
+    system = get_translation_workflow(system_name)
     prompt_style = choose(translation.get("prompt_style", "few-shot"), PROMPT_STYLES)
     output_mode = choose(translation.get("output_mode", "schema"), ("schema", "json"))
-    correction = boolean(translation.get("correction", False))
-    requested_repairs = translation.get("reference_corrections")
-    repairs = correction_limit(system_name, requested_repairs, correction)
-    validation_mode = translation.get("validation_mode", "strict")
-    validate_validation_mode(validation_mode, system_name, repairs)
-    if not correction and requested_repairs not in (None, 0):
-        raise InputError("incompatible_correction_settings")
+    # Older configs still say "correction": false; anything else is refused.
+    require_correction_off(translation.get("correction"), translation.get("reference_corrections"))
+    validation_mode = translation.get("validation_mode", "observe")
+    validate_validation_mode(validation_mode, system_name)
     execution = require_fields(
         config.get("execution", {}),
         required=set(),
@@ -120,11 +121,11 @@ def resolve_experiment(
     concurrency = execution.get("concurrency", 1)
     validate_concurrency(concurrency)
     stop_on_failure = boolean(
-        execution.get("stop_on_failure", system_name == "staged")
+        execution.get("stop_on_failure", stops_batch_on_failure(system_name))
     )
     continuable = boolean(execution.get("continuable", False))
-    if continuable and (reconstruction or repairs):
-        raise InputError("continuable_requires_translation_only_correction_off")
+    if continuable and reconstruction:
+        raise InputError("continuable_requires_translation_only")
     model = require_fields(
         config["model"],
         required={"provider"},
@@ -223,8 +224,6 @@ def resolve_experiment(
         "max_output_tokens": allowance,
         "prompt_style": prompt_style,
         "output_mode": output_mode,
-        "reference_corrections": repairs,
-        "enable_correction": repairs > 0,
         "stop_on_failure": stop_on_failure,
         "generation_controls": controls,
         "stage_generation_controls": stage_controls,

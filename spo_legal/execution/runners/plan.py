@@ -148,7 +148,66 @@ def _retire_old_servers(output: Path) -> None:
                 raise EngineError("resume_previous_plan_server_shutdown_unconfirmed")
 
 
-def execute_plan(plan: dict, root: Path, *, progress_mode: str = "auto") -> int:
+def _workflow_handoff(plan: dict, previous: dict, root: Path, cases: list[str]) -> dict:
+    """Leave an interrupted workflow intact and start later workflows on new code."""
+    if previous.get("status") != "interrupted" or previous.get("workflow_handoff"):
+        raise InputError("handoff_requires_interrupted_plan_without_handoff")
+    items = [item for group in plan["models"] for item in group["experiments"]]
+    first_pending = next((index for index, item in enumerate(items) if not _finished(item)), None)
+    if first_pending is None or first_pending + 1 == len(items):
+        raise InputError("handoff_requires_later_workflows")
+    item = items[first_pending]
+    if any(later["output"].exists() for later in items[first_pending + 1:]):
+        raise InputError("handoff_requires_unstarted_later_workflows")
+    summary = read_json(item["output"] / "summary.json")
+    if (
+        summary.get("status") != "interrupted"
+        or summary.get("active_packet_ids")
+        or summary.get("not_run_packet_ids")
+    ):
+        raise InputError("handoff_requires_stopped_workflow_with_no_unstarted_cases")
+    names = list(summary["case_directories"].values())
+    if len(set(names)) != item["cases"]:
+        raise InputError("handoff_case_inventory_mismatch")
+    unfinished = []
+    for name in names:
+        rows = attempts(item["output"] / "cases" / name)
+        if not rows:
+            raise InputError("handoff_case_has_no_attempt")
+        if not terminal(rows[-1][1]):
+            unfinished.append(name)
+    if not unfinished or sorted(cases) != sorted(unfinished):
+        raise InputError("handoff_must_name_all_unfinished_cases")
+    old = previous["input_sha256"]
+    new = plan["dependencies"]
+    changes = {}
+    for path in sorted(old.keys() | new.keys()):
+        if old.get(path) == new.get(path):
+            continue
+        relative = Path(path).relative_to(root)
+        if relative.parts[0] not in ("scripts", "spo_legal") or relative.suffix != ".py":
+            raise InputError("handoff_requires_unchanged_configs_data_and_prompt_assets")
+        changes[relative.as_posix()] = {
+            "previous_sha256": old.get(path), "current_sha256": new.get(path),
+        }
+    return {
+        "recorded_at": utc_now(),
+        "output": str(item["output"]),
+        "unresumed_cases": sorted(unfinished),
+        "terminal_cases": len(names) - len(unfinished),
+        "next_output": str(items[first_pending + 1]["output"]),
+        "reason": "operator_requested_workflow_handoff",
+        "runtime_changes": changes,
+    }
+
+
+def execute_plan(
+    plan: dict,
+    root: Path,
+    *,
+    progress_mode: str = "auto",
+    leave_unfinished: list[str] | None = None,
+) -> int:
     linux_required()
     root = storage_path(root)
     versions = installed_versions()
@@ -163,17 +222,31 @@ def execute_plan(plan: dict, root: Path, *, progress_mode: str = "auto") -> int:
         output = plan["output"]
         resuming = output.exists()
         previous = {}
+        handoff = None
         if resuming:
             if not plan["continuable"] or not (output / "summary.json").is_file():
                 raise InputError("plan_resume_record_missing")
             previous = read_json(output / "summary.json")
-            if previous.get("input_sha256") != plan["dependencies"]:
+            if leave_unfinished:
+                handoff = _workflow_handoff(plan, previous, root, leave_unfinished)
+            elif previous.get("input_sha256") != plan["dependencies"]:
                 raise InputError("plan_resume_setup_changed_use_new_run_id")
+            else:
+                handoff = previous.get("workflow_handoff")
             _retire_old_servers(output)
+        elif leave_unfinished:
+            raise InputError("handoff_requires_existing_plan")
+
+        def left_unfinished(item: dict) -> bool:
+            return handoff is not None and handoff["output"] == str(item["output"])
+
+        def finished(item: dict) -> bool:
+            return left_unfinished(item) or _finished(item)
+
         pending_groups = [
             g
             for g in plan["models"]
-            if not all(_finished(item) for item in g["experiments"])
+            if not all(finished(item) for item in g["experiments"])
         ]
         if not pending_groups and resuming:
             failed = any(
@@ -217,6 +290,8 @@ def execute_plan(plan: dict, root: Path, *, progress_mode: str = "auto") -> int:
             "continuable": plan["continuable"],
             "resume_count": previous.get("resume_count", 0) + int(resuming),
         }
+        if handoff is not None:
+            summary["workflow_handoff"] = handoff
         started = time.monotonic()
         prior_elapsed = previous.get("elapsed_seconds", 0) or 0
 
@@ -235,8 +310,10 @@ def execute_plan(plan: dict, root: Path, *, progress_mode: str = "auto") -> int:
                 flush=True,
             )
 
+        if leave_unfinished:
+            record("workflow_handoff", **handoff)
         write_json(output / "plan.json", preview(plan))
-        any_failed = any(
+        any_failed = handoff is not None or any(
             read_json(i["output"] / "summary.json").get("status") == "failed"
             for g in plan["models"]
             for i in g["experiments"]
@@ -259,7 +336,8 @@ def execute_plan(plan: dict, root: Path, *, progress_mode: str = "auto") -> int:
                 profile_file = directory / "serving.json"
                 write_json(profile_file, group["profile"])
                 for item in group["experiments"]:
-                    write_json(item["path"], item["config"])
+                    if not left_unfinished(item):
+                        write_json(item["path"], item["config"])
                 model_record = {
                     "id": group["id"],
                     "status": "loading",
@@ -304,12 +382,14 @@ def execute_plan(plan: dict, root: Path, *, progress_mode: str = "auto") -> int:
                         # Check the entire group against the actual ready connection
                         # before submitting the first experiment's requests.
                         for item in group["experiments"]:
+                            if left_unfinished(item):
+                                continue
                             resolved = resolve_experiment(
                                 item["path"], project_root=root
                             )
                             if resolved.output_dir.exists() and not plan["continuable"]:
                                 raise InputError("plan_experiment_output_exists")
-                        pending = [i for i in group["experiments"] if not _finished(i)]
+                        pending = [i for i in group["experiments"] if not finished(i)]
                         pending.sort(key=lambda i: not i["output"].exists())
                         for item in pending:
                             assert_unchanged(plan)
@@ -432,16 +512,32 @@ def main(argv: list[str] | None = None) -> int:
         help="Check inputs and show order; no services or outputs.",
     )
     parser.add_argument("--progress", choices=("auto", "plain", "json"), default="auto")
+    parser.add_argument(
+        "--leave-unfinished",
+        action="append",
+        metavar="CASE",
+        help="Explicit workflow handoff. Repeat for every unfinished case in the interrupted workflow.",
+    )
     args = parser.parse_args(argv)
     previous = None
     try:
         root = storage_path(args.project_root)
         plan = prepare_plan(inside(root, str(args.config)), args.run_id, root)
         if args.plan_only:
-            print(json.dumps(preview(plan), indent=2, ensure_ascii=False))
+            report = preview(plan)
+            if args.leave_unfinished:
+                summary = plan["output"] / "summary.json"
+                if not summary.is_file() or not plan["continuable"]:
+                    raise InputError("handoff_requires_existing_continuable_plan")
+                report["workflow_handoff"] = _workflow_handoff(
+                    plan, read_json(summary), root, args.leave_unfinished,
+                )
+            print(json.dumps(report, indent=2, ensure_ascii=False))
             return 0
         previous = signal.signal(signal.SIGTERM, _interrupt)
-        return execute_plan(plan, root, progress_mode=args.progress)
+        return execute_plan(
+            plan, root, progress_mode=args.progress, leave_unfinished=args.leave_unfinished,
+        )
     except KeyboardInterrupt:
         print(json.dumps({"status": "interrupted"}))
         return 130

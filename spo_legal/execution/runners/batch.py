@@ -13,9 +13,10 @@ from time import monotonic
 from typing import Any
 
 from spo_legal.artifacts.recorder import write_json
-from spo_legal.correction.prompts import REFERENCE_CORRECTION_PROMPT_VERSION
 from spo_legal.errors import InputError
-from spo_legal.execution.reports.cases import case_summary_row
+from spo_legal.execution.reports.cases import case_summary_row, evaluation_row
+from spo_legal.checks.outcome import no_candidate_report
+from spo_legal.execution.reports.translation import translation_outcome_counts
 from spo_legal.execution.reports.usage import combine_usage, summarize_usage
 from spo_legal.execution.results import BatchResult
 from spo_legal.execution.resume import (
@@ -47,13 +48,25 @@ from spo_legal.models.generation import (
     validate_stage_generation_controls,
 )
 from spo_legal.models.runtime import MODEL_PROVIDERS, create_model_runtime
-from spo_legal.packets import check_manifest, read_manifest
+from spo_legal.checks.inputs.packet import check_manifest
+from spo_legal.inputs.packets import read_manifest
 from spo_legal.reconstruction.prompts import VERBALIZER_PROMPT_VERSION
 from spo_legal.representation.schema import read_json
-from spo_legal.translation.contracts import correction_limit, validate_validation_mode
-from spo_legal.translation.registry import TRANSLATION_SYSTEMS, get_translation_system
+from spo_legal.translation.settings import stops_batch_on_failure, validate_validation_mode
+from spo_legal.translation.registry import TRANSLATION_WORKFLOWS, get_translation_workflow
 
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
+
+
+def _save_summary(output: Path, summary: dict) -> None:
+    summary["translation_outcome_counts"] = translation_outcome_counts(summary)
+    write_json(output / "summary.json", summary)
+
+
+def stage_plan_entry(system, packet_path: Path) -> dict:
+    """Record per-packet stage IDs only for workflows whose stages vary (b1)."""
+    plan = system.stage_plan(read_json(packet_path))
+    return {} if plan is None else {"translation_stage_plan": list(plan)}
 
 
 def execute_batch(*, output_dir: Path, continuable: bool = False, **options) -> BatchResult:
@@ -72,7 +85,7 @@ def _execute_batch(
     project_root: Path | None = None,
     provider: str = "gemini",
     translation_system: str = "direct",
-    validation_mode: str = "strict",
+    validation_mode: str = "observe",
     env_file: Path | None = None,
     translator_model: str | None = None,
     verbalizer_model: str | None = None,
@@ -80,8 +93,6 @@ def _execute_batch(
     temperature: float = DEFAULT_TEMPERATURE,
     max_output_tokens: int | str | None = None,
     prompt_style: str = "few-shot",
-    reference_corrections: int | None = None,
-    enable_correction: bool | None = None,
     stop_on_failure: bool | None = None,
     progress: Callable[[dict[str, Any]], None] | None = None,
     connection_file: Path | None = None,
@@ -114,18 +125,15 @@ def _execute_batch(
         raise InputError("concurrent_cases_require_supported_judge_provider")
     if concurrency > 1 and provider not in CONCURRENT_PROVIDERS:
         raise InputError("concurrent_cases_require_supported_provider")
-    system = get_translation_system(translation_system)
+    system = get_translation_workflow(translation_system)
     if max_output_tokens is None:
         max_output_tokens = getattr(
             system, "default_max_output_tokens", DEFAULT_MAX_OUTPUT_TOKENS
         )
     validate_max_output_tokens(max_output_tokens, allow_remaining_context=provider == "chat_endpoint")
-    repairs = correction_limit(
-        translation_system, reference_corrections, enable_correction
-    )
-    validate_validation_mode(validation_mode, translation_system, repairs)
+    validate_validation_mode(validation_mode, translation_system)
     stop_on_failure = (
-        translation_system == "staged" if stop_on_failure is None else stop_on_failure
+        stops_batch_on_failure(translation_system) if stop_on_failure is None else stop_on_failure
     )
     validate_temperature(temperature)
     generation_controls = validate_generation_controls(generation_controls or {})
@@ -169,8 +177,8 @@ def _execute_batch(
     resuming = output.exists()
     contract = None
     if continuable:
-        if experiment_record is None or not translation_only or repairs:
-            raise InputError("continuable_requires_configured_translation_only_correction_off")
+        if experiment_record is None or not translation_only:
+            raise InputError("continuable_requires_configured_translation_only")
         if not provenance["valid"]:
             raise InputError("resume_packet_selection_invalid")
         contract = setup_contract(project_root, experiment_record, manifest,
@@ -201,6 +209,7 @@ def _execute_batch(
                     {
                         **entry,
                         "case_directory": case_names[entry["packet_id"]],
+                        **stage_plan_entry(system, project_root / entry["packet_path"]),
                         "packet_sha256": hashlib.sha256(
                             (project_root / entry["packet_path"]).read_bytes()
                         ).hexdigest(),
@@ -255,15 +264,12 @@ def _execute_batch(
             "max_output_tokens": max_output_tokens,
             "translator_prompt": system.prompt_versions.get("translator"),
             "translation_prompt_versions": system.prompt_versions,
-            "reference_correction_prompt": REFERENCE_CORRECTION_PROMPT_VERSION,
             "verbalizer_prompt": None
             if translation_only
             else VERBALIZER_PROMPT_VERSION,
             "prompt_style": prompt_style,
             "output_mode": output_mode,
             "connection": runtime.request_policy if runtime is not None else None,
-            "reference_corrections": repairs,
-            "enable_correction": repairs > 0,
             "stop_on_failure": stop_on_failure,
             "concurrency": concurrency,
         },
@@ -283,7 +289,8 @@ def _execute_batch(
         for entry, directory, run in done:
             result = RunResult(run["status"], directory, 0 if run["status"] == "completed" else 2,
                                run.get("failure", {}).get("category"), None,
-                               run.get("translation_outcome"), run.get("usage"))
+                               (run.get("translation_report") or {}).get("outcome"),
+                               run.get("usage"))
             row = case_summary_row(entry, result, run, directory.relative_to(output).as_posix())
             row["usage"] = attempt_usage(directory.parent)
             row["resume_terminal"] = True
@@ -303,7 +310,7 @@ def _execute_batch(
     summary["elapsed_before_session"] = prior_elapsed
     summary["usage"] = (combine_usage(attempt_usage(case_root / case_names[key]) for key in packet_ids)
                         if continuable else combine_usage(case["usage"] for case in summary["cases"]))
-    write_json(output / "summary.json", summary)
+    _save_summary(output, summary)
 
     order = {identifier: index for index, identifier in enumerate(packet_ids)}
     evaluation_rows = [{"evaluation_id": key, "status": "not_run"} for key in packet_ids]
@@ -317,7 +324,7 @@ def _execute_batch(
             summary["evaluation_cases"] = "evaluation_cases.csv"
 
     save_evaluations()
-    write_json(output / "summary.json", summary)
+    _save_summary(output, summary)
 
     if progress is not None:
         progress({"event": "batch_started", "output_dir": str(output)})
@@ -335,7 +342,6 @@ def _execute_batch(
             temperature=temperature,
             max_output_tokens=max_output_tokens,
             prompt_style=prompt_style,
-            reference_corrections=repairs,
             translation_only=translation_only,
             connection_file=None if runtime is not None else connection_file,
             model_runtime=runtime,
@@ -350,15 +356,13 @@ def _execute_batch(
     def start_entry(entry):
         summary["not_run_packet_ids"].remove(entry["packet_id"])
         summary["active_packet_ids"].append(entry["packet_id"])
-        write_json(output / "summary.json", summary)
+        _save_summary(output, summary)
         if progress is not None:
             progress({"event": "case_started", "packet_id": entry["packet_id"]})
 
     def finish_entry(entry, result):
         run = read_json(result.output_dir / "run.json")
         if judge_configuration is not None:
-            from spo_legal.execution.runners.evaluation import evaluation_row
-
             evaluation_rows[order[entry["packet_id"]]] = evaluation_row(
                 entry["packet_id"], run, run_path=result.output_dir.relative_to(output).as_posix()
             )
@@ -386,14 +390,17 @@ def _execute_batch(
                 "unconfirmed_request_termination" if uncertain else "case_failed"
             )
             summary["status"] = "draining"
-        write_json(output / "summary.json", summary)
+        _save_summary(output, summary)
         if progress is not None:
-            progress({"event": "case_finished", "case": row})
+            progress({
+                "event": "case_finished", "case": row,
+                "translation_outcome_counts": summary["translation_outcome_counts"],
+            })
         return stopped
 
     def interrupt_batch():
         summary.update(status="draining", stop_reason="interrupted")
-        write_json(output / "summary.json", summary)
+        _save_summary(output, summary)
 
     def failed_worker(entry, error):
         if judge_configuration is not None:
@@ -410,6 +417,9 @@ def _execute_batch(
             "packet_id": entry["packet_id"],
             "status": "failed",
             "failure_category": "case_worker_failed",
+            "translation_report": run.get("translation_report") or no_candidate_report(
+                run.get("stage", "case_worker"), "case_worker_failed",
+            ),
             "exception_type": type(error).__name__,
             "run_path": saved[-1].parent.relative_to(output).as_posix()
             if saved
@@ -427,9 +437,12 @@ def _execute_batch(
         summary["usage"] = combine_usage(case["usage"] for case in summary["cases"])
         summary["status"] = "draining"
         summary.setdefault("stop_reason", "case_worker_failed")
-        write_json(output / "summary.json", summary)
+        _save_summary(output, summary)
         if progress is not None:
-            progress({"event": "case_finished", "case": row})
+            progress({
+                "event": "case_finished", "case": row,
+                "translation_outcome_counts": summary["translation_outcome_counts"],
+            })
 
     interrupted = False
     if concurrency > 1:
@@ -456,10 +469,6 @@ def _execute_batch(
                 if saved:
                     interrupted_run = read_json(saved[-1])
                     if judge_configuration is not None:
-                        from spo_legal.execution.runners.evaluation import (
-                            evaluation_row,
-                        )
-
                         evaluation_rows[order[entry["packet_id"]]] = evaluation_row(
                             entry["packet_id"], interrupted_run,
                             run_path=saved[-1].parent.relative_to(output).as_posix(),
@@ -469,6 +478,7 @@ def _execute_batch(
                         "packet_id": entry["packet_id"],
                         "run_path": saved[-1].parent.relative_to(output).as_posix(),
                         "status": interrupted_run["status"],
+                        "translation_report": interrupted_run.get("translation_report"),
                         "usage": attempt_usage(saved[-1].parent.parent),
                     }
                     summary["active_packet_ids"].remove(entry["packet_id"])
@@ -479,7 +489,7 @@ def _execute_batch(
                         ]
                     )
                 summary["finished_at"] = datetime.now(timezone.utc).isoformat()
-                write_json(output / "summary.json", summary)
+                _save_summary(output, summary)
                 raise
             except (OSError, InputError, ValueError, TypeError, RecursionError) as error:
                 failed_worker(entry, error)
@@ -503,7 +513,7 @@ def _execute_batch(
     summary["status"] = (
         "interrupted" if interrupted else "completed" if complete else "failed"
     )
-    write_json(output / "summary.json", summary)
+    _save_summary(output, summary)
     if interrupted:
         raise KeyboardInterrupt
     return BatchResult(
@@ -513,7 +523,7 @@ def _execute_batch(
 
 def _print_progress(event: dict[str, Any]) -> None:
     if event["event"] == "case_started":
-        print("START " + event["packet_id"], flush=True)
+        print("\nSTART " + event["packet_id"], flush=True)
     elif event["event"] == "case_finished":
         print(json.dumps(event["case"], ensure_ascii=False), flush=True)
 
@@ -527,14 +537,14 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--env-file", type=Path)
     parser.add_argument("--provider", choices=MODEL_PROVIDERS, default="gemini")
     parser.add_argument(
-        "--translation-system", choices=TRANSLATION_SYSTEMS, default="direct"
+        "--translation-system", choices=TRANSLATION_WORKFLOWS, default="direct"
     )
     parser.add_argument("--translator-model")
     parser.add_argument("--verbalizer-model")
     parser.add_argument("--connection-config", type=Path)
     parser.add_argument("--generation-config", type=Path)
     parser.add_argument("--output-mode", choices=("schema", "json"), default="schema")
-    parser.add_argument("--validation-mode", choices=("strict", "observe"), default="strict")
+    parser.add_argument("--validation-mode", choices=("strict", "observe"), default="observe")
     parser.add_argument(
         "--request-timeout", type=float, default=DEFAULT_REQUEST_TIMEOUT
     )
@@ -552,16 +562,6 @@ def main(argv: list[str] | None = None) -> int:
     )
     parser.add_argument(
         "--prompt-style", choices=("zero-shot", "few-shot"), default="few-shot"
-    )
-    parser.add_argument(
-        "--reference-corrections", type=int, choices=(0, 1, 2), default=None
-    )
-    parser.add_argument(
-        "--correction",
-        dest="enable_correction",
-        action=argparse.BooleanOptionalAction,
-        default=None,
-        help="Final-SR reference repair; staged defaults to disabled",
     )
     parser.add_argument(
         "--stop-on-failure",
@@ -585,8 +585,6 @@ def main(argv: list[str] | None = None) -> int:
             temperature=args.temperature,
             max_output_tokens=args.max_output_tokens,
             prompt_style=args.prompt_style,
-            reference_corrections=args.reference_corrections,
-            enable_correction=args.enable_correction,
             stop_on_failure=args.stop_on_failure,
             progress=_print_progress,
             connection_file=args.connection_config,

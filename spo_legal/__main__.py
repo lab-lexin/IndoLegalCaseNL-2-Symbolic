@@ -13,10 +13,12 @@ from spo_legal.execution.runners.case import execute
 from spo_legal.models.contracts import DEFAULT_REQUEST_TIMEOUT, DEFAULT_TEMPERATURE
 from spo_legal.models.generation import read_generation_controls
 from spo_legal.models.runtime import MODEL_PROVIDERS
-from spo_legal.packets import check_manifest, check_packet, read_manifest
+from spo_legal.checks.inputs.packet import check_manifest, check_packet
+from spo_legal.inputs.packets import read_manifest
 from spo_legal.prompts.common import PROMPT_STYLES
-from spo_legal.representation.schema import read_json, validate
-from spo_legal.translation.registry import TRANSLATION_SYSTEMS
+from spo_legal.checks.final_sr.structure import validate
+from spo_legal.representation.schema import read_json
+from spo_legal.translation.registry import TRANSLATION_WORKFLOWS
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -55,9 +57,9 @@ def main(argv: list[str] | None = None) -> int:
         command.add_argument("--translator-model")
         command.add_argument(
             "--translation-system",
-            choices=TRANSLATION_SYSTEMS,
+            choices=TRANSLATION_WORKFLOWS,
             default="direct",
-            help="Translation procedure: direct SR, direct_compiled trees, or five-call staged",
+            help="Translation workflow: direct SR, labeled trees, staged, or a registered staged variant",
         )
         command.add_argument(
             "--prompt-style",
@@ -66,28 +68,15 @@ def main(argv: list[str] | None = None) -> int:
             help="Translator demonstrations; default few-shot",
         )
         command.add_argument(
-            "--validation-mode", choices=("strict", "observe"), default="strict",
-            help="Staged inspection: retain usable validation failures and attempt final SR",
+            "--validation-mode", choices=("strict", "observe"), default=None,
+            help="observe (default for translation): repair and record findings, stop only "
+                 "on structural errors; strict: every finding stops (debugging)",
         )
         command.add_argument(
             "--output-mode",
             choices=("schema", "json"),
             default="schema",
             help="Constrained schema output or explicit legacy JSON mode; default schema",
-        )
-        command.add_argument(
-            "--reference-corrections",
-            type=int,
-            choices=(0, 1, 2),
-            default=None,
-            help="Final-SR reference repair budget; defaults: direct 2, direct_compiled/staged 0",
-        )
-        command.add_argument(
-            "--correction",
-            dest="enable_correction",
-            action=argparse.BooleanOptionalAction,
-            default=None,
-            help="Enable/disable final-SR reference repair; staged defaults to disabled",
         )
 
     verbalizer = commands.add_parser(
@@ -178,18 +167,16 @@ def main(argv: list[str] | None = None) -> int:
             output_mode=getattr(args, "output_mode", "schema"),
             temperature=args.temperature,
             max_output_tokens=args.max_output_tokens,
-            reference_corrections=getattr(args, "reference_corrections", 0),
-            enable_correction=getattr(args, "enable_correction", None),
             translation_system=getattr(args, "translation_system", "direct"),
-            validation_mode=getattr(args, "validation_mode", "strict"),
+            validation_mode=getattr(args, "validation_mode", None),
             connection_file=args.connection_config,
             generation_controls=read_generation_controls(args.generation_config),
         )
         summary = {"status": result.status, "output_dir": str(result.output_dir)}
         if result.usage is not None:
             summary["usage"] = result.usage
-        if getattr(result, "translation_outcome", None):
-            summary["translation_outcome"] = result.translation_outcome
+        if result.outcome:
+            summary["outcome"] = result.outcome
         if getattr(result, "failure_category", None):
             summary.update(category=result.failure_category, hint=result.failure_hint)
         print(json.dumps(summary, ensure_ascii=False, indent=2))

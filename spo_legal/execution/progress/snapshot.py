@@ -93,6 +93,11 @@ class ExperimentSnapshot:
     def _case(self, identifier: str, summary: dict, plan: list[str]) -> dict:
         directory = self._directory(identifier, summary)
         run = read_record(directory / "run.json") if directory else {}
+        case_plan = run.get("translation_stage_statuses")
+        if case_plan:
+            plan = [*case_plan, *[name for name in plan if name in {
+                "verbalizer", "evaluation_reconstruction",
+            }]]
         if directory and self.history and self.forecast_due:
             self.history.add_case(directory)
         stages = run.get("stages", {})
@@ -107,7 +112,10 @@ class ExperimentSnapshot:
             completed.append("evaluation_reconstruction")
         current = run.get("stage", "initializing")
         stage = current.removesuffix("_validation")
-        remaining = [name for name in plan if name not in completed]
+        remaining = [
+            name for name in plan
+            if name not in completed and (case_plan or {}).get(name) != "skipped"
+        ]
         # Generic final validation/input states do not identify a model request.
         if stage not in plan:
             stage = remaining[0] if current == "input" and remaining else stage
@@ -163,11 +171,9 @@ class ExperimentSnapshot:
             if attempt_progress.get("status") in {"preparing", "generating"}:
                 attempt_elapsed += max(0, time.time() - attempt_file.stat().st_mtime)
         size = self._size(identifier, directory)
-        repairs = summary.get("settings", {}).get("enable_correction", False)
         estimate = None
         if (
             self.history
-            and not repairs
             and summary.get("status") == "running"
             and run.get("status") == "running"
             and stage in remaining
@@ -235,7 +241,10 @@ class ExperimentSnapshot:
         if self.forecast_due:
             self.forecast_boundary = boundary
         active = [
-            self._case(identifier, summary, plan)
+            {
+                **self._case(identifier, summary, plan),
+                "display_label": summary.get("case_directories", {}).get(identifier),
+            }
             for identifier in summary.get("active_packet_ids", [])
         ]
         pending = summary.get("not_run_packet_ids", [])
@@ -248,12 +257,16 @@ class ExperimentSnapshot:
                      for row in rows) + interrupted
         total = len(summary.get("case_directories", {}))
         estimate = None
-        if summary.get("status") == "running" and not settings.get("enable_correction"):
+        if summary.get("status") == "running":
             active_estimates = [case["estimate"] for case in active]
             if self.forecast_due:
                 for identifier in pending:
+                    case_plan = self.entries.get(identifier, {}).get("translation_stage_plan")
+                    pending_plan = ([*case_plan, *[name for name in plan if name in {
+                        "verbalizer", "evaluation_reconstruction",
+                    }]] if case_plan else plan)
                     self.forecast_cache[identifier] = self.history.remaining(
-                        self._size(identifier, None), plan, 0, seed=identifier,
+                        self._size(identifier, None), pending_plan, 0, seed=identifier,
                     )
             pending_estimates = [self.forecast_cache.get(identifier) for identifier in pending]
             if active_estimates + pending_estimates and all(
@@ -287,8 +300,7 @@ class ExperimentSnapshot:
                        if len(recent) >= 3 and recent[-1] > recent[0] else None)
         # A fallback forecasts terminal outcomes, not successful/faithful SRs.
         if (estimate is None and rate and len(rows) >= 3
-                and summary.get("status") == "running"
-                and not settings.get("enable_correction")):
+                and summary.get("status") == "running"):
             center = len(unfinished) * 3600 / rate
             alternatives = [center]
             if recent_rate:
@@ -325,6 +337,7 @@ class ExperimentSnapshot:
             estimate = self.batch_forecast
         return {
             "status": summary.get("status"),
+            "translation_outcome_counts": summary.get("translation_outcome_counts"),
             "total": total,
             "completed": completed,
             "failed": failed,
@@ -332,7 +345,6 @@ class ExperimentSnapshot:
             "cases": active,
             "elapsed": elapsed,
             "estimate": estimate,
-            "conditional": bool(settings.get("enable_correction")),
             "estimate_at": self.forecast_at,
             "cases_per_hour": rate,
             "recent_cases_per_hour": recent_rate,
