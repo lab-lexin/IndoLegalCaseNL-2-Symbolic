@@ -13,7 +13,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from spo_legal.packets import check_packet
+from spo_legal.checks.inputs.packet import check_packet
 
 from .catalog import DEFAULT_AUDIT, INDEX_COLUMNS, index_row, read_catalog
 from .paths import resolve_project_path

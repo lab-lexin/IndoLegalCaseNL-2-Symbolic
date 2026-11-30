@@ -12,10 +12,11 @@ from pathlib import Path
 from typing import Any
 
 from spo_legal.errors import InputError
-from spo_legal.packets import check_packet, translator_input
+from spo_legal.checks.inputs.packet import check_packet
+from spo_legal.inputs.packets import translator_input
 from spo_legal.storage import atomic_json, atomic_write
-from spo_legal.translation.shared.prepared import select_prepared_input
-from spo_legal.translation.shared.validation import validation_scope
+from spo_legal.inputs.prepared import select_prepared_input
+from spo_legal.checks.policy import validation_scope
 
 from .catalog import read_catalog
 from .export import PROJECT_ROOT, fingerprint, json_object, project_path, relative

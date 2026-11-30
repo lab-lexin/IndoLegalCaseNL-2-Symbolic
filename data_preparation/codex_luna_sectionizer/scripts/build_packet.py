@@ -29,7 +29,7 @@ PHASE_ROOT = EXPERIMENT_ROOT.parent
 PROJECT_ROOT = PHASE_ROOT.parent
 sys.path.insert(0, str(PROJECT_ROOT))
 from data_preparation.xml_source import Source, read_source
-from spo_legal.packets import check_packet
+from spo_legal.checks.inputs.packet import check_packet
 
 
 VERSION = "0.9.3"
