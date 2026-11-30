@@ -50,6 +50,12 @@ separately, with four independent cases running at a time within a selected batc
 Its selection manifests and future per-batch outputs live under
 data/sft/theft_v026/, rather than runs/. Preparing batches makes no model calls.
 
+For direct Qwen3.5-9B LoRA, see [the SFT implementation guide](docs/SFT_IMPLEMENTATION.md).
+The separate `training` package prepares frozen pairs, profiles response-masked tokens,
+trains/saves full-state checkpoints and exports adapters or merged weights. Pilot and
+full configs live in `configs/training/`. GPU training and local fine-tuned serving
+remain unverified; the full config requires reviewed validation targets.
+
 ## Translation methods
 
 All methods target SR v0.2: one shared object dictionary and ordered element
@@ -61,17 +67,12 @@ sections containing statements and AND/OR groups.
 | `direct_compiled` | One call returns labeled property trees | Compile represented edges/groups, declare explicit literals, check retention and SR structure |
 | `staged` | Five calls: entities, references, division, unpacking, pending labels | Check each handoff, compile trees and assemble the SR |
 
-Both direct variants live in `translation/direct/`. They share instructions but
-own separate `examples_sr.json` and `examples_trees.json` banks, each with four
-complete input/output examples. Staged has five independent banks: entities (3),
-references (3), division (4), unpacking (4), pending labels (3). Every bank groups
-examples by an explicit principle with concise English guidance; represented text
-remains Indonesian. Later-stage demonstrations are stored directly, not constructed
-by executing earlier handoffs. See [the example map](docs/PROMPTING.md#current-example-banks).
-
-Current prompts are direct 0.12, direct-compiled 0.2 and staged 0.26. The five-call
-staged procedure and SR schema are unchanged. Stage generation controls remain
-configurable independently.
+Each workflow's prompt and example selection live in `translation/prompt_templates/`.
+Ten shared story files contain the input/output views used by those selections.
+a0 and a1 use all ten stories. a2 combines the relevant five-call selections by
+story. a3 keeps its original examples for the five calls. See the
+[example map](docs/PROMPTING.md#current-example-banks) and
+[RQ2 configs](configs/experiments/rq2/README.md).
 
 `translation.validation_mode` is `strict` by default. In `observe`, usable
 outputs with audit failures may continue to a diagnostic final SR. Errors and
@@ -87,17 +88,19 @@ reconstruction/judging. Observation requires correction off.
 | [execution/runners/](spo_legal/execution/runners/) | Case, batch, reconstruction, evaluation, continuation and comparison workflows |
 | [execution/progress/](spo_legal/execution/progress/) | Display, saved-state snapshots and ETA |
 | [execution/reports/](spo_legal/execution/reports/) | Case summary rows and usage totals |
-| [translation/](spo_legal/translation/) | Direct/staged methods, tree compilation, assembly and handoff checks |
+| [inputs/](spo_legal/inputs/) | Manifest/packet reading and the fixed-section translation input |
+| [checks/](spo_legal/checks/) | Every check, by boundary: inputs, each call's handoff, final SR, correction, reconstruction, judging ([index](docs/CHECKS.md)) |
+| [translation/](spo_legal/translation/) | The six workflows (`workflows/`), one file per model call (`steps/`), the step runner and SR compilation |
 | [models/](spo_legal/models/) | Provider adapters, recorded calls, generation controls, retries and streaming |
 | [artifacts/](spo_legal/artifacts/) | Run recording and deterministic output layout |
-| [representation/](spo_legal/representation/) | Final SR parsing and structural validation |
+| [representation/](spo_legal/representation/) | Final SR parsing, versions and provider schemas |
 | [correction/](spo_legal/correction/) | Optional restricted final-SR reference repair |
 | [reconstruction/](spo_legal/reconstruction/) | Source-free verbalization |
-| [evaluation/](spo_legal/evaluation/) | Judge configuration, prompts, report checking and aggregation |
+| [evaluation/](spo_legal/evaluation/) | Judge configuration, prompts, backends and aggregation |
 | [serving/](spo_legal/serving/) | Independent model download, server lifecycle and connection export |
 
 Start with the [code guide](docs/CODEBASE.md) to follow one run and see concrete
-examples of the checks. Source quote alignment is audited once at division and
+examples of the checks; [CHECKS.md](docs/CHECKS.md) lists every check code. Source quote alignment is audited once at division and
 reused later. Connector wording is a model responsibility: no deterministic
 word-list rule claims to prove its meaning or argument count.
 

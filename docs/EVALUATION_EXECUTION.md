@@ -9,9 +9,28 @@ stay within each matching element. The full judgment outside the selected reason
 SR and external knowledge are not judge inputs.
 
 Verbalizer v0.12 produces element-owned sentence lists in one source-free call.
-Judge v0.6 supports binary, partial and granular styles. This increment has source
-inspection only: no tests, compilation, fixture/prompt execution, model/server calls
-or commits. These changes have not established evaluator reliability.
+The LLM judge uses prompt v0.9 and supports binary, partial and granular styles.
+Jev v6 sends one request per element: completeness Choices for its passages, then
+support Choices for its sentences, each Choice carrying its own target text. The
+LLM prompt keeps the two-pass rubric; Jev's rules describe how to judge ONE
+passage or ONE sentence, because its questions are answered independently.
+Omissions are completeness-only, additions support-only; role words and names of
+the same participant match even when the element never states the name; pass
+means no meaning lost or changed (form differences excluded). The v5 live run
+(jev_v5_staged_v027_quality3_matched_r2) raised recall but over-flagged names and
+omissions as unsupported; v6 fixed most of that.
+
+Jev v7 never asks about element headings. `evaluation/units.py` marks an
+element's FIRST passage as its heading only when its text equals the prepared
+packet's recorded heading, ignoring letter case and whitespace; pairs carry this
+as optional `heading_passage_ids`. Saved pair files without the field take it
+from the manifest entry's `origin_run/01_inputs/packet.json` (recorded under
+`input_files.heading_packet`), and only when that packet holds the same passage
+text. Jev keeps the heading text as `element.heading` (reference only, so a
+sentence naming the element can be supported), asks no question about it, and
+lists it under `excluded_source_units` in the element judgment. Jev options are
+pass/partial/fail/uncertain (validation jev_choices_v2). The LLM judge strips
+the field and keeps its exact prompt bytes and heading handling.
 
 ## Select a style
 
@@ -93,7 +112,7 @@ It saves 05_final/reconstruction.json and readable 05_final/reconstruction.txt.
 The text has no technical headings or IDs. Sentence boundaries are model-supplied:
 shape/ownership checks do not prove linguistic segmentation or faithfulness.
 
-The source mapping reuses translation/shared/prepared.py and the packet's fixed
+The source mapping (evaluation/units.py) reuses inputs/prepared.py and the packet's fixed
 passage membership. Shared reasoning outside element blocks remains a SEPARATE
 shared block; it is never injected into every element's judge context.
 
@@ -205,10 +224,17 @@ Jev uses the Decisions API rather than chat completions:
 ```
 
 `jev/questions.py` creates a Choice for each existing source passage and candidate
-sentence. Every question explicitly names its target element/unit and compares it
-against all opposite-side units in that element. All questions share the full case
-state in ONE request. The editable rubric and source/candidate option definitions
-live in `evaluation/jev/prompt_templates/`. No additional decomposition is generated.
+sentence and sends ONE request per element. The state is `{rules, element}`: the
+shared meaning rules and only that element's passages and sentences, so other
+elements cannot act as support. Each question's `instructions` object holds its
+task (completeness for a passage, support for a sentence), `target_id` and
+`target_text`; its `criteria` are one-line option definitions. TypeSafe answers
+every question independently against the state, and requests above about 32,000
+bytes run in a less accurate long-context mode, so per-element metadata records
+`request_bytes` and `long_context_expected`. The editable rules and options live
+in `evaluation/jev/prompt_templates/`. No additional decomposition is generated.
+Each `elements/NNNN/` folder holds that element's request, response, metadata,
+validation and judgment; cost is summed over the element requests.
 
 Jev returns choices, full probability distributions and confidence. Code restores
 unit ownership from question_mapping.json, validates complete answer coverage,
@@ -242,7 +268,8 @@ Reference interfaces: [OpenRouter Jev guide](https://openrouter.ai/docs/guides/c
 
 ## LLM reasons and response validation
 
-The LLM rubric and style contract live in evaluation/llm/prompt_templates/element_*.md.
+Each backend has a `prompt_templates/reconstruction_judge.md` containing the
+full rubric and its output instructions.
 Every unit record has its verdict and explanation together. For partial, the reason
 identifies what is retained/supported and what is missing/unsupported. For uncertain,
 it explains the unresolved interpretation. For pass, it briefly states what matches.

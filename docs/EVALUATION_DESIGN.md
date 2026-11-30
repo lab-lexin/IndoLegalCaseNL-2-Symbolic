@@ -1,23 +1,26 @@
 # Semantic evaluation design: judicial NL to SR
 
-## Current element-scoped implementation, 13 November 2026
+## Current element-scoped implementation
 
-Evaluation has independent llm and jev backends. The default llm keeps the v0.6
-rubric described here. Jev asks one Choice per source passage/candidate sentence,
-all sharing the case in one OpenRouter Decisions call. It returns probabilities
+Evaluation has independent llm and jev backends. Jev asks one Choice per source passage/candidate sentence,
+in one OpenRouter Decisions call per element whose state holds only that element. It returns probabilities
 and confidence without written reasons. Both use the same input boundaries and
 deterministic rollups; neither uses confidence thresholds or automatic escalation.
-The Jev implementation/profile is unrun. See the execution guide for configuration.
+See the execution guide for configuration.
 
-Active judge v0.6 supports binary, whole-element partial and granular passage/sentence
+The default LLM judge (prompt v0.9) supports binary, whole-element partial and granular passage/sentence
 styles. ONE call receives the full selected reasoning/reconstruction organized by
 element. ONE response returns all element judgments; evidence for an element must
 come from its matching source/candidate units. Verbalizer v0.12 saves element-owned sentence records plus
 readable prose. Contracts, verdict meanings and aggregation are described in
 [EVALUATION_EXECUTION.md](EVALUATION_EXECUTION.md).
 
-Partial is a demonstrable mixture, with no numeric half-credit weight. Uncertainty
-is distinct. Granular reports preserve counts of full, partial, failed, uncertain
+Both backends use a source completeness pass followed by a
+reconstruction support pass. A partial verdict requires a retained or supported
+assertion alongside a specific missing, changed, or unsupported assertion or
+qualification. Shared names or topics alone do not establish a match. Partial
+has no numeric weight, and unresolved interpretation is recorded as uncertainty.
+Granular reports preserve counts of full, partial, failed, uncertain
 and purely organizational units. Each granular unit has only id, verdict and reason.
 Missing/unsupported meaning and uncertainty are explained there; no duplicate
 findings/uncertainties lists are returned. Binary/partial keep dimension verdicts
@@ -461,8 +464,8 @@ a supplementary research question, not a new criterion in the active judge.
 | `llm/prompt_templates/reconstruction_judge.md` | Historical v0.3 rubric. |
 | `llm/prompts.py` | Active `compile_reconstruction_judge(pairs=..., style=...)` composes the common/selected-style rubric with all ordered element inventories in one request and records their hashes. |
 | `llm/prompt_templates/sr_judge.draft.md` | Deferred direct SR rubric, not selected by either backend. |
-| `llm/contracts.py`, `llm/legacy_schema.py` | Current generative response validation and historical parser. |
-| `jev/questions.py`, `jev/contracts.py`, `jev/backend.py` | Typed questions, native answer validation, recording and normalization. |
+| `llm/schema.py`; `checks/evaluation/llm_judgment.py`, `llm_judgment_legacy.py` | Generative response schema; its validation and the historical parser. |
+| `jev/questions.py`, `checks/evaluation/jev_answers.py`, `jev/backend.py` | Typed questions, native answer validation, recording and normalization. |
 | `results.py` | Shared categorical rollups and unit counts. |
 | `procedure.py` | One reusable recorded reconstruction-judge call and accepted judgment persistence. |
 | `aggregation.py` | Pure counts/rates, JSON/CSV reports, and code-only reaggregation. |

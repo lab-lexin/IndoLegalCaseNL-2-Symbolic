@@ -1344,7 +1344,16 @@ execution, model calls, serving restart, deployment or concurrent performance ru
 was performed. First run this two-case experiment explicitly; compare a fresh
 concurrency-1 condition with the same inputs/settings before claiming a speedup.
 
-## Step 6: Training boundary; training task deferred
+## Step 6: Training boundary and initial implementation
+
+The 15 November implementation is documented in
+[SFT_IMPLEMENTATION.md](SFT_IMPLEMENTATION.md). A separate `training/` package now
+implements frozen pair preparation, tokenizer profiling, fixed-recipe Qwen3.5-9B
+BF16 LoRA, lowest-validation-loss selection, full-state resume and adapter/merged
+export. Configs are under `configs/training/`. This is source/static verification;
+GPU training, export reload and local fine-tuned serving remain unverified. Loss
+selection replaces the earlier proposed semantic shortlist for the first experiment.
+The preceding planning discussion below is retained as design history.
 
 The [SFT experiment draft](SFT_EXPERIMENT_DRAFT.md) records the 31 October discussion:
 direct final-SR SFT using silver pairs, LoRA, a DGX-first feasibility pilot, and separate
@@ -1376,12 +1385,12 @@ Training records belong under `runs/training/<run_id>/` and identify dataset
 membership, configuration, metrics, and checkpoint locations. The resulting model
 uses the same inference workflow as the original model when compared.
 
-The training task remains explicitly deferred. Packet-to-final-SR training can use
-final silver SR labels; training a decomposition or referent-resolution stage would
-also require its corresponding intermediate targets. The staged system's saved
-outputs can support later exploration, but no stage-training experiment has been
-selected. SFT with LoRA is the agreed initial training direction; framework integration,
-hyperparameters, checkpoint-scoring rules and exact package/file names remain draft
-choices in the linked document. No training implementation or execution is authorized
-by this plan.
+The initial packet-to-final-SR implementation now exists in `training/`; stage-specific
+training still needs separately assessed intermediate targets. The fixed first recipe
+uses native Transformers/PEFT/TRL, BF16 language-only LoRA and validation-loss selection.
+Pilot/full configs share the workflow. The first real preparation export contains
+117 unreviewed silver training pairs and zero reviewed validation pairs. Training,
+tokenizer profiling, checkpoint reload and export runtime verification remain later
+explicit executions; no GPU job or model call accompanied implementation. Local
+fine-tuned artifact launching in the owned serving supervisor remains separate work.
 
