@@ -1,0 +1,22 @@
+{
+  "format_version": 1,
+  "name": "Qwen3.5-9B direct translation on frozen validation5: base_vs_sft303_validation5",
+  "workspace": "work/serving",
+  "continuable": true,
+  "models": [
+    {
+      "id": "qwen35_9b_base",
+      "serving_config": "configs/serving/sft/qwen35_9b_base.json",
+      "experiments": [
+        "configs/experiments/sft-inference/base_direct_validation5.json"
+      ]
+    },
+    {
+      "id": "qwen35_9b_sft303",
+      "serving_config": "configs/serving/sft/qwen35_9b_sft303.json",
+      "experiments": [
+        "configs/experiments/sft-inference/sft303_direct_validation5.json"
+      ]
+    }
+  ]
+}
