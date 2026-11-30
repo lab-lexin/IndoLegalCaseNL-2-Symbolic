@@ -49,7 +49,8 @@
     },
     "execution": {
       "concurrency": 4,
-      "stop_on_failure": false
+      "stop_on_failure": false,
+      "continuable": true
     }
   }
 }

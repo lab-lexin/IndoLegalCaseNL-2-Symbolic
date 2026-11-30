@@ -1,0 +1,32 @@
+{
+  "format_version": 1,
+  "experiment_id": "train_005_rest",
+  "purpose": "silver_generation",
+  "reconstruction": false,
+  "translation": {
+    "system": "staged",
+    "prompt_style": "few-shot",
+    "output_mode": "schema",
+    "correction": false,
+    "validation_mode": "observe"
+  },
+  "model": {
+    "provider": "openrouter",
+    "name": "deepseek/deepseek-v4.1-flash-1017",
+    "connection_config": "configs/experiments/sft-dataset-creation/model/connection.json",
+    "generation_config": "configs/experiments/sft-dataset-creation/model/none.json",
+    "stage_generation_configs": {
+      "translation_unpacking": "configs/experiments/sft-dataset-creation/model/unpacking_low.json"
+    },
+    "temperature": 1.0,
+    "max_output_tokens": 262144,
+    "request_timeout_seconds": 7200
+  },
+  "execution": {
+    "concurrency": 4,
+    "stop_on_failure": false,
+    "continuable": true
+  },
+  "manifest": "data/sft/theft_v027/manifests/train_005_rest.csv",
+  "output_root": "data/sft/theft_v027"
+}

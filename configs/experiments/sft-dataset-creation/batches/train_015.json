@@ -24,7 +24,8 @@
   },
   "execution": {
     "concurrency": 4,
-    "stop_on_failure": false
+    "stop_on_failure": false,
+    "continuable": true
   },
   "manifest": "data/sft/theft_v026/manifests/train_015.csv",
   "output_root": "data/sft/theft_v026"
