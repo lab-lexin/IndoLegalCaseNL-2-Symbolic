@@ -1,0 +1,31 @@
+{
+  "format_version": 1,
+  "operation": "reconstruct",
+  "experiment_id": "jev_v4_staged_v027_quality3",
+  "purpose": "development",
+  "manifest": "configs/experiments/jev_v4_staged_v027_quality3_inputs.json",
+  "model": {
+    "provider": "openrouter",
+    "name": "deepseek/deepseek-v4.1-flash-1017",
+    "connection_config": "configs/connections/openrouter_deepinfra_fp8.json",
+    "generation_config": "configs/generation/openrouter_none_reasoning.json",
+    "temperature": 0,
+    "max_output_tokens": 65536,
+    "request_timeout_seconds": 600
+  },
+  "evaluation": {
+    "method": "reconstruction",
+    "backend": "jev",
+    "style": "granular",
+    "model": {
+      "provider": "openrouter",
+      "name": "typesafe/jev-1.14",
+      "connection_config": "configs/connections/openrouter_jev.json",
+      "request_timeout_seconds": 600
+    }
+  },
+  "execution": {
+    "stop_on_failure": false
+  },
+  "output_root": "runs"
+}

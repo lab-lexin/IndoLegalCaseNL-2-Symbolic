@@ -1,0 +1,14 @@
+{
+  "entries": [
+    {
+      "evaluation_id": "38e9622a46ea7439f9343a702252705b",
+      "pair_file": "../Reset-ComplyPaperBased-Symbolic/runs/development/jev_v4_staged_v027_quality3/cases/c0001/6e8a11d6/04_evaluation/reconstruction/input.json",
+      "origin_run": "../Reset-ComplyPaperBased-Symbolic/runs/development/jev_v4_staged_v027_quality3/cases/c0001/6e8a11d6"
+    },
+    {
+      "evaluation_id": "caa0853fde67c25eaaa4aac2febfd622",
+      "pair_file": "../Reset-ComplyPaperBased-Symbolic/runs/development/jev_v4_staged_v027_quality3/cases/c0002/c8a17a93/04_evaluation/reconstruction/input.json",
+      "origin_run": "../Reset-ComplyPaperBased-Symbolic/runs/development/jev_v4_staged_v027_quality3/cases/c0002/c8a17a93"
+    }
+  ]
+}
