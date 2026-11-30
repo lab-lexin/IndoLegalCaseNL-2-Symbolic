@@ -1,8 +1,14 @@
-"""Check that encoding retains unpacked edges/groups, without judging source meaning."""
+"""Tree-to-SR retention: every tree edge, target and AND/OR alternative is encoded.
+
+A 📝 compiler self-check. It compares our own compiler's SR with the trees it
+was given, so a failure (``unpacking_content_not_preserved``) means a bug in
+``translation/compile/``, not a model error: it is recorded for fixing and the
+case continues. A mistaken tree can pass; meaning is judged by the evaluation.
+"""
 
 from __future__ import annotations
 
-from spo_legal.translation.checks.structure import audit_check
+from spo_legal.checks.policy import FINAL_SR_BOUNDARY, diagnose
 
 
 def inspect_encoding(placements: list[dict], trees: dict, labels: dict) -> dict:
@@ -131,6 +137,6 @@ def inspect_encoding(placements: list[dict], trees: dict, labels: dict) -> dict:
 
 def require_preservation(placements: list[dict], trees: dict, labels: dict) -> dict:
     report = inspect_encoding(placements, trees, labels)
-    audit_check(report["valid"], "unpacking_content_not_preserved", "$.placements",
-            tree_errors=report["errors"])
+    diagnose(report["valid"], "unpacking_content_not_preserved", "$.placements",
+                tree_errors=report["errors"], boundary=FINAL_SR_BOUNDARY)
     return report
