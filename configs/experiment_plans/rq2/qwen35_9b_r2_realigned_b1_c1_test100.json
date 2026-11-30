@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "name": "RQ2 b1 and c1 on Qwen 9B test100, prompts realigned to a3, new checks, 24 GiB KV",
+  "workspace": "work/serving",
+  "continuable": true,
+  "models": [
+    {
+      "id": "qwen35_9b",
+      "serving_config": "configs/serving/rq2/qwen35_9b_kv24_shared.json",
+      "experiments": [
+        "configs/experiments/rq2-realigned/b1_unpack_by_section.json",
+        "configs/experiments/rq2-realigned/c1_progressive_unpacking.json"
+      ]
+    }
+  ]
+}

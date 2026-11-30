@@ -1,0 +1,29 @@
+{
+  "format_version": 1,
+  "name": "RQ2 a3 on Qwen3.5-4B, Gemma-4-E4B, SEA-LION-4.5-E2B test100, prompts realigned to a3, new checks, 24 GiB KV",
+  "workspace": "work/serving",
+  "continuable": true,
+  "models": [
+    {
+      "id": "qwen35_4b",
+      "serving_config": "configs/serving/rq2/qwen35_4b_kv24_shared.json",
+      "experiments": [
+        "configs/experiments/rq2-realigned-slm/qwen35_4b/a3_five_call_staged.json"
+      ]
+    },
+    {
+      "id": "gemma4_e4b",
+      "serving_config": "configs/serving/rq2/gemma4_e4b_kv24_shared.json",
+      "experiments": [
+        "configs/experiments/rq2-realigned-slm/gemma4_e4b/a3_five_call_staged.json"
+      ]
+    },
+    {
+      "id": "sea_lion45_e2b",
+      "serving_config": "configs/serving/rq2/sea_lion45_e2b_kv24_shared.json",
+      "experiments": [
+        "configs/experiments/rq2-realigned-slm/sea_lion45_e2b/a3_five_call_staged.json"
+      ]
+    }
+  ]
+}

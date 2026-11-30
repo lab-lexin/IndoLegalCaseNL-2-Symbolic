@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "name": "RQ2a four translation workflows on Qwen 9B test100",
+  "workspace": "work/serving",
+  "continuable": true,
+  "models": [
+    {
+      "id": "qwen35_9b",
+      "serving_config": "configs/serving/rq2/qwen35_9b.json",
+      "experiments": [
+        "configs/experiments/rq2/a0_direct_spo.json",
+        "configs/experiments/rq2/a1_compiled_direct.json",
+        "configs/experiments/rq2/a2_staged_core.json",
+        "configs/experiments/rq2/a3_five_call_staged.json"
+      ]
+    }
+  ]
+}
