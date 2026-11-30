@@ -3,29 +3,32 @@ __pycache__/
 .env
 .env.*
 !.env.example
-runs/*
-!runs/README.md
-!runs/index.json
-!runs/development/
-runs/development/*
-!runs/development/20261008-five-case-baseline/
-!runs/development/20261020-five-case-events-v07/
-!runs/manual/
-runs/manual/*
-!runs/manual/bondowoso/
-runs/manual/bondowoso/*
-!runs/manual/bondowoso/20261007T144617Z_bcf2d914/
 .venv/
 *.egg-info/
 .ruff_cache/
+*.stackdump
 
-# Generated preparation artifacts remain inspectable locally.
+# Data stays out of this repository, inputs and outputs alike: packets, SFT data,
+# run outputs and review results are published separately. Only the guides remain.
+/data/*
+!/data/README.md
+/runs/*
+!/runs/README.md
+/data_preparation/outputs/
+/data_preparation/codex_luna_sectionizer/batches/
+/manual_judge_review/pack/
+/manual_judge_review/labels/
+/manual_judge_review/report/
+/analysis/**/estimates.json
+
+# Archived material, kept locally.
 /deprecated/
 
 # Runtime environments, weights, private credentials and serving records.
 /work/
 
-# Teacher run artifacts; selection manifests and batch configs remain trackable.
-/data/sft/*/silver_generation/
-
 AGENTS.md
+
+# Unsloth generates compiled kernels; not experiment inputs.
+unsloth_compiled_cache/
+_unsloth_temporary_saved_buffers/
