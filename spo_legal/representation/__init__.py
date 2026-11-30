@@ -1,1 +1,1 @@
-"""SR formats, parsing and structural validation; no inference or meaning assessment."""
+"""SR formats, parsing and provider schemas; SR checks live in ``checks/final_sr/``."""
