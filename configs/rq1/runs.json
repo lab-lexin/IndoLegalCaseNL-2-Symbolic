@@ -1,0 +1,22 @@
+{
+  "format_version": 1,
+  "run_id": "rq1-test100-001",
+  "note": "fresh: the folders scripts/rq/04_run_rq1.py writes. published: our runs, under their original names. Qwen3.5-9B a3 is RQ2's a3.",
+  "conditions": {
+    "qwen35_4b": {
+      "fresh": "runs/evaluation/rq1-test100-001_qwen35_4b_01",
+      "published": "runs/evaluation/rq2-slm3-realigned-a3-test100-001_qwen35_4b_01"
+    },
+    "gemma4_e4b": {
+      "fresh": "runs/evaluation/rq1-test100-001_gemma4_e4b_01",
+      "published": "runs/evaluation/rq2-slm3-realigned-a3-test100-001_gemma4_e4b_01"
+    },
+    "sea_lion45_e2b": {
+      "fresh": "runs/evaluation/rq1-test100-001_sea_lion45_e2b_01",
+      "published": "runs/evaluation/rq2-slm3-realigned-a3-test100-001_sea_lion45_e2b_01"
+    },
+    "qwen35_9b": {
+      "same_as": "rq2/a3"
+    }
+  }
+}

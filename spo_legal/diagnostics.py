@@ -52,7 +52,7 @@ def failure_hint(category: str) -> str:
         "invalid_request": "The request or proxy configuration is invalid. Check the saved request and configuration without exposing credentials.",
         "missing_api_key": "Configure authentication for the selected model adapter through the process environment or an explicit --env-file.",
         "missing_model": "Configure stage model names or pass the documented model options explicitly.",
-        "unknown_translation_system": "Select a registered translation workflow; see configs/experiments/workflow-study/README.md.",
+        "unknown_translation_system": "Select a registered translation workflow; see spo_legal/translation/registry.py.",
         "connection_config_required": "Select explicit connection settings for chat_endpoint or an OpenRouter routing profile; local serving can export a ready endpoint connection.",
         "openrouter_stage_model_override_not_supported": "Use one OpenRouter model across enabled stages; separate stage model routing is not implemented.",
         "invalid_openrouter_routing": "Set an explicit provider.only list, boolean allow_fallbacks, and require_parameters true in the OpenRouter connection profile.",
