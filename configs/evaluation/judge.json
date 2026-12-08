@@ -1,0 +1,14 @@
+{
+  "format_version": 1,
+  "note": "The main judge (since 8 December). One request per element, built by spo_legal.evaluation.jev.questions.compile_questions; the verdict is the returned choice. The question version and template hash must match the code, or step 2 stops.",
+  "run_suffix": "test100-subq-snap13",
+  "model": "subq-snap-1.3",
+  "endpoint": "https://api.subq.ai/v1/systemone",
+  "api_key_env": "SUBQ_API_KEY",
+  "question_version": "14.3",
+  "template_hash": "022a00006e6c8b551e7797083300ebea8f16f084412d952aa7ca2a825f27749f",
+  "labels": ["pass", "partial", "fail"],
+  "request_timeout_seconds": 600,
+  "max_attempts": 6,
+  "concurrency": 8
+}
