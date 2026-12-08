@@ -14,7 +14,7 @@
   "model": {
     "provider": "openrouter",
     "name": "deepseek/deepseek-v4.1-flash-1017",
-    "connection_config": "configs/experiments/sft-dataset-creation/model/connection.json",
+    "connection_config": "configs/sft/model/connection.json",
     "generation_config": "configs/generation/openrouter_none_reasoning.json",
     "stage_generation_configs": {
       "translation_unpacking": "configs/generation/openrouter_low_reasoning.json"

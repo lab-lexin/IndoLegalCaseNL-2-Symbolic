@@ -1,5 +1,17 @@
 # Direct Qwen3.5-9B SFT
 
+## Teacher data in one folder, 8 December
+
+The teacher runs now sit in one layout, `data/sft/theft/silver_generation/<batch>/`,
+one folder per planned batch (`data/sft/theft/ASSEMBLY.md` says which earlier run
+each case came from). `configs/sft/prepare_zs.json` and `prepare_fs.json` replace
+`configs/training/prepare_theft_final_*`; run into new folders, they give the same
+`train.jsonl` and `validation.jsonl`. `data/sft/theft/prepared/` and `tokenized/` stay
+the folders the training used, since the run and export records pin their manifests.
+In a new prepare, `teacher_cohort` is `theft` for every pair; the 0.26/0.27 prompt
+difference stays in `teacher_prompts` and `teacher_identity_sha256`. The sections below are a log and name the earlier folders
+(`theft_v026`, `theft_v027`). Steps: [scripts/sft/README.md](../scripts/sft/README.md).
+
 ## Final W1 runs on the complete dataset, 2 December
 
 1,236 train and 160 unreviewed validation targets; zs and fs, 2 epochs (310 updates),

@@ -53,13 +53,17 @@ run. Existing output roots are refused. Saved-SR reconstruction can append to a
 terminal translation run when its config explicitly selects `target_run`;
 existing downstream attempts are not overwritten.
 
-SFT teacher-generation batches are prepared under
-[configs/experiments/sft-dataset-creation](configs/experiments/sft-dataset-creation/README.md).
-The plan preserves the current split order: 50 training cases first, 100 per
-subsequent batch (with a smaller final batch), and the full validation split
-separately, with four independent cases running at a time within a selected batch.
-Its selection manifests and future per-batch outputs live under
-data/sft/theft_v026/, rather than runs/. Preparing batches makes no model calls.
+## Make the SFT teacher data
+
+From the train and validation splits to the fine-tuning pairs:
+
+```text
+python scripts/sft/run_all.py
+```
+
+Settings are in `configs/sft/`. With our teacher outputs in `data/sft/theft/`, it
+makes no model calls; without them, step 2 runs the teacher on OpenRouter (paid).
+See [scripts/sft/README.md](scripts/sft/README.md).
 
 For direct Qwen3.5-9B LoRA, see [the SFT implementation guide](docs/SFT_IMPLEMENTATION.md).
 The separate `training` package prepares frozen pairs, profiles response-masked tokens,
