@@ -21,7 +21,7 @@ from .export import POOL_ROOT, fingerprint, json_object, project_path, relative,
 from .sampling import allocate, available_allocation, bounded_allocation, shuffled, stratified_order
 
 VERSION = "1.3.0"
-DEFAULT_CONFIG = Path(__file__).resolve().parents[1] / "configs/data_preparation/splits.json"
+DEFAULT_CONFIG = Path(__file__).resolve().parents[1] / "configs/data/splits.json"
 ROLES = ("train", "validation", "test")
 LIST_COLUMNS = [
     "packet_id", "case_id", "packet_path", "packet_sha256", "source_sha256",
@@ -462,7 +462,7 @@ def make_splits(args: argparse.Namespace) -> dict:
             "splits": {key: len(value) for key, value in splits.items()}, "status": summary["status"]}
 
 
-def main() -> int:
+def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--pool-manifest", type=Path, required=True, help="Exported NL pool manifest.json.")
     parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
@@ -475,7 +475,7 @@ def main() -> int:
     parser.add_argument("--include-unknown", action=argparse.BooleanOptionalAction, default=None)
     parser.add_argument("--shortage", choices=("error", "shrink"))
     parser.add_argument("--train-size", action="append", help="Count or percentage; repeat to replace configured sizes.")
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     try:
         result = make_splits(args)
     except (OSError, UnicodeError, ValueError, KeyError, TypeError) as error:

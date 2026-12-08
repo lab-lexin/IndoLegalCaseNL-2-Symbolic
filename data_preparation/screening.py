@@ -21,14 +21,16 @@ from spo_legal.checks.policy import validation_scope
 from .catalog import read_catalog
 from .export import PROJECT_ROOT, fingerprint, json_object, project_path, relative
 
-VERSION = "2.0.0"
+VERSION = "2.1.0"
 COLUMNS = ["packet_id", "packet_path", "packet_sha256", "decision", "errors"]
 VALIDATORS = ("check_packet", "translator_input", "select_prepared_input")
+# The files that hold the three validators above, at their post-refactor locations.
 DEPENDENCIES = (
-    "spo_legal/packets.py",
-    "spo_legal/translation/shared/prepared.py",
-    "spo_legal/translation/shared/contracts.py",
-    "spo_legal/translation/shared/validation.py",
+    "spo_legal/checks/inputs/packet.py",
+    "spo_legal/checks/inputs/prepared.py",
+    "spo_legal/checks/policy.py",
+    "spo_legal/inputs/packets.py",
+    "spo_legal/inputs/prepared.py",
     "data_preparation/paths.py",
 )
 
@@ -167,11 +169,11 @@ def eligible_ids(manifest_path: Path, rows: list[dict]) -> tuple[set[str], dict 
                      "validators": summary["validators"], "code_sha256": summary["code_sha256"]}
 
 
-def main() -> int:
+def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--pool-manifest", type=Path, required=True)
     parser.add_argument("--replace", action="store_true", help="Replace existing screening before splitting.")
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     try:
         result = screen(args.pool_manifest, args.replace)
     except (OSError, UnicodeError, ValueError, KeyError, TypeError) as error:

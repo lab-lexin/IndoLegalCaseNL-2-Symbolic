@@ -22,7 +22,7 @@ VERSION = "1.2.0"
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 SECTIONIZER_OUTPUTS = PROJECT_ROOT / "data_preparation/codex_luna_sectionizer/outputs"
 POOL_ROOT = PROJECT_ROOT / "data/nl_packets"
-DEFAULT_POLICY = PROJECT_ROOT / "configs/data_preparation/export.json"
+DEFAULT_POLICY = PROJECT_ROOT / "configs/data/export.json"
 STATUSES = {"succeeded", "failed", "skipped", "running", "not_run"}
 DECISION_COLUMNS = [
     "packet_id", "source_path", "batch_dir", "status", "mechanical_valid",
@@ -392,7 +392,7 @@ def export(args: argparse.Namespace) -> dict:
     )}}
 
 
-def main() -> int:
+def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--config", type=Path, help="Saved export recipe; replaces explicit input options.")
     parser.add_argument(
@@ -409,7 +409,7 @@ def main() -> int:
         "--review-policy", choices=("require_accepted", "allow_pending"),
         help="Explicitly override the policy's review requirement; preserve review status.",
     )
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     try:
         result = export(configured_arguments(args))
     except (OSError, UnicodeError, ValueError, KeyError, TypeError) as error:
