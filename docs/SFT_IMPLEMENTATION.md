@@ -1,5 +1,13 @@
 # Direct Qwen3.5-9B SFT
 
+## Steps and configs, 8 December
+
+The final four runs (w1_zs, w1_fs, w0_zs, w0_fs) are now run by `scripts/rq3/`
+(train, export, validation_100, checkpoint choice, test_100) with the recipes in
+`configs/rq3/`; see [scripts/rq3/README.md](../scripts/rq3/README.md). The configs named
+below (`configs/training/`, `configs/experiments/sft-*`, `configs/serving/sft-*`) are in
+`configs/archive/`, and the DGX chain in `scripts/archive/rq3/`.
+
 ## Teacher data in one folder, 8 December
 
 The teacher runs now sit in one layout, `data/sft/theft/silver_generation/<batch>/`,

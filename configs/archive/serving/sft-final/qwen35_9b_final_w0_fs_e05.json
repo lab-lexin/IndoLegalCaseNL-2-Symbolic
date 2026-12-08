@@ -8,7 +8,7 @@
     "dtype": "bfloat16",
     "local_export": {
       "path": "work/training/exports/qwen35_9b_final_w0_fs_e05_merged_v001",
-      "manifest_sha256": "FILL_AFTER_EXPORT"
+      "manifest_sha256": "73c139f84e5ff35c43ef477d809bd2f179aa5dc0ed345a99ed60a43c2785989f"
     }
   },
   "server": {
