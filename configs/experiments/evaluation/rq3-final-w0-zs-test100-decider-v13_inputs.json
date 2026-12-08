@@ -1,0 +1,309 @@
+{
+  "entries": [
+    {
+      "evaluation_id": "53cac13cb3592df9c7bd119e65cc2b3e",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/53cac13cb3592df9c7bd119e65cc2b3e.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0002/59488325"
+    },
+    {
+      "evaluation_id": "34555052fdfe9f9badcdbb0de63397e7",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/34555052fdfe9f9badcdbb0de63397e7.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0003/665522bb"
+    },
+    {
+      "evaluation_id": "d6f74aebced2cef9d442b662c88bca7f",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/d6f74aebced2cef9d442b662c88bca7f.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0005/2c6e8634"
+    },
+    {
+      "evaluation_id": "46d670e157c694ee981e4e26c6c81185",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/46d670e157c694ee981e4e26c6c81185.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0006/222ef0b4"
+    },
+    {
+      "evaluation_id": "fe42657c9c7678150d47131605f20e9e",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/fe42657c9c7678150d47131605f20e9e.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0009/0ca2d1c5"
+    },
+    {
+      "evaluation_id": "a6d919ccbfbd68b5c1e68f41302f106c",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/a6d919ccbfbd68b5c1e68f41302f106c.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0011/0b39e6c1"
+    },
+    {
+      "evaluation_id": "6df0ca46eb313fdbfcdc2941cb05f48d",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/6df0ca46eb313fdbfcdc2941cb05f48d.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0013/b46190d3"
+    },
+    {
+      "evaluation_id": "3e73cf0fda36d6a883be275b1a777aab",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/3e73cf0fda36d6a883be275b1a777aab.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0015/ecd8c1dc"
+    },
+    {
+      "evaluation_id": "f2e2e3d2ce3c26671b06ed766d0003c7",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/f2e2e3d2ce3c26671b06ed766d0003c7.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0018/8c64a4bf"
+    },
+    {
+      "evaluation_id": "b7a37c1ba5aeaca275914057e795f8e2",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/b7a37c1ba5aeaca275914057e795f8e2.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0019/54ffc217"
+    },
+    {
+      "evaluation_id": "affd4c07b02e2ac1ca7104ede6fc861c",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/affd4c07b02e2ac1ca7104ede6fc861c.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0022/18f3d966"
+    },
+    {
+      "evaluation_id": "d6d618b3761a8b9bd52f98bcfba7f904",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/d6d618b3761a8b9bd52f98bcfba7f904.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0023/09a9efb0"
+    },
+    {
+      "evaluation_id": "310778f001b739a5eab3093ffb7c1eef",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/310778f001b739a5eab3093ffb7c1eef.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0024/a7aac596"
+    },
+    {
+      "evaluation_id": "0a2de89f4d90e9ff07ee4a72fba1150f",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/0a2de89f4d90e9ff07ee4a72fba1150f.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0026/58dd3232"
+    },
+    {
+      "evaluation_id": "c78c14fc6544afa1511a6b64bba80075",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/c78c14fc6544afa1511a6b64bba80075.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0027/56932bfe"
+    },
+    {
+      "evaluation_id": "30ac1ed2a9e9926c27cf775a3c1f63e7",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/30ac1ed2a9e9926c27cf775a3c1f63e7.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0028/79391e80"
+    },
+    {
+      "evaluation_id": "f0fcb366c68f01ddb81a3647a6c11f05",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/f0fcb366c68f01ddb81a3647a6c11f05.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0029/0db1c887"
+    },
+    {
+      "evaluation_id": "67df6f1a3efa5e51d9b41fb1c2b0bc00",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/67df6f1a3efa5e51d9b41fb1c2b0bc00.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0031/3d5a02f3"
+    },
+    {
+      "evaluation_id": "3c2708817cfb99ada04c19809eba273e",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/3c2708817cfb99ada04c19809eba273e.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0033/c55cd8d5"
+    },
+    {
+      "evaluation_id": "5518ddca130e6f77c507480e45eeb9a8",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/5518ddca130e6f77c507480e45eeb9a8.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0035/1d726f67"
+    },
+    {
+      "evaluation_id": "8c72f9d171897a29c699725754615b7c",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/8c72f9d171897a29c699725754615b7c.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0036/2f7fea0a"
+    },
+    {
+      "evaluation_id": "6bdcb4af7f7b10b201d637b959344490",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/6bdcb4af7f7b10b201d637b959344490.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0037/41f2aa67"
+    },
+    {
+      "evaluation_id": "9ab67e3133fb780372828088d89b8a19",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/9ab67e3133fb780372828088d89b8a19.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0039/003ee1f2"
+    },
+    {
+      "evaluation_id": "efc6e4ba122ecc4bc0d8dd2ed292a431",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/efc6e4ba122ecc4bc0d8dd2ed292a431.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0040/547f11f3"
+    },
+    {
+      "evaluation_id": "0fed387c50edbfbc56cc24ba92048fb0",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/0fed387c50edbfbc56cc24ba92048fb0.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0041/d6011b28"
+    },
+    {
+      "evaluation_id": "5c32636dc689d746d27ce4e41ac810dd",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/5c32636dc689d746d27ce4e41ac810dd.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0042/a930c6dd"
+    },
+    {
+      "evaluation_id": "66d30f34268bfbd0623538c23e1a22af",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/66d30f34268bfbd0623538c23e1a22af.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0045/a9cfb1b9"
+    },
+    {
+      "evaluation_id": "73c8f5b42fc2b38168ed76281d0008c5",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/73c8f5b42fc2b38168ed76281d0008c5.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0046/ce3d1e74"
+    },
+    {
+      "evaluation_id": "889627ae7ea1d06c2f42e785286d7247",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/889627ae7ea1d06c2f42e785286d7247.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0047/77c97bd2"
+    },
+    {
+      "evaluation_id": "8cd88f885b6100af788bf8094f1cd45f",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/8cd88f885b6100af788bf8094f1cd45f.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0050/d0419dbc"
+    },
+    {
+      "evaluation_id": "913967698ff60175001685f06fcc1f2f",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/913967698ff60175001685f06fcc1f2f.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0052/658ec4a1"
+    },
+    {
+      "evaluation_id": "d50bc64849a6a1bec9292292397ace80",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/d50bc64849a6a1bec9292292397ace80.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0053/abbb92dc"
+    },
+    {
+      "evaluation_id": "0034080b5e150e1dcec9017c61038c7a",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/0034080b5e150e1dcec9017c61038c7a.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0055/ec73ebd5"
+    },
+    {
+      "evaluation_id": "984b88aed4f7bf6b47651786cff3c884",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/984b88aed4f7bf6b47651786cff3c884.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0058/893b457f"
+    },
+    {
+      "evaluation_id": "54b74c5b43d7819a2d04743d5d82a917",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/54b74c5b43d7819a2d04743d5d82a917.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0059/d45c91e1"
+    },
+    {
+      "evaluation_id": "24f0d493844f11a8c71536da20c8a357",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/24f0d493844f11a8c71536da20c8a357.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0060/768b4d67"
+    },
+    {
+      "evaluation_id": "0df68ddf9aabbac84567946571be3203",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/0df68ddf9aabbac84567946571be3203.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0063/f29fc163"
+    },
+    {
+      "evaluation_id": "24faeb69f70f98f864f5a1dacf3d217f",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/24faeb69f70f98f864f5a1dacf3d217f.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0065/1c5ac883"
+    },
+    {
+      "evaluation_id": "753a87fa9d8fb464335383ce592f7c5a",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/753a87fa9d8fb464335383ce592f7c5a.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0066/50ef56fd"
+    },
+    {
+      "evaluation_id": "4ef6c4fd4e1d67adbe447df1b7c62565",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/4ef6c4fd4e1d67adbe447df1b7c62565.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0067/0276883e"
+    },
+    {
+      "evaluation_id": "7a5190df1f6d4e666c0a60bfd77bd524",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/7a5190df1f6d4e666c0a60bfd77bd524.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0069/e79715de"
+    },
+    {
+      "evaluation_id": "a3c72404b9428be782f3417a42f833b0",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/a3c72404b9428be782f3417a42f833b0.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0071/7d0a7963"
+    },
+    {
+      "evaluation_id": "a05bcf228e8c516d5707fc92bc1b0fb1",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/a05bcf228e8c516d5707fc92bc1b0fb1.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0072/c1c22f68"
+    },
+    {
+      "evaluation_id": "639f0c181aa3cd9ee894a2c065d8dfd9",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/639f0c181aa3cd9ee894a2c065d8dfd9.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0073/312008b1"
+    },
+    {
+      "evaluation_id": "c21ba53310511e1d152634fe30975156",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/c21ba53310511e1d152634fe30975156.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0075/eb1670a5"
+    },
+    {
+      "evaluation_id": "d584ddae1686cc45640791419d793f2f",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/d584ddae1686cc45640791419d793f2f.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0078/29ce8874"
+    },
+    {
+      "evaluation_id": "75ab21ebbfd3437880191646077e4a9f",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/75ab21ebbfd3437880191646077e4a9f.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0080/e4181ebe"
+    },
+    {
+      "evaluation_id": "1351a0681feea945472206bbed8a6092",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/1351a0681feea945472206bbed8a6092.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0081/06cbf692"
+    },
+    {
+      "evaluation_id": "518ee77f79120359539ea1e38f96e289",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/518ee77f79120359539ea1e38f96e289.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0082/5d8a5a2b"
+    },
+    {
+      "evaluation_id": "698c355d6f66cc6e7709f06ec7518c0e",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/698c355d6f66cc6e7709f06ec7518c0e.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0083/9d5e2196"
+    },
+    {
+      "evaluation_id": "40c5528e093fd335e042e9eb5164ba60",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/40c5528e093fd335e042e9eb5164ba60.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0084/06221ff1"
+    },
+    {
+      "evaluation_id": "56b28516f2339723c3e53b9cc8c27f9d",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/56b28516f2339723c3e53b9cc8c27f9d.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0085/79d43485"
+    },
+    {
+      "evaluation_id": "84fe7e11db5d4cd4d74ba7e154946c57",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/84fe7e11db5d4cd4d74ba7e154946c57.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0086/4fb394f4"
+    },
+    {
+      "evaluation_id": "96143ad3f67497511e921788035994d0",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/96143ad3f67497511e921788035994d0.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0087/31b23cad"
+    },
+    {
+      "evaluation_id": "35d5e0b1bd4508cb07530bd3bd30622e",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/35d5e0b1bd4508cb07530bd3bd30622e.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0088/05a055a9"
+    },
+    {
+      "evaluation_id": "7a39a84c0a3c9fe85da0b5cb5b7a643c",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/7a39a84c0a3c9fe85da0b5cb5b7a643c.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0090/2d0beb0b"
+    },
+    {
+      "evaluation_id": "c06bce05cb486b84b1eb94ea6f854fcc",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/c06bce05cb486b84b1eb94ea6f854fcc.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0092/600387cd"
+    },
+    {
+      "evaluation_id": "1d1f858101432f105dcaedc421235fa9",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/1d1f858101432f105dcaedc421235fa9.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0096/24a9c554"
+    },
+    {
+      "evaluation_id": "407d18fadeb39b21a89ee2c8b02b5b83",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/407d18fadeb39b21a89ee2c8b02b5b83.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0098/cb67efef"
+    },
+    {
+      "evaluation_id": "8a70a17eba584101074da04bbbc7ae4f",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/8a70a17eba584101074da04bbbc7ae4f.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0099/66227adb"
+    },
+    {
+      "evaluation_id": "02e15b90b06a9f63c39a4c5f9c3d5861",
+      "pair_file": "work/judge_pairs/rq3-final-w0-zs-test100-decider-v13/02e15b90b06a9f63c39a4c5f9c3d5861.json",
+      "origin_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01/cases/c0100/4ddd6426"
+    }
+  ]
+}

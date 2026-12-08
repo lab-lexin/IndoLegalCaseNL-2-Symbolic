@@ -1,0 +1,37 @@
+{
+  "translation_run": "runs/evaluation/rq2-q9b-realigned-b1c1-test100-001_qwen35_9b_02",
+  "cases_in_run": 100,
+  "reconstructed": 95,
+  "excluded": [
+    {
+      "packet_id": "7277e00a09b7d3d3680f75efb2dc04f1",
+      "run_path": "cases/c0008/1a2c9675",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "3e73cf0fda36d6a883be275b1a777aab",
+      "run_path": "cases/c0015/cbc10890",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "b7a37c1ba5aeaca275914057e795f8e2",
+      "run_path": "cases/c0019/dd1d7078",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "f0fcb366c68f01ddb81a3647a6c11f05",
+      "run_path": "cases/c0029/c9753012",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "35d5e0b1bd4508cb07530bd3bd30622e",
+      "run_path": "cases/c0088/3c0b06a7",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    }
+  ]
+}

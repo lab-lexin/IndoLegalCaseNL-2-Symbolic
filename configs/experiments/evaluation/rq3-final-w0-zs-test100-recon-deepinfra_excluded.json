@@ -1,0 +1,241 @@
+{
+  "translation_run": "runs/evaluation/rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01",
+  "cases_in_run": 100,
+  "reconstructed": 61,
+  "excluded": [
+    {
+      "packet_id": "ce9d6ad0a0863da91712bbd915e4a176",
+      "run_path": "cases/c0001/b5c4a3ff",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "9ea326ece0b52e8c0a082f8d563e69c7",
+      "run_path": "cases/c0004/c948d83c",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "5ddb6025c6114b66a106a5a32485f4d1",
+      "run_path": "cases/c0007/3819af62",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "7277e00a09b7d3d3680f75efb2dc04f1",
+      "run_path": "cases/c0008/4b931585",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "3e6d7613c8f29b2cf099586e58f607b0",
+      "run_path": "cases/c0010/63983fae",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "513c07aa8433076a35ec46808054951c",
+      "run_path": "cases/c0012/d521c7c1",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "0d4030e2d600b4880c8219d96630cf62",
+      "run_path": "cases/c0014/a00c07e0",
+      "status": "failed",
+      "outcome": "failed_final_sr"
+    },
+    {
+      "packet_id": "985baaadfbeeb97cd11fc66b911fbddb",
+      "run_path": "cases/c0016/1e4eb14c",
+      "status": "failed",
+      "outcome": "failed_final_sr"
+    },
+    {
+      "packet_id": "77c78c29f374878b815f521abe3c12ab",
+      "run_path": "cases/c0017/8a527551",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "d52a82fa763187aa6368cc22240dfdf1",
+      "run_path": "cases/c0020/760c71d4",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "210dcfef0b76629b13f2e322f7951ea8",
+      "run_path": "cases/c0021/d9d00d14",
+      "status": "failed",
+      "outcome": "failed_final_sr"
+    },
+    {
+      "packet_id": "265f239a0f9cd5e9c076323564a728af",
+      "run_path": "cases/c0025/a25ac733",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "aefcf501f00dd6f6dc54ff7baf9e6a8f",
+      "run_path": "cases/c0030/10be3adb",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "2a528939b1d90d93cfc358730e1edc15",
+      "run_path": "cases/c0032/65b40f07",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "a9470d052c8c306a9113e14b31f9230f",
+      "run_path": "cases/c0034/d2133373",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "3e9b984e21858c6e01c8dca7452c4103",
+      "run_path": "cases/c0038/f5ff7612",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "9b90efb7b915efc5cfc9dac82b470a61",
+      "run_path": "cases/c0043/b3fc449b",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "41f835754814b4301d0cebb8d275434c",
+      "run_path": "cases/c0044/844b1c80",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "92e92024704aca42bec982fc105d95ee",
+      "run_path": "cases/c0048/5e0476e6",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "dd91e5083363ec45b45e4133b5f1ab45",
+      "run_path": "cases/c0049/d0ec1d01",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "84f1bd8f976fec5112372cc76f576973",
+      "run_path": "cases/c0051/14d9dda9",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "693614557c879b6ea3fc2935cd7e433d",
+      "run_path": "cases/c0054/e10eaf33",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "6defe99e69cdc481c1ce9a51a70b1d2f",
+      "run_path": "cases/c0056/09607c59",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "7f38b7cc1ae92904fddb9f2c15b710b5",
+      "run_path": "cases/c0057/23744e0a",
+      "status": "failed",
+      "outcome": "failed_final_sr"
+    },
+    {
+      "packet_id": "76778caec712808fad13d7e0241c435c",
+      "run_path": "cases/c0061/f92c1159",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "e26cbb456b4ca3787cc762e951fc5d74",
+      "run_path": "cases/c0062/b7f2bb6e",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "4fd4bafbec6805678d3c78150ba02f3c",
+      "run_path": "cases/c0064/aa127fdf",
+      "status": "failed",
+      "outcome": "failed_final_sr"
+    },
+    {
+      "packet_id": "50411e928a9b5bf7abcd6bbcb431b0aa",
+      "run_path": "cases/c0068/52f5d18d",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "863fafa48d0bdd913164a868612ee487",
+      "run_path": "cases/c0070/30282025",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "53ac73334b46dd89c0d25fa920453aa9",
+      "run_path": "cases/c0074/deaa3a62",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "8d22f5f962c3bcfed860b356206ae1ba",
+      "run_path": "cases/c0076/a2163aef",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "8cbd185f6b5547ad3889005a7070bdfa",
+      "run_path": "cases/c0077/e20d20ea",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "d31e50bfef11f8784b4a51912a9f4758",
+      "run_path": "cases/c0079/32fce553",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "2dabac8d1c558a6c797f9d2047134863",
+      "run_path": "cases/c0089/b6006fbf",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "b2b7fe5dc5b6a0989eacf5699a5afc48",
+      "run_path": "cases/c0091/b79438f6",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "616e50af433929de92d2a72d1efa0033",
+      "run_path": "cases/c0093/176d2735",
+      "status": "failed",
+      "outcome": "failed_final_sr"
+    },
+    {
+      "packet_id": "4453f11dd4ad4faddfed0f42423ffd05",
+      "run_path": "cases/c0094/920e74be",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "635188d71c86ab071c7c094b0d9a7f4b",
+      "run_path": "cases/c0095/650a8ad4",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    },
+    {
+      "packet_id": "fdca39bc43c0dd9acff9b014f8c557c9",
+      "run_path": "cases/c0097/da33aed5",
+      "status": "failed",
+      "outcome": "failed_no_sr"
+    }
+  ]
+}
