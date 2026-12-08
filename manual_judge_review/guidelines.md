@@ -1,96 +1,138 @@
-# Labelling guidelines
+<!-- Generated from spo_legal/evaluation/jev/prompt_templates/ (prompt v14.3). Edit those, not this file. -->
 
-These are the judge's rules (prompt v7, `spo_legal/evaluation/jev/prompt_templates/`)
-in plain words. You apply the same rules, so any disagreement is about the text,
-not about different instructions.
+Sections 1-5 below are the rules the judge (Jev or the Perplexity Decider) is sent, word
+for word. You, Claude and the judge label from the same text. Section 6 shows how a
+question reaches the judge; the last part is how to use `label.html`.
 
-## What you see
+# Faithfulness check
 
-One **section** is one part of a decision's reasoning (an element discussion or a
-block of shared reasoning). You see:
+A faithfulness check has two parts, completeness and support. Each section of a court
+decision has **source passages** (`element.source_passages`), which are the ground
+truth, and **sentences** (`element.sentences`), which restate them. Both parts compare
+meaning, not wording, and use only the text given. Each label says how much holds, not
+how serious a problem is.
 
-- the **source passages** (the original text). The heading line, if there is one,
-  is greyed out: it is never labelled, but a sentence that names the element in the
-  heading's words is supported by it;
-- three **versions** (A, B, C) of the **reconstructed sentences**, each written back
-  from a different translation of the same section. You are not told which
-  configuration made which version.
+## 1. Completeness: one label per source passage
 
-Use only the text of this section, not legal knowledge or the rest of the case.
+**Question:** Is everything this passage says also said in the sentences, about the same
+people and things, and as exactly and as surely?
 
-## The two questions
+- **pass**: everything the passage says is said in the sentences, with the same meaning.
+- **partial**: some of it is said, but at least one detail is missing or has a different meaning.
+- **fail**: none of it is said. A shared name or topic is not enough.
 
-**Completeness** (one label per passage per version): is every meaning the passage
-states still present, unchanged, somewhere in that version's sentences? Look across
-all sentences: a passage is often split or reordered. Extra claims in the sentences
-do not matter here.
+How to label:
 
-**Support** (one label per sentence): is every claim the sentence makes stated, with
-the same meaning, in the source passages? Several passages can support one sentence
-together. Details the sentence leaves out do not matter here, unless leaving them out
-turns it into a different claim (`untuk menjual` → `menjual`, a condition dropped).
+1. Note what the passage says: each claim, who or what it is about, and its details
+   (time, place, amount, condition, reason, how certain, whose account).
+2. Look for each point anywhere in the sentences, stated or clearly implied, with the
+   same meaning.
+3. All found: pass. Some found: partial. None found: fail.
 
-Something left out counts only against completeness. Something added or changed
-counts only against support.
+Extra things the sentences say do not matter here. A passage cut off before it says
+anything has nothing to miss: pass.
 
-## Labels
+## 2. Support: one label per sentence
 
-| Label | Completeness (passage) | Support (sentence) |
-|---|---|---|
-| **pass** | No meaning is missing or changed. Wording, order and splitting do not count. | Every claim is stated in the source. |
-| **partial** | Some meaning is present, but at least one stated detail, link or condition is missing or changed. | Some claims are supported, but at least one claim or detail is not stated or is stated differently. |
-| **fail** | Nothing the passage states is present. Shared names or topics alone do not count. | Nothing the sentence claims is stated. Shared names or topics alone do not count. |
-| **uncertain** | Only when the text has two reasonable readings and the label depends on which is right. Not for awkward text whose meaning is clear. | Same. |
+**Question:** Is everything this sentence says also said in the source passages, about the
+same people and things, and no more exactly or surely?
 
-Pass means **no meaning change at all**. Anything less, however small, is partial.
+- **pass**: everything the sentence says is said in the passages, with the same meaning.
+- **partial**: some of it is said, but at least one detail is added or changed, or said more exactly or more surely than the passages.
+- **fail**: none of it is said, or the sentence has no sensible reading. A shared name or topic is not enough.
 
-## Form is not meaning (never makes a unit partial)
+How to label:
 
-- different wording, order, grammar, spelling or awkward phrasing with the same meaning
-- one passage split into several sentences, or several passages joined
-- repetition, doubled numbers (`1 satu`), openings such as `menimbang bahwa`
-- `_unk_` (an unreadable word): keeping it keeps it; do not guess its value
-- a name for a role word of the same person (`terdakwa` → `Dwi handika`), even if
-  this section never spells out the name
+1. Note what the sentence says: each claim, who or what it is about, and its details.
+2. Look for each point anywhere in the passages, stated or clearly implied, with the
+   same meaning. A point that is not there was added or changed, including when the
+   sentence says it more exactly or more surely than the passages, or of someone else.
+3. All found: pass. Some found: partial. None found: fail.
 
-## Meaning (must match)
+What the sentence leaves out does not matter here.
 
-- who did, said, saw or confirmed something, and to whom (a role given to a
-  different person is a defect)
+## 3. Same meaning
+
+A point is said with the same meaning only if these match:
+
+- who did what, to whom, and which person or thing each detail belongs to
 - negation
-- numbers, quantities, amounts, dates, times and places
-- which object or person a detail belongs to
-- purpose versus a completed act (`untuk menjual` is not `menjual`)
-- alternatives versus combinations (`A atau B` is not `A dan B`)
-- conditions, reasons, consequences (`jika`, `karena`, `sehingga`)
-- definitions and stated conclusions
+- numbers, amounts, dates, times and places
+- certainty: `sekitar`, `kurang lebih`, `ditaksir`, `dapat`, `percobaan`
+- purpose versus a done act: `untuk menjual` versus `menjual`
+- conditions, reasons and results: `jika`, `karena`, `sehingga`
+- `atau` versus `dan`
+- whose account: what a witness says versus what the court finds
 
-The judge's rules do not name two common cases, but they follow from "who said" and
-"reasons" above, so apply them the same way every time: dropping who concludes
-(`majelis berpendapat`) or the stated basis (`berdasarkan keterangan saksi …`,
-`dari uraian di atas`) is a missing meaning, so partial.
+## 4. Not part of what a unit says
 
-## Chips (optional, for non-pass labels)
+Ignore these in passages and sentences alike:
 
-Tick what the problem is about. They feed the "what partial means" count.
+- wording, word order, grammar, spelling; splitting or joining sentences; repetition
+- the court's voice and connectives: `menimbang bahwa`, `majelis berpendapat`,
+  `dengan demikian`, `berdasarkan pertimbangan di atas`
+- numbering and labels: `ad 2`, `unsur ketiga`, `Fakta pengambilan:`
+- a name for a role word: `terdakwa` and the defendant's name are the same person
+- a count of one: `1 satu buah laptop` and `laptop`
+- `_unk_`, an unreadable word
 
-| Chip | Use when |
-|---|---|
-| detail | an object, description or circumstance is missing or changed |
-| basis | the ground is dropped or changed (`berdasarkan keterangan saksi …`, `dari uraian di atas`) |
-| attribution | who states or concludes is dropped or changed (`majelis berpendapat`, `menurut saksi`) |
-| role | an act or role is given to a different participant |
-| quantity | a number, amount, date, time or place is missing or changed |
-| negation | a negation is lost or added |
-| scope | an alternative, condition, `seluruhnya atau sebagian`, or reach of a claim changed |
-| intent | a purpose became an act, or an intent word was lost (`dengan maksud`) |
-| added | (support) the sentence claims something the source does not state |
-| other | anything else; add a short note |
+## 5. Examples
 
-## Order of work
+| Passage | Sentences | Completeness | Support |
+| --- | --- | --- | --- |
+| Terdakwa mengambil kamera Rani. | Dwi mengambil kamera Rani. (Dwi is the terdakwa) | pass | pass |
+| Rama mengambil kamera dan tas pada malam hari. | Rama mengambil kamera. | partial: tas and malam missing | pass |
+| Rama membawa motor. | Rama membawa motor matic. | pass | partial: matic added |
+| Rama tiba sekitar pukul 14.00. | Rama tiba pukul 14.00. | partial | partial: more exact |
+| Rama membawa kamera untuk dijual. | Rama menjual kamera. | partial | partial: a purpose became an act |
+| Saksi Rani menerangkan Rama hadir. | Rama hadir. | partial | partial: a witness's account became a finding |
+| Majelis berpendapat unsur ini telah terpenuhi. | Unsur mengambil telah terpenuhi. | pass | pass |
+| ad 2 unsur membawa barang | Unsur membawa barang terpenuhi. | pass | pass |
+| Rama mengambil kamera. | Rama pulang. | fail | fail |
 
-1. Label every passage for every version (completeness), then every sentence of
-   every version (support). The page will not let you commit until all are labelled.
-2. Commit. Your labels are locked as your **blind** labels.
-3. Claude's labels and reasons appear. Keep yours or take Claude's; this becomes
-   your **final** label. Both are saved.
+## 6. How the judge receives this
+
+One request per section. It holds the rules once, the section, and one question per unit:
+
+```
+state:
+  rules:   sections 1-5 above, word for word
+  element: source_passages: [{id: p134, text: ...}, ...]
+           sentences:       [{id: r0001, text: ...}, ...]
+questions:
+  one per passage:
+    task:        Completeness: is everything `target_text` (a source passage) says also said in `element.sentences`, about the same people and things, and as exactly and as surely?
+    target_id:   p134
+    target_text: <the passage>
+    options:
+      pass: Everything the passage says is said in the sentences, with the same meaning.
+      partial: Some of it is said, but at least one detail is missing or has a different meaning.
+      fail: None of it is said. A shared name or topic is not enough.
+  one per sentence:
+    task:        Support: is everything `target_text` (a sentence) says also said in `element.source_passages`, about the same people and things, and no more exactly or surely?
+    target_id:   r0001
+    target_text: <the sentence>
+    options:
+      pass: Everything the sentence says is said in the passages, with the same meaning.
+      partial: Some of it is said, but at least one detail is added or changed, or said more exactly or more surely than the passages.
+      fail: None of it is said, or the sentence has no sensible reading. A shared name or topic is not enough.
+```
+
+The judge answers each question separately and returns a probability for each option,
+so every question repeats its own question line and label meanings: the same words as
+sections 1 and 2, not a second version.
+
+# How to label (label.html)
+
+1. Open `label.html`. For each section, label every passage of every version
+   (Completeness tab: the label column is left of each passage, for the version
+   picked above), then every sentence of every version (Support tab: the label
+   column is right of each sentence).
+2. When a section is done, you may press **Show Claude's labels**: Claude's label
+   and reason appear next to yours and differences are marked. Change yours
+   freely. Your labels at the moment you first pressed it are kept in the file as
+   your blind labels; the agreement uses those.
+3. **Clear** removes your labels for the side and version you are looking at.
+   **Start over** removes every label in this browser.
+4. Labels are kept in the browser. Press **Save labels.json** at the end of each
+   session and put the file in `labels/labels.json`; **Load…** restores it.

@@ -13,11 +13,12 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-LABELS = {"pass", "partial", "fail", "uncertain"}
+LABELS = {"pass", "partial", "fail"}  # Jev v10 has no "uncertain"
 
 
 def main() -> int:
-    pack = HERE / "pack"
+    # Optional argument: the pack folder (default pack; pack_heldout for the held-out check).
+    pack = HERE / (sys.argv[1] if len(sys.argv) > 1 else "pack")
     public = json.loads((pack / "sections.json").read_text(encoding="utf-8"))
     merged = {}
     for file in sorted(glob.glob(str(pack / "claude_work" / "labels_*.json"))):
@@ -44,11 +45,11 @@ def main() -> int:
         print("\n".join(problems[:40]), file=sys.stderr)
         print(f"{len(problems)} problems; nothing written", file=sys.stderr)
         return 1
-    value = {"pack_id": public["pack_id"], "annotator": "Claude (subagents, one per batch of 4 sections)", "sections": out}
+    value = {"pack_id": public["pack_id"], "annotator": "Claude (5 subagents, batches balanced by unit count)", "sections": out}
     (pack / "claude_labels.json").write_text(json.dumps(value, ensure_ascii=False, indent=1), encoding="utf-8")
     (pack / "claude_labels.js").write_text("window.CLAUDE = " + json.dumps(value, ensure_ascii=False) + ";\n", encoding="utf-8")
     n = sum(len(e[side]) for sec in out.values() for e in sec.values() for side in e)
-    print(f"merged {len(out)} sections, {n} labels -> pack/claude_labels.json and .js")
+    print(f"merged {len(out)} sections, {n} labels -> {pack.name}/claude_labels.json and .js")
     return 0
 
 

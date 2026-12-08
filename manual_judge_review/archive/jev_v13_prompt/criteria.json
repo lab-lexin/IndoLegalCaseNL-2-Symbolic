@@ -1,0 +1,12 @@
+{
+  "source": {
+    "pass": "Everything the target passage states follows from the candidate sentences. Wording, order, splitting, connectives and names for role words do not count.",
+    "partial": "Some of it follows, but at least one detail, link, qualifier or condition is missing, changed, or stated less exactly or less certainly.",
+    "fail": "Nothing it states follows. Shared names or topics alone do not count."
+  },
+  "candidate": {
+    "pass": "Everything the target sentence states follows from the source passages. A name used for a role word in them (terdakwa, saksi korban) is that participant.",
+    "partial": "Some of it follows, but at least one claim or detail does not follow, is changed, or is stated more exactly, more certainly or more widely than the passages state it.",
+    "fail": "Nothing it states follows, or it has no sensible reading. Shared names or topics alone do not count."
+  }
+}
