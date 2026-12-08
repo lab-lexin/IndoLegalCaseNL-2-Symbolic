@@ -41,6 +41,14 @@ python -B -X utf8 scripts/run_experiment.py --config configs/experiments/sft-dat
 python -B -X utf8 scripts/run_experiment.py --config configs/experiments/sft-dataset-creation-v027/batches/train_009.json --env-file .env.local
 ~~~
 
+`train_010` was stopped by killing its process on 30 November (5 cases done, 4 inside
+Unpack). A killed process leaves its open call as `request_state: "uncertain"`, and
+resume refuses that on Windows/hosted endpoints
+(`resume_uncertain_request_requires_confirmed_server_shutdown`). With the client dead
+and no local server, nothing can still arrive, so those four Unpack records were set
+to `client_aborted` (originals in `superseded/train_010_resume_20261130/`). Resuming
+replays Entities, References and Division from their checkpoints and calls only Unpack.
+
 `train_006` stopped after 16 cases on 22 November, before the legacy cleanup
 (a0's LLM correction and the old `translation_outcome` retired); the code changed, so
 it cannot resume. Run `train_006_r2.json` instead (the same 100 cases, from the
