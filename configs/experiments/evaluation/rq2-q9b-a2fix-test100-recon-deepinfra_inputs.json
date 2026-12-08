@@ -1,0 +1,571 @@
+{
+  "entries": [
+    {
+      "packet_id": "53cac13cb3592df9c7bd119e65cc2b3e",
+      "case_label": "53cac13cb3592df9c7bd119e65cc2b3e",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0002/fbc3169a/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0002/fbc3169a/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0002/fbc3169a"
+    },
+    {
+      "packet_id": "34555052fdfe9f9badcdbb0de63397e7",
+      "case_label": "34555052fdfe9f9badcdbb0de63397e7",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0003/13a1b28d/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0003/13a1b28d/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0003/13a1b28d"
+    },
+    {
+      "packet_id": "9ea326ece0b52e8c0a082f8d563e69c7",
+      "case_label": "9ea326ece0b52e8c0a082f8d563e69c7",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0004/ec08ace2/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0004/ec08ace2/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0004/ec08ace2"
+    },
+    {
+      "packet_id": "d6f74aebced2cef9d442b662c88bca7f",
+      "case_label": "d6f74aebced2cef9d442b662c88bca7f",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0005/2d715e46/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0005/2d715e46/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0005/2d715e46"
+    },
+    {
+      "packet_id": "5ddb6025c6114b66a106a5a32485f4d1",
+      "case_label": "5ddb6025c6114b66a106a5a32485f4d1",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0007/013bb4b9/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0007/013bb4b9/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0007/013bb4b9"
+    },
+    {
+      "packet_id": "fe42657c9c7678150d47131605f20e9e",
+      "case_label": "fe42657c9c7678150d47131605f20e9e",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0009/b03d2ee0/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0009/b03d2ee0/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0009/b03d2ee0"
+    },
+    {
+      "packet_id": "3e6d7613c8f29b2cf099586e58f607b0",
+      "case_label": "3e6d7613c8f29b2cf099586e58f607b0",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0010/02814ae4/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0010/02814ae4/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0010/02814ae4"
+    },
+    {
+      "packet_id": "a6d919ccbfbd68b5c1e68f41302f106c",
+      "case_label": "a6d919ccbfbd68b5c1e68f41302f106c",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0011/d9f1718c/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0011/d9f1718c/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0011/d9f1718c"
+    },
+    {
+      "packet_id": "513c07aa8433076a35ec46808054951c",
+      "case_label": "513c07aa8433076a35ec46808054951c",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0012/cfa5e51f/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0012/cfa5e51f/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0012/cfa5e51f"
+    },
+    {
+      "packet_id": "6df0ca46eb313fdbfcdc2941cb05f48d",
+      "case_label": "6df0ca46eb313fdbfcdc2941cb05f48d",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0013/dc6a11f2/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0013/dc6a11f2/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0013/dc6a11f2"
+    },
+    {
+      "packet_id": "0d4030e2d600b4880c8219d96630cf62",
+      "case_label": "0d4030e2d600b4880c8219d96630cf62",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0014/1a91fbad/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0014/1a91fbad/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0014/1a91fbad"
+    },
+    {
+      "packet_id": "3e73cf0fda36d6a883be275b1a777aab",
+      "case_label": "3e73cf0fda36d6a883be275b1a777aab",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0015/4dd40273/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0015/4dd40273/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0015/4dd40273"
+    },
+    {
+      "packet_id": "985baaadfbeeb97cd11fc66b911fbddb",
+      "case_label": "985baaadfbeeb97cd11fc66b911fbddb",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0016/a8eaa153/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0016/a8eaa153/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0016/a8eaa153"
+    },
+    {
+      "packet_id": "77c78c29f374878b815f521abe3c12ab",
+      "case_label": "77c78c29f374878b815f521abe3c12ab",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0017/512a4a04/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0017/512a4a04/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0017/512a4a04"
+    },
+    {
+      "packet_id": "f2e2e3d2ce3c26671b06ed766d0003c7",
+      "case_label": "f2e2e3d2ce3c26671b06ed766d0003c7",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0018/c22a554d/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0018/c22a554d/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0018/c22a554d"
+    },
+    {
+      "packet_id": "b7a37c1ba5aeaca275914057e795f8e2",
+      "case_label": "b7a37c1ba5aeaca275914057e795f8e2",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0019/9b0802b2/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0019/9b0802b2/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0019/9b0802b2"
+    },
+    {
+      "packet_id": "d52a82fa763187aa6368cc22240dfdf1",
+      "case_label": "d52a82fa763187aa6368cc22240dfdf1",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0020/65ab8fe6/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0020/65ab8fe6/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0020/65ab8fe6"
+    },
+    {
+      "packet_id": "210dcfef0b76629b13f2e322f7951ea8",
+      "case_label": "210dcfef0b76629b13f2e322f7951ea8",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0021/2590b3ba/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0021/2590b3ba/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0021/2590b3ba"
+    },
+    {
+      "packet_id": "affd4c07b02e2ac1ca7104ede6fc861c",
+      "case_label": "affd4c07b02e2ac1ca7104ede6fc861c",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0022/0957b3ed/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0022/0957b3ed/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0022/0957b3ed"
+    },
+    {
+      "packet_id": "d6d618b3761a8b9bd52f98bcfba7f904",
+      "case_label": "d6d618b3761a8b9bd52f98bcfba7f904",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0023/ca263fb0/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0023/ca263fb0/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0023/ca263fb0"
+    },
+    {
+      "packet_id": "265f239a0f9cd5e9c076323564a728af",
+      "case_label": "265f239a0f9cd5e9c076323564a728af",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0025/27fbfb78/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0025/27fbfb78/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0025/27fbfb78"
+    },
+    {
+      "packet_id": "0a2de89f4d90e9ff07ee4a72fba1150f",
+      "case_label": "0a2de89f4d90e9ff07ee4a72fba1150f",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0026/1bcdcd18/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0026/1bcdcd18/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0026/1bcdcd18"
+    },
+    {
+      "packet_id": "c78c14fc6544afa1511a6b64bba80075",
+      "case_label": "c78c14fc6544afa1511a6b64bba80075",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0027/116532a7/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0027/116532a7/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0027/116532a7"
+    },
+    {
+      "packet_id": "30ac1ed2a9e9926c27cf775a3c1f63e7",
+      "case_label": "30ac1ed2a9e9926c27cf775a3c1f63e7",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0028/b22a0d06/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0028/b22a0d06/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0028/b22a0d06"
+    },
+    {
+      "packet_id": "aefcf501f00dd6f6dc54ff7baf9e6a8f",
+      "case_label": "aefcf501f00dd6f6dc54ff7baf9e6a8f",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0030/0db103fb/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0030/0db103fb/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0030/0db103fb"
+    },
+    {
+      "packet_id": "2a528939b1d90d93cfc358730e1edc15",
+      "case_label": "2a528939b1d90d93cfc358730e1edc15",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0032/ec5ad137/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0032/ec5ad137/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0032/ec5ad137"
+    },
+    {
+      "packet_id": "3c2708817cfb99ada04c19809eba273e",
+      "case_label": "3c2708817cfb99ada04c19809eba273e",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0033/7ac8ab0f/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0033/7ac8ab0f/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0033/7ac8ab0f"
+    },
+    {
+      "packet_id": "5518ddca130e6f77c507480e45eeb9a8",
+      "case_label": "5518ddca130e6f77c507480e45eeb9a8",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0035/da8c01d5/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0035/da8c01d5/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0035/da8c01d5"
+    },
+    {
+      "packet_id": "8c72f9d171897a29c699725754615b7c",
+      "case_label": "8c72f9d171897a29c699725754615b7c",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0036/80e455e1/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0036/80e455e1/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0036/80e455e1"
+    },
+    {
+      "packet_id": "6bdcb4af7f7b10b201d637b959344490",
+      "case_label": "6bdcb4af7f7b10b201d637b959344490",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0037/227524bd/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0037/227524bd/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0037/227524bd"
+    },
+    {
+      "packet_id": "3e9b984e21858c6e01c8dca7452c4103",
+      "case_label": "3e9b984e21858c6e01c8dca7452c4103",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0038/2f9f632d/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0038/2f9f632d/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0038/2f9f632d"
+    },
+    {
+      "packet_id": "9ab67e3133fb780372828088d89b8a19",
+      "case_label": "9ab67e3133fb780372828088d89b8a19",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0039/3c3d5673/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0039/3c3d5673/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0039/3c3d5673"
+    },
+    {
+      "packet_id": "efc6e4ba122ecc4bc0d8dd2ed292a431",
+      "case_label": "efc6e4ba122ecc4bc0d8dd2ed292a431",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0040/373ec87b/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0040/373ec87b/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0040/373ec87b"
+    },
+    {
+      "packet_id": "0fed387c50edbfbc56cc24ba92048fb0",
+      "case_label": "0fed387c50edbfbc56cc24ba92048fb0",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0041/40e5cd71/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0041/40e5cd71/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0041/40e5cd71"
+    },
+    {
+      "packet_id": "5c32636dc689d746d27ce4e41ac810dd",
+      "case_label": "5c32636dc689d746d27ce4e41ac810dd",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0042/11cc07e9/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0042/11cc07e9/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0042/11cc07e9"
+    },
+    {
+      "packet_id": "9b90efb7b915efc5cfc9dac82b470a61",
+      "case_label": "9b90efb7b915efc5cfc9dac82b470a61",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0043/f7db147c/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0043/f7db147c/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0043/f7db147c"
+    },
+    {
+      "packet_id": "66d30f34268bfbd0623538c23e1a22af",
+      "case_label": "66d30f34268bfbd0623538c23e1a22af",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0045/1d4f69bf/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0045/1d4f69bf/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0045/1d4f69bf"
+    },
+    {
+      "packet_id": "889627ae7ea1d06c2f42e785286d7247",
+      "case_label": "889627ae7ea1d06c2f42e785286d7247",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0047/58fc88f5/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0047/58fc88f5/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0047/58fc88f5"
+    },
+    {
+      "packet_id": "92e92024704aca42bec982fc105d95ee",
+      "case_label": "92e92024704aca42bec982fc105d95ee",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0048/0e844f5c/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0048/0e844f5c/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0048/0e844f5c"
+    },
+    {
+      "packet_id": "dd91e5083363ec45b45e4133b5f1ab45",
+      "case_label": "dd91e5083363ec45b45e4133b5f1ab45",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0049/e97e73d4/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0049/e97e73d4/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0049/e97e73d4"
+    },
+    {
+      "packet_id": "8cd88f885b6100af788bf8094f1cd45f",
+      "case_label": "8cd88f885b6100af788bf8094f1cd45f",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0050/f8cd29b6/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0050/f8cd29b6/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0050/f8cd29b6"
+    },
+    {
+      "packet_id": "84f1bd8f976fec5112372cc76f576973",
+      "case_label": "84f1bd8f976fec5112372cc76f576973",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0051/c9b0ad51/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0051/c9b0ad51/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0051/c9b0ad51"
+    },
+    {
+      "packet_id": "d50bc64849a6a1bec9292292397ace80",
+      "case_label": "d50bc64849a6a1bec9292292397ace80",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0053/4d8818d7/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0053/4d8818d7/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0053/4d8818d7"
+    },
+    {
+      "packet_id": "693614557c879b6ea3fc2935cd7e433d",
+      "case_label": "693614557c879b6ea3fc2935cd7e433d",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0054/10542571/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0054/10542571/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0054/10542571"
+    },
+    {
+      "packet_id": "6defe99e69cdc481c1ce9a51a70b1d2f",
+      "case_label": "6defe99e69cdc481c1ce9a51a70b1d2f",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0056/b4f90625/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0056/b4f90625/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0056/b4f90625"
+    },
+    {
+      "packet_id": "7f38b7cc1ae92904fddb9f2c15b710b5",
+      "case_label": "7f38b7cc1ae92904fddb9f2c15b710b5",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0057/f83dd01d/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0057/f83dd01d/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0057/f83dd01d"
+    },
+    {
+      "packet_id": "984b88aed4f7bf6b47651786cff3c884",
+      "case_label": "984b88aed4f7bf6b47651786cff3c884",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0058/6ce84f5c/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0058/6ce84f5c/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0058/6ce84f5c"
+    },
+    {
+      "packet_id": "54b74c5b43d7819a2d04743d5d82a917",
+      "case_label": "54b74c5b43d7819a2d04743d5d82a917",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0059/f429679d/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0059/f429679d/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0059/f429679d"
+    },
+    {
+      "packet_id": "24f0d493844f11a8c71536da20c8a357",
+      "case_label": "24f0d493844f11a8c71536da20c8a357",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0060/c9620292/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0060/c9620292/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0060/c9620292"
+    },
+    {
+      "packet_id": "e26cbb456b4ca3787cc762e951fc5d74",
+      "case_label": "e26cbb456b4ca3787cc762e951fc5d74",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0062/825cb80e/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0062/825cb80e/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0062/825cb80e"
+    },
+    {
+      "packet_id": "4fd4bafbec6805678d3c78150ba02f3c",
+      "case_label": "4fd4bafbec6805678d3c78150ba02f3c",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0064/c0203866/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0064/c0203866/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0064/c0203866"
+    },
+    {
+      "packet_id": "24faeb69f70f98f864f5a1dacf3d217f",
+      "case_label": "24faeb69f70f98f864f5a1dacf3d217f",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0065/fa550a92/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0065/fa550a92/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0065/fa550a92"
+    },
+    {
+      "packet_id": "753a87fa9d8fb464335383ce592f7c5a",
+      "case_label": "753a87fa9d8fb464335383ce592f7c5a",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0066/578b7f11/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0066/578b7f11/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0066/578b7f11"
+    },
+    {
+      "packet_id": "4ef6c4fd4e1d67adbe447df1b7c62565",
+      "case_label": "4ef6c4fd4e1d67adbe447df1b7c62565",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0067/ef99023b/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0067/ef99023b/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0067/ef99023b"
+    },
+    {
+      "packet_id": "50411e928a9b5bf7abcd6bbcb431b0aa",
+      "case_label": "50411e928a9b5bf7abcd6bbcb431b0aa",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0068/b2287e4d/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0068/b2287e4d/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0068/b2287e4d"
+    },
+    {
+      "packet_id": "863fafa48d0bdd913164a868612ee487",
+      "case_label": "863fafa48d0bdd913164a868612ee487",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0070/12e5dd80/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0070/12e5dd80/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0070/12e5dd80"
+    },
+    {
+      "packet_id": "a3c72404b9428be782f3417a42f833b0",
+      "case_label": "a3c72404b9428be782f3417a42f833b0",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0071/6493f99f/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0071/6493f99f/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0071/6493f99f"
+    },
+    {
+      "packet_id": "a05bcf228e8c516d5707fc92bc1b0fb1",
+      "case_label": "a05bcf228e8c516d5707fc92bc1b0fb1",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0072/d6dc717c/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0072/d6dc717c/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0072/d6dc717c"
+    },
+    {
+      "packet_id": "639f0c181aa3cd9ee894a2c065d8dfd9",
+      "case_label": "639f0c181aa3cd9ee894a2c065d8dfd9",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0073/f05dd0c3/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0073/f05dd0c3/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0073/f05dd0c3"
+    },
+    {
+      "packet_id": "53ac73334b46dd89c0d25fa920453aa9",
+      "case_label": "53ac73334b46dd89c0d25fa920453aa9",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0074/c4823ff2/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0074/c4823ff2/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0074/c4823ff2"
+    },
+    {
+      "packet_id": "c21ba53310511e1d152634fe30975156",
+      "case_label": "c21ba53310511e1d152634fe30975156",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0075/9f084306/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0075/9f084306/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0075/9f084306"
+    },
+    {
+      "packet_id": "8d22f5f962c3bcfed860b356206ae1ba",
+      "case_label": "8d22f5f962c3bcfed860b356206ae1ba",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0076/62222969/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0076/62222969/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0076/62222969"
+    },
+    {
+      "packet_id": "d584ddae1686cc45640791419d793f2f",
+      "case_label": "d584ddae1686cc45640791419d793f2f",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0078/156caafe/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0078/156caafe/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0078/156caafe"
+    },
+    {
+      "packet_id": "d31e50bfef11f8784b4a51912a9f4758",
+      "case_label": "d31e50bfef11f8784b4a51912a9f4758",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0079/1df3ecb2/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0079/1df3ecb2/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0079/1df3ecb2"
+    },
+    {
+      "packet_id": "75ab21ebbfd3437880191646077e4a9f",
+      "case_label": "75ab21ebbfd3437880191646077e4a9f",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0080/b1ff59c6/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0080/b1ff59c6/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0080/b1ff59c6"
+    },
+    {
+      "packet_id": "1351a0681feea945472206bbed8a6092",
+      "case_label": "1351a0681feea945472206bbed8a6092",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0081/91133ade/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0081/91133ade/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0081/91133ade"
+    },
+    {
+      "packet_id": "518ee77f79120359539ea1e38f96e289",
+      "case_label": "518ee77f79120359539ea1e38f96e289",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0082/e41c7b18/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0082/e41c7b18/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0082/e41c7b18"
+    },
+    {
+      "packet_id": "698c355d6f66cc6e7709f06ec7518c0e",
+      "case_label": "698c355d6f66cc6e7709f06ec7518c0e",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0083/4934a79d/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0083/4934a79d/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0083/4934a79d"
+    },
+    {
+      "packet_id": "40c5528e093fd335e042e9eb5164ba60",
+      "case_label": "40c5528e093fd335e042e9eb5164ba60",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0084/f4ada494/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0084/f4ada494/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0084/f4ada494"
+    },
+    {
+      "packet_id": "56b28516f2339723c3e53b9cc8c27f9d",
+      "case_label": "56b28516f2339723c3e53b9cc8c27f9d",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0085/09a12435/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0085/09a12435/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0085/09a12435"
+    },
+    {
+      "packet_id": "84fe7e11db5d4cd4d74ba7e154946c57",
+      "case_label": "84fe7e11db5d4cd4d74ba7e154946c57",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0086/22487401/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0086/22487401/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0086/22487401"
+    },
+    {
+      "packet_id": "35d5e0b1bd4508cb07530bd3bd30622e",
+      "case_label": "35d5e0b1bd4508cb07530bd3bd30622e",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0088/ecc472cf/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0088/ecc472cf/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0088/ecc472cf"
+    },
+    {
+      "packet_id": "2dabac8d1c558a6c797f9d2047134863",
+      "case_label": "2dabac8d1c558a6c797f9d2047134863",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0089/478cc757/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0089/478cc757/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0089/478cc757"
+    },
+    {
+      "packet_id": "7a39a84c0a3c9fe85da0b5cb5b7a643c",
+      "case_label": "7a39a84c0a3c9fe85da0b5cb5b7a643c",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0090/a0a65e86/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0090/a0a65e86/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0090/a0a65e86"
+    },
+    {
+      "packet_id": "b2b7fe5dc5b6a0989eacf5699a5afc48",
+      "case_label": "b2b7fe5dc5b6a0989eacf5699a5afc48",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0091/41b9af3d/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0091/41b9af3d/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0091/41b9af3d"
+    },
+    {
+      "packet_id": "c06bce05cb486b84b1eb94ea6f854fcc",
+      "case_label": "c06bce05cb486b84b1eb94ea6f854fcc",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0092/544b21ec/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0092/544b21ec/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0092/544b21ec"
+    },
+    {
+      "packet_id": "4453f11dd4ad4faddfed0f42423ffd05",
+      "case_label": "4453f11dd4ad4faddfed0f42423ffd05",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0094/c5f873a3/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0094/c5f873a3/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0094/c5f873a3"
+    },
+    {
+      "packet_id": "1d1f858101432f105dcaedc421235fa9",
+      "case_label": "1d1f858101432f105dcaedc421235fa9",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0096/16dd0f49/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0096/16dd0f49/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0096/16dd0f49"
+    },
+    {
+      "packet_id": "fdca39bc43c0dd9acff9b014f8c557c9",
+      "case_label": "fdca39bc43c0dd9acff9b014f8c557c9",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0097/01f76546/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0097/01f76546/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0097/01f76546"
+    },
+    {
+      "packet_id": "407d18fadeb39b21a89ee2c8b02b5b83",
+      "case_label": "407d18fadeb39b21a89ee2c8b02b5b83",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0098/8f651eb9/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0098/8f651eb9/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0098/8f651eb9"
+    },
+    {
+      "packet_id": "02e15b90b06a9f63c39a4c5f9c3d5861",
+      "case_label": "02e15b90b06a9f63c39a4c5f9c3d5861",
+      "packet_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0100/807dc2d1/01_inputs/packet.json",
+      "representation_file": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0100/807dc2d1/05_final/representation.json",
+      "origin_run": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01/cases/c0100/807dc2d1"
+    }
+  ]
+}

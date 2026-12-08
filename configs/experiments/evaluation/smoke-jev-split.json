@@ -1,0 +1,22 @@
+{
+  "format_version": 1,
+  "operation": "evaluate",
+  "experiment_id": "smoke-jev-split",
+  "purpose": "development",
+  "manifest": "configs/experiments/evaluation/smoke-jev-split_inputs.json",
+  "evaluation": {
+    "method": "reconstruction",
+    "backend": "jev",
+    "style": "granular",
+    "model": {
+      "provider": "openrouter",
+      "name": "typesafe/jev-1.14",
+      "connection_config": "configs/connections/openrouter_jev.json",
+      "request_timeout_seconds": 600
+    }
+  },
+  "execution": {
+    "stop_on_failure": false
+  },
+  "output_root": "runs"
+}

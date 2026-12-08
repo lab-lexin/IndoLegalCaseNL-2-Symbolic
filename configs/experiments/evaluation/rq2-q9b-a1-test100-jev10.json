@@ -1,0 +1,23 @@
+{
+  "format_version": 1,
+  "operation": "evaluate",
+  "experiment_id": "rq2-q9b-a1-test100-jev10",
+  "purpose": "evaluation",
+  "manifest": "configs/experiments/evaluation/rq2-q9b-a1-test100-jev10_inputs.json",
+  "evaluation": {
+    "method": "reconstruction",
+    "backend": "jev",
+    "style": "granular",
+    "model": {
+      "provider": "openrouter",
+      "name": "typesafe/jev-1.14",
+      "connection_config": "configs/connections/openrouter_jev.json",
+      "request_timeout_seconds": 600
+    }
+  },
+  "execution": {
+    "stop_on_failure": false,
+    "concurrency": 4
+  },
+  "output_root": "runs"
+}
