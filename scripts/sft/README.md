@@ -76,8 +76,8 @@ data/sft/theft/
     final_w0_fs_v001/         SR targets, few-shot student prompt
     final_w1_zs_v001/         property-tree targets, zero-shot
     final_w1_fs_v001/         property-tree targets, few-shot
-  tokenized/qwen9b_final_*/   token counts per pair (written on the GPU machine by
-                              `python -m training profile`, part of fine-tuning)
+  tokenized/qwen9b_final_*/   token counts per pair (written by scripts/rq3/02_profile.py,
+                              part of fine-tuning)
   cases.csv                   (our data only) every case: batch, outcome, became a pair or not
   ASSEMBLY.md, assembly/      (our data only) how our runs were put into this layout
 ```

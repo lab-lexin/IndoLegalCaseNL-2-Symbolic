@@ -4,11 +4,11 @@
   "model": {
     "repository": "Qwen/Qwen3.5-9B",
     "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
-    "served_name": "spo-qwen35-9b-final-w0-zs-e10",
+    "served_name": "spo-qwen35-9b-final-w1-fs-e20",
     "dtype": "bfloat16",
     "local_export": {
-      "path": "work/training/exports/qwen35_9b_final_w0_zs_e10_merged_v001",
-      "manifest_sha256": "FILL_AFTER_EXPORT"
+      "path": "work/training/exports/qwen35_9b_final_w1_fs_e20_merged_v001",
+      "manifest_sha256": "a6aa562e07622e6efd370874e46d17f429295199bd2e84a5afee51206d776abb"
     }
   },
   "server": {

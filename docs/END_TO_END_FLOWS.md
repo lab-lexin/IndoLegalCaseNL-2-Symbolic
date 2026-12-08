@@ -69,12 +69,12 @@ Codex session. **human** is manual labelling.
 | 9 | plan teacher batches | code | `scripts/sft/01_plan_batches.py` | none |
 | 10 | teacher generation | API | `scripts/sft/02_generate.py` | none (G6 fixed) |
 | 11 | prepare targets | code | `scripts/sft/03_prepare.py` | none |
-| 12 | tokenize and profile | code | `python -m training profile` | none |
-| 13 | train | GPU | `work/training/run_sft_final.sh` | G8 |
-| 14 | export checkpoints | GPU | same script | G8, G9 |
-| 15 | translate validation | GPU | same script | G8 |
-| 16 | choose checkpoint | code | `work/training/pick_checkpoint.py` | G8 |
-| 17 | translate test100 | GPU | same script | G8 |
+| 12 | tokenize and profile | code | `scripts/rq3/02_profile.py` | none |
+| 13 | train | GPU | `scripts/rq3/03_train.py` | none (G8 fixed) |
+| 14 | export checkpoints | GPU | `scripts/rq3/04_export.py` | none (G9 fixed) |
+| 15 | translate validation | GPU | `scripts/rq3/05_validate.py` | none |
+| 16 | choose checkpoint | code | `scripts/rq3/05_validate.py` | none |
+| 17 | translate test100 | GPU | `scripts/rq3/06_test.py` | none |
 | 18 | reconstruct | API | `scripts/reconstruct_groups.py` | G5, G10 |
 | 19 | judge | API | `scripts/judge_groups.py` | G5, G10 |
 | 20 | judge review | human | `manual_judge_review/{sample,report}.py` | run names are constants in the script |
@@ -100,6 +100,11 @@ four models and runs RQ2 and RQ1 with fixed run IDs; settings in `configs/rq1/`,
 their names; `configs/rq{1,2}/runs.json` maps each condition to its folder.
 `scripts/check_prompt_replay.py` rebuilt all 3,681 recorded calls of the nine thesis runs
 with today's code, byte-identical. Development configs moved to `configs/archive/`.
+
+Steps 12-17 (8 December): `scripts/rq3/run_all.py` for the four final configs only;
+settings in `configs/rq3/`. Generated server profiles, experiments and plans go to
+`work/rq3/`; the run names equal ours. On our data it recomputes the four checkpoint
+choices (e20, e15, e05, e15) and finds the test runs done.
 
 Broken now:
 
@@ -136,9 +141,9 @@ Manual today:
   the planned layout.
 - **G7. The final batch list is written out twice**, in `configs/sft/prepare_zs.json`
   and `prepare_fs.json`. Kept: the two differ only in prompt style and outputs.
-- **G8. The RQ3 chain is in `work/`**, which is not in git. It contains our paths, our
+- **G8 (fixed 8 December). The RQ3 chain is in `work/`**, which is not in git. It contains our paths, our
   queue lock and one model name.
-- **G9. An export edits a config.** The chain writes the export hash into
+- **G9 (fixed 8 December). An export edits a config.** The chain writes the export hash into
   `configs/serving/sft-final/*.json` with `sed` (`FILL_AFTER_EXPORT`). A run should not
   change its own config. The hash belongs in a generated profile in the run folder.
 - **G10. Generated files are stored as configs.** Reconstruction and judge runs write

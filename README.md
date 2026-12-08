@@ -78,11 +78,18 @@ Settings are in `configs/sft/`. With our teacher outputs in `data/sft/theft/`, i
 makes no model calls; without them, step 2 runs the teacher on OpenRouter (paid).
 See [scripts/sft/README.md](scripts/sft/README.md).
 
-For direct Qwen3.5-9B LoRA, see [the SFT implementation guide](docs/SFT_IMPLEMENTATION.md).
-The separate `training` package prepares frozen pairs, profiles response-masked tokens,
-trains/saves full-state checkpoints and exports adapters or merged weights. Pilot and
-full configs live in `configs/training/`. GPU training and local fine-tuned serving
-remain unverified; the full config requires reviewed validation targets.
+## Fine-tune (RQ3)
+
+```text
+python scripts/rq3/run_all.py
+```
+
+Trains the four fine-tuned models (labelled trees or final SR, zero- or few-shot
+prompt), picks each one's checkpoint on `validation_100` and translates `test_100`
+once. Needs the GPU setup of the RQ steps and the prepared pairs above. Settings are
+in `configs/rq3/`; see [scripts/rq3/README.md](scripts/rq3/README.md). The `training`
+package (prepare, profile, train, export) and its history are described in
+[the SFT implementation guide](docs/SFT_IMPLEMENTATION.md).
 
 ## Translation methods
 
