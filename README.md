@@ -91,6 +91,18 @@ in `configs/rq3/`; see [scripts/rq3/README.md](scripts/rq3/README.md). The `trai
 package (prepare, profile, train, export) and its history are described in
 [the SFT implementation guide](docs/SFT_IMPLEMENTATION.md).
 
+## Reconstruct, judge and score
+
+```text
+python scripts/eval/run_all.py
+```
+
+Writes every final SR of the 13 thesis conditions back to text (DeepSeek v4.1 Flash),
+judges it against the source with SubQ Snap 1.3 (prompt v14.3) and writes the Chapter 4
+scores and report. With our runs in place it makes no call and checks that the saved
+configs, judge inputs and labels follow from the runs. Settings are in
+`configs/evaluation/`; see [scripts/eval/README.md](scripts/eval/README.md).
+
 ## Translation methods
 
 All methods target SR v0.2: one shared object dictionary and ordered element

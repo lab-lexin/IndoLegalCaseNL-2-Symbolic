@@ -75,10 +75,10 @@ Codex session. **human** is manual labelling.
 | 15 | translate validation | GPU | `scripts/rq3/05_validate.py` | none |
 | 16 | choose checkpoint | code | `scripts/rq3/05_validate.py` | none |
 | 17 | translate test100 | GPU | `scripts/rq3/06_test.py` | none |
-| 18 | reconstruct | API | `scripts/reconstruct_groups.py` | G5, G10 |
-| 19 | judge | API | `scripts/judge_groups.py` | G5, G10 |
+| 18 | reconstruct | API | `scripts/eval/01_reconstruct.py` | none (G5, G10 fixed) |
+| 19 | judge | API | `scripts/eval/02_judge.py` (SubQ) | none |
 | 20 | judge review | human | `manual_judge_review/{sample,report}.py` | run names are constants in the script |
-| 21 | scores and figures | code | `results_report.py` in the thesis repository | G11 |
+| 21 | scores and figures | code | `scripts/eval/03_score.py`; figures in the thesis repository | none (G11 fixed) |
 
 ## Gaps
 
@@ -106,6 +106,15 @@ settings in `configs/rq3/`. Generated server profiles, experiments and plans go 
 `work/rq3/`; the run names equal ours. On our data it recomputes the four checkpoint
 choices (e20, e15, e05, e15) and finds the test runs done.
 
+Steps 18, 19 and 21 (8 December): `scripts/eval/run_all.py` reconstructs, judges with SubQ
+and scores the 13 conditions listed in `configs/evaluation/conditions.json`; settings in
+`configs/evaluation/`. On our data it rebuilds all 13 reconstruction configs equal to ours,
+rebuilds every judge input equal to the saved one, recomputes the SubQ labels from the
+saved answers, and gives `summary.json`, `decisions.csv`, `elements.csv` and `stages.csv`
+identical to the thesis copies (SubQ and Decider). The SubQ records moved from
+`work/judge_subq/` into `runs/evaluation/`; superseded runs (Jev v10, TokenRouter, Decider
+v13) are in `runs/archive/evaluation/`. The Decider keeps its runs and configs and has no step.
+
 Broken now:
 
 - **G4 (fixed 8 December). Screening cannot run.** `data_preparation/screening.py` fingerprints
@@ -129,9 +138,11 @@ Manual today:
 - **G3. Export uses folder names we fixed by hand**, such as `theft_001/run_001`. The export
   also dropped 20 cases whose worker had no finish time. That is an accident of record
   keeping, so a fresh run would not repeat it. Replay does, from the saved records.
-- **G5. Run IDs are typed and copied.** The translation run ID is typed on the command line,
-  then copied into `reconstruct_groups.py` and `results_report.py`. The judge run names are
-  copied into `manual_judge_review/sample.py`.
+- **G5 (fixed 8 December, except the review). Run IDs are typed and copied.** The translation
+  run ID was typed on the command line, then copied into `reconstruct_groups.py` and
+  `results_report.py`. Now the evaluation steps take it from `configs/rq{1,2}/runs.json` and
+  the RQ3 checkpoint choice. The judge run names are still copied into
+  `manual_judge_review/sample.py` (step 20, not yet tidied).
 - **G6 (fixed 8 December). Teacher batches were repaired by hand.** `train_005_rest`, `train_006_r2` and
   `train_008_rest` were written by hand. Two attempts were moved to `superseded/`. Four
   records were edited to `client_aborted`. The recorded reasons are code changes during
@@ -146,13 +157,14 @@ Manual today:
 - **G9 (fixed 8 December). An export edits a config.** The chain writes the export hash into
   `configs/serving/sft-final/*.json` with `sed` (`FILL_AFTER_EXPORT`). A run should not
   change its own config. The hash belongs in a generated profile in the run folder.
-- **G10. Generated files are stored as configs.** Reconstruction and judge runs write
-  `<id>.json`, `<id>_inputs.json` and `<id>_excluded.json` into
-  `configs/experiments/evaluation/`. These are results of an earlier step. RQ3 has no
-  reconstruct or judge group yet. `reconstruct_groups.py`, `judge_groups.py` and
-  `prepare_judge_run.py` are not committed yet.
-- **G11. The numbers are computed in the thesis repository**, with run names as constants.
-  RQ3 is not in its condition list.
+- **G10 (fixed 8 December). Generated files are stored as configs.** Reconstruction and judge
+  runs wrote `<id>.json`, `<id>_inputs.json` and `<id>_excluded.json` into
+  `configs/experiments/evaluation/`. Those of our final runs stay there as the record their
+  runs hash; step 18 rebuilds and compares them, and writes any new one to `work/eval/`.
+  The SubQ judge keeps its inputs in its run folder (`pairs/`).
+- **G11 (fixed 8 December). The numbers were computed in the thesis repository**, with run
+  names as constants. Now `scripts/eval/03_score.py` does it from
+  `configs/evaluation/conditions.json`, RQ3 included; the thesis `results_report.py` calls it.
 - **G13 (lock files added 8 December). Environments exist only on the DGX**
   (`work/serving/environments/vllm032`, `work/training/unsloth-environment`). Their
   `pip freeze` lists are now in `configs/environments/`.

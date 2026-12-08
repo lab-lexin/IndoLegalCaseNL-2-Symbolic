@@ -27,6 +27,23 @@ Fine-tuning (RQ3), moved the same day:
 | `experiments/sft-clean/`, `experiment_plans/sft-clean/`, `serving/sft-clean/` | The earlier clean-data runs (25-30 November), compared on test100: development results |
 | `experiments/rq3/`, `experiments/sft-inference/`, `experiment_plans/{rq3,sft}/`, `serving/{rq3,sft}/` | The 303-pair pilot (17 November) |
 
+Evaluation, moved the same day (`experiments/evaluation/`): the configs of superseded
+reconstruction and judge runs, whose outputs are in `runs/archive/evaluation/`. The
+final ones (`*-recon-deepinfra`, `*-decider-v14-3`) stay in `configs/experiments/evaluation/`.
+
+| Files | What it was |
+|---|---|
+| `*-test100-jev10*` | Judge Jev 1.14, questions v10: the thesis judge up to version v33 |
+| `*-recon-tokenrouter-decider*` | Reconstruction with the free TokenRouter route and the Decider judge in one run; `-retry1..3` for a2fix |
+| `rq2-sealion-e2b-a3-test100-rejudge-429*` | Re-judging the SEA-LION cases that got HTTP 429 in that run |
+| `rq3-final-*-test100-decider-v13*` | Decider with prompt v13, before v14.3 |
+| `smoke-jev-split*` | A check that splitting long elements does not change Jev's labels |
+
+`scripts/archive/eval/` holds the scripts of that time: `reconstruct_groups.py`,
+`judge_groups.py` (Jev v10), `judge_subq.py` (wrote our SubQ records under
+`work/judge_subq/`) and `score_subq.py` (SubQ next to the Decider). They read the old
+paths and do not run from there.
+
 `scripts/archive/prepare_slm_experiment.py` wrote the `slm-default` experiment copies.
 `scripts/archive/rq3/` holds the DGX chain of the final runs (`run_sft_final.sh`,
 `pick_checkpoint.py`, `free_file_cache.py`), copied from `work/training/`.

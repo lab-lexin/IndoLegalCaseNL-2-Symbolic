@@ -357,7 +357,15 @@ runs/
     bondowoso/<timestamp>_<id>/
   fixtures/
     <timestamp>_<id>/
+  evaluation/       the thesis runs: translation, <prefix>-test100-recon-deepinfra,
+                    <prefix>-test100-subq-snap13 (pairs/, answers/, records, summary),
+                    <prefix>-test100-decider-v14-3
+  report/<judge>/   the Chapter 4 report from scripts/eval/03_score.py
+  archive/evaluation/  superseded reconstruction and judge runs
 ```
+
+The evaluation folders and their steps are described in
+[scripts/eval/README.md](../scripts/eval/README.md).
 
 The CLI defaults to `runs/development`. Use `--output-dir` to name an experiment or use
 `scripts/run_batch.py` for a new manifest-based batch. Put fixture outputs under
