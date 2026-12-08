@@ -12,6 +12,17 @@ present. External packet context is retained for inspection but excluded from
 translation requests. No legal inference, verdict prediction or missing premises
 are part of the translation task.
 
+## Prepare the data
+
+From the indo-law XML corpus to the packets and the train/validation/test lists:
+
+```text
+python scripts/data/run_all.py
+```
+
+Settings are in `configs/data/`. See [scripts/data/README.md](scripts/data/README.md)
+for the corpus download, the Luna outputs and what each step reads and writes.
+
 ## Run an experiment
 
 Use Python 3.10+ from this folder. The runtime uses the standard library; installing

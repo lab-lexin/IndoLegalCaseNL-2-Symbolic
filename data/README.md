@@ -10,7 +10,8 @@ Supplied XML -> audit -> Luna sectionization -> packet export -> dataset splits
 | `development/staged/` | Structured copies of six selected development cases with explicit article/element membership; no train/test role or new model output. |
 
 Preparation code, audit evidence and the Luna workspace now live in root-level
-`data_preparation/`; editable settings live in `configs/data_preparation/`.
+`data_preparation/`; settings live in `configs/data/`, and the step scripts in
+`scripts/data/` (run `python scripts/data/run_all.py`).
 This `data/` folder is reserved for reusable dataset collections. Start with the
 [data preparation guide](../docs/DATA_PREPARATION.md) for commands, file responsibilities
 and review policy.
