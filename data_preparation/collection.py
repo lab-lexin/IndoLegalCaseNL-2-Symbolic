@@ -218,7 +218,7 @@ def generate(args: argparse.Namespace) -> dict:
     }
 
 
-def main() -> int:
+def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--audit", type=Path, default=DEFAULT_AUDIT)
     parser.add_argument("--output-dir", type=Path, default=EXPERIMENT_ROOT / "batches/corpus")
@@ -228,7 +228,7 @@ def main() -> int:
     parser.add_argument("--theft-label", default="pencurian")
     parser.add_argument("--unclassified-label", action="append", default=[])
     parser.add_argument("--exclude-csv", type=Path, action="append", default=[])
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     try:
         result = generate(args)
     except (OSError, UnicodeError, ValueError) as error:

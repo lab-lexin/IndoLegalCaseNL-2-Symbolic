@@ -431,16 +431,16 @@ def utc_now() -> str:
     return datetime.now(timezone.utc).isoformat()
 
 
-def main() -> int:
+def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source-dir", type=Path, required=True)
     parser.add_argument("--output-dir", type=Path)
     parser.add_argument(
         "--config", type=Path,
-        default=PROJECT_ROOT / "configs/data_preparation/audit.json",
+        default=PROJECT_ROOT / "configs/data/audit.json",
     )
     parser.add_argument("--workers", type=positive_integer, default=8)
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     source = args.source_dir.resolve()
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S.%fZ")
     output = (

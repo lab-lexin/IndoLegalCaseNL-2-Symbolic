@@ -142,10 +142,10 @@ def select_holdouts(config_path: Path) -> dict:
     return {"status": "complete", "output_dir": relative(output), **result_counts}
 
 
-def main() -> int:
+def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--config", type=Path, required=True)
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     try:
         result = select_holdouts(args.config)
     except (OSError, UnicodeError, ValueError, KeyError, TypeError) as error:
