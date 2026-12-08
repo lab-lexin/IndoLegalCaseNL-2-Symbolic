@@ -5,6 +5,8 @@ Pair and alignment checks live in ``checks/evaluation/pairs.py``.
 
 from __future__ import annotations
 
+import re
+
 from spo_legal.checks.evaluation.pairs import (
     require_aligned_blocks,
     require_matching_sections,
@@ -12,17 +14,22 @@ from spo_legal.checks.evaluation.pairs import (
 )
 from spo_legal.inputs.prepared import section_layout, select_prepared_input
 
+# The corpus text has no punctuation while packet headings keep it
+# ("bersama-sama" vs "bersama sama", "Ad 2 - ..."), so punctuation is ignored too.
+HEADING_MATCH = "first_passage_equals_heading_ignoring_case_space_punctuation"
+
 
 def _comparable(text: str) -> str:
-    return " ".join(text.split()).casefold()
+    return " ".join(re.sub(r"[^\w]+", " ", text.casefold()).split())
 
 
 def heading_passage_ids(packet: dict) -> dict[str, list[str]]:
     """Map element ID -> its heading passage, using the packet's recorded heading.
 
     Only an element's FIRST passage can be its heading, and only when its text
-    equals the prepared heading ignoring letter case and whitespace. Nothing is
-    inferred from wording such as "ad" or "unsur"; shared blocks have no heading.
+    equals the prepared heading ignoring letter case, whitespace and punctuation.
+    Nothing is inferred from wording such as "ad" or "unsur"; shared blocks have
+    no heading.
     """
     selected = select_prepared_input(packet)
     texts = {item["id"]: item["text"] for item in selected["passages"]}

@@ -50,9 +50,11 @@ def stage_directory(stage: str, *, layout_version: int = ARTIFACT_LAYOUT_VERSION
     invocation = _UNPACKING_INVOCATION.fullmatch(stage)
     if invocation:
         return fixed["translation_unpacking"] + "/sections/" + invocation.group(1)
-    element_judge = re.fullmatch(r"evaluation_reconstruction_([0-9]{4,})", stage)
+    element_judge = re.fullmatch(r"evaluation_reconstruction_([0-9]{4,})(?:_part([0-9]{2}))?", stage)
     if element_judge:
-        return fixed["evaluation_reconstruction"] + "/elements/" + element_judge.group(1)
+        folder = fixed["evaluation_reconstruction"] + "/elements/" + element_judge.group(1)
+        # A large element's questions can be sent as several requests (jev backend).
+        return folder + "/parts/" + element_judge.group(2) if element_judge.group(2) else folder
     match = re.fullmatch(r"reference_correction(?:_([1-9][0-9]*))?", stage)
     if match:
         attempt = int(match.group(1) or 1)
