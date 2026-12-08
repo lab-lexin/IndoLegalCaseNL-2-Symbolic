@@ -78,3 +78,83 @@ are started, the second waits on `work/training/logs_zs_ep2/queue.lock` until th
 has finished. Logs are in `work/training/logs_zs_ep2/`: `chain_ep2.log` and
 `chain_zs.log` give a step-by-step overview. Running a command again continues from
 where it stopped.
+
+### 30 November: zs now uses all batches through train_010
+
+W1 ep2 has finished (`rq3-q9b-clean-w1-ep2-test100-001`). It produced 47 SRs (41 with
+findings, 6 clean), against 40 after one epoch. It still has 53 cases without an SR, 48
+of them from a repeated object key, the same as after one epoch. The improvement comes
+from fewer loops.
+
+Zero-shot never ran on the 528 cases. Its prepare config now adds the finished v027
+batches `train_008_rest`, `train_009` and `train_010`: the same DeepSeek teacher and a3
+prompt 0.27, about 180 more clean candidates. They were generated locally and synced to
+the DGX on 30 November. The data goes to `data/sft/theft/prepared/clean_t010_{w0,w1}_zs_v001`
+and the W1 run to `runs/training/qwen35_9b_clean_w1_zs_t010_v001` (1 epoch). The chain
+checks that every first-run case is still there with the same target, and that every case
+has the trained system prompt and no demonstrations. The earlier W1/W0 models cannot be
+continued on this data, because a different dataset is a different run. So zs is a fresh
+LoRA on the larger set. The inference configs, serving profile and plan names stay
+`w1_zs`.
+
+```bash
+tmux new -s sft-zs 'bash work/training/run_sft_zs_ep2.sh zs'   # W1 only (default)
+```
+
+### 1 December: zs + half an epoch, and few-shot on the same 710 cases (W1 only)
+
+W1 zs results: 37 SRs (4 clean). Its training loss ended about where W1 epoch 1 did
+(0.125 against 0.130 over the last 10 updates). Both are standard follow-ups:
+
+| Version | What it is | Training config | Starts from |
+| --- | --- | --- | --- |
+| zs_ep15 | zs + 45 updates (about half an epoch, 360 of the 710 cases), zero-shot. Learning rate 3.5e-05 with linear decay, about where a single 1.5-epoch run would be at update 89. Seed 43. | `qwen35_9b_clean_w1_zs_ep15.json` | zs checkpoint-89 |
+| fs | Few-shot, the same 710 cases, 1 epoch, fresh LoRA. It differs from zs only in the prompt. | `qwen35_9b_clean_w1_fs.json` (data: `prepare_theft_clean_paired_t010.json`) | Base Qwen3.5-9B |
+
+The fs data step checks two things. Its cases, order, targets and system prompt equal
+zs, with only the example block added. And the first run's 528 cases are byte-identical
+in both prompt and target. Inference uses `w1_{zs_ep15,fs}_a1_compiled_direct_test100.json`
+(zero-shot and few-shot respectively). Plans `rq3-q9b-clean-w1-{zs-ep15,fs}-test100-001`.
+
+```bash
+tmux new -s sft-zs-ep15 'bash work/training/run_sft_zs_ep2.sh zs_ep15'
+tmux new -s sft-fs      'bash work/training/run_sft_zs_ep2.sh fs'
+```
+
+### 1 December: zs 2 epochs (W1 only)
+
+`zs_ep2` trains one more full epoch from zs checkpoint-89, the same recipe as few-shot
+ep2: 89 updates, learning rate 5e-05 with linear decay, seed 43. Every case is seen
+exactly twice. Continuing from zs_ep15 for another half epoch was not used: it would
+draw a second random half, so some cases would be trained twice and about a quarter
+not at all. Config `qwen35_9b_clean_w1_zs_ep2.json`, inference
+`w1_zs_ep2_a1_compiled_direct_test100.json` (zero-shot), plan
+`rq3-q9b-clean-w1-zs-ep2-test100-001`.
+
+```bash
+tmux new -s sft-zs-ep2 'bash work/training/run_sft_zs_ep2.sh zs_ep2'
+```
+
+### 2 December: all W1 results so far (test100, a1 workflow, temperature 0.7)
+
+| Run | Cases | Prompt | Training | Loss, last 10 updates | SR (clean) | Repeated key | Objects, median |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Base a1 | – | few-shot | – | – | 97 (7) | 2 | 37 |
+| W1 v002 | 528 | few-shot | 1 epoch, 66 updates, LR 1e-4 | 0.130 | 40 (5) | 47 | 74 |
+| ep2 | 528 | few-shot | v002 + 66 updates, LR 5e-5 | 0.115 | 47 (6) | 48 | 81.5 |
+| zs | 710 | zero-shot | 1 epoch, 89 updates, LR 1e-4 | 0.125 | 37 (4) | 56 | 77 |
+| zs_ep15 | 710 | zero-shot | zs + 45 updates, LR 3.5e-5 | 0.121 | 49 (6) | 45 | 73 |
+| zs_ep2 | 710 | zero-shot | zs + 89 updates, LR 5e-5 | 0.103 | 40 (9) | 57 | 70 |
+| fs | 710 | few-shot | 1 epoch, 89 updates, LR 1e-4 | 0.123 | 41 (5) | 52 | 70.5 |
+
+W0 v001 (528, few-shot a0, 1 epoch): 38 SRs plus 5 invalid, against 79 for base a0.
+All W1 versions fall within 37–49. Exact McNemar tests on the same 100 cases find no
+pair of versions different at 0.05 (15 pairs, uncorrected; the closest is zs against
+zs_ep15, 37 and 49, p = 0.065). This does not show that they are equal: no version was
+run twice, so run-to-run noise at temperature 0.7 is not measured, and 100 cases can
+miss a real difference of about 10 SRs. 528 -> 710 cases gave 40 -> 41 with the same
+recipe. Training loss does not order the versions by SR count. Median minutes per
+update: zs 3.3, zs_ep15 2.1, zs_ep2 2.0, fs 6.1 (few-shot has 1.47 times the tokens;
+the rest depends on other load on the DGX, so it is not a cost of the prompt alone).
+These test100 runs were used to choose between versions, so they are development
+results.

@@ -1,0 +1,15 @@
+{
+  "format_version": 1,
+  "name": "RQ3 clean SFT follow-up: W1 on a1 direct_compiled, zero-shot, 1.5 epochs (zs + 45 updates), Qwen 9B test100, realigned prompts, 24 GiB KV",
+  "workspace": "work/serving",
+  "continuable": true,
+  "models": [
+    {
+      "id": "qwen35_9b_clean_w1_zs_ep15",
+      "serving_config": "configs/serving/sft-clean/qwen35_9b_clean_w1_zs_ep15.json",
+      "experiments": [
+        "configs/experiments/sft-clean/w1_zs_ep15_a1_compiled_direct_test100.json"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "format_version": 1,
+  "experiment_id": "rq3_qwen9b_final_w0_zs_e10_a0_direct_spo_valrest_v001",
+  "purpose": "evaluation",
+  "manifest": "data/nl_packets/theft/v1/splits/validation_remainder.csv",
+  "reconstruction": false,
+  "translation": {
+    "system": "direct",
+    "prompt_style": "zero-shot",
+    "output_mode": "schema",
+    "correction": false,
+    "validation_mode": "observe"
+  },
+  "model": {
+    "provider": "chat_endpoint",
+    "name": "spo-qwen35-9b-final-w0-zs-e10",
+    "connection_config": "work/serving/connections/sft-final/qwen35_9b_final_w0_zs_e10.json",
+    "generation_config": "configs/generation/qwen35_non_thinking.json",
+    "temperature": 0.7,
+    "max_output_tokens": "remaining_context",
+    "request_timeout_seconds": 86400
+  },
+  "execution": {
+    "concurrency": 8,
+    "stop_on_failure": false,
+    "continuable": true
+  },
+  "output_root": "runs"
+}

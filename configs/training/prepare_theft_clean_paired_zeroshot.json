@@ -10,10 +10,13 @@
     "data/sft/theft_v027/silver_generation/train_005_rest",
     "data/sft/theft_v027/silver_generation/train_006_r2",
     "data/sft/theft_v027/silver_generation/train_007",
-    "data/sft/theft_v027/silver_generation/train_008"
+    "data/sft/theft_v027/silver_generation/train_008",
+    "data/sft/theft_v027/silver_generation/train_008_rest",
+    "data/sft/theft_v027/silver_generation/train_009",
+    "data/sft/theft_v027/silver_generation/train_010"
   ],
-  "output": "data/sft/theft/prepared/clean_w0_zs_v001",
-  "compiled_output": "data/sft/theft/prepared/clean_w1_zs_v001",
+  "output": "data/sft/theft/prepared/clean_t010_w0_zs_v001",
+  "compiled_output": "data/sft/theft/prepared/clean_t010_w1_zs_v001",
   "prompt_style": "zero-shot",
   "train_review_policy": "allow_unreviewed",
   "reviews": null,
