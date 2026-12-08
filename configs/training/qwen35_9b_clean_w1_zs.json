@@ -7,15 +7,15 @@
     "local_files_only": true
   },
   "data": {
-    "prepared": "data/sft/theft/prepared/clean_w1_zs_v001",
-    "tokenized": "data/sft/theft/tokenized/qwen9b_clean_w1_zs_v001",
+    "prepared": "data/sft/theft/prepared/clean_t010_w1_zs_v001",
+    "tokenized": "data/sft/theft/tokenized/qwen9b_clean_t010_w1_zs_v001",
     "max_length": 65536,
     "overflow_policy": "error",
     "train_limit": null,
     "validation_limit": null
   },
   "run": {
-    "output": "runs/training/qwen35_9b_clean_w1_zs_v001",
+    "output": "runs/training/qwen35_9b_clean_w1_zs_t010_v001",
     "purpose": "training",
     "resume_from_checkpoint": null,
     "initialize_adapter": null

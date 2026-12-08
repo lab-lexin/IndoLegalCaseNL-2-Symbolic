@@ -124,7 +124,7 @@ def training_config(file: str) -> dict:
         "Invalid overflow policy",
     )
     require(
-        cfg["validation"]["strategy"] in ("none", "steps"),
+        cfg["validation"]["strategy"] in ("none", "steps", "per_epoch"),
         "Invalid validation strategy",
     )
     require(
@@ -140,10 +140,25 @@ def training_config(file: str) -> dict:
             type(cfg["optimization"][name]) is int and cfg["optimization"][name] > 0,
             f"{name} must be a positive integer",
         )
+    per_epoch = cfg["validation"]["strategy"] == "per_epoch"
+    keep = cfg["checkpoint"]["keep"]
     require(
-        cfg["checkpoint"]["interval"] > 0 and cfg["checkpoint"]["keep"] >= 2,
-        "Use a positive save interval and retain at least two checkpoints",
+        cfg["checkpoint"]["interval"] > 0
+        and ((keep is None) if per_epoch else (type(keep) is int and keep >= 2)),
+        "Use a positive save interval and retain at least two checkpoints "
+        "(per_epoch validation keeps all of them: keep null)",
     )
+    if per_epoch:
+        # The interval is the number of loss checks per epoch. The loss only monitors:
+        # the checkpoint is chosen later, by generation on the validation inputs.
+        require(
+            type(cfg["validation"]["interval"]) is int
+            and cfg["validation"]["interval"] > 0
+            and type(cfg["optimization"]["num_train_epochs"]) is int
+            and cfg["optimization"]["max_steps"] == -1,
+            "per_epoch validation needs whole epochs, a positive number of checks "
+            "per epoch and no max_steps",
+        )
     if cfg["validation"]["strategy"] == "steps":
         require(
             cfg["validation"]["interval"] == cfg["checkpoint"]["interval"],
@@ -176,6 +191,16 @@ def training_config(file: str) -> dict:
         "Low memory sample count must be an integer",
     )
     return cfg
+
+
+def milestones(total_updates: int, cfg: dict) -> dict[int, float]:
+    """Updates at which per_epoch validation runs and a checkpoint is saved."""
+    epochs = cfg["optimization"]["num_train_epochs"]
+    checks = cfg["validation"]["interval"] * epochs
+    return {
+        math.ceil(total_updates * index / checks): epochs * index / checks
+        for index in range(1, checks + 1)
+    }
 
 
 def load_tokenizer(cfg: dict):

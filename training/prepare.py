@@ -153,7 +153,13 @@ def _pair(
     sr_hash = sha256(sr_file)
     review = reviews.get((identifier, sr_hash))
     require(not review or review["decision"] != "rejected", "review_rejected")
-    if role == "validation" or cfg["train_review_policy"] == "reviewed_only":
+    # Unreviewed validation targets are silver: they only monitor the loss.
+    policy = (
+        cfg.get("validation_review_policy", "reviewed_only")
+        if role == "validation"
+        else cfg["train_review_policy"]
+    )
+    if policy == "reviewed_only":
         require(
             review is not None and review["decision"] == "accepted", "review_required"
         )
@@ -238,6 +244,7 @@ def prepare(config_file: str) -> Path:
             "reviews",
             "compiled_output",
             "target_policy",
+            "validation_review_policy",
         },
         {
             "format_version",
@@ -252,6 +259,11 @@ def prepare(config_file: str) -> Path:
     require(
         cfg["train_review_policy"] in ("allow_unreviewed", "reviewed_only"),
         "Invalid review policy",
+    )
+    require(
+        cfg.get("validation_review_policy", "reviewed_only")
+        in ("allow_unreviewed", "reviewed_only"),
+        "Invalid validation review policy",
     )
     require(
         cfg.get("target_policy", "any_valid") in TARGET_POLICIES,
@@ -444,7 +456,7 @@ def _write_dataset(output, rows, provenance, excluded, cfg, metadata, contract):
             "files": files,
             **metadata,
             "review_policy": cfg["train_review_policy"],
-            "validation_policy": "reviewed_only",
+            "validation_policy": cfg.get("validation_review_policy", "reviewed_only"),
             "semantic_gold": False,
         },
     )

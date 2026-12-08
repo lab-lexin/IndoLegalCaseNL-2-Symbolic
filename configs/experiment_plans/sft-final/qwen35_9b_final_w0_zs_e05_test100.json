@@ -1,0 +1,15 @@
+{
+  "format_version": 1,
+  "name": "RQ3 final SFT: W0 zero-shot, 0.5 epoch checkpoint of the 2-epoch run, a0 direct, test100",
+  "workspace": "work/serving",
+  "continuable": true,
+  "models": [
+    {
+      "id": "qwen35_9b_final_w0_zs_e05",
+      "serving_config": "configs/serving/sft-final/qwen35_9b_final_w0_zs_e05.json",
+      "experiments": [
+        "configs/experiments/sft-final/final_w0_zs_e05_a0_direct_spo_test100.json"
+      ]
+    }
+  ]
+}

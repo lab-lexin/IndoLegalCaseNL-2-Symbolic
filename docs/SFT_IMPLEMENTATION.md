@@ -1,5 +1,12 @@
 # Direct Qwen3.5-9B SFT
 
+## Final W1 runs on the complete dataset, 2 December
+
+1,236 train and 160 unreviewed validation targets; zs and fs, 2 epochs (310 updates),
+checks and kept checkpoints at updates 78, 155, 233 and 310. Validation loss only monitors;
+generation on the validation inputs chooses the checkpoint. Details, saved files and
+commands: `configs/experiments/sft-final/README.md`.
+
 ## Clean follow-up: zero-shot and 2 epochs, 29 November
 
 First results (test100) compared with the matched base runs:

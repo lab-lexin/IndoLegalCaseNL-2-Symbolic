@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import importlib.metadata
 import json
+import math
 import os
 import platform
 import re
@@ -23,7 +24,7 @@ from training.common import (
     verify_files,
     write_json,
 )
-from training.formatting import tokenizer_identity, training_config
+from training.formatting import milestones, tokenizer_identity, training_config
 from training.guard import configure_allocator
 
 
@@ -158,7 +159,7 @@ def _load_parent_adapter(model, directory: Path) -> int:
     return len(state)
 
 
-def trainer_arguments(cfg: dict):
+def trainer_arguments(cfg: dict, *, evaluate_on_start: bool = False):
     """Validate the installed trainer API before loading model weights."""
     from dataclasses import fields
 
@@ -192,6 +193,8 @@ def trainer_arguments(cfg: dict):
         save_total_limit=cfg["checkpoint"]["keep"],
         save_only_model=False,
         load_best_model_at_end=evaluating,
+        # per_epoch validation: RunRecords asks for the checks, loss selects nothing.
+        eval_on_start=evaluate_on_start,
         metric_for_best_model="eval_loss",
         greater_is_better=False,
         report_to="none",
@@ -227,7 +230,6 @@ def train(config_file: str) -> Path:
     )
     require(torch.cuda.is_bf16_supported(), "BF16 is unavailable on this device")
     allocator = configure_allocator(cfg)
-    arguments = trainer_arguments(cfg)
     data_dir = path(cfg["data"]["tokenized"])
     manifest = read_json(data_dir / "manifest.json")
     verify_files(data_dir, manifest)
@@ -243,11 +245,14 @@ def train(config_file: str) -> Path:
         for role in ("train", "validation")
     }
     require(bool(sets["train"]), "Training split is empty")
-    evaluating = cfg["validation"]["strategy"] == "steps"
+    per_epoch = cfg["validation"]["strategy"] == "per_epoch"
+    evaluating = cfg["validation"]["strategy"] != "none"
+    best_by_loss = evaluating and not per_epoch
     require(
         not evaluating or bool(sets["validation"]),
-        "Reviewed validation examples are required",
+        "Validation examples are required",
     )
+    validation_ids = read_json(data_dir / "validation_ids.json")
     for rows in sets.values():
         for row in rows:
             size = len(row["input_ids"])
@@ -266,6 +271,28 @@ def train(config_file: str) -> Path:
     output = path(cfg["run"]["output"])
     resume = cfg["run"].get("resume_from_checkpoint")
     parent = _adapter_identity(cfg["run"].get("initialize_adapter"), cfg)
+    marks, total_updates, evaluate_on_start = {}, None, False
+    if per_epoch:
+        total_updates = cfg["optimization"]["num_train_epochs"] * math.ceil(
+            math.ceil(
+                len(sets["train"]) / cfg["optimization"]["per_device_train_batch_size"]
+            )
+            / cfg["optimization"]["gradient_accumulation_steps"]
+        )
+        marks = milestones(total_updates, cfg)
+        # A fresh run starts with the loss before training. A resume adds a check only
+        # when a stop saved its milestone but skipped the evaluation.
+        evaluate_on_start = resume is None
+        if resume is not None:
+            step = int(path(resume).name.rsplit("-", 1)[1])
+            summary = output / "eval_summary.jsonl"
+            done = (
+                {row["step"] for row in read_lines(summary)}
+                if summary.exists()
+                else set()
+            )
+            evaluate_on_start = step in marks and step not in done
+    arguments = trainer_arguments(cfg, evaluate_on_start=evaluate_on_start)
     contract_cfg = json.loads(json.dumps(cfg))
     contract_cfg["run"]["resume_from_checkpoint"] = None
     contract = {
@@ -323,6 +350,17 @@ def train(config_file: str) -> Path:
         write_json(output, "environment.json", environment)
         write_json(output, "resolved_config.json", cfg)
         write_json(output, "dataset_manifest.json", manifest)
+        if per_epoch:
+            write_json(
+                output,
+                "milestones.json",
+                {
+                    "total_updates": total_updates,
+                    "epochs_by_update": {
+                        str(step): value for step, value in marks.items()
+                    },
+                },
+            )
     write_json(output, "status.json", {"status": "initializing", "updated_at": now()})
     write_json(
         output, "resource_policy.json", {"limits": cfg["resources"], **allocator}
@@ -433,8 +471,52 @@ def train(config_file: str) -> Path:
             },
         )
 
+        eval_cases = []
+
         class RunRecords(TrainerCallback):
             """Record metrics and defer requested stops to a completed optimizer update."""
+
+            def on_train_begin(self, args, state, control, **kwargs):
+                require(
+                    not per_epoch or state.max_steps == total_updates,
+                    f"Planned {total_updates} updates, the trainer has {state.max_steps}",
+                )
+
+            def on_evaluate(self, args, state, control, metrics=None, **kwargs):
+                # Per-case losses for later analysis. eval_loss is a mean over cases;
+                # token_loss weights by answer tokens, as the training loss does.
+                if not per_epoch:
+                    return
+                cases = list(eval_cases)
+                eval_cases.clear()
+                require(
+                    len(cases) == len(validation_ids),
+                    f"Evaluated {len(cases)} cases, expected {len(validation_ids)}",
+                )
+                stamp = {"step": state.global_step, "time": now()}
+                tokens = sum(count for _, count in cases)
+                with (output / "eval_cases.jsonl").open("a", encoding="utf-8") as handle:
+                    for identifier, (loss, count) in zip(validation_ids, cases):
+                        row = {
+                            **stamp,
+                            "packet_id": identifier,
+                            "loss": loss,
+                            "answer_tokens": count,
+                        }
+                        handle.write(json.dumps(row) + "\n")
+                row = {
+                    **stamp,
+                    "epoch": marks.get(state.global_step, 0.0),
+                    "cases": len(cases),
+                    "answer_tokens": tokens,
+                    "case_loss": sum(loss for loss, _ in cases) / len(cases),
+                    "token_loss": sum(loss * count for loss, count in cases) / tokens,
+                    "metrics": metrics,
+                }
+                with (output / "eval_summary.jsonl").open(
+                    "a", encoding="utf-8"
+                ) as handle:
+                    handle.write(json.dumps(row) + "\n")
 
             def on_log(self, args, state, control, logs=None, **kwargs):
                 with (output / "metrics.jsonl").open("a", encoding="utf-8") as handle:
@@ -449,8 +531,15 @@ def train(config_file: str) -> Path:
                 if stopping["requested"] or state.global_step >= state.max_steps:
                     control.should_save = True
                     control.should_evaluate = evaluating
+                if state.global_step in marks:
+                    control.should_save = True
+                    control.should_evaluate = True
                 if stopping["requested"]:
                     control.should_training_stop = True
+                    # The trainer evaluates before it saves. A check takes minutes and
+                    # the stop grace is seconds, so a stop saves without evaluating.
+                    if per_epoch:
+                        control.should_evaluate = False
 
             def on_substep_end(self, args, state, control, **kwargs):
                 # A long accumulation group should show real backward-pass progress.
@@ -497,6 +586,22 @@ def train(config_file: str) -> Path:
             callbacks=[RunRecords()],
         )
 
+        if per_epoch:
+            predict = trainer.prediction_step
+
+            def recorded_prediction_step(
+                model, inputs, prediction_loss_only, ignore_keys=None
+            ):
+                # Batch size 1 in dataset order, so cases line up with validation_ids.
+                count = int((inputs["labels"] != -100).sum())
+                result = predict(
+                    model, inputs, prediction_loss_only, ignore_keys=ignore_keys
+                )
+                eval_cases.append((float(result[0].detach().float().mean()), count))
+                return result
+
+            trainer.prediction_step = recorded_prediction_step
+
         def request_stop(signum, frame):
             if stopping["requested"]:
                 raise KeyboardInterrupt
@@ -519,18 +624,22 @@ def train(config_file: str) -> Path:
             "selection.json",
             {
                 "rule": "lowest_validation_loss"
-                if evaluating
+                if best_by_loss
+                else "pending_generation_on_validation"
+                if per_epoch
                 else (
                     "last_checkpoint_no_validation"
                     if cfg["run"]["purpose"] == "training"
                     else "last_checkpoint_diagnostic_only"
                 ),
                 "checkpoint": trainer.state.best_model_checkpoint
-                if evaluating
+                if best_by_loss
+                else None
+                if per_epoch
                 else str(
                     output / "checkpoints" / f"checkpoint-{trainer.state.global_step}"
                 ),
-                "validation_loss": trainer.state.best_metric if evaluating else None,
+                "validation_loss": trainer.state.best_metric if best_by_loss else None,
                 "global_step": trainer.state.global_step,
                 "status": status,
             },
