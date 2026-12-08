@@ -65,7 +65,7 @@ Codex session. **human** is manual labelling.
 | 5 | screen | code | `scripts/data/05_screen.py` | none (G4 fixed) |
 | 6 | split | code | `scripts/data/06_split.py` | none |
 | 7 | select holdouts | code | `scripts/data/07_holdouts.py` | none |
-| 8 | serve + translate | GPU | `scripts/run_experiment_plan.py` | G5 |
+| 8 | serve + translate | GPU | `scripts/rq/03_run_rq2.py`, `04_run_rq1.py` | none (run IDs fixed in `configs/rq{1,2}/runs.json`) |
 | 9 | plan teacher batches | code | `scripts/sft/01_plan_batches.py` | none |
 | 10 | teacher generation | API | `scripts/sft/02_generate.py` | none (G6 fixed) |
 | 11 | prepare targets | code | `scripts/sft/03_prepare.py` | none |
@@ -93,6 +93,13 @@ Steps 9-11 (8 December): `scripts/sft/run_all.py` runs them with settings in
 `prepare` on it gives `train.jsonl` and `validation.jsonl` byte-identical to the DGX's.
 The published `prepared/` stays the DGX's own, because training records pin it by hash.
 G6 is fixed for new runs; see `scripts/sft/README.md`.
+
+Step 8 (8 December): `scripts/rq/run_all.py` installs the vLLM environment, downloads the
+four models and runs RQ2 and RQ1 with fixed run IDs; settings in `configs/rq1/`,
+`configs/rq2/`, `configs/serving/models/`. a2 is the entities-first fix only. Our runs keep
+their names; `configs/rq{1,2}/runs.json` maps each condition to its folder.
+`scripts/check_prompt_replay.py` rebuilt all 3,681 recorded calls of the nine thesis runs
+with today's code, byte-identical. Development configs moved to `configs/archive/`.
 
 Broken now:
 
@@ -141,8 +148,9 @@ Manual today:
   `prepare_judge_run.py` are not committed yet.
 - **G11. The numbers are computed in the thesis repository**, with run names as constants.
   RQ3 is not in its condition list.
-- **G13. Environments exist only on the DGX** (`work/serving/environments/vllm032`,
-  `work/training/unsloth-environment`). There is no lock file in git.
+- **G13 (lock files added 8 December). Environments exist only on the DGX**
+  (`work/serving/environments/vllm032`, `work/training/unsloth-environment`). Their
+  `pip freeze` lists are now in `configs/environments/`.
 - **G14. Data needed for replay is not in git**: audit, batch lists, sectionizer outputs, XML
   snapshots, packets, teacher runs, translation/evaluation runs, labels. This is intended.
   It goes to the data repository, with hashes kept here.

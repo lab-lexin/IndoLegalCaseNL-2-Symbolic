@@ -8,7 +8,7 @@ import re
 import sys
 from pathlib import Path
 
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(PROJECT_ROOT))
 
 from spo_legal.errors import InputError  # noqa: E402
@@ -19,7 +19,7 @@ from spo_legal.serving.records import EngineError, fingerprint  # noqa: E402
 def prepare(config: Path, connection: Path, identifier: str) -> Path:
     """Save a new run config; preserve both the template and connection evidence."""
     root = PROJECT_ROOT
-    template_root = root / "configs/experiments/slm-default"
+    template_root = root / "configs/archive/experiments/slm-default"
     template = (root / config).resolve()
     if not template.is_relative_to(template_root.resolve()):
         raise InputError("slm_template_outside_config_folder")
@@ -46,7 +46,7 @@ def prepare(config: Path, connection: Path, identifier: str) -> Path:
         endpoint.get("model_identity"), dict
     ):
         raise InputError("invalid_exported_slm_connection")
-    profile = load_profile(root / "configs/serving/slm-default" / f"{model}.json")
+    profile = load_profile(root / "configs/archive/serving/slm-default" / f"{model}.json")
     identity = endpoint.get("model_identity", {})
     expected = profile["model"]
     if (

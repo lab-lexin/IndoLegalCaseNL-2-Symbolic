@@ -39,8 +39,8 @@ python -B -X utf8 scripts/run_experiment.py --config configs/experiments/gemini_
 
 This command submits the configured model requests. Local model servers are started
 independently; an experiment uses an existing connection rather than loading weights.
-See [serving instructions](spo_legal/serving/README.md) and the
-[SLM experiment guide](configs/experiments/slm-default/README.md).
+See [serving instructions](spo_legal/serving/README.md). The thesis translation
+runs (RQ1, RQ2) have their own steps; see below.
 
 To inspect progress from another terminal without submitting requests:
 
@@ -52,6 +52,19 @@ python -B -X utf8 scripts/run_experiment.py --watch runs/development/<experiment
 run. Existing output roots are refused. Saved-SR reconstruction can append to a
 terminal translation run when its config explicitly selects `target_run`;
 existing downstream attempts are not overwritten.
+
+## Run the RQ1 and RQ2 translations
+
+On a Linux machine with an NVIDIA GPU:
+
+```text
+python scripts/rq/run_all.py
+```
+
+It installs the pinned vLLM environment, downloads the four models and runs RQ2 (six
+workflows on Qwen3.5-9B) and RQ1 (a3 on three smaller models) over `test_100`.
+Settings are in `configs/rq1/`, `configs/rq2/` and `configs/serving/models/`. See
+[scripts/rq/README.md](scripts/rq/README.md).
 
 ## Make the SFT teacher data
 
@@ -87,7 +100,7 @@ Ten shared story files contain the input/output views used by those selections.
 a0 and a1 use all ten stories. a2 combines the relevant five-call selections by
 story. a3 keeps its original examples for the five calls. See the
 [example map](docs/PROMPTING.md#current-example-banks) and
-[RQ2 configs](configs/experiments/rq2/README.md).
+[RQ1/RQ2 steps](scripts/rq/README.md).
 
 `translation.validation_mode` is `strict` by default. In `observe`, usable
 outputs with audit failures may continue to a diagnostic final SR. Errors and

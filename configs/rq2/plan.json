@@ -1,0 +1,20 @@
+{
+  "format_version": 1,
+  "name": "RQ2: six workflows (a0, a1, a2, a3, b1, c1) on Qwen3.5-9B, test_100",
+  "workspace": "work/serving",
+  "continuable": true,
+  "models": [
+    {
+      "id": "qwen35_9b",
+      "serving_config": "configs/serving/models/qwen35_9b.json",
+      "experiments": [
+        "configs/rq2/a0.json",
+        "configs/rq2/a1.json",
+        "configs/rq2/a2.json",
+        "configs/rq2/a3.json",
+        "configs/rq2/b1.json",
+        "configs/rq2/c1.json"
+      ]
+    }
+  ]
+}
