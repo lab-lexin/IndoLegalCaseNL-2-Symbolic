@@ -62,7 +62,7 @@ def _require_clean(run: dict, run_dir: Path) -> None:
     """Accept only a teacher run that no check repaired or flagged.
 
     Runs saved since the 22 November check redesign carry ``translation_report``:
-    clean means ``succeeded`` (no repair, no diagnostic). Older runs (theft_v026)
+    clean means ``succeeded`` (no repair, no diagnostic). Older runs (prompts 0.26)
     stopped the case on any finding, so clean means ``first_pass_valid`` with every
     stage ``passed_structure`` and no correction. For both, the Labels handoff is
     rechecked as the current Labels step does (no missing, unused or redeclared
@@ -179,7 +179,7 @@ def _pair(
         "packet_id": identifier,
         "case_id": packet["case_id"],
         "split": role,
-        # The data root above silver_generation/<batch>, e.g. theft_v026.
+        # The data root above silver_generation/<batch>, e.g. theft.
         "teacher_cohort": batch.parent.parent.name,
         "batch": relative(batch),
         "run": relative(run_dir),

@@ -126,7 +126,7 @@ SFT dataset creation uses scripts/prepare_sft_dataset_creation.py to materialize
 standard experiment configs and selection CSVs from a pinned plan. It does not
 implement another runner or submit calls. Each config reuses experiment.py and the
 existing batch/case path; output_root places its artifacts under data/sft/.
-See [the batch guide](../configs/experiments/sft-dataset-creation/README.md).
+Steps and settings: [scripts/sft/README.md](../scripts/sft/README.md) and `configs/sft/`.
 
 ## Prepare and verify input
 

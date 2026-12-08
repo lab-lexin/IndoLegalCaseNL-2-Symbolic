@@ -66,9 +66,9 @@ Codex session. **human** is manual labelling.
 | 6 | split | code | `scripts/data/06_split.py` | none |
 | 7 | select holdouts | code | `scripts/data/07_holdouts.py` | none |
 | 8 | serve + translate | GPU | `scripts/run_experiment_plan.py` | G5 |
-| 9 | plan teacher batches | code | `scripts/prepare_sft_dataset_creation.py` | G6 |
-| 10 | teacher generation | API | `scripts/run_experiment.py`, once per batch, by hand | G6 |
-| 11 | prepare targets | code | `python -m training prepare` | G7 |
+| 9 | plan teacher batches | code | `scripts/sft/01_plan_batches.py` | none |
+| 10 | teacher generation | API | `scripts/sft/02_generate.py` | none (G6 fixed) |
+| 11 | prepare targets | code | `scripts/sft/03_prepare.py` | none |
 | 12 | tokenize and profile | code | `python -m training profile` | none |
 | 13 | train | GPU | `work/training/run_sft_final.sh` | G8 |
 | 14 | export checkpoints | GPU | same script | G8, G9 |
@@ -86,6 +86,13 @@ Steps 1-7 (8 December): `scripts/data/run_all.py` runs them with settings in
 `configs/data/`. Run in a scratch copy from the corpus and our Luna outputs, it gave
 byte-identical audit CSVs, batch lists, packets, screening decisions and split lists.
 G1 and G4 below are fixed; see `docs/DATA_PREPARATION.md`.
+
+Steps 9-11 (8 December): `scripts/sft/run_all.py` runs them with settings in
+`configs/sft/`. Our 21 teacher run folders were copied once into the planned layout
+`data/sft/theft/silver_generation/<batch>/` (see `data/sft/theft/ASSEMBLY.md`);
+`prepare` on it gives `train.jsonl` and `validation.jsonl` byte-identical to the DGX's.
+The published `prepared/` stays the DGX's own, because training records pin it by hash.
+G6 is fixed for new runs; see `scripts/sft/README.md`.
 
 Broken now:
 
@@ -113,12 +120,15 @@ Manual today:
 - **G5. Run IDs are typed and copied.** The translation run ID is typed on the command line,
   then copied into `reconstruct_groups.py` and `results_report.py`. The judge run names are
   copied into `manual_judge_review/sample.py`.
-- **G6. Teacher batches were repaired by hand.** `train_005_rest`, `train_006_r2` and
+- **G6 (fixed 8 December). Teacher batches were repaired by hand.** `train_005_rest`, `train_006_r2` and
   `train_008_rest` were written by hand. Two attempts were moved to `superseded/`. Four
   records were edited to `client_aborted`. The recorded reasons are code changes during
   generation, which make resume refuse, and one killed process. HTTP 402 and 403 failures
-  are resumable in place when the code has not changed.
-- **G7. The final batch list is written out twice**, in the zs and the fs config.
+  are resumable in place when the code has not changed. Now `02_generate.py` runs every
+  batch in `batches.csv` and resumes an unfinished one in place, and our history sits in
+  the planned layout.
+- **G7. The final batch list is written out twice**, in `configs/sft/prepare_zs.json`
+  and `prepare_fs.json`. Kept: the two differ only in prompt style and outputs.
 - **G8. The RQ3 chain is in `work/`**, which is not in git. It contains our paths, our
   queue lock and one model name.
 - **G9. An export edits a config.** The chain writes the export hash into

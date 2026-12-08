@@ -12,7 +12,7 @@ from copy import deepcopy
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_PLAN = Path("configs/experiments/sft-dataset-creation/plan.json")
+DEFAULT_PLAN = Path("configs/sft/plan.json")
 REQUIRED_COLUMNS = {
     "packet_id", "case_id", "packet_path", "packet_sha256", "source_sha256",
 }
@@ -100,8 +100,6 @@ def prepare(plan_path: Path) -> Path:
     config_root = plan_path.parent / "batches"
     manifests = data_root / "manifests"
     index_file = data_root / "batches.csv"
-    if data_root.exists() or config_root.exists():
-        raise ValueError("Prepared batch paths already exist; use a new dataset root/config folder.")
 
     sources = plan["sources"]
     if set(sources) != {"train", "validation", "test"}:
@@ -158,12 +156,21 @@ def prepare(plan_path: Path) -> Path:
         })
     artifacts[index_file] = csv_text(list(index[0]), index)
 
-    config_root.mkdir(parents=True, exist_ok=False)
-    manifests.mkdir(parents=True, exist_ok=False)
+    # A rerun keeps files that are already exactly what this plan renders (for
+    # example the committed batch configs) and refuses any that differ.
     for path, text in artifacts.items():
+        if path.exists() and path.read_bytes() != text.encode("utf-8"):
+            raise ValueError(f"{relative(path)} exists and differs from this plan.")
+    written = 0
+    for path, text in artifacts.items():
+        if path.exists():
+            continue
+        path.parent.mkdir(parents=True, exist_ok=True)
         with path.open("x", encoding="utf-8", newline="") as stream:
             stream.write(text)
-    print(f"Prepared {len(index) - 1} training batches and one validation batch.")
+        written += 1
+    print(f"Prepared {len(index) - 1} training batches and one validation batch "
+          f"({written} files written, {len(artifacts) - written} already present).")
     print(f"Batch index: {relative(index_file)}")
     print(f"Future outputs: {relative(data_root / 'silver_generation')}/<batch>/")
     print("No model calls submitted. Each batch is launched independently.")
