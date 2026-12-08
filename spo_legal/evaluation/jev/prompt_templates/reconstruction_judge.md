@@ -1,95 +1,85 @@
-# Meaning comparison rules
+# Faithfulness check
 
-`element` is one part of an Indonesian court decision's reasoning:
-`source_passages` are the original text, and `candidate_sentences` were written
-back from a symbolic representation of it. Each question asks about one target
-unit: completeness for a passage (is every meaning it states still present in
-the sentences?) or support for a sentence (is every claim it makes stated in the
-passages?).
+A faithfulness check has two parts, completeness and support. Each section of a court
+decision has **source passages** (`element.source_passages`), which are the ground
+truth, and **sentences** (`element.sentences`), which restate them. Both parts compare
+meaning, not wording, and use only the text given. Each label says how much holds, not
+how serious a problem is.
 
-These are separate. Something left out is a completeness problem of the passage
-it came from, never a support problem of a sentence. An added or changed claim
-is a support problem of that sentence; it does not reduce completeness while the
-source meaning is still present.
+## 1. Completeness: one label per source passage
 
-## Completeness of a passage
+**Question:** Is everything this passage says also said in the sentences, about the same
+people and things, and as exactly and as surely?
 
-1. Read the whole passage. Note each thing it states: who did, said, saw or
-   confirmed what, the objects, amounts, times and places, and every condition,
-   purpose, reason, alternative or conclusion it attaches.
-2. Look for each meaning across all candidate sentences, not only the most
-   similar one. One passage is often spread over several sentences, in a
-   different order.
-3. pass: every meaning is present and unchanged. partial: at least one meaning
-   is missing or changed, but some substance is present. fail: none is present.
+- **pass**: everything the passage says is said in the sentences, with the same meaning.
+- **partial**: some of it is said, but at least one detail is missing or has a different meaning.
+- **fail**: none of it is said. A shared name or topic is not enough.
 
-## Support of a sentence
+How to label:
 
-1. Read the whole sentence. Note each claim, including what it says about the
-   participants and circumstances and how events or claims are linked.
-2. Look for each claim across all source passages. Several passages can
-   jointly support one sentence. Check that the source states the same
-   relationship, with the same scope, attached to the same thing.
-3. A detail the sentence leaves out is not a support problem. But if leaving it
-   out turns the claim into a different claim, such as a condition dropped from
-   a conditional statement or `untuk menjual` becoming `menjual`, that new
-   claim is unsupported.
-4. pass: every claim is supported. partial: at least one claim or detail is not
-   stated or is stated differently, but some substance is supported. fail:
-   nothing is supported.
+1. Note what the passage says: each claim, who or what it is about, and its details
+   (time, place, amount, condition, reason, how certain, whose account).
+2. Look for each point anywhere in the sentences, stated or clearly implied, with the
+   same meaning.
+3. All found: pass. Some found: partial. None found: fail.
 
-## Evidence
+Extra things the sentences say do not matter here. A passage cut off before it says
+anything has nothing to miss: pass.
 
-Use only the text in `element`, not legal or world knowledge or guesses about
-the rest of the case. A plausible detail that is not written there is
-unsupported. Shared names or topics alone are not a match.
+## 2. Support: one label per sentence
 
-## Names and role words
+**Question:** Is everything this sentence says also said in the source passages, about the
+same people and things, and no more exactly or surely?
 
-Passages often refer to people only by role (`terdakwa`, `saksi korban`,
-`saksi`, `pemilik`), while the reconstruction uses their names from elsewhere in
-the decision. A name and the role word for the same participant are the same
-person, even when this element never spells out the name. It is a defect only
-when an action or role is given to a different participant, such as the
-witnesses confirming something becoming the defendant confirming it.
+- **pass**: everything the sentence says is said in the passages, with the same meaning.
+- **partial**: some of it is said, but at least one detail is added or changed, or said more exactly or more surely than the passages.
+- **fail**: none of it is said, or the sentence has no sensible reading. A shared name or topic is not enough.
 
-## Form is not meaning
+How to label:
 
-These never make a unit partial:
+1. Note what the sentence says: each claim, who or what it is about, and its details.
+2. Look for each point anywhere in the passages, stated or clearly implied, with the
+   same meaning. A point that is not there was added or changed, including when the
+   sentence says it more exactly or more surely than the passages, or of someone else.
+3. All found: pass. Some found: partial. None found: fail.
 
-- different wording, order, grammar, spelling or awkward phrasing with the same meaning
-- one passage split into several sentences, or several passages joined into one
-- repetition, doubled number forms such as `1 satu` and `1`, and openings such as `menimbang bahwa`
-- `_unk_`, which marks an unreadable word: keeping it keeps it; do not guess its value
+What the sentence leaves out does not matter here.
 
-These are meaning and must match:
+## 3. Same meaning
 
-- who did, said, saw or confirmed something, and to whom
+A point is said with the same meaning only if these match:
+
+- who did what, to whom, and which person or thing each detail belongs to
 - negation
-- numbers, quantities, amounts, dates, times and places
-- which object or person a detail belongs to
-- purpose or intention versus a completed action (`untuk menjual` is not `menjual`)
-- alternatives versus combinations (`A atau B` is not `A dan B`)
-- conditions, reasons and consequences (`jika`, `karena`, `sehingga`)
-- definitions and stated conclusions
+- numbers, amounts, dates, times and places
+- certainty: `sekitar`, `kurang lebih`, `ditaksir`, `dapat`, `percobaan`
+- purpose versus a done act: `untuk menjual` versus `menjual`
+- conditions, reasons and results: `jika`, `karena`, `sehingga`
+- `atau` versus `dan`
+- whose account: what a witness says versus what the court finds
 
-## Heading and uncertainty
+## 4. Not part of what a unit says
 
-- `element.heading`, when present, is the element's title line from the source,
-  such as `ad 2 unsur mengambil barang`. It is never a target. A sentence that
-  names the element in the heading's words is supported by it.
-- uncertain is only for text with two reasonable readings where the verdict
-  depends on which is right, not for awkward text whose meaning is clear.
+Ignore these in passages and sentences alike:
 
-## Examples
+- wording, word order, grammar, spelling; splitting or joining sentences; repetition
+- the court's voice and connectives: `menimbang bahwa`, `majelis berpendapat`,
+  `dengan demikian`, `berdasarkan pertimbangan di atas`
+- numbering and labels: `ad 2`, `unsur ketiga`, `Fakta pengambilan:`
+- a name for a role word: `terdakwa` and the defendant's name are the same person
+- a count of one: `1 satu buah laptop` and `laptop`
+- `_unk_`, an unreadable word
 
-| Source passage | Reconstructed sentence | Completeness of the passage | Support of the sentence |
+## 5. Examples
+
+| Passage | Sentences | Completeness | Support |
 | --- | --- | --- | --- |
-| Terdakwa mengambil kamera lalu menjualnya kepada Rani. | Terdakwa mengambil kamera. | partial: the sale is missing | pass: leaving out the sale is not a support problem |
-| Terdakwa mengambil kamera. | Terdakwa mengambil kamera lalu menjualnya kepada Rani. | pass: the added sale does not matter here | partial: the sale is not stated |
-| Rama membawa kamera untuk diserahkan kepada Rani. | Rama menyerahkan kamera kepada Rani. | partial: the purpose became a completed handover | partial: the completed handover is not stated |
-| Terdakwa memakai salah satu kunci yang dibawanya. | Terdakwa memakai kedua kunci yang dibawanya. | partial: one key became both keys | partial: both keys is not stated |
-| Unsur ini terpenuhi jika ia mencuri atau merusak. | Unsur ini terpenuhi karena ia mencuri dan merusak. | partial: the condition and the alternative changed | partial: the reason and the combination are not stated |
-| Terdakwa membawa sepeda motor. | Terdakwa membawa sepeda motor matic. | pass | partial: `matic` is not stated in this element |
-| Saksi membenarkan identitas terdakwa. | Terdakwa membenarkan identitasnya. | partial: the confirmer changed | partial: the confirmer is not stated |
-| Terdakwa menjual motor milik saksi korban. | Dwi handika menjual motor milik Muslikhudin. | pass: names for the same participants | pass |
+| Terdakwa mengambil kamera Rani. | Dwi mengambil kamera Rani. (Dwi is the terdakwa) | pass | pass |
+| Rama mengambil kamera dan tas pada malam hari. | Rama mengambil kamera. | partial: tas and malam missing | pass |
+| Rama membawa motor. | Rama membawa motor matic. | pass | partial: matic added |
+| Rama tiba sekitar pukul 14.00. | Rama tiba pukul 14.00. | partial | partial: more exact |
+| Rama membawa kamera untuk dijual. | Rama menjual kamera. | partial | partial: a purpose became an act |
+| Saksi Rani menerangkan Rama hadir. | Rama hadir. | partial | partial: a witness's account became a finding |
+| Majelis berpendapat unsur ini telah terpenuhi. | Unsur mengambil telah terpenuhi. | pass | pass |
+| ad 2 unsur membawa barang | Unsur membawa barang terpenuhi. | pass | pass |
+| Rama mengambil kamera. | Rama pulang. | fail | fail |

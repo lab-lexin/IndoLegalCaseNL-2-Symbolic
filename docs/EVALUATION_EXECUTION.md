@@ -13,24 +13,44 @@ The LLM judge uses prompt v0.9 and supports binary, partial and granular styles.
 Jev v6 sends one request per element: completeness Choices for its passages, then
 support Choices for its sentences, each Choice carrying its own target text. The
 LLM prompt keeps the two-pass rubric; Jev's rules describe how to judge ONE
-passage or ONE sentence, because its questions are answered independently.
+passage or ONE sentence, because each question must stand on the state and its own
+instructions (the Decisions docs do not say whether questions see each other).
 Omissions are completeness-only, additions support-only; role words and names of
 the same participant match even when the element never states the name; pass
 means no meaning lost or changed (form differences excluded). The v5 live run
 (jev_v5_staged_v027_quality3_matched_r2) raised recall but over-flagged names and
 omissions as unsupported; v6 fixed most of that.
 
-Jev v7 never asks about element headings. `evaluation/units.py` marks an
-element's FIRST passage as its heading only when its text equals the prepared
-packet's recorded heading, ignoring letter case and whitespace; pairs carry this
-as optional `heading_passage_ids`. Saved pair files without the field take it
-from the manifest entry's `origin_run/01_inputs/packet.json` (recorded under
-`input_files.heading_packet`), and only when that packet holds the same passage
-text. Jev keeps the heading text as `element.heading` (reference only, so a
-sentence naming the element can be supported), asks no question about it, and
-lists it under `excluded_source_units` in the element judgment. Jev options are
-pass/partial/fail/uncertain (validation jev_choices_v2). The LLM judge strips
-the field and keeps its exact prompt bytes and heading handling.
+Title lines ("ad 1 unsur barang siapa"). `evaluation/units.py` labels an
+element's FIRST passage as its title line only when its text equals the prepared
+packet's recorded heading, ignoring letter case, whitespace and punctuation; pairs
+carry this as optional `heading_passage_ids`. Saved pair files without the field
+take it from the manifest entry's `origin_run/01_inputs/packet.json` (recorded
+under `input_files.heading_packet`), and only when that packet holds the same
+passage text. On the 100 test packets the label finds 386 of about 437 title-only
+lines; ~51 differ slightly from the recorded heading or span two lines, and 28
+titles share a passage with content.
+
+Jev v10 judges EVERY passage the translator received, title lines included: the
+translator gets them as ordinary passages, and a3 turned 331 of 357 into statements
+("X merupakan unsur") although its prompt says not to assert organizational
+headings. The label only marks results: each source assessment carries
+`heading: true|false`, the judgment lists `heading_passage_ids`, and unit summaries
+add `source_excluding_headings`, so completeness is reported with and without title
+lines. (v7-v9 sent the title as `element.heading`, asked nothing about it and listed
+it under `excluded_source_units`.) The LLM judge strips the field and keeps its
+exact prompt bytes and heading handling.
+
+Jev v9 (QUESTION_VERSION 9, validation jev_choices_v3) is v7's text with three
+options, pass/partial/fail: the `uncertain` option and its rules bullet are gone
+(v7 never chose it; mean P(uncertain) 0.5%, max 0.23, on the 60-section sample).
+A mirrored v8 wording (same pass/partial text on both sides, explicit exceptions,
+a "Choosing" section) was tried once on that sample under a rule fixed beforehand
+and not kept: support sensitivity rose 0.36 -> 0.41 but completeness pass-vs-not
+kappa fell 0.74 -> 0.69 (below the 0.74 bar). The template fingerprint now also
+covers the task texts. v7/v8 results are not mixed with v9. Jev v10
+(QUESTION_VERSION 10) = v9 text minus the "Heading" rules section, all passages
+judged.
 
 ## Select a style
 
@@ -228,8 +248,10 @@ sentence and sends ONE request per element. The state is `{rules, element}`: the
 shared meaning rules and only that element's passages and sentences, so other
 elements cannot act as support. Each question's `instructions` object holds its
 task (completeness for a passage, support for a sentence), `target_id` and
-`target_text`; its `criteria` are one-line option definitions. TypeSafe answers
-every question independently against the state, and requests above about 32,000
+`target_text`; its `criteria` are one-line option definitions. Each question is
+written to be answerable from the state plus its own instructions (whether TypeSafe
+lets questions see each other is not documented; the split check found no label
+change beyond re-run noise), and requests above about 32,000
 bytes run in a less accurate long-context mode, so per-element metadata records
 `request_bytes` and `long_context_expected`. The editable rules and options live
 in `evaluation/jev/prompt_templates/`. No additional decomposition is generated.

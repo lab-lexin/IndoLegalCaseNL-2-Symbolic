@@ -5,6 +5,8 @@ from __future__ import annotations
 JUDGE_STYLES = ("binary", "partial", "granular")
 DIMENSIONS = ("completeness", "support")
 VERDICTS = ("pass", "partial", "fail", "uncertain")
+# Jev v8 offers three options only; doubt is "not pass" (see the rules' Choosing section).
+JEV_VERDICTS = ("pass", "partial", "fail")
 LOCAL_VERDICTS = (*VERDICTS, "not_applicable")
 
 
@@ -43,5 +45,9 @@ def summarize_units(value: dict) -> dict:
         value[dimension] = combine_verdicts(values) if values else "pass"
     value["unit_summary"] = {"source": unit_counts(value["source_assessments"]),
                              "candidate": unit_counts(value["candidate_assessments"])}
+    if any("heading" in item for item in value["source_assessments"]):
+        # Jev v10 labels title-line passages; completeness is also counted without them.
+        value["unit_summary"]["source_excluding_headings"] = unit_counts(
+            [item for item in value["source_assessments"] if not item["heading"]])
     value["overall"] = overall(value)
     return value

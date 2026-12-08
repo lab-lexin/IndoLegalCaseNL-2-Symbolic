@@ -10,5 +10,5 @@
   "model_aliases": {
     "typesafe/jev-1.14": ["typesafe/jev-1.14-20261014"]
   },
-  "retry": {"max_attempts": 1}
+  "retry": {"max_attempts": 3}
 }

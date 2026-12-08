@@ -55,7 +55,10 @@ def aggregate_evaluations(rows: list[dict]) -> dict:
                       for dimension in ("completeness", "support", "overall")}
     element_statuses = {name: sum(item["status"] == name for item in element_rows) for name in statuses}
     granular_units = {}
-    for side in ("source", "candidate"):
+    sides = ["source", "candidate"]
+    if any("source_excluding_headings" in item.get("unit_summary", {}) for item in element_rows):
+        sides.append("source_excluding_headings")  # Jev v10: completeness without title lines
+    for side in sides:
         totals = {value: 0 for value in ("pass", "partial", "fail", "uncertain", "not_applicable")}
         for element in element_rows:
             summary = element.get("unit_summary", {}).get(side)
@@ -66,7 +69,8 @@ def aggregate_evaluations(rows: list[dict]) -> dict:
         granular_units[side] = {
             "available": any("unit_summary" in item for item in element_rows),
             "counts": totals, "assessed_substantive_units": assessed,
-            "planned_units": sum(item.get(side + "_unit_count", 0) for item in element_rows),
+            "planned_units": (sum(item.get(side + "_unit_count", 0) for item in element_rows)
+                              if side in ("source", "candidate") else None),
             "fully_preserved_or_supported_rate": rate(totals["pass"], assessed),
             "partial_weight": None,
         }

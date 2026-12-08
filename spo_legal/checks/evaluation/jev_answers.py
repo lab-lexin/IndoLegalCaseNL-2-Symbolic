@@ -7,9 +7,9 @@ from __future__ import annotations
 
 import math
 
-from spo_legal.evaluation.results import VERDICTS, summarize_units
+from spo_legal.evaluation.results import JEV_VERDICTS, summarize_units
 
-VALIDATION_VERSION = "jev_choices_v2"  # v2: no not_applicable option
+VALIDATION_VERSION = "jev_choices_v3"  # v2: no not_applicable option; v3: no uncertain option
 
 
 def _probability(value) -> bool:
@@ -45,7 +45,7 @@ def parse_answers(
             errors.append({"path": key, "code": "invalid_choice_answer"})
             continue
         probabilities, choice = answer["probabilities"], answer["choice"]
-        if (not isinstance(probabilities, dict) or set(probabilities) != set(VERDICTS)
+        if (not isinstance(probabilities, dict) or set(probabilities) != set(JEV_VERDICTS)
                 or not all(_probability(p) for p in probabilities.values())
                 or not math.isclose(sum(probabilities.values()), 1.0, abs_tol=0.001)):
             errors.append({"path": key, "code": "invalid_choice_probabilities"})

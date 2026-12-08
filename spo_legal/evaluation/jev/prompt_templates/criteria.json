@@ -1,14 +1,12 @@
 {
   "source": {
-    "pass": "No meaning of the target passage is missing or changed in the candidate sentences. Wording, order and splitting do not count.",
-    "partial": "Some meaning of the target passage is present, but at least one stated detail, link or condition is missing or changed.",
-    "fail": "Nothing the target passage states is present. Shared names or topics alone do not count.",
-    "uncertain": "The text has two reasonable readings and the verdict depends on which is right."
+    "pass": "Everything the passage says is said in the sentences, with the same meaning.",
+    "partial": "Some of it is said, but at least one detail is missing or has a different meaning.",
+    "fail": "None of it is said. A shared name or topic is not enough."
   },
   "candidate": {
-    "pass": "Every claim in the target sentence is stated in the source passages. Details it leaves out do not count against it.",
-    "partial": "Some claims are supported, but at least one claim or detail is not stated in the source passages or is stated differently.",
-    "fail": "Nothing the target sentence claims is stated. Shared names or topics alone do not count.",
-    "uncertain": "The text has two reasonable readings and the verdict depends on which is right."
+    "pass": "Everything the sentence says is said in the passages, with the same meaning.",
+    "partial": "Some of it is said, but at least one detail is added or changed, or said more exactly or more surely than the passages.",
+    "fail": "None of it is said, or the sentence has no sensible reading. A shared name or topic is not enough."
   }
 }
