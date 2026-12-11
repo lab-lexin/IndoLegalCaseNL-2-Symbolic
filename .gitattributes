@@ -1,2 +1,7 @@
 # Settings and recorded inputs are checked by their sha256; every checkout keeps LF.
 * text=auto eol=lf
+# Prompt templates are sent to the models byte for byte, with the line endings our runs
+# used (mostly CRLF). Store and check them out exactly as they are.
+spo_legal/translation/prompt_templates/** -text
+spo_legal/reconstruction/prompt_templates/** -text
+spo_legal/evaluation/jev/prompt_templates/** -text
