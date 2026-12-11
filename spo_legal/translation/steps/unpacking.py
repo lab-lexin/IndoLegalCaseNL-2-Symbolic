@@ -1,4 +1,4 @@
-"""Unpack: one property tree per description, keyed by its fixed ID (a3, extra-a5)."""
+"""Unpack: one property tree per description, keyed by its fixed ID (a3)."""
 
 from __future__ import annotations
 

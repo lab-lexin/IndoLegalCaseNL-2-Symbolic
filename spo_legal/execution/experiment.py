@@ -30,12 +30,6 @@ def execute_experiment(
     from spo_legal.representation.schema import read_json
 
     config = read_json((project_root / config_file).resolve())
-    if isinstance(config, dict) and config.get("operation") == "evaluate":
-        from spo_legal.execution.runners.evaluation import execute_evaluation_experiment
-
-        return execute_evaluation_experiment(
-            config_file, project_root=project_root, env_file=env_file, progress=progress
-        )
     if isinstance(config, dict) and config.get("operation") == "reconstruct":
         from spo_legal.execution.runners.reconstruction import execute_reconstruction_experiment
 

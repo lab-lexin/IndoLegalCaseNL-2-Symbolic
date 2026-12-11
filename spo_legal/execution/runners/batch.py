@@ -2,9 +2,7 @@
 
 from __future__ import annotations
 
-import argparse
 import hashlib
-import json
 import re
 from collections.abc import Callable
 from datetime import datetime, timezone
@@ -43,17 +41,16 @@ from spo_legal.models.contracts import (
     validate_temperature,
 )
 from spo_legal.models.generation import (
-    read_generation_controls,
     validate_generation_controls,
     validate_stage_generation_controls,
 )
-from spo_legal.models.runtime import MODEL_PROVIDERS, create_model_runtime
+from spo_legal.models.runtime import create_model_runtime
 from spo_legal.checks.inputs.packet import check_manifest
 from spo_legal.inputs.packets import read_manifest
 from spo_legal.reconstruction.prompts import VERBALIZER_PROMPT_VERSION
 from spo_legal.representation.schema import read_json
 from spo_legal.translation.settings import stops_batch_on_failure, validate_validation_mode
-from spo_legal.translation.registry import TRANSLATION_WORKFLOWS, get_translation_workflow
+from spo_legal.translation.registry import get_translation_workflow
 
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 
@@ -83,7 +80,7 @@ def _execute_batch(
     manifest_file: Path,
     output_dir: Path,
     project_root: Path | None = None,
-    provider: str = "gemini",
+    provider: str = "chat_endpoint",
     translation_system: str = "direct",
     validation_mode: str = "observe",
     env_file: Path | None = None,
@@ -520,83 +517,3 @@ def _execute_batch(
         "completed" if complete else "failed", output, 0 if complete else 2, summary
     )
 
-
-def _print_progress(event: dict[str, Any]) -> None:
-    if event["event"] == "case_started":
-        print("\nSTART " + event["packet_id"], flush=True)
-    elif event["event"] == "case_finished":
-        print(json.dumps(event["case"], ensure_ascii=False), flush=True)
-
-
-def main(argv: list[str] | None = None) -> int:
-    """Parse batch CLI options and call the reusable executor."""
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output-dir", type=Path, required=True)
-    parser.add_argument("--manifest", type=Path, required=True)
-    parser.add_argument("--concurrency", type=int, default=1)
-    parser.add_argument("--env-file", type=Path)
-    parser.add_argument("--provider", choices=MODEL_PROVIDERS, default="gemini")
-    parser.add_argument(
-        "--translation-system", choices=TRANSLATION_WORKFLOWS, default="direct"
-    )
-    parser.add_argument("--translator-model")
-    parser.add_argument("--verbalizer-model")
-    parser.add_argument("--connection-config", type=Path)
-    parser.add_argument("--generation-config", type=Path)
-    parser.add_argument("--output-mode", choices=("schema", "json"), default="schema")
-    parser.add_argument("--validation-mode", choices=("strict", "observe"), default="observe")
-    parser.add_argument(
-        "--request-timeout", type=float, default=DEFAULT_REQUEST_TIMEOUT
-    )
-    parser.add_argument(
-        "--translation-only",
-        action="store_true",
-        help="Save validated SRs without reconstruction or a verbalizer model",
-    )
-    parser.add_argument("--temperature", type=float, default=DEFAULT_TEMPERATURE)
-    parser.add_argument(
-        "--max-output-tokens",
-        type=int,
-        default=None,
-        help="Output ceiling per call; defaults: staged 24576, direct 8192",
-    )
-    parser.add_argument(
-        "--prompt-style", choices=("zero-shot", "few-shot"), default="few-shot"
-    )
-    parser.add_argument(
-        "--stop-on-failure",
-        action=argparse.BooleanOptionalAction,
-        default=None,
-        help="Stop the batch after a failed case; defaults: staged yes, direct no",
-    )
-    args = parser.parse_args(argv)
-
-    try:
-        result = execute_batch(
-            manifest_file=args.manifest,
-            output_dir=args.output_dir,
-            provider=args.provider,
-            translation_system=args.translation_system,
-            validation_mode=args.validation_mode,
-            env_file=args.env_file,
-            translator_model=args.translator_model,
-            verbalizer_model=args.verbalizer_model,
-            translation_only=args.translation_only,
-            temperature=args.temperature,
-            max_output_tokens=args.max_output_tokens,
-            prompt_style=args.prompt_style,
-            stop_on_failure=args.stop_on_failure,
-            progress=_print_progress,
-            connection_file=args.connection_config,
-            generation_controls=read_generation_controls(args.generation_config),
-            request_timeout=args.request_timeout,
-            output_mode=args.output_mode,
-            concurrency=args.concurrency,
-        )
-        if result.status == "invalid_input":
-            print("Packet verification failed; inspect packet_validation.json.")
-        return result.exit_code
-    except (InputError, OSError) as error:
-        category = str(error) if isinstance(error, InputError) else "batch_io_failure"
-        print(json.dumps({"status": "failed", "category": category}))
-        return 2

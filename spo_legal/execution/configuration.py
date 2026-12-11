@@ -28,9 +28,6 @@ from spo_legal.models.contracts import (
     validate_temperature,
 )
 from spo_legal.models.generation import read_generation_controls
-from spo_legal.models.adapters.gemini.settings import (
-    validate_controls as validate_gemini_controls,
-)
 from spo_legal.models.adapters.openrouter.settings import (
     validate_controls as validate_openrouter_controls,
 )
@@ -145,7 +142,7 @@ def resolve_experiment(
     name = model.get("name")
     if name is not None and (not isinstance(name, str) or not name.strip()):
         raise InputError("invalid_model_name")
-    if provider in {"gemini", "openrouter"} and name is None:
+    if provider == "openrouter" and name is None:
         raise InputError("experiment_model_name_required")
     connection = (
         project_path(model["connection_config"], root)
@@ -174,9 +171,7 @@ def resolve_experiment(
     )
     validate_max_output_tokens(allowance, allow_remaining_context=provider == "chat_endpoint")
     timeout = model.get("request_timeout_seconds", DEFAULT_REQUEST_TIMEOUT)
-    validate_request_timeout(
-        timeout, maximum=86400 if provider in {"chat_endpoint", "openrouter"} else 120
-    )
+    validate_request_timeout(timeout, maximum=86400)
     environment = (root / env_file).resolve() if env_file is not None else None
     if environment is not None and not environment.is_file():
         raise InputError("experiment_env_file_unavailable")
@@ -191,15 +186,11 @@ def resolve_experiment(
     )
     # Reuse adapter-declared capabilities without constructing a synthetic prompt.
     policy = runtime.request_policy
-    if provider == "gemini":
-        validate_gemini_controls(controls)
     if provider == "openrouter":
         validate_openrouter_controls(controls)
     for override in stage_controls.values():
         effective = {**controls, **override}
-        if provider == "gemini":
-            validate_gemini_controls(effective)
-        elif provider == "openrouter":
+        if provider == "openrouter":
             validate_openrouter_controls(effective)
         elif effective.keys() - set(policy["capabilities"]["generation_controls"]):
             raise InputError("unsupported_generation_controls")
