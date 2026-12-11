@@ -81,6 +81,7 @@ Keys go in an ignored `.env.local`; copy [.env.example](.env.example).
 | `spo_legal/` | Translation workflows, model adapters, checks, reconstruction, judge questions, model serving |
 | `training/` | Fine-tuning: prepare pairs, profile, train, export |
 | `data_preparation/` | Corpus audit, Luna sectionizer, packet export, screening and splits |
+| `analysis/` | The thesis numbers and figures beyond the score report ([README](analysis/README.md)) |
 | `data/`, `runs/` | Inputs and outputs; not in git, fetched from Hugging Face ([data](data/README.md), [runs](runs/README.md)) |
 | `manual_judge_review/` | The author's manual labels used to check the judge |
 
