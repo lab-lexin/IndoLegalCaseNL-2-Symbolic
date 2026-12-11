@@ -47,7 +47,9 @@ The prefixes are the names of our runs; a fresh run writes into the same folders
 
 ## Two ways to run it
 
-**With our runs.** Put the published `runs/evaluation/` in place. Then `run_all.py`
+**With our runs.** `python scripts/fetch_data.py translation eval` puts our runs in
+`runs/evaluation/` (the RQ3 checkpoint choice is recomputed from the validation runs
+in `translation`). Then `run_all.py`
 makes no call. It rebuilds each reconstruction config from its translation run and
 checks it equals ours, rebuilds each judge input and checks it equals the saved one,
 recomputes the labels from the saved SubQ answers, and writes the report.
@@ -101,23 +103,34 @@ decisions. Two views: "all 100" (a decision without a judged SR scores 0) and
 decisions, 2,000 resamples, seed 7. Paired differences: every condition against
 Q9-a3, and each RQ3 student against its untuned baseline (Q9-a0 or Q9-a1).
 
-`--judge decider` scores the second judge instead (Perplexity Decider v1.3, prompt
-v14.3, runs `runs/evaluation/<prefix>-test100-decider-v14-3`, configs in
-`configs/experiments/evaluation/`). It was run with `scripts/prepare_judge_run.py` and
-`scripts/run_experiment.py` and has no step here. Its judge inputs are the same pair
-files as the SubQ runs' `pairs/`.
+`--judge decider` scores a second judge instead (Perplexity Decider v1.3, prompt v14.3). Its runs
+were deprecated on 10 December and are read from
+`deprecated/evaluation_20261210/runs/evaluation/<prefix>-test100-decider-v14-3`. It is not used
+in the thesis.
 
 The thesis report (`analysis/results/` in the thesis repository) is this step with
 `--out`. Checked on 8 December: `summary.json`, `decisions.csv`, `elements.csv` and
 `stages.csv` come out identical to the thesis copies, for SubQ and for the Decider.
 
+On 10 December, the SubQ runs of Q9-a0, Q9-a1, Q9-a2 and Q9-a3 were replaced by a repeat
+run of the same requests (author's decision; Q9-a0 and Q9-a1 gave identical answers, Q9-a2
+identical labels, Q9-a3 differed on 18 of 451 requests). The report from the 13 kept runs is
+`runs/report/subq/`.
+
 ## Earlier judging
 
-Superseded runs are in `runs/archive/evaluation/`, their configs in
-`configs/archive/experiments/evaluation/` and their scripts in `scripts/archive/eval/`:
-Jev 1.14 with questions v10 (`*-jev10`, the judge of thesis versions up to v33), the
-free TokenRouter reconstruction with the Decider (`*-recon-tokenrouter-decider*`,
-`*-rejudge-429`), and the Decider with prompt v13 (`*-decider-v13`). Our SubQ records
-were first written by `scripts/archive/eval/judge_subq.py` under `work/judge_subq/` and
-moved here unchanged on 8 December (file hashes compared); `pairs/` and `summary.json`
-were added then. Their `source_inputs` still names the Decider input list they read.
+Everything superseded is in `deprecated/evaluation_20261210/`; its `MOVES.csv` lists each
+item's previous location. It holds:
+
+- the first SubQ runs of Q9-a0..a3 (`*-subq-snap13-first-run`), replaced by the repeat run;
+- the Perplexity Decider v1.3 runs with prompt v14.3 (`*-decider-v14-3`) and their configs;
+- Jev 1.14 with questions v10 (`*-jev10`, the judge of thesis versions up to v33), the free
+  TokenRouter reconstruction with the Decider (`*-recon-tokenrouter-decider*`, `*-rejudge-429`)
+  and the Decider with prompt v13 (`*-decider-v13`), with their configs;
+- their judge inputs (`work/judge_pairs/`) and the superseded scripts (`judge_subq.py`,
+  `score_subq.py`, `judge_groups.py`, `reconstruct_groups.py`).
+
+The SubQ records of the other nine conditions were first written by `judge_subq.py` under
+`work/judge_subq/` and moved to `runs/evaluation/` unchanged on 8 December (file hashes
+compared); `pairs/` and `summary.json` were added then. Their `source_inputs` still names the
+Decider input list they read.

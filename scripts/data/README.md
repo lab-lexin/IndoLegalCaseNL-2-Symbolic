@@ -25,8 +25,9 @@ again continues where it stopped. Each step can also be run alone, for example
    ```
 
    Run these from the project root, or change `root` in `corpus.json`.
-2. **Luna outputs.** Put the published Luna outputs in place, as described in
-   [03_sectionize.md](03_sectionize.md). Without them the run stops at step 3.
+2. **Luna outputs.** `python scripts/fetch_data.py data` puts the published Luna
+   outputs in place (and our audit, packets and splits, which the steps then find
+   done); see [03_sectionize.md](03_sectionize.md). Without them the run stops at step 3.
 
 ## The steps
 

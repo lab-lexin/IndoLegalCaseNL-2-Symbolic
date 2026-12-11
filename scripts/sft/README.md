@@ -22,8 +22,8 @@ cut from `data/nl_packets/theft/v1/splits/train.csv` and `validation.csv`.
 
 ## Two ways to run it
 
-**With our teacher outputs.** Download `data/sft/theft/` and put it at that path,
-so that `data/sft/theft/silver_generation/train_001/summary.json` exists. Then
+**With our teacher outputs.** `python scripts/fetch_data.py sft` downloads
+`data/sft/theft/` into place, so that `data/sft/theft/silver_generation/train_001/summary.json` exists. Then
 `run_all.py` checks the plan against the manifests, finds every batch done (no
 calls) and finds the prepared folders done. Those are the exact folders our training
 used (1,236 train and 160 validation pairs each), kept so that the training records

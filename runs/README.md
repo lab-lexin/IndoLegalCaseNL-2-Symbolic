@@ -358,12 +358,11 @@ runs/
   fixtures/
     <timestamp>_<id>/
   evaluation/       the thesis runs: translation, <prefix>-test100-recon-deepinfra,
-                    <prefix>-test100-subq-snap13 (pairs/, answers/, records, summary),
-                    <prefix>-test100-decider-v14-3
+                    <prefix>-test100-subq-snap13 (pairs/, answers/, records, summary)
   report/<judge>/   the Chapter 4 report from scripts/eval/03_score.py
-  archive/evaluation/  superseded reconstruction and judge runs
 ```
 
+Superseded reconstruction and judge runs are in `deprecated/evaluation_20261210/`.
 The evaluation folders and their steps are described in
 [scripts/eval/README.md](../scripts/eval/README.md).
 
