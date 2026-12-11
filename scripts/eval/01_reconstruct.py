@@ -14,10 +14,9 @@ from __future__ import annotations
 import subprocess
 import sys
 
-from _common import (GENERATED, OUR_CONFIGS, PROJECT_ROOT, RUNS, SETTINGS, env_file_args, finish,
-                     read_json, recon_id, relative, run_finished, same_bytes, selected,
+from _common import (GENERATED, OUR_CONFIGS, PROJECT_ROOT, RUNS, SETTINGS, collect, env_file_args,
+                     finish, read_json, recon_id, relative, run_finished, same_bytes, selected,
                      translation_run, write_json)
-from prepare_reconstruction_run import collect
 
 
 def expected(experiment_id: str, translation, folder) -> dict:

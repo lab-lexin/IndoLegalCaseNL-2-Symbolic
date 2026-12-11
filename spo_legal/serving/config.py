@@ -18,7 +18,7 @@ from spo_legal.serving.records import EngineError, read_json
 _PACKAGE_PARENT = Path(__file__).resolve().parents[2]
 _SOURCE_CHECKOUT = (_PACKAGE_PARENT / "pyproject.toml").is_file()
 PROJECT_ROOT = _PACKAGE_PARENT if _SOURCE_CHECKOUT else Path.cwd()
-DEFAULT_PROFILE = PROJECT_ROOT / "configs/serving/qwen35_4b_bf16.json"
+DEFAULT_PROFILE = PROJECT_ROOT / "configs/serving/models/qwen35_9b.json"
 DEFAULT_WORKSPACE = PROJECT_ROOT / "work/serving"
 
 # These native BF16 checkpoints share the HTTP contract, but not the reasoning parser.

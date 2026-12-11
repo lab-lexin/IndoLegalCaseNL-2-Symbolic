@@ -10,7 +10,9 @@ Writes configs/publish/manifest.csv (one row per hosted file, with its sha256) a
 copy as work/publish/MANIFEST.csv, plus work/publish/README.md from
 configs/publish/dataset_card.md. Upload with:
 
-  hf upload-large-folder nano1410/NL2SPO-indo-criminal-theft work/publish --repo-type dataset
+  hf upload nano1410/NL2SPO-indo-criminal-theft work/publish . --repo-type dataset
+
+Run it in tmux; if it stops, the same command uploads only what is missing.
 
 A folder is refused when it is incomplete: a manifest.json that lists files must have
 them all, and a training run must hold the adapters of its four exported checkpoints.
