@@ -26,9 +26,8 @@ from concurrent.futures import ThreadPoolExecutor
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
-from _common import (PROJECT_ROOT, RUNS, SETTINGS, finish, judge_id, read_json, recon_id, relative,
-                     run_finished, secret, selected, write_json)
-from prepare_judge_run import build_pairs
+from _common import (PROJECT_ROOT, RUNS, SETTINGS, build_pairs, finish, judge_id, read_json, recon_id,
+                     relative, run_finished, secret, selected, write_json)
 from spo_legal.evaluation.jev.questions import QUESTION_VERSION, compile_questions, question_resources
 
 JUDGE = read_json(SETTINGS / "judge.json")
