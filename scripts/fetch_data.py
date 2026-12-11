@@ -27,6 +27,7 @@ import shutil
 import subprocess
 import sys
 import tarfile
+import time
 import urllib.request
 from pathlib import Path, PurePosixPath
 
@@ -61,7 +62,18 @@ def download(path: str, target: Path, expected: str, base: str) -> None:
     if sha256(partial) != expected:
         partial.unlink()
         raise SystemExit(f"{path}: the download does not match its sha256 in the manifest")
-    partial.replace(target)
+    rename(partial, target)
+
+
+def rename(source: Path, target: Path) -> None:
+    """Rename, retrying for a minute: on Windows a virus scanner can hold new files briefly."""
+    for wait in (1, 2, 4, 8, 15, 30):
+        try:
+            source.replace(target)
+            return
+        except PermissionError:
+            time.sleep(wait)
+    source.replace(target)
 
 
 def long_path(path: Path) -> str:
@@ -87,7 +99,7 @@ def unpack(archive: Path, folder: str) -> None:
             with tar.extractfile(member) as source, open(out, "wb") as handle:
                 shutil.copyfileobj(source, handle, 1 << 20)
             os.utime(out, (member.mtime, member.mtime))
-    partial.replace(target)
+    rename(partial, target)
 
 
 def main(argv: list[str]) -> int:
