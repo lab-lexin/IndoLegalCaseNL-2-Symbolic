@@ -21,7 +21,7 @@ file against `configs/publish/manifest.csv` and unpacks it at its own path.
 ## Setup
 
 - Python 3.11 or newer, run from this folder. No package install is needed for the
-  data, SFT and evaluation steps.
+  data, SFT and evaluation steps (matplotlib only for `analysis/ch4_figures.py`).
 - While the dataset is private: set `HF_TOKEN` to a token that can read it.
 - Model keys, only for the steps you run again: copy `.env.example` to `.env.local` and
   set `OPENROUTER_API_KEY` (teacher, reconstruction) and `SUBQ_API_KEY` (judge).
@@ -102,6 +102,7 @@ without the source, then judged against the source by SubQ Snap 1.3 (prompt v14.
   `python scripts/eval/run_all.py`. It makes no call: it checks that the saved configs,
   judge inputs and labels follow from the runs, and writes the Chapter 4 report to
   `runs/report/subq/`. Its four data files are identical to the thesis copies.
+  `analysis/` then gives the remaining thesis numbers and figures ([analysis/README.md](analysis/README.md)).
 - **Judge again, our reconstructions:** fetch both, move the `*-test100-subq-snap13`
   folders away, set `SUBQ_API_KEY`, run `scripts/eval/run_all.py`.
 - **Reconstruct and judge again:** fetch `translation` only (or use your step 3 and 4
