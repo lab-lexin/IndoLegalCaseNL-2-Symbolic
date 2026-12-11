@@ -6,38 +6,37 @@ build-backend = "setuptools.build_meta"
 name = "spo-legal"
 version = "0.1.0"
 description = "Explicit Indonesian judicial reasoning to a minimal SPO representation"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = []
 
+[project.optional-dependencies]
+training-unsloth = ["unsloth==2026.11.4"]
+training = [
+    "torch>=2.8",
+    "transformers>=5.17,<6",
+    "trl>=1.13,<2",
+    "peft>=0.18,<1",
+    "datasets>=4.3,<5",
+    "accelerate>=1.10,<2",
+]
+
 [project.scripts]
-spo-legal = "spo_legal.__main__:main"
 spo-legal-serving = "spo_legal.serving.__main__:main"
 
 [tool.setuptools.packages.find]
-include = [
-    "data_preparation*",
-    "spo_legal",
-    "spo_legal.execution*",
-    "spo_legal.representation*",
-    "spo_legal.translation*",
-    "spo_legal.models*",
-    "spo_legal.serving*",
-    "spo_legal.prompts*",
-    "spo_legal.correction*",
-    "spo_legal.reconstruction*",
-    "spo_legal.evaluation*",
-]
+include = ["spo_legal*", "training*", "data_preparation*"]
 namespaces = false
 
 [tool.setuptools.package-data]
-"spo_legal.translation.direct" = ["prompt_templates/*.md", "prompt_templates/*.json"]
-"spo_legal.translation.staged" = ["prompt_templates/*.md", "prompt_templates/*.json"]
-"spo_legal.correction" = ["prompt_templates/*.md"]
+"spo_legal.translation" = [
+    "prompt_templates/*/*.md",
+    "prompt_templates/*/*.json",
+]
 "spo_legal.reconstruction" = ["prompt_templates/*.md"]
-"spo_legal.evaluation" = ["prompt_templates/*.md"]
+"spo_legal.evaluation.jev" = ["prompt_templates/*.md", "prompt_templates/*.json"]
 
 [tool.ruff]
-target-version = "py310"
+target-version = "py311"
 line-length = 88
 
 [tool.ruff.lint]

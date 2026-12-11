@@ -114,7 +114,7 @@ def stop_owned(record: dict) -> None:
 
 
 class RunLock:
-    """Hold one kernel-managed lock for a batch or the model-serving workspace."""
+    """Hold a nonblocking kernel lock for an endpoint, startup, download or batch."""
 
     def __init__(self, path: Path):
         self.path = path

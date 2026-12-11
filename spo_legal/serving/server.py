@@ -1,4 +1,4 @@
-"""Supervise one owned model endpoint independently of research execution."""
+"""Supervise owned model endpoints independently of research execution."""
 
 from __future__ import annotations
 
@@ -16,10 +16,10 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 
-from .config import launch_command, require_cached_model
-from .connection import export_connection
-from .local_endpoint import OwnedEndpoint
-from .records import (
+from spo_legal.serving.config import launch_command, require_cached_model
+from spo_legal.serving.connection import export_connection
+from spo_legal.serving.local_endpoint import OwnedEndpoint
+from spo_legal.serving.records import (
     EngineError,
     RunLock,
     append_json,
@@ -33,7 +33,13 @@ from .records import (
     utc_now,
     write_json,
 )
-from .resources import GIB, metric_summary, pressure, snapshot
+from spo_legal.serving.resources import (
+    GIB,
+    metric_summary,
+    pressure,
+    pressure_requires_stop,
+    snapshot,
+)
 
 
 def plan(profile: dict, workspace: Path) -> dict:
@@ -129,6 +135,102 @@ def terminate_child(child: subprocess.Popen, grace: int) -> None:
         child.wait(timeout=10)
 
 
+def preflight_server(profile: dict, workspace: Path, directory: Path,
+                     record: dict, supervisor_log) -> dict:
+    """Check the pinned model, runtime, resources and port before creating credentials."""
+    supervisor_log.write(utc_now() + " preflight\n")
+    record["model_cache"] = require_cached_model(profile, workspace)
+    write_json(directory / "server.json", record)
+    sample = snapshot(workspace, profile["server"]["cuda_visible_devices"])
+    versions = installed_versions()
+    write_json(
+        directory / "preflight.json",
+        {
+            "resources": sample,
+            "packages": versions,
+            "platform": {
+                "machine": platform.machine(),
+                "python": platform.python_version(),
+            },
+        },
+    )
+    if versions["vllm"] is None:
+        raise EngineError("vllm_not_installed_in_this_python_environment")
+    if versions["vllm"].split("+")[0] != profile["server"]["vllm_version"]:
+        raise EngineError("installed_vllm_does_not_match_profile")
+    if sample["gpu"] is None:
+        raise EngineError("nvidia_device_measurement_unavailable")
+    category = pressure(sample, profile, starting=True)
+    if category:
+        raise EngineError(category)
+    with socket.socket() as probe:
+        try:
+            # Match normal TCP server restart behavior: old TIME_WAIT
+            # connections must not look like an active listener.
+            probe.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+            probe.bind(("127.0.0.1", profile["server"]["port"]))
+        except OSError as error:
+            record["port_preflight_error"] = {
+                "host": "127.0.0.1",
+                "port": profile["server"]["port"],
+                "errno": error.errno,
+            }
+            raise EngineError("configured_port_unavailable") from error
+    return versions
+
+
+def check_running_server(profile: dict, child, sample: dict, record: dict,
+                         directory: Path, low_samples: int, previous_pressure):
+    """Apply the existing resource policy and detect an exited engine."""
+    category = pressure(sample, profile)
+    should_stop = pressure_requires_stop(category, profile)
+    low_samples = low_samples + 1 if should_stop else 0
+    if category != previous_pressure:
+        action = "stop_after_samples" if should_stop else "warn" if category else "clear"
+        append_json(directory / "events.jsonl", {
+            "at": utc_now(), "event": "resource_pressure",
+            "category": category, "action": action,
+        })
+        print(f"resource pressure: {category or 'clear'} | action {action}", flush=True)
+        previous_pressure = category
+    if (
+        low_samples
+        >= profile["monitoring"]["low_memory_samples_before_stop"]
+    ):
+        raise EngineError(category or "resource_pressure")
+    if child.poll() is not None:
+        record["engine_exit_code"] = child.returncode
+        raise EngineError("model_server_exited")
+    return low_samples, category, should_stop
+
+
+def read_engine_metrics(endpoint, sample: dict, previous_metrics):
+    """Record one metrics sample and estimate output rate from consecutive counters."""
+    try:
+        sample["engine_metrics"] = endpoint.metrics()
+        sample["metrics_error"] = None
+        metrics_at = time.monotonic()
+        metrics = sample["engine_metrics"]
+        generated = metrics.get(
+            "vllm:generation_tokens",
+            metrics.get("vllm:generation_tokens_total"),
+        )
+        sample["engine_output_tokens_per_second"] = None
+        if generated is not None:
+            if previous_metrics is not None:
+                old_time, old_count = previous_metrics
+                sample["engine_output_tokens_per_second"] = round(
+                    max(0, generated - old_count)
+                    / max(metrics_at - old_time, 0.001),
+                    2,
+                )
+            previous_metrics = (metrics_at, generated)
+    except EngineError as error:
+        previous_metrics = None
+        sample.update(engine_metrics=None, metrics_error=str(error))
+    return previous_metrics
+
+
 def serve(
     profile: dict,
     workspace: Path,
@@ -171,46 +273,25 @@ def serve(
     write_json(directory / "server.json", record)
     write_json(directory / "profile.json", profile)
     write_json(directory / "launch.json", plan(profile, workspace))
-    workspace_lock = RunLock(workspace / "serve.lock")
-    lock_acquired = False
+    # Each port has one lifetime owner. The existing workspace lock now serializes
+    # model loading/downloads; release it only after readiness and connection export.
+    locks = workspace / "locks"
+    private_directory(locks)
+    endpoint_lock = RunLock(locks / f"port-{profile['server']['port']}.lock")
+    startup_lock = RunLock(workspace / "serve.lock")
+    endpoint_locked = False
+    startup_locked = False
     try:
         if connection_path.exists() or connection_path.is_symlink():
             raise EngineError("connection_output_already_exists")
-        workspace_lock.__enter__()
-        lock_acquired = True
+        endpoint_lock.__enter__()
+        endpoint_locked = True
+        startup_lock.__enter__()
+        startup_locked = True
         with (directory / "supervisor.log").open(
             "a", encoding="utf-8"
         ) as supervisor_log:
-            supervisor_log.write(utc_now() + " preflight\n")
-            record["model_cache"] = require_cached_model(profile, workspace)
-            write_json(directory / "server.json", record)
-            sample = snapshot(workspace, profile["server"]["cuda_visible_devices"])
-            versions = installed_versions()
-            write_json(
-                directory / "preflight.json",
-                {
-                    "resources": sample,
-                    "packages": versions,
-                    "platform": {
-                        "machine": platform.machine(),
-                        "python": platform.python_version(),
-                    },
-                },
-            )
-            if versions["vllm"] is None:
-                raise EngineError("vllm_not_installed_in_this_python_environment")
-            if versions["vllm"].split("+")[0] != profile["server"]["vllm_version"]:
-                raise EngineError("installed_vllm_does_not_match_profile")
-            if sample["gpu"] is None:
-                raise EngineError("nvidia_device_measurement_unavailable")
-            category = pressure(sample, profile, starting=True)
-            if category:
-                raise EngineError(category)
-            with socket.socket() as probe:
-                try:
-                    probe.bind(("127.0.0.1", profile["server"]["port"]))
-                except OSError as error:
-                    raise EngineError("configured_port_unavailable") from error
+            versions = preflight_server(profile, workspace, directory, record, supervisor_log)
             credentials = workspace / "credentials"
             private_directory(credentials)
             key_file = credentials / (server_id + ".key")
@@ -256,22 +337,17 @@ def serve(
                 write_json(directory / "server.json", record)
                 endpoint = OwnedEndpoint(directory)
                 low_samples = 0
+                previous_pressure = None
                 last_print = 0.0
                 previous_metrics = None
                 while not stop_event.is_set():
                     sample = snapshot(
                         workspace, profile["server"]["cuda_visible_devices"], child.pid
                     )
-                    category = pressure(sample, profile)
-                    low_samples = low_samples + 1 if category else 0
-                    if (
-                        low_samples
-                        >= profile["monitoring"]["low_memory_samples_before_stop"]
-                    ):
-                        raise EngineError(category or "resource_pressure")
-                    if child.poll() is not None:
-                        record["engine_exit_code"] = child.returncode
-                        raise EngineError("model_server_exited")
+                    low_samples, category, should_stop = check_running_server(
+                        profile, child, sample, record, directory, low_samples, previous_pressure,
+                    )
+                    previous_pressure = category
                     if record["status"] == "starting":
                         try:
                             models = endpoint.json("/v1/models")
@@ -301,6 +377,8 @@ def serve(
                                 export_connection(directory, connection_path)
                             )
                             write_json(directory / "server.json", record)
+                            startup_lock.__exit__()
+                            startup_locked = False
                             append_json(
                                 directory / "events.jsonl",
                                 {
@@ -315,33 +393,15 @@ def serve(
                                 flush=True,
                             )
                     if record["status"] == "ready":
-                        try:
-                            sample["engine_metrics"] = endpoint.metrics()
-                            sample["metrics_error"] = None
-                            metrics_at = time.monotonic()
-                            metrics = sample["engine_metrics"]
-                            generated = metrics.get(
-                                "vllm:generation_tokens",
-                                metrics.get("vllm:generation_tokens_total"),
-                            )
-                            sample["engine_output_tokens_per_second"] = None
-                            if generated is not None:
-                                if previous_metrics is not None:
-                                    old_time, old_count = previous_metrics
-                                    sample["engine_output_tokens_per_second"] = round(
-                                        max(0, generated - old_count)
-                                        / max(metrics_at - old_time, 0.001),
-                                        2,
-                                    )
-                                previous_metrics = (metrics_at, generated)
-                        except EngineError as error:
-                            previous_metrics = None
-                            sample.update(engine_metrics=None, metrics_error=str(error))
+                        previous_metrics = read_engine_metrics(endpoint, sample, previous_metrics)
                     append_json(directory / "resources.jsonl", sample)
                     record.update(
                         heartbeat_at=utc_now(),
                         resources=sample,
                         resource_pressure_category=category,
+                        resource_pressure_action=(
+                            "stop_after_samples" if should_stop else "warn" if category else None
+                        ),
                     )
                     write_json(directory / "server.json", record)
                     if time.monotonic() - last_print >= 10:
@@ -376,9 +436,15 @@ def serve(
             for sig, handler in previous_handlers.items():
                 signal.signal(sig, handler)
             record["finished_at"] = utc_now()
-            write_json(directory / "server.json", record)
-            if lock_acquired:
-                workspace_lock.__exit__()
+            try:
+                write_json(directory / "server.json", record)
+            finally:
+                try:
+                    if startup_locked:
+                        startup_lock.__exit__()
+                finally:
+                    if endpoint_locked:
+                        endpoint_lock.__exit__()
     return directory
 
 

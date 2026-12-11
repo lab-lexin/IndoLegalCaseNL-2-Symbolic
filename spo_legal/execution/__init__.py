@@ -1,1 +1,1 @@
-"""Shared case execution, recording and batch coordination."""
+"""Experiment entry/configuration; runners execute, progress observes, reports summarize."""

@@ -29,10 +29,10 @@ PHASE_ROOT = EXPERIMENT_ROOT.parent
 PROJECT_ROOT = PHASE_ROOT.parent
 sys.path.insert(0, str(PROJECT_ROOT))
 from data_preparation.xml_source import Source, read_source
-from spo_legal.packets import check_packet
+from spo_legal.checks.inputs.packet import check_packet
 
 
-VERSION = "0.9.3"
+VERSION = "0.9.4"
 SELECTION_VERSION = "packet-selection-v4"
 SCHEMA_PATH = EXPERIMENT_ROOT / "config/selection.schema.json"
 DEFAULT_SCOPE = (
@@ -47,7 +47,7 @@ CODE_PATHS = [
     EXPERIMENT_ROOT / "scripts/frozen_runtime.py",
     PROJECT_ROOT / "data_preparation/xml_source.py",
     PROJECT_ROOT / "data_preparation/paths.py",
-    PROJECT_ROOT / "spo_legal/packets.py",
+    PROJECT_ROOT / "spo_legal/checks/inputs/packet.py",
     PROJECT_ROOT / "spo_legal/representation/__init__.py",
     PROJECT_ROOT / "spo_legal/representation/schema.py",
     PROJECT_ROOT / "spo_legal/errors.py",

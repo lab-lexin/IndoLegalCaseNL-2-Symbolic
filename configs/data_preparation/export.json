@@ -1,8 +1,0 @@
-{
-  "version": "nl-export-v1",
-  "review_policy": "require_accepted",
-  "exclude_source_csvs": [
-    "configs/data_preparation/development_sources.csv"
-  ],
-  "article_labels_any": []
-}

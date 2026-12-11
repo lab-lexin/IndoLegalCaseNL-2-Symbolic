@@ -8,12 +8,17 @@ import sys
 from pathlib import Path
 from typing import Any
 
-from .records import EngineError, read_json
+from spo_legal.serving.local_export import (
+    export_path,
+    validate_reference,
+    verify_export,
+)
+from spo_legal.serving.records import EngineError, read_json
 
 _PACKAGE_PARENT = Path(__file__).resolve().parents[2]
 _SOURCE_CHECKOUT = (_PACKAGE_PARENT / "pyproject.toml").is_file()
 PROJECT_ROOT = _PACKAGE_PARENT if _SOURCE_CHECKOUT else Path.cwd()
-DEFAULT_PROFILE = PROJECT_ROOT / "configs/serving/qwen35_4b_bf16.json"
+DEFAULT_PROFILE = PROJECT_ROOT / "configs/serving/models/qwen35_9b.json"
 DEFAULT_WORKSPACE = PROJECT_ROOT / "work/serving"
 
 # These native BF16 checkpoints share the HTTP contract, but not the reasoning parser.
@@ -50,7 +55,9 @@ def load_profile(path: Path) -> dict[str, Any]:
     if profile["backend"] != "vllm":
         raise EngineError("unsupported_serving_backend")
     model = profile["model"]
-    keys(model, {"repository", "revision", "served_name", "dtype"})
+    keys(model, {"repository", "revision", "served_name", "dtype"}, {"local_export"})
+    if "local_export" in model:
+        validate_reference(model["local_export"])
     if not isinstance(model["repository"], str) or not re.fullmatch(
         r"[\w.-]+/[\w.-]+", model["repository"]
     ):
@@ -86,7 +93,7 @@ def load_profile(path: Path) -> dict[str, Any]:
             "startup_timeout_seconds",
             "shutdown_grace_seconds",
         },
-        {"reasoning_parser"},
+        {"reasoning_parser", "client_idle_timeout_seconds"},
     )
     # Older Qwen v2 profiles omitted this field. Gemma profiles must select it explicitly.
     parser = server.setdefault("reasoning_parser", "qwen3")
@@ -96,6 +103,8 @@ def load_profile(path: Path) -> dict[str, Any]:
         raise EngineError("loopback_bind_required")
     if type(server["enforce_eager"]) is not bool:
         raise EngineError("invalid_eager_execution_setting")
+    if "client_idle_timeout_seconds" in server:
+        number(server["client_idle_timeout_seconds"], 1, 86400, integer=True)
     number(server["gpu_memory_utilization"], 0.01, 0.9)
     if server["cuda_home"] is not None and (
         not isinstance(server["cuda_home"], str)
@@ -135,9 +144,13 @@ def load_profile(path: Path) -> dict[str, Any]:
             "low_memory_samples_before_stop",
             "min_disk_free_gib",
         },
+        {"low_memory_action"},
     )
     for key in monitor:
-        number(monitor[key], 1, 1024, integer=True)
+        if key != "low_memory_action":
+            number(monitor[key], 1, 1024, integer=True)
+    if monitor.get("low_memory_action", "stop") not in ("stop", "warn"):
+        raise EngineError("invalid_low_memory_action")
     if (
         monitor["min_available_gib_while_running"]
         >= monitor["min_available_gib_before_start"]
@@ -148,6 +161,8 @@ def load_profile(path: Path) -> dict[str, Any]:
 
 def model_snapshot_path(profile: dict[str, Any], workspace: Path) -> Path:
     model = profile["model"]
+    if "local_export" in model:
+        return export_path(model, PROJECT_ROOT)
     repository_cache = "models--" + model["repository"].replace("/", "--")
     return (
         workspace / "cache/weights" / repository_cache / "snapshots" / model["revision"]
@@ -157,6 +172,11 @@ def model_snapshot_path(profile: dict[str, Any], workspace: Path) -> Path:
 def require_cached_model(profile: dict[str, Any], workspace: Path) -> dict[str, Any]:
     """Reject missing weight shards before allocating a GPU engine or starting its timer."""
     directory = model_snapshot_path(profile, workspace)
+    local_export = (
+        verify_export(profile["model"], PROJECT_ROOT)
+        if "local_export" in profile["model"]
+        else None
+    )
     required = ["config.json", "tokenizer.json", "tokenizer_config.json"]
     # Gemma supplies additional EOS IDs here. The pinned Qwen 9B has no such file.
     if MODEL_PARSERS[profile["model"]["repository"]] == "gemma4":
@@ -202,7 +222,10 @@ def require_cached_model(profile: dict[str, Any], workspace: Path) -> dict[str, 
         "weight_shards": sorted(names),
         "weight_file_bytes": actual_bytes,
         "expected_tensor_bytes": expected_bytes,
-        "verification": "cached_file_presence_and_sizes_not_runtime_or_checksum_verification",
+        "verification": "local_export_sha256_and_weight_file_presence"
+        if local_export
+        else "cached_file_presence_and_sizes_not_runtime_or_checksum_verification",
+        **({"local_export": local_export} if local_export else {}),
     }
 
 

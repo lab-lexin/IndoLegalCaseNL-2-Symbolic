@@ -1,0 +1,2658 @@
+{
+  "story": "Two cameras, intended handover, arrest and explicit conclusion",
+  "views": {
+    "Entities": {
+      "id": "09-six-passage-handover_entities",
+      "principle": "Identify Two cameras, intended handover, arrest and explicit conclusion",
+      "guidance": "List the referents supported by these passages.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi membawa dua buah kamera hitam dari gudang ke rumah budi untuk diserahkan kepada rina dan sari"
+          },
+          {
+            "id": "p2",
+            "text": "setelah tiba di rumah budi adi belum sempat menyerahkan dua buah kamera hitam tersebut"
+          },
+          {
+            "id": "p3",
+            "text": "selanjutnya adi ditangkap polisi"
+          },
+          {
+            "id": "p4",
+            "text": "kamera tersebut milik budi"
+          },
+          {
+            "id": "p5",
+            "text": "nomor kamera adalah _unk_"
+          },
+          {
+            "id": "p6",
+            "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+          }
+        ],
+        "context": [],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3",
+              "p4",
+              "p5",
+              "p6"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian tindakan",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              },
+              {
+                "id": "a1_u2",
+                "heading": "kepemilikan dan kesimpulan",
+                "passage_ids": [
+                  "p4",
+                  "p5",
+                  "p6"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "output": {
+        "entities": {
+          "adi": "adi",
+          "kamera": "dua buah kamera hitam",
+          "gudang": "gudang",
+          "rumah_budi": "rumah budi",
+          "budi": "budi",
+          "rina": "rina",
+          "sari": "sari",
+          "polisi": "polisi",
+          "unsur_mengambil": "unsur mengambil"
+        }
+      }
+    },
+    "References": {
+      "id": "09-six-passage-handover_references",
+      "principle": "Resolve references in Two cameras, intended handover, arrest and explicit conclusion",
+      "guidance": "Keep the remaining source wording and passage order.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi membawa dua buah kamera hitam dari gudang ke rumah budi untuk diserahkan kepada rina dan sari"
+          },
+          {
+            "id": "p2",
+            "text": "setelah tiba di rumah budi adi belum sempat menyerahkan dua buah kamera hitam tersebut"
+          },
+          {
+            "id": "p3",
+            "text": "selanjutnya adi ditangkap polisi"
+          },
+          {
+            "id": "p4",
+            "text": "kamera tersebut milik budi"
+          },
+          {
+            "id": "p5",
+            "text": "nomor kamera adalah _unk_"
+          },
+          {
+            "id": "p6",
+            "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+          }
+        ],
+        "context": [],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3",
+              "p4",
+              "p5",
+              "p6"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian tindakan",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              },
+              {
+                "id": "a1_u2",
+                "heading": "kepemilikan dan kesimpulan",
+                "passage_ids": [
+                  "p4",
+                  "p5",
+                  "p6"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "adi": "adi",
+          "kamera": "dua buah kamera hitam",
+          "gudang": "gudang",
+          "rumah_budi": "rumah budi",
+          "budi": "budi",
+          "rina": "rina",
+          "sari": "sari",
+          "polisi": "polisi",
+          "unsur_mengambil": "unsur mengambil"
+        },
+        "issues": []
+      },
+      "output": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi membawa kamera dari gudang ke rumah_budi untuk diserahkan kepada rina dan sari"
+          },
+          {
+            "id": "p2",
+            "text": "setelah tiba di rumah_budi adi belum sempat menyerahkan kamera"
+          },
+          {
+            "id": "p3",
+            "text": "selanjutnya adi ditangkap polisi"
+          },
+          {
+            "id": "p4",
+            "text": "kamera milik budi"
+          },
+          {
+            "id": "p5",
+            "text": "nomor kamera adalah _unk_"
+          },
+          {
+            "id": "p6",
+            "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+          }
+        ]
+      }
+    },
+    "Division": {
+      "principle": "Cover every element through its final explicit conclusion",
+      "guidance": "Retain all source text, including later non-completion, damaged literals and conclusions. Element membership is organizational; it does not invent logical links.",
+      "id": "semua_unsur_sampai_kesimpulan",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi membawa kamera dari gudang ke rumah_budi untuk diserahkan kepada rina dan sari"
+          },
+          {
+            "id": "p2",
+            "text": "setelah tiba di rumah_budi adi belum sempat menyerahkan kamera"
+          },
+          {
+            "id": "p3",
+            "text": "selanjutnya adi ditangkap polisi"
+          },
+          {
+            "id": "p4",
+            "text": "kamera milik budi"
+          },
+          {
+            "id": "p5",
+            "text": "nomor kamera adalah _unk_"
+          },
+          {
+            "id": "p6",
+            "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+          }
+        ],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3",
+              "p4",
+              "p5",
+              "p6"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian tindakan",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              },
+              {
+                "id": "a1_u2",
+                "heading": "kepemilikan dan kesimpulan",
+                "passage_ids": [
+                  "p4",
+                  "p5",
+                  "p6"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "adi": "adi",
+          "kamera": "dua buah kamera hitam",
+          "gudang": "gudang",
+          "rumah_budi": "rumah budi",
+          "budi": "budi",
+          "rina": "rina",
+          "sari": "sari",
+          "polisi": "polisi",
+          "unsur_mengambil": "unsur mengambil"
+        },
+        "issues": []
+      },
+      "output": {
+        "sections": [
+          {
+            "id": "a1_u1",
+            "descriptions": [
+              {
+                "description": "adi membawa kamera dari gudang ke rumah_budi untuk diserahkan kepada rina dan sari",
+                "source_fragments": [
+                  {
+                    "passage_id": "p1",
+                    "text": "adi membawa kamera dari gudang ke rumah_budi untuk diserahkan kepada rina dan sari"
+                  }
+                ]
+              },
+              {
+                "description": "setelah tiba di rumah_budi adi belum sempat menyerahkan kamera",
+                "source_fragments": [
+                  {
+                    "passage_id": "p2",
+                    "text": "setelah tiba di rumah_budi adi belum sempat menyerahkan kamera"
+                  }
+                ]
+              },
+              {
+                "description": "selanjutnya adi ditangkap polisi",
+                "source_fragments": [
+                  {
+                    "passage_id": "p3",
+                    "text": "selanjutnya adi ditangkap polisi"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "a1_u2",
+            "descriptions": [
+              {
+                "description": "kamera milik budi",
+                "source_fragments": [
+                  {
+                    "passage_id": "p4",
+                    "text": "kamera milik budi"
+                  }
+                ]
+              },
+              {
+                "description": "nomor kamera adalah _unk_",
+                "source_fragments": [
+                  {
+                    "passage_id": "p5",
+                    "text": "nomor kamera adalah _unk_"
+                  }
+                ]
+              },
+              {
+                "description": "unsur mengambil telah terpenuhi secara sah dan meyakinkan",
+                "source_fragments": [
+                  {
+                    "passage_id": "p6",
+                    "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "Unpack": {
+      "principle": "Unpack dependent content recursively and link the correct occurrences",
+      "guidance": "A shared event endpoint carries its stated roles and circumstances. Keep purpose nested, preserve non-completion in the event head, and attach time links by their source meaning across descriptions. Retain all elements.",
+      "id": "rincian_kejadian_tujuan_urutan_dan_unsur",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi membawa kamera dari gudang ke rumah_budi untuk diserahkan kepada rina dan sari"
+          },
+          {
+            "id": "p2",
+            "text": "setelah tiba di rumah_budi adi belum sempat menyerahkan kamera"
+          },
+          {
+            "id": "p3",
+            "text": "selanjutnya adi ditangkap polisi"
+          },
+          {
+            "id": "p4",
+            "text": "kamera milik budi"
+          },
+          {
+            "id": "p5",
+            "text": "nomor kamera adalah _unk_"
+          },
+          {
+            "id": "p6",
+            "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+          }
+        ],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3",
+              "p4",
+              "p5",
+              "p6"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian tindakan",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              },
+              {
+                "id": "a1_u2",
+                "heading": "kepemilikan dan kesimpulan",
+                "passage_ids": [
+                  "p4",
+                  "p5",
+                  "p6"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "adi": "adi",
+          "kamera": "dua buah kamera hitam",
+          "gudang": "gudang",
+          "rumah_budi": "rumah budi",
+          "budi": "budi",
+          "rina": "rina",
+          "sari": "sari",
+          "polisi": "polisi",
+          "unsur_mengambil": "unsur mengambil"
+        },
+        "issues": [],
+        "division": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "units": [
+                {
+                  "id": "d_a1_u1_1",
+                  "description": "adi membawa kamera dari gudang ke rumah_budi untuk diserahkan kepada rina dan sari",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "adi membawa kamera dari gudang ke rumah_budi untuk diserahkan kepada rina dan sari"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_2",
+                  "description": "setelah tiba di rumah_budi adi belum sempat menyerahkan kamera",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p2",
+                      "text": "setelah tiba di rumah_budi adi belum sempat menyerahkan kamera"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_3",
+                  "description": "selanjutnya adi ditangkap polisi",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p3",
+                      "text": "selanjutnya adi ditangkap polisi"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "a1_u2",
+              "units": [
+                {
+                  "id": "d_a1_u2_1",
+                  "description": "kamera milik budi",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p4",
+                      "text": "kamera milik budi"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u2_2",
+                  "description": "nomor kamera adalah _unk_",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p5",
+                      "text": "nomor kamera adalah _unk_"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u2_3",
+                  "description": "unsur mengambil telah terpenuhi secara sah dan meyakinkan",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p6",
+                      "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "output": {
+        "trees": {
+          "d_a1_u1_1": {
+            "id": "ev_membawa_kamera_01",
+            "edges": [
+              [
+                "pelaku",
+                "adi"
+              ],
+              [
+                "objek",
+                "kamera"
+              ],
+              [
+                "dari",
+                "gudang"
+              ],
+              [
+                "ke",
+                "rumah_budi"
+              ],
+              [
+                "untuk",
+                {
+                  "id": "ev_penyerahan_kamera_01",
+                  "edges": [
+                    [
+                      "objek",
+                      "kamera"
+                    ],
+                    [
+                      "kepada",
+                      {
+                        "and": [
+                          "rina",
+                          "sari"
+                        ]
+                      }
+                    ]
+                  ]
+                }
+              ]
+            ]
+          },
+          "d_a1_u1_2": {
+            "id": "ev_belum_menyerahkan_kamera_01",
+            "edges": [
+              [
+                "pelaku",
+                "adi"
+              ],
+              [
+                "objek",
+                "kamera"
+              ],
+              [
+                "setelah",
+                {
+                  "id": "ev_tiba_di_rumah_01",
+                  "edges": [
+                    [
+                      "pelaku",
+                      "adi"
+                    ],
+                    [
+                      "di",
+                      "rumah_budi"
+                    ]
+                  ]
+                }
+              ],
+              [
+                "selanjutnya",
+                "ev_penangkapan_01"
+              ]
+            ]
+          },
+          "d_a1_u1_3": {
+            "id": "ev_penangkapan_01",
+            "edges": [
+              [
+                "objek",
+                "adi"
+              ],
+              [
+                "oleh",
+                "polisi"
+              ]
+            ]
+          },
+          "d_a1_u2_1": {
+            "id": "kamera",
+            "edges": [
+              [
+                "milik",
+                "budi"
+              ]
+            ]
+          },
+          "d_a1_u2_2": {
+            "id": "kamera",
+            "edges": [
+              [
+                "nomor adalah",
+                {
+                  "value": "_unk_"
+                }
+              ]
+            ]
+          },
+          "d_a1_u2_3": {
+            "id": "unsur_mengambil",
+            "edges": [
+              [
+                "telah terpenuhi secara sah dan meyakinkan",
+                null
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "Label": {
+      "principle": "Label only requested nodes; keep participants and circumstances in relationships",
+      "guidance": "Use the source-supported activity/state head, including its qualification. The label must not duplicate a full sentence or assert completion of a purpose.",
+      "id": "label_kegiatan_dan_kualifikasi",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi membawa kamera dari gudang ke rumah_budi untuk diserahkan kepada rina dan sari"
+          },
+          {
+            "id": "p2",
+            "text": "setelah tiba di rumah_budi adi belum sempat menyerahkan kamera"
+          },
+          {
+            "id": "p3",
+            "text": "selanjutnya adi ditangkap polisi"
+          },
+          {
+            "id": "p4",
+            "text": "kamera milik budi"
+          },
+          {
+            "id": "p5",
+            "text": "nomor kamera adalah _unk_"
+          },
+          {
+            "id": "p6",
+            "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+          }
+        ],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3",
+              "p4",
+              "p5",
+              "p6"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian tindakan",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              },
+              {
+                "id": "a1_u2",
+                "heading": "kepemilikan dan kesimpulan",
+                "passage_ids": [
+                  "p4",
+                  "p5",
+                  "p6"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "adi": "adi",
+          "kamera": "dua buah kamera hitam",
+          "gudang": "gudang",
+          "rumah_budi": "rumah budi",
+          "budi": "budi",
+          "rina": "rina",
+          "sari": "sari",
+          "polisi": "polisi",
+          "unsur_mengambil": "unsur mengambil"
+        },
+        "issues": [],
+        "division": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "units": [
+                {
+                  "id": "d_a1_u1_1",
+                  "description": "adi membawa kamera dari gudang ke rumah_budi untuk diserahkan kepada rina dan sari",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "adi membawa kamera dari gudang ke rumah_budi untuk diserahkan kepada rina dan sari"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_2",
+                  "description": "setelah tiba di rumah_budi adi belum sempat menyerahkan kamera",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p2",
+                      "text": "setelah tiba di rumah_budi adi belum sempat menyerahkan kamera"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_3",
+                  "description": "selanjutnya adi ditangkap polisi",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p3",
+                      "text": "selanjutnya adi ditangkap polisi"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "a1_u2",
+              "units": [
+                {
+                  "id": "d_a1_u2_1",
+                  "description": "kamera milik budi",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p4",
+                      "text": "kamera milik budi"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u2_2",
+                  "description": "nomor kamera adalah _unk_",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p5",
+                      "text": "nomor kamera adalah _unk_"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u2_3",
+                  "description": "unsur mengambil telah terpenuhi secara sah dan meyakinkan",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p6",
+                      "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "unpacking": {
+          "trees": {
+            "d_a1_u1_1": {
+              "id": "ev_membawa_kamera_01",
+              "edges": [
+                [
+                  "pelaku",
+                  "adi"
+                ],
+                [
+                  "objek",
+                  "kamera"
+                ],
+                [
+                  "dari",
+                  "gudang"
+                ],
+                [
+                  "ke",
+                  "rumah_budi"
+                ],
+                [
+                  "untuk",
+                  {
+                    "id": "ev_penyerahan_kamera_01",
+                    "edges": [
+                      [
+                        "objek",
+                        "kamera"
+                      ],
+                      [
+                        "kepada",
+                        {
+                          "and": [
+                            "rina",
+                            "sari"
+                          ]
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              ]
+            },
+            "d_a1_u1_2": {
+              "id": "ev_belum_menyerahkan_kamera_01",
+              "edges": [
+                [
+                  "pelaku",
+                  "adi"
+                ],
+                [
+                  "objek",
+                  "kamera"
+                ],
+                [
+                  "setelah",
+                  {
+                    "id": "ev_tiba_di_rumah_01",
+                    "edges": [
+                      [
+                        "pelaku",
+                        "adi"
+                      ],
+                      [
+                        "di",
+                        "rumah_budi"
+                      ]
+                    ]
+                  }
+                ],
+                [
+                  "selanjutnya",
+                  "ev_penangkapan_01"
+                ]
+              ]
+            },
+            "d_a1_u1_3": {
+              "id": "ev_penangkapan_01",
+              "edges": [
+                [
+                  "objek",
+                  "adi"
+                ],
+                [
+                  "oleh",
+                  "polisi"
+                ]
+              ]
+            },
+            "d_a1_u2_1": {
+              "id": "kamera",
+              "edges": [
+                [
+                  "milik",
+                  "budi"
+                ]
+              ]
+            },
+            "d_a1_u2_2": {
+              "id": "kamera",
+              "edges": [
+                [
+                  "nomor adalah",
+                  {
+                    "value": "_unk_"
+                  }
+                ]
+              ]
+            },
+            "d_a1_u2_3": {
+              "id": "unsur_mengambil",
+              "edges": [
+                [
+                  "telah terpenuhi secara sah dan meyakinkan",
+                  null
+                ]
+              ]
+            }
+          }
+        },
+        "pending_objects": [
+          "ev_membawa_kamera_01",
+          "ev_penyerahan_kamera_01",
+          "ev_tiba_di_rumah_01",
+          "ev_belum_menyerahkan_kamera_01",
+          "ev_penangkapan_01"
+        ]
+      },
+      "output": {
+        "new_objects": {
+          "ev_membawa_kamera_01": "membawa",
+          "ev_penyerahan_kamera_01": "diserahkan",
+          "ev_tiba_di_rumah_01": "tiba",
+          "ev_belum_menyerahkan_kamera_01": "belum sempat menyerahkan",
+          "ev_penangkapan_01": "ditangkap"
+        }
+      }
+    },
+    "TranslateToTrees": {
+      "id": "09-six-passage-handover_trees",
+      "principle": "Build labeled trees for Two cameras, intended handover, arrest and explicit conclusion",
+      "guidance": "Keep all selected sections and preserve the source assertions.",
+      "input": {
+        "sections": [
+          {
+            "id": "a1_u1",
+            "heading": "Pasal 362 KUHP / contoh fiktif / uraian tindakan",
+            "passages": [
+              {
+                "id": "p1",
+                "text": "adi membawa dua buah kamera hitam dari gudang ke rumah budi untuk diserahkan kepada rina dan sari"
+              },
+              {
+                "id": "p2",
+                "text": "setelah tiba di rumah budi adi belum sempat menyerahkan dua buah kamera hitam tersebut"
+              },
+              {
+                "id": "p3",
+                "text": "selanjutnya adi ditangkap polisi"
+              }
+            ]
+          },
+          {
+            "id": "a1_u2",
+            "heading": "Pasal 362 KUHP / contoh fiktif / kepemilikan dan kesimpulan",
+            "passages": [
+              {
+                "id": "p4",
+                "text": "kamera tersebut milik budi"
+              },
+              {
+                "id": "p5",
+                "text": "nomor kamera adalah _unk_"
+              },
+              {
+                "id": "p6",
+                "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+              }
+            ]
+          }
+        ]
+      },
+      "output": {
+        "objects": {
+          "adi": "adi",
+          "kamera": "dua buah kamera hitam",
+          "gudang": "gudang",
+          "rumah_budi": "rumah budi",
+          "budi": "budi",
+          "rina": "rina",
+          "sari": "sari",
+          "polisi": "polisi",
+          "unsur_mengambil": "unsur mengambil",
+          "ev_membawa_kamera_01": "membawa",
+          "ev_penyerahan_kamera_01": "diserahkan",
+          "ev_tiba_di_rumah_01": "tiba",
+          "ev_belum_menyerahkan_kamera_01": "belum sempat menyerahkan",
+          "ev_penangkapan_01": "ditangkap"
+        },
+        "sections": [
+          {
+            "id": "a1_u1",
+            "trees": {
+              "d_a1_u1_1": {
+                "id": "ev_membawa_kamera_01",
+                "edges": [
+                  [
+                    "pelaku",
+                    "adi"
+                  ],
+                  [
+                    "objek",
+                    "kamera"
+                  ],
+                  [
+                    "dari",
+                    "gudang"
+                  ],
+                  [
+                    "ke",
+                    "rumah_budi"
+                  ],
+                  [
+                    "untuk",
+                    {
+                      "id": "ev_penyerahan_kamera_01",
+                      "edges": [
+                        [
+                          "objek",
+                          "kamera"
+                        ],
+                        [
+                          "kepada",
+                          {
+                            "and": [
+                              "rina",
+                              "sari"
+                            ]
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                ]
+              },
+              "d_a1_u1_2": {
+                "id": "ev_belum_menyerahkan_kamera_01",
+                "edges": [
+                  [
+                    "pelaku",
+                    "adi"
+                  ],
+                  [
+                    "objek",
+                    "kamera"
+                  ],
+                  [
+                    "setelah",
+                    {
+                      "id": "ev_tiba_di_rumah_01",
+                      "edges": [
+                        [
+                          "pelaku",
+                          "adi"
+                        ],
+                        [
+                          "di",
+                          "rumah_budi"
+                        ]
+                      ]
+                    }
+                  ],
+                  [
+                    "selanjutnya",
+                    "ev_penangkapan_01"
+                  ]
+                ]
+              },
+              "d_a1_u1_3": {
+                "id": "ev_penangkapan_01",
+                "edges": [
+                  [
+                    "objek",
+                    "adi"
+                  ],
+                  [
+                    "oleh",
+                    "polisi"
+                  ]
+                ]
+              }
+            }
+          },
+          {
+            "id": "a1_u2",
+            "trees": {
+              "d_a1_u2_1": {
+                "id": "kamera",
+                "edges": [
+                  [
+                    "milik",
+                    "budi"
+                  ]
+                ]
+              },
+              "d_a1_u2_2": {
+                "id": "kamera",
+                "edges": [
+                  [
+                    "nomor adalah",
+                    {
+                      "value": "_unk_"
+                    }
+                  ]
+                ]
+              },
+              "d_a1_u2_3": {
+                "id": "unsur_mengambil",
+                "edges": [
+                  [
+                    "telah terpenuhi secara sah dan meyakinkan",
+                    null
+                  ]
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "TranslateToSPO": {
+      "id": "09-six-passage-handover_spo",
+      "principle": "Build final SPO for Two cameras, intended handover, arrest and explicit conclusion",
+      "guidance": "Keep the same relationships and groups in the final sections.",
+      "input": {
+        "sections": [
+          {
+            "id": "a1_u1",
+            "heading": "Pasal 362 KUHP / contoh fiktif / uraian tindakan",
+            "passages": [
+              {
+                "id": "p1",
+                "text": "adi membawa dua buah kamera hitam dari gudang ke rumah budi untuk diserahkan kepada rina dan sari"
+              },
+              {
+                "id": "p2",
+                "text": "setelah tiba di rumah budi adi belum sempat menyerahkan dua buah kamera hitam tersebut"
+              },
+              {
+                "id": "p3",
+                "text": "selanjutnya adi ditangkap polisi"
+              }
+            ]
+          },
+          {
+            "id": "a1_u2",
+            "heading": "Pasal 362 KUHP / contoh fiktif / kepemilikan dan kesimpulan",
+            "passages": [
+              {
+                "id": "p4",
+                "text": "kamera tersebut milik budi"
+              },
+              {
+                "id": "p5",
+                "text": "nomor kamera adalah _unk_"
+              },
+              {
+                "id": "p6",
+                "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+              }
+            ]
+          }
+        ]
+      },
+      "output": {
+        "objects": {
+          "adi": "adi",
+          "kamera": "dua buah kamera hitam",
+          "gudang": "gudang",
+          "rumah_budi": "rumah budi",
+          "budi": "budi",
+          "rina": "rina",
+          "sari": "sari",
+          "polisi": "polisi",
+          "unsur_mengambil": "unsur mengambil",
+          "ev_membawa_kamera_01": "membawa",
+          "ev_penyerahan_kamera_01": "diserahkan",
+          "ev_tiba_di_rumah_01": "tiba",
+          "ev_belum_menyerahkan_kamera_01": "belum sempat menyerahkan",
+          "ev_penangkapan_01": "ditangkap",
+          "value_unk": "_unk_"
+        },
+        "sections": [
+          {
+            "id": "a1_u1",
+            "heading": "Pasal 362 KUHP / contoh fiktif / uraian tindakan",
+            "statements": [
+              {
+                "id": "s_000001",
+                "spo": [
+                  "ev_membawa_kamera_01",
+                  "pelaku",
+                  "adi"
+                ]
+              },
+              {
+                "id": "s_000002",
+                "spo": [
+                  "ev_membawa_kamera_01",
+                  "objek",
+                  "kamera"
+                ]
+              },
+              {
+                "id": "s_000003",
+                "spo": [
+                  "ev_membawa_kamera_01",
+                  "dari",
+                  "gudang"
+                ]
+              },
+              {
+                "id": "s_000004",
+                "spo": [
+                  "ev_membawa_kamera_01",
+                  "ke",
+                  "rumah_budi"
+                ]
+              },
+              {
+                "id": "s_000005",
+                "spo": [
+                  "ev_membawa_kamera_01",
+                  "untuk",
+                  "ev_penyerahan_kamera_01"
+                ]
+              },
+              {
+                "id": "s_000006",
+                "spo": [
+                  "ev_penyerahan_kamera_01",
+                  "objek",
+                  "kamera"
+                ]
+              },
+              {
+                "id": "s_000007",
+                "spo": [
+                  "ev_penyerahan_kamera_01",
+                  "kepada",
+                  "rina"
+                ]
+              },
+              {
+                "id": "s_000008",
+                "spo": [
+                  "ev_penyerahan_kamera_01",
+                  "kepada",
+                  "sari"
+                ]
+              },
+              {
+                "id": "s_000009",
+                "spo": [
+                  "ev_belum_menyerahkan_kamera_01",
+                  "pelaku",
+                  "adi"
+                ]
+              },
+              {
+                "id": "s_000010",
+                "spo": [
+                  "ev_belum_menyerahkan_kamera_01",
+                  "objek",
+                  "kamera"
+                ]
+              },
+              {
+                "id": "s_000011",
+                "spo": [
+                  "ev_belum_menyerahkan_kamera_01",
+                  "setelah",
+                  "ev_tiba_di_rumah_01"
+                ]
+              },
+              {
+                "id": "s_000012",
+                "spo": [
+                  "ev_tiba_di_rumah_01",
+                  "pelaku",
+                  "adi"
+                ]
+              },
+              {
+                "id": "s_000013",
+                "spo": [
+                  "ev_tiba_di_rumah_01",
+                  "di",
+                  "rumah_budi"
+                ]
+              },
+              {
+                "id": "s_000014",
+                "spo": [
+                  "ev_belum_menyerahkan_kamera_01",
+                  "selanjutnya",
+                  "ev_penangkapan_01"
+                ]
+              },
+              {
+                "id": "s_000015",
+                "spo": [
+                  "ev_penangkapan_01",
+                  "objek",
+                  "adi"
+                ]
+              },
+              {
+                "id": "s_000016",
+                "spo": [
+                  "ev_penangkapan_01",
+                  "oleh",
+                  "polisi"
+                ]
+              }
+            ],
+            "groups": [
+              {
+                "id": "g_000001",
+                "operator": "AND",
+                "members": [
+                  "s_000007",
+                  "s_000008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "a1_u2",
+            "heading": "Pasal 362 KUHP / contoh fiktif / kepemilikan dan kesimpulan",
+            "statements": [
+              {
+                "id": "s_000017",
+                "spo": [
+                  "kamera",
+                  "milik",
+                  "budi"
+                ]
+              },
+              {
+                "id": "s_000018",
+                "spo": [
+                  "kamera",
+                  "nomor adalah",
+                  "value_unk"
+                ]
+              },
+              {
+                "id": "s_000019",
+                "spo": [
+                  "unsur_mengambil",
+                  "telah terpenuhi secara sah dan meyakinkan",
+                  null
+                ]
+              }
+            ],
+            "groups": []
+          }
+        ]
+      }
+    },
+    "Unpack_Label": {
+      "id": "09-six-passage-handover_unpacklabel",
+      "principle": "Build trees and labels for Two cameras, intended handover, arrest and explicit conclusion",
+      "guidance": "Return every tree and label only the new semantic IDs.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi membawa kamera dari gudang ke rumah_budi untuk diserahkan kepada rina dan sari"
+          },
+          {
+            "id": "p2",
+            "text": "setelah tiba di rumah_budi adi belum sempat menyerahkan kamera"
+          },
+          {
+            "id": "p3",
+            "text": "selanjutnya adi ditangkap polisi"
+          },
+          {
+            "id": "p4",
+            "text": "kamera milik budi"
+          },
+          {
+            "id": "p5",
+            "text": "nomor kamera adalah _unk_"
+          },
+          {
+            "id": "p6",
+            "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+          }
+        ],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3",
+              "p4",
+              "p5",
+              "p6"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian tindakan",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              },
+              {
+                "id": "a1_u2",
+                "heading": "kepemilikan dan kesimpulan",
+                "passage_ids": [
+                  "p4",
+                  "p5",
+                  "p6"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "adi": "adi",
+          "kamera": "dua buah kamera hitam",
+          "gudang": "gudang",
+          "rumah_budi": "rumah budi",
+          "budi": "budi",
+          "rina": "rina",
+          "sari": "sari",
+          "polisi": "polisi",
+          "unsur_mengambil": "unsur mengambil"
+        },
+        "issues": [],
+        "division": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "units": [
+                {
+                  "id": "d_a1_u1_1",
+                  "description": "adi membawa kamera dari gudang ke rumah_budi untuk diserahkan kepada rina dan sari",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "adi membawa kamera dari gudang ke rumah_budi untuk diserahkan kepada rina dan sari"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_2",
+                  "description": "setelah tiba di rumah_budi adi belum sempat menyerahkan kamera",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p2",
+                      "text": "setelah tiba di rumah_budi adi belum sempat menyerahkan kamera"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_3",
+                  "description": "selanjutnya adi ditangkap polisi",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p3",
+                      "text": "selanjutnya adi ditangkap polisi"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "a1_u2",
+              "units": [
+                {
+                  "id": "d_a1_u2_1",
+                  "description": "kamera milik budi",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p4",
+                      "text": "kamera milik budi"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u2_2",
+                  "description": "nomor kamera adalah _unk_",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p5",
+                      "text": "nomor kamera adalah _unk_"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u2_3",
+                  "description": "unsur mengambil telah terpenuhi secara sah dan meyakinkan",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p6",
+                      "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "output": {
+        "trees": {
+          "d_a1_u1_1": {
+            "id": "ev_membawa_kamera_01",
+            "edges": [
+              [
+                "pelaku",
+                "adi"
+              ],
+              [
+                "objek",
+                "kamera"
+              ],
+              [
+                "dari",
+                "gudang"
+              ],
+              [
+                "ke",
+                "rumah_budi"
+              ],
+              [
+                "untuk",
+                {
+                  "id": "ev_penyerahan_kamera_01",
+                  "edges": [
+                    [
+                      "objek",
+                      "kamera"
+                    ],
+                    [
+                      "kepada",
+                      {
+                        "and": [
+                          "rina",
+                          "sari"
+                        ]
+                      }
+                    ]
+                  ]
+                }
+              ]
+            ]
+          },
+          "d_a1_u1_2": {
+            "id": "ev_belum_menyerahkan_kamera_01",
+            "edges": [
+              [
+                "pelaku",
+                "adi"
+              ],
+              [
+                "objek",
+                "kamera"
+              ],
+              [
+                "setelah",
+                {
+                  "id": "ev_tiba_di_rumah_01",
+                  "edges": [
+                    [
+                      "pelaku",
+                      "adi"
+                    ],
+                    [
+                      "di",
+                      "rumah_budi"
+                    ]
+                  ]
+                }
+              ],
+              [
+                "selanjutnya",
+                "ev_penangkapan_01"
+              ]
+            ]
+          },
+          "d_a1_u1_3": {
+            "id": "ev_penangkapan_01",
+            "edges": [
+              [
+                "objek",
+                "adi"
+              ],
+              [
+                "oleh",
+                "polisi"
+              ]
+            ]
+          },
+          "d_a1_u2_1": {
+            "id": "kamera",
+            "edges": [
+              [
+                "milik",
+                "budi"
+              ]
+            ]
+          },
+          "d_a1_u2_2": {
+            "id": "kamera",
+            "edges": [
+              [
+                "nomor adalah",
+                {
+                  "value": "_unk_"
+                }
+              ]
+            ]
+          },
+          "d_a1_u2_3": {
+            "id": "unsur_mengambil",
+            "edges": [
+              [
+                "telah terpenuhi secara sah dan meyakinkan",
+                null
+              ]
+            ]
+          }
+        },
+        "new_objects": {
+          "ev_membawa_kamera_01": "membawa",
+          "ev_penyerahan_kamera_01": "diserahkan",
+          "ev_tiba_di_rumah_01": "tiba",
+          "ev_belum_menyerahkan_kamera_01": "belum sempat menyerahkan",
+          "ev_penangkapan_01": "ditangkap"
+        }
+      }
+    },
+    "UnpackSection1": {
+      "id": "09-six-passage-handover_section1",
+      "principle": "Unpack section 1 of Two cameras, intended handover, arrest and explicit conclusion",
+      "guidance": "Read the whole case and return the requested roots with section-scoped new IDs.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi membawa kamera dari gudang ke rumah_budi untuk diserahkan kepada rina dan sari"
+          },
+          {
+            "id": "p2",
+            "text": "setelah tiba di rumah_budi adi belum sempat menyerahkan kamera"
+          },
+          {
+            "id": "p3",
+            "text": "selanjutnya adi ditangkap polisi"
+          },
+          {
+            "id": "p4",
+            "text": "kamera milik budi"
+          },
+          {
+            "id": "p5",
+            "text": "nomor kamera adalah _unk_"
+          },
+          {
+            "id": "p6",
+            "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+          }
+        ],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3",
+              "p4",
+              "p5",
+              "p6"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian tindakan",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              },
+              {
+                "id": "a1_u2",
+                "heading": "kepemilikan dan kesimpulan",
+                "passage_ids": [
+                  "p4",
+                  "p5",
+                  "p6"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "adi": "adi",
+          "kamera": "dua buah kamera hitam",
+          "gudang": "gudang",
+          "rumah_budi": "rumah budi",
+          "budi": "budi",
+          "rina": "rina",
+          "sari": "sari",
+          "polisi": "polisi",
+          "unsur_mengambil": "unsur mengambil"
+        },
+        "issues": [],
+        "division": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "units": [
+                {
+                  "id": "d_a1_u1_1",
+                  "description": "adi membawa kamera dari gudang ke rumah_budi untuk diserahkan kepada rina dan sari",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "adi membawa kamera dari gudang ke rumah_budi untuk diserahkan kepada rina dan sari"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_2",
+                  "description": "setelah tiba di rumah_budi adi belum sempat menyerahkan kamera",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p2",
+                      "text": "setelah tiba di rumah_budi adi belum sempat menyerahkan kamera"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_3",
+                  "description": "selanjutnya adi ditangkap polisi",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p3",
+                      "text": "selanjutnya adi ditangkap polisi"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "a1_u2",
+              "units": [
+                {
+                  "id": "d_a1_u2_1",
+                  "description": "kamera milik budi",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p4",
+                      "text": "kamera milik budi"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u2_2",
+                  "description": "nomor kamera adalah _unk_",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p5",
+                      "text": "nomor kamera adalah _unk_"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u2_3",
+                  "description": "unsur mengambil telah terpenuhi secara sah dan meyakinkan",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p6",
+                      "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "target_section": "a1_u1",
+        "target_roots": [
+          "d_a1_u1_1",
+          "d_a1_u1_2",
+          "d_a1_u1_3"
+        ],
+        "introduced_ids": []
+      },
+      "output": {
+        "trees": {
+          "d_a1_u1_1": {
+            "id": "ev_membawa_kamera_01",
+            "edges": [
+              [
+                "pelaku",
+                "adi"
+              ],
+              [
+                "objek",
+                "kamera"
+              ],
+              [
+                "dari",
+                "gudang"
+              ],
+              [
+                "ke",
+                "rumah_budi"
+              ],
+              [
+                "untuk",
+                {
+                  "id": "ev_penyerahan_kamera_01",
+                  "edges": [
+                    [
+                      "objek",
+                      "kamera"
+                    ],
+                    [
+                      "kepada",
+                      {
+                        "and": [
+                          "rina",
+                          "sari"
+                        ]
+                      }
+                    ]
+                  ]
+                }
+              ]
+            ]
+          },
+          "d_a1_u1_2": {
+            "id": "ev_belum_menyerahkan_kamera_01",
+            "edges": [
+              [
+                "pelaku",
+                "adi"
+              ],
+              [
+                "objek",
+                "kamera"
+              ],
+              [
+                "setelah",
+                {
+                  "id": "ev_tiba_di_rumah_01",
+                  "edges": [
+                    [
+                      "pelaku",
+                      "adi"
+                    ],
+                    [
+                      "di",
+                      "rumah_budi"
+                    ]
+                  ]
+                }
+              ],
+              [
+                "selanjutnya",
+                "ev_penangkapan_01"
+              ]
+            ]
+          },
+          "d_a1_u1_3": {
+            "id": "ev_penangkapan_01",
+            "edges": [
+              [
+                "objek",
+                "adi"
+              ],
+              [
+                "oleh",
+                "polisi"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "UnpackSection2": {
+      "id": "09-six-passage-handover_section2",
+      "principle": "Unpack section 2 of Two cameras, intended handover, arrest and explicit conclusion",
+      "guidance": "Read the whole case and return the requested roots with section-scoped new IDs.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi membawa kamera dari gudang ke rumah_budi untuk diserahkan kepada rina dan sari"
+          },
+          {
+            "id": "p2",
+            "text": "setelah tiba di rumah_budi adi belum sempat menyerahkan kamera"
+          },
+          {
+            "id": "p3",
+            "text": "selanjutnya adi ditangkap polisi"
+          },
+          {
+            "id": "p4",
+            "text": "kamera milik budi"
+          },
+          {
+            "id": "p5",
+            "text": "nomor kamera adalah _unk_"
+          },
+          {
+            "id": "p6",
+            "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+          }
+        ],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3",
+              "p4",
+              "p5",
+              "p6"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian tindakan",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              },
+              {
+                "id": "a1_u2",
+                "heading": "kepemilikan dan kesimpulan",
+                "passage_ids": [
+                  "p4",
+                  "p5",
+                  "p6"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "adi": "adi",
+          "kamera": "dua buah kamera hitam",
+          "gudang": "gudang",
+          "rumah_budi": "rumah budi",
+          "budi": "budi",
+          "rina": "rina",
+          "sari": "sari",
+          "polisi": "polisi",
+          "unsur_mengambil": "unsur mengambil"
+        },
+        "issues": [],
+        "division": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "units": [
+                {
+                  "id": "d_a1_u1_1",
+                  "description": "adi membawa kamera dari gudang ke rumah_budi untuk diserahkan kepada rina dan sari",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "adi membawa kamera dari gudang ke rumah_budi untuk diserahkan kepada rina dan sari"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_2",
+                  "description": "setelah tiba di rumah_budi adi belum sempat menyerahkan kamera",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p2",
+                      "text": "setelah tiba di rumah_budi adi belum sempat menyerahkan kamera"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_3",
+                  "description": "selanjutnya adi ditangkap polisi",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p3",
+                      "text": "selanjutnya adi ditangkap polisi"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "a1_u2",
+              "units": [
+                {
+                  "id": "d_a1_u2_1",
+                  "description": "kamera milik budi",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p4",
+                      "text": "kamera milik budi"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u2_2",
+                  "description": "nomor kamera adalah _unk_",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p5",
+                      "text": "nomor kamera adalah _unk_"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u2_3",
+                  "description": "unsur mengambil telah terpenuhi secara sah dan meyakinkan",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p6",
+                      "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "target_section": "a1_u2",
+        "target_roots": [
+          "d_a1_u2_1",
+          "d_a1_u2_2",
+          "d_a1_u2_3"
+        ],
+        "introduced_ids": [
+          "ev_belum_menyerahkan_kamera_01",
+          "ev_membawa_kamera_01",
+          "ev_penangkapan_01",
+          "ev_penyerahan_kamera_01",
+          "ev_tiba_di_rumah_01"
+        ]
+      },
+      "output": {
+        "trees": {
+          "d_a1_u2_1": {
+            "id": "kamera",
+            "edges": [
+              [
+                "milik",
+                "budi"
+              ]
+            ]
+          },
+          "d_a1_u2_2": {
+            "id": "kamera",
+            "edges": [
+              [
+                "nomor adalah",
+                {
+                  "value": "_unk_"
+                }
+              ]
+            ]
+          },
+          "d_a1_u2_3": {
+            "id": "unsur_mengambil",
+            "edges": [
+              [
+                "telah terpenuhi secara sah dan meyakinkan",
+                null
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "ExpandTargets": {
+      "id": "09-six-passage-handover_expand",
+      "principle": "Fill the two-recipient handover target",
+      "guidance": "Preserve the governing purpose edge and fill the exact pending excerpt.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi membawa kamera dari gudang ke rumah_budi untuk diserahkan kepada rina dan sari"
+          },
+          {
+            "id": "p2",
+            "text": "setelah tiba di rumah_budi adi belum sempat menyerahkan kamera"
+          },
+          {
+            "id": "p3",
+            "text": "selanjutnya adi ditangkap polisi"
+          },
+          {
+            "id": "p4",
+            "text": "kamera milik budi"
+          },
+          {
+            "id": "p5",
+            "text": "nomor kamera adalah _unk_"
+          },
+          {
+            "id": "p6",
+            "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+          }
+        ],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3",
+              "p4",
+              "p5",
+              "p6"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian tindakan",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              },
+              {
+                "id": "a1_u2",
+                "heading": "kepemilikan dan kesimpulan",
+                "passage_ids": [
+                  "p4",
+                  "p5",
+                  "p6"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "adi": "adi",
+          "kamera": "dua buah kamera hitam",
+          "gudang": "gudang",
+          "rumah_budi": "rumah budi",
+          "budi": "budi",
+          "rina": "rina",
+          "sari": "sari",
+          "polisi": "polisi",
+          "unsur_mengambil": "unsur mengambil"
+        },
+        "issues": [],
+        "division": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "units": [
+                {
+                  "id": "d_a1_u1_1",
+                  "description": "adi membawa kamera dari gudang ke rumah_budi untuk diserahkan kepada rina dan sari",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "adi membawa kamera dari gudang ke rumah_budi untuk diserahkan kepada rina dan sari"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_2",
+                  "description": "setelah tiba di rumah_budi adi belum sempat menyerahkan kamera",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p2",
+                      "text": "setelah tiba di rumah_budi adi belum sempat menyerahkan kamera"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_3",
+                  "description": "selanjutnya adi ditangkap polisi",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p3",
+                      "text": "selanjutnya adi ditangkap polisi"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "a1_u2",
+              "units": [
+                {
+                  "id": "d_a1_u2_1",
+                  "description": "kamera milik budi",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p4",
+                      "text": "kamera milik budi"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u2_2",
+                  "description": "nomor kamera adalah _unk_",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p5",
+                      "text": "nomor kamera adalah _unk_"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u2_3",
+                  "description": "unsur mengambil telah terpenuhi secara sah dan meyakinkan",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p6",
+                      "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "unpacking_draft": {
+          "trees": {
+            "d_a1_u1_1": {
+              "id": "ev_membawa_kamera_01",
+              "edges": [
+                [
+                  "pelaku",
+                  "adi"
+                ],
+                [
+                  "objek",
+                  "kamera"
+                ],
+                [
+                  "dari",
+                  "gudang"
+                ],
+                [
+                  "ke",
+                  "rumah_budi"
+                ],
+                [
+                  "untuk",
+                  {
+                    "pending": "slot_1"
+                  }
+                ]
+              ]
+            },
+            "d_a1_u1_2": {
+              "id": "ev_belum_menyerahkan_kamera_01",
+              "edges": [
+                [
+                  "pelaku",
+                  "adi"
+                ],
+                [
+                  "objek",
+                  "kamera"
+                ],
+                [
+                  "setelah",
+                  {
+                    "id": "ev_tiba_di_rumah_01",
+                    "edges": [
+                      [
+                        "pelaku",
+                        "adi"
+                      ],
+                      [
+                        "di",
+                        "rumah_budi"
+                      ]
+                    ]
+                  }
+                ],
+                [
+                  "selanjutnya",
+                  "ev_penangkapan_01"
+                ]
+              ]
+            },
+            "d_a1_u1_3": {
+              "id": "ev_penangkapan_01",
+              "edges": [
+                [
+                  "objek",
+                  "adi"
+                ],
+                [
+                  "oleh",
+                  "polisi"
+                ]
+              ]
+            },
+            "d_a1_u2_1": {
+              "id": "kamera",
+              "edges": [
+                [
+                  "milik",
+                  "budi"
+                ]
+              ]
+            },
+            "d_a1_u2_2": {
+              "id": "kamera",
+              "edges": [
+                [
+                  "nomor adalah",
+                  {
+                    "value": "_unk_"
+                  }
+                ]
+              ]
+            },
+            "d_a1_u2_3": {
+              "id": "unsur_mengambil",
+              "edges": [
+                [
+                  "telah terpenuhi secara sah dan meyakinkan",
+                  null
+                ]
+              ]
+            }
+          }
+        },
+        "pending_targets": {
+          "slot_1": {
+            "unit_id": "d_a1_u1_1",
+            "source_fragment": {
+              "passage_id": "p1",
+              "text": "diserahkan kepada rina dan sari"
+            }
+          }
+        }
+      },
+      "output": {
+        "expansions": {
+          "slot_1": {
+            "id": "ev_penyerahan_kamera_01",
+            "edges": [
+              [
+                "objek",
+                "kamera"
+              ],
+              [
+                "kepada",
+                {
+                  "and": [
+                    "rina",
+                    "sari"
+                  ]
+                }
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "DraftUnpack": {
+      "id": "09-six-passage-handover_draft",
+      "principle": "Draft trees for Two cameras, intended handover, arrest and explicit conclusion",
+      "guidance": "Complete direct relations and declare pending targets only where needed.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi membawa kamera dari gudang ke rumah_budi untuk diserahkan kepada rina dan sari"
+          },
+          {
+            "id": "p2",
+            "text": "setelah tiba di rumah_budi adi belum sempat menyerahkan kamera"
+          },
+          {
+            "id": "p3",
+            "text": "selanjutnya adi ditangkap polisi"
+          },
+          {
+            "id": "p4",
+            "text": "kamera milik budi"
+          },
+          {
+            "id": "p5",
+            "text": "nomor kamera adalah _unk_"
+          },
+          {
+            "id": "p6",
+            "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+          }
+        ],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3",
+              "p4",
+              "p5",
+              "p6"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian tindakan",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              },
+              {
+                "id": "a1_u2",
+                "heading": "kepemilikan dan kesimpulan",
+                "passage_ids": [
+                  "p4",
+                  "p5",
+                  "p6"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "adi": "adi",
+          "kamera": "dua buah kamera hitam",
+          "gudang": "gudang",
+          "rumah_budi": "rumah budi",
+          "budi": "budi",
+          "rina": "rina",
+          "sari": "sari",
+          "polisi": "polisi",
+          "unsur_mengambil": "unsur mengambil"
+        },
+        "issues": [],
+        "division": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "units": [
+                {
+                  "id": "d_a1_u1_1",
+                  "description": "adi membawa kamera dari gudang ke rumah_budi untuk diserahkan kepada rina dan sari",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "adi membawa kamera dari gudang ke rumah_budi untuk diserahkan kepada rina dan sari"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_2",
+                  "description": "setelah tiba di rumah_budi adi belum sempat menyerahkan kamera",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p2",
+                      "text": "setelah tiba di rumah_budi adi belum sempat menyerahkan kamera"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_3",
+                  "description": "selanjutnya adi ditangkap polisi",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p3",
+                      "text": "selanjutnya adi ditangkap polisi"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "a1_u2",
+              "units": [
+                {
+                  "id": "d_a1_u2_1",
+                  "description": "kamera milik budi",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p4",
+                      "text": "kamera milik budi"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u2_2",
+                  "description": "nomor kamera adalah _unk_",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p5",
+                      "text": "nomor kamera adalah _unk_"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u2_3",
+                  "description": "unsur mengambil telah terpenuhi secara sah dan meyakinkan",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p6",
+                      "text": "unsur mengambil telah terpenuhi secara sah dan meyakinkan"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "output": {
+        "trees": {
+          "d_a1_u1_1": {
+            "id": "ev_membawa_kamera_01",
+            "edges": [
+              [
+                "pelaku",
+                "adi"
+              ],
+              [
+                "objek",
+                "kamera"
+              ],
+              [
+                "dari",
+                "gudang"
+              ],
+              [
+                "ke",
+                "rumah_budi"
+              ],
+              [
+                "untuk",
+                {
+                  "pending": "slot_1"
+                }
+              ]
+            ]
+          },
+          "d_a1_u1_2": {
+            "id": "ev_belum_menyerahkan_kamera_01",
+            "edges": [
+              [
+                "pelaku",
+                "adi"
+              ],
+              [
+                "objek",
+                "kamera"
+              ],
+              [
+                "setelah",
+                {
+                  "id": "ev_tiba_di_rumah_01",
+                  "edges": [
+                    [
+                      "pelaku",
+                      "adi"
+                    ],
+                    [
+                      "di",
+                      "rumah_budi"
+                    ]
+                  ]
+                }
+              ],
+              [
+                "selanjutnya",
+                "ev_penangkapan_01"
+              ]
+            ]
+          },
+          "d_a1_u1_3": {
+            "id": "ev_penangkapan_01",
+            "edges": [
+              [
+                "objek",
+                "adi"
+              ],
+              [
+                "oleh",
+                "polisi"
+              ]
+            ]
+          },
+          "d_a1_u2_1": {
+            "id": "kamera",
+            "edges": [
+              [
+                "milik",
+                "budi"
+              ]
+            ]
+          },
+          "d_a1_u2_2": {
+            "id": "kamera",
+            "edges": [
+              [
+                "nomor adalah",
+                {
+                  "value": "_unk_"
+                }
+              ]
+            ]
+          },
+          "d_a1_u2_3": {
+            "id": "unsur_mengambil",
+            "edges": [
+              [
+                "telah terpenuhi secara sah dan meyakinkan",
+                null
+              ]
+            ]
+          }
+        },
+        "pending_targets": {
+          "slot_1": {
+            "unit_id": "d_a1_u1_1",
+            "source_fragment": {
+              "passage_id": "p1",
+              "text": "diserahkan kepada rina dan sari"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,729 @@
+{
+  "story": "A camera handover purpose spans two passages",
+  "views": {
+    "Entities": {
+      "id": "08-handover-across-lines_entities",
+      "principle": "Identify A camera handover purpose spans two passages",
+      "guidance": "List the referents supported by these passages.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi membawa kamera ke"
+          },
+          {
+            "id": "p2",
+            "text": "rumah budi untuk diserahkan kepada rina"
+          },
+          {
+            "id": "p3",
+            "text": "selanjutnya adi ditangkap polisi"
+          }
+        ],
+        "context": [],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian unsur",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "output": {
+        "entities": {
+          "adi": "adi",
+          "kamera": "kamera",
+          "rumah_budi": "rumah budi",
+          "rina": "rina",
+          "polisi": "polisi"
+        }
+      }
+    },
+    "References": {
+      "id": "08-handover-across-lines_references",
+      "principle": "Resolve references in A camera handover purpose spans two passages",
+      "guidance": "Keep the remaining source wording and passage order.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi membawa kamera ke"
+          },
+          {
+            "id": "p2",
+            "text": "rumah budi untuk diserahkan kepada rina"
+          },
+          {
+            "id": "p3",
+            "text": "selanjutnya adi ditangkap polisi"
+          }
+        ],
+        "context": [],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian unsur",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "adi": "adi",
+          "kamera": "kamera",
+          "rumah_budi": "rumah budi",
+          "rina": "rina",
+          "polisi": "polisi"
+        },
+        "issues": []
+      },
+      "output": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi membawa kamera ke"
+          },
+          {
+            "id": "p2",
+            "text": "rumah_budi untuk diserahkan kepada rina"
+          },
+          {
+            "id": "p3",
+            "text": "selanjutnya adi ditangkap polisi"
+          }
+        ]
+      }
+    },
+    "Division": {
+      "principle": "A dependent description can continue across passage boundaries",
+      "guidance": "A line ending is not a meaning boundary. Finish the first fragment and continue into the next when a destination/purpose completes the same description.",
+      "id": "deskripsi_melintasi_dua_passage",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi membawa kamera ke"
+          },
+          {
+            "id": "p2",
+            "text": "rumah_budi untuk diserahkan kepada rina"
+          },
+          {
+            "id": "p3",
+            "text": "selanjutnya adi ditangkap polisi"
+          }
+        ],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian unsur",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "adi": "adi",
+          "kamera": "kamera",
+          "rumah_budi": "rumah budi",
+          "rina": "rina",
+          "polisi": "polisi"
+        },
+        "issues": []
+      },
+      "output": {
+        "sections": [
+          {
+            "id": "a1_u1",
+            "descriptions": [
+              {
+                "description": "adi membawa kamera ke rumah_budi untuk diserahkan kepada rina",
+                "source_fragments": [
+                  {
+                    "passage_id": "p1",
+                    "text": "adi membawa kamera ke"
+                  },
+                  {
+                    "passage_id": "p2",
+                    "text": "rumah_budi untuk diserahkan kepada rina"
+                  }
+                ]
+              },
+              {
+                "description": "selanjutnya adi ditangkap polisi",
+                "source_fragments": [
+                  {
+                    "passage_id": "p3",
+                    "text": "selanjutnya adi ditangkap polisi"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "Unpack": {
+      "id": "08-handover-across-lines_unpack",
+      "principle": "Unpack A camera handover purpose spans two passages",
+      "guidance": "Keep qualifiers, participants, and connections with their source assertions.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi membawa kamera ke"
+          },
+          {
+            "id": "p2",
+            "text": "rumah_budi untuk diserahkan kepada rina"
+          },
+          {
+            "id": "p3",
+            "text": "selanjutnya adi ditangkap polisi"
+          }
+        ],
+        "context": [],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian unsur",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "adi": "adi",
+          "kamera": "kamera",
+          "rumah_budi": "rumah budi",
+          "rina": "rina",
+          "polisi": "polisi"
+        },
+        "issues": [],
+        "division": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "units": [
+                {
+                  "id": "d_a1_u1_1",
+                  "description": "adi membawa kamera ke rumah_budi untuk diserahkan kepada rina",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "adi membawa kamera ke"
+                    },
+                    {
+                      "passage_id": "p2",
+                      "text": "rumah_budi untuk diserahkan kepada rina"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_2",
+                  "description": "selanjutnya adi ditangkap polisi",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p3",
+                      "text": "selanjutnya adi ditangkap polisi"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "output": {
+        "trees": {
+          "d_a1_u1_1": {
+            "id": "ev_membawa_kamera_01",
+            "edges": [
+              [
+                "pelaku",
+                "adi"
+              ],
+              [
+                "objek",
+                "kamera"
+              ],
+              [
+                "ke",
+                "rumah_budi"
+              ],
+              [
+                "untuk",
+                {
+                  "id": "ev_penyerahan_kamera_01",
+                  "edges": [
+                    [
+                      "objek",
+                      "kamera"
+                    ],
+                    [
+                      "kepada",
+                      "rina"
+                    ]
+                  ]
+                }
+              ],
+              [
+                "selanjutnya",
+                "ev_penangkapan_01"
+              ]
+            ]
+          },
+          "d_a1_u1_2": {
+            "id": "ev_penangkapan_01",
+            "edges": [
+              [
+                "objek",
+                "adi"
+              ],
+              [
+                "oleh",
+                "polisi"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "Label": {
+      "id": "08-handover-across-lines_label",
+      "principle": "Label new nodes in A camera handover purpose spans two passages",
+      "guidance": "Supply labels only for the pending IDs.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi membawa kamera ke"
+          },
+          {
+            "id": "p2",
+            "text": "rumah_budi untuk diserahkan kepada rina"
+          },
+          {
+            "id": "p3",
+            "text": "selanjutnya adi ditangkap polisi"
+          }
+        ],
+        "context": [],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian unsur",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "adi": "adi",
+          "kamera": "kamera",
+          "rumah_budi": "rumah budi",
+          "rina": "rina",
+          "polisi": "polisi"
+        },
+        "issues": [],
+        "division": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "units": [
+                {
+                  "id": "d_a1_u1_1",
+                  "description": "adi membawa kamera ke rumah_budi untuk diserahkan kepada rina",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "adi membawa kamera ke"
+                    },
+                    {
+                      "passage_id": "p2",
+                      "text": "rumah_budi untuk diserahkan kepada rina"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_2",
+                  "description": "selanjutnya adi ditangkap polisi",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p3",
+                      "text": "selanjutnya adi ditangkap polisi"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "unpacking": {
+          "trees": {
+            "d_a1_u1_1": {
+              "id": "ev_membawa_kamera_01",
+              "edges": [
+                [
+                  "pelaku",
+                  "adi"
+                ],
+                [
+                  "objek",
+                  "kamera"
+                ],
+                [
+                  "ke",
+                  "rumah_budi"
+                ],
+                [
+                  "untuk",
+                  {
+                    "id": "ev_penyerahan_kamera_01",
+                    "edges": [
+                      [
+                        "objek",
+                        "kamera"
+                      ],
+                      [
+                        "kepada",
+                        "rina"
+                      ]
+                    ]
+                  }
+                ],
+                [
+                  "selanjutnya",
+                  "ev_penangkapan_01"
+                ]
+              ]
+            },
+            "d_a1_u1_2": {
+              "id": "ev_penangkapan_01",
+              "edges": [
+                [
+                  "objek",
+                  "adi"
+                ],
+                [
+                  "oleh",
+                  "polisi"
+                ]
+              ]
+            }
+          }
+        },
+        "pending_objects": [
+          "ev_membawa_kamera_01",
+          "ev_penyerahan_kamera_01",
+          "ev_penangkapan_01"
+        ]
+      },
+      "output": {
+        "new_objects": {
+          "ev_membawa_kamera_01": "membawa",
+          "ev_penyerahan_kamera_01": "diserahkan",
+          "ev_penangkapan_01": "ditangkap"
+        }
+      }
+    },
+    "TranslateToTrees": {
+      "id": "08-handover-across-lines_trees",
+      "principle": "Build labeled trees for A camera handover purpose spans two passages",
+      "guidance": "Keep all selected sections and preserve the source assertions.",
+      "input": {
+        "sections": [
+          {
+            "id": "a1_u1",
+            "heading": "Pasal 362 KUHP / contoh fiktif / uraian unsur",
+            "passages": [
+              {
+                "id": "p1",
+                "text": "adi membawa kamera ke"
+              },
+              {
+                "id": "p2",
+                "text": "rumah budi untuk diserahkan kepada rina"
+              },
+              {
+                "id": "p3",
+                "text": "selanjutnya adi ditangkap polisi"
+              }
+            ]
+          }
+        ]
+      },
+      "output": {
+        "objects": {
+          "adi": "adi",
+          "kamera": "kamera",
+          "rumah_budi": "rumah budi",
+          "rina": "rina",
+          "polisi": "polisi",
+          "ev_membawa_kamera_01": "membawa",
+          "ev_penyerahan_kamera_01": "diserahkan",
+          "ev_penangkapan_01": "ditangkap"
+        },
+        "sections": [
+          {
+            "id": "a1_u1",
+            "trees": {
+              "d_a1_u1_1": {
+                "id": "ev_membawa_kamera_01",
+                "edges": [
+                  [
+                    "pelaku",
+                    "adi"
+                  ],
+                  [
+                    "objek",
+                    "kamera"
+                  ],
+                  [
+                    "ke",
+                    "rumah_budi"
+                  ],
+                  [
+                    "untuk",
+                    {
+                      "id": "ev_penyerahan_kamera_01",
+                      "edges": [
+                        [
+                          "objek",
+                          "kamera"
+                        ],
+                        [
+                          "kepada",
+                          "rina"
+                        ]
+                      ]
+                    }
+                  ],
+                  [
+                    "selanjutnya",
+                    "ev_penangkapan_01"
+                  ]
+                ]
+              },
+              "d_a1_u1_2": {
+                "id": "ev_penangkapan_01",
+                "edges": [
+                  [
+                    "objek",
+                    "adi"
+                  ],
+                  [
+                    "oleh",
+                    "polisi"
+                  ]
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "TranslateToSPO": {
+      "id": "08-handover-across-lines_spo",
+      "principle": "Build final SPO for A camera handover purpose spans two passages",
+      "guidance": "Keep the same relationships and groups in the final sections.",
+      "input": {
+        "sections": [
+          {
+            "id": "a1_u1",
+            "heading": "Pasal 362 KUHP / contoh fiktif / uraian unsur",
+            "passages": [
+              {
+                "id": "p1",
+                "text": "adi membawa kamera ke"
+              },
+              {
+                "id": "p2",
+                "text": "rumah budi untuk diserahkan kepada rina"
+              },
+              {
+                "id": "p3",
+                "text": "selanjutnya adi ditangkap polisi"
+              }
+            ]
+          }
+        ]
+      },
+      "output": {
+        "objects": {
+          "adi": "adi",
+          "kamera": "kamera",
+          "rumah_budi": "rumah budi",
+          "rina": "rina",
+          "polisi": "polisi",
+          "ev_membawa_kamera_01": "membawa",
+          "ev_penyerahan_kamera_01": "diserahkan",
+          "ev_penangkapan_01": "ditangkap"
+        },
+        "sections": [
+          {
+            "id": "a1_u1",
+            "heading": "Pasal 362 KUHP / contoh fiktif / uraian unsur",
+            "statements": [
+              {
+                "id": "s_000001",
+                "spo": [
+                  "ev_membawa_kamera_01",
+                  "pelaku",
+                  "adi"
+                ]
+              },
+              {
+                "id": "s_000002",
+                "spo": [
+                  "ev_membawa_kamera_01",
+                  "objek",
+                  "kamera"
+                ]
+              },
+              {
+                "id": "s_000003",
+                "spo": [
+                  "ev_membawa_kamera_01",
+                  "ke",
+                  "rumah_budi"
+                ]
+              },
+              {
+                "id": "s_000004",
+                "spo": [
+                  "ev_membawa_kamera_01",
+                  "untuk",
+                  "ev_penyerahan_kamera_01"
+                ]
+              },
+              {
+                "id": "s_000005",
+                "spo": [
+                  "ev_penyerahan_kamera_01",
+                  "objek",
+                  "kamera"
+                ]
+              },
+              {
+                "id": "s_000006",
+                "spo": [
+                  "ev_penyerahan_kamera_01",
+                  "kepada",
+                  "rina"
+                ]
+              },
+              {
+                "id": "s_000007",
+                "spo": [
+                  "ev_membawa_kamera_01",
+                  "selanjutnya",
+                  "ev_penangkapan_01"
+                ]
+              },
+              {
+                "id": "s_000008",
+                "spo": [
+                  "ev_penangkapan_01",
+                  "objek",
+                  "adi"
+                ]
+              },
+              {
+                "id": "s_000009",
+                "spo": [
+                  "ev_penangkapan_01",
+                  "oleh",
+                  "polisi"
+                ]
+              }
+            ],
+            "groups": []
+          }
+        ]
+      }
+    }
+  }
+}

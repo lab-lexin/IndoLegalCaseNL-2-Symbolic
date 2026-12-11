@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import contextlib
+import hashlib
 import json
 import math
 import os
@@ -14,10 +15,12 @@ from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import HTTPRedirectHandler, ProxyHandler, Request, build_opener
 
-from .contracts import Completion, CompletionFailure, PreparedRequest
-from .retry import TRANSIENT_HTTP, retry_after_seconds, retry_policy
-from .transport import classify_transport
-from ..storage import ArtifactIOError, atomic_json
+from spo_legal.storage import ArtifactIOError, atomic_json, atomic_write
+from spo_legal.models.contracts import Completion, CompletionFailure, PreparedRequest
+from spo_legal.models.streaming import choice_deltas, decode_event
+from spo_legal.checks.generation.stream import StreamGuard, StreamGuardError, stream_guard_policy
+from spo_legal.models.retry import TRANSIENT_HTTP, retry_after_seconds, retry_policy
+from spo_legal.models.transport import classify_transport
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -65,9 +68,12 @@ class ChatClient:
 
     def __init__(self, connection: dict, token: str | None, timeout: float):
         self.connection, self.token, self.timeout = connection, token, timeout
+        self.guard_policy = stream_guard_policy(connection.get("stream_guard"))
 
     def model_matches(self, requested: str, returned: str | None) -> bool:
-        return returned == requested
+        # Declared aliases name the same snapshot as reported by a hosted gateway.
+        accepted = self.connection.get("model_aliases", {}).get(requested, [])
+        return returned == requested or returned in accepted
 
     def safe_error(self, value: dict) -> dict:
         """Retain bounded provider diagnostics, redacting any echoed bearer token."""
@@ -237,10 +243,41 @@ class ChatClient:
         retryable = False
         retry_after = None
         network_io = False
+        timeout_scope = None
         transport_error = None
+        guard_failure = None
+        manual_stop = None
+        next_stop_check = 0.0
+        content_guard = StreamGuard(
+            self.guard_policy, "content", json_mode="response_format" in request.body,
+        )
+        reasoning_guard = StreamGuard(self.guard_policy, "reasoning")
         recording_warnings = []
         upstream_provider = response_id = router_metadata = provider_error = None
         state = {"status": "preparing", "attempt": attempt, "automatic_retry": attempt > 1}
+        remaining_context = request.generation_config.get("max_tokens") == "remaining_context"
+        max_tokens = request.body.get("max_tokens")
+        encoded_body = request.encoded_body
+        effective_request_sha256 = hashlib.sha256(encoded_body).hexdigest()
+        effective_request_file = None
+
+        def check_manual_stop(*, force: bool = False) -> None:
+            nonlocal next_stop_check
+            now = time.monotonic()
+            if transport is None or finish is not None or (now < next_stop_check and not force):
+                return
+            next_stop_check = now + 0.5
+            try:
+                stop = json.loads((transport / "stop_request.json").read_text(encoding="utf-8"))
+            except (OSError, ValueError):
+                return
+            if (
+                isinstance(stop, dict)
+                and stop.get("effective_request_sha256") == effective_request_sha256
+                and isinstance(stop.get("reason"), str)
+                and stop["reason"].strip()
+            ):
+                raise StreamGuardError("manual_generation_stop", stop)
 
         def metadata():
             return {
@@ -253,6 +290,8 @@ class ChatClient:
                     if rejected
                     else "provider_failed"
                     if provider_failed
+                    else "client_aborted"
+                    if guard_failure is not None or manual_stop is not None
                     else "uncertain"
                     if submitted
                     else "not_submitted"
@@ -266,13 +305,20 @@ class ChatClient:
                 "retryable": retryable,
                 "retry_after_seconds": retry_after,
                 "transport_error": transport_error,
+                "stream_guard": dict(self.guard_policy),
+                "stream_guard_failure": guard_failure,
+                "manual_stop_supported": transport is not None,
+                "manual_stop": manual_stop,
                 "recording_warnings": recording_warnings,
                 "finish_reason": finish,
                 "output_budget": {
-                    "max_tokens": request.body["max_tokens"],
+                    "max_tokens": max_tokens,
+                    "policy": "remaining_context" if remaining_context else "fixed",
                     "reasoning": request.body.get("reasoning"),
                     "exhausted": finish == "length",
                 },
+                "effective_request_sha256": effective_request_sha256,
+                "effective_request_file": effective_request_file,
                 "wall_seconds": round(time.monotonic() - started, 3),
                 "first_output_seconds": first_output,
                 "stream_events": events,
@@ -311,6 +357,8 @@ class ChatClient:
                         )
                     )
                 save("preparing")
+                if remaining_context and not self.connection["capabilities"]["tokenize"]:
+                    raise ValueError("remaining_context_budget_requires_endpoint_tokenization")
                 if self.connection["capabilities"]["tokenize"]:
                     body = {
                         "model": request.body["model"],
@@ -340,8 +388,20 @@ class ChatClient:
                         "prompt_tokens": count,
                         "context_capacity": self.connection["context_capacity"],
                     }
+                    if remaining_context:
+                        max_tokens = self.connection["context_capacity"] - count
+                        if max_tokens <= 0:
+                            raise ValueError("prompt_exceeds_context_no_truncation")
+                        body = {**request.body, "max_tokens": max_tokens}
+                        encoded_body = json.dumps(
+                            body, ensure_ascii=False, allow_nan=False, separators=(",", ":")
+                        ).encode("utf-8")
+                        effective_request_sha256 = hashlib.sha256(encoded_body).hexdigest()
+                        if transport is not None:
+                            atomic_write(transport / "request.json", encoded_body)
+                            effective_request_file = f"transport/attempts/{attempt:02d}/request.json"
                     if (
-                        count + request.body["max_tokens"]
+                        count + max_tokens
                         > self.connection["context_capacity"]
                     ):
                         raise ValueError(
@@ -349,6 +409,7 @@ class ChatClient:
                         )
                 remaining = self.timeout - (time.monotonic() - started)
                 if remaining <= 0:
+                    timeout_scope = "request_deadline"
                     raise TimeoutError
                 idle = min(self.connection["idle_timeout_seconds"], remaining)
                 last_saved = time.monotonic()
@@ -356,7 +417,7 @@ class ChatClient:
                 submitted = True
                 network_io = True
                 with self.open(
-                    "/chat/completions", request.encoded_body, idle
+                    "/chat/completions", encoded_body, idle
                 ) as response:
                     network_io = False
                     if "text/event-stream" not in response.headers.get(
@@ -364,10 +425,17 @@ class ChatClient:
                     ):
                         raise ValueError("expected_event_stream")
                     while True:
+                        check_manual_stop()
                         if time.monotonic() - started > self.timeout:
+                            timeout_scope = "request_deadline"
                             raise TimeoutError
                         network_io = True
-                        line = response.readline(4 * 1024 * 1024 + 1)
+                        try:
+                            line = response.readline(4 * 1024 * 1024 + 1)
+                        except TimeoutError:
+                            check_manual_stop(force=True)
+                            timeout_scope = "stream_read"
+                            raise
                         network_io = False
                         if not line:
                             break
@@ -376,15 +444,12 @@ class ChatClient:
                             raw.flush()
                         if len(line) > 4 * 1024 * 1024:
                             raise ValueError("oversized_stream_event")
-                        if not line.startswith(b"data:"):
-                            continue
-                        data = line[5:].strip()
-                        if data == b"[DONE]":
+                        completed, chunk = decode_event(line)
+                        if completed:
                             done = True
                             break
-                        chunk = json.loads(data)
-                        if not isinstance(chunk, dict):
-                            raise ValueError("endpoint_stream_error")
+                        if chunk is None:
+                            continue
                         if "error" in chunk:
                             provider_error = self.safe_error(chunk)
                             raise ValueError("endpoint_stream_error")
@@ -400,28 +465,8 @@ class ChatClient:
                             if not isinstance(chunk["usage"], dict):
                                 raise ValueError("invalid_stream_usage")
                             usage = chunk["usage"]
-                        choices = chunk.get("choices", [])
-                        if not isinstance(choices, list):
-                            raise ValueError("invalid_stream_choices")
-                        for choice in choices:
-                            if (
-                                not isinstance(choice, dict)
-                                or choice.get("index", 0) != 0
-                            ):
-                                raise ValueError("unexpected_multiple_completions")
-                            delta = choice.get("delta") or {}
-                            if not isinstance(delta, dict):
-                                raise ValueError("invalid_stream_delta")
-                            content = delta.get("content") or ""
-                            thought = (
-                                delta.get("reasoning")
-                                or delta.get("reasoning_content")
-                                or ""
-                            )
-                            if not isinstance(content, str) or not isinstance(
-                                thought, str
-                            ):
-                                raise ValueError("unexpected_stream_content_type")
+                        for delta in choice_deltas(chunk):
+                            content, thought = delta.content, delta.reasoning
                             if content or thought:
                                 if first_output is None:
                                     first_output = round(time.monotonic() - started, 3)
@@ -432,8 +477,10 @@ class ChatClient:
                                     thoughts.write(thought)
                                     visible.flush()
                                     thoughts.flush()
-                            if choice.get("finish_reason") is not None:
-                                finish = choice["finish_reason"]
+                                content_guard.feed(content)
+                                reasoning_guard.feed(thought)
+                            if delta.finish_reason is not None:
+                                finish = delta.finish_reason
                         if time.monotonic() - last_saved >= 1:
                             save("generating")
                             last_saved = time.monotonic()
@@ -459,7 +506,18 @@ class ChatClient:
             save("interrupted", "interrupted")
             raise
         except Exception as error:
-            if isinstance(error, HTTPError):
+            if isinstance(error, StreamGuardError):
+                category, retryable = error.code, False
+                stop_details = {
+                    **error.details,
+                    "stream_closed": True,
+                    "provider_cancellation_confirmed": False,
+                }
+                if category == "manual_generation_stop":
+                    manual_stop = stop_details
+                else:
+                    guard_failure = stop_details
+            elif isinstance(error, HTTPError):
                 # Gateways can fail after the backend accepted generation work.
                 rejected = error.code < 500 and error.code != 408
                 category = "http_" + str(error.code)
@@ -481,6 +539,8 @@ class ChatClient:
                     **classified, "exception_type": type(error).__name__,
                     "operation": "network" if network_io else "local",
                 }
+                if timeout_scope is not None:
+                    transport_error["timeout_scope"] = timeout_scope
                 # File-writing failures must never cause another paid request.
                 retryable = classified["retryable"] and (
                     network_io or isinstance(
@@ -494,6 +554,8 @@ class ChatClient:
                 and error.args[0]
                 in {
                     "invalid_tokenization",
+                    "remaining_context_budget_requires_endpoint_tokenization",
+                    "prompt_exceeds_context_no_truncation",
                     "prompt_and_output_budget_exceed_context_no_truncation",
                     "expected_event_stream",
                     "oversized_stream_event",

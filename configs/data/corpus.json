@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "root": "../../indo-law/dataset",
+  "repository": "https://github.com/nano141004/indo-law",
+  "commit": "67340338adbc63021630947d905627eef0d7e43f",
+  "documents": 22630,
+  "license": "AGPL-3.0",
+  "note": "root is relative to the project root. Clone the repository at this commit so that its dataset/ folder is at root, or change root."
+}

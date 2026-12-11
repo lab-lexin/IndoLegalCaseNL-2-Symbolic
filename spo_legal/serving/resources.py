@@ -9,7 +9,7 @@ import shutil
 import subprocess
 from pathlib import Path
 
-from .records import utc_now
+from spo_legal.serving.records import utc_now
 
 GIB = 1024**3
 
@@ -98,6 +98,9 @@ def snapshot(workspace: Path, device: str, group_id: int | None = None) -> dict:
 
 def pressure(sample: dict, profile: dict, *, starting: bool = False) -> str | None:
     limits = profile["monitoring"]
+    # A warning-only RAM policy must not hide simultaneous disk pressure.
+    if sample["disk_free_bytes"] < limits["min_disk_free_gib"] * GIB:
+        return "disk_space_below_reserve"
     available = sample["system_memory_bytes"].get("MemAvailable")
     if available is None:
         return "system_memory_measurement_unavailable"
@@ -108,9 +111,17 @@ def pressure(sample: dict, profile: dict, *, starting: bool = False) -> str | No
     )
     if available < limits[key] * GIB:
         return "system_memory_below_reserve"
-    if sample["disk_free_bytes"] < limits["min_disk_free_gib"] * GIB:
-        return "disk_space_below_reserve"
     return None
+
+
+def pressure_requires_stop(category: str | None, profile: dict) -> bool:
+    """Allow warning-only low RAM without disabling disk or measurement safeguards."""
+    if category is None:
+        return False
+    return not (
+        category == "system_memory_below_reserve"
+        and profile["monitoring"].get("low_memory_action", "stop") == "warn"
+    )
 
 
 def parse_metrics(text: str) -> dict:

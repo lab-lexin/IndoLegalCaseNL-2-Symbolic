@@ -1,0 +1,19 @@
+{
+  "format_version": 1,
+  "corpus": "configs/data/corpus.json",
+  "audit": {
+    "rules": "configs/data/audit.json",
+    "output_dir": "data_preparation/outputs/xml_audit/20261020-baseline-v1",
+    "workers": 8
+  },
+  "batch_plan": {
+    "output_dir": "data_preparation/codex_luna_sectionizer/batches/corpus",
+    "seed": 20261025,
+    "batch_size": 250,
+    "category_column": "meta_sub_klasifikasi",
+    "theft_label": "pencurian"
+  },
+  "export": "configs/data/theft_export.json",
+  "splits": "configs/data/splits.json",
+  "holdouts": "configs/data/theft_holdouts.json"
+}

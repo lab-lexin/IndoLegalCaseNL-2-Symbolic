@@ -1,0 +1,885 @@
+{
+  "story": "Camera to a house or bag to a warehouse",
+  "views": {
+    "Entities": {
+      "id": "10-two-alternative-actions_entities",
+      "principle": "Identify Camera to a house or bag to a warehouse",
+      "guidance": "List the referents supported by these passages.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi membawa kamera ke rumah atau adi membawa tas ke gudang"
+          }
+        ],
+        "context": [],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "alternatif tindakan",
+                "passage_ids": [
+                  "p1"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "output": {
+        "entities": {
+          "adi": "adi",
+          "kamera": "kamera",
+          "rumah": "rumah",
+          "tas": "tas",
+          "gudang": "gudang"
+        }
+      }
+    },
+    "References": {
+      "id": "10-two-alternative-actions_references",
+      "principle": "Resolve references in Camera to a house or bag to a warehouse",
+      "guidance": "Keep the remaining source wording and passage order.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi membawa kamera ke rumah atau adi membawa tas ke gudang"
+          }
+        ],
+        "context": [],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "alternatif tindakan",
+                "passage_ids": [
+                  "p1"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "adi": "adi",
+          "kamera": "kamera",
+          "rumah": "rumah",
+          "tas": "tas",
+          "gudang": "gudang"
+        },
+        "issues": []
+      },
+      "output": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi membawa kamera ke rumah atau adi membawa tas ke gudang"
+          }
+        ]
+      }
+    },
+    "Division": {
+      "id": "10-two-alternative-actions_division",
+      "principle": "Divide Camera to a house or bag to a warehouse",
+      "guidance": "Keep a source excerpt for each description.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi membawa kamera ke rumah atau adi membawa tas ke gudang"
+          }
+        ],
+        "context": [],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "alternatif tindakan",
+                "passage_ids": [
+                  "p1"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "adi": "adi",
+          "kamera": "kamera",
+          "rumah": "rumah",
+          "tas": "tas",
+          "gudang": "gudang"
+        },
+        "issues": []
+      },
+      "output": {
+        "sections": [
+          {
+            "id": "a1_u1",
+            "descriptions": [
+              {
+                "description": "adi membawa kamera ke rumah atau adi membawa tas ke gudang",
+                "source_fragments": [
+                  {
+                    "passage_id": "p1",
+                    "text": "adi membawa kamera ke rumah atau adi membawa tas ke gudang"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "Unpack": {
+      "principle": "Keep complete alternatives and their dependent properties together",
+      "guidance": "An OR relates complete alternatives; a destination stays in the same branch as its action. It must not become a freely interchangeable option.",
+      "id": "alternatif_lengkap_dengan_tujuannya",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi membawa kamera ke rumah atau adi membawa tas ke gudang"
+          }
+        ],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "alternatif tindakan",
+                "passage_ids": [
+                  "p1"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "adi": "adi",
+          "kamera": "kamera",
+          "rumah": "rumah",
+          "tas": "tas",
+          "gudang": "gudang"
+        },
+        "issues": [],
+        "division": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "units": [
+                {
+                  "id": "d_a1_u1_1",
+                  "description": "adi membawa kamera ke rumah atau adi membawa tas ke gudang",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "adi membawa kamera ke rumah atau adi membawa tas ke gudang"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "output": {
+        "trees": {
+          "d_a1_u1_1": {
+            "or": [
+              {
+                "id": "ev_membawa_kamera_01",
+                "edges": [
+                  [
+                    "pelaku",
+                    "adi"
+                  ],
+                  [
+                    "objek",
+                    "kamera"
+                  ],
+                  [
+                    "ke",
+                    "rumah"
+                  ]
+                ]
+              },
+              {
+                "id": "ev_membawa_tas_01",
+                "edges": [
+                  [
+                    "pelaku",
+                    "adi"
+                  ],
+                  [
+                    "objek",
+                    "tas"
+                  ],
+                  [
+                    "ke",
+                    "gudang"
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    "Label": {
+      "id": "10-two-alternative-actions_label",
+      "principle": "Label new nodes in Camera to a house or bag to a warehouse",
+      "guidance": "Supply labels only for the pending IDs.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi membawa kamera ke rumah atau adi membawa tas ke gudang"
+          }
+        ],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "alternatif tindakan",
+                "passage_ids": [
+                  "p1"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "adi": "adi",
+          "kamera": "kamera",
+          "rumah": "rumah",
+          "tas": "tas",
+          "gudang": "gudang"
+        },
+        "issues": [],
+        "division": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "units": [
+                {
+                  "id": "d_a1_u1_1",
+                  "description": "adi membawa kamera ke rumah atau adi membawa tas ke gudang",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "adi membawa kamera ke rumah atau adi membawa tas ke gudang"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "unpacking": {
+          "trees": {
+            "d_a1_u1_1": {
+              "or": [
+                {
+                  "id": "ev_membawa_kamera_01",
+                  "edges": [
+                    [
+                      "pelaku",
+                      "adi"
+                    ],
+                    [
+                      "objek",
+                      "kamera"
+                    ],
+                    [
+                      "ke",
+                      "rumah"
+                    ]
+                  ]
+                },
+                {
+                  "id": "ev_membawa_tas_01",
+                  "edges": [
+                    [
+                      "pelaku",
+                      "adi"
+                    ],
+                    [
+                      "objek",
+                      "tas"
+                    ],
+                    [
+                      "ke",
+                      "gudang"
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "pending_objects": [
+          "ev_membawa_kamera_01",
+          "ev_membawa_tas_01"
+        ]
+      },
+      "output": {
+        "new_objects": {
+          "ev_membawa_kamera_01": "membawa",
+          "ev_membawa_tas_01": "membawa"
+        }
+      }
+    },
+    "TranslateToTrees": {
+      "id": "10-two-alternative-actions_trees",
+      "principle": "Build labeled trees for Camera to a house or bag to a warehouse",
+      "guidance": "Keep all selected sections and preserve the source assertions.",
+      "input": {
+        "sections": [
+          {
+            "id": "a1_u1",
+            "heading": "Pasal 362 KUHP / contoh fiktif / alternatif tindakan",
+            "passages": [
+              {
+                "id": "p1",
+                "text": "adi membawa kamera ke rumah atau adi membawa tas ke gudang"
+              }
+            ]
+          }
+        ]
+      },
+      "output": {
+        "objects": {
+          "adi": "adi",
+          "kamera": "kamera",
+          "rumah": "rumah",
+          "tas": "tas",
+          "gudang": "gudang",
+          "ev_membawa_kamera_01": "membawa",
+          "ev_membawa_tas_01": "membawa"
+        },
+        "sections": [
+          {
+            "id": "a1_u1",
+            "trees": {
+              "d_a1_u1_1": {
+                "or": [
+                  {
+                    "id": "ev_membawa_kamera_01",
+                    "edges": [
+                      [
+                        "pelaku",
+                        "adi"
+                      ],
+                      [
+                        "objek",
+                        "kamera"
+                      ],
+                      [
+                        "ke",
+                        "rumah"
+                      ]
+                    ]
+                  },
+                  {
+                    "id": "ev_membawa_tas_01",
+                    "edges": [
+                      [
+                        "pelaku",
+                        "adi"
+                      ],
+                      [
+                        "objek",
+                        "tas"
+                      ],
+                      [
+                        "ke",
+                        "gudang"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "TranslateToSPO": {
+      "id": "10-two-alternative-actions_spo",
+      "principle": "Build final SPO for Camera to a house or bag to a warehouse",
+      "guidance": "Keep the same relationships and groups in the final sections.",
+      "input": {
+        "sections": [
+          {
+            "id": "a1_u1",
+            "heading": "Pasal 362 KUHP / contoh fiktif / alternatif tindakan",
+            "passages": [
+              {
+                "id": "p1",
+                "text": "adi membawa kamera ke rumah atau adi membawa tas ke gudang"
+              }
+            ]
+          }
+        ]
+      },
+      "output": {
+        "objects": {
+          "adi": "adi",
+          "kamera": "kamera",
+          "rumah": "rumah",
+          "tas": "tas",
+          "gudang": "gudang",
+          "ev_membawa_kamera_01": "membawa",
+          "ev_membawa_tas_01": "membawa"
+        },
+        "sections": [
+          {
+            "id": "a1_u1",
+            "heading": "Pasal 362 KUHP / contoh fiktif / alternatif tindakan",
+            "statements": [
+              {
+                "id": "s_000001",
+                "spo": [
+                  "ev_membawa_kamera_01",
+                  "pelaku",
+                  "adi"
+                ]
+              },
+              {
+                "id": "s_000002",
+                "spo": [
+                  "ev_membawa_kamera_01",
+                  "objek",
+                  "kamera"
+                ]
+              },
+              {
+                "id": "s_000003",
+                "spo": [
+                  "ev_membawa_kamera_01",
+                  "ke",
+                  "rumah"
+                ]
+              },
+              {
+                "id": "s_000004",
+                "spo": [
+                  "ev_membawa_tas_01",
+                  "pelaku",
+                  "adi"
+                ]
+              },
+              {
+                "id": "s_000005",
+                "spo": [
+                  "ev_membawa_tas_01",
+                  "objek",
+                  "tas"
+                ]
+              },
+              {
+                "id": "s_000006",
+                "spo": [
+                  "ev_membawa_tas_01",
+                  "ke",
+                  "gudang"
+                ]
+              }
+            ],
+            "groups": [
+              {
+                "id": "g_000001",
+                "operator": "AND",
+                "members": [
+                  "s_000001",
+                  "s_000002",
+                  "s_000003"
+                ]
+              },
+              {
+                "id": "g_000002",
+                "operator": "AND",
+                "members": [
+                  "s_000004",
+                  "s_000005",
+                  "s_000006"
+                ]
+              },
+              {
+                "id": "g_000003",
+                "operator": "OR",
+                "members": [
+                  "g_000001",
+                  "g_000002"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "Unpack_Label": {
+      "id": "10-two-alternative-actions_unpacklabel",
+      "principle": "Build trees and labels for Camera to a house or bag to a warehouse",
+      "guidance": "Return every tree and label only the new semantic IDs.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi membawa kamera ke rumah atau adi membawa tas ke gudang"
+          }
+        ],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "alternatif tindakan",
+                "passage_ids": [
+                  "p1"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "adi": "adi",
+          "kamera": "kamera",
+          "rumah": "rumah",
+          "tas": "tas",
+          "gudang": "gudang"
+        },
+        "issues": [],
+        "division": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "units": [
+                {
+                  "id": "d_a1_u1_1",
+                  "description": "adi membawa kamera ke rumah atau adi membawa tas ke gudang",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "adi membawa kamera ke rumah atau adi membawa tas ke gudang"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "output": {
+        "trees": {
+          "d_a1_u1_1": {
+            "or": [
+              {
+                "id": "ev_membawa_kamera_01",
+                "edges": [
+                  [
+                    "pelaku",
+                    "adi"
+                  ],
+                  [
+                    "objek",
+                    "kamera"
+                  ],
+                  [
+                    "ke",
+                    "rumah"
+                  ]
+                ]
+              },
+              {
+                "id": "ev_membawa_tas_01",
+                "edges": [
+                  [
+                    "pelaku",
+                    "adi"
+                  ],
+                  [
+                    "objek",
+                    "tas"
+                  ],
+                  [
+                    "ke",
+                    "gudang"
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        "new_objects": {
+          "ev_membawa_kamera_01": "membawa",
+          "ev_membawa_tas_01": "membawa"
+        }
+      }
+    },
+    "UnpackSection1": {
+      "id": "10-two-alternative-actions_section1",
+      "principle": "Unpack section 1 of Camera to a house or bag to a warehouse",
+      "guidance": "Read the whole case and return the requested roots with section-scoped new IDs.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi membawa kamera ke rumah atau adi membawa tas ke gudang"
+          }
+        ],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "alternatif tindakan",
+                "passage_ids": [
+                  "p1"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "adi": "adi",
+          "kamera": "kamera",
+          "rumah": "rumah",
+          "tas": "tas",
+          "gudang": "gudang"
+        },
+        "issues": [],
+        "division": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "units": [
+                {
+                  "id": "d_a1_u1_1",
+                  "description": "adi membawa kamera ke rumah atau adi membawa tas ke gudang",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "adi membawa kamera ke rumah atau adi membawa tas ke gudang"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "target_section": "a1_u1",
+        "target_roots": [
+          "d_a1_u1_1"
+        ],
+        "introduced_ids": []
+      },
+      "output": {
+        "trees": {
+          "d_a1_u1_1": {
+            "or": [
+              {
+                "id": "ev_membawa_kamera_01",
+                "edges": [
+                  [
+                    "pelaku",
+                    "adi"
+                  ],
+                  [
+                    "objek",
+                    "kamera"
+                  ],
+                  [
+                    "ke",
+                    "rumah"
+                  ]
+                ]
+              },
+              {
+                "id": "ev_membawa_tas_01",
+                "edges": [
+                  [
+                    "pelaku",
+                    "adi"
+                  ],
+                  [
+                    "objek",
+                    "tas"
+                  ],
+                  [
+                    "ke",
+                    "gudang"
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    "DraftUnpack": {
+      "id": "10-two-alternative-actions_draft",
+      "principle": "Draft trees for Camera to a house or bag to a warehouse",
+      "guidance": "Complete direct relations and declare pending targets only where needed.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi membawa kamera ke rumah atau adi membawa tas ke gudang"
+          }
+        ],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "alternatif tindakan",
+                "passage_ids": [
+                  "p1"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "adi": "adi",
+          "kamera": "kamera",
+          "rumah": "rumah",
+          "tas": "tas",
+          "gudang": "gudang"
+        },
+        "issues": [],
+        "division": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "units": [
+                {
+                  "id": "d_a1_u1_1",
+                  "description": "adi membawa kamera ke rumah atau adi membawa tas ke gudang",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "adi membawa kamera ke rumah atau adi membawa tas ke gudang"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "output": {
+        "trees": {
+          "d_a1_u1_1": {
+            "or": [
+              {
+                "id": "ev_membawa_kamera_01",
+                "edges": [
+                  [
+                    "pelaku",
+                    "adi"
+                  ],
+                  [
+                    "objek",
+                    "kamera"
+                  ],
+                  [
+                    "ke",
+                    "rumah"
+                  ]
+                ]
+              },
+              {
+                "id": "ev_membawa_tas_01",
+                "edges": [
+                  [
+                    "pelaku",
+                    "adi"
+                  ],
+                  [
+                    "objek",
+                    "tas"
+                  ],
+                  [
+                    "ke",
+                    "gudang"
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        "pending_targets": {}
+      }
+    }
+  }
+}

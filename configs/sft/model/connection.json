@@ -1,0 +1,28 @@
+{
+  "format_version": 1,
+  "base_url": "https://openrouter.ai/api/v1",
+  "api_key_env": "OPENROUTER_API_KEY",
+  "provider": {
+    "only": [
+      "deepinfra/fp8"
+    ],
+    "allow_fallbacks": false,
+    "require_parameters": true
+  },
+  "idle_timeout_seconds": 180,
+  "retry": {
+    "max_attempts": 3
+  },
+  "model_aliases": {
+    "deepseek/deepseek-v4.1-flash-1017": [
+      "deepseek/deepseek-v4.1-flash-20261017"
+    ]
+  },
+  "stream_guard": {
+    "enabled": true,
+    "max_consecutive_whitespace": 256,
+    "min_repetitions": 32,
+    "min_repeated_characters": 256,
+    "max_pattern_characters": 128
+  }
+}

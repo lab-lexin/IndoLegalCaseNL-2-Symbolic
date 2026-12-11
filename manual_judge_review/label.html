@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Judge review labels</title>
+<style>
+:root { --bg:#f7f7f5; --fg:#1c1917; --muted:#78716c; --card:#fff; --border:#e7e5e4; --ring:#2563eb; --soft:#eff6ff;
+        --pass:#16a34a; --partial:#d97706; --fail:#dc2626; --miss:#fde68a; --diff:#fff7ed; --diffline:#f59e0b; }
+@media (prefers-color-scheme: dark) { :root { --bg:#0c0a09; --fg:#f5f5f4; --muted:#a8a29e; --card:#1c1917; --border:#2e2a27;
+        --ring:#60a5fa; --soft:#172554; --miss:#713f12; --diff:#2a1a07; --diffline:#d97706; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:14px/1.5 system-ui, sans-serif; }
+button { font:inherit; font-size:13px; padding:4px 10px; border-radius:6px; border:1px solid var(--border);
+         background:var(--card); color:var(--fg); cursor:pointer; }
+button:hover { border-color:var(--muted); }
+button.on { background:var(--soft); border-color:var(--ring); }
+button.warn:hover { border-color:var(--fail); color:var(--fail); }
+a { color:var(--ring); }
+.muted { color:var(--muted); } .small { font-size:12px; }
+header { position:sticky; top:0; z-index:5; background:var(--card); border-bottom:1px solid var(--border);
+         padding:8px 16px; display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+.grow { flex:1; }
+.dots { display:flex; gap:3px; flex-wrap:wrap; }
+.dot { width:20px; height:20px; border-radius:5px; border:1px solid var(--border); font-size:10px; display:grid; place-items:center; cursor:pointer; }
+.dot.part { background:var(--partial); color:#fff; border-color:var(--partial); }
+.dot.done { background:var(--pass); color:#fff; border-color:var(--pass); }
+.dot.cur { outline:2px solid var(--ring); outline-offset:1px; }
+main { max-width:1600px; margin:0 auto; padding:10px 16px 16px; }
+.title { font-weight:600; }
+.bar { display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin:8px 0; }
+.sep { width:1px; height:22px; background:var(--border); margin:0 4px; }
+.count { font-size:11px; color:var(--muted); margin-left:4px; }
+button.on .count { color:var(--fg); }
+.layout { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+@media (max-width: 900px) { .layout { grid-template-columns:1fr; } }
+.panel { background:var(--card); border:1px solid var(--border); border-radius:10px; overflow:auto;
+         max-height:calc(100vh - 150px); }
+.phead { position:sticky; top:0; background:var(--card); padding:8px 12px; border-bottom:1px solid var(--border);
+         font-size:11px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); z-index:1; }
+.plain { padding:6px 12px; border-bottom:1px solid var(--border); }
+.plain:last-child { border-bottom:0; }
+.row { display:grid; gap:10px; padding:6px 12px; border-bottom:1px solid var(--border); cursor:pointer; }
+.row:last-child { border-bottom:0; }
+.row.lab-left { grid-template-columns:150px 1fr; }
+.row.lab-right { grid-template-columns:1fr 150px; }
+.row.focus { background:var(--soft); }
+.row.diff { background:var(--diff); box-shadow:inset 3px 0 0 var(--diffline); }
+.row.focus.diff { background:var(--soft); }
+.id { font-family:ui-monospace,monospace; font-size:11px; color:var(--muted); margin-right:6px; }
+.miss { background:var(--miss); border-radius:3px; }
+.opts { display:flex; flex-direction:column; gap:3px; }
+.opts .btns { display:flex; gap:3px; }
+.opt { font-size:12px; padding:1px 0; flex:1; border-radius:5px; border:1px solid var(--border); background:transparent; color:var(--muted); }
+.opt.on.pass { background:var(--pass); border-color:var(--pass); color:#fff; }
+.opt.on.partial { background:var(--partial); border-color:var(--partial); color:#fff; }
+.opt.on.fail { background:var(--fail); border-color:var(--fail); color:#fff; }
+.cl { font-size:11px; font-weight:600; }
+.cl.pass { color:var(--pass); } .cl.partial { color:var(--partial); } .cl.fail { color:var(--fail); }
+.why { margin-top:4px; font-size:12px; color:var(--muted); border-left:2px solid var(--border); padding-left:7px; }
+.note { font-size:12px; color:var(--muted); }
+.kbd { font-family:ui-monospace,monospace; font-size:11px; padding:0 4px; border:1px solid var(--border); border-radius:3px; }
+footer { max-width:1600px; margin:0 auto; padding:0 16px 14px; }
+.error { padding:20px; color:var(--fail); }
+</style>
+<script src="pack/sections.js"></script>
+<script src="pack/claude_labels.js"></script>
+</head><body>
+<header>
+  <b>Judge review</b>
+  <button id="prev" title="previous section">←</button><span id="where" class="small"></span><button id="next" title="next section">→</button>
+  <div class="dots" id="dots"></div>
+  <span class="grow"></span>
+  <span class="small muted" id="saved"></span>
+  <a class="small" href="guidelines.md" target="_blank">Rules</a>
+  <button id="save">Save labels.json</button>
+  <input type="file" id="load" accept=".json" style="display:none"><button id="loadbtn">Load…</button>
+  <button id="reset" class="warn" title="remove every label stored in this browser for this pack">Start over</button>
+</header>
+<main id="main"></main>
+<footer class="small muted">
+  Keys: <span class="kbd">1</span> pass <span class="kbd">2</span> partial <span class="kbd">3</span> fail (then next)
+  · <span class="kbd">↓</span>/<span class="kbd">j</span> <span class="kbd">↑</span>/<span class="kbd">k</span> move
+  · <span class="kbd">a</span>–<span class="kbd">d</span> version · <span class="kbd">m</span> completeness ↔ support
+  · click a chosen label again to clear it
+  · <span class="kbd">h</span> highlight.
+  Labels are kept in this browser; press <b>Save labels.json</b> to keep a file.
+</footer>
+<script>
+"use strict";
+const LABELS = ["pass", "partial", "fail"];
+const main = document.getElementById("main");
+if (!window.PACK) { main.innerHTML = '<p class="error">pack/sections.js not found. Run manual_judge_review/sample.py first.</p>'; throw new Error("no pack"); }
+const PACK = window.PACK, CLAUDE = (window.CLAUDE || {sections: {}}).sections;
+const KEY = "judge-review-v2-" + PACK.pack_id;
+const fresh = () => ({format: 2, pack_id: PACK.pack_id, annotator: "author", sections: {}});
+let store = readStore() || fresh();
+let ui = {section: store.last_section || 0, mode: "C", version: "A", focus: 0, highlight: true, showClaude: false, opened: Date.now()};
+
+function readStore() { try { return JSON.parse(localStorage.getItem(KEY)); } catch (e) { return null; } }
+function persist() {
+  store.updated_at = new Date().toISOString(); store.last_section = ui.section;
+  try { localStorage.setItem(KEY, JSON.stringify(store)); document.getElementById("saved").textContent = "kept in browser " + new Date().toLocaleTimeString(); }
+  catch (e) { document.getElementById("saved").textContent = "browser storage unavailable: use Save"; }
+}
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const words = s => s.toLowerCase().replace(/[^a-z0-9_\s]/g, " ").split(/\s+/).filter(Boolean);
+const sec = () => PACK.sections[ui.section];
+const rec = s => store.sections[s.uid] ||= {labels: {}, blind: null, claude_seen_at: null, seconds: 0};
+const ukey = (mode, v, id) => `${mode}|${v}|${id}`;
+const side = mode => mode === "C" ? "completeness" : "support";
+// The units of one view: one side of one version.
+function view(s, mode, v) { return (mode === "C" ? s.passages : s.versions[v]).map(x => ({id: x.id, text: x.text, k: ukey(mode, v, x.id)})); }
+function allKeys(s) { const out = []; for (const v of Object.keys(s.versions)) for (const m of ["C", "S"]) for (const u of view(s, m, v)) out.push(u.k); return out; }
+function done(s, keys) { const r = store.sections[s.uid]; return r ? keys.filter(k => r.labels[k]).length : 0; }
+function claudeFor(s, mode, v, id) { return ((((CLAUDE[s.uid] || {})[v] || {})[side(mode)] || {})[id]) || null; }
+function tick() {
+  const r = rec(sec());
+  if (document.visibilityState === "visible") r.seconds = (r.seconds || 0) + (Date.now() - ui.opened) / 1000;
+  ui.opened = Date.now();
+}
+// Filler words are never highlighted; meaning words (atau, tidak, untuk, jika, karena, sehingga, dan) are.
+const FILLER = new Set("menimbang bahwa yang di dalam telah tersebut ini itu para pada dari ke oleh adalah sebagai maka apa apakah juga akan mereka nya pun lah".split(" "));
+function highlighted(text, vocab) {
+  return text.split(" ").map(w => { const k = words(w)[0]; return !k || vocab.has(k) || FILLER.has(k) ? esc(w) : `<span class="miss">${esc(w)}</span>`; }).join(" ");
+}
+
+function options(s, u) {
+  const mine = rec(s).labels[u.k];
+  let h = `<div class="opts"><div class="btns">` + LABELS.map(l => `<button class="opt ${l}${mine === l ? " on" : ""}" data-set="${u.k}" data-label="${l}">${l}</button>`).join("") + `</div>`;
+  if (ui.showClaude) {
+    const [mode, v, id] = u.k.split("|"), c = claudeFor(s, mode, v, id);
+    h += c ? `<span class="cl ${c.label}">Claude: ${c.label}</span>` : `<span class="note">no Claude label</span>`;
+  }
+  return h + `</div>`;
+}
+function row(s, u, i, labelSide, textHTML) {
+  const mine = rec(s).labels[u.k];
+  let diff = false, why = "";
+  if (ui.showClaude) {
+    const [mode, v, id] = u.k.split("|"), c = claudeFor(s, mode, v, id);
+    if (c) { diff = c.label !== mine; if (c.reason) why = `<div class="why">Claude: ${esc(c.reason)}</div>`; }
+  }
+  const text = `<div><span class="id">${u.id}</span>${textHTML}${why}</div>`;
+  const opts = options(s, u);
+  return `<div class="row lab-${labelSide}${ui.focus === i ? " focus" : ""}${diff ? " diff" : ""}" data-idx="${i}">` +
+         (labelSide === "left" ? opts + text : text + opts) + `</div>`;
+}
+
+function render() {
+  const s = sec(), r = rec(s), versions = Object.keys(s.versions);
+  if (!s.versions[ui.version]) ui.version = versions[0];
+  const units = view(s, ui.mode, ui.version);
+  ui.focus = Math.max(0, Math.min(units.length - 1, ui.focus));
+  document.getElementById("where").textContent = `Section ${ui.section + 1} of ${PACK.sections.length}`;
+  document.getElementById("dots").innerHTML = PACK.sections.map((x, i) => {
+    const keys = allKeys(x), n = done(x, keys);
+    return `<span class="dot${n === keys.length ? " done" : n ? " part" : ""}${i === ui.section ? " cur" : ""}" data-go="${i}" title="${n} of ${keys.length} labelled">${i + 1}</span>`;
+  }).join("");
+
+  const vocabVersion = new Set(words(s.versions[ui.version].map(x => x.text).join(" ")));
+  const vocabSource = new Set(words(s.passages.map(p => p.text).join(" ") + " " + (s.heading || "")));
+  const sideKeys = m => versions.flatMap(v => view(s, m, v).map(u => u.k));
+  const diffs = ui.showClaude ? units.filter(u => { const [m, v, id] = u.k.split("|"), c = claudeFor(s, m, v, id); return c && c.label !== r.labels[u.k]; }).length : 0;
+
+  let h = `<div class="title">${esc(s.decision)} · ${esc(s.heading || "(shared reasoning)")}</div>`;
+  h += `<div class="bar">`;
+  for (const [m, name] of [["C", "Completeness · passages"], ["S", "Support · sentences"]]) {
+    const keys = sideKeys(m);
+    h += `<button class="${ui.mode === m ? "on" : ""}" data-mode="${m}">${name}<span class="count">${done(s, keys)}/${keys.length}</span></button>`;
+  }
+  h += `<span class="sep"></span>`;
+  for (const v of versions) {
+    const keys = view(s, ui.mode, v).map(u => u.k);
+    h += `<button class="${v === ui.version ? "on" : ""}" data-version="${v}">Version ${v}<span class="count">${done(s, keys)}/${keys.length}</span></button>`;
+  }
+  h += `<span class="grow"></span>`;
+  h += `<button data-toggle="highlight" class="${ui.highlight ? "on" : ""}" title="mark words that do not appear on the other side">Highlight</button>`;
+  h += `<button id="clear" class="warn">Clear ${ui.mode === "C" ? "completeness" : "support"} · version ${ui.version}</button>`;
+  h += `<button id="claude" class="${ui.showClaude ? "on" : ""}">${ui.showClaude ? "Hide Claude's labels" : "Show Claude's labels"}</button>`;
+  h += `</div>`;
+  if (ui.showClaude) h += `<div class="small muted" style="margin:-2px 0 8px">${diffs} of ${units.length} differ from Claude in this view (marked). Change yours freely.</div>`;
+
+  h += `<div class="layout">`;
+  if (ui.mode === "C") {
+    h += `<section class="panel"><div class="phead">Source passages · your completeness label for version ${ui.version}${ui.highlight ? " · highlighted: not in the version" : ""}</div>`;
+    h += units.map((u, i) => row(s, u, i, "left", ui.highlight ? highlighted(u.text, vocabVersion) : esc(u.text))).join("");
+    h += `</section><section class="panel"><div class="phead">Reconstruction · version ${ui.version}</div>`;
+    h += s.versions[ui.version].map(x => `<div class="plain"><span class="id">${x.id}</span>${esc(x.text)}</div>`).join("");
+    h += `</section>`;
+  } else {
+    h += `<section class="panel"><div class="phead">Source passages</div>`;
+    h += s.passages.map(p => `<div class="plain"><span class="id">${p.id}</span>${esc(p.text)}</div>`).join("");
+    h += `</section><section class="panel"><div class="phead">Reconstruction · version ${ui.version} · your support label${ui.highlight ? " · highlighted: not in the source" : ""}</div>`;
+    h += units.map((u, i) => row(s, u, i, "right", ui.highlight ? highlighted(u.text, vocabSource) : esc(u.text))).join("");
+    h += `</section>`;
+  }
+  h += `</div>`;
+  main.innerHTML = h;
+  const f = main.querySelector(".row.focus"); if (f) f.scrollIntoView({block: "nearest"});
+}
+
+function go(section) { tick(); ui.section = section; ui.focus = 0; ui.mode = "C"; ui.version = "A"; ui.showClaude = false; persist(); render(); }
+function move(delta) {
+  const s = sec(), versions = Object.keys(s.versions), n = view(s, ui.mode, ui.version).length;
+  const i = ui.focus + delta, vi = versions.indexOf(ui.version);
+  if (i >= n && vi < versions.length - 1) { ui.version = versions[vi + 1]; ui.focus = 0; }
+  else if (i < 0 && vi > 0) { ui.version = versions[vi - 1]; ui.focus = view(s, ui.mode, ui.version).length - 1; }
+  else ui.focus = Math.max(0, Math.min(n - 1, i));
+  render();
+}
+function setLabel(k, label, advance) {
+  const r = rec(sec());
+  if (r.labels[k] === label && !advance) delete r.labels[k]; else r.labels[k] = label;  // clicking the chosen label again clears it
+  persist();
+  if (advance) move(1); else render();
+}
+function revealClaude() {
+  const s = sec(), r = rec(s), keys = allKeys(s), missing = keys.length - done(s, keys);
+  if (!r.claude_seen_at) {
+    if (missing && !confirm(`${missing} units in this section are not labelled yet. Show Claude's labels anyway?`)) return;
+    // Your labels at the first reveal are kept as your blind labels (used for the agreement).
+    r.blind = {...r.labels}; r.claude_seen_at = new Date().toISOString(); persist();
+  }
+  ui.showClaude = true; render();
+}
+
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-set],[data-go],[data-mode],[data-version],[data-toggle],#clear,#claude,.row");
+  if (!t) return;
+  const s = sec(), r = rec(s);
+  if (t.dataset.set) { ui.focus = +t.closest(".row").dataset.idx; setLabel(t.dataset.set, t.dataset.label, false); }
+  else if (t.dataset.go) go(+t.dataset.go);
+  else if (t.dataset.mode) { ui.mode = t.dataset.mode; ui.focus = 0; render(); }
+  else if (t.dataset.version) { ui.version = t.dataset.version; ui.focus = 0; render(); }
+  else if (t.dataset.toggle) { ui.highlight = !ui.highlight; render(); }
+  else if (t.id === "clear") {
+    const name = ui.mode === "C" ? "completeness" : "support";
+    if (!confirm(`Clear your ${name} labels for version ${ui.version} in section ${ui.section + 1}? Other versions and the other side stay.`)) return;
+    for (const u of view(s, ui.mode, ui.version)) delete r.labels[u.k];
+    ui.focus = 0; persist(); render();
+  }
+  else if (t.id === "claude") { if (ui.showClaude) { ui.showClaude = false; render(); } else revealClaude(); }
+  else if (t.classList.contains("row")) { ui.focus = +t.dataset.idx; render(); }
+});
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "INPUT" || e.ctrlKey || e.metaKey || e.altKey) return;
+  const s = sec(), units = view(s, ui.mode, ui.version);
+  if ("123".includes(e.key) && e.key.length === 1) { if (units.length) setLabel(units[ui.focus].k, LABELS[+e.key - 1], true); e.preventDefault(); }
+  else if (e.key === "ArrowDown" || e.key === "j") { move(1); e.preventDefault(); }
+  else if (e.key === "ArrowUp" || e.key === "k") { move(-1); e.preventDefault(); }
+  else if (e.key === "h") { ui.highlight = !ui.highlight; render(); }
+  else if (e.key === "m") { ui.mode = ui.mode === "C" ? "S" : "C"; ui.focus = 0; render(); }
+  else if ("abcd".includes(e.key) && e.key.length === 1 && s.versions[e.key.toUpperCase()]) { ui.version = e.key.toUpperCase(); ui.focus = 0; render(); }
+});
+document.getElementById("prev").onclick = () => go(Math.max(0, ui.section - 1));
+document.getElementById("next").onclick = () => go(Math.min(PACK.sections.length - 1, ui.section + 1));
+document.getElementById("save").onclick = () => {
+  tick(); persist();
+  const blob = new Blob([JSON.stringify(store, null, 1)], {type: "application/json"});
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "labels.json"; a.click();
+};
+document.getElementById("loadbtn").onclick = () => document.getElementById("load").click();
+// Older files (with "commit") are converted: final labels become the labels, blind labels stay blind.
+function convert(value) {
+  if (value.format === 2) return value;
+  const out = fresh();
+  for (const [uid, r] of Object.entries(value.sections || {})) {
+    const labels = {}, blind = {};
+    for (const [k, u] of Object.entries(r.units || {})) { if (u.final || u.blind) labels[k] = u.final || u.blind; if (u.blind) blind[k] = u.blind; }
+    out.sections[uid] = {labels, blind: r.committed_at ? blind : null, claude_seen_at: r.committed_at || null, seconds: r.seconds || 0};
+  }
+  return out;
+}
+document.getElementById("load").onchange = async e => {
+  const file = e.target.files[0]; if (!file) return;
+  let value; try { value = JSON.parse(await file.text()); } catch (err) { alert("Not a JSON file."); return; }
+  if (value.pack_id !== PACK.pack_id && !confirm("This file is for a different pack. Load anyway?")) return;
+  if (!confirm("Replace the labels in this browser with this file?")) return;
+  store = convert(value); store.pack_id = PACK.pack_id; ui.showClaude = false; persist(); render();
+  e.target.value = "";
+};
+document.getElementById("reset").onclick = () => {
+  if (!confirm("Remove every label in this browser for this pack? Save labels.json first if you want to keep them.")) return;
+  store = fresh(); ui = {...ui, section: 0, focus: 0, mode: "C", version: "A", showClaude: false}; persist(); render();
+};
+setInterval(() => { tick(); persist(); }, 30000);
+render();
+</script>
+</body></html>

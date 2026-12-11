@@ -1,0 +1,31 @@
+{
+  "format_version": 1,
+  "run_id": "rq2-test100-001",
+  "note": "fresh: the folders scripts/rq/03_run_rq2.py writes. published: our runs, under their original names. Old a2 (rq2-q9b-realigned-a0a3-test100-001_qwen35_9b_03) is superseded by a2fix and is not used.",
+  "conditions": {
+    "a0": {
+      "fresh": "runs/evaluation/rq2-test100-001_qwen35_9b_01",
+      "published": "runs/evaluation/rq2-q9b-realigned-a0a3-test100-001_qwen35_9b_01"
+    },
+    "a1": {
+      "fresh": "runs/evaluation/rq2-test100-001_qwen35_9b_02",
+      "published": "runs/evaluation/rq2-q9b-realigned-a0a3-test100-001_qwen35_9b_02"
+    },
+    "a2": {
+      "fresh": "runs/evaluation/rq2-test100-001_qwen35_9b_03",
+      "published": "runs/evaluation/rq2-q9b-realigned-a2fix-test100-001_qwen35_9b_01"
+    },
+    "a3": {
+      "fresh": "runs/evaluation/rq2-test100-001_qwen35_9b_04",
+      "published": "runs/evaluation/rq2-q9b-realigned-a0a3-test100-001_qwen35_9b_04"
+    },
+    "b1": {
+      "fresh": "runs/evaluation/rq2-test100-001_qwen35_9b_05",
+      "published": "runs/evaluation/rq2-q9b-realigned-b1c1-test100-001_qwen35_9b_01"
+    },
+    "c1": {
+      "fresh": "runs/evaluation/rq2-test100-001_qwen35_9b_06",
+      "published": "runs/evaluation/rq2-q9b-realigned-b1c1-test100-001_qwen35_9b_02"
+    }
+  }
+}

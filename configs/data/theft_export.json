@@ -1,0 +1,20 @@
+{
+  "format_version": 1,
+  "dataset_id": "v1",
+  "collection": "theft",
+  "categories_any": ["pencurian"],
+  "policy": "configs/data/export.json",
+  "review_policy": "allow_pending",
+  "batch_dirs": [
+    "data_preparation/codex_luna_sectionizer/outputs/theft_001/run_001",
+    "data_preparation/codex_luna_sectionizer/outputs/theft_002",
+    "data_preparation/codex_luna_sectionizer/outputs/theft_003",
+    "data_preparation/codex_luna_sectionizer/outputs/theft_004",
+    "data_preparation/codex_luna_sectionizer/outputs/theft_005",
+    "data_preparation/codex_luna_sectionizer/outputs/theft_006",
+    "data_preparation/codex_luna_sectionizer/outputs/theft_007",
+    "data_preparation/codex_luna_sectionizer/outputs/theft_008",
+    "data_preparation/codex_luna_sectionizer/outputs/theft_009",
+    "data_preparation/codex_luna_sectionizer/outputs/theft_010"
+  ]
+}

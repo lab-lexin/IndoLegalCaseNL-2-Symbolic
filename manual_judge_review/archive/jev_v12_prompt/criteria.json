@@ -1,0 +1,12 @@
+{
+  "source": {
+    "pass": "Everything the target passage states follows from the candidate sentences. Wording, order and splitting do not count.",
+    "partial": "Some of it follows, but at least one detail, link, qualifier or condition is missing or changed.",
+    "fail": "Nothing it states follows. Shared names or topics alone do not count."
+  },
+  "candidate": {
+    "pass": "Everything the target sentence states follows from the source passages.",
+    "partial": "Some of it follows, but at least one claim or detail does not follow or is changed.",
+    "fail": "Nothing it states follows, or it states no claim. Shared names or topics alone do not count."
+  }
+}

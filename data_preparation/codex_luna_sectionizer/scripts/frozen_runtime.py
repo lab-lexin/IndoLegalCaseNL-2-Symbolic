@@ -13,7 +13,7 @@ from types import ModuleType
 from zipfile import BadZipFile, ZipFile
 
 
-VERSION = "1.3"
+VERSION = "1.4"
 EXPERIMENT_ROOT = Path(__file__).resolve().parents[1]
 PROJECT_ROOT = EXPERIMENT_ROOT.parents[1]
 sys.path.insert(0, str(PROJECT_ROOT))
@@ -27,8 +27,10 @@ SCHEMA_FILES = {
     "spo_legal.schema": "spo_legal/schema.py",
     "spo_legal.representation.schema": "spo_legal/representation/schema.py",
 }
-MODULE_FILES = {
+PACKET_CHECK_FILES = {
+    # Archives up to builder 0.9.3 hold the pre-refactor module; 0.9.4 holds the new one.
     "spo_legal.packets": "spo_legal/packets.py",
+    "spo_legal.checks.inputs.packet": "spo_legal/checks/inputs/packet.py",
 }
 _CACHE: dict[Path, tuple[str, ModuleType, ModuleType]] = {}
 
@@ -47,7 +49,10 @@ def archive_modules(names: list[str]) -> dict[str, str]:
     ):
         raise ValueError("Code archive is missing the representation package.")
     modules.update(schema)
-    modules.update(MODULE_FILES)
+    packet_check = {name: path for name, path in PACKET_CHECK_FILES.items() if path in names}
+    if len(packet_check) != 1:
+        raise ValueError("Code archive has missing or ambiguous packet-check dependencies.")
+    modules.update(packet_check)
     reader = (
         {"data_preparation.xml_source": "data_preparation/xml_source.py"}
         if "data_preparation/xml_source.py" in names
@@ -101,6 +106,8 @@ def load_batch(path: Path) -> tuple[ModuleType, ModuleType]:
     packages = [prefix, f"{prefix}.spo_legal", f"{prefix}.data_preparation"]
     if "spo_legal.representation.schema" in module_files:
         packages.append(f"{prefix}.spo_legal.representation")
+    if "spo_legal.checks.inputs.packet" in module_files:
+        packages += [f"{prefix}.spo_legal.checks", f"{prefix}.spo_legal.checks.inputs"]
     for name in packages:
         package = ModuleType(name)
         package.__package__ = name

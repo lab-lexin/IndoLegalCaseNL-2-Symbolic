@@ -1,5 +1,5 @@
 """Recorded chat-completions execution independent of local server supervision."""
 
-from .runtime import ChatEndpointRuntime
+from spo_legal.models.adapters.chat_endpoint.runtime import ChatEndpointRuntime
 
 __all__ = ["ChatEndpointRuntime"]

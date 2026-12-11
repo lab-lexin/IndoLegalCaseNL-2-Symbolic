@@ -1,0 +1,32 @@
+{
+  "Entities": [
+    "01-defendant-and-adi:Entities",
+    "02-black-camera:Entities",
+    "03-ambiguous-dia:Entities"
+  ],
+  "References": [
+    "04-camera-and-house-suffixes:References",
+    "05-coconut-fruit-and-tree:References",
+    "03-ambiguous-dia:References"
+  ],
+  "Division": [
+    "06-apparent-ownership:DivisionShort",
+    "07-warehouse-and-crate:Division",
+    "08-handover-across-lines:Division",
+    "09-six-passage-handover:Division"
+  ],
+  "Label": [
+    "09-six-passage-handover:Label",
+    "03-ambiguous-dia:Label",
+    "06-apparent-ownership:Label"
+  ],
+  "DraftUnpack": [
+    "06-apparent-ownership:DraftUnpack",
+    "09-six-passage-handover:DraftUnpack",
+    "10-two-alternative-actions:DraftUnpack",
+    "03-ambiguous-dia:DraftUnpack"
+  ],
+  "ExpandTargets": [
+    "09-six-passage-handover:ExpandTargets"
+  ]
+}

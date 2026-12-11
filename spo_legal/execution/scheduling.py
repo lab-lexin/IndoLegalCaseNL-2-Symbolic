@@ -6,7 +6,10 @@ import signal
 from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
 from threading import Event, current_thread, main_thread
 
-from ..errors import InputError
+from spo_legal.errors import InputError
+
+# Both shared chat transports isolate streams and lock lazy client configuration.
+CONCURRENT_PROVIDERS = frozenset({"chat_endpoint", "openrouter"})
 
 
 def validate_concurrency(value: int) -> None:

@@ -8,8 +8,9 @@ import shutil
 import sys
 from pathlib import Path
 
-from .config import require_cached_model
-from .records import (
+from spo_legal.serving.config import require_cached_model
+from spo_legal.serving.download_progress import ProgressLog
+from spo_legal.serving.records import (
     EngineError,
     RunLock,
     identity,
@@ -18,33 +19,15 @@ from .records import (
     utc_now,
     write_json,
 )
-from .resources import GIB
-from .server import environment, private_directory
-
-
-class _ProgressLog:
-    """Keep the Hub client's progress visible in tmux and retain it on disk."""
-
-    def __init__(self, terminal, log):
-        self.terminal, self.log = terminal, log
-
-    def write(self, text):
-        self.terminal.write(text)
-        self.log.write(text)
-        self.flush()
-        return len(text)
-
-    def flush(self):
-        self.terminal.flush()
-        self.log.flush()
-
-    def isatty(self):
-        return False
+from spo_legal.serving.resources import GIB
+from spo_legal.serving.server import environment, private_directory
 
 
 def download(profile: dict, workspace: Path) -> Path:
     """Fetch complete files into the private cache; no model or CUDA runtime is loaded."""
     linux_required()
+    if "local_export" in profile["model"]:
+        raise EngineError("local_export_requires_training_export_not_hub_download")
     os.umask(0o077)
     workspace = workspace.resolve()
     private_directory(workspace)
@@ -85,7 +68,7 @@ def download(profile: dict, workspace: Path) -> Path:
             from huggingface_hub import snapshot_download
 
             with (directory / "download.log").open("x", encoding="utf-8") as log:
-                progress = _ProgressLog(sys.stderr, log)
+                progress = ProgressLog(sys.stderr, log)
                 with (
                     contextlib.redirect_stdout(progress),
                     contextlib.redirect_stderr(progress),
