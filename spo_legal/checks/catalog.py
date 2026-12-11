@@ -130,16 +130,16 @@ STEPS: tuple[Step, ...] = (
     ),
     Step(
         "Entities", "`translation_entities`",
-        "a3, b1, c1 · a2, extra-a5 inside Entities+References",
+        "a3, b1, c1 · a2 inside Entities+References",
         ("steps/entities.py",),
         "1 🛑 `entities` present · 2 each entry as an `{id: label}` dictionary (fields). "
         "Duplicate referents (two IDs for one person) are allowed: meaning is judged by "
-        "the evaluation. The combined call (a2, extra-a5) first checks it has both `entities` and "
+        "the evaluation. The combined call (a2) first checks it has both `entities` and "
         "`passages` (`missing_fields`), then runs Entities, then References.",
     ),
     Step(
         "References", "`translation_references`",
-        "a3, b1, c1 · a2, extra-a5 inside Entities+References",
+        "a3, b1, c1 · a2 inside Entities+References",
         ("steps/references.py",),
         "1 🛑 `referents` and `passages` present · 2 `referents` as Entities · 3 each rewrite "
         "matched to its input passage **by ID** · 4 each rewritten passage: line breaks and "
@@ -163,7 +163,7 @@ STEPS: tuple[Step, ...] = (
         ),
     ),
     Step(
-        "Division", "`translation_division`", "a2, a3, b1, c1, extra-a5",
+        "Division", "`translation_division`", "a2, a3, b1, c1",
         ("steps/division.py", "steps/source_alignment.py"),
         "1 🛑 one section per prepared section, same IDs and order · 2 each section has "
         "descriptions · 3 each description has text; its quoted excerpts are then located "
@@ -202,7 +202,7 @@ STEPS: tuple[Step, ...] = (
     ),
     Step(
         "Unpack", "`translation_unpacking` (b1: `translation_unpacking__<section>`)",
-        "a3, b1, c1 (expansion), extra-a5 · a2 inside Unpack+Label · a1 inside Direct trees",
+        "a3, b1, c1 (expansion) · a2 inside Unpack+Label · a1 inside Direct trees",
         ("steps/trees.py",),
         "1 🛑 `trees` is a dictionary · 2 trees matched to Division's units · 3 each unit's "
         "tree: shape and IDs, where an error drops **only that unit** (🔧 `unit_dropped`) · "
@@ -278,7 +278,7 @@ STEPS: tuple[Step, ...] = (
     ),
     Step(
         "Labels", "`translation_encoding` (the call once encoded SPOs)",
-        "a3, b1, c1, extra-a5 · a2 inside Unpack+Label", ("steps/labels.py",),
+        "a3, b1, c1 · a2 inside Unpack+Label", ("steps/labels.py",),
         "1 🛑 `new_objects` present · 2 each entry as an `{id: label}` dictionary · 3 against "
         "what is known. a2's combined call first checks it has `trees` and `new_objects`, "
         "then runs Unpack, then Labels.",
@@ -312,7 +312,7 @@ STEPS: tuple[Step, ...] = (
     ),
     Step(
         "Assembly (code, after the last model call)", "`translation_assembly` (a1: inside `translation_tree`)",
-        "a1, a2, a3, b1, c1, extra-a5", ("compilation.py", "final_sr/preservation.py", "final_sr/unknown_markers.py"),
+        "a1, a2, a3, b1, c1", ("compilation.py", "final_sr/preservation.py", "final_sr/unknown_markers.py"),
         "Code compiles the kept trees into SPO statements and AND/OR groups, declares "
         "`{\"value\": text}` literals as objects, checks its own work, and assembles the "
         "fixed sections. A unit that fails to compile is dropped on its own.",
@@ -417,6 +417,4 @@ FLOWS = {
                             "Labels", "Assembly", "Final SR"),
     "c1 `staged_progressive`": ("Entities", "References", "Division", "Draft", "Expansion (if slots)",
                                 "Labels", "Assembly", "Final SR"),
-    "extra-a5 `staged_coreference`": ("Entities+References", "Division", "Unpack", "Labels",
-                                      "Assembly", "Final SR"),
 }

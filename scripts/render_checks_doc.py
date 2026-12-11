@@ -152,7 +152,7 @@ def render() -> str:
     out += [
         "",
         "Combined calls run the checks of both steps one after the other: Entities+References",
-        "(a2, extra-a5) runs Entities then References; a2's Unpack+Labels runs Unpack then",
+        "(a2) runs Entities then References; a2's Unpack+Labels runs Unpack then",
         "Labels. The same step's checks are identical in every configuration that uses it.",
         "",
         "## Checks by step",

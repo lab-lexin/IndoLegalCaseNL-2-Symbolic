@@ -1,4 +1,4 @@
-"""Entities and References in one call (a2, extra-a5): list referents, rewrite passages.
+"""Entities and References in one call (a2): list referents, rewrite passages.
 
 The saved stage ID stays ``translation_coreference``; prompt.md calls it ``Coreference``.
 """

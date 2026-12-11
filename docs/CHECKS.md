@@ -43,10 +43,9 @@ reconstruction.
 | a3 `staged` | Entities → References → Division → Unpack → Labels → Assembly → Final SR |
 | b1 `staged_element` | Entities → References → Division → Unpack × each section (earlier sections' IDs listed) → Labels → Assembly → Final SR |
 | c1 `staged_progressive` | Entities → References → Division → Draft → Expansion (if slots) → Labels → Assembly → Final SR |
-| extra-a5 `staged_coreference` | Entities+References → Division → Unpack → Labels → Assembly → Final SR |
 
 Combined calls run the checks of both steps one after the other: Entities+References
-(a2, extra-a5) runs Entities then References; a2's Unpack+Labels runs Unpack then
+(a2) runs Entities then References; a2's Unpack+Labels runs Unpack then
 Labels. The same step's checks are identical in every configuration that uses it.
 
 ## Checks by step
@@ -120,15 +119,15 @@ Labels. The same step's checks are identical in every configuration that uses it
 
 ### 3. Entities
 
-**Saved stage:** `translation_entities` · **Used by:** a3, b1, c1 · a2, extra-a5 inside Entities+References · **Code:** [`steps/entities.py`](../spo_legal/checks/steps/entities.py)
+**Saved stage:** `translation_entities` · **Used by:** a3, b1, c1 · a2 inside Entities+References · **Code:** [`steps/entities.py`](../spo_legal/checks/steps/entities.py)
 
-**Read top to bottom:** 1 🛑 `entities` present · 2 each entry as an `{id: label}` dictionary (fields). Duplicate referents (two IDs for one person) are allowed: meaning is judged by the evaluation. The combined call (a2, extra-a5) first checks it has both `entities` and `passages` (`missing_fields`), then runs Entities, then References.
+**Read top to bottom:** 1 🛑 `entities` present · 2 each entry as an `{id: label}` dictionary (fields). Duplicate referents (two IDs for one person) are allowed: meaning is judged by the evaluation. The combined call (a2) first checks it has both `entities` and `passages` (`missing_fields`), then runs Entities, then References.
 
 No checks of its own beyond the shared field checks.
 
 ### 4. References
 
-**Saved stage:** `translation_references` · **Used by:** a3, b1, c1 · a2, extra-a5 inside Entities+References · **Code:** [`steps/references.py`](../spo_legal/checks/steps/references.py)
+**Saved stage:** `translation_references` · **Used by:** a3, b1, c1 · a2 inside Entities+References · **Code:** [`steps/references.py`](../spo_legal/checks/steps/references.py)
 
 **Read top to bottom:** 1 🛑 `referents` and `passages` present · 2 `referents` as Entities · 3 each rewrite matched to its input passage **by ID** · 4 each rewritten passage: line breaks and `_unk_` count. `rewrite_audit.json` keeps a word diff for review.
 
@@ -142,7 +141,7 @@ No checks of its own beyond the shared field checks.
 
 ### 5. Division
 
-**Saved stage:** `translation_division` · **Used by:** a2, a3, b1, c1, extra-a5 · **Code:** [`steps/division.py`](../spo_legal/checks/steps/division.py), [`steps/source_alignment.py`](../spo_legal/checks/steps/source_alignment.py)
+**Saved stage:** `translation_division` · **Used by:** a2, a3, b1, c1 · **Code:** [`steps/division.py`](../spo_legal/checks/steps/division.py), [`steps/source_alignment.py`](../spo_legal/checks/steps/source_alignment.py)
 
 **Read top to bottom:** 1 🛑 one section per prepared section, same IDs and order · 2 each section has descriptions · 3 each description has text; its quoted excerpts are then located in the source (all 📝: the descriptions are used unchanged). Code assigns the unit IDs `d_<section>_<n>`. This report is computed once and reused by Unpack, Labels and the final `_unk_` diagnostic.
 
@@ -168,7 +167,7 @@ No checks of its own beyond the shared field checks.
 
 ### 6. Unpack
 
-**Saved stage:** `translation_unpacking` (b1: `translation_unpacking__<section>`) · **Used by:** a3, b1, c1 (expansion), extra-a5 · a2 inside Unpack+Label · a1 inside Direct trees · **Code:** [`steps/trees.py`](../spo_legal/checks/steps/trees.py)
+**Saved stage:** `translation_unpacking` (b1: `translation_unpacking__<section>`) · **Used by:** a3, b1, c1 (expansion) · a2 inside Unpack+Label · a1 inside Direct trees · **Code:** [`steps/trees.py`](../spo_legal/checks/steps/trees.py)
 
 **Read top to bottom:** 1 🛑 `trees` is a dictionary · 2 trees matched to Division's units · 3 each unit's tree: shape and IDs, where an error drops **only that unit** (🔧 `unit_dropped`) · 4 across units: references and cycles · 🛑 if no unit with content is left. IDs used but not yet labelled become `pending_objects` for Labels. The same checks run for a3, a2, b1 (each section, then the merged trees), c1 (draft and filled trees) and a1. b1: an ID two sections introduce is one object, as in a3.
 
@@ -212,7 +211,7 @@ No checks of its own beyond the shared field checks.
 
 ### 8. Labels
 
-**Saved stage:** `translation_encoding` (the call once encoded SPOs) · **Used by:** a3, b1, c1, extra-a5 · a2 inside Unpack+Label · **Code:** [`steps/labels.py`](../spo_legal/checks/steps/labels.py)
+**Saved stage:** `translation_encoding` (the call once encoded SPOs) · **Used by:** a3, b1, c1 · a2 inside Unpack+Label · **Code:** [`steps/labels.py`](../spo_legal/checks/steps/labels.py)
 
 **Read top to bottom:** 1 🛑 `new_objects` present · 2 each entry as an `{id: label}` dictionary · 3 against what is known. a2's combined call first checks it has `trees` and `new_objects`, then runs Unpack, then Labels.
 
@@ -239,7 +238,7 @@ No checks of its own beyond the shared field checks.
 
 ### 10. Assembly (code, after the last model call)
 
-**Saved stage:** `translation_assembly` (a1: inside `translation_tree`) · **Used by:** a1, a2, a3, b1, c1, extra-a5 · **Code:** [`compilation.py`](../spo_legal/checks/compilation.py), [`final_sr/preservation.py`](../spo_legal/checks/final_sr/preservation.py), [`final_sr/unknown_markers.py`](../spo_legal/checks/final_sr/unknown_markers.py)
+**Saved stage:** `translation_assembly` (a1: inside `translation_tree`) · **Used by:** a1, a2, a3, b1, c1 · **Code:** [`compilation.py`](../spo_legal/checks/compilation.py), [`final_sr/preservation.py`](../spo_legal/checks/final_sr/preservation.py), [`final_sr/unknown_markers.py`](../spo_legal/checks/final_sr/unknown_markers.py)
 
 **Read top to bottom:** Code compiles the kept trees into SPO statements and AND/OR groups, declares `{"value": text}` literals as objects, checks its own work, and assembles the fixed sections. A unit that fails to compile is dropped on its own.
 
@@ -313,6 +312,5 @@ responses, and the stream-guard settings. Each module's docstring explains it.
 | Module | Codes |
 | --- | --- |
 | [`evaluation/jev_answers.py`](../spo_legal/checks/evaluation/jev_answers.py) | `choice_not_highest_probability`, `invalid_choice_answer`, `invalid_choice_confidence`, `invalid_choice_probabilities`, `missing_or_unexpected_question_answer` |
-| [`evaluation/llm_judgment.py`](../spo_legal/checks/evaluation/llm_judgment.py) | `element_id`, `expected_array`, `invalid_assessment`, `invalid_document_judgment_fields`, `invalid_judgment_fields`, `invalid_judgment_json`, `invalid_unit_id`, `invalid_verdict`, `missing_duplicate_or_reordered_element_judgment`, `missing_duplicate_or_reordered_unit_assessment`, `missing_reason`, `reasons` |
 | [`evaluation/pairs.py`](../spo_legal/checks/evaluation/pairs.py) | `element_pairs_required`, `evaluation_reconstruction_element_mismatch`, `evaluation_source_sr_element_mismatch`, `invalid_element_pair`, `invalid_heading_passage_ids`, `invalid_or_duplicate_element_id`, `invalid_or_duplicate_text_unit` |
 | [`generation/stream.py`](../spo_legal/checks/generation/stream.py) | `invalid_stream_guard_policy` |

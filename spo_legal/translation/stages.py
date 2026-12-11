@@ -13,7 +13,7 @@ DIRECT_SR = TRANSLATOR                           # a0: its only call returns the
 DIRECT_TREES = "translation_tree"                # a1: the model returns labelled trees
 ENTITIES = "translation_entities"
 REFERENCES = "translation_references"
-ENTITIES_AND_REFERENCES = "translation_coreference"   # a2, extra-a5: Entities + References
+ENTITIES_AND_REFERENCES = "translation_coreference"   # a2: Entities + References
 DIVISION = "translation_division"
 UNPACKING = "translation_unpacking"
 SECTION_UNPACKING_PREFIX = UNPACKING + "__"     # b1: translation_unpacking__<section_id>
@@ -27,7 +27,7 @@ FIVE_CALL_STAGES = (ENTITIES, REFERENCES, DIVISION, UNPACKING, LABELS)
 
 # ----- prompt versions --------------------------------------------------------
 FIVE_CALL_PROMPT_VERSION = "0.27"     # a3, the basis: every other workflow copies its shared text
-# The rest were realigned to a3 on 22 November (scripts/check_prompt_alignment.py).
+# The rest were realigned to a3 on 22 November.
 COMBINED_CALL_PROMPT_VERSION = "0.3"  # a2's Entities+References and Unpack+Label
 PROGRESSIVE_PROMPT_VERSION = "0.3"    # c1's draft and expansion
 SECTION_UNPACKING_PROMPT_VERSION = "0.4"

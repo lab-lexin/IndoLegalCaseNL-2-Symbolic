@@ -27,14 +27,14 @@ class JudgeConfiguration:
 
 
 def resolve_judge(value: dict, *, root: Path, env_file: Path | None) -> JudgeConfiguration:
-    """Old configurations default to llm; configuration never calls a model."""
+    """Only the Jev (OpenRouter Decisions) backend remains; configuration never calls a model.
+
+    The thesis judges with scripts/eval/02_judge.py instead, outside experiments.
+    """
     value = require_fields(value, required={"method", "model"}, optional={"style", "backend"})
     choose(value["method"], ("reconstruction",))
-    name = choose(value.get("backend", "llm"), ("llm", "jev"))
-    if name == "llm":
-        from spo_legal.evaluation.llm.configuration import configure
-    else:
-        from spo_legal.evaluation.jev.backend import configure
+    name = choose(value.get("backend", "jev"), ("jev",))
+    from spo_legal.evaluation.jev.backend import configure
     backend, record = configure(value, root=root, env_file=env_file)
     record["backend"] = name
     record.pop("protocol_sha256", None)
