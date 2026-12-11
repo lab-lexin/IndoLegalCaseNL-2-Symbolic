@@ -8,7 +8,6 @@
 | ``staged_element`` | b1 | ``workflows/b1_unpack_by_section.py`` |
 | ``staged_core`` | a2 | ``workflows/a2_three_calls.py`` |
 | ``staged_progressive`` | c1 | ``workflows/c1_progressive_unpacking.py`` |
-| ``staged_coreference`` | extra-a5 | ``workflows/extra_a5_four_calls.py`` |
 """
 
 from __future__ import annotations
@@ -21,7 +20,6 @@ from spo_legal.translation.workflows.a2_three_calls import ThreeCallWorkflow
 from spo_legal.translation.workflows.a3_five_calls import FiveCallWorkflow
 from spo_legal.translation.workflows.b1_unpack_by_section import SectionUnpackingWorkflow
 from spo_legal.translation.workflows.c1_progressive_unpacking import ProgressiveUnpackingWorkflow
-from spo_legal.translation.workflows.extra_a5_four_calls import FourCallWorkflow
 
 _WORKFLOWS = {
     workflow.name: workflow
@@ -32,7 +30,6 @@ _WORKFLOWS = {
         SectionUnpackingWorkflow,
         ThreeCallWorkflow,
         ProgressiveUnpackingWorkflow,
-        FourCallWorkflow,
     )
 }
 TRANSLATION_WORKFLOWS = tuple(_WORKFLOWS)

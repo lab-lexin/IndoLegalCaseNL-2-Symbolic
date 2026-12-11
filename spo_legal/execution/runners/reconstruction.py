@@ -74,17 +74,14 @@ def execute_reconstruction_experiment(
         raise InputError("invalid_model_name")
     temperature = model.get("temperature", 0.0)
     allowance = model.get("max_output_tokens", 65536)
-    timeout = model.get("request_timeout_seconds", 600 if provider != "gemini" else 120)
+    timeout = model.get("request_timeout_seconds", 600)
     validate_temperature(temperature)
     validate_max_output_tokens(allowance)
-    validate_request_timeout(timeout, maximum=120 if provider == "gemini" else 86400)
+    validate_request_timeout(timeout, maximum=86400)
     connection = project_path(model["connection_config"], root) if "connection_config" in model else None
     generation = project_path(model["generation_config"], root) if "generation_config" in model else None
     controls = read_generation_controls(generation)
-    if provider == "gemini":
-        from spo_legal.models.adapters.gemini.settings import validate_controls
-        validate_controls(controls)
-    elif provider == "openrouter":
+    if provider == "openrouter":
         from spo_legal.models.adapters.openrouter.settings import validate_controls
         validate_controls(controls)
     runtime = create_model_runtime(

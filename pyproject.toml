@@ -21,7 +21,6 @@ training = [
 ]
 
 [project.scripts]
-spo-legal = "spo_legal.__main__:main"
 spo-legal-serving = "spo_legal.serving.__main__:main"
 
 [tool.setuptools.packages.find]

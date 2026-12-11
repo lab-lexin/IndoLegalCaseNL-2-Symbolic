@@ -1,19 +1,13 @@
 # Follow one run through the code
 
-Direct SFT is a separate package, `training/`, with explicit prepare/profile/train/export
-commands and its own optional dependencies. It reuses packet projection, direct prompt
-compilation and final SR validation; it does not submit teacher/verbalizer/judge calls.
-See [the SFT implementation guide](SFT_IMPLEMENTATION.md) for files and current runtime
-verification limits. Existing `spo_legal` inference and serving remain independently owned.
+The boundary is **prepared packet -> translation -> SR checks -> reconstruction ->
+judging**. Translation represents explicit source meaning; none of these components
+performs legal inference. The six workflows (a0, a1, a2, a3, b1, c1) are listed in the
+[README](../README.md#the-experiment).
 
-The boundary is **prepared packet -> translation -> SR checks -> optional
-reconstruction -> optional judging**. Translation represents explicit source
-meaning; none of these workflow components performs legal inference.
-
-For the current RQ/configuration handover, read
-[WORKFLOW_EXPERIMENTS.md](WORKFLOW_EXPERIMENTS.md). The retained direct, compiled-direct
-and staged routes are joined by three-call core, section unpacking, and
-progressive unpacking variants. See [workflow configurations](RQ2_CONFIGURATION_DESIGN.md).
+Fine-tuning is a separate package, `training/` (prepare, profile, train, export), with
+its own optional dependencies; see [scripts/rq3/README.md](../scripts/rq3/README.md).
+It reuses packet projection, prompt building and final SR checks from `spo_legal`.
 
 ## Responsibilities
 
@@ -27,7 +21,6 @@ progressive unpacking variants. See [workflow configurations](RQ2_CONFIGURATION_
 | `translation/runner.py` | Run one step: save input, call, check, record the handoff report |
 | `translation/compile/` | Compile checked trees and labels into SPOs, groups, literals and sections |
 | `translation/stages.py`, `schemas.py`, `rendering.py`, `prompting.py` | Saved stage IDs and prompt versions, response schemas, input views, prompt building |
-| `translation/state.py` | Which step adds each key to the handoff dict |
 | `execution/configuration.py` | Resolve translation experiment settings and runtimes |
 | `execution/experiment.py` | Dispatch the configured operation |
 | `execution/runners/` | Execute workflows; see the runner table below |
@@ -65,11 +58,8 @@ names the `checks/steps/` module its consumer calls first.
 Workflow attributes replace former config-name special cases:
 `default_max_output_tokens` and `stops_batch_on_failure` (True only for a3).
 
-Retired on 22 November 2026 (code in `deprecated/legacy_retire_20261122/`): a0's
-LLM reference correction (`correction/`, `checks/correction.py`; its job is now the
-code repair `undeclared_reference`), the old `run.json` field `translation_outcome`
-(use `translation_report.outcome`), SR schema 0.3 with identity groups, and the
-v0.3 judge-response reader. Configs may still say `"correction": false`; any other
+a0's former LLM reference correction is retired; its job is now the code repair
+`undeclared_reference`. Configs may still say `"correction": false`; any other
 correction setting is refused (`reference_correction_retired`).
 
 ## Follow the validation boundaries
@@ -90,8 +80,7 @@ does not rerun the packet provenance checks between model calls.
 
 OpenRouter and chat_endpoint use the same bounded worker pool. Lazy client setup
 is locked and HTTP handlers/stream state belong to each request. Each worker owns
-one case recorder, while the coordinator owns aggregate batch writes. Gemini stays
-serial. Concurrency limits active cases/requests, not simultaneous stages within a
+one case recorder, while the coordinator owns aggregate batch writes. Concurrency limits active cases/requests, not simultaneous stages within a
 case. The SFT teacher configs select four; provider throughput has not been measured.
 Ctrl-C stops dispatch and drains active cases through their remaining stages.
 
@@ -103,11 +92,9 @@ Ctrl-C stops dispatch and drains active cases through their remaining stages.
 | `runners/batch.py` | Manifest selection, case scheduling and batch stop/continue policy |
 | `runners/case/` | One packet/SR: `run.py` (`execute`), `load_input.py`, `acceptance.py`, `downstream.py`, `failures.py` |
 | `runners/reconstruction.py` | Configured reconstruction from saved SRs |
-| `runners/evaluation.py` | Standalone judging and shared judge integration |
 | `runners/continuation.py` | Attach reconstruction/judging to original terminal run folders |
 | `resume.py` | Claim one batch, fingerprint its setup and recover unfinished cases |
 | `models/checkpoints.py` | Commit complete responses and replay them without another call |
-| `runners/comparison.py` | Launch configured method comparisons |
 | `runners/plan.py`, `plan_config.py` | Check explicit model groups, run their experiments, and stop owned servers before changing models |
 | `scheduling.py` | Shared bounded case scheduling and supported concurrent providers |
 | `results.py` | Case/batch result types, without runner dependencies |
@@ -142,7 +129,7 @@ exact characters. The check verifies the slice, not whether Budi owns the house.
 
 `translation/prompting.py` reads each call's instructions (one
 `<!-- call: Name -->` section of the workflow's `prompt.md`) and its story
-selections (`examples.json`). The seven folders (six RQ2 workflows and extra-a5) are listed in `PROMPT_FOLDERS`.
+selections (`examples.json`). The six folders are listed in `PROMPT_FOLDERS`.
 Direct final-SR generation checks section identity/order and final SR structure.
 Direct trees additionally checks tree shape and tree-to-SR retention. It requests
 no source excerpts, so `source_spans_checked:false` is explicit; source coverage
@@ -272,28 +259,18 @@ a lost `_unk_` is a 📝 diagnostic (`reconstruction_diagnostics` in `run.json`)
 assigns sentence IDs and saves reconstruction.json alongside readable prose; the
 model's sentence segmentation and semantic fidelity are not proven by this check.
 
-`evaluation/configuration.py` selects backend `llm` (default) or `jev`.
-`evaluation/units.py` reuses prepared source membership
-and aligns reconstruction by exact element IDs. `evaluation/procedure.py` makes one
-call per case containing all element passage/sentence inventories. One response
-contains ordered element results. `evaluation/llm/` owns generative prompts,
-configuration, backend and the response schema (`schema.py`); its response check is
-`checks/evaluation/llm_judgment.py`, and `llm_judgment_legacy.py` retains the older
-parser. `evaluation/jev/questions.py` builds native Choice questions from existing
-units; `checks/evaluation/jev_answers.py` checks question coverage and
-probability/choice shape. Pair alignment checks are in `checks/evaluation/pairs.py`.
-`jev/backend.py` records and normalizes the native answers. Jev records null reasons,
-probabilities and confidence; LLM retains written reasons. Shared `results.py`
-derives identical counts/rollups. Neither backend has duplicate findings lists.
-Aggregation lives in `evaluation/aggregation.py`, with separate case/element/unit
-counts. No numeric partial weight is assigned. These checks cannot establish the
-semantic truth of the explanations. See [the current execution contract](EVALUATION_EXECUTION.md).
+The thesis judges outside experiments, with
+[scripts/eval/02_judge.py](../scripts/eval/02_judge.py): `evaluation/units.py` builds
+one pair per element (the source passages the translator got and the reconstruction
+sentences, joined by exact element ID; pair checks in `checks/evaluation/pairs.py`),
+and `evaluation/jev/questions.py` builds one request per element with a
+pass/partial/fail question per unit. See [EVALUATION.md](EVALUATION.md).
 
-`models/adapters/openrouter/decisions.py` owns the non-streaming Decisions HTTP
-protocol. It reuses connection/environment/retry/storage utilities while the
-existing OpenRouter chat runtime remains dedicated to completions. No chat sampling
-or output-token controls are silently sent to Jev. Native request/response/usage
-records stay separate from normalized evaluation results.
+An experiment config can still name an `evaluation` section; it then judges inside the
+case runner through `evaluation/jev/backend.py` and OpenRouter Decisions
+(`models/adapters/openrouter/decisions.py`), with answers checked by
+`checks/evaluation/jev_answers.py` and rolled up by `evaluation/aggregation.py`. The
+thesis configs do not use it.
 
 ## Execute and retain the response
 
@@ -314,7 +291,7 @@ whitespace rule. Repetition is a configurable heuristic, not semantic validation
 The guard preserves partial evidence, closes the stream and stops the case without
 a technical retry. Recorded policy/failure details retain channel and trigger counts;
 cancellation confirmation and unavailable final usage are not invented. This covers
-OpenRouter and chat_endpoint streams, not the separate Gemini REST adapter.
+OpenRouter and chat_endpoint streams.
 
 ## Technical retries and output budgets
 
@@ -324,9 +301,8 @@ does not silently repeat a paid generation or remove content. Generation profile
 and endpoint capabilities continue to determine reasoning and output budgets.
 
 `serving/` is independent of experiment execution. Its `server.py` separates
-preflight, running-server checks and metric sampling. `checkpoints.py` inspects
-pinned manifests/cache state; `download_progress.py` formats progress; download
-commands own network fetching and lifecycle records.
+preflight, running-server checks and metric sampling; `download.py` fetches the pinned
+weights. See [serving/README.md](../spo_legal/serving/README.md).
 
 ## Live experiment progress and ETA
 
