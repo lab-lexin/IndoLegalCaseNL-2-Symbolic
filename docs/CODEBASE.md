@@ -1,630 +1,347 @@
 # Follow one run through the code
 
-The runtime is a small standard-library Python package. Its path is prepared packet →
-translator → structural validation → eligible reference repair → accepted semantic core →
-source-free verbalizer → saved reconstruction → researcher review.
+The boundary is **prepared packet -> translation -> SR checks -> reconstruction ->
+judging**. Translation represents explicit source meaning; none of these components
+performs legal inference. The six workflows (a0, a1, a2, a3, b1, c1) are listed in the
+[README](../README.md#the-experiment).
 
-The separate `evaluation/` package owns reconstruction judgment and aggregation.
-`evaluation/prompts.py` exposes `compile_reconstruction_judge(source_text=...,
-candidate_text=...)`, loading a versioned Markdown template into the existing
-`CompiledPrompt`. `schema.py` validates the report and exact evidence; `procedure.py`
-uses shared recorded calls; `aggregation.py` counts verdicts and retains coverage,
-JSON/CSV reports and reaggregation. `execution/evaluation.py` supports standalone
-saved pairs and shared integration helpers; `evaluation_configuration.py` resolves
-a separate judge runtime. The regular case/batch execution calls that same evaluator
-when configured after reconstruction. Its direct-SR template remains a draft.
-See [EVALUATION_EXECUTION.md](EVALUATION_EXECUTION.md) for inputs and artifacts.
-This increment has source inspection only, without tests,
-compilation, prompt execution, fixtures, or model calls.
-
-The 28 October execution extraction gives that flow explicit owners:
-
-```text
-CLI / scripts/run_batch.py
-  → execution.batch.execute_batch()      checked packet list and batch policy
-  → execution.case.execute()             one packet or supplied SR
-  → translation method                  direct or staged procedure
-      → execution.calls.RecordedCalls   model preparation/completion
-      → execution.recording.RunRecorder artifacts, metadata and structural reports
-  → correction.procedure                optional eligible final-SR repair
-  → reconstruction.procedure            optional source-free reconstruction
-```
-
-Configured experiments enter through `scripts/run_experiment.py` or
-`python -m spo_legal.execution.experiment`. `execution/configuration.py` resolves
-project-relative settings and constructs the existing adapter without reading
-credentials or making requests. `execution/experiment.py` passes that resolved runtime
-and its settings to `execute_batch()`. Configured runs additionally save `experiment.json`
-and `packets.json`, with cases under `cases/<packet_id>/<run_id>/`. Server lifecycle
-remains independently owned by `serving/`. Initial implementation had source inspection
-only; the later [two-case Gemini check](../runs/development/g2/review.md) completed the
-config-driven direct path. Endpoint and other procedures were not exercised there.
-
-Start with `execution/case.py` to follow one run, then `calls.py` for the model boundary
-and `recording.py`/`layout.py` for saved evidence. `execute_batch()` is a Python API;
-`execution.batch.main()` only parses flags and prints progress. The batch API accepts
-an explicit project root and an optional progress callback, and returns `BatchResult`.
-It preserves JSON/CSV manifest handling, selection provenance and unstarted packet IDs.
-
-The extraction retains layout v3, CLI flags and prompt versions. The follow-up root
-cleanup removes `pipeline.py`, `batch.py`, `artifacts.py` and `usage.py` after updating
-active callers. Import execution capabilities from `execution/` directly.
-Experiment configuration and the single-condition case hierarchy are now implemented.
-Per-stage provider routing, comparison conditions and the revised direct-call output
-layout remain future work. SR parsing and structural validation live in
-`representation/schema.py`. No tests, compilation,
-fixture runs or model calls were performed for this extraction; review was source-only.
-
-Afterward, the explicitly authorized [Bale Bandung direct/staged verification](../runs/development/20261028-r1/review.md)
-completed both Gemini translation-only executions through these modules. Direct used
-one call; staged passed all three internal stages. Both final SRs passed structural
-checks, using four calls/attempts and 33,152 reported tokens without repairs or
-reconstruction. Source review found remaining location and graph-decomposition errors.
-This later execution evidence is distinct from the extraction's source-only review;
-batch, correction, reconstruction and frozen sectionizer loading remain unexercised.
-
-## Technical retries and output budgets
-
-Storage now uses `storage.py`: normalized extended Windows paths, short temporary
-names and four local replace attempts (50/150/300 ms waits). New layout v6 uses
-`cases/c0001/<8-character-id>/`; full packet IDs and timestamps stay in metadata.
-Stage paths and all retained historical outputs are unchanged. Packet mappings are
-saved in summary.json and packets.json; standalone evaluation also uses compact cases.
-
-Batch/case startup performs a read/write/replace storage preflight before model calls,
-recording free space as a snapshot. Progress snapshots are noncritical; failed writes
-become recording_warnings. Essential response/core storage remains critical. Model
-submission intent is persisted before runtime execution, with unknown attempt/token
-counts until a response or failure supplies them. It is conservative evidence of a
-potentially billed request, not proof of submission. Unexpected failures therefore
-cannot silently yield complete usage for only the earlier stages.
-Initialization errors attempt a terminal summary; a permanently unwritable disk can
-also prevent failure logging. No model-call retry is triggered by a local storage error.
-This storage increment received source inspection only, without tests or live runs.
-
-The shared chat/SSE transport now wraps each request in a bounded retry loop.
-`models/retry.py` defines the policy; connection loaders validate optional
-`"retry": {"max_attempts": 3}`. OpenRouter defaults to three total attempts;
-chat_endpoint defaults to one. Set max_attempts to 1 to disable retries.
-Gemini retains its separate pre-existing policy. Translation schemas/prompts are unchanged.
-
-Retryable failures are HTTP 408/429/500/502/503/504, corresponding explicit streamed
-provider errors, temporary network failures and streams ending without a completion.
-Waits are 5 then 15 seconds. Retry-After can extend a wait up to 60 seconds; a larger
-server-requested wait stops automatic retry rather than retrying too early.
-Each attempt has its own configured request timeout. Credentials/configuration errors,
-local artifact errors, completed malformed JSON, invalid SR and output-limit exhaustion
-do not trigger this loop. No model/provider/key fallback or semantic correction is added.
-
-The same serialized request is resent for the failed stage. Completed earlier stages
-are retained. Evidence is organized as:
-
-```text
-<stage>/transport/
-  progress.json               # current attempt or final aggregate
-  attempts/
-    01/
-      progress.json
-      response.sse
-      response.partial.txt
-      reasoning.partial.txt
-    02/                       # only if retried
-      ...
-```
-
-Root metadata aggregates reported token counters over attempts; native_usage is the
-last attempt's provider report. reported_cost sums known costs; cost_complete and
-usage_complete identify missing reports. Per-attempt records preserve the original
-reports and response IDs. Do not sum root aggregates together with their child attempts.
-Partial generations are never concatenated or passed downstream. Failed attempts can
-still be charged. Explicit provider-failure events are distinguished from a silent
-disconnect; this does not certify remote cancellation or complete billing.
-After retries are exhausted, the existing batch stop policy still applies. An uncertain
-last request can stop the batch even with stop_on_failure false.
-
-finish_reason length is reported as output_limit_reached, including when the stream
-ends without a final DONE marker. output_budget records the requested maximum,
-reasoning settings and exhaustion flag. The available content/reasoning and usage are
-retained; even parseable truncated content is not accepted as a complete response.
-No automatic token increase, reasoning change or JSON continuation is performed.
-
-On most OpenRouter providers, max_tokens includes reasoning and visible answer tokens.
-Reserve room for both; lowering supported reasoning effort or setting a supported
-reasoning budget can leave more room for JSON. Larger allowances must still fit the
-model's output/context limits. If the task remains too large, split semantic work at
-the pipeline level with shared context/identities; this is deferred translation design.
-See [OpenRouter reasoning documentation](https://openrouter.ai/docs/guides/best-practices/reasoning-tokens)
-and [error handling](https://openrouter.ai/docs/api_reference/errors-and-debugging).
-The current adapter supports reasoning_effort, not a separate reasoning.max_tokens knob.
-
-This implementation received source inspection only: no automated tests, compilation,
-fixture execution or live model calls were performed for the retry changes.
+Fine-tuning is a separate package, `training/` (prepare, profile, train, export), with
+its own optional dependencies; see [scripts/rq3/README.md](../scripts/rq3/README.md).
+It reuses packet projection, prompt building and final SR checks from `spo_legal`.
 
 ## Responsibilities
 
-Staged v0.18 makes four interpretation calls and one label-completion call, then
-compiles tree relationships and collects final SR v0.2 in code. Stage names and output
-directories remain compatible; translation_encoding is now labels plus compilation.
-prompts.py places each element's original resolved passages next to its divided units
-and, for labels, accepted trees. The whole element remains the context scope.
-
-compilation.py traverses accepted edges and explicit AND/OR. Statement/group IDs are
-assigned deterministically without colliding with semantic/unit IDs. Identical triples
-are reused within a unit. Complex OR branches get full AND bundles; content refs reuse
-the referenced root's records. No connector or predicate is inferred from text.
-The model supplies exactly the pending ID-to-label dictionary; changed keys are rejected.
-The existing preservation check guards the compiler's output before final graph checks.
-The implementation initially had source inspection only. The later authorized
-[v0.18 pilot](../runs/development/v18t2di_none/review.md) completed both cases through
-label completion, compiler persistence and first-pass graph checks, with no correction.
-No separate test suite or independent semantic evaluation was run. The accepted live
-trees contain AND/OR but no content refs; source-meaning defects remain.
-
-The preceding v0.17.1 made five separate model calls, including model-written SPOs:
-
-contracts.py supplies portable provider shape/scalar-ID constraints. Local checks also
-reject invalid dictionary IDs, blank text, duplicate group members and null standalone
-links. DeepInfra rejects propertyNames, so the provider schema does not require that
-keyword, schema negation or uniqueness support. trees.py/decomposition.py check primitive
-edge/record/member shapes before preservation. preservation.py accepts either a property
-AND group of connecting statements or full bundles, checking all nested edges separately.
-OR/content bundles stay explicit. Source membership/reference scope and retained-edge
-coverage remain contextual checks; source meaning remains a semantic-review task.
-The shorter prompts retain seven demonstrations. The authorized two-case compatibility
-rerun is retained under runs/development/v17t2di_none_r2; no separate test suite was run.
-
-`translation/staged/preservation.py` verifies that encoding retains the unpacked
-edges and AND/OR group leaf coverage. It does not assess source meaning or synthesize
-omitted links. `trees.py` now accepts root content conjunctions and checks same-section,
-non-heading, acyclic content refs. Participant conjunctions remain property targets.
-These forms preserve direct SPOs without turning a participant into an event.
-Eight connected chains demonstrate the current contract, with label-only final responses.
-
-| File | Responsibility |
+| Area | Responsibility |
 | --- | --- |
-| `translation/staged/compilation.py` | Compile tree edges, AND/OR and content refs into deterministic SPO/group records and retain their tree paths. No source interpretation. |
-| `translation/staged/handoffs.py` | Derive each next input; preserve division descriptions; complete/check final graph at encoding; retain invalid candidates and all graph errors. |
-| `translation/staged/trees.py` | Inspect property-tree shape/root membership with precise paths; record pending names for encoding; declare explicitly wrapped literal values without guessing or merging identities. |
-| `translation/staged/references.py` | Check complete minimal rewrites and derive an inspection diff; no model coordinates or deterministic semantic repair. |
-| `translation/staged/decomposition.py` | Check recursive units, exact continuous spans, child containment, sibling order, record ownership, section membership and unknown-marker coverage. |
-| `translation/staged/graph.py` | Deterministically collect already-written SPOs/groups and derive mappings; no abstract-alias rewrite, generation or semantic extraction. |
-| `translation/staged/system.py` | Coordinate inventory, references, division, unpacking and label completion as separate calls, then deterministic compilation/assembly. |
-| `translation/staged/contracts.py`, `prompts.py`, `prompt_templates/` | Define five schemas/templates and eight fictional chains; keep each element's source and units adjacent. The last response contains only requested labels. |
+| `inputs/` | Read manifests/packets (`packets.py`) and select the fixed-section translation input (`prepared.py`) |
+| `checks/` | **Every check**, grouped by the boundary it guards; see [CHECKS.md](CHECKS.md) |
+| `translation/registry.py` | Map each `translation.system` config value to its workflow |
+| `translation/workflows/` | One file per workflow (`a0_direct_sr.py` … `c1_progressive_unpacking.py`) |
+| `translation/steps/` | One file per model call: prompt section, schema, input view and consumer |
+| `translation/runner.py` | Run one step: save input, call, check, record the handoff report |
+| `translation/compile/` | Compile checked trees and labels into SPOs, groups, literals and sections |
+| `translation/stages.py`, `schemas.py`, `rendering.py`, `prompting.py` | Saved stage IDs and prompt versions, response schemas, input views, prompt building |
+| `execution/configuration.py` | Resolve translation experiment settings and runtimes |
+| `execution/experiment.py` | Dispatch the configured operation |
+| `execution/runners/` | Execute workflows; see the runner table below |
+| `execution/progress/` | Observe saved state, render progress and estimate remaining time |
+| `execution/reports/` | Build case rows, outcome counts and normalized usage totals |
+| `models/` | Prepare/submit recorded requests through provider adapters |
+| `artifacts/` | Record files and metadata at deterministic paths |
+| `representation/schema.py` | Parse SR JSON; versions, section access and provider schemas |
+| `reconstruction/`, `evaluation/` | Own their procedures, schemas and prompts; their checks are in `checks/` |
+| `serving/` | Download models and supervise servers independently of experiments |
 
-Start at `system.py`, then read the five handlers in `handoffs.py` and their schemas/templates.
-Use division's `descriptions.json`, unpacking's `output.json`/`inspection.json`,
-and encoding's `output.json` (model labels), `compiled.json` (code SPOs/groups with
-record_sources tree paths) and `declarations.json` (literal allocations) to inspect the handoffs.
-The next stage's `input.json` retains the resolved text; duplicate resolved/tree files
-are no longer generated. No tests, compilation, fixtures or model calls accompanied v0.15.
-`02_translation/06_assembly` contains code-produced mappings/validation, not a sixth
-model response. See the [current contracts](TRANSLATION_PIPELINE_REALIZATION.md#current-five-step-pipeline).
-Later sections describing two/three-call versions are retained historical notes.
+Shared low-level files stay at the package root: `storage.py` handles safe
+filesystem writes and Windows paths; `config_values.py` checks primitive config
+values. `errors.py` and `diagnostics.py` hold error categories and user hints.
+Data preparation imports `inputs/prepared.py`, `inputs/packets.py`,
+`checks/inputs/packet.py` and `checks/policy.py`.
 
-Staged v0.7 extends the intermediate contract in `translation/staged/contracts.py`:
-`decomposition.py` locates one or more exact source fragments per unit, checks continuous
-cross-line spans and sibling order, and records connection cue candidates/coverage.
-`graph.py` checks unit/connection mappings and represented unknown markers before
-assembling the unchanged v0.2 core. `reconstruction/procedure.py` records a literal
-`_unk_` preservation check alongside the source-free verbalizer response. These are
-structural safeguards; boundary selection and semantic attachment still need review.
+### One workflow, read top-down
 
-The OpenRouter adapter is `models/adapters/openrouter/`. Its settings module validates
-credential-free routing; runtime maps neutral requests to messages, reasoning.effort,
-strict response schemas and explicit provider preferences. The model ID stays in the
-experiment, while the key is loaded lazily from its env-variable reference. Initial
-support uses one model across enabled stages, with case concurrency 1.
+Every workflow file declares its config name, prompt folder and ordered steps:
 
-`models/chat_transport.py` is shared by chat_endpoint and OpenRouter. It preserves
-raw SSE, partial content/reasoning, progress, provider diagnostics and usage. Each
-adapter retains its network/identity policy: local endpoints bypass environment
-proxies and require exact model IDs; OpenRouter honors environment proxies and accepts
-only explicitly configured aliases for the same model snapshot. Gateway responses
-record the returned model, serving provider when reported, response ID and native
-usage/cost. Technical retries follow the connection policy above; no model fallback
-or output-mode downgrade is introduced.
-The old chat_endpoint/client.py implementation was moved into this shared module.
+```python
+class FiveCallWorkflow(StagedWorkflow):           # translation/workflows/a3_five_calls.py
+    name = "staged"
+    prompt_folder = "a3"
+    steps = (ENTITIES_STEP, REFERENCES_STEP, DIVISION_STEP, UNPACKING_STEP, LABELS_STEP)
+```
 
-The serving/endpoint increment connects `models/adapters/chat_endpoint/` to
-`execution/calls.py` through `ModelRuntime`. Calls preserve streaming evidence under
-their ordinary stage directory and return final content to the same translation,
-validation, correction and reconstruction procedures. `serving/` owns installation,
-downloads, launch, monitoring and owned-process shutdown. Separate component configs
-live in `configs/serving/`, `configs/connections/` and `configs/generation/`.
-The global experiment resolver is described above; per-stage routing remains pending. See the
-[serving guide](../spo_legal/serving/README.md). This increment has static verification
-only; the retained Spark pilot used the earlier diagnostic route.
+`StagedWorkflow.translate` (in `workflows/base.py`) runs each step through
+`StepRunner`, marks later stages `blocked` after a stopping check, then
+assembles the SR. b1 only overrides `calls` (one call per section) and c1 adds
+a skip condition to its expansion call. Each `*_STEP` in `translation/steps/`
+names the `checks/steps/` module its consumer calls first.
 
-`scripts/start_model.py` is the thin foreground serving entry point. Its JSON profile
-configures sequence capacity and memory/context budgets. The supervisor publishes a
-fresh connection file after readiness; the shared experiment selects that connection.
-Lazy adapter initialization is locked, while HTTP handlers and streamed state are
-separate per call. Serving metrics expose running/waiting requests and cache pressure.
-Case concurrency, stage order and batch records remain execution responsibilities;
-multiple simultaneous owned engines are still blocked by the serving workspace lock.
-The two-sequence Qwen 4B profile has source inspection only, with no runtime comparison.
+Workflow attributes replace former config-name special cases:
+`default_max_output_tokens` and `stops_batch_on_failure` (True only for a3).
 
-The 29 October model extension adds native BF16 Gemma E4B and SEA-LION E2B profiles
-alongside Qwen 4B/9B. Serving validates the configured family-specific reasoning parser
-and cached templates, plus Gemma's supplied generation config. Both families use the
-existing chat adapter's thinking switch; exported connection identity includes the parser. Gemma generation
-profiles and matching direct experiment examples require no translation-specific model
-branches. The extension has static verification only; DGX startup remains unverified.
+a0's former LLM reference correction is retired; its job is now the code repair
+`undeclared_reference`. Configs may still say `"correction": false`; any other
+correction setting is refused (`reference_correction_retired`).
 
-Endpoint experiments now use `execution/scheduling.py` for concurrency above 1.
-The bounded pool runs independent cases; `batch.py` alone updates active/unstarted
-membership, result rows, aggregate usage and elapsed time. SIGINT/failure stops new
-dispatch and drains active workflows. The sequential path and each case's stage
-dependencies are retained. Gemini concurrency above 1 is rejected. Static review only.
+## Follow the validation boundaries
 
-The `staged` system is implemented. The earlier v0.3 run completed Bale Bandung
-structurally, rejected Bondowoso at references and truncated Sleman's decomposition;
-see [its source review](../runs/development/20261027-a3/review.md). No fixes or tests ran
-during that batch. Current `translation/staged/system.py` coordinates two
-recorded calls. `references.py` checks the model's complete minimally rewritten
-passages and derives source/output diffs for inspection. `decomposition.py`
-checks the returned nested units and saves the actual inspection tree, and `graph.py`
-collects the v0.2 core while preserving established objects and source section order.
-`contracts.py` owns the intermediate schemas/check helpers. `prompts.py` loads two
-templates and four connected fictional demonstrations. Current staged prompts
-are v0.12: decomposition receives resolved text/entities and prepared scope, then
-code consumes that nested SPO output directly. Original text stays outside downstream model input for
-external inspection. Reference contract v8 returns entity referents and full rewritten
-passages, without model-generated locations. `references.py` checks IDs/order, line
-breaks and unknown-marker counts. Its token/whitespace alignment derives only an audit,
-never edit placement, semantic validation or automatic repair. rewrite_audit.json
-records every detected source/output change and explicitly leaves meaning unassessed.
-`execution/calls.py` merges configured per-stage generation controls over the global
-profile; requests retain the exact resulting settings. Morph's low reference-stage
-reasoning therefore does not lower decomposition's global high setting.
-The later annotation attempt received one response per selected case and rejected all
-three at reference validation. See `runs/development/20261027-annot2/review.md` for its
-path recovery, exact source changes and semantic-span findings. Downstream calls remain
-unexercised in that older attempt; no code/prompt fix or automated tests were performed during it.
-Recorded mappings are traceability, not semantic proof.
+| Boundary | Start here | What is checked |
+| --- | --- | --- |
+| Batch input | [`checks/inputs/packet.py`](../spo_legal/checks/inputs/packet.py) | `check_manifest` checks packet identity and source metadata. `check_packet` verifies the source hash and exact text at the recorded slice coordinates. See the batch's `packet_validation.json`. |
+| Translator input | [`inputs/prepared.py`](../spo_legal/inputs/prepared.py) | `select_prepared_input` checks passage IDs and text (`checks/inputs/packet.py`), then article/element membership, order and overlap (`checks/inputs/prepared.py`). This provides the fixed section layout used during generation. |
+| Intermediate calls | [`checks/steps/`](../spo_legal/checks/steps/__init__.py) | One module per call, named like its `translation/steps/` file. `translation/runner.py` parses each response, runs the consumer inside a `validation_scope` and records `validation.json`. |
+| Final SR | [`checks/final_sr/verdict.py`](../spo_legal/checks/final_sr/verdict.py) | The one final verdict, computed at acceptance for every workflow and mode: the graph contract (`structure.py`) plus the fixed sections (`sections.py`). Steps do not repeat it. `preservation.py` and `unknown_markers.py` are compile-time audits. An SR with any error is kept as `05_final/candidate.json`; only a0's reference correction can turn a failed verdict into acceptance. |
 
-`translation/staged/scopes.py` projects the packet's `analyses` alongside passage/context
-text and derives ordered section containers. Reference rendering preserves that index;
-decomposition checks exact container IDs, headings and unit-to-section membership.
-Graph consumes the retained index and checked decomposition. The final core still uses
-v0.2 sections, with article context in container headings and a case-wide dictionary.
-Staged requires explicitly prepared membership; older manual inputs have six structured
-copies at `data/development/staged/`. No archived input or historical output is rewritten.
-V0.4 and those copies have source inspection only, with no tests or model calls.
+The batch verifies source files before running cases. Single-case translation
+checks the prepared packet shape and membership before sending text.
+Intermediate input comes from that prepared packet or from a checked response.
+For example, Label receives the pending IDs collected by Unpack. The runner
+saves the input at each call. It uses the preceding handoff's validation and
+does not rerun the packet provenance checks between model calls.
 
-`models/contracts.py` carries `max_output_tokens` on `ModelRequest`. CLI and batch options
-reach `execution.case.execute`, which selects a 24,576 staged default or the existing 8,192
-default for other modes. Gemini serializes the chosen value as `maxOutputTokens`.
-Run provider settings, batch settings and saved requests retain the actual ceiling.
+OpenRouter and chat_endpoint use the same bounded worker pool. Lazy client setup
+is locked and HTTP handlers/stream state belong to each request. Each worker owns
+one case recorder, while the coordinator owns aggregate batch writes. Concurrency limits active cases/requests, not simultaneous stages within a
+case. The SFT teacher configs select four; provider throughput has not been measured.
+Ctrl-C stops dispatch and drains active cases through their remaining stages.
 
-`TranslationServices.save_artifact` lets a system save parsed outputs and stage reports
-through the runner's deterministic artifact mapping. `execution/case.py` records internal
-failures and unrun dependent stages. `execution/batch.py` owns stop/continue between cases;
-`--no-stop-on-failure` never bypasses a failed intermediate inside a case. Staged defaults
-to correction off and batch stopping on; direct retains its previous defaults. Optional
-`--correction` uses existing final-SR reference repair only. Intermediate repair is not
-implemented. The current final-SR fixture cannot simulate staged calls and is rejected
-for staged execution before run creation.
+## Which execution file to read
 
-The [serving component](../spo_legal/serving/README.md) owns private vLLM deployment,
-process/resource monitoring and acquisition. `models/adapters/chat_endpoint/` connects
-an explicit endpoint to this pipeline without local PID dependencies. The old Kaggle
-and standalone workflows are archived under `deprecated/small_lm/`; they are outside
-the installed package. The direct-only diagnostic exporter and compatibility commands
-were retired. Runtime files use `work/serving/`, with a link to the original cache and
-environment on the existing DGX. The 26 October Qwen pilot exercised the earlier route;
-the new adapter and refactored serving increment have static inspection only.
-
-| Module | Responsibility |
+| File in `execution/` | Read it for |
 | --- | --- |
-| [__main__.py](../spo_legal/__main__.py) | Parse CLI options and return a success/failure code |
-| [packets.py](../spo_legal/packets.py) | Verify source hashes/slices/manifests and project permitted translation input |
-| [prompts/common.py](../spo_legal/prompts/common.py) | Shared prompt records, resource loading, hashing, and readable JSON |
-| [translation/contracts.py](../spo_legal/translation/contracts.py) | Define recorded generation services and the unchecked translation result |
-| [translation/registry.py](../spo_legal/translation/registry.py) | Select `direct` or `staged` explicitly |
-| [translation/staged/scopes.py](../spo_legal/translation/staged/scopes.py) | Project prepared article/element membership and derive fixed section containers |
-| [translation/direct/system.py](../spo_legal/translation/direct/system.py) | Perform the existing input projection and one initial generation |
-| [translation/direct/prompts.py](../spo_legal/translation/direct/prompts.py) | Own the direct v0.10 compiler, demonstrations, and their resource loading |
-| [representation/schema.py](../spo_legal/representation/schema.py) | Parse JSON, check the core and dependencies, and provide a generation schema |
-| [correction/edits.py](../spo_legal/correction/edits.py) | Define permitted repairs, check edit authority, and assemble an SR copy |
-| [correction/prompts.py](../spo_legal/correction/prompts.py) | Compile the v0.7 repair request and load its own template |
-| [correction/procedure.py](../spo_legal/correction/procedure.py) | Own eligibility, correction attempts, edit application and preservation checks |
-| [reconstruction/prompts.py](../spo_legal/reconstruction/prompts.py) | Compile the source-free v0.7 request and provide fixture rendering |
-| [reconstruction/procedure.py](../spo_legal/reconstruction/procedure.py) | Reconstruct an SR using recorded calls and retain the resulting prose |
-| [models/contracts.py](../spo_legal/models/contracts.py) | Define neutral requests, prepared requests, completions, failures and the runtime interface |
-| [models/runtime.py](../spo_legal/models/runtime.py) | Construct the installed model adapter without loading credentials or calling it |
-| [models/adapters/openrouter/runtime.py](../spo_legal/models/adapters/openrouter/runtime.py) | Serialize the selected hosted model, reasoning, schema and upstream preferences |
-| [models/adapters/openrouter/settings.py](../spo_legal/models/adapters/openrouter/settings.py) | Validate credential-free routing profiles and generation controls |
-| [models/adapters/openrouter/client.py](../spo_legal/models/adapters/openrouter/client.py) | Own gateway network policy and explicit same-snapshot model aliases |
-| [models/chat_transport.py](../spo_legal/models/chat_transport.py) | Shared streamed HTTP, partial artifacts, safe diagnostics and usage conversion |
-| [models/adapters/gemini/runtime.py](../spo_legal/models/adapters/gemini/runtime.py) | Bind stage requests to the Gemini client and lazy settings |
-| [models/adapters/gemini/settings.py](../spo_legal/models/adapters/gemini/settings.py) | Own Gemini credential loading and stage model selection |
-| [models/adapters/gemini/client.py](../spo_legal/models/adapters/gemini/client.py) | Own Gemini request formatting, bounded HTTP calls, response parsing and counter conversion |
-| [models/transport.py](../spo_legal/models/transport.py) | Classify urllib/DNS/TLS failures without exposing exception text |
-| [errors.py](../spo_legal/errors.py) / [diagnostics.py](../spo_legal/diagnostics.py) | Shared safe categories and provider-neutral failure guidance |
-| [execution/case.py](../spo_legal/execution/case.py) | Coordinate requested operations and final acceptance for one input |
-| [execution/batch.py](../spo_legal/execution/batch.py) | Reusable manifest execution, aggregate records and a CLI wrapper |
-| [execution/calls.py](../spo_legal/execution/calls.py) | Prepare model requests and retain successful or failed completion evidence |
-| [execution/recording.py](../spo_legal/execution/recording.py) | Write artifacts, run metadata and structural reports |
-| [execution/layout.py](../spo_legal/execution/layout.py) | Map stages to fixed output paths deterministically |
-| [execution/usage.py](../spo_legal/execution/usage.py) | Aggregate normalized counters and identify incomplete usage reporting |
-| [run_batch.py](../scripts/run_batch.py) | Thin checkout entry point for the shared batch runner |
+| `experiment.py` | Entry through `scripts/run_experiment.py` |
+| `runners/batch.py` | Manifest selection, case scheduling and batch stop/continue policy |
+| `runners/case/` | One packet/SR: `run.py` (`execute`), `load_input.py`, `acceptance.py`, `downstream.py`, `failures.py` |
+| `runners/reconstruction.py` | Configured reconstruction from saved SRs |
+| `runners/continuation.py` | Attach reconstruction/judging to original terminal run folders |
+| `resume.py` | Claim one batch, fingerprint its setup and recover unfinished cases |
+| `models/checkpoints.py` | Commit complete responses and replay them without another call |
+| `runners/plan.py`, `plan_config.py` | Check explicit model groups, run their experiments, and stop owned servers before changing models |
+| `scheduling.py` | Shared bounded case scheduling and supported concurrent providers |
+| `results.py` | Case/batch result types, without runner dependencies |
+| `progress/display.py` | CLI rendering and watch lifecycle |
+| `progress/snapshot.py` | Read current batch/case/stage state |
+| `progress/estimates.py` | ETA from comparable saved evidence |
+| `reports/cases.py`, `reports/usage.py` | Summary fields and token/call aggregates |
+
+The single-case runner is a package. `run.py` holds `execute`: setup and metadata,
+then `load_case_input` → `accept_representation` → `run_downstream`. A stop is
+classified by `failures.py` (diagnostic, resumable or terminal, no-SR report).
+Recorded calls belong to `models/calls.py`; recording belongs to
+`artifacts/recorder.py`, not to individual workflow runners.
+
+SFT dataset creation uses scripts/prepare_sft_dataset_creation.py to materialize
+standard experiment configs and selection CSVs from a pinned plan. It does not
+implement another runner or submit calls. Each config reuses experiment.py and the
+existing batch/case path; output_root places its artifacts under data/sft/.
+Steps and settings: [scripts/sft/README.md](../scripts/sft/README.md) and `configs/sft/`.
 
 ## Prepare and verify input
 
-The active preparation route is audit -> Luna selection/building -> packet export.
-See [DATA_PREPARATION.md](DATA_PREPARATION.md) for the input/output boundary and
-commands. Root-level `data_preparation/` owns reusable audit, XML reading, collection
-planning and export code; `configs/data_preparation/` owns settings and source exclusions.
-Root `scripts/` exposes thin launchers.
+`checks/inputs/packet.py` checks the packet's source contract. The prepared-input
+projection in `inputs/prepared.py` then fixes article/element membership, headings
+and passage order. Ad 1 is included when prepared; context outside those
+reasoning sections is not sent to translation.
 
-The [Luna sectionizer](../data_preparation/codex_luna_sectionizer/README.md) retains its
-prompts, schema, helpers and named batch evidence together under `data_preparation/`. It selects
-examined article/charge and complete element reasoning, including Ad 1, with exact
-columns for same-line boundaries. Setup becomes context; the final overall conclusion
-is excluded. Packet `analyses` references existing `passages`/`context` text.
+For example, a source slice claiming offsets for `rumah Budi` must equal those
+exact characters. The check verifies the slice, not whether Budi owns the house.
 
-New builder 0.9.3 freezes `data_preparation/xml_source.py`, `paths.py` and the relocated
-`representation/schema.py` package dependency. Runtime 1.3 selects the schema path from
-the authenticated archive: new batches use `spo_legal.representation.schema`; older
-batches load their original `spo_legal.schema`. It also reads older archive paths
-containing the original finder module, without requiring live deprecated code.
-Historical source paths resolve centrally; completed case contents
-and code archives were not rewritten. `batch.py` and `progress.py` remain separate.
-Only `not_run` rows resume. Successful builds remain pending content review.
+## Prompts and demonstrations
 
-`data_preparation/export.py` checks report/packet/source agreement and applies an
-explicit review, exclusion and optional exact article-label policy. It copies whole
-packets into `data/nl_packets/<dataset_id>/`, with a translation manifest, selection CSV
-and export summary. The default requires accepted supplied review decisions. Export v1.1
-adds an audit-backed category index and pins reference counts. `catalog.py` joins audited
-source identities; `sampling.py` implements deterministic quotas and seeded draws;
-`splits.py` selects mixtures, stratifies whole judgments and writes nested training CSVs.
-`scripts/make_dataset_splits.ps1` launches it. Configuration defaults to theft-only,
-seed 42 and 80/10/10, with an empty optional training-size list. Article-specific packet
-derivatives remain later work. No export/split/model run or automated tests were performed.
+`translation/prompting.py` reads each call's instructions (one
+`<!-- call: Name -->` section of the workflow's `prompt.md`) and its story
+selections (`examples.json`). The six folders are listed in `PROMPT_FOLDERS`.
+Direct final-SR generation checks section identity/order and final SR structure.
+Direct trees additionally checks tree shape and tree-to-SR retention. It requests
+no source excerpts, so `source_spans_checked:false` is explicit; source coverage
+is not claimed.
 
-`check_packet()` still verifies XML bytes and exact line/column slices; `check_manifest()`
-also checks identities and selection metadata. The verifier resolves missing historical
-`data/sources/` references under `deprecated/` and old Luna paths under `data_preparation/`.
-Manual manifests now point to archived
-packets; archived packet contents and source hashes are unchanged. Active runtime
-prompt examples remain with translation code, separate from those development drafts.
-The translation batch runner and `check-packets` require an explicit manifest/input.
-`read_manifest()` accepts existing JSON or a single-split CSV and checks recorded packet
-hashes. It rejects the mixed `membership.csv` table. Batch metadata records selection
-path/hash and role; model prompts still receive only the existing packet projection.
+The shared `prompts/examples.py` loads and displays grouped demonstrations and
+records the effective selection and example hashes; `checks/examples.py` checks
+their shape, unique IDs and, for direct workflows, the endpoint's SR/tree
+contract. Principle/guidance text is part of the example hash. Groups guide
+demonstrations; they introduce no new SR fields or claimed semantic validation.
+See the prompt guide's example map.
 
-## Compile the translator request
+## Staged inputs, outputs and checks
 
-The CLI has three model operations: `translate` saves SR only, `run` translates and
-reconstructs, and `verbalize` reconstructs a supplied SR. `execute(translation_only=True)`
-uses the ordinary translation/validation/repair path and stops after saving accepted
-final SR/validation files. It cannot be combined with `verbalize_only=True`.
+| Call | Input -> output | Checks (all under `checks/`) |
+| --- | --- | --- |
+| Entities | Fixed element passages -> entity ID/label dictionary | Dictionary shape, readable unique IDs and nonblank labels in `steps/entities.py` |
+| References | Passages + entity dictionary -> rewritten passages | Matching passage IDs and order, preserved line breaks and literal `_unk_` counts in `steps/references.py`, which also builds the diff saved as `rewrite_audit.json` |
+| Division | Resolved element text -> ordered description units with source fragments | Section membership in `steps/division.py`; exact quotes, occurrence, ordering, actual interval overlap and lexical coverage in `steps/source_alignment.py` |
+| Unpacking | Resolved text + descriptions + referents -> property trees | Root ownership, edge shapes, groups, content references, cycles and pending IDs in `steps/trees.py` |
+| Labels | Existing referents + trees + pending IDs -> missing labels | New labels must match the pending IDs and avoid redeclaring existing objects in `steps/labels.py`. This hands the trees and labels to the compiler. |
 
-`--translation-system direct` is the default. The registry rejects unknown systems
-before a run directory is created. `DirectTranslationSystem.translate()` calls
-`translator_input()`, records its result through `TranslationServices.save_input`,
-compiles the existing prompt, and requests one generation through
-`TranslationServices.generate`. It returns the raw candidate, original selected source
-and expected schema version. The case runner requests final validation and invokes
-the correction procedure only when enabled and eligible. Methods declare their internal
-stage names through `TranslationSystem.stages`; direct declares none and staged declares
-its two calls. Deterministic assembly is recorded separately and consumes no model
-usage. `TranslationStageError` identifies a failed handoff for shared execution.
-Standalone `verbalize` does not select or invoke a translation system.
+### How call combinations affect the checks
 
-`translator_input()` selects only passage/context IDs and text. `compile_translator()`
-loads the direct system's Markdown template and, in few-shot mode, two fixed synthetic
-pairs from `translation/direct/prompt_templates/`. The refactor initially moved these
-resources without byte changes; the subsequent v0.9 revision updates both. The compiler
-is `translation/direct/prompts.py`; the shared input projection
-is `packets.translator_input()`. Correction and reconstruction own their separate
-compilers and templates. No root compatibility modules duplicate their implementations.
-`prompts/common.py` supplies `CompiledPrompt`, which stores separate instructions and
-user data with versions and hashes.
-`readable()` is a combined inspection view rather than the API request body.
-Its `schema_version` identifies the SR format; correction additionally supplies its own
-`response_schema` and `response_contract`. The active translator
-uses v0.2 with matching section-based instructions and examples. The prompt version is
-0.10; fixed demonstration IDs and hashes distinguish revised examples from historical runs.
-Only the packaged fictional pairs are loaded. Corrected development drafts and review
-metadata are not discovered or injected as answers. The same compiler handles event
-objects and claim references through the existing schema; no extra extraction call is added.
+| Workflow | How the checks run |
+| --- | --- |
+| `a0` Direct SR | One response goes through the prepared-section and final graph checks. This route produces no separate reference, division or tree handoff. |
+| `a1` Direct trees | `steps/direct_trees.py` checks section IDs and the object dictionary, `steps/trees.py` the trees; then the graph is compiled and checked. This response has no division citations. |
+| `a2` Three calls | The Entities+References step checks Entities then References within one response. Division is separate. Unpack+Label checks trees first, collects pending IDs, and checks the inline labels against those IDs. Each combined call writes one handoff report. |
+| `a3` Five calls | Each of the five ordinary responses receives its own handoff report. |
+| `b1` Section unpacking | Each section call checks its target roots and collisions with earlier sections (`steps/section_unpacking.py`), then the merged trees are checked before Label. |
+| `c1` Progressive unpacking | `steps/progressive.py` checks the draft and its marked targets. If any require expansion, it checks that response against the pending targets and rechecks the filled trees before Label. |
 
-V0.10 changes only the direct instructions/demonstrations and recorded prompt version:
-prefer a direct SPO when sufficient, separate identifying descriptions from relationships,
-check participant roles and construct event statements before their claim groups. It
-was exercised by the [v0.10 five-case batch](../runs/development/20261026-direct-v010-five-case/review.md):
-four structural completions and one correction-cycle rejection, with serious remaining
-meaning errors. No tests or reconstruction were run. Runtime orchestration, schema and
-correction remain the preceding mechanisms.
+### Examples of handoff failures
 
-V0.9 orders the prompt as complete discussions -> shared referents/minimal mention
-substitution -> recursive decomposition with attachments -> connected SPO graph ->
-packaging and source audit. This all happens within the same `generate` invocation;
-Python neither rewrites source text nor receives a decomposition tree. Event properties
-prefer event subjects, while statements remain claim references. The revised book pair
-demonstrates alias reuse and nested purposes; the camera pair demonstrates a joint event,
-evidence and conclusion references without a cycle. The authorized
-[v0.9 five-case run](../runs/development/20261026-direct-v09-five-case/review.md) exercised
-the updated prompt: four accepted SRs and one initial cycle rejection. Source inspection
-found meaning errors even in accepted outputs. No tests or reconstruction were run.
-These are prompting conventions, not independently verified internal stages.
+- **References:** changing `belum menjual` to `menjual` appears in
+  `rewrite_audit.json` for review. Removing `_unk_` also emits the validation
+  error `changed_unknown_marker_count`. The meaning of the edit and the
+  antecedent chosen require source comparison.
+- **Division:** `black berry` cannot locate source `black_berry`. In observation,
+  its link remains unresolved with null offsets; the description may still be
+  unpacked using the supplied full element text.
+- **Source overlap:** ranges `[0, 10)` and `[8, 15)` overlap. Disjoint ranges
+  listed in reverse order fail order only, not overlap. Exact string matching
+  resolves quotes/occurrences; interval comparisons check positions afterward.
+- **Tree structure:** `["mengambil", "kamera"]` is an edge pair. A missing edge
+  target field, unknown content root or content-reference cycle blocks consumption.
+  A structurally permitted null target is not rejected by a connector word list.
+- **Pending labels:** using `ev_penjualan_kamera` without an existing label creates
+  a pending ID. A missing returned label remains an error; code does not invent it.
 
-The preceding v0.8 revision introduced chunk-first decomposition and was exercised by the
-authorized
-[seven-case translation-only batch](../runs/development/20261022-seven-case-translation-v08/review.md).
-All cases completed structurally and usage was recorded; source review found meaning
-errors. No automated tests were run.
+Division audits its exact source citations once; Unpacking reuses that audit.
+Progressive unpacking also uses the same excerpt locator for newly declared
+expansion targets. Compilation checks the preservation of the trees it receives.
 
-In `execute()`, `save_prompt()` saves the exact role text and submits a neutral
-`ModelRequest` to `ModelRuntime.prepare()`. Its `PreparedRequest` contains the
-credential-free provider body, encoded bytes, and generation settings used in saved
-metadata. The Gemini adapter delegates to the existing `build_request()` and
-`encode_request()` functions in its own `client.py`, preserving the request encoding
-and output configuration. Model-runtime contracts use the shared `InputError` from
-`errors.py`, without depending on SR validation for that error class.
+## Compilation and final SR checks
+
+The last staged call supplies labels. `translation/compile/trees_to_spo.py`
+deterministically turns each represented tree edge into an SPO and builds
+explicit AND/OR groups; `literals.py` declares explicit `{"value": "..."}`
+literals and `assembly.py` places the records in their fixed sections. No model
+interprets the source here. Structural compilation guards live in
+`checks/compilation.py`.
+
+`checks/final_sr/preservation.py` checks that the compiler retains the supplied
+tree's edges, targets and alternatives. For example, an OR branch containing two
+properties stays one bundled alternative. This checks conversion fidelity to
+the tree. A mistaken tree can still pass. `final_sr/sections.py` holds the direct
+section check and `final_sr/unknown_markers.py` the compiled graph's literal
+`_unk_` audit.
+
+`checks/final_sr/structure.py` checks the final dictionary/sections, exact record
+fields, ID uniqueness, declarations, reference/group integrity and supported values.
+For example, an SPO referring to `kamera` without a declared object or record ID
+fails `undeclared_reference`; an existing ID with the wrong real-world meaning
+cannot be detected by that check. Literal `_unk_` guards check referenced-content
+presence, not complete unknown-token meaning or coverage.
+
+## How a failed check behaves
+
+`checks/policy.py` gives every check one of three kinds; [CHECKS.md](CHECKS.md)
+lists each code by step with an example (generated from `checks/catalog.py`).
+
+- 🛑 `require(...)`: structure the next step cannot work without (bad JSON shape,
+  changed section IDs, no usable unit). The step stops; later steps are `blocked`.
+- 🔧 `repair(...)`: code fixes the data exactly and records what it did, e.g. a
+  missing label made from its ID, a rewritten passage matched by ID, a broken unit
+  dropped on its own (like a compiler continuing past one failed declaration).
+- 📝 `diagnose(...)`: recorded only; nothing changes (source spans, `_unk_` counts,
+  unused labels, the compiler's self-check).
+- `skip_check(...)`: a check whose input was unavailable (`not_checked`, with a reason).
+
+Mode `observe` (default) applies repairs and records diagnostics; `strict`
+(debugging) stops on every repair or diagnostic too. Findings are collected per
+step in a `Findings` object through a `ContextVar`, so concurrent cases do not
+share them. Each step's `validation.json` has `errors`, `repairs`, `diagnostics`,
+`skipped_checks` and a `status`.
+
+Repairs and diagnostics never reject an SR. The final SR is repaired where code
+can do it exactly (`checks/final_sr/repairs.py`: undeclared references declared,
+a0's prepared headings restored), then gets one verdict (`final_sr/verdict.py`).
+Only a failed verdict makes `05_final/candidate.json`; reconstruction and judging
+do not run on it. No deterministic check certifies meaning: that is the
+evaluation's job.
+
+## Translation outcome reporting
+
+Each translated case records a `translation_report` in `run.json`; the batch
+summary totals `translation_outcome_counts`.
+
+- `succeeded`: valid SR, no repairs or diagnostics anywhere.
+- `succeeded_with_findings`: valid SR; `repair_count`, `diagnostic_count`,
+  `repair_codes`, `diagnostic_codes` and `finding_stages` say what was found.
+- `failed_no_sr`: a 🛑 check (or generation) stopped the case before an SR existed.
+- `failed_final_sr`: the final-SR verdict failed; the SR is a candidate.
+
+Both `succeeded` outcomes are reconstructed and judged. `checks/outcome.py`
+classifies each case; `execution/reports/translation.py` counts the outcomes.
+
+## Reconstruct and judge
+
+The case runner calls `reconstruction/procedure.py` with the accepted SR only.
+The verbalizer input contains shared object labels and ordered reasoning blocks;
+organizational headings/source passages are excluded. Its checks do not repair SR.
+`checks/reconstruction.py` validates ordered element IDs and sentence arrays (🛑);
+a lost `_unk_` is a 📝 diagnostic (`reconstruction_diagnostics` in `run.json`). Code
+assigns sentence IDs and saves reconstruction.json alongside readable prose; the
+model's sentence segmentation and semantic fidelity are not proven by this check.
+
+The thesis judges outside experiments, with
+[scripts/eval/02_judge.py](../scripts/eval/02_judge.py): `evaluation/units.py` builds
+one pair per element (the source passages the translator got and the reconstruction
+sentences, joined by exact element ID; pair checks in `checks/evaluation/pairs.py`),
+and `evaluation/jev/questions.py` builds one request per element with a
+pass/partial/fail question per unit. See [EVALUATION.md](EVALUATION.md).
+
+An experiment config can still name an `evaluation` section; it then judges inside the
+case runner through `evaluation/jev/backend.py` and OpenRouter Decisions
+(`models/adapters/openrouter/decisions.py`), with answers checked by
+`checks/evaluation/jev_answers.py` and rolled up by `evaluation/aggregation.py`. The
+thesis configs do not use it.
 
 ## Execute and retain the response
 
-`completion()` invokes `ModelRuntime.configure()` lazily when a model stage is entered,
-then delegates execution to `ModelRuntime.complete()`. Model names, credentials and
-provider request formats belong to the runtime, not the direct system or run controller.
-The installed Gemini adapter keeps the existing precedence: CLI model overrides,
-stage env values, then the shared model setting. Credentials enter only the HTTP header
-and are excluded from artifacts and diagnostics.
-Translation-only configuration disables verbalizer model loading, including validation
-of an unused verbalizer name; the translator remains required. The normal full run
-continues to require both models.
+`models/runtime.py` selects provider adapters. `models/calls.py` records request,
+response and usage through `artifacts/recorder.py`. Provider-specific payloads
+stay in `models/adapters/`. Shared chat SSE decoding lives in `models/streaming.py`;
+`chat_transport.py` owns network IO, attempt recording and completion handling.
 
-`Gemini.complete()` uses the selected model, request, and route for at most two transient
-HTTP attempts. Permanent conditions stop. It collects visible text, finish reason,
-returned model version, numeric usage, and attempt information. Empty, malformed, and
-incomplete responses fail explicitly. `classify_transport()` uses known exception types
-and numeric codes without copying credential-bearing exception strings.
+`artifacts/layout.py` maps every stage to its existing deterministic output path.
+Read [the artifact guide](../runs/README.md) for files. The refactor preserves
+layout version 9, config names, CLI/scripts and historical evidence.
 
-The default runtime is created by `models/runtime.py`. Python callers may instead pass
-`execute(provider=<matching-name>, model_runtime=<ModelRuntime>)`; the injected runtime
-owns preparation, model selection, execution and credential-free metadata. A fixture
-run cannot receive a model runtime. A hosted-model adapter and external model-profile
-file are not implemented by this extraction. The CLI obtains available providers from
-the runtime module, and the batch runner passes its selected `--provider` explicitly.
+The shared chat transport also applies `checks/generation/stream.py` to visible output
+and reasoning separately. Its default limits are 256 consecutive whitespace
+characters, or a short exact pattern repeated at least 32 times across at least
+256 non-whitespace characters. JSON whitespace inside strings is exempt from the
+whitespace rule. Repetition is a configurable heuristic, not semantic validation.
+The guard preserves partial evidence, closes the stream and stops the case without
+a technical retry. Recorded policy/failure details retain channel and trigger counts;
+cancellation confirmation and unavailable final usage are not invented. This covers
+OpenRouter and chat_endpoint streams.
 
-`run.json.translation_system` and batch settings record `direct` or `staged`; standalone
-verbalization records no translation system. Existing artifact paths are preserved;
-layout v3 adds three subdirectories under `02_translation/` for staged execution.
-Final SR validation and accepted-output routing remain shared. Source inspection was
-performed initially; the later three-case attempt exercised reference generation and
-rejection only, without automated tests or downstream model calls.
+## Technical retries and output budgets
 
-The later authorized [five-case direct runtime check](../runs/development/20261025-direct-refactor-five-case/verification.md)
-exercised translation, correction, final-SR routing and normalized usage. Four cases
-completed; Bondowoso was correctly rejected for a cycle in the repaired graph. All
-eight calls returned without transport failures, and the five initial request bodies
-matched the preceding v0.8 batch byte for byte. This is execution evidence for those
-paths, not a broad-suite result, semantic evaluation or reconstruction check.
+Transport retry policy remains separate from semantic correction. Attempt files,
+partial output and incomplete-usage reporting remain intact. Output-limit failure
+does not silently repeat a paid generation or remove content. Generation profiles
+and endpoint capabilities continue to determine reasoning and output budgets.
 
-## Validate and optionally repair references
+`serving/` is independent of experiment execution. Its `server.py` separates
+preflight, running-server checks and metric sampling; `download.py` fetches the pinned
+weights. See [serving/README.md](../spo_legal/serving/README.md).
 
-`checked_representation()` saves the raw/parsed attempt and structural report. `validate()`
-checks exact fields, ID uniqueness, target types, references, logical groups, and cycles
-for flat v0.1 or section-based v0.2. V0.2 section IDs/headings must be nonempty, and section
-IDs must be distinct. Object/statement/group references resolve across the whole judgment;
-section IDs are not content references. Model outputs must match the request's schema
-version. It does not assess source meaning.
+## Live experiment progress and ETA
 
-`reference_only()` limits correction to undeclared references and invalid group members.
-`compile_reference_correction()` supplies the current SR, selected source, declared IDs,
-section membership, editable IDs, allowed addition sections, and fresh validation errors.
-Correction v0.7 requests `reference_edits_v1`, rather than another complete core.
+The read-only observer uses estimates.py for timing history, snapshot.py for
+current state and worker forecasting, and display.py for the terminal view. No
+model or tokenization calls are made. Source sizes are cached; case timing records
+are reread on metadata changes. Forecasts refresh about every ten seconds or at
+case boundaries; stream speed uses a bounded recent thirty-second counter window.
 
-The model proposes additions and replacements. `apply_reference_edits()` independently
-checks the current errors, then accepts replacements only for flagged records. New objects
-cannot overwrite existing IDs/labels; new statements/groups need globally unused IDs
-and must belong to a section containing a flagged record. For flat v0.1 additions,
-`section_id` is `null`. Unknown operations, deletions, renaming, moving records, and
-duplicate replacements are rejected before assembly.
+History includes completed requests from candidates/failed cases and passed stages
+of active cases. It excludes unfinished/aborted requests as successful timing samples.
+Model, prompts, concurrency, timeout, routing and guard settings restrict comparable
+history. Source length scales a stage only when its observed log-length/time
+relationship supports doing so, with small-history shrinkage.
 
-Only after all edits pass does Python copy the current SR, replace authorized records
-in place, and append additions. Unaffected content stays as it was. `validate()` checks
-references and cycles on the assembled SR. `correction_preservation()` remains a separate
-defensive check for IDs, labels, headings, section order, membership, and unaffected records.
-The edit format is separate from the SR format; both v0.1 and v0.2 are supported.
+An active-stage forecast conditions on its still running. Exceeding history uses a
+labelled long-tail fallback rather than removing the batch forecast or claiming
+zero remaining time. Recent output-plus-reasoning character speed contributes only
+a modest adjustment: total future output length is unknown. Input characters are
+a workload descriptor, never a known remaining generated-token budget.
 
-Each attempt is saved under `03_corrections/01/`, `02/`, and so on. `input.json` captures
-the selected source, previous assembled representation, and feedback. `response.txt`
-retains raw proposed edits; `edits.json` and `edits_validation.json` record parsed edits
-and scope/shape checks. When those checks pass, `representation.json`, `validation.json`,
-and `preservation.json` record the assembled candidate and its checks. Rejected edits
-produce no candidate. A second attempt sees the latest assembled SR and fresh reference
-errors, never the preceding edit response. The limit stays two.
+Forty-eight stable duration scenarios run through the actual worker queue. Their
+empirical 10th/90th percentiles give a rough finish range, not a calibrated
+confidence interval. A bounded smoothed central estimate reduces display jitter;
+tail/limited-history warnings remain visible. Missing stage coverage falls back to
+observed overall/recent case throughput once at least three cases have finished,
+explicitly labelled as a fallback. No extrapolation appears before adequate evidence.
 
-Malformed edits, scope violations, cycles, and other nonreference failures stop before
-verbalization. Source support and semantic necessity of additions remain review questions.
-`run.json` records edit validity separately from candidate validity and identifies the
-accepted core. HTTP retries remain separate from correction calls.
-
-## Reconstruct the accepted core
-
-`semantic_core()` accepts an exact valid v0.1 or v0.2 core and returns a deep copy without
-flattening sections. `core_sections()` and `core_records()` provide technical traversal
-without rewriting the serialized core.
-`verbalizer_input()` exposes that core alone. `compile_verbalizer()` loads its separate
-instructions; `completion()` saves the raw prose in `04_verbalization/response.txt`
-and the completed reconstruction in `05_final/reconstruction.txt`.
-
-The v0.7 template reads explicit scope before composing prose, preserves supplied
-wording with minimal grammatical changes, and prohibits added connections, repairs
-or narrator diagnostics. Five fictional examples illustrate these boundaries.
-Template contents and the prompt version are recorded through the existing compiler;
-no new execution step or output format is introduced. Structural validation remains
-unchanged, including rejection of empty object labels. The existing literal `_unk_`
-presence check cannot establish full fidelity. This prompt revision has source
-inspection only; verbalization and judge runs are deferred until translation is ready.
-
-The accepted attempt stays in its original stage folder. `05_final/representation.json`
-and `05_final/validation.json` are byte copies of that accepted core and its validation,
-rather than the initial invalid attempt. If verbalization fails, the accepted core stays
-available while no final reconstruction is produced.
-
-`verbalize` skips translation for a supplied core. The fixture provider skips credentials
-and HTTP, using supplied data plus `fixture_rendering()` for deterministic diagnostic notation.
-Translation-only fixture runs retain and validate the supplied core without rendering it.
-
-`run.json.mode` distinguishes `translate_only`, `translate_then_verbalize`, and `verbalize`.
-`reconstruction_outcome` is `not_requested`, `not_started`, `incomplete`, or `completed`.
-Run status describes completion of the requested operation; a completed translation-only
-run therefore has a saved SR and no reconstruction.
-
-V0.2 verbalizer input retains section headings, order, membership, and shared objects.
-The fixture renderer prints each section's heading and records in order. This is a
-deterministic technical rendering, not natural-language reconstruction. See
-[SYMBOLIC_REPRESENTATION.md](SYMBOLIC_REPRESENTATION.md) for the representation contract.
+The display leads with batch remaining time and a local finish-time window,
+then finished cases/hour and selected/unfinished-case source characters. Case rows
+use c0001-style names, stage/attempt, separate JSON/reasoning counters and recent
+character speed. Throughput includes failed terminal outcomes and does not predict
+how many faithful or structurally accepted SRs will result. Watching submits no
+requests; an existing experiment does not hot-reload the new observer.
 
 ## Read completion and verify changes
 
-`RunResult` exposes status, output directory, exit code, failure category/hint, and
-translation outcome and usage. Handled failures retain available artifacts and add `failure.json`.
-`artifact_layout_version` is 2. Each run includes `review.md` beside
-`run.json`, with separate `01_inputs`, `02_translation`, `03_corrections`,
-`04_verbalization`, and `05_final` folders as applicable. Paths in metadata are relative
-to the run directory. New CLI runs default to `runs/development`; batch outputs are organized by packet under
-an explicitly named experiment. No per-run README is generated; see the single
-[runs/README.md](../runs/README.md) for artifact order.
-`run.json.schema_version` records the detected representation format rather than a
-hard-coded v0.1. Unparsed JSON has no detected version; stage prompt metadata separately
-records the generation contract. Batch case summaries include the detected version.
-
-At completion or handled failure, `summarize_usage()` reads each recorded stage's
-`normalized_usage`. Failed model stages may keep it under `completion_metadata`; fixture stages
-have zero model usage. `combine_usage()` aggregates case reports for the batch. Reports
-live inside existing `run.json` and `summary.json` files, and the CLI includes the run report.
-
-Gemini's `client.py` converts native token fields into standard counter names and
-retains the native numeric fields under `usage`. Shared aggregation contains no Gemini
-field-name mapping. Historical runs retain their saved usage reports; reaggregating
-older raw metadata without normalized counters reports those counters as unknown.
-The active Kaggle bundle manifest now includes the relocated compiler/common modules;
-saved bundles, runs and pilot-generation behavior are not rewritten.
-
-`model_calls` counts model-stage invocations; `request_attempts` counts their HTTP attempts,
-including retries. Stage names keep reference corrections separate from translation and
-verbalization. `reported_tokens` sums the available input/output/cache/thinking/total
-counters. Cached input is a subset of input; optional counters are not added to totals.
-Missing counters stay `null` when none are reported. Partial sums are marked through
-`usage_complete: false`; `unreported_attempts` counts attempts lacking returned counters.
-If attempt counts are unavailable, they stay `null`. Completeness requires input, output,
-and provider total for every attempt; optional cache/thinking counts can still be unknown.
-These reports do not infer billed usage for transport failures or estimate currency cost.
-
-The batch runner accepts `--translation-only`, retains each case's mode and reconstruction
-outcome, and updates aggregate usage after every case, including failures. Its default
-still performs full round trips. Existing run artifacts are not rewritten by this change.
-
-The existing offline suite covers malformed graphs, boundaries, request bytes/hashes,
-resource packaging, provider failures, source slices, and bounded corrections. Optional
-wheel building requires local build dependencies; ZIP resource loading is checked independently.
-
-Review source, core, and prose independently after a model run. A valid graph or completed
-pipeline is execution evidence; meaning preservation still needs source-conditioned review.
+Use `run.json`, stage validation reports, accepted/candidate paths and usage totals
+to distinguish completed generation, structural acceptance and failures.
+The 20 November restructure (checks/, inputs/, translation/workflows and steps)
+was verified by replaying saved model responses through every workflow and
+comparing all saved artifacts with the pre-restructure code; no live requests ran.

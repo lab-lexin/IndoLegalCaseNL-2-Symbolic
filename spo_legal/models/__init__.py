@@ -1,1 +1,1 @@
-"""Model execution contracts and provider adapters, independent of translation systems."""
+"""Provider adapters and request execution, with shared streaming and retry handling."""

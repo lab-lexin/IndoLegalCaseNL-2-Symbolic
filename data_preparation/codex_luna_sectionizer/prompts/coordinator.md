@@ -4,11 +4,7 @@ Coordinator instructions revision: 1.5.
 
 ```yaml
 batch_csvs:
-  - batches/corpus/01_theft/theft_001.csv
-  - batches/corpus/01_theft/theft_002.csv
-  - batches/corpus/01_theft/theft_003.csv
-  - batches/corpus/02_other_known/other_001.csv
-  - batches/corpus/01_theft/theft_004.csv
+  - batches/corpus/01_theft/theft_010.csv
 ```
 
 Process every remaining case in these CSVs, in order, until all listed batches are

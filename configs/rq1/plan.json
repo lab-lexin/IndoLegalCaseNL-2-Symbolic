@@ -1,0 +1,29 @@
+{
+  "format_version": 1,
+  "name": "RQ1: a3 on Qwen3.5-4B, Gemma-4-E4B and SEA-LION-4.5-E2B, test_100 (Qwen3.5-9B a3 comes from RQ2)",
+  "workspace": "work/serving",
+  "continuable": true,
+  "models": [
+    {
+      "id": "qwen35_4b",
+      "serving_config": "configs/serving/models/qwen35_4b.json",
+      "experiments": [
+        "configs/rq1/qwen35_4b_a3.json"
+      ]
+    },
+    {
+      "id": "gemma4_e4b",
+      "serving_config": "configs/serving/models/gemma4_e4b.json",
+      "experiments": [
+        "configs/rq1/gemma4_e4b_a3.json"
+      ]
+    },
+    {
+      "id": "sea_lion45_e2b",
+      "serving_config": "configs/serving/models/sea_lion45_e2b.json",
+      "experiments": [
+        "configs/rq1/sea_lion45_e2b_a3.json"
+      ]
+    }
+  ]
+}

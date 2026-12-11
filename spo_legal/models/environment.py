@@ -6,7 +6,7 @@ import os
 import re
 from pathlib import Path
 
-from ..errors import InputError
+from spo_legal.errors import InputError
 
 
 def explicit_environment(

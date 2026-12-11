@@ -13,9 +13,10 @@ from types import ModuleType
 from zipfile import BadZipFile
 
 import frozen_runtime
+from data_preparation.corpus import corpus_root  # path set up by frozen_runtime
 
 
-VERSION = "1.2"
+VERSION = "1.3"
 builder: ModuleType
 coordinator: ModuleType
 REPORT_STATUSES = {
@@ -209,7 +210,7 @@ def prepare(args: argparse.Namespace) -> dict:
 
         live_coordinator.initialize(argparse.Namespace(
             batch_csv=csv_path, output_dir=output,
-            corpus_root=args.corpus_root or frozen_runtime.PROJECT_ROOT.parent.parent / "indo-law/dataset",
+            corpus_root=args.corpus_root or corpus_root(),
         ))
     return refresh(output)
 

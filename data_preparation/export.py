@@ -13,16 +13,16 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from spo_legal.packets import check_packet
+from spo_legal.checks.inputs.packet import check_packet
 
 from .catalog import DEFAULT_AUDIT, INDEX_COLUMNS, index_row, read_catalog
 from .paths import resolve_project_path
 
-VERSION = "1.1.0"
+VERSION = "1.2.0"
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 SECTIONIZER_OUTPUTS = PROJECT_ROOT / "data_preparation/codex_luna_sectionizer/outputs"
 POOL_ROOT = PROJECT_ROOT / "data/nl_packets"
-DEFAULT_POLICY = PROJECT_ROOT / "configs/data_preparation/export.json"
+DEFAULT_POLICY = PROJECT_ROOT / "configs/data/export.json"
 STATUSES = {"succeeded", "failed", "skipped", "running", "not_run"}
 DECISION_COLUMNS = [
     "packet_id", "source_path", "batch_dir", "status", "mechanical_valid",
@@ -66,6 +66,48 @@ def csv_records(raw: bytes) -> list[dict[str, str]]:
 
 def normalized_label(value: str) -> str:
     return " ".join(value.split()).casefold()
+
+
+def configured_arguments(args: argparse.Namespace) -> argparse.Namespace:
+    """Resolve one saved export recipe or the existing explicit CLI arguments."""
+    fields = {
+        "dataset_id", "collection", "categories_any", "batch_dir", "policy",
+        "audit", "review_csv", "review_policy",
+    }
+    args.configuration = None
+    if args.config is not None:
+        if any(getattr(args, field) is not None for field in fields):
+            raise ValueError("Choose --config or explicit export arguments, not both.")
+        path = project_path(args.config)
+        raw = path.read_bytes()
+        config = json_object(raw)
+        required = {"format_version", "dataset_id", "collection", "categories_any", "batch_dirs"}
+        optional = {"policy", "audit", "review_csv", "review_policy"}
+        if not required <= config.keys() or config.keys() - required - optional:
+            raise ValueError("Invalid export configuration fields.")
+        if type(config["format_version"]) is not int or config["format_version"] != 1:
+            raise ValueError("Unsupported export configuration version.")
+        values = {key: value for key, value in config.items() if key != "format_version"}
+        values["batch_dir"] = values.pop("batch_dirs")
+        for key, value in values.items():
+            setattr(args, key, value)
+        args.configuration = {"path": relative(path), "sha256": fingerprint(raw), "effective": config}
+    if not isinstance(args.dataset_id, str) or not args.dataset_id:
+        raise ValueError("Supply a dataset ID through --config or --dataset-id.")
+    if not isinstance(args.batch_dir, list) or not args.batch_dir:
+        raise ValueError("Supply at least one batch directory.")
+    for value in args.batch_dir:
+        if not isinstance(value, (str, Path)) or not str(value).strip():
+            raise ValueError("Batch directories must be nonempty paths.")
+    args.policy = DEFAULT_POLICY if args.policy is None else args.policy
+    args.audit = DEFAULT_AUDIT if args.audit is None else args.audit
+    for key in ("policy", "audit", "review_csv"):
+        value = getattr(args, key)
+        if value is not None and (not isinstance(value, (str, Path)) or not str(value).strip()):
+            raise ValueError(f"{key} must be a nonempty path.")
+    if args.review_policy not in (None, "require_accepted", "allow_pending"):
+        raise ValueError("Unrecognized review policy.")
+    return args
 
 
 def read_policy(path: Path, override: str | None) -> tuple[dict, set[str], dict]:
@@ -248,7 +290,22 @@ def write_json(path: Path, value: Any) -> None:
 def export(args: argparse.Namespace) -> dict:
     if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]*", args.dataset_id):
         raise ValueError("dataset-id must contain only letters, digits, _ or -.")
-    output = project_path(POOL_ROOT / args.dataset_id)
+    collection = getattr(args, "collection", None)
+    if collection is not None and (
+        not isinstance(collection, str)
+        or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]*", collection)
+    ):
+        raise ValueError("Collection must contain only letters, digits, _ or -.")
+    categories = getattr(args, "categories_any", None) or []
+    if not isinstance(categories, list) or any(
+        not isinstance(value, str) or not value.strip() for value in categories
+    ):
+        raise ValueError("categories_any must be a list of nonempty category labels.")
+    if collection is not None and not categories:
+        raise ValueError("A named collection needs an explicit category filter.")
+    desired_categories = {normalized_label(value) for value in categories}
+    parent = POOL_ROOT / collection if collection is not None else POOL_ROOT
+    output = project_path(parent / args.dataset_id)
     if output.exists():
         raise ValueError("Dataset already exists; choose a new ID instead of overwriting it.")
     policy, excluded, policy_record = read_policy(project_path(args.policy), args.review_policy)
@@ -260,6 +317,8 @@ def export(args: argparse.Namespace) -> dict:
     decisions, entries, inputs, seen, source_names = [], [], [], set(), set()
     for batch in batches:
         rows, metadata, record = batch_rows(batch)
+        if any(row["status"] in {"running", "not_run"} for row in rows):
+            raise ValueError(f"Batch is unfinished: {relative(batch)}")
         inputs.append(record)
         workers = metadata.get("workers", {})
         if not isinstance(workers, dict):
@@ -274,6 +333,9 @@ def export(args: argparse.Namespace) -> dict:
             decisions.append(decision)
             if entry is not None:
                 entry.update(catalog.describe(row["source_path"], entry["source_sha256"]))
+                if desired_categories and normalized_label(entry["category"]) not in desired_categories:
+                    decision.update(included=False, reason="outside_category_scope")
+                    continue
                 entry["packet_path"] = relative(output / "packets" / f"{entry['packet_id']}.json")
                 entries.append(entry)
         if (
@@ -283,6 +345,8 @@ def export(args: argparse.Namespace) -> dict:
             raise ValueError("Batch progress/metadata changed during export; retry after it settles.")
     summary = {
         "version": VERSION, "dataset_id": args.dataset_id, "status": "building",
+        "collection": collection, "categories_any": categories,
+        "configuration": getattr(args, "configuration", None),
         "created_at_utc": datetime.now(timezone.utc).isoformat(),
         "export_code_sha256": fingerprint(Path(__file__).read_bytes()),
         "policy": policy_record, "reviews": review_record, "batches": inputs,
@@ -313,6 +377,7 @@ def export(args: argparse.Namespace) -> dict:
             writer.writerows(index_row(entry) for entry in entries)
         write_json(output / "manifest.json", {
             "version": "nl-packet-pool-v2", "dataset_id": args.dataset_id,
+            "collection": collection, "categories_any": categories,
             "reference_audit": catalog.provenance,
             "split": "unassigned", "entries": entries,
         })
@@ -327,23 +392,26 @@ def export(args: argparse.Namespace) -> dict:
     )}}
 
 
-def main() -> int:
+def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--config", type=Path, help="Saved export recipe; replaces explicit input options.")
     parser.add_argument(
-        "--batch-dir", type=Path, action="append", required=True,
+        "--batch-dir", type=Path, action="append",
         help="Existing named batch directory; repeat for multiple batches, in order.",
     )
-    parser.add_argument("--dataset-id", required=True, help="New collection name under data/nl_packets/.")
-    parser.add_argument("--policy", type=Path, default=DEFAULT_POLICY, help="Project-relative policy JSON.")
-    parser.add_argument("--audit", type=Path, default=DEFAULT_AUDIT, help="Reference XML audit CSV.")
+    parser.add_argument("--dataset-id", help="New immutable export name under data/nl_packets/.")
+    parser.add_argument("--collection", help="Category folder, such as theft; requires --category.")
+    parser.add_argument("--category", dest="categories_any", action="append", help="Allowed audit category; repeat for several.")
+    parser.add_argument("--policy", type=Path, help="Project-relative policy JSON.")
+    parser.add_argument("--audit", type=Path, help="Reference XML audit CSV.")
     parser.add_argument("--review-csv", type=Path, help="Supplied packet_id,decision,notes review table.")
     parser.add_argument(
         "--review-policy", choices=("require_accepted", "allow_pending"),
         help="Explicitly override the policy's review requirement; preserve review status.",
     )
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     try:
-        result = export(args)
+        result = export(configured_arguments(args))
     except (OSError, UnicodeError, ValueError, KeyError, TypeError) as error:
         parser.exit(1, f"{error}\n")
     print(json.dumps(result, ensure_ascii=False))

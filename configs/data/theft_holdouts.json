@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "pool_manifest": "data/nl_packets/theft/v1/manifest.json",
+  "seed": 42,
+  "counts": {
+    "validation": 100,
+    "test": 100
+  }
+}

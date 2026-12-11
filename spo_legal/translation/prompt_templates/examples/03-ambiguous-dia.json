@@ -1,0 +1,1093 @@
+{
+  "story": "Ambiguous dia and an unknown camera number",
+  "views": {
+    "Entities": {
+      "principle": "Do not assign an uncertain reference to a guessed person",
+      "guidance": "An unresolved pronoun does not establish which named entity it denotes. Retain the supported named entities and report uncertainty separately.",
+      "id": "identitas_dia_belum_jelas",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi adalah teman budi"
+          },
+          {
+            "id": "p2",
+            "text": "dia belum sempat menjual kamera"
+          },
+          {
+            "id": "p3",
+            "text": "nomor kamera adalah _unk_"
+          }
+        ],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian unsur",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "output": {
+        "entities": {
+          "adi": "adi",
+          "budi": "budi",
+          "kamera": "kamera"
+        },
+        "issues": [
+          "Rujukan dia dalam p2 belum jelas."
+        ]
+      }
+    },
+    "References": {
+      "principle": "Preserve assertions and leave ambiguous references unchanged",
+      "guidance": "Do not rewrite a relationship into a self-identity. If the antecedent is unclear, preserve the referring expression and record the ambiguity; other words and _unk_ remain unchanged.",
+      "id": "rujukan_ambigu_dan_teks_tetap",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi adalah teman budi"
+          },
+          {
+            "id": "p2",
+            "text": "dia belum sempat menjual kamera"
+          },
+          {
+            "id": "p3",
+            "text": "nomor kamera adalah _unk_"
+          }
+        ],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian unsur",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "adi": "adi",
+          "budi": "budi",
+          "kamera": "kamera"
+        },
+        "issues": []
+      },
+      "output": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi adalah teman budi"
+          },
+          {
+            "id": "p2",
+            "text": "dia belum sempat menjual kamera"
+          },
+          {
+            "id": "p3",
+            "text": "nomor kamera adalah _unk_"
+          }
+        ],
+        "issues": [
+          "Rujukan dia dalam p2 belum jelas; dipertahankan."
+        ]
+      }
+    },
+    "Division": {
+      "id": "03-ambiguous-dia_division",
+      "principle": "Divide Ambiguous dia and an unknown camera number",
+      "guidance": "Keep a source excerpt for each description.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi adalah teman budi"
+          },
+          {
+            "id": "p2",
+            "text": "dia belum sempat menjual kamera"
+          },
+          {
+            "id": "p3",
+            "text": "nomor kamera adalah _unk_"
+          }
+        ],
+        "context": [],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian unsur",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "adi": "adi",
+          "budi": "budi",
+          "kamera": "kamera"
+        },
+        "issues": [
+          "Rujukan dia dalam p2 belum jelas.",
+          "Rujukan dia dalam p2 belum jelas; dipertahankan."
+        ]
+      },
+      "output": {
+        "sections": [
+          {
+            "id": "a1_u1",
+            "descriptions": [
+              {
+                "description": "adi adalah teman budi",
+                "source_fragments": [
+                  {
+                    "passage_id": "p1",
+                    "text": "adi adalah teman budi"
+                  }
+                ]
+              },
+              {
+                "description": "dia belum sempat menjual kamera",
+                "source_fragments": [
+                  {
+                    "passage_id": "p2",
+                    "text": "dia belum sempat menjual kamera"
+                  }
+                ]
+              },
+              {
+                "description": "nomor kamera adalah _unk_",
+                "source_fragments": [
+                  {
+                    "passage_id": "p3",
+                    "text": "nomor kamera adalah _unk_"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "Unpack": {
+      "principle": "Represent unresolved wording and damaged literals without guessing",
+      "guidance": "An ambiguous dia remains dia. Explicit literal wrappers preserve source wording, including _unk_; notes or IDs must not supply an invented person.",
+      "id": "dia_tetap_ambigu_dan_nomor_tetap_unk",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi adalah teman budi"
+          },
+          {
+            "id": "p2",
+            "text": "dia belum sempat menjual kamera"
+          },
+          {
+            "id": "p3",
+            "text": "nomor kamera adalah _unk_"
+          }
+        ],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian unsur",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "adi": "adi",
+          "budi": "budi",
+          "kamera": "kamera"
+        },
+        "issues": [],
+        "division": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "units": [
+                {
+                  "id": "d_a1_u1_1",
+                  "description": "adi adalah teman budi",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "adi adalah teman budi"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_2",
+                  "description": "dia belum sempat menjual kamera",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p2",
+                      "text": "dia belum sempat menjual kamera"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_3",
+                  "description": "nomor kamera adalah _unk_",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p3",
+                      "text": "nomor kamera adalah _unk_"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "output": {
+        "trees": {
+          "d_a1_u1_1": {
+            "id": "adi",
+            "edges": [
+              [
+                "adalah teman",
+                "budi"
+              ]
+            ]
+          },
+          "d_a1_u1_2": {
+            "id": "dia",
+            "edges": [
+              [
+                "belum sempat menjual",
+                "kamera"
+              ]
+            ]
+          },
+          "d_a1_u1_3": {
+            "id": "kamera",
+            "edges": [
+              [
+                "nomor adalah",
+                {
+                  "value": "_unk_"
+                }
+              ]
+            ]
+          }
+        },
+        "issues": [
+          "Rujukan dia dalam p2 belum jelas; dipertahankan."
+        ]
+      }
+    },
+    "Label": {
+      "principle": "Preserve unresolved reference wording instead of inventing an identity",
+      "guidance": "A pending unresolved referent is labeled by its source wording. Explicit literal wrappers are handled by code and do not require an invented pending ID.",
+      "id": "label_rujukan_belum_jelas",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi adalah teman budi"
+          },
+          {
+            "id": "p2",
+            "text": "dia belum sempat menjual kamera"
+          },
+          {
+            "id": "p3",
+            "text": "nomor kamera adalah _unk_"
+          }
+        ],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian unsur",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "adi": "adi",
+          "budi": "budi",
+          "kamera": "kamera"
+        },
+        "issues": [],
+        "division": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "units": [
+                {
+                  "id": "d_a1_u1_1",
+                  "description": "adi adalah teman budi",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "adi adalah teman budi"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_2",
+                  "description": "dia belum sempat menjual kamera",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p2",
+                      "text": "dia belum sempat menjual kamera"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_3",
+                  "description": "nomor kamera adalah _unk_",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p3",
+                      "text": "nomor kamera adalah _unk_"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "unpacking": {
+          "trees": {
+            "d_a1_u1_1": {
+              "id": "adi",
+              "edges": [
+                [
+                  "adalah teman",
+                  "budi"
+                ]
+              ]
+            },
+            "d_a1_u1_2": {
+              "id": "dia",
+              "edges": [
+                [
+                  "belum sempat menjual",
+                  "kamera"
+                ]
+              ]
+            },
+            "d_a1_u1_3": {
+              "id": "kamera",
+              "edges": [
+                [
+                  "nomor adalah",
+                  {
+                    "value": "_unk_"
+                  }
+                ]
+              ]
+            }
+          },
+          "issues": [
+            "Rujukan dia dalam p2 belum jelas; dipertahankan."
+          ]
+        },
+        "pending_objects": [
+          "dia"
+        ]
+      },
+      "output": {
+        "new_objects": {
+          "dia": "dia"
+        }
+      }
+    },
+    "TranslateToTrees": {
+      "id": "03-ambiguous-dia_trees",
+      "principle": "Build labeled trees for Ambiguous dia and an unknown camera number",
+      "guidance": "Keep all selected sections and preserve the source assertions.",
+      "input": {
+        "sections": [
+          {
+            "id": "a1_u1",
+            "heading": "Pasal 362 KUHP / contoh fiktif / uraian unsur",
+            "passages": [
+              {
+                "id": "p1",
+                "text": "adi adalah teman budi"
+              },
+              {
+                "id": "p2",
+                "text": "dia belum sempat menjual kamera"
+              },
+              {
+                "id": "p3",
+                "text": "nomor kamera adalah _unk_"
+              }
+            ]
+          }
+        ]
+      },
+      "output": {
+        "objects": {
+          "adi": "adi",
+          "budi": "budi",
+          "kamera": "kamera",
+          "dia": "dia"
+        },
+        "sections": [
+          {
+            "id": "a1_u1",
+            "trees": {
+              "d_a1_u1_1": {
+                "id": "adi",
+                "edges": [
+                  [
+                    "adalah teman",
+                    "budi"
+                  ]
+                ]
+              },
+              "d_a1_u1_2": {
+                "id": "dia",
+                "edges": [
+                  [
+                    "belum sempat menjual",
+                    "kamera"
+                  ]
+                ]
+              },
+              "d_a1_u1_3": {
+                "id": "kamera",
+                "edges": [
+                  [
+                    "nomor adalah",
+                    {
+                      "value": "_unk_"
+                    }
+                  ]
+                ]
+              }
+            }
+          }
+        ],
+        "issues": [
+          "Rujukan dia dalam p2 belum jelas; dipertahankan."
+        ]
+      }
+    },
+    "TranslateToSPO": {
+      "id": "03-ambiguous-dia_spo",
+      "principle": "Build final SPO for Ambiguous dia and an unknown camera number",
+      "guidance": "Keep the same relationships and groups in the final sections.",
+      "input": {
+        "sections": [
+          {
+            "id": "a1_u1",
+            "heading": "Pasal 362 KUHP / contoh fiktif / uraian unsur",
+            "passages": [
+              {
+                "id": "p1",
+                "text": "adi adalah teman budi"
+              },
+              {
+                "id": "p2",
+                "text": "dia belum sempat menjual kamera"
+              },
+              {
+                "id": "p3",
+                "text": "nomor kamera adalah _unk_"
+              }
+            ]
+          }
+        ]
+      },
+      "output": {
+        "objects": {
+          "adi": "adi",
+          "budi": "budi",
+          "kamera": "kamera",
+          "dia": "dia",
+          "value_unk": "_unk_"
+        },
+        "sections": [
+          {
+            "id": "a1_u1",
+            "heading": "Pasal 362 KUHP / contoh fiktif / uraian unsur",
+            "statements": [
+              {
+                "id": "s_000001",
+                "spo": [
+                  "adi",
+                  "adalah teman",
+                  "budi"
+                ]
+              },
+              {
+                "id": "s_000002",
+                "spo": [
+                  "dia",
+                  "belum sempat menjual",
+                  "kamera"
+                ]
+              },
+              {
+                "id": "s_000003",
+                "spo": [
+                  "kamera",
+                  "nomor adalah",
+                  "value_unk"
+                ]
+              }
+            ],
+            "groups": []
+          }
+        ]
+      }
+    },
+    "Coreference": {
+      "id": "03-ambiguous-dia_coreference",
+      "principle": "List and resolve entities in Ambiguous dia and an unknown camera number",
+      "guidance": "List the entities and rewrite only supported references.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi adalah teman budi"
+          },
+          {
+            "id": "p2",
+            "text": "dia belum sempat menjual kamera"
+          },
+          {
+            "id": "p3",
+            "text": "nomor kamera adalah _unk_"
+          }
+        ],
+        "context": [],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian unsur",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "output": {
+        "entities": {
+          "adi": "adi",
+          "budi": "budi",
+          "kamera": "kamera"
+        },
+        "issues": [
+          "Rujukan dia dalam p2 belum jelas.",
+          "Rujukan dia dalam p2 belum jelas; dipertahankan."
+        ],
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi adalah teman budi"
+          },
+          {
+            "id": "p2",
+            "text": "dia belum sempat menjual kamera"
+          },
+          {
+            "id": "p3",
+            "text": "nomor kamera adalah _unk_"
+          }
+        ]
+      }
+    },
+    "Unpack_Label": {
+      "id": "03-ambiguous-dia_unpacklabel",
+      "principle": "Build trees and labels for Ambiguous dia and an unknown camera number",
+      "guidance": "Return every tree and label only the new semantic IDs.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi adalah teman budi"
+          },
+          {
+            "id": "p2",
+            "text": "dia belum sempat menjual kamera"
+          },
+          {
+            "id": "p3",
+            "text": "nomor kamera adalah _unk_"
+          }
+        ],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian unsur",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "adi": "adi",
+          "budi": "budi",
+          "kamera": "kamera"
+        },
+        "issues": [],
+        "division": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "units": [
+                {
+                  "id": "d_a1_u1_1",
+                  "description": "adi adalah teman budi",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "adi adalah teman budi"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_2",
+                  "description": "dia belum sempat menjual kamera",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p2",
+                      "text": "dia belum sempat menjual kamera"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_3",
+                  "description": "nomor kamera adalah _unk_",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p3",
+                      "text": "nomor kamera adalah _unk_"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "output": {
+        "trees": {
+          "d_a1_u1_1": {
+            "id": "adi",
+            "edges": [
+              [
+                "adalah teman",
+                "budi"
+              ]
+            ]
+          },
+          "d_a1_u1_2": {
+            "id": "dia",
+            "edges": [
+              [
+                "belum sempat menjual",
+                "kamera"
+              ]
+            ]
+          },
+          "d_a1_u1_3": {
+            "id": "kamera",
+            "edges": [
+              [
+                "nomor adalah",
+                {
+                  "value": "_unk_"
+                }
+              ]
+            ]
+          }
+        },
+        "issues": [
+          "Rujukan dia dalam p2 belum jelas; dipertahankan."
+        ],
+        "new_objects": {
+          "dia": "dia"
+        }
+      }
+    },
+    "UnpackSection1": {
+      "id": "03-ambiguous-dia_section1",
+      "principle": "Unpack section 1 of Ambiguous dia and an unknown camera number",
+      "guidance": "Read the whole case and return the requested roots with section-scoped new IDs.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi adalah teman budi"
+          },
+          {
+            "id": "p2",
+            "text": "dia belum sempat menjual kamera"
+          },
+          {
+            "id": "p3",
+            "text": "nomor kamera adalah _unk_"
+          }
+        ],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian unsur",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "adi": "adi",
+          "budi": "budi",
+          "kamera": "kamera"
+        },
+        "issues": [],
+        "division": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "units": [
+                {
+                  "id": "d_a1_u1_1",
+                  "description": "adi adalah teman budi",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "adi adalah teman budi"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_2",
+                  "description": "dia belum sempat menjual kamera",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p2",
+                      "text": "dia belum sempat menjual kamera"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_3",
+                  "description": "nomor kamera adalah _unk_",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p3",
+                      "text": "nomor kamera adalah _unk_"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "target_section": "a1_u1",
+        "target_roots": [
+          "d_a1_u1_1",
+          "d_a1_u1_2",
+          "d_a1_u1_3"
+        ],
+        "introduced_ids": []
+      },
+      "output": {
+        "trees": {
+          "d_a1_u1_1": {
+            "id": "adi",
+            "edges": [
+              [
+                "adalah teman",
+                "budi"
+              ]
+            ]
+          },
+          "d_a1_u1_2": {
+            "id": "dia",
+            "edges": [
+              [
+                "belum sempat menjual",
+                "kamera"
+              ]
+            ]
+          },
+          "d_a1_u1_3": {
+            "id": "kamera",
+            "edges": [
+              [
+                "nomor adalah",
+                {
+                  "value": "_unk_"
+                }
+              ]
+            ]
+          }
+        },
+        "issues": [
+          "Rujukan dia dalam p2 belum jelas; dipertahankan."
+        ]
+      }
+    },
+    "DraftUnpack": {
+      "id": "03-ambiguous-dia_draft",
+      "principle": "Draft trees for Ambiguous dia and an unknown camera number",
+      "guidance": "Complete direct relations and declare pending targets only where needed.",
+      "input": {
+        "passages": [
+          {
+            "id": "p1",
+            "text": "adi adalah teman budi"
+          },
+          {
+            "id": "p2",
+            "text": "dia belum sempat menjual kamera"
+          },
+          {
+            "id": "p3",
+            "text": "nomor kamera adalah _unk_"
+          }
+        ],
+        "analyses": [
+          {
+            "id": "a1",
+            "articles": [
+              "Pasal 362 KUHP"
+            ],
+            "charge": "contoh fiktif",
+            "passage_ids": [
+              "p1",
+              "p2",
+              "p3"
+            ],
+            "elements": [
+              {
+                "id": "a1_u1",
+                "heading": "uraian unsur",
+                "passage_ids": [
+                  "p1",
+                  "p2",
+                  "p3"
+                ]
+              }
+            ]
+          }
+        ],
+        "referents": {
+          "adi": "adi",
+          "budi": "budi",
+          "kamera": "kamera"
+        },
+        "issues": [],
+        "division": {
+          "sections": [
+            {
+              "id": "a1_u1",
+              "units": [
+                {
+                  "id": "d_a1_u1_1",
+                  "description": "adi adalah teman budi",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p1",
+                      "text": "adi adalah teman budi"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_2",
+                  "description": "dia belum sempat menjual kamera",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p2",
+                      "text": "dia belum sempat menjual kamera"
+                    }
+                  ]
+                },
+                {
+                  "id": "d_a1_u1_3",
+                  "description": "nomor kamera adalah _unk_",
+                  "source_fragments": [
+                    {
+                      "passage_id": "p3",
+                      "text": "nomor kamera adalah _unk_"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "output": {
+        "trees": {
+          "d_a1_u1_1": {
+            "id": "adi",
+            "edges": [
+              [
+                "adalah teman",
+                "budi"
+              ]
+            ]
+          },
+          "d_a1_u1_2": {
+            "id": "dia",
+            "edges": [
+              [
+                "belum sempat menjual",
+                "kamera"
+              ]
+            ]
+          },
+          "d_a1_u1_3": {
+            "id": "kamera",
+            "edges": [
+              [
+                "nomor adalah",
+                {
+                  "value": "_unk_"
+                }
+              ]
+            ]
+          }
+        },
+        "issues": [
+          "Rujukan dia dalam p2 belum jelas; dipertahankan."
+        ],
+        "pending_targets": {}
+      }
+    }
+  }
+}

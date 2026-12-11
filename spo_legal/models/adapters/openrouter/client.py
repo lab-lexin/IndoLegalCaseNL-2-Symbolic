@@ -1,6 +1,6 @@
 """OpenRouter identity/network policy over the shared durable chat transport."""
 
-from ...chat_transport import ChatClient
+from spo_legal.models.chat_transport import ChatClient
 
 
 class OpenRouterClient(ChatClient):

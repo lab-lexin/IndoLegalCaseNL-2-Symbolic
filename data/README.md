@@ -1,20 +1,13 @@
-# Data for the NL to SR experiment
+# Data
 
-```text
-Supplied XML -> audit -> Luna sectionization -> packet export -> dataset splits
-```
+The data is not in git. `python scripts/fetch_data.py data sft` puts ours here, or the
+steps make it again:
 
-| Location | Contents |
-| --- | --- |
-| `nl_packets/<dataset_id>/` | Created by the exporter: packets, manifest, inclusion/exclusion table and export settings. |
-| `development/staged/` | Structured copies of six selected development cases with explicit article/element membership; no train/test role or new model output. |
+| Folder | Holds | Made by | Fetch group |
+|---|---|---|---|
+| `nl_packets/theft/v1/` | 2,208 theft packets (the court's reasoning per element of the charged article), the screening, and the split lists (`splits/`, incl. `test_100.csv`, `validation_100.csv`) | [scripts/data/](../scripts/data/README.md) | `data` |
+| `sft/theft/` | The teacher's translations of the train and validation decisions, and the fine-tuning pairs made from them | [scripts/sft/](../scripts/sft/README.md) | `sft` |
 
-Preparation code, audit evidence and the Luna workspace now live in root-level
-`data_preparation/`; editable settings live in `configs/data_preparation/`.
-This `data/` folder is reserved for reusable dataset collections. Start with the
-[data preparation guide](../docs/DATA_PREPARATION.md) for commands, file responsibilities
-and review policy.
-
-The older regex finder, pilot outputs and manual development data now live under
-[`deprecated/`](../deprecated/README.md). Translation run records remain under `runs/`.
-No dataset split has been assigned by the folder cleanup.
+The audit and the Luna sectionizer outputs that the packets come from are in
+`data_preparation/outputs/` and `data_preparation/codex_luna_sectionizer/`, also in the
+`data` group.

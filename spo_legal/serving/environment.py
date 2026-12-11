@@ -8,9 +8,9 @@ import sys
 import venv
 from pathlib import Path
 
-from .records import EngineError, linux_required, utc_now, write_json
-from .resources import GIB
-from .server import private_directory
+from spo_legal.serving.records import EngineError, linux_required, utc_now, write_json
+from spo_legal.serving.resources import GIB
+from spo_legal.serving.server import private_directory
 
 PINNED_VLLM = "0.32.0"
 PINNED_TORCH = "2.13.0"

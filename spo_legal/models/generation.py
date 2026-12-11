@@ -7,7 +7,7 @@ import math
 from pathlib import Path
 from typing import Any
 
-from ..errors import InputError
+from spo_legal.errors import InputError
 
 GENERATION_CONTROLS = {
     "thinking",

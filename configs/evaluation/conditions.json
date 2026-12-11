@@ -1,0 +1,26 @@
+{
+  "format_version": 1,
+  "note": "The 13 conditions of Chapter 4, all on test_100. translation names a translation run: rq1/<model> and rq2/<workflow> through configs/rq1/runs.json and configs/rq2/runs.json (our run if it is there, else the fresh one), rq3/<config> through the checkpoint chosen by scripts/rq3/_common.py. prefix names the condition's reconstruction run (<prefix>-test100-recon-deepinfra) and judge run (<prefix>-test100-subq-snap13); the prefixes are those of our runs.",
+  "conditions": [
+    {"code": "Q9-a0", "rq": "RQ2", "model": "Qwen3.5-9B", "workflow": "direct", "translation": "rq2/a0", "prefix": "rq2-q9b-a0"},
+    {"code": "Q9-a1", "rq": "RQ2", "model": "Qwen3.5-9B", "workflow": "direct_compiled", "translation": "rq2/a1", "prefix": "rq2-q9b-a1"},
+    {"code": "Q9-a2", "rq": "RQ2", "model": "Qwen3.5-9B", "workflow": "staged_core", "translation": "rq2/a2", "prefix": "rq2-q9b-a2fix"},
+    {"code": "Q9-a3", "rq": "RQ2+RQ1", "model": "Qwen3.5-9B", "workflow": "staged", "translation": "rq2/a3", "prefix": "rq2-q9b-a3"},
+    {"code": "Q9-b1", "rq": "RQ2", "model": "Qwen3.5-9B", "workflow": "staged_element", "translation": "rq2/b1", "prefix": "rq2-q9b-b1"},
+    {"code": "Q9-c1", "rq": "RQ2", "model": "Qwen3.5-9B", "workflow": "staged_progressive", "translation": "rq2/c1", "prefix": "rq2-q9b-c1"},
+    {"code": "Q4-a3", "rq": "RQ1", "model": "Qwen3.5-4B", "workflow": "staged", "translation": "rq1/qwen35_4b", "prefix": "rq2-q4b-a3"},
+    {"code": "G4-a3", "rq": "RQ1", "model": "Gemma 4 E4B", "workflow": "staged", "translation": "rq1/gemma4_e4b", "prefix": "rq2-gemma4-e4b-a3"},
+    {"code": "SL-a3", "rq": "RQ1", "model": "SEA-LION v4.5 E2B", "workflow": "staged", "translation": "rq1/sea_lion45_e2b", "prefix": "rq2-sealion-e2b-a3"},
+    {"code": "Q9FT-a0-zs", "rq": "RQ3", "model": "Qwen3.5-9B FT", "workflow": "direct", "translation": "rq3/w0_zs", "prefix": "rq3-final-w0-zs"},
+    {"code": "Q9FT-a0-fs", "rq": "RQ3", "model": "Qwen3.5-9B FT", "workflow": "direct", "translation": "rq3/w0_fs", "prefix": "rq3-final-w0-fs"},
+    {"code": "Q9FT-a1-zs", "rq": "RQ3", "model": "Qwen3.5-9B FT", "workflow": "direct_compiled", "translation": "rq3/w1_zs", "prefix": "rq3-final-w1-zs"},
+    {"code": "Q9FT-a1-fs", "rq": "RQ3", "model": "Qwen3.5-9B FT", "workflow": "direct_compiled", "translation": "rq3/w1_fs", "prefix": "rq3-final-w1-fs"}
+  ],
+  "groups": {
+    "RQ2": ["Q9-a0", "Q9-a1", "Q9-a2", "Q9-a3", "Q9-b1", "Q9-c1"],
+    "RQ1": ["Q9-a3", "Q4-a3", "G4-a3", "SL-a3"],
+    "RQ3": ["Q9-a0", "Q9FT-a0-zs", "Q9FT-a0-fs", "Q9-a1", "Q9FT-a1-zs", "Q9FT-a1-fs"]
+  },
+  "baseline": "Q9-a3",
+  "rq3_baselines": {"Q9FT-a0-zs": "Q9-a0", "Q9FT-a0-fs": "Q9-a0", "Q9FT-a1-zs": "Q9-a1", "Q9FT-a1-fs": "Q9-a1"}
+}

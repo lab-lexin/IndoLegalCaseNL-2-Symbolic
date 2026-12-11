@@ -1,0 +1,21 @@
+{
+  "format_version": 1,
+  "operation": "reconstruct",
+  "experiment_id": "rq2-sealion-e2b-a3-test100-recon-deepinfra",
+  "purpose": "evaluation",
+  "manifest": "configs/experiments/evaluation/rq2-sealion-e2b-a3-test100-recon-deepinfra_inputs.json",
+  "model": {
+    "provider": "openrouter",
+    "name": "deepseek/deepseek-v4.1-flash-1017",
+    "connection_config": "configs/connections/openrouter_deepinfra_fp8.json",
+    "generation_config": "configs/generation/openrouter_none_reasoning.json",
+    "temperature": 0,
+    "max_output_tokens": 65536,
+    "request_timeout_seconds": 600
+  },
+  "execution": {
+    "stop_on_failure": false,
+    "concurrency": 4
+  },
+  "output_root": "runs"
+}

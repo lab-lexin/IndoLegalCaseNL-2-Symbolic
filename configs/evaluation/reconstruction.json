@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "note": "Every final SR of a translation run is written back to text by this model, without the source. Only completed cases with a final SR are reconstructed; the rest are listed in the _excluded file and score 0 in the 'all 100' measures.",
+  "run_suffix": "test100-recon-deepinfra",
+  "model": {
+    "provider": "openrouter",
+    "name": "deepseek/deepseek-v4.1-flash-1017",
+    "connection_config": "configs/connections/openrouter_deepinfra_fp8.json",
+    "generation_config": "configs/generation/openrouter_none_reasoning.json",
+    "temperature": 0,
+    "max_output_tokens": 65536,
+    "request_timeout_seconds": 600
+  },
+  "execution": {
+    "stop_on_failure": false,
+    "concurrency": 4
+  }
+}

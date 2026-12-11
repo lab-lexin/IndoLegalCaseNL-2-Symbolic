@@ -1,365 +1,42 @@
-# Model serving and shared experiment execution
+# Model serving
 
-Serving loads a checkpoint and exposes an authenticated chat endpoint. Translation,
-correction and reconstruction use that endpoint through `models/adapters/chat_endpoint/`
-and the ordinary `execution/` runner. Serving contains no legal prompts or SR acceptance
-rules. Calling Gemini does not require vLLM, PyTorch or a GPU.
+Starts a local vLLM server for one pinned model and writes a connection file that the
+experiment runner reads (`chat_endpoint` provider). Linux with an NVIDIA GPU only.
 
-The 28 October integration is implemented and reviewed statically only. The earlier
-Qwen 4B pilot established that the original environment could serve/generate on Spark;
-it does not verify this new adapter or the refactored launch path. No deployment,
-installation, model call, fixture execution or automated test accompanied this change.
-
-## Choose the configuration
-
-| Configuration | Responsibility |
-| --- | --- |
-| `configs/serving/*_bf16.json` | Pinned Qwen 4B/9B, Gemma E4B or SEA-LION E2B weights, parser, device, context, memory and resource guard settings. |
-| `configs/serving/qwen35_4b_bf16_concurrent.json` | Experimental two-sequence Qwen 4B profile, with a 4 GiB KV pool and the same context, precision and checkpoint. Not runtime-verified. |
-| A connection file | Endpoint, served model, credential reference, declared capabilities and model/launch identity. |
-| `configs/generation/qwen35_thinking.json` or `qwen35_non_thinking.json` | Explicit thinking and sampling controls for experiment calls. |
-| `configs/generation/gemma4_thinking.json` or `gemma4_non_thinking.json` | Gemma-family controls, shared by Gemma E4B and SEA-LION E2B. |
-| Experiment JSON or existing run flags | Packet selection, direct/staged procedure, prompt style, temperature, output ceiling, timeout, correction and requested reconstruction. |
-
-The project-wide launcher now references these existing connection and generation
-files through `configs/experiments/`. See the
-[experiment configuration guide](../../docs/EXPERIMENT_SYSTEM_PLAN.md#implemented-experiment-configuration-and-launcher).
-Serving remains an independent operation. One selected endpoint currently serves all
-requested model stages in a run; different providers per stage are not implemented.
-
-These editable configs live in the project checkout. For an installed wheel outside
-the checkout, provide copied configuration paths explicitly. Default serving profiles
-cover the four BF16 checkpoints below; local fine-tuned/LoRA loading remains separate
-work. The HTTP adapter can call a separately served compatible
-model when its connection describes the actual supported controls and identity.
-
-## Select a comparison model
-
-The 29 October extension adds local launch configuration for all four selected models.
-Gemma/SEA-LION launch and generation have not been verified on the DGX. The same pinned
-vLLM 0.32.0 environment is used; no dependency upgrade or new backend is introduced.
-
-| Serving config in `configs/serving/` | Served name | Parser | Sequences / KV pool | Minimum available RAM before start |
-| --- | --- | --- | --- | --- |
-| `qwen35_4b_bf16.json` | `spo-qwen35-4b` | `qwen3` | 1 / 2 GiB | 32 GiB |
-| `qwen35_4b_bf16_concurrent.json` | `spo-qwen35-4b` | `qwen3` | 2 / 4 GiB | 32 GiB |
-| `qwen35_9b_bf16.json` | `spo-qwen35-9b` | `qwen3` | 2 / 4 GiB | 48 GiB |
-| `gemma4_e4b_bf16.json` | `spo-gemma4-e4b` | `gemma4` | 2 / 4 GiB | 48 GiB |
-| `sea_lion45_e2b_bf16.json` | `spo-sea-lion45-e2b` | `gemma4` | 2 / 4 GiB | 40 GiB |
-
-All profiles use BF16, 32,768 total context tokens, chunked prefill with a 1,024-token
-iteration budget, and eager execution. The 9B profile now has two sequences and a 4 GiB
-KV pool; existing 4B capacities are unchanged. These are editable starting settings,
-not measured capacity/performance guarantees. Resource watermarks are best-effort
-checks, not memory reservations. One owned engine per workspace is still enforced;
-these profiles use the same port and are alternatives, not simultaneous launches.
-
-`server.reasoning_parser` is explicit and checked against the selected model family.
-Older Qwen version-2 profiles without it retain `qwen3`. Both families accept the
-adapter's `chat_template_kwargs.enable_thinking`. The launcher uses the pinned
-checkpoint's own template; cache checks require a template as well as the tokenizer
-and weight files. Gemma also requires its supplied generation config, which carries
-additional EOS IDs. The pinned Qwen 9B does not supply this file and does not require
-it. No shared replacement template is installed.
-The exported connection records the parser with the model/revision identity.
-
-On the existing DGX, these profiles reuse the previously downloaded native snapshots
-under `work/serving/cache/weights/`, including SEA-LION's original Safetensors rather
-than GGUF. Keep the existing workspace link and environment. If the cache check fails,
-finish acquisition separately before serving; there is no automatic network fallback.
-
-Choose the matching pair below. The launch names are fresh examples; change both
-paths and the experiment's connection reference for another launch.
-
-| Model | `MODEL_PROFILE` | `MODEL_LAUNCH` | Experiment config in `configs/experiments/` |
-| --- | --- | --- | --- |
-| Qwen 9B | `qwen35_9b_bf16` | `qwen35-9b-001` | `qwen35_9b_direct.example.json` |
-| Gemma E4B | `gemma4_e4b_bf16` | `gemma4-e4b-001` | `gemma4_e4b_direct.example.json` |
-| SEA-LION E2B | `sea_lion45_e2b_bf16` | `sea-lion45-e2b-001` | `sea_lion45_e2b_direct.example.json` |
-
-For example, inside a DGX tmux terminal from the project root, after the previous
-owned server has been shut down through its normal `stop` command:
-
-```bash
-ENGINE_PYTHON="$PWD/work/serving/environments/vllm032/bin/python"
-MODEL_PROFILE="gemma4_e4b_bf16"
-MODEL_LAUNCH="gemma4-e4b-001"
-
-"$ENGINE_PYTHON" scripts/start_model.py \
-  --config "configs/serving/$MODEL_PROFILE.json" \
-  --run-dir "work/serving/servers/$MODEL_LAUNCH" \
-  --connection-output "work/serving/connections/$MODEL_LAUNCH.json"
-```
-
-After readiness, a separate terminal can use the matching experiment JSON with
-`scripts/run_experiment.py --config ...`. The examples use the existing staged
-development packet manifest, direct few-shot translation, schema output, concurrency
-2, a 16,384-token output ceiling and a 7,200-second request deadline. Correction and
-reconstruction are disabled. Review packet selection and use a fresh experiment ID
-before running. No example starts the model server automatically.
-
-The Gemma-family generation files use top-p 0.95, top-k 64, repetition penalty 1.0,
-presence penalty 0.0 and seed 42. Their example experiments set temperature 1.0.
-These sampling starting points follow the pinned checkpoints' generation configs;
-they are not tuned for legal SR. Qwen examples retain their own sampling settings
-and temperature 0.7. Thinking is disabled in the examples; select the corresponding
-`thinking` file to enable it. The output allowance then includes reasoning and final
-answer tokens. A seed is recorded, not a guarantee of identical GPU outputs.
-
-References: [vLLM 0.32 reasoning parsers and thinking controls](https://docs.vllm.ai/en/v0.32.0/features/reasoning_outputs/),
-[pinned Gemma E4B generation config](https://huggingface.co/google/gemma-4-E4B-it/blob/ee0ef6023621cff504d758262d4e04895a5af4a2/generation_config.json),
-[pinned SEA-LION generation config](https://huggingface.co/aisingapore/Gemma-SEA-LION-v4.5-E2B-IT/blob/c028f609f6f84dd0e9b669dad9dc1f9fd61b8bed/generation_config.json).
-
-## Start serving with its own configuration
-
-Put the complete updated project source on the serving machine before using these
-commands. Run Linux commands from the project root. Runtime files belong under the
-ignored `work/serving/` workspace, outside the Python package:
+The step scripts call this for you: `scripts/rq/01_install.py` installs the
+environment, `02_download.py` downloads the weights, and the translation plans
+(`scripts/run_experiment_plan.py`, used by `scripts/rq/` and `scripts/rq3/`) start a
+server, run their experiments and stop it. By hand:
 
 ```text
-work/serving/
-  environments/       private Python environments
-  cache/              downloaded weights and runtime caches
-  credentials/        private per-launch keys
-  downloads/          acquisition records
-  servers/            lifecycle logs and measurements
-  connections/        generated endpoint connection files
+python -m spo_legal.serving install  --profile configs/serving/models/qwen35_9b.json --workspace work/serving
+python -m spo_legal.serving download --profile configs/serving/models/qwen35_9b.json --workspace work/serving
+python -m spo_legal.serving serve    --profile configs/serving/models/qwen35_9b.json --workspace work/serving --run-dir work/serving/servers/<name>
+python -m spo_legal.serving status   --run-dir work/serving/servers/<name> [--watch]
+python -m spo_legal.serving stop     --run-dir work/serving/servers/<name>
 ```
 
-On the existing DGX installation, `work/serving` was linked to the earlier physical
-workspace at `spo_legal/small_lm/inference/work/` on 28 October. The link and file
-identities were checked: it reuses the same environment and cache. Do not delete that
-backing directory while the link refers to it. No environment/weight files were moved
-or reinstalled, and historical records retain their original paths. Fresh machines
-create an ordinary `work/serving/` directory. `--workspace` selects another location.
+`plan` prints what a profile would do without starting anything. Run `serve` with the
+environment's Python (`work/serving/environments/vllm032/bin/python`).
 
-The DGX inspection found complete weight files and required config/tokenizer files for
-all four selected checkpoints, with matching pinned revisions. This is cache presence/
-size evidence, not a checksum audit or runtime verification of Gemma/SEA-LION. Qwen
-serving uses its cached local snapshot in Hub offline mode; those weights need no
-redownload. The interpreter path below assumes the earlier environment already exists.
+## Profiles
 
-```bash
-ENGINE_PYTHON="$PWD/work/serving/environments/vllm032/bin/python"
-SERVER_RUN="$PWD/work/serving/servers/qwen-integrated-001"
-```
+`configs/serving/models/<model>.json` pins the Hugging Face repository and revision,
+the served name, and the vLLM settings (context, KV cache size, number of sequences,
+reasoning parser). `monitoring` sets the memory the server needs free before it starts
+and while it runs. For a fine-tuned model, `scripts/rq3/` writes a profile that points
+at a merged export (`training/export.py`); the server checks the export's manifest
+hash before loading it.
 
-For a new machine/environment, explicitly run `python3 -m spo_legal.serving install`.
-Reuse an existing successful installation. Acquire the profile's checkpoint with
-`"$ENGINE_PYTHON" -m spo_legal.serving download`. The additional-model queue is now
-`"$ENGINE_PYTHON" -m spo_legal.serving.download_models`; it keeps the previous cache,
-queue records and download behavior, using `configs/serving/checkpoints.json`.
+## Files
 
-Inside tmux, launch the model using a fresh server-record directory. The script is a
-thin entry point to `serving/`; it uses the Python you select and never installs an
-environment or downloads weights automatically:
-
-```bash
-"$ENGINE_PYTHON" scripts/start_model.py \
-  --config configs/serving/qwen35_4b_bf16.json \
-  --run-dir "$SERVER_RUN" \
-  --connection-output "$PWD/work/serving/connections/qwen-integrated-001.json"
-```
-
-Wait for `ready | model ... | connection ...`, then detach with Ctrl-b followed by d.
-The connection file is published automatically after the model passes readiness. If
-`--connection-output` is omitted, it is saved as `connection.json` inside this launch's
-record directory. The module form `python -m spo_legal.serving serve` accepts the same
-options (`--profile` and `--config` are aliases).
-
-The server stays in the foreground under tmux. A translation batch finishing does
-not stop it. If readiness or connection export fails, startup is recorded as failed
-and the supervisor shuts down its own engine. Existing connection files are refused
-before GPU loading and are never overwritten, including a concurrent export race.
-Use a fresh run/connection name for another launch; saved connection files remain as
-evidence after shutdown and do not prove an endpoint is still alive.
-
-The explicit exporter remains available if you need another fresh connection file
-for an already ready launch:
-
-```bash
-"$ENGINE_PYTHON" -m spo_legal.serving connection \
-  --run-dir "$SERVER_RUN" \
-  --output "$PWD/work/serving/connections/qwen-integrated-001-copy.json"
-```
-
-Export verifies the owned live supervisor/engine and matching recorded profile. It
-copies the credential file reference, never the key. The resulting adapter uses HTTP
-without requiring those PID files, `/metrics`, or server control. Declared vLLM
-tokenization is used to reject prompt-plus-output overflow without truncating input.
-Other endpoints can declare tokenization unavailable; the run records that limitation.
-
-`configs/connections/qwen35_4b.example.json` illustrates manual connection setup using
-`SPO_CHAT_API_KEY` from the environment or an explicitly supplied `--env-file`.
-For a remote/tunneled endpoint, set its reachable base URL and a credential reference
-readable by the experiment process. Keep HTTPS for remote hosts, or use a loopback
-SSH tunnel. The adapter does not open tunnels or discover remote credentials.
-Capabilities/model identity in a manual connection are declarations, not remote
-attestation; configure them accurately. Endpoint redirects and inherited proxies are
-disabled, and unknown configuration fields or unsupported controls are rejected.
-
-## Configure concurrency in one engine
-
-Choose `configs/serving/qwen35_4b_bf16_concurrent.json` in the start command to try
-two sequences. It reuses exactly the same pinned BF16 checkpoint/cache as the
-single-sequence profile, uses the same port, and is an alternative launch rather
-than a second simultaneous engine. The single-sequence Qwen 4B capacity is unchanged.
-
-| Serving field | Meaning |
-| --- | --- |
-| `server.max_num_seqs` | Sequence scheduling capacity; configurable from 1 to 1024. This validation range is not a hardware capacity recommendation. |
-| `server.kv_cache_memory_bytes` | Explicit cache allocation. The concurrent example increases 2 GiB to 4 GiB; this is not a total process memory cap. |
-| `server.max_model_len` | Per-request context capacity, including prompt and generated tokens; remains 32,768. |
-| `server.max_num_batched_tokens` | Token budget per engine iteration; remains 1,024 with chunked prefill. It must be at least `max_num_seqs`. |
-| `monitoring.*` | Available RAM/disk thresholds and sampling policy, independently of request scheduling. |
-
-Changing serving capacity requires a server restart. It never silently lowers
-context, output allowances or precision. Increasing sequence capacity does not
-guarantee that two maximum-length requests fit together or that throughput improves;
-cache pressure can cause waiting or preemption. With an explicit KV allocation,
-`gpu_memory_utilization` does not size the cache. See the pinned
-[vLLM engine arguments](https://docs.vllm.ai/en/v0.32.0/configuration/engine_args/).
-The shared-host guard still provides best-effort protection, not memory reservation.
-
-The experiment owns its separate `execution.concurrency` limit. Increasing only
-`max_num_seqs` cannot make a sequential batch submit more work. Independent cases can
-advance together; each staged case must preserve references -> decomposition -> graph
-order. The serving component does not schedule cases or modify pipeline dependencies.
-Concurrent requests use one shared adapter with initialization locked only while
-loading credentials. HTTP handlers, streams and partial-output state are local to
-each call; the caller must provide distinct stage artifact directories.
-
-First compare one engine at concurrency 1 and 2 with the same workload and generation
-settings. Record total batch time, per-request latency, throughput, memory, queueing,
-preemption and failures. The example profile has static verification only, not a
-performance or maximum-context result. Multiple model instances remain separate work:
-the workspace-wide serving lock still deliberately allows only one owned engine.
-
-## Handoff to the experiment runner
-
-Select the generated connection in the experiment's existing `model` block:
-
-```json
-{
-  "provider": "chat_endpoint",
-  "connection_config": "work/serving/connections/qwen-integrated-001.json",
-  "generation_config": "configs/generation/qwen35_non_thinking.json"
-}
-```
-
-These fields extend the experiment's normal model settings, including temperature,
-output allowance and request deadline. No Qwen-specific translation code or model
-registry is needed. Selecting another compatible running model means selecting its
-connection; changing a name does not reload the server's checkpoint. Connection
-authentication references must be readable on the experiment host; for a different
-host, explicitly adapt the address and credential reference as described above.
-
-The overall execution layer owns readiness/model checks before dispatch, bounded
-case concurrency, failure/interrupt dispatch policy, aggregate progress and batch ETA.
-It must never automatically start/stop this server. The subsequent execution increment
-now supports bounded case concurrency for `chat_endpoint` (1 to 64; default 1).
-Gemini remains at 1. `configs/experiments/qwen_two_case_concurrent.json` selects the
-Wonosari/Bale Bandung two-case manifest and the `qwen-concurrent-001` connection with
-concurrency 2. It uses direct few-shot translation, non-thinking, no correction and
-no reconstruction, with a 16,384-token output ceiling. This configuration has not
-been run through the refactored concurrent runner.
-
-Ctrl-C in a concurrent experiment requests a drain: it stops new case dispatch and
-waits for complete active case workflows, potentially until their request deadlines.
-Further Ctrl-C presses also request draining; threads are not forcibly killed. The
-summary stays `draining` until active cases finish and is then `interrupted`. An
-uncertain request or stop-on-failure also halts dispatch and drains active cases.
-SIGTERM/machine failure can interrupt the process abruptly; retained case artifacts
-and active/not-run membership help inspection but automatic recovery is not provided.
-The recorded elapsed time covers the whole batch, not the sum of overlapping cases.
-
-## Use the ordinary translation runner
-
-Set `PACKET` to a prepared packet path, then run the direct procedure:
-
-```bash
-"$ENGINE_PYTHON" -m spo_legal translate \
-  --provider chat_endpoint \
-  --connection-config work/serving/connections/qwen-integrated-001.json \
-  --generation-config configs/generation/qwen35_thinking.json \
-  --packet "$PACKET" \
-  --translation-system direct --prompt-style few-shot \
-  --temperature 1.0 --max-output-tokens 16384 --request-timeout 7200 \
-  --no-correction --output-dir runs/development/qwen-integration
-```
-
-This command is an example for an explicitly requested live run. It is not run by
-installation, serving, connection export or source checks. The generation ceiling and
-deadline are example experimental choices, not established optimal settings. Context
-defaults remain 32,768 tokens; increasing output does not automatically increase cache
-capacity. Staged calls with a larger prompt/output budget may need a revised serving
-profile before they fit. Non-thinking's general-task sampling also requires explicitly
-selecting `--temperature 0.7`; temperature remains a normal run flag.
-
-The batch entry point accepts the same connection/generation settings:
-
-```bash
-"$ENGINE_PYTHON" -m spo_legal.execution.batch \
-  --provider chat_endpoint \
-  --connection-config work/serving/connections/qwen-integrated-001.json \
-  --generation-config configs/generation/qwen35_thinking.json \
-  --manifest "$MANIFEST" --translation-only --no-correction --stop-on-failure \
-  --max-output-tokens 16384 --request-timeout 7200 \
-  --output-dir runs/development/qwen-integration-batch
-```
-
-Direct/staged procedures, SR validation and eligible repair/reconstruction stay owned
-by the shared pipeline. Schema mode sends the procedure's response schema as
-`response_format.json_schema`; JSON mode sends `json_object`. Backend rejection is
-retained as a failure, with no silent downgrade to unconstrained generation. vLLM's
-[structured-output](https://docs.vllm.ai/en/v0.32.0/features/structured_outputs/)
-and [reasoning](https://docs.vllm.ai/en/v0.32.0/features/reasoning_outputs/)
-documentation describe these controls; support with our complete schemas still needs
-live verification.
-
-## Read records and stop the server
-
-Shared stage directories retain `system.txt`, `user.txt`, exact credential-free
-`request.json`, `metadata.json` and `response.txt`. Returned reasoning is saved to
-`reasoning.txt`. For endpoint calls, `transport/` additionally contains original
-`response.sse`, flushed content/reasoning partials, and atomic `progress.json`.
-Generation errors retain partial output. A length limit is an explicit failed stage;
-dependent translation stages or reconstruction never consume it as a completed SR.
-No automatic request retries are made. Rerunning a case creates a new run and does
-not resume an unfinished token/KV state. Shared experiment resume remains separate
-framework work; the earlier standalone runner is archived, not an active alternative.
-If a submitted stream fails without a confirmed finish, the adapter records its
-request state as uncertain and the batch stops before submitting another case, even
-when ordinary case failures would continue. Check backend request state or stop/restart
-the owned server before an explicit retry. Interrupts preserve case/batch status and
-remaining unstarted membership; shared JSON records are replaced atomically.
-
-The overall request deadline is checked between reads. A blocked read is bounded by
-the configured socket/idle timeout, so it may outlast the overall deadline by up to
-that read timeout. Usage keeps missing counters null. `/metrics` is used for owned
-server monitoring, not required for ordinary endpoint generation. Structural success
-and normal stream completion remain distinct from semantic faithfulness.
-
-`status --watch` also displays recorded sequence/context/cache capacity, the published
-connection path, heartbeat age, running/waiting requests, KV-cache usage in percent,
-sampled output tokens/s, preemption count and device-wide GPU utilization. Metrics
-describe all clients of this engine, not only one experiment. Missing values stay
-null; stale heartbeats and process-liveness flags must be considered alongside a
-recorded `ready` status. Queue delays count toward request timeouts, so configure the
-experiment deadline and connection idle timeout for the intended workload. Native
-[vLLM metrics](https://docs.vllm.ai/en/v0.32.0/usage/metrics/) and complete samples remain
-in `resources.jsonl`; the startup log remains `engine.log`. A serving endpoint cannot
-estimate a whole experiment's ETA because it does not own its case list.
-
-```bash
-"$ENGINE_PYTHON" -m spo_legal.serving status --run-dir "$SERVER_RUN" --watch
-"$ENGINE_PYTHON" -m spo_legal.serving stop --run-dir "$SERVER_RUN"
-```
-
-Ctrl-c stops the monitor. The explicit stop command retains the existing identity and
-owned-process checks. Resource guards remain best-effort monitoring on a shared host,
-not a reservation or hard memory cap. The old `small_lm` commands and package are
-retired. Their source is preserved under
-[`deprecated/small_lm/`](../../deprecated/small_lm/ARCHIVE.md); current experiments use
-the shared route above. Serving's owned-endpoint client contains readiness/metrics
-only. Model generation has one transport implementation in the chat-endpoint adapter.
+| File | Does |
+|---|---|
+| `environment.py` | Creates the pinned vLLM environment (`configs/environments/vllm032.txt`) |
+| `download.py`, `download_progress.py` | Downloads the pinned snapshot into `work/serving/cache/weights` |
+| `server.py` | Starts, watches and stops one server; records its state in the run folder |
+| `connection.py` | Writes the connection file (endpoint, served model, model identity) for a running server |
+| `local_endpoint.py` | Readiness and metrics requests to the local server |
+| `local_export.py` | Checks a merged fine-tuned export before serving it |
+| `resources.py` | Memory and disk measurements for the guards |
+| `config.py`, `records.py` | Profile loading and run records |

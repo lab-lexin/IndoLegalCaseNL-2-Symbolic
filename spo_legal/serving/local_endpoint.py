@@ -11,8 +11,8 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlparse
 from urllib.request import HTTPRedirectHandler, ProxyHandler, Request, build_opener
 
-from .records import EngineError, owned_identity, read_json
-from .resources import parse_metrics
+from spo_legal.serving.records import EngineError, owned_identity, read_json
+from spo_legal.serving.resources import parse_metrics
 
 
 class NoRedirect(HTTPRedirectHandler):

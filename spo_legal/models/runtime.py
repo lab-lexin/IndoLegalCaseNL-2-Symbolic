@@ -4,13 +4,12 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from ..errors import InputError
-from .adapters.chat_endpoint import ChatEndpointRuntime
-from .adapters.gemini import GeminiRuntime
-from .adapters.openrouter import OpenRouterRuntime
-from .contracts import DEFAULT_REQUEST_TIMEOUT, ModelRuntime
+from spo_legal.errors import InputError
+from spo_legal.models.adapters.chat_endpoint import ChatEndpointRuntime
+from spo_legal.models.adapters.openrouter import OpenRouterRuntime
+from spo_legal.models.contracts import DEFAULT_REQUEST_TIMEOUT, ModelRuntime
 
-MODEL_PROVIDERS = ("gemini", "chat_endpoint", "openrouter")
+MODEL_PROVIDERS = ("chat_endpoint", "openrouter")
 
 
 class JudgeRuntime:
@@ -40,7 +39,7 @@ class JudgeRuntime:
         self.backend.configure()
 
     def complete(self, request, *, stage: str, artifact_dir: Path | None = None):
-        if stage != "evaluation_reconstruction":
+        if stage != "evaluation_reconstruction" and not stage.startswith("evaluation_reconstruction_"):
             raise InputError("unsupported_judge_stage")
         return self.backend.complete(request, stage="translator", artifact_dir=artifact_dir)
 
@@ -89,15 +88,4 @@ def create_model_runtime(
         ):
             raise InputError("endpoint_model_override_mismatch")
         return runtime
-    if provider != "gemini":
-        raise InputError("unknown_provider")
-    if connection_file is not None:
-        raise InputError("connection_config_requires_chat_endpoint")
-    return GeminiRuntime(
-        env_file=env_file,
-        translator_model=translator_model,
-        verbalizer_model=verbalizer_model,
-        translator_enabled=translator_enabled,
-        verbalizer_enabled=verbalizer_enabled,
-        request_timeout=request_timeout,
-    )
+    raise InputError("unknown_provider")

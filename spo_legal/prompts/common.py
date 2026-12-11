@@ -8,7 +8,7 @@ from dataclasses import dataclass
 from importlib import resources
 from typing import Any
 
-from ..errors import InputError
+from spo_legal.errors import InputError
 
 PROMPT_STYLES = ("zero-shot", "few-shot")
 

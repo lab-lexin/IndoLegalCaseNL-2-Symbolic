@@ -8,9 +8,10 @@ import re
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from ....errors import InputError
-from ...generation import GENERATION_CONTROLS
-from ...retry import retry_policy
+from spo_legal.errors import InputError
+from spo_legal.models.generation import GENERATION_CONTROLS
+from spo_legal.models.retry import retry_policy
+from spo_legal.checks.generation.stream import stream_guard_policy
 
 
 def load_connection(path: Path) -> dict:
@@ -29,6 +30,10 @@ def load_connection(path: Path) -> dict:
         "model_identity",
         "allow_insecure_http",
         "retry",
+        "stream_guard",
+        "strict_schema",
+        "reasoning_format",
+        "model_aliases",
     }
     if (
         not isinstance(value, dict)
@@ -135,6 +140,11 @@ def load_connection(path: Path) -> dict:
         "reasoning_parser",
         "profile_sha256",
         "server_id",
+        "server_run",
+        "local_export_path",
+        "local_export_manifest_sha256",
+        "local_export_kind",
+        "source_checkpoint",
     }
     if (
         not isinstance(identity, dict)
@@ -142,7 +152,43 @@ def load_connection(path: Path) -> dict:
         or any(not isinstance(item, str) for item in identity.values())
     ):
         raise InputError("invalid_endpoint_model_identity")
+    export_fields = {
+        "local_export_path",
+        "local_export_manifest_sha256",
+        "local_export_kind",
+        "source_checkpoint",
+    }
+    if export_fields & identity.keys():
+        if (
+            not export_fields <= identity.keys()
+            or any(not identity[key].strip() for key in export_fields)
+            or identity["local_export_kind"] != "merged_bf16"
+            or re.fullmatch(r"[0-9a-f]{64}", identity["local_export_manifest_sha256"])
+            is None
+        ):
+            raise InputError("invalid_endpoint_local_export_identity")
+    # Hosted gateways (e.g. OpenDesign) enforce nested schema rules such as
+    # additionalProperties only with json_schema.strict; vLLM always enforces them.
+    if type(value.setdefault("strict_schema", False)) is not bool:
+        raise InputError("invalid_endpoint_strict_schema")
+    # "openrouter" sends reasoning effort as {"reasoning": {"effort": ...}}, the
+    # OpenRouter request shape; "openai" (default) sends top-level reasoning_effort.
+    # "deepseek" sends effort "none" as {"thinking": {"type": "disabled"}}, the only
+    # switch TokenRouter's DeepSeek honours (it ignores both shapes above).
+    if value.setdefault("reasoning_format", "openai") not in ("openai", "openrouter", "deepseek"):
+        raise InputError("invalid_endpoint_reasoning_format")
+    # Returned model names accepted for a requested one (gateways report the
+    # upstream snapshot name, e.g. TokenRouter's "deepseek-ai/DeepSeek-V4.1-Flash-1017").
+    aliases = value.setdefault("model_aliases", {})
+    if not isinstance(aliases, dict) or any(
+        not isinstance(accepted, list) or not accepted
+        or any(not isinstance(name, str) or not re.fullmatch(r"[A-Za-z0-9_./:-]+", name)
+               for name in accepted)
+        for accepted in aliases.values()
+    ) or set(aliases) - {value["model"]}:
+        raise InputError("invalid_endpoint_model_aliases")
     value["retry"] = retry_policy(value.get("retry"), default_attempts=1)
+    value["stream_guard"] = stream_guard_policy(value.get("stream_guard"))
     value["base_url"] = value["base_url"].rstrip("/")
     value["configuration_sha256"] = hashlib.sha256(payload).hexdigest()
     return value

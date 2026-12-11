@@ -8,12 +8,12 @@ import sys
 import time
 from pathlib import Path
 
-from .config import DEFAULT_PROFILE, DEFAULT_WORKSPACE, load_profile
-from .connection import export_connection
-from .download import download
-from .environment import install
-from .records import EngineError, linux_required
-from .server import plan, serve, status, stop
+from spo_legal.serving.config import DEFAULT_PROFILE, DEFAULT_WORKSPACE, load_profile
+from spo_legal.serving.connection import export_connection
+from spo_legal.serving.download import download
+from spo_legal.serving.environment import install
+from spo_legal.serving.records import EngineError, linux_required
+from spo_legal.serving.server import plan, serve, status, stop
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -69,6 +69,8 @@ def main(argv: list[str] | None = None) -> int:
                             if memory is not None
                             else None,
                             "failure_category": result.get("failure_category"),
+                            "resource_pressure_category": result.get("resource_pressure_category"),
+                            "resource_pressure_action": result.get("resource_pressure_action"),
                             "capacity": result.get("capacity"),
                             "connection_file": result.get("connection_file"),
                             "heartbeat_age_seconds": result["heartbeat_age_seconds"],

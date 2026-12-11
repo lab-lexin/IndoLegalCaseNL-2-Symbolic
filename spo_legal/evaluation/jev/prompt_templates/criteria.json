@@ -1,0 +1,12 @@
+{
+  "source": {
+    "pass": "Everything the passage says is said in the sentences, with the same meaning.",
+    "partial": "Some of it is said, but at least one detail is missing or has a different meaning.",
+    "fail": "None of it is said. A shared name or topic is not enough."
+  },
+  "candidate": {
+    "pass": "Everything the sentence says is said in the passages, with the same meaning.",
+    "partial": "Some of it is said, but at least one detail is added or changed, or said more exactly or more surely than the passages.",
+    "fail": "None of it is said, or the sentence has no sensible reading. A shared name or topic is not enough."
+  }
+}

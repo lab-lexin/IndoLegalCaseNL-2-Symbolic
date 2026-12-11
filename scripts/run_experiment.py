@@ -1,4 +1,4 @@
-"""Run an experiment configuration directly from this checkout."""
+"""Run a configured experiment or watch its saved progress from this checkout."""
 
 from __future__ import annotations
 
