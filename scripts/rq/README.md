@@ -69,7 +69,8 @@ maps each condition to its folder:
 response schema listed references before entities while the prompt asks for entities
 first; a2 was run again with the schema fixed (`a2fix`), and only that run is used.
 
-With our runs in `runs/evaluation/`, steps 3 and 4 report them done and start nothing.
+With our runs in `runs/evaluation/` (`python scripts/fetch_data.py translation`), steps 3
+and 4 report them done and start nothing.
 
 ### Checks that a rerun asks the same thing
 

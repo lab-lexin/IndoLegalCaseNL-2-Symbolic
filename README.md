@@ -12,6 +12,21 @@ present. External packet context is retained for inspection but excluded from
 translation requests. No legal inference, verdict prediction or missing premises
 are part of the translation task.
 
+## Get our data
+
+The data and every run the thesis uses are on Hugging Face
+([nano1410/NL2SPO-indo-criminal-theft](https://huggingface.co/datasets/nano1410/NL2SPO-indo-criminal-theft)):
+
+```text
+python scripts/fetch_data.py [data|sft|rq3|translation|eval]
+```
+
+Each group is unpacked at its own path and checked against
+`configs/publish/manifest.csv`. With all groups in place, every step below finds its
+work done and makes no model call. [REPRODUCE.md](REPRODUCE.md) goes through the chain
+step by step: where to use our output and where to run the step again. `configs/publish/hosting.json` lists what is hosted;
+`scripts/publish/pack.py` builds the upload.
+
 ## Prepare the data
 
 From the indo-law XML corpus to the packets and the train/validation/test lists:

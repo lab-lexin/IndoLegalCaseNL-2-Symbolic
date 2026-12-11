@@ -168,9 +168,13 @@ Manual today:
 - **G13 (lock files added 8 December). Environments exist only on the DGX**
   (`work/serving/environments/vllm032`, `work/training/unsloth-environment`). Their
   `pip freeze` lists are now in `configs/environments/`.
-- **G14. Data needed for replay is not in git**: audit, batch lists, sectionizer outputs, XML
-  snapshots, packets, teacher runs, translation/evaluation runs, labels. This is intended.
-  It goes to the data repository, with hashes kept here.
+- **G14 (hosted 9 December). Data needed for replay is not in git**: audit, batch lists,
+  sectionizer outputs, XML snapshots, packets, teacher runs, translation/evaluation runs,
+  labels. This is intended. It is on Hugging Face
+  (`nano1410/NL2SPO-indo-criminal-theft`), one archive per folder at its own path;
+  `configs/publish/manifest.csv` keeps the hashes here and `scripts/fetch_data.py`
+  puts a group in place. Not hosted: development runs, superseded judges, the Decider
+  runs, the manual review labels (later).
 
 ## Target
 

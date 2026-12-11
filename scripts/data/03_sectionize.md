@@ -10,7 +10,8 @@ result. There are two ways to get its outputs.
 
 ## Use the published outputs (reproduces our data)
 
-Put the published Luna outputs at these paths, relative to the project root:
+`python scripts/fetch_data.py data` puts the published Luna outputs at these paths,
+relative to the project root:
 
 ```text
 data_preparation/codex_luna_sectionizer/outputs/theft_001/ ... theft_010/
