@@ -78,14 +78,13 @@ reports the test runs done. Checked on 8 December:
 
 - `configs/rq3/training/*.json` equal each training run's `resolved_config.json`.
 - The generated server profiles and experiment configs equal the 16 profiles and 32
-  experiments our runs used (kept in `configs/archive/serving/sft-final/` and
-  `configs/archive/experiments/sft-final/`), apart from the experiment ID and the
-  connection path, which the plan sets.
+  experiments our runs used, apart from the experiment ID and the connection path,
+  which the plan sets. (Those original files are kept outside git.)
 
 How our runs differ from what these scripts do, none of it touching the data, recipe
 or decoding:
 
-- They ran through `run_sft_final.sh` on the DGX (kept in `scripts/archive/rq3/`), which
+- They ran through a shell script on the DGX (`run_sft_final.sh`, kept outside git), which
   also waited for free memory, ran each heavy step in its own systemd scope, dropped
   cached files (`free_file_cache.py`) and pinned each export by editing
   `configs/serving/sft-final/*.json` with `sed`.

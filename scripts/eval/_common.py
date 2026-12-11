@@ -22,7 +22,6 @@ if not sys.flags.utf8_mode:
 sys.dont_write_bytecode = True
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(PROJECT_ROOT))
-sys.path.insert(0, str(PROJECT_ROOT / "scripts"))
 
 SETTINGS = PROJECT_ROOT / "configs/evaluation"
 RUNS = PROJECT_ROOT / "runs/evaluation"
@@ -140,3 +139,43 @@ def secret(name: str) -> str | None:
 
 def finish(code: int) -> None:
     raise SystemExit(code)
+
+
+# ----- reconstruction inputs and judge pairs -----
+
+def collect(run: Path) -> tuple[list[dict], list[dict], int]:
+    """Entries for completed cases with a final SR; the rest are listed as excluded."""
+    summary = read_json(run / "summary.json")
+    entries, excluded = [], []
+    for case in summary["cases"]:
+        report = case.get("translation_report") if isinstance(case.get("translation_report"), dict) else {}
+        folder = run / case["run_path"] if case.get("run_path") else None
+        packet = folder / "01_inputs" / "packet.json" if folder else None
+        final = folder / "05_final" / "representation.json" if folder else None
+        record = {"packet_id": case["packet_id"], "run_path": case.get("run_path"),
+                  "status": case.get("status"), "outcome": report.get("outcome")}
+        if case.get("status") == "completed" and final and final.is_file() and packet.is_file():
+            entries.append({
+                "packet_id": case["packet_id"],
+                "case_label": case.get("case_label", case["packet_id"]),
+                "packet_file": relative(packet),
+                "representation_file": relative(final),
+                "origin_run": relative(folder),
+            })
+        else:
+            excluded.append(record)
+    if len({entry["packet_id"] for entry in entries}) != len(entries):
+        raise SystemExit(f"duplicate packet_id in {run}; stopping")
+    return entries, excluded, len(summary["cases"])
+
+
+def build_pairs(case: Path, packet_file: Path) -> dict | None:
+    """The judge's input for one reconstructed case, or None if it has no reconstruction."""
+    from spo_legal.evaluation.units import align_reconstruction, source_elements
+
+    final = case / "05_final"
+    parts = [packet_file, final / "representation.json", final / "reconstruction.json"]
+    if not all(path.is_file() for path in parts):
+        return None
+    packet, representation, reconstruction = (json.loads(p.read_text(encoding="utf-8")) for p in parts)
+    return {"elements": align_reconstruction(source_elements(packet, representation), reconstruction)}
