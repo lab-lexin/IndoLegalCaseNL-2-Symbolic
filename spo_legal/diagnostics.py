@@ -14,7 +14,7 @@ def failure_hint(category: str) -> str:
         "stream_duplicate_json_key": "Generation repeated a key in the same JSON object. Inspect the retained partial response and stream_guard_failure evidence.",
         "degenerate_counted_id_cycle": "Generation repeated a record cycle with advancing event IDs. Inspect the retained partial response and stream_guard_failure evidence.",
         "unreadable_experiment_config": "Provide an existing UTF-8 JSON experiment config; paths are relative to the project root.",
-        "invalid_experiment_config_fields": "Check the experiment fields and nested sections in docs/EXPERIMENT_SYSTEM_PLAN.md; unknown fields are rejected.",
+        "invalid_experiment_config_fields": "Check the experiment fields against spo_legal/execution/configuration.py; unknown fields are rejected.",
         "invalid_experiment_config_value": "Check the declared experiment choices and use JSON true/false for Boolean settings.",
         "invalid_experiment_config_path": "Use a nonempty file or directory path relative to the project root, or an absolute path.",
         "duplicate_experiment_config_field": "Remove repeated JSON keys; each experiment setting must have one value.",

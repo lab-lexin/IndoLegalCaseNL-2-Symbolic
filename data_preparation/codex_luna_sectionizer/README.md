@@ -19,7 +19,7 @@ Successful packets still require the researcher's chosen content-review procedur
 | [CODEX_ENVIRONMENT.md](CODEX_ENVIRONMENT.md) | Recorded environment information; not evidence of resolved model behavior. |
 
 Reusable audit, XML reading, collection planning and export code lives in root-level
-`data_preparation/`. See the [preparation guide](../../docs/DATA_PREPARATION.md).
+`data_preparation/`. See [scripts/data/README.md](../../scripts/data/README.md).
 Development CSVs, manual examples and timestamped pilot outputs are now in
 `deprecated/codex-luna-sectionizer/` at the project root. The earlier README is retained
 there with the historical findings. Active outputs contain the named collection batches.
@@ -138,4 +138,4 @@ progress tables, worker metadata and code ZIPs were not rewritten.
 
 Packet export is step 4, `python scripts/data/04_export.py`. It copies eligible
 packets into `data/nl_packets/<collection>/<dataset_id>/` with policy and review status
-retained. See the [preparation guide](../../docs/DATA_PREPARATION.md).
+retained. See [scripts/data/README.md](../../scripts/data/README.md).
