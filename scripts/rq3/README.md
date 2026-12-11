@@ -71,7 +71,8 @@ All four checkpoints come from one schedule, so only the last is fully decayed; 
 
 ## Our runs
 
-With our published data in place, `run_all.py` skips install, profiling, training and
+With our published data in place (`python scripts/fetch_data.py sft rq3 translation`),
+`run_all.py` skips install, profiling, training and
 export, recomputes the four choices from the validation runs (the same as above) and
 reports the test runs done. Checked on 8 December:
 
@@ -99,3 +100,23 @@ or decoding:
 The fine-tuned weights cannot be expected to come out bit-identical on other hardware
 or library builds, and translation samples at temperature 0.7, so a fresh run gives
 close but not equal numbers.
+
+## Translate again with our adapters
+
+Training is the expensive part. To translate again without it, fetch the teacher data
+and the training runs, but not our translation runs:
+
+```text
+python scripts/fetch_data.py sft rq3
+python scripts/rq/01_install.py && python scripts/rq/02_download.py
+python scripts/rq3/run_all.py
+```
+
+`fetch_data.py rq3` gives each training run's records and, for the checkpoints at 0.5,
+1, 1.5 and 2 epochs, `checkpoints/checkpoint-<78|155|233|310>/` with the LoRA adapter
+(`adapter_model.safetensors`, `adapter_config.json`, `trainer_state.json`); the
+optimizer states are not published. The training records say `completed`, so step 3
+skips. Step 4 merges each adapter onto Qwen3.5-9B at the pinned revision
+(`training/export.py`, which first checks the token profiles and prepared pairs against
+the hashes the training run recorded). Steps 5 and 6 then translate validation_100,
+choose and translate test_100 as above.

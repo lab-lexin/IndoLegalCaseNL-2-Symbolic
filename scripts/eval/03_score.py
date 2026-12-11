@@ -7,8 +7,10 @@ configs/evaluation/conditions.json its translation run (test100), its reconstruc
 (<prefix>-test100-recon-deepinfra) and its judge run:
   subq     <prefix>-test100-subq-snap13, SubQ Snap 1.3, prompt v14.3: the main judge
            (step 2). Judge tokens come from its answer files; output tokens are 0.
-  decider  <prefix>-test100-decider-v14-3, Perplexity Decider v1.3, prompt v14.3: the
-           second judge (robustness check), run earlier with scripts/run_experiment.py.
+  decider  <prefix>-test100-decider-v14-3, Perplexity Decider v1.3, prompt v14.3: a second
+           judge, run earlier with scripts/run_experiment.py; deprecated on 10 December and read
+           from deprecated/evaluation_20261210/runs/evaluation/ (Q9-a0..a3 there were judged
+           before the SubQ repeat run that the thesis uses).
 Writes into --out (default runs/report/<judge>/):
 
   index.html        the report (open in a browser)
@@ -66,7 +68,8 @@ def resolve_conditions() -> list[tuple]:
 def judge_dir(runs: Path, condition: dict) -> Path:
     if JUDGE == "subq":
         return runs / judge_id(condition)
-    return runs / f"{condition['prefix']}-test100-decider-v14-3"
+    # Deprecated on 10 December: the second judge's runs moved with the rest of the old evaluation.
+    return PROJECT_ROOT / "deprecated" / "evaluation_20261210" / "runs" / "evaluation" / f"{condition['prefix']}-test100-decider-v14-3"
 
 
 def answer_usage(folder: Path) -> dict:
