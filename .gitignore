@@ -16,9 +16,8 @@ __pycache__/
 !/runs/README.md
 /data_preparation/outputs/
 /data_preparation/codex_luna_sectionizer/batches/
-/manual_judge_review/pack/
-/manual_judge_review/labels/
-/manual_judge_review/report/
+# The author's manual judge review is kept outside git.
+/manual_judge_review/
 
 # Archived material, kept locally.
 /deprecated/

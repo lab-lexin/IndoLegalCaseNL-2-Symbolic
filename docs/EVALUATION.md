@@ -44,8 +44,7 @@ holds only the judged element, so another element's passages cannot count as sup
 The rules, options and question texts together have one hash, recorded in
 `configs/evaluation/judge.json`; the judge step stops if the code gives another.
 
-The author's manual labels in `manual_judge_review/` were used to write and check
-these rules.
+The author's manual labels, kept outside git, were used to write and check these rules.
 
 ## 4. Scores
 
