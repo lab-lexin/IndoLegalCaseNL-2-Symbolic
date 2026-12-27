@@ -19,7 +19,7 @@ the other side?"), the label lines, three steps, what "same meaning" requires an
 ignore, nine examples. The task lines and options are the same words as the rules. The
 judged element calls the sentences `sentences`. Ignored: `majelis berpendapat` (the
 court's voice); what a sentence leaves out never affects its support. No background on
-how the sentences were made. v13 kept in manual_judge_review/archive/jev_v13_prompt.
+how the sentences were made. v13 kept outside git.
 v13 (4 December): from the v12 disagreements on the 15-section pack. Task lines and
 options now carry the checks Jev missed (exact or certain beyond the passages, wider
 definitions) and say a name for a role word is that participant (Jev marked such
@@ -27,14 +27,13 @@ sentences down: mean P(pass) 0.70 vs 0.94). Rules: back references, a count of o
 shortened element names are form on both sides; a relied-on witness statement is the
 court's finding; announcing and cut-off passages; "X adalah X" or a repeated heading is
 support pass, only a sentence with no sensible reading is fail. Checked on 15 held-out
-sections (pack_heldout). v12 kept in manual_judge_review/archive/jev_v12_prompt.
+sections (pack_heldout). v12 kept outside git.
 v12 (3-4 December): rules rewritten with the author around one test ("read the unit on
 its own; would it follow from the other side?"), qualifiers, attribution, headings and
-"no claim" spelled out; question lines and options rewritten to match. Kept as the same
-text in manual_judge_review/guidelines.md. v11 kept in manual_judge_review/archive.
+"no claim" spelled out; question lines and options rewritten to match. v11 kept outside git.
 v11 (candidate, 2 December): v10 plus a "Claims, not words" section and five examples,
 agreed with the author on one practice section; tasks and options are v10's.
-v10 is kept in manual_judge_review/archive/jev_v10_prompt.
+v10 is kept outside git.
 
 v10: every passage that was sent to the translator is judged, title lines included;
 no heading is moved out of the state. The pair's ``heading_passage_ids`` stays only
