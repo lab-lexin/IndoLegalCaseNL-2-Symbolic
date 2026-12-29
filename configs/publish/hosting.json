@@ -74,7 +74,7 @@
       "files": []
     },
     "translation": {
-      "needed_by": "scripts/eval, and replay of scripts/rq and scripts/rq3: RQ2 (6), RQ1 (3), RQ3 validation_100 (16) and test_100 (4)",
+      "needed_by": "scripts/eval, and replay of scripts/rq and scripts/rq3: RQ2 (6), RQ1 (4), RQ3 validation_100 (16) and test_100 (4)",
       "folders": [
         "runs/evaluation/rq2-q9b-realigned-a0a3-test100-001_qwen35_9b_01",
         "runs/evaluation/rq2-q9b-realigned-a0a3-test100-001_qwen35_9b_02",
@@ -84,6 +84,7 @@
         "runs/evaluation/rq2-q9b-realigned-b1c1-test100-001_qwen35_9b_02",
         "runs/evaluation/rq2-slm3-realigned-a3-test100-001_qwen35_4b_01",
         "runs/evaluation/rq2-slm3-realigned-a3-test100-001_gemma4_e4b_01",
+        "runs/evaluation/extra-g2-a3-test100-001_gemma4_e2b_01",
         "runs/evaluation/rq2-slm3-realigned-a3-test100-001_sea_lion45_e2b_01",
         "runs/evaluation/rq3-final-w1-zs-val100-001_qwen35_9b_final_w1_zs_e05_01",
         "runs/evaluation/rq3-final-w1-zs-val100-001_qwen35_9b_final_w1_zs_e10_01",
@@ -109,7 +110,7 @@
       "files": []
     },
     "eval": {
-      "needed_by": "scripts/eval: reconstruction and SubQ judge runs of the 13 conditions",
+      "needed_by": "scripts/eval: reconstruction and SubQ judge runs of the 14 conditions",
       "folders": [
         "runs/evaluation/rq2-q9b-a0-test100-recon-deepinfra",
         "runs/evaluation/rq2-q9b-a1-test100-recon-deepinfra",
@@ -119,6 +120,7 @@
         "runs/evaluation/rq2-q9b-c1-test100-recon-deepinfra",
         "runs/evaluation/rq2-q4b-a3-test100-recon-deepinfra",
         "runs/evaluation/rq2-gemma4-e4b-a3-test100-recon-deepinfra",
+        "runs/evaluation/extra-g2-a3-test100-recon-deepinfra",
         "runs/evaluation/rq2-sealion-e2b-a3-test100-recon-deepinfra",
         "runs/evaluation/rq3-final-w0-zs-test100-recon-deepinfra",
         "runs/evaluation/rq3-final-w0-fs-test100-recon-deepinfra",
@@ -132,6 +134,7 @@
         "runs/evaluation/rq2-q9b-c1-test100-subq-snap13",
         "runs/evaluation/rq2-q4b-a3-test100-subq-snap13",
         "runs/evaluation/rq2-gemma4-e4b-a3-test100-subq-snap13",
+        "runs/evaluation/extra-g2-a3-test100-subq-snap13",
         "runs/evaluation/rq2-sealion-e2b-a3-test100-subq-snap13",
         "runs/evaluation/rq3-final-w0-zs-test100-subq-snap13",
         "runs/evaluation/rq3-final-w0-fs-test100-subq-snap13",

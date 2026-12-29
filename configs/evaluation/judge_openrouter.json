@@ -1,0 +1,22 @@
+{
+  "format_version": 1,
+  "note": "The judge of judge.json (same model, questions and settings), called through OpenRouter with Subquadratic as the only provider. conditions.json names it for the condition judged this way (G2-a3); every other condition uses judge.json.",
+  "run_suffix": "test100-subq-snap13",
+  "model": "subquadratic/subq-snap-1.3-20261216",
+  "endpoint": "https://openrouter.ai/api/v1/decisions",
+  "api_key_env": "OPENROUTER_API_KEY",
+  "question_version": "14.3",
+  "template_hash": "022a00006e6c8b551e7797083300ebea8f16f084412d952aa7ca2a825f27749f",
+  "labels": ["pass", "partial", "fail"],
+  "request_timeout_seconds": 600,
+  "max_attempts": 6,
+  "concurrency": 8,
+  "request": {
+    "provider": {
+      "only": [
+        "subquadratic"
+      ],
+      "allow_fallbacks": false
+    }
+  }
+}

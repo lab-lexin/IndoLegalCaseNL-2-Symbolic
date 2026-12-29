@@ -6,14 +6,14 @@ Groups (configs/publish/hosting.json):
   data         Luna outputs, XML audit, packets and splits       (scripts/data)
   sft          teacher runs, prepared pairs, token profiles       (scripts/sft, scripts/rq3)
   rq3          training records and the 16 LoRA adapters          (scripts/rq3)
-  translation  the 29 translation runs of RQ1, RQ2 and RQ3        (replay of scripts/rq, scripts/rq3)
-  eval         the 13 reconstruction and 13 SubQ judge runs       (scripts/eval)
+  translation  the 30 translation runs of RQ1, RQ2 and RQ3        (replay of scripts/rq, scripts/rq3)
+  eval         the 14 reconstruction and 14 SubQ judge runs       (scripts/eval)
 No group means all of them (about 4 GB to download).
 
 Every file is checked against the sha256 in configs/publish/manifest.csv. Each archive
 holds one folder, with paths relative to the project root; it is unpacked next to
 its place as <folder>.partial and then renamed. A folder that already exists is left
-alone. Standard library only. While the repository is private, set HF_TOKEN.
+alone. Standard library only.
 --from reads a local copy of the dataset instead of Hugging Face.
 """
 

@@ -9,7 +9,7 @@ accepted SRs against score, paired differences (the numbers stay in the text).
 Writes PDFs to runs/report/analysis/:
   tokens.pdf       translation tokens and calls per decision, every condition    (Section 4.2.4)
   rq1-length.pdf   share of decisions with an accepted SR by decision length,
-                   the four models of RQ1                                         (Section 4.3)
+                   the five models of RQ1                                         (Section 4.3)
   accept-quality.pdf  accepted SRs against completeness on accepted SRs, all
                    conditions (v54)                                              (Section 4.2.2)
   rq2-length.pdf   the six RQ2 workflows by decision length: acceptance and
@@ -36,7 +36,7 @@ HERE = REPORT
 S = json.load(open(HERE / 'summary.json', encoding='utf-8'))
 C = S['conditions']
 ROWS = list(csv.DictReader(open(HERE / 'decisions.csv', encoding='utf-8')))
-GROUPS = [['G4-a3', 'SL-a3', 'Q4-a3'], ['Q9-a3'], ['Q9-a0', 'Q9-a1', 'Q9-a2', 'Q9-b1', 'Q9-c1'],
+GROUPS = [['G4-a3', 'G2-a3', 'SL-a3', 'Q4-a3'], ['Q9-a3'], ['Q9-a0', 'Q9-a1', 'Q9-a2', 'Q9-b1', 'Q9-c1'],
           ['Q9FT-a0-zs', 'Q9FT-a0-fs', 'Q9FT-a1-zs', 'Q9FT-a1-fs']]  # students added 2026-12-09 (author)
 BLUE, AQUA, ORANGE, VIOLET = '#257de0', '#00b894', '#f47230', '#6a4ce2'
 INK, MUTED, GRID = '#191919', '#666666', '#e3e3e3'
@@ -102,7 +102,7 @@ save(fig, 'tokens.pdf')
 
 # ---- RQ1: share of decisions with an accepted SR by length
 fig, ax = plt.subplots(figsize=(6.3, 2.7))
-for n, col in (('Q9-a3', BLUE), ('Q4-a3', AQUA), ('G4-a3', ORANGE), ('SL-a3', VIOLET)):
+for n, col in (('Q9-a3', BLUE), ('Q4-a3', AQUA), ('G4-a3', ORANGE), ('G2-a3', '#c2387a'), ('SL-a3', VIOLET)):
     acc = [0, 0, 0]
     for r in ROWS:
         if r['condition'] == n and r['outcome'].startswith('succeeded'):
@@ -110,7 +110,7 @@ for n, col in (('Q9-a3', BLUE), ('Q4-a3', AQUA), ('G4-a3', ORANGE), ('SL-a3', VI
     share = [100 * acc[b] / N_BAND[b] for b in range(3)]
     ax.plot(range(3), share, color=col, lw=2, marker='o', ms=6, mec='white', mew=1.5, label=n)
     # end labels, nudged apart where two lines end close together
-    nudge = {'Q9-a3': 2, 'Q4-a3': -2, 'SL-a3': 4, 'G4-a3': -4}[n]
+    nudge = {'Q9-a3': 2, 'Q4-a3': -2, 'SL-a3': 4, 'G4-a3': -6, 'G2-a3': 3}[n]
     ax.annotate('%s  %.0f%%' % (n, share[2]), (2, share[2]), xytext=(10, nudge), textcoords='offset points',
                 va='center', fontsize=7, color=INK)
 ax.set_xticks(range(3), ['%s\n%d decisions' % (BAND_NAMES[b], N_BAND[b]) for b in range(3)])
@@ -120,10 +120,10 @@ ax.set_yticks([0, 25, 50, 75, 100])
 ax.yaxis.grid(True, color=GRID, lw=0.8)
 ax.set_axisbelow(True)
 ax.set_ylabel('Decisions with an accepted SR (%)')
-ax.legend(frameon=False, fontsize=7, ncol=4, loc='lower left', bbox_to_anchor=(0, 1.0))
+ax.legend(frameon=False, fontsize=7, ncol=5, loc='lower left', bbox_to_anchor=(0, 1.0))
 save(fig, 'rq1-length.pdf')
 
-# ---- v54 (2026-12-10, author): accepted SRs against completeness on accepted SRs, all 13
+# ---- v54 (2026-12-10, author): accepted SRs against completeness on accepted SRs, all 14
 # conditions. Completeness over all 100 = (accepted / 100) x completeness on accepted SRs (printed
 # below as a check). v54b: the curves of equal completeness removed (author). (Section 4.2.2)
 import numpy as np
@@ -134,7 +134,7 @@ for n in sum(GROUPS, []):
 fig, ax = plt.subplots(figsize=(6.3, 3.6))
 STYLE = {0: (ORANGE, 'o', 'RQ1 models'), 1: (INK, 'o', 'Q9-a3 (reference)'),
          2: (BLUE, 's', 'RQ2 workflows'), 3: (VIOLET, '^', 'RQ3 students')}
-OFF = {'G4-a3': (6, -3), 'SL-a3': (6, -3), 'Q4-a3': (-29, 0), 'Q9-a3': (-12, 7), 'Q9-a0': (-30, 2),
+OFF = {'G4-a3': (6, -3), 'G2-a3': (6, -3), 'SL-a3': (6, -3), 'Q4-a3': (-29, 0), 'Q9-a3': (-12, 7), 'Q9-a0': (-30, 2),
        'Q9-a1': (6, -4), 'Q9-a2': (-30, -2), 'Q9-b1': (5, 4), 'Q9-c1': (-12, -12),
        'Q9FT-a0-zs': (6, -3), 'Q9FT-a0-fs': (-52, -3), 'Q9FT-a1-zs': (6, 0), 'Q9FT-a1-fs': (6, -6)}
 for gi, g in enumerate(GROUPS):
@@ -145,7 +145,7 @@ for gi, g in enumerate(GROUPS):
                    label=lab if k == 0 else None)
         ax.annotate(n, (x, y), xytext=OFF[n], textcoords='offset points', fontsize=6.5, color=INK)
 ax.set_xlim(40, 101)
-ax.set_ylim(0.38, 1.0)
+ax.set_ylim(0.3, 1.0)
 ax.set_xlabel('Decisions with an accepted SR (of 100)')
 ax.set_ylabel('Completeness on accepted SRs')
 ax.yaxis.grid(True, color=GRID, lw=0.8)

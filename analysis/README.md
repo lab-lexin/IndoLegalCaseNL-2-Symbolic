@@ -21,7 +21,5 @@ The data they need: `python scripts/fetch_data.py data sft translation eval rq3`
 two XML scripts fall back to the corpus (`configs/data/corpus.json`) for a decision
 without a snapshot; all 2,398 have one.
 
-Checked on 11 December 2026: every script prints the same output as the copy used to
-write the thesis, `sr_form.json` and the six PDFs are byte-identical (with
-`SOURCE_DATE_EPOCH=0`), and `teacher_data.py` gives the thesis counts (train 1,236 clean,
+`teacher_data.py` gives the thesis counts (train 1,236 clean,
 275 with repairs or flags, 145 failed; validation 160, 40, 7).

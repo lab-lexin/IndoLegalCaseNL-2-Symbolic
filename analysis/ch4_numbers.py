@@ -20,7 +20,7 @@ for r in rows:
     if r['condition'] == 'Q9-a3' and r['judged'] == 'True' and r['C']:
         P[r['packet_id']] = int(r['c_main_pass']) + int(r['c_main_partial']) + int(r['c_main_fail'])
 print('a3 judged', len(P), 'median passages', st.median(P.values()))
-for n in ('G4-a3', 'SL-a3', 'Q4-a3', 'Q9-a0', 'Q9-a2'):
+for n in ('G4-a3', 'G2-a3', 'SL-a3', 'Q4-a3', 'Q9-a0', 'Q9-a2'):
     acc = [P[r['packet_id']] for r in rows if r['condition'] == n and r['judged'] == 'True' and r['packet_id'] in P]
     fail = [v for k, v in P.items() if k not in {r['packet_id'] for r in rows if r['condition'] == n and r['judged'] == 'True'}]
     print(n, 'accepted median', st.median(acc), len(acc), 'not accepted median', st.median(fail) if fail else '-', len(fail))

@@ -63,15 +63,45 @@ def run_plan(question: str) -> int:
             for name, item in conditions.items():
                 print(f"  {name}: {item[kind]}")
             return 0
+    return start_plan(PROJECT_ROOT / f"configs/{question}/plan.json", runs["run_id"])
+
+
+def start_plan(config: Path, run_id: str) -> int:
     require_linux()
     if not env_ready():
         print("The vLLM environment is missing: run scripts/rq/01_install.py first.")
         return 2
     command = [str(ENV_PYTHON), "-X", "utf8", "-B", str(PROJECT_ROOT / "scripts/run_experiment_plan.py"),
-               "--config", f"configs/{question}/plan.json", "--run-id", runs["run_id"],
+               "--config", config.relative_to(PROJECT_ROOT).as_posix(), "--run-id", run_id,
                "--progress", "plain"]
     print("Running: " + " ".join(command[3:]), flush=True)
     return subprocess.call(command, cwd=PROJECT_ROOT)
+
+
+def run_conditions(question: str, names: list[str]) -> int:
+    """Run the named conditions one by one, each as its own plan and run ID (runs.json: single)."""
+    runs, plan = (read_json(PROJECT_ROOT / f"configs/{question}/{name}.json") for name in ("runs", "plan"))
+    conditions = {name: item for name, item in runs["conditions"].items() if "fresh" in item}
+    unknown = sorted(set(names) - set(conditions))
+    if unknown:
+        print(f"Unknown condition: {', '.join(unknown)}. Conditions: {', '.join(conditions)}")
+        return 2
+    for name in names:
+        done = next((conditions[name][kind] for kind in ("published", "fresh", "single")
+                     if run_finished(PROJECT_ROOT / conditions[name][kind])), None)
+        if done:
+            print(f"[{question}] {name} already done: {done}")
+            continue
+        models = [{**model, "experiments": [path for path in model["experiments"]
+                                            if name in (model["id"], Path(path).stem)]} for model in plan["models"]]
+        single = {**plan, "name": f"{plan['name']}: {name} only", "models": [m for m in models if m["experiments"]]}
+        config = PROJECT_ROOT / f"work/rq/{question}_{name}.json"
+        config.parent.mkdir(parents=True, exist_ok=True)
+        config.write_text(json.dumps(single, indent=2) + "\n", encoding="utf-8", newline="\n")
+        code = start_plan(config, f"{runs['run_id']}-{name}")
+        if code:
+            return code
+    return 0
 
 
 def finish(code: int) -> None:

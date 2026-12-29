@@ -57,6 +57,7 @@ translation,runs/evaluation/rq2-q9b-realigned-b1c1-test100-001_qwen35_9b_01.tar.
 translation,runs/evaluation/rq2-q9b-realigned-b1c1-test100-001_qwen35_9b_02.tar.gz,folder,10353,420500172,21700989,26f1fd6f8747fa5857386cfdab389bea220f5b5c3cb66bbf5abfdf50413eba1e
 translation,runs/evaluation/rq2-slm3-realigned-a3-test100-001_qwen35_4b_01.tar.gz,folder,10057,410840749,20642469,7c55837dc67127201dea6e2091c8a0eaa99a75b0fd370fed6706305f1889f27f
 translation,runs/evaluation/rq2-slm3-realigned-a3-test100-001_gemma4_e4b_01.tar.gz,folder,8614,354821616,17103634,2d94229794586096ae2050efd37c9b44fc5deae82fad0a4c6aab958fbb9860bf
+translation,runs/evaluation/extra-g2-a3-test100-001_gemma4_e2b_01.tar.gz,folder,7820,252738352,13557363,0e2dc96830a6ff92c7eb279d8679e83b22e1decf712186a1d3554e0233fcf4b5
 translation,runs/evaluation/rq2-slm3-realigned-a3-test100-001_sea_lion45_e2b_01.tar.gz,folder,7424,251517876,13167988,542f9a2594df8b364f7490c3a75e6f5a81eef7a5d4be66c45148d8570a2ba4e8
 translation,runs/evaluation/rq3-final-w1-zs-val100-001_qwen35_9b_final_w1_zs_e05_01.tar.gz,folder,2227,107218520,5461525,bc0770e74009462f339dc0bc7489a0c8a4e28bf8933580dc4d7ed144cffed120
 translation,runs/evaluation/rq3-final-w1-zs-val100-001_qwen35_9b_final_w1_zs_e10_01.tar.gz,folder,2169,111169838,5324203,e9fbaed0f04602b1694d284238e3c513d98ab7b838353bf927eff0c501f96564
@@ -86,6 +87,7 @@ eval,runs/evaluation/rq2-q9b-b1-test100-recon-deepinfra.tar.gz,folder,2545,33426
 eval,runs/evaluation/rq2-q9b-c1-test100-recon-deepinfra.tar.gz,folder,2473,26244943,3678881,8a30ac26acb506e562be1e44f7f7a8b17d9cd1b5e0b0da4e840191f9d47d4f45
 eval,runs/evaluation/rq2-q4b-a3-test100-recon-deepinfra.tar.gz,folder,2403,25926136,3399460,9691c36cac7bb9e1efd1259209288967a260fc03f582ef89b41a52fd113318a2
 eval,runs/evaluation/rq2-gemma4-e4b-a3-test100-recon-deepinfra.tar.gz,folder,1225,14161072,1834175,012adc36910257a89c896348791f8e97f18210c9e81c80c901ca2452d7d016f1
+eval,runs/evaluation/extra-g2-a3-test100-recon-deepinfra.tar.gz,folder,1251,6573192,958581,9c9d7776ddaa97b3e1ca14aaf4e357ae266e08ce507d1afedce313964eadc658
 eval,runs/evaluation/rq2-sealion-e2b-a3-test100-recon-deepinfra.tar.gz,folder,1173,7772719,1080365,7244aa13b897529001d2a6da2e1df0f4ddc6d5c65257eda8661b966af7a2ddcc
 eval,runs/evaluation/rq3-final-w0-zs-test100-recon-deepinfra.tar.gz,folder,1589,30887962,3842780,cda2618bf51c76fe5194723c46ea8e531d41eb1063fbc0e2e39ebae022dc7e0f
 eval,runs/evaluation/rq3-final-w0-fs-test100-recon-deepinfra.tar.gz,folder,1277,26762983,3209819,6c373d64fe807449c65f650d61d849ef1c1a657d05158645311e1c271c19b8b0
@@ -99,6 +101,7 @@ eval,runs/evaluation/rq2-q9b-b1-test100-subq-snap13.tar.gz,folder,566,4993876,87
 eval,runs/evaluation/rq2-q9b-c1-test100-subq-snap13.tar.gz,folder,554,4901383,858571,553f005aef04cafac51c2802f62ef6cb665c19e32f3e760824dc57df0ae905b2
 eval,runs/evaluation/rq2-q4b-a3-test100-subq-snap13.tar.gz,folder,540,4685177,788962,9348e5451e75e3c224ad947cd719ee7ba80057930f3426b4d1ed857fcf656cd8
 eval,runs/evaluation/rq2-gemma4-e4b-a3-test100-subq-snap13.tar.gz,folder,257,2083972,352936,06e6955dace8f951f76fc46a446a0fd8bd40310975feca3b53bf1085c073016a
+eval,runs/evaluation/extra-g2-a3-test100-subq-snap13.tar.gz,folder,270,1486183,269295,5d2c14fac2d5a39244ea87dc3094024bbe9f519f1cb7aa29c89de14072d67788
 eval,runs/evaluation/rq2-sealion-e2b-a3-test100-subq-snap13.tar.gz,folder,263,1622612,280560,691078525cc3bb4f090a7af21af58cbbf9764ca33a7e398198a56f80609e5ea1
 eval,runs/evaluation/rq3-final-w0-zs-test100-subq-snap13.tar.gz,folder,336,3036645,499193,98dd5fa52a9cdbcfc96877905b89035947f7e2ac84c5095a4bc53714dda17df9
 eval,runs/evaluation/rq3-final-w0-fs-test100-subq-snap13.tar.gz,folder,270,2280609,370860,c7c1be46580861c277300d3ca5dac3a8316fb02fa038a226e2d5ab00691dd555

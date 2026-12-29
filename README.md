@@ -15,11 +15,11 @@ All conditions translate the same 100 unseen decisions (`test_100`):
 
 | Question | Conditions | What changes |
 |---|---|---|
-| RQ1 | Q9-a3, Q4-a3, G4-a3, SL-a3 | The model: Qwen3.5-9B, Qwen3.5-4B, Gemma 4 E4B, SEA-LION v4.5 E2B, all with the staged workflow (a3) |
+| RQ1 | Q9-a3, Q4-a3, G4-a3, G2-a3, SL-a3 | The model: Qwen3.5-9B, Qwen3.5-4B, Gemma 4 E4B, Gemma 4 E2B, SEA-LION v4.5 E2B, all with the staged workflow (a3) |
 | RQ2 | Q9-a0, Q9-a1, Q9-a2, Q9-a3, Q9-b1, Q9-c1 | The workflow on Qwen3.5-9B: one call (a0, a1) or several calls (a2, a3, b1, c1) |
 | RQ3 | Q9FT-a0-zs, Q9FT-a0-fs, Q9FT-a1-zs, Q9FT-a1-fs | Qwen3.5-9B fine-tuned on teacher translations, for a0 and a1, with a zero-shot or few-shot prompt |
 
-That makes 13 conditions; Q9-a3 is shared by RQ1 and RQ2. The workflows:
+That makes 14 conditions; Q9-a3 is shared by RQ1 and RQ2. The workflows:
 
 | Code | Workflow | Model calls |
 |---|---|---|
@@ -54,8 +54,10 @@ This makes no model call. It checks that the saved reconstruction configs and ju
 inputs follow from the runs, then writes the scores and an HTML report to
 `runs/report/subq/`.
 
-To run any step again yourself, or to mix your runs with ours, see
-[REPRODUCE.md](REPRODUCE.md).
+To score one condition, add its code: `python scripts/eval/run_all.py G2-a3`.
+
+[REPRODUCE.md](REPRODUCE.md) lists six paths, from checking the scores (no GPU, no key) to
+fine-tuning again, with the commands for all conditions and for a single one.
 
 ## The steps
 
@@ -86,7 +88,7 @@ Keys go in an ignored `.env.local`; copy [.env.example](.env.example).
 
 ## Documentation
 
-- [REPRODUCE.md](REPRODUCE.md): use our output or run each step again.
+- [REPRODUCE.md](REPRODUCE.md): the six paths, and each step in detail.
 - [docs/CODEBASE.md](docs/CODEBASE.md): how a translation run moves through the code.
 - [docs/SYMBOLIC_REPRESENTATION.md](docs/SYMBOLIC_REPRESENTATION.md): the SR format and its conventions.
 - [docs/PROMPTING.md](docs/PROMPTING.md): the prompts and examples of each workflow.

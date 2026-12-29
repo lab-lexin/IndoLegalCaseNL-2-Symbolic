@@ -1,4 +1,4 @@
-# Evaluation: reconstruct, judge and score the 13 conditions
+# Evaluation: reconstruct, judge and score the 14 conditions
 
 Each final SR is written back to text by a model that does not see the source. A
 judge then compares that text with the source passages, element by element. The
@@ -8,8 +8,9 @@ scores, token counts and report of Chapter 4 come from these runs.
 python scripts/eval/run_all.py
 ```
 
-runs the three steps in order and skips what is already done. Steps 1 and 2 also take
-condition codes or prefixes (`python scripts/eval/02_judge.py Q9-a0`). Python 3.11+, from
+runs the three steps in order and skips what is already done. Every step and
+`run_all.py` also take condition codes or prefixes (`python scripts/eval/run_all.py G2-a3`);
+the scores of named conditions go to `runs/report/selected/subq/`. Python 3.11+, from
 any folder, on Linux or Windows. No GPU is needed.
 
 Before this, the translation runs must be finished: RQ1/RQ2 (`scripts/rq/`) and RQ3
@@ -37,6 +38,7 @@ fresh one) or, for RQ3, from the checkpoint chosen in `scripts/rq3/`. With our d
 | Q9-c1 | RQ2 | `rq2-q9b-realigned-b1c1-test100-001_qwen35_9b_02` | `rq2-q9b-c1` |
 | Q4-a3 | RQ1 | `rq2-slm3-realigned-a3-test100-001_qwen35_4b_01` | `rq2-q4b-a3` |
 | G4-a3 | RQ1 | `rq2-slm3-realigned-a3-test100-001_gemma4_e4b_01` | `rq2-gemma4-e4b-a3` |
+| G2-a3 | RQ1 | `extra-g2-a3-test100-001_gemma4_e2b_01` | `extra-g2-a3` |
 | SL-a3 | RQ1 | `rq2-slm3-realigned-a3-test100-001_sea_lion45_e2b_01` | `rq2-sealion-e2b-a3` |
 | Q9FT-a0-zs | RQ3 | `rq3-final-w0-zs-e05-test100-001_qwen35_9b_final_w0_zs_e05_01` | `rq3-final-w0-zs` |
 | Q9FT-a0-fs | RQ3 | `rq3-final-w0-fs-e15-test100-001_qwen35_9b_final_w0_fs_e15_01` | `rq3-final-w0-fs` |
@@ -66,8 +68,8 @@ Only cases that completed with a final SR are reconstructed. The config of each 
 has three files: the experiment, `_inputs` (one entry per reconstructed case) and
 `_excluded` (the other cases, which score 0 in the "all 100" measures). For our runs
 these are the files in `configs/experiments/evaluation/`; their hashes are in each
-run's `experiment.json`. For any other translation run they are written to
-`work/eval/reconstruction/`.
+run's `experiment.json`. For G2-a3 and for any other translation run
+they are built from the run and written to `work/eval/reconstruction/`.
 
 Settings (`configs/evaluation/reconstruction.json`): DeepSeek v4.1 Flash 1017 through
 OpenRouter, DeepInfra fp8 only, no fallbacks; temperature 0, reasoning off; up to
@@ -83,6 +85,11 @@ two kinds of question: is each source passage covered by the reconstruction
 `spo_legal/evaluation/jev/questions.py`; if their version or template hash differs
 from `judge.json`, the step stops.
 
+G2-a3 was judged by the same model with the same questions through OpenRouter, with
+Subquadratic as the only provider (`configs/evaluation/judge_openrouter.json`; its entry in
+`conditions.json` names that file). To compare the two routes, all 216 requests of SL-a3 were
+sent through OpenRouter as well: 1,824 of 1,837 labels (99.3 %) equal the direct answers.
+
 ```text
 runs/evaluation/<prefix>-test100-subq-snap13/
   pairs/<packet_id>.json             the judge input: per element, the source passages
@@ -92,7 +99,7 @@ runs/evaluation/<prefix>-test100-subq-snap13/
   summary.json                       cases, labels and tokens of the run
 ```
 
-Our 13 runs: 943 cases, 4,464 requests, 20.5 million input tokens (SubQ reports no
+Our 14 runs: 991 cases, 4,684 requests, 21.2 million input tokens (SubQ reports no
 output tokens).
 
 ## Step 3: score
@@ -109,12 +116,11 @@ were deprecated on 10 December and are read from
 in the thesis.
 
 The thesis report (`analysis/results/` in the thesis repository) is this step with
-`--out`. Checked on 8 December: `summary.json`, `decisions.csv`, `elements.csv` and
-`stages.csv` come out identical to the thesis copies, for SubQ and for the Decider.
+`--out`.
 
 On 10 December, the SubQ runs of Q9-a0, Q9-a1, Q9-a2 and Q9-a3 were replaced by a repeat
 run of the same requests (author's decision; Q9-a0 and Q9-a1 gave identical answers, Q9-a2
-identical labels, Q9-a3 differed on 18 of 451 requests). The report from the 13 kept runs is
+identical labels, Q9-a3 differed on 18 of 451 requests). The report is
 `runs/report/subq/`.
 
 ## Earlier judging
@@ -130,7 +136,7 @@ item's previous location. It holds:
 - their judge inputs (`work/judge_pairs/`) and the superseded scripts (`judge_subq.py`,
   `score_subq.py`, `judge_groups.py`, `reconstruct_groups.py`).
 
-The SubQ records of the other nine conditions were first written by `judge_subq.py` under
+The SubQ records of the other nine conditions judged directly were first written by `judge_subq.py` under
 `work/judge_subq/` and moved to `runs/evaluation/` unchanged on 8 December (file hashes
 compared); `pairs/` and `summary.json` were added then. Their `source_inputs` still names the
 Decider input list they read.

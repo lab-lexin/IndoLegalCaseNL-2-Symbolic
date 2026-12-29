@@ -30,7 +30,7 @@ from _common import (PROJECT_ROOT, RUNS, SETTINGS, build_pairs, finish, judge_id
                      relative, run_finished, secret, selected, write_json)
 from spo_legal.evaluation.jev.questions import QUESTION_VERSION, compile_questions, question_resources
 
-JUDGE = read_json(SETTINGS / "judge.json")
+JUDGE = read_json(SETTINGS / "judge.json")   # judge() switches to the condition's own judge config, if it names one
 LABELS = tuple(JUDGE["labels"])
 
 
@@ -70,7 +70,7 @@ def write_pairs(out, built: dict) -> None:
 
 
 def call(payload: dict, key: str) -> dict:
-    data = json.dumps({"model": JUDGE["model"], **payload}, ensure_ascii=False).encode("utf-8")
+    data = json.dumps({"model": JUDGE["model"], **payload, **JUDGE.get("request", {})}, ensure_ascii=False).encode("utf-8")
     tries = JUDGE["max_attempts"]
     for n in range(tries):
         request = Request(JUDGE["endpoint"], data=data, method="POST", headers={
@@ -160,6 +160,9 @@ def write_summary(out, recon) -> dict:
 
 
 def judge(condition: dict) -> bool:
+    global JUDGE
+    JUDGE = read_json(SETTINGS / condition.get("judge", "judge.json"))
+    check_questions()
     recon = RUNS / recon_id(condition)
     out = RUNS / judge_id(condition)
     if not run_finished(recon):
@@ -167,7 +170,7 @@ def judge(condition: dict) -> bool:
         return False
     built = build_all(recon)
     write_pairs(out, built)
-    print(f"[{condition['code']}] {relative(recon)} -> {relative(out)}: {len(built)} cases")
+    print(f"[{condition['code']}] {relative(recon)} -> {relative(out)}: {len(built)} cases, judge {JUDGE['model']}")
     tasks, case_of = [], []
     for packet_id, pairs in built.items():
         folder = out / "answers" / packet_id
@@ -226,7 +229,7 @@ def judge(condition: dict) -> bool:
 
 def main(argv: list[str]) -> int:
     check_questions()
-    print(f"judge {JUDGE['model']}, questions v{QUESTION_VERSION}")
+    print(f"judge questions v{QUESTION_VERSION}")
     done = [judge(condition) for condition in selected(argv)]
     return 0 if all(done) else 1
 

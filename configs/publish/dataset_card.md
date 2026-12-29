@@ -44,8 +44,8 @@ file with its group, file count, size and sha256.
 | `data` | XML audit, Luna sectionizer batches and outputs (theft_001-010) with the XML snapshots they point to, the 2,208 packets with screening and train/validation/test splits | `scripts/data/` |
 | `sft` | The teacher runs (19 batches: train and validation), the prepared fine-tuning pairs of the four configs, their token profiles | `scripts/sft/`, `scripts/rq3/` |
 | `rq3` | The four training runs' records and the LoRA adapters of their 16 exported checkpoints | `scripts/rq3/` |
-| `translation` | The translation runs: RQ2 (six workflows, Qwen3.5-9B), RQ1 (three smaller models), RQ3 (16 validation_100 runs and the four chosen test_100 runs) | `scripts/eval/`; replay of `scripts/rq/`, `scripts/rq3/` |
-| `eval` | For the 13 conditions: the reconstruction runs (DeepSeek v4.1 Flash) and the judge runs (SubQ Snap 1.3, prompt v14.3) | `scripts/eval/` |
+| `translation` | The translation runs: RQ2 (six workflows, Qwen3.5-9B), RQ1 (four smaller models), RQ3 (16 validation_100 runs and the four chosen test_100 runs) | `scripts/eval/`; replay of `scripts/rq/`, `scripts/rq3/` |
+| `eval` | For the 14 conditions: the reconstruction runs (DeepSeek v4.1 Flash) and the judge runs (SubQ Snap 1.3, prompt v14.3) | `scripts/eval/` |
 
 With all groups in place, each step script finds its work done and makes no model call;
 the evaluation step recomputes the thesis scores from these files.
@@ -54,7 +54,7 @@ the evaluation step recomputes the thesis scores from these files.
 
 - The XML corpus: <https://github.com/nano141004/indo-law> at commit
   `67340338adbc63021630947d905627eef0d7e43f` (AGPL-3.0).
-- Base model weights (Qwen3.5-9B, Qwen3.5-4B, Gemma 4 E4B, SEA-LION v4.5 E2B): from
+- Base model weights (Qwen3.5-9B, Qwen3.5-4B, Gemma 4 E4B, Gemma 4 E2B, SEA-LION v4.5 E2B): from
   Hugging Face, at the revisions pinned in `configs/serving/models/`.
 - Merged fine-tuned models (about 18 GB each) and full training checkpoints: the code
   merges an adapter onto the base model (`scripts/rq3/04_export.py`).

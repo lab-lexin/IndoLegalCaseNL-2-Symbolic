@@ -1,6 +1,6 @@
 """Step 3: score every condition and write the Chapter 4 results report (no model calls).
 
-  python scripts/eval/03_score.py [--judge subq|decider] [--out FOLDER]
+  python scripts/eval/03_score.py [condition ...] [--judge subq|decider] [--out FOLDER]
 
 Reads saved runs only, all in runs/evaluation/: per condition of
 configs/evaluation/conditions.json its translation run (test100), its reconstruction run
@@ -11,7 +11,9 @@ configs/evaluation/conditions.json its translation run (test100), its reconstruc
            judge, run earlier with scripts/run_experiment.py; deprecated on 10 December and read
            from deprecated/evaluation_20261210/runs/evaluation/ (Q9-a0..a3 there were judged
            before the SubQ repeat run that the thesis uses).
-Writes into --out (default runs/report/<judge>/):
+With condition codes or prefixes (e.g. G2-a3) it scores only those; paired differences need the
+other condition of the pair too. Writes into --out (default runs/report/<judge>/, or
+runs/report/selected/<judge>/ when conditions are named):
 
   index.html        the report (open in a browser)
   decisions.csv     one row per condition x decision (outcome, checks, tokens, scores, SR size)
@@ -40,12 +42,12 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from _common import PROJECT_ROOT, RUNS, SETTINGS, judge_id, read_json, recon_id, translation_run
+from _common import CONDITIONS_FILE, PROJECT_ROOT, RUNS, SETTINGS, judge_id, read_json, recon_id, selected, translation_run
 
 OUT = PROJECT_ROOT / "runs/report"
 BOOT = 2000
 
-_SETTINGS = read_json(SETTINGS / "conditions.json")
+_SETTINGS = read_json(CONDITIONS_FILE)
 # code, research question, model, workflow, translation run (folder name), condition
 CONDITIONS = []   # filled in main(): the translation run is resolved there
 RQ2, RQ1, RQ3 = (_SETTINGS["groups"][name] for name in ("RQ2", "RQ1", "RQ3"))
@@ -55,12 +57,20 @@ JUDGES = {"subq": "SubQ Snap 1.3 (prompt v14.3)", "decider": "Perplexity Decider
 JUDGE = "subq"  # set in main()
 
 
-def resolve_conditions() -> list[tuple]:
-    rows = []
-    for c in _SETTINGS["conditions"]:
+def finished_runs(c: dict) -> bool:
+    return (translation_run(c) is not None and (RUNS / recon_id(c) / "summary.json").is_file()
+            and (judge_dir(RUNS, c) / "evaluation_records.json").is_file())
+
+
+def resolve_conditions(names: list[str]) -> list[tuple]:
+    rows, chosen = [], selected(names)
+    missing = [c["code"] for c in chosen if not finished_runs(c)]
+    if missing:
+        ready = [c["code"] for c in chosen if c["code"] not in missing]
+        raise SystemExit(f"not translated, reconstructed and judged yet: {', '.join(missing)}"
+                         + (f"\nto score the finished ones: python scripts/eval/03_score.py {' '.join(ready)}" if ready else ""))
+    for c in chosen:
         run = translation_run(c)
-        if run is None:
-            raise SystemExit(f"{c['code']}: no finished translation run for {c['translation']}")
         rows.append((c["code"], c["rq"], c["model"], c["workflow"], run.name, c))
     return rows
 
@@ -289,9 +299,9 @@ def analyse(decisions, elements, stages, run_usage):
             entry[key] = mean([d.get(key) for d in produced])
         res["conditions"][code] = entry
     # paired differences against Q9-a3
-    base = {d["packet_id"]: d for d in by[BASE]}
+    base = {d["packet_id"]: d for d in by.get(BASE, [])}
     for code, *_ in CONDITIONS:
-        if code == BASE:
+        if code == BASE or not base:
             continue
         other = {d["packet_id"]: d for d in by[code]}
         common_all = sorted(set(base) & set(other))
@@ -305,6 +315,8 @@ def analyse(decisions, elements, stages, run_usage):
     # RQ3: each student against its untuned baseline (same workflow), same method
     res["paired_rq3"] = {}
     for code, base_code in RQ3_BASE.items():
+        if code not in by or base_code not in by:
+            continue
         b = {d["packet_id"]: d for d in by[base_code]}
         other = {d["packet_id"]: d for d in by[code]}
         common_all = sorted(set(b) & set(other))
@@ -670,14 +682,21 @@ tip.style.left=Math.min(e.clientX+12,innerWidth-tip.offsetWidth-8)+'px';tip.styl
 
 
 def main() -> int:
-    global JUDGE, OUT, CONDITIONS
+    global JUDGE, OUT, CONDITIONS, RQ1, RQ2, RQ3
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("conditions", nargs="*", help="condition codes or prefixes (default: all)")
     parser.add_argument("--judge", choices=sorted(JUDGES), default="subq")
     parser.add_argument("--out", type=Path, help="output folder (default runs/report/<judge>/)")
     args = parser.parse_args()
     JUDGE = args.judge
-    OUT = args.out.resolve() if args.out else OUT / JUDGE
-    CONDITIONS = resolve_conditions()
+    # Another condition list never writes over the Chapter 4 report: runs/report/<list>/<judge>/.
+    default = OUT / JUDGE if CONDITIONS_FILE.name == "conditions.json" else OUT / CONDITIONS_FILE.stem / JUDGE
+    if args.conditions:   # a part of the conditions never writes over the whole report
+        default = OUT / "selected" / JUDGE
+    OUT = args.out.resolve() if args.out else default
+    CONDITIONS = resolve_conditions(args.conditions)
+    codes = {c[0] for c in CONDITIONS}
+    RQ1, RQ2, RQ3 = ([c for c in group if c in codes] for group in (RQ1, RQ2, RQ3))
     runs = RUNS
     decisions, elements, stages, run_usage = collect(runs)
     res = analyse(decisions, elements, stages, run_usage)

@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Step 2: download the four models at their pinned revisions (about 53 GB).
+"""Step 2: download the five models at their pinned revisions (about 63 GB).
 
 In:  configs/serving/models/*.json; HF_TOKEN in the environment if Hugging Face asks for
      a login (Gemma models often need their licence accepted first)
 Out: work/serving/cache/weights/models--<org>--<name>/snapshots/<revision>/
 
-    python scripts/rq/02_download.py               # all four
+    python scripts/rq/02_download.py               # all five
     python scripts/rq/02_download.py qwen35_9b      # only the named models
 """
 
@@ -16,7 +16,7 @@ from _common import ENV_PYTHON, PROFILES, PROJECT_ROOT, WORKSPACE, env_ready, fi
 
 from spo_legal.serving.config import model_snapshot_path
 
-MODELS = ["qwen35_9b", "qwen35_4b", "gemma4_e4b", "sea_lion45_e2b"]
+MODELS = ["qwen35_9b", "qwen35_4b", "gemma4_e4b", "gemma4_e2b", "sea_lion45_e2b"]
 
 
 def run(names: list[str] | None = None) -> int:

@@ -24,6 +24,10 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(PROJECT_ROOT))
 
 SETTINGS = PROJECT_ROOT / "configs/evaluation"
+# EVAL_CONDITIONS can name another condition list in configs/evaluation/;
+# default: the 14 conditions of Chapter 4.
+import os
+CONDITIONS_FILE = SETTINGS / os.environ.get("EVAL_CONDITIONS", "conditions.json")
 RUNS = PROJECT_ROOT / "runs/evaluation"
 OUR_CONFIGS = PROJECT_ROOT / "configs/experiments/evaluation"   # the configs of our runs
 GENERATED = PROJECT_ROOT / "work/eval"
@@ -56,7 +60,7 @@ def same_bytes(path: Path, sha256: str) -> bool:
 # ----- conditions -----
 
 def conditions() -> list[dict]:
-    return read_json(SETTINGS / "conditions.json")["conditions"]
+    return read_json(CONDITIONS_FILE)["conditions"]
 
 
 def selected(argv: list[str]) -> list[dict]:
@@ -106,8 +110,11 @@ def rq3_steps():
 
 
 def translation_run(condition: dict) -> Path | None:
-    """The finished translation run of a condition: ours if it is there, else the fresh one."""
+    """The finished translation run of a condition: ours if it is there, else a fresh one."""
     question, name = condition["translation"].split("/")
+    if question == "run":   # a run folder in runs/evaluation/ named directly (extra runs)
+        run = RUNS / name
+        return run if run_finished(run) else None
     if question == "rq3":
         rq3 = rq3_steps()
         if not rq3.validation_done(name):
@@ -115,7 +122,7 @@ def translation_run(condition: dict) -> Path | None:
         run = rq3.test_run(name, rq3.choose(name)["chosen"])
         return run if run_finished(run) else None
     item = read_json(PROJECT_ROOT / f"configs/{question}/runs.json")["conditions"][name]
-    for kind in ("published", "fresh"):
+    for kind in ("published", "fresh", "single"):
         if run_finished(PROJECT_ROOT / item[kind]):
             return PROJECT_ROOT / item[kind]
     return None

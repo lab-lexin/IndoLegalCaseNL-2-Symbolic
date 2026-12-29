@@ -27,7 +27,8 @@ The pairs are saved in each judge run under `pairs/`.
 
 ## 3. Judge questions
 
-The judge is SubQ Snap 1.3, prompt v14.3. One request is sent per element.
+The judge is SubQ Snap 1.3, prompt v14.3. One request is sent per element, directly to
+SubQ or, for G2-a3, through OpenRouter (`configs/evaluation/judge_openrouter.json`).
 [evaluation/jev/questions.py](../spo_legal/evaluation/jev/questions.py) builds it from
 the shared rules
 ([reconstruction_judge.md](../spo_legal/evaluation/jev/prompt_templates/reconstruction_judge.md))

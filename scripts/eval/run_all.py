@@ -2,8 +2,8 @@
 
   python scripts/eval/run_all.py [condition ...]
 
-Steps 1 and 2 take condition codes or prefixes (e.g. Q9-a0); step 3 always scores all
-13 conditions, so it runs only when no condition is named.
+Without names: all 14 conditions, and the Chapter 4 report in runs/report/subq/. With condition
+codes or prefixes (e.g. G2-a3): only those, scored into runs/report/selected/subq/.
 """
 
 from __future__ import annotations
@@ -23,10 +23,8 @@ def main(argv: list[str]) -> int:
         if code != 0:
             print(f"{step} did not finish; fix that and run again.")
             return code
-    if argv:
-        return 0
     print("\n=== 03_score.py", flush=True)
-    return subprocess.call([sys.executable, "-X", "utf8", str(PROJECT_ROOT / "scripts/eval/03_score.py")])
+    return subprocess.call([sys.executable, "-X", "utf8", str(PROJECT_ROOT / "scripts/eval/03_score.py"), *argv])
 
 
 if __name__ == "__main__":

@@ -9,6 +9,7 @@ runs/
   evaluation/   every test_100 and validation_100 run of the thesis
   training/     the four fine-tuning runs (RQ3): records and LoRA adapters
   report/subq/  the Chapter 4 scores and report (scripts/eval/03_score.py)
+  report/selected/subq/  the scores of the conditions named on the command line
 ```
 
 ## Translation runs

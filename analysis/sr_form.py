@@ -25,6 +25,7 @@ REPORT = ROOT / 'runs/report/subq'    # written by scripts/eval/03_score.py
 OUT = ROOT / 'runs/report/analysis'
 RUNS = {
     'G4-a3': 'rq2-slm3-realigned-a3-test100-001_gemma4_e4b_01',
+    'G2-a3': 'extra-g2-a3-test100-001_gemma4_e2b_01',
     'SL-a3': 'rq2-slm3-realigned-a3-test100-001_sea_lion45_e2b_01',
     'Q4-a3': 'rq2-slm3-realigned-a3-test100-001_qwen35_4b_01',
     'Q9-a3': 'rq2-q9b-realigned-a0a3-test100-001_qwen35_9b_04',

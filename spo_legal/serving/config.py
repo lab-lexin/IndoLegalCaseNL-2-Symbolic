@@ -25,6 +25,7 @@ DEFAULT_WORKSPACE = PROJECT_ROOT / "work/serving"
 MODEL_PARSERS = {
     "Qwen/Qwen3.5-4B": "qwen3",
     "Qwen/Qwen3.5-9B": "qwen3",
+    "google/gemma-4-E2B-it": "gemma4",
     "google/gemma-4-E4B-it": "gemma4",
     "aisingapore/Gemma-SEA-LION-v4.5-E2B-IT": "gemma4",
 }
