@@ -2,7 +2,7 @@
 license: agpl-3.0
 language:
 - id
-pretty_name: NL2SPO Indonesian criminal theft decisions
+pretty_name: NL2SPO Indonesian criminal theft case decisions
 tags:
 - legal
 - indonesian
@@ -10,10 +10,10 @@ tags:
 - court-decisions
 ---
 
-# NL2SPO: Indonesian theft decisions to a symbolic representation
+# NL2SPO: Indonesian theft case decisions to a symbolic representation
 
 The data and run outputs of an undergraduate thesis that translates the explicit
-reasoning of Indonesian theft decisions into an SPO-based symbolic representation (SR).
+reasoning of Indonesian theft case decisions into an SPO-based symbolic representation (SR).
 A separate model writes each SR back to text, and a judge compares that text with the
 source.
 

@@ -1,7 +1,7 @@
 # Indonesian judicial reasoning to SPO
 
 Code for the undergraduate thesis on translating the explicit reasoning of Indonesian
-theft decisions into a symbolic representation (SR) built from subject-predicate-object
+theft case decisions into a symbolic representation (SR) built from subject-predicate-object
 (SPO) statements.
 
 A small language model reads the court's reasoning for each element of the charged
